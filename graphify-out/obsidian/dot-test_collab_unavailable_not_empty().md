@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "TeamsConfig"
+community: "telegram_proxy.py"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/telegram_proxypy
 ---
 
 # .test_collab_unavailable_not_empty()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConstantMessages]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

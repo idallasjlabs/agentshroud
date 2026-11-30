@@ -16,7 +16,7 @@ tags:
 - [[Legacy attachments are scanned for leaked content.]] - `rationale_for` [EXTRACTED]
 - [[TestMultiFieldOutboundScanning]] - `method` [EXTRACTED]
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
+- [[asyncio_38]] - `references` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
 - [[scan()_1]] - `indirect_call` [INFERRED]
 

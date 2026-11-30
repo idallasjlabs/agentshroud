@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_module_stats.py"
 type: "code"
-community: "TestPromptGuard"
-location: "L150"
+community: "test_module_stats.py"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/test_module_statspy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuard]] - `method` [EXTRACTED]
+- [[TestEnforcementWiring]] - `method` [EXTRACTED]
+- [[get_collector()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

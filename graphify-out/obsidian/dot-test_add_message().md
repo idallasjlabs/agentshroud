@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "TestMultiBotIsolation"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/TestMultiBotIsolation
 ---
 
 # .test_add_message()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConversationHistory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

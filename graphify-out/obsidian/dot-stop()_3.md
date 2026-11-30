@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "MCPServerConfig"
-location: "L192"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # .stop()
 
 ## Connections
-- [[HttpSseConnection]] - `method` [EXTRACTED]
+- [[Signal the run loop to exit.]] - `rationale_for` [EXTRACTED]
+- [[SlackSocketClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

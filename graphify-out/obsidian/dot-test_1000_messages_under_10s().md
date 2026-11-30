@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # .test_1000_messages_under_10s()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Process 1000 mixed messages in under 10 seconds.]] - `rationale_for` [EXTRACTED]
 - [[TestPIISanitizerPerformance]] - `method` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

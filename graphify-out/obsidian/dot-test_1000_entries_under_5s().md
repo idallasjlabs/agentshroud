@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # .test_1000_entries_under_5s()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestAuditChainPerformance]] - `method` [EXTRACTED]
 - [[Write 1000 audit entries in under 5 seconds.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

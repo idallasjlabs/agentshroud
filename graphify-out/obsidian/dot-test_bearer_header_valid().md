@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "RBACConfig"
+community: "test_soc_realtime_coverage.py"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_soc_realtime_coveragepy
 ---
 
 # .test_bearer_header_valid()
@@ -16,4 +16,4 @@ tags:
 - [[TestResolveCaller]] - `method` [EXTRACTED]
 - [[_resolve_caller()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

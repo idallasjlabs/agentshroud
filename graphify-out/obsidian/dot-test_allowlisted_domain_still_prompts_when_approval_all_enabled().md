@@ -16,8 +16,8 @@ tags:
 - [[FakeApprovalQueue]] - `calls` [INFERRED]
 - [[TestInteractiveApproval]] - `method` [EXTRACTED]
 - [[__init__()_16]] - `contains` [EXTRACTED]
-- [[asyncio_63]] - `references` [EXTRACTED]
-- [[get_pending_requests()_1]] - `contains` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
+- [[get_pending_requests()_2]] - `contains` [EXTRACTED]
 - [[request_approval()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressAction

@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_audit_export.py"
+source_file: "gateway/tests/test_intel_pipeline.py"
 type: "code"
-community: "AuditStore"
-location: "L463"
+community: "IntelReportStore"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/IntelReportStore
 ---
 
 # .store()
 
 ## Connections
-- [[AuditStore]] - `calls` [EXTRACTED]
-- [[TestAuditStoreAnchoredVerify]] - `method` [EXTRACTED]
+- [[IntelReportStore]] - `references` [EXTRACTED]
+- [[Path_62]] - `references` [EXTRACTED]
+- [[TestIntelReportStore]] - `method` [EXTRACTED]
 - [[fixture_113]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

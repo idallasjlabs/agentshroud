@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestHeuristicClassifierDirectly]] - `method` [EXTRACTED]
-- [[parametrize_25]] - `references` [EXTRACTED]
+- [[parametrize_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
