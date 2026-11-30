@@ -896,8 +896,10 @@ check "T22: wrapper clears a stale finished file before launching" \
     "$(awk '/rm -f "\$FINISHED_FILE"/{r=NR} /^tmux new-session/{t=NR} END{exit !(r && t && r<t)}' "$WRAP_SH" && echo true || echo false)"
 check "T22: the wait loop ends the session when it reports finished" \
     "$(printf '%s\n' "$wait_loop" | grep -q 'FINISHED_FILE' && echo true || echo false)"
-check "T22: only an ABORTED finish stays retryable" \
-    "$(grep -qF "ABORTED*|'')" "$WRAP_SH" && echo true || echo false)"
+# Since 2026-11-30 BLOCKED stays retryable too (exit 9, see T35): only the
+# outcome's sentinel flag gates the touch of the done marker.
+check "T22: the sentinel is written only after a final outcome" \
+    "$(awk '/if \[ "\$_finish_sentinel" != 1 \]/{g=NR} /^touch "\$DONE_MARKER"/{t=NR} END{exit !(g && t && g<t)}' "$WRAP_SH" && echo true || echo false)"
 
 # ── T23: the handoff window (2026-11-01) ────────────────────────────────────
 # Prod fires once at 06:00 while dev's PASS lands anywhere from 04:13 to the
@@ -1142,6 +1144,142 @@ check "T31: no ~/.agentshroud -> ~/.cache/trivy" \
     "$([ "$(tc31 "$H31/b")" = "$H31/b/.cache/trivy" ] && echo true || echo false)" "got=$(tc31 "$H31/b")"
 check "T31: the refresh uses that default and SUNDAY_TRIVY_CACHE still overrides" \
     "$(grep -q 'cache="\${SUNDAY_TRIVY_CACHE:-\$(sunday_default_trivy_cache)}"' "$LIB" && echo true || echo false)"
+
+set +e
+# ── T33: a blocking Claude Code dialog at boot is detected (2026-11-29) ─────
+# All five dev fires on 2026-11-29 sat 170 minutes each on Claude Code
+# 2.1.326's per-session folder-trust dialog for --add-dir, and nothing noticed
+# until the watch timeout. FIX33_TRUST is that dialog byte-for-byte from the
+# run's raw tmux log (reports/upgrade-run-2026-11-29.log), only its 80-wide
+# rule shortened.
+FIX33_TRUST=$'\033[?25l\033[?2004h\033[?2031h\033[?1004h\033[<u\033[>5u\033[>4;2m\r\r\n'
+FIX33_TRUST+=$'\033[38;5;220m────────\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[2G\033[38;5;220m\033[1mAdding\033[9Ga\033[11Gnew\033[15Gdirectory:\033[22m\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[2G\033[1m/Users/Shared/agentshroud-sunday\033[22m\r\r\n'
+FIX33_TRUST+=$'\033[2GThis\033[7Gsession\033[15Ghasn\'t\033[22Gworked\033[29Ghere\033[34Gbefore.\033[42GIs\033[45Gthis\033[50Ga\033[52Gdirectory\033[62Gyou\033[66Gcreated\033[74Gor\033[77Gone\r\r\n'
+FIX33_TRUST+=$'\033[2Gyou\033[6Gtrust?\r\r\n'
+FIX33_TRUST+=$'\033[2GClaude\033[9GCode\'ll\033[17Gbe\033[20Gable\033[25Gto\033[28Gread,\033[34Gedit,\033[40Gand\033[44Gexecute\033[52Gfiles\033[58Ghere.\033[64GIts\033[68Gskills,\r\r\n'
+FIX33_TRUST+=$'\033[2Gcommands,\033[12Gand\033[16Gagents\033[23Gload\033[28Gand\033[32Gcan\033[36Grun\033[40Gcommands,\033[50Gand\033[54Gso\033[57Gcan\033[61Gthe\033[65Ggit\033[69Gsettings\033[78Gof\r\r\n'
+FIX33_TRUST+=$'\033[2Gits\033[6Grepository.\033[18GYour\033[23Ganswer\033[30Gholds\033[36Gfor\033[40Gthis\033[45Gsession.\r\r\n'
+FIX33_TRUST+=$'\033[2G\033]8;id=zaxmda;https://code.claude.com/docs/en/security\007\033[38;5;246mSecurity guide\033[39m\033]8;;\007\r\r\n'
+FIX33_TRUST+=$'\033[4G\033[38;5;246mNo,\033[8Gexit\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[4G\033[38;5;246mYes,\033[9Gadd\033[13Git\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[2G\033[38;5;246mEnter\033[8Gto\033[11Gconfirm\033[19G·\033[21GEsc\033[25Gto\033[28Gcancel\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[>0q\033[?u\033]7501;?\007\033[c\033[?2026$p\033[c\r\033[1C\033[3A\033[38;5;153m❯\033[4GNo, exit\r\033[3C\033[1B\033[39mYes, add it'
+# A session that is simply working: its own mission echo mentions trust and
+# edits, but no modal footer is on screen (tmux capture-pane -p, 2026-11-30).
+FIX33_WORKING=' ▐▛███▛█   Claude Code v2.1.326
+❯ Run the Sunday upgrade. Never answer "Do you trust" or "Do you want to make this edit" prompts.
+  Listing first entries of shared directory
+✻ Blanching… (3s · ↓ 91 tokens)
+  ⏵⏵ don'"'"'t ask on (shift+tab to cycle) · esc to interrupt · ← for agents'
+FIX33_PERM=' Bash command
+   rm -rf build/
+ Do you want to proceed?
+ ❯ 1. Yes
+   2. No
+ Esc to cancel · Tab to amend'
+# shellcheck disable=SC2016
+d33() { printf '%s' "$1" | env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_blocking_dialog' _ "$LIB"; }
+o33a="$(d33 "$FIX33_TRUST")"; rc33a=$?
+check "T33: the 2026-11-29 folder-trust dialog (raw tmux bytes) is blocking" \
+    "$([ "$rc33a" -eq 0 ] && echo true || echo false)" "rc=$rc33a"
+check "T33: the note quotes the dialog's first line, escapes stripped" \
+    "$([ "$o33a" = "Adding a new directory:" ] && echo true || echo false)" "got=[$o33a]"
+o33b="$(d33 "$FIX33_WORKING")"; rc33b=$?
+check "T33: a working session is not blocking, even when its mission mentions prompts" \
+    "$([ "$rc33b" -eq 1 ] && [ -z "$o33b" ] && echo true || echo false)" "rc=$rc33b out=[$o33b]"
+o33c="$(d33 "$FIX33_PERM")"; rc33c=$?
+check "T33: a tool permission prompt is blocking, noted by its question" \
+    "$([ "$rc33c" -eq 0 ] && [ "$o33c" = "Do you want to proceed?" ] && echo true || echo false)" "rc=$rc33c out=[$o33c]"
+o33d="$(d33 "")"; rc33d=$?
+check "T33: an empty pane is not blocking" \
+    "$([ "$rc33d" -eq 1 ] && echo true || echo false)" "rc=$rc33d"
+
+# ── T34: the launcher wiring for the dialog check and the handoff dir ───────
+_l34="$(grep -v '^[[:space:]]*#' "$LAUNCHER")"
+check "T34: the session is launched without --add-dir (its trust dialog hung 11-29)" \
+    "$(! printf '%s\n' "$_l34" | grep -q -- '--add-dir' && echo true || echo false)"
+check "T34: the handoff dir stays readable via the committed additionalDirectories" \
+    "$(python3 -I -c 'import json,sys; p=json.load(open(sys.argv[1]))["permissions"]; assert "/Users/Shared/agentshroud-sunday" in p["additionalDirectories"]' "$REPO/.claude/settings.json" && echo true || echo false)"
+check "T34: the pane is checked for a dialog at boot and again later" \
+    "$([ "$(printf '%s\n' "$_l34" | grep -c '_check_dialog "')" -ge 2 ] && echo true || echo false)"
+check "T34: a dialog ends the run with stage blocked-dialog and exit 10, no sentinel" \
+    "$(printf '%s\n' "$_l34" | grep -q 'LAUNCHER_STAGE=blocked-dialog' && printf '%s\n' "$_l34" | grep -q 'exit 10' && echo true || echo false)"  # pragma: allowlist secret
+
+# ── T35: the session's finish status decides stage, exit and sentinel ───────
+# 2026-11-29 prod: the session reported "BLOCKED (dev handoff gate)" and the
+# launcher recorded stage done, exit 0 and wrote the sentinel.
+# shellcheck disable=SC2016
+fo35() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_finish_outcome "$2"' _ "$LIB" "$1"; }
+check "T35: ALL GREEN -> done 0 sentinel" "$([ "$(fo35 'ALL GREEN')" = "done 0 1" ] && echo true || echo false)" "got=$(fo35 'ALL GREEN')"
+check "T35: PARTIAL -> done 0 sentinel" "$([ "$(fo35 'PARTIAL (2 components failed/blocked)')" = "done 0 1" ] && echo true || echo false)"
+check "T35: ROLLED BACK -> done 0 sentinel" "$([ "$(fo35 'ROLLED BACK')" = "done 0 1" ] && echo true || echo false)"
+check "T35: BLOCKED -> blocked 9, no sentinel (a later fire retries)" \
+    "$([ "$(fo35 'BLOCKED (dev handoff gate)')" = "blocked 9 0" ] && echo true || echo false)" "got=$(fo35 'BLOCKED (dev handoff gate)')"
+check "T35: ABORTED -> incomplete 8, no sentinel" "$([ "$(fo35 'ABORTED (preflight)')" = "incomplete 8 0" ] && echo true || echo false)"
+check "T35: no status -> incomplete 8, no sentinel" "$([ "$(fo35 '')" = "incomplete 8 0" ] && echo true || echo false)"
+check "T35: an unknown status is not a success" "$([ "$(fo35 'LOOKS FINE')" = "incomplete 8 0" ] && echo true || echo false)"
+check "T35: the launcher uses sunday_finish_outcome" \
+    "$(grep -q 'sunday_finish_outcome "\$FINISH_STATUS"' "$LAUNCHER" && echo true || echo false)"
+# shellcheck disable=SC2016
+sum35() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_run_summary "$2" STACK_OK 1 0 "$3"' _ "$LIB" "$1" "$2"; }
+check "T35: the owner notice names BLOCKED (exit 9)" \
+    "$(sum35 9 'BLOCKED (dev handoff gate)' | grep -q 'BLOCKED (exit 9).*BLOCKED (dev handoff gate)' && echo true || echo false)" "got=$(sum35 9 'BLOCKED (dev handoff gate)' | head -1)"
+check "T35: the owner notice names a blocking dialog (exit 10)" \
+    "$(sum35 10 '' | grep -q 'BLOCKED BY A DIALOG (exit 10)' && echo true || echo false)" "got=$(sum35 10 '' | head -1)"
+check "T35: sunday_run_summary has exactly one case per exit code" \
+    "$([ "$(sed -n '/^sunday_run_summary()/,/^}/p' "$LIB" | grep -cE '^[[:space:]]+8\)')" -eq 1 ] && echo true || echo false)"
+
+# ── T36: dev and prod write different report files ──────────────────────────
+# Both wrote reports/upgrade-<date>.md, so prod's 11-22 run overwrote dev's.
+# shellcheck disable=SC2016
+rp36() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_report_path "$2" "$3" "$4"' _ "$LIB" "$@"; }
+check "T36: the dev account writes upgrade-<date>-dev.md" \
+    "$([ "$(rp36 /r 2026-12-06 agentshroud-bot)" = "/r/reports/upgrade-2026-12-06-dev.md" ] && echo true || echo false)" "got=$(rp36 /r 2026-12-06 agentshroud-bot)"
+check "T36: any other account writes upgrade-<date>-prod.md" \
+    "$([ "$(rp36 /r 2026-12-06 ijefferson.admin)" = "/r/reports/upgrade-2026-12-06-prod.md" ] && echo true || echo false)"
+check "T36: the launcher's REPORT_MD comes from sunday_report_path" \
+    "$(grep -q 'REPORT_MD="$(sunday_report_path ' "$LAUNCHER" && echo true || echo false)"
+check "T36: the mission is told its exact report path" \
+    "$(grep -q 'Report file for this run' "$LAUNCHER" && echo true || echo false)"
+check "T36: approve reads dev's report (the PR is dev's), legacy name as fallback" \
+    "$(grep -q 'upgrade-${DATE}-dev.md' "$REPO/scripts/sunday-upgrade-approve.sh" && echo true || echo false)"
+check "T36: the prompt no longer names the shared report file" \
+    "$(! grep -q 'reports/upgrade-YYYY-MM-DD\.md' "$REPO/prompts/sunday-upgrade.md" && grep -q 'reports/upgrade-YYYY-MM-DD-<env>\.md' "$REPO/prompts/sunday-upgrade.md" && echo true || echo false)"
+
+# ── T37: the launcher, not the agent, publishes dev's merge signal ──────────
+# Without --add-dir the session's write into the shared dir is not something to
+# depend on; the launcher publishes merge-commit.txt after checking the SHA is
+# on origin/main, the same check the prompt asked the session to make.
+G37="$TMPROOT/t37"; H37="$TMPROOT/t37h"; mkdir -p "$G37" "$H37"
+git -C "$G37" init -q -b main 2>/dev/null || git -C "$G37" init -q
+git -C "$G37" -c user.email=t@t -c user.name=t commit -q --allow-empty -m on-main
+on37="$(git -C "$G37" rev-parse HEAD)"
+git -C "$G37" update-ref refs/remotes/origin/main "$on37"
+git -C "$G37" -c user.email=t@t -c user.name=t commit -q --allow-empty -m local-only
+off37="$(git -C "$G37" rev-parse HEAD)"
+# shellcheck disable=SC2016
+pub37() { env -i PATH="/usr/bin:/bin:/opt/homebrew/bin" "$BASH_BIN" -c '. "$1"; sunday_publish_dev_merge_signal "$2" "$3" 2026-12-06' _ "$LIB" "$G37" "$H37"; }
+o37a="$(pub37)"; rc37a=$?
+check "T37: no merge-commit.txt -> nothing published" \
+    "$([ "$rc37a" -ne 0 ] && [ ! -e "$H37/dev-merge-commit-2026-12-06.txt" ] && echo true || echo false)" "rc=$rc37a out=$o37a"
+mkdir -p "$G37/reports/sunday/2026-12-06"; echo "$off37" > "$G37/reports/sunday/2026-12-06/merge-commit.txt"
+o37b="$(pub37)"; rc37b=$?
+check "T37: a SHA not on origin/main is never published" \
+    "$([ "$rc37b" -ne 0 ] && [ ! -e "$H37/dev-merge-commit-2026-12-06.txt" ] && echo true || echo false)" "rc=$rc37b out=$o37b"
+echo "$on37" > "$G37/reports/sunday/2026-12-06/merge-commit.txt"
+o37c="$(pub37)"; rc37c=$?
+check "T37: a SHA on origin/main is published as dev-merge-commit-<date>.txt" \
+    "$([ "$rc37c" -eq 0 ] && [ "$(cat "$H37/dev-merge-commit-2026-12-06.txt" 2>/dev/null)" = "$on37" ] && echo true || echo false)" "rc=$rc37c out=$o37c"
+echo keep > "$H37/dev-merge-commit-2026-12-06.txt"
+pub37 >/dev/null; rc37d=$?
+check "T37: an existing signal is left alone" \
+    "$([ "$rc37d" -eq 0 ] && [ "$(cat "$H37/dev-merge-commit-2026-12-06.txt")" = keep ] && echo true || echo false)" "rc=$rc37d"
+check "T37: the launcher publishes it after the session, on dev only" \
+    "$(grep -q 'sunday_publish_dev_merge_signal "\$REPO" "\$HANDOFF_DIR" "\$TODAY"' "$LAUNCHER" && echo true || echo false)"
+
+set -e
 
 # ── Summary ──────────────────────────────────────────────────────────────────
 echo ""
