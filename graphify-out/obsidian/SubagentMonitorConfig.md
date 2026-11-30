@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SubagentMonitor"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SubagentMonitor
 ---
 
 # SubagentMonitorConfig
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_65]] - `references` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_68]] - `references` [EXTRACTED]
 - [[dot-test_subagent_monitor_default_enforce()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

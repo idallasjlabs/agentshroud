@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "fastapi.md"
+community: "make_event"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/make_event
 ---
 
 # Submit an action for human approval Called by agents when attempting sensitive…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[submit_approval_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fastapimd
+#graphify/rationale #graphify/EXTRACTED #community/make_event

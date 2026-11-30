@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "pick_latest_stable"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pick_latest_stable
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 ---
 
 # Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
@@ -20,11 +20,11 @@ tags:
 - [[List Available Profiles]] - `contains` [EXTRACTED]
 - [[Multi-Account AWS Access]] - `contains` [EXTRACTED]
 - [[Quick Reference_2]] - `contains` [EXTRACTED]
-- [[Related Skills_18]] - `contains` [EXTRACTED]
-- [[Role_70]] - `contains` [EXTRACTED]
+- [[Related Skills_19]] - `contains` [EXTRACTED]
+- [[Role_69]] - `contains` [EXTRACTED]
 - [[Switch AWS Profile for MCP]] - `contains` [EXTRACTED]
 - [[Troubleshooting_4]] - `contains` [EXTRACTED]
 - [[When to Invoke]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpm-aws-profileSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pick_latest_stable
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE

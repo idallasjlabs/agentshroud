@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "rationale"
-community: "service.py"
+community: "EnvelopeSigner"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EnvelopeSigner
 ---
 
 # Signs and verifies InstructionEnvelopes. Usage:: signer = EnvelopeSigner() env…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EnvelopeSigner]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/servicepy
+#graphify/rationale #graphify/EXTRACTED #community/EnvelopeSigner

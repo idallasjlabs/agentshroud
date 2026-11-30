@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Purpose_116]] - `contains` [EXTRACTED]
 - [[Related Skills_46]] - `contains` [EXTRACTED]
-- [[Usage_57]] - `contains` [EXTRACTED]
+- [[Usage_56]] - `contains` [EXTRACTED]
 - [[socratesREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

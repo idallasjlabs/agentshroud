@@ -12,6 +12,6 @@ tags:
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_9]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_10]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/RBACConfig

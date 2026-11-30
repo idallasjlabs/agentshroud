@@ -12,6 +12,6 @@ tags:
 # Sanitize tool result content by filtering markdown links and images. Args:…
 
 ## Connections
-- [[dot-sanitize()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-sanitize()_4]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

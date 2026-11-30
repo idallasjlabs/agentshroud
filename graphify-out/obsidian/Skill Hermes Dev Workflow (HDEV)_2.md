@@ -19,7 +19,7 @@ tags:
 - [[Mode A — Single task_4]] - `contains` [EXTRACTED]
 - [[Mode B — Comprehensive review sweep_6]] - `contains` [EXTRACTED]
 - [[Reviewers and fixer available to you_4]] - `contains` [EXTRACTED]
-- [[Role_198]] - `contains` [EXTRACTED]
+- [[Role_197]] - `contains` [EXTRACTED]
 - [[Tools you have for this workflow_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

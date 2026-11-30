@@ -2,7 +2,7 @@
 source_file: ".agents/skills/i-cd/SKILL.md"
 type: "document"
 community: ".agents/skills/i-cd/SKILL.md"
-location: "L5"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED

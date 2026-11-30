@@ -18,7 +18,7 @@ tags:
 - [[Mode A — Single task]] - `contains` [EXTRACTED]
 - [[Mode B — Comprehensive review sweep_2]] - `contains` [EXTRACTED]
 - [[Reviewers and fixer available to you]] - `contains` [EXTRACTED]
-- [[Role_134]] - `contains` [EXTRACTED]
+- [[Role_133]] - `contains` [EXTRACTED]
 - [[Tools you have for this workflow]] - `contains` [EXTRACTED]
 - [[hermesskillsi-hdevSKILL]] - `contains` [EXTRACTED]
 

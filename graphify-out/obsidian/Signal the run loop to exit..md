@@ -12,6 +12,6 @@ tags:
 # Signal the run loop to exit.
 
 ## Connections
-- [[dot-stop()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-stop()_3]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

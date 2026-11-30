@@ -12,9 +12,9 @@ tags:
 # Technical Illustrator (TI)
 
 ## Connections
-- [[Purpose_177]] - `contains` [EXTRACTED]
-- [[Related Skills_116]] - `contains` [EXTRACTED]
-- [[Usage_133]] - `contains` [EXTRACTED]
+- [[Purpose_175]] - `contains` [EXTRACTED]
+- [[Related Skills_114]] - `contains` [EXTRACTED]
+- [[Usage_130]] - `contains` [EXTRACTED]
 - [[hermesskillsi-tiREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti

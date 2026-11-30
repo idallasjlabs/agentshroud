@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docs/vault/05 - Dependencies/python-jose.md"
 type: "document"
-community: "httpx"
-location: "L38"
+community: "python-jose"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/python-jose
 ---
 
 # Security Note
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[python-jose_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/python-jose

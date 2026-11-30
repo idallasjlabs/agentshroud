@@ -20,7 +20,7 @@ tags:
 - [[Hierarchy Design — Outline First_2]] - `contains` [EXTRACTED]
 - [[Markdown-to-Mindmap Conversion_2]] - `contains` [EXTRACTED]
 - [[Markmap Generation via MCP_2]] - `contains` [EXTRACTED]
-- [[Role_178]] - `contains` [EXTRACTED]
+- [[Role_177]] - `contains` [EXTRACTED]
 - [[Rules_33]] - `contains` [EXTRACTED]
 - [[Use Case Patterns_2]] - `contains` [EXTRACTED]
 - [[Validation Checklist_7]] - `contains` [EXTRACTED]
