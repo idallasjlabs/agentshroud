@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/EgressEvent
 ---
 
 # IntEnum
 
 ## Connections
-- [[ThreatLevel_1]] - `inherits` [EXTRACTED]
+- [[AlertSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Purpose_51]] - `contains` [EXTRACTED]
-- [[Related Skills_16]] - `contains` [EXTRACTED]
+- [[Related Skills_17]] - `contains` [EXTRACTED]
 - [[Usage_18]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpm-auth-resetREADME]] - `contains` [EXTRACTED]
 

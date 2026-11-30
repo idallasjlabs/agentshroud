@@ -12,7 +12,7 @@ tags:
 # IsolationStatus
 
 ## Connections
-- [[Enum_41]] - `inherits` [EXTRACTED]
+- [[Enum_40]] - `inherits` [EXTRACTED]
 - [[TestAgentIsolation]] - `uses` [INFERRED]
 - [[TestContainerSecurity]] - `uses` [INFERRED]
 - [[TestNetworkIsolation]] - `uses` [INFERRED]

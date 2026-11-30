@@ -12,7 +12,7 @@ tags:
 # MCPProxyConfig
 
 ## Connections
-- [[dot-__init__()_52]] - `references` [EXTRACTED]
+- [[dot-__init__()_50]] - `references` [EXTRACTED]
 - [[dot-__init__()_53]] - `references` [EXTRACTED]
 - [[dot-from_dict()_6]] - `method` [EXTRACTED]
 - [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
@@ -21,8 +21,8 @@ tags:
 - [[TestAllowDenyList]] - `uses` [INFERRED]
 - [[TestConfigParsing]] - `uses` [INFERRED]
 - [[Top-level MCP proxy configuration.]] - `rationale_for` [EXTRACTED]
+- [[config()_2]] - `uses` [INFERRED]
 - [[config()_3]] - `uses` [INFERRED]
-- [[config()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[make_config()]] - `calls` [EXTRACTED]

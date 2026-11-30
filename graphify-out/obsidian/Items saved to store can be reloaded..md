@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "EnhancedApprovalQueue"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EnhancedApprovalQueue
 ---
 
 # Items saved to store can be reloaded.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_store_save_and_load()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

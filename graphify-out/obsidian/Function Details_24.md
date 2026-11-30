@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[EventBus.emit(event)]] - `contains` [EXTRACTED]
-- [[event_bus.py_1]] - `contains` [EXTRACTED]
+- [[event_bus.py_2]] - `contains` [EXTRACTED]
 - [[make_event(event_type, summary, details, severity)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/event_buspy

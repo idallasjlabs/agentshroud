@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "test_e2e.py"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_e2epy
 ---
 
 # GET /dashboard with valid cookie auth returns HTML.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_returns_html()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/test_e2epy

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "SkillGuard"
+community: "ScanResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/ScanResult
 ---
 
 # IntEnum
@@ -14,4 +14,4 @@ tags:
 - [[Recommendation]] - `inherits` [EXTRACTED]
 - [[Severity_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/ScanResult

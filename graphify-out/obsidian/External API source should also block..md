@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "rationale"
-community: "test_block_credentials.py"
+community: "PromptGuard"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/PromptGuard
 ---
 
 # External API source should also block.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_external_api_blocks_credentials()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "MCPServerConfig"
-location: "L841"
+community: "WebProxyResult"
+location: "L629"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/WebProxyResult
 ---
 
 # Get proxy statistics.
 
 ## Connections
-- [[dot-get_stats()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/rationale #graphify/EXTRACTED #community/WebProxyResult

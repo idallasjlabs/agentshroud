@@ -12,8 +12,8 @@ tags:
 # FileSandbox
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_62]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_63]] - `method` [EXTRACTED]
 - [[dot-_check()]] - `method` [EXTRACTED]
 - [[dot-_detect_raw_traversal()]] - `method` [EXTRACTED]
 - [[dot-_is_immutable_file()]] - `method` [EXTRACTED]
@@ -46,8 +46,8 @@ tags:
 - [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
 - [[sandbox()]] - `uses` [INFERRED]
-- [[strict_sandbox()_1]] - `uses` [INFERRED]
 - [[strict_sandbox()]] - `uses` [INFERRED]
+- [[strict_sandbox()_1]] - `uses` [INFERRED]
 - [[t_sandbox()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_file_sandbox.py]] - `imports` [EXTRACTED]

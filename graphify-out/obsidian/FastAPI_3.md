@@ -1,17 +1,21 @@
 ---
-source_file: ""
-type: "code"
-community: "test_observatory_mode.py"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "FastAPI"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/FastAPI
 ---
 
 # FastAPI
 
 ## Connections
-- [[_make_app()]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports_from` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose_93]] - `contains` [EXTRACTED]
+- [[Related Notes_66]] - `contains` [EXTRACTED]
+- [[Where Used_4]] - `contains` [EXTRACTED]
+- [[fastapi_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/document #graphify/EXTRACTED #community/FastAPI

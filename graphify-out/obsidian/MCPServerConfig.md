@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "MCPServerConfig"
+community: "test_mcp_proxy.py"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/test_mcp_proxypy
 ---
 
 # MCPServerConfig
 
 ## Connections
-- [[dot-__init__()_70]] - `references` [EXTRACTED]
-- [[dot-__init__()_71]] - `references` [EXTRACTED]
+- [[dot-__init__()_52]] - `references` [EXTRACTED]
+- [[dot-__init__()_54]] - `references` [EXTRACTED]
 - [[dot-from_dict()_6]] - `calls` [EXTRACTED]
 - [[dot-get_or_create()]] - `references` [EXTRACTED]
 - [[dot-infer_permission_level()]] - `references` [EXTRACTED]
@@ -33,8 +33,8 @@ tags:
 - [[TestConnectionPool]] - `uses` [INFERRED]
 - [[TestHttpSseConnection]] - `uses` [INFERRED]
 - [[TestStdioConnection]] - `uses` [INFERRED]
+- [[config()_2]] - `uses` [INFERRED]
 - [[config()_3]] - `uses` [INFERRED]
-- [[config()_1]] - `uses` [INFERRED]
 - [[make_config()]] - `calls` [EXTRACTED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
 - [[mcp_permissions.py_2]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

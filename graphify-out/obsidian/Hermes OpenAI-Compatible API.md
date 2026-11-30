@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/HERMES_SETUP.md"
 type: "document"
-community: "check_command"
+community: "Hermes Agent — Connection Setup"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/check_command
+  - community/Hermes_Agent__Connection_Setup
 ---
 
 # Hermes OpenAI-Compatible API
@@ -18,4 +18,4 @@ tags:
 - [[Network Access]] - `contains` [EXTRACTED]
 - [[Tailscale Serve Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/check_command
+#graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup

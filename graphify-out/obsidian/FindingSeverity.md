@@ -12,7 +12,7 @@ tags:
 # FindingSeverity
 
 ## Connections
-- [[Enum_34]] - `inherits` [EXTRACTED]
+- [[Enum_33]] - `inherits` [EXTRACTED]
 - [[TestDangerousXMLDetection]] - `uses` [INFERRED]
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `uses` [INFERRED]
 - [[str_17]] - `inherits` [EXTRACTED]

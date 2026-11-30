@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "test_canary.py"
+community: "test_e2e_proxy.py"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/test_e2e_proxypy
 ---
 
 # HTTPForwarder
 
 ## Connections
-- [[dot-__init__()_223]] - `method` [EXTRACTED]
-- [[dot-forward()_3]] - `method` [EXTRACTED]
-- [[dot-get_stats()_19]] - `method` [EXTRACTED]
-- [[dot-health_check()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_112]] - `method` [EXTRACTED]
+- [[dot-forward()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_9]] - `method` [EXTRACTED]
+- [[dot-health_check()_3]] - `method` [EXTRACTED]
 - [[dot-set_response_handler()]] - `method` [EXTRACTED]
 - [[Forwards sanitized requests to the OpenClaw backend. In production, uses…]] - `rationale_for` [EXTRACTED]
 - [[forwarder()]] - `uses` [INFERRED]
@@ -26,4 +26,4 @@ tags:
 - [[test_forwarder_error_handling()]] - `uses` [INFERRED]
 - [[unhealthy_forwarder()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

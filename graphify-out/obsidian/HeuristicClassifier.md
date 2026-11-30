@@ -12,7 +12,7 @@ tags:
 # HeuristicClassifier
 
 ## Connections
-- [[dot-__init__()_203]] - `method` [EXTRACTED]
+- [[dot-__init__()_202]] - `method` [EXTRACTED]
 - [[dot-_classify_heuristic()]] - `method` [EXTRACTED]
 - [[dot-_classify_ml()]] - `method` [EXTRACTED]
 - [[dot-_compute_unicode_anomaly()]] - `method` [EXTRACTED]

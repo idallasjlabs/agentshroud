@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "ContextGuard"
+community: "run"
 location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/run
 ---
 
 # Initialize the filter with predefined patterns.
 
 ## Connections
-- [[dot-__init__()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/run

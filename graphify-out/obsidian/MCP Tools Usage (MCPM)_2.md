@@ -12,9 +12,9 @@ tags:
 # MCP Tools Usage (MCPM)
 
 ## Connections
-- [[Purpose_168]] - `contains` [EXTRACTED]
-- [[Related Skills_111]] - `contains` [EXTRACTED]
-- [[Usage_125]] - `contains` [EXTRACTED]
+- [[Purpose_166]] - `contains` [EXTRACTED]
+- [[Related Skills_109]] - `contains` [EXTRACTED]
+- [[Usage_122]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpmREADME]] - `contains` [EXTRACTED]
 

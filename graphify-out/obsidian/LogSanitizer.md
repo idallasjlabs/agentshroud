@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "deep_security_test"
+community: "LogSanitizer"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/LogSanitizer
 ---
 
 # LogSanitizer
 
 ## Connections
-- [[dot-__init__()_201]] - `method` [EXTRACTED]
+- [[dot-__init__()_200]] - `method` [EXTRACTED]
 - [[dot-_compile_patterns()_1]] - `method` [EXTRACTED]
 - [[dot-_sanitize_text()]] - `method` [EXTRACTED]
 - [[dot-filter()_1]] - `method` [EXTRACTED]
 - [[dot-get_log_sanitizer()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `calls` [EXTRACTED]
+- [[dot-sanitizer()]] - `calls` [EXTRACTED]
 - [[dot-setup_method()_36]] - `calls` [EXTRACTED]
 - [[dot-test_empty_inputs_everywhere()]] - `calls` [INFERRED]
 - [[dot-test_log_sanitizer_covers_stack_traces()]] - `calls` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[test_log_sanitizer.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

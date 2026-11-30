@@ -12,6 +12,6 @@ tags:
 # Initialize the approval queue. Args: rules_file: Path to persistent rules…
 
 ## Connections
-- [[dot-__init__()_16]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_17]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/EgressRule

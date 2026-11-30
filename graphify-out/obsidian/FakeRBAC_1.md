@@ -12,8 +12,8 @@ tags:
 # FakeRBAC
 
 ## Connections
-- [[dot-__init__()_230]] - `method` [EXTRACTED]
-- [[dot-is_owner()_6]] - `method` [EXTRACTED]
+- [[dot-__init__()_171]] - `method` [EXTRACTED]
+- [[dot-is_owner()_5]] - `method` [EXTRACTED]
 - [[_make_proxy()_2]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
