@@ -10,9 +10,9 @@ members: 7
 ## Members
 - [[Database Files]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 - [[Purpose_67]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Related Notes_32]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[Related Notes_31]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 - [[WAL Mode]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Where Used_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[Where Used]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 - [[aiosqlite_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 - [[aiosqlite]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 
@@ -24,10 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_mfa_guard.py]]
-- 1 edge to [[_COMMUNITY_test_edge_pipeline.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_test_audit_export.py]]
+- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_AuditEvent]]
 
 ## Top bridge nodes
 - [[aiosqlite]] - degree 5, connects to 4 communities

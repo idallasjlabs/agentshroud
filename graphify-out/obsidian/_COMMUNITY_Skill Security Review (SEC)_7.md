@@ -16,7 +16,7 @@ members: 13
 - [[Layer 4 Data Flow Security_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 - [[Output Format_95]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 - [[Review Layers_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Role_226]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Role_225]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 - [[SecureClaw-Specific Threat Model_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 - [[Skill Security Review (SEC)_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 - [[Verification Commands_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md

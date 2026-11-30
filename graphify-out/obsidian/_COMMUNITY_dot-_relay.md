@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # ._relay
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
 - [[dot-_agent_id_for_peer()]] - code - gateway/proxy/http_proxy.py
@@ -22,7 +22,6 @@ members: 15
 - [[StreamReader_2]] - code
 - [[StreamWriter_2]] - code
 - [[Write data to a temp file and scan with ClamAV. Runs in a thread executor so it…]] - rationale - gateway/proxy/http_proxy.py
-- [[test_relay_copies_bytes_until_eof()]] - code - gateway/tests/test_http_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 5 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 1 edge to [[_COMMUNITY_clamav_scanner.py]]
+- 10 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 1 edge to [[_COMMUNITY_PipelineAction]]
 
 ## Top bridge nodes
-- [[dot-_relay()]] - degree 10, connects to 2 communities
 - [[dot-_clamav_scan_bytes()]] - degree 4, connects to 2 communities
-- [[test_relay_copies_bytes_until_eof()]] - degree 4, connects to 2 communities
+- [[dot-_relay()]] - degree 10, connects to 1 community
 - [[dot-_process_connect()]] - degree 8, connects to 1 community
 - [[dot-_relay_and_scan()]] - degree 7, connects to 1 community
+- [[dot-_handle_client()]] - degree 5, connects to 1 community

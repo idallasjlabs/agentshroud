@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 3 edges to [[_COMMUNITY_deep_security_test]]
 - 2 edges to [[_COMMUNITY_scrub_output]]
 - 2 edges to [[_COMMUNITY_check_command]]
 - 1 edge to [[_COMMUNITY_middleware.py]]

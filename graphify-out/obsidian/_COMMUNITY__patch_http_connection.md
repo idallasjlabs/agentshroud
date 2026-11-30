@@ -8,10 +8,10 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
+- [[dot-__init__()_146]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-__init__()_147]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-__init__()_148]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-close()_11]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-connect()_2]] - code - gateway/tests/test_soc_services_coverage.py
+- [[dot-connect()_1]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-read()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-settimeout()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-test_200_returns_parsed_json()]] - code - gateway/tests/test_soc_services_coverage.py
@@ -43,12 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_ServiceManager]]
+- 6 edges to [[_COMMUNITY_test_soc_services_coverage.py]]
+- 5 edges to [[_COMMUNITY_ServiceManager]]
 - 1 edge to [[_COMMUNITY_asyncio]]
 
 ## Top bridge nodes
 - [[_FakeResponse]] - degree 12, connects to 2 communities
+- [[TestLogsViaSocket]] - degree 6, connects to 2 communities
 - [[_patch_http_connection()]] - degree 13, connects to 1 community
 - [[_FakeUnixSocket]] - degree 6, connects to 1 community
-- [[TestLogsViaSocket]] - degree 6, connects to 1 community
 - [[TestInspectViaSocket]] - degree 5, connects to 1 community

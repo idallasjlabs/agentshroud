@@ -26,9 +26,9 @@ members: 21
 - [[_sleep()_7]] - code - gateway/tests/test_daily_cve_report.py
 - [[_sleep()_8]] - code - gateway/tests/test_daily_cve_report.py
 - [[_sleep()_9]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_8]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_9]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_10]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()_11]] - code - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 

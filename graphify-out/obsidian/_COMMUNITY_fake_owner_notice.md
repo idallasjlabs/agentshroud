@@ -81,7 +81,7 @@ SORT file.name ASC
 - 19 edges to [[_COMMUNITY_PassthroughPipeline]]
 - 19 edges to [[_COMMUNITY_asyncio]]
 - 3 edges to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
-- 1 edge to [[_COMMUNITY_dot-test_unknown_user_always_gets_pending_or_rate_limit_notice]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
 
 ## Top bridge nodes
 - [[dot-test_revoked_user_messages_require_owner_reapproval()]] - degree 11, connects to 3 communities

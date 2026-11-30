@@ -17,8 +17,8 @@ members: 11
 - [[dot-test_get_logs_no_filter_returns_tail()]] - code - gateway/tests/test_soc_services.py
 - [[TestServiceManagerGetLogs]] - code - gateway/tests/test_soc_services.py
 - [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - rationale - gateway/tests/test_soc_services.py
-- [[asyncio_18]] - code
-- [[fixture_29]] - code
+- [[asyncio_14]] - code
+- [[fixture_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ServiceManager]]
+- 3 edges to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_socmodels.py]]
 
 ## Top bridge nodes
-- [[TestServiceManagerGetLogs]] - degree 10, connects to 1 community
+- [[TestServiceManagerGetLogs]] - degree 10, connects to 2 communities
 - [[dot-mgr_with_engine()]] - degree 3, connects to 1 community
 - [[dot-test_get_logs_no_engine_returns_empty()]] - degree 3, connects to 1 community

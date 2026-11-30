@@ -29,7 +29,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_asyncio_6]]
 - 2 edges to [[_COMMUNITY_AuditStore]]
-- 1 edge to [[_COMMUNITY_test_audit_export.py]]
+- 1 edge to [[_COMMUNITY_AuditEvent]]
 
 ## Top bridge nodes
 - [[TestAuditStore]] - degree 8, connects to 2 communities

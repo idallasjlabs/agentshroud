@@ -23,7 +23,7 @@ members: 22
 - [[Online renderer_6]] - document - .omp/agents/i-ti.md
 - [[Render locally with mmdc_6]] - document - .omp/agents/i-ti.md
 - [[Rendering and Export_6]] - document - .omp/agents/i-ti.md
-- [[Role_234]] - document - .omp/agents/i-ti.md
+- [[Role_233]] - document - .omp/agents/i-ti.md
 - [[Rules_59]] - document - .omp/agents/i-ti.md
 - [[Sequence — Order of operations between systems_6]] - document - .omp/agents/i-ti.md
 - [[Skill Technical Illustrator (TI)_6]] - document - .omp/agents/i-ti.md

@@ -46,7 +46,7 @@ members: 40
 - [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
 - [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[asyncio_45]] - code
-- [[fixture_81]] - code
+- [[fixture_79]] - code
 - [[handle_callback must include agent_id so the proxy can notify the originating…]] - rationale - gateway/tests/test_egress_telegram_notify.py
 
 ## Live Query (requires Dataview plugin)

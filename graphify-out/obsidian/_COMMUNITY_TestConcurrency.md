@@ -32,16 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ContextGuard]]
+- 3 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_AlertDispatcher]]
 - 2 edges to [[_COMMUNITY_DriftDetector]]
-- 1 edge to [[_COMMUNITY_TestHTTPSecurity]]
 
 ## Top bridge nodes
-- [[TestConcurrency_1]] - degree 13, connects to 7 communities
+- [[TestConcurrency_1]] - degree 13, connects to 6 communities
 - [[dot-test_drift_detector_concurrent_writes()]] - degree 4, connects to 2 communities
 - [[dot-test_alert_dispatcher_concurrent_dispatch()]] - degree 4, connects to 1 community
 - [[dot-test_context_guard_session_isolation_under_load()]] - degree 4, connects to 1 community

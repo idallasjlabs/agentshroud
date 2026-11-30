@@ -22,7 +22,7 @@ members: 22
 - [[Online renderer_5]] - document - .github/agents/i-ti.agent.md
 - [[Render locally with mmdc_5]] - document - .github/agents/i-ti.agent.md
 - [[Rendering and Export_5]] - document - .github/agents/i-ti.agent.md
-- [[Role_233]] - document - .github/agents/i-ti.agent.md
+- [[Role_232]] - document - .github/agents/i-ti.agent.md
 - [[Rules_58]] - document - .github/agents/i-ti.agent.md
 - [[Sequence — Order of operations between systems_5]] - document - .github/agents/i-ti.agent.md
 - [[Skill Technical Illustrator (TI)_5]] - document - .github/agents/i-ti.agent.md

@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_security_regressions_v1_2.py]]
+- 1 edge to [[_COMMUNITY_UserSessionManager]]
 
 ## Top bridge nodes
 - [[TestBotIdIsolationInSharedMemory]] - degree 6, connects to 1 community

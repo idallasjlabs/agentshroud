@@ -19,7 +19,7 @@ members: 19
 - [[Quick Status (for chatTelegram)_3]] - document - .cursor/agents/i-pm.md
 - [[README.md Updates_3]] - document - .cursor/agents/i-pm.md
 - [[Risk Management_3]] - document - .cursor/agents/i-pm.md
-- [[Role_256]] - document - .cursor/agents/i-pm.md
+- [[Role_255]] - document - .cursor/agents/i-pm.md
 - [[Skill Project Management (PM)_3]] - document - .cursor/agents/i-pm.md
 - [[Status Reporting_3]] - document - .cursor/agents/i-pm.md
 - [[Task Coordination_3]] - document - .cursor/agents/i-pm.md

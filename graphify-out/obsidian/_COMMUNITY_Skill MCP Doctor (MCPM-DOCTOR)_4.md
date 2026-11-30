@@ -22,8 +22,8 @@ members: 19
 - [[Issue npx not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 - [[Issue uvx not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 - [[Output Format_107]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_119]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Role_257]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_117]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Role_256]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 - [[When to Invoke_20]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 - [[hermesskillsi-mcpm-doctorSKILL]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md

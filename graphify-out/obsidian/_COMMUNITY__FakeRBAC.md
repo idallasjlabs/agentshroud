@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_5]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-__init__()_4]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-check_permission()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-check_tool_permission()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-get_user_role()]] - code - gateway/tests/test_middleware_coverage.py

@@ -19,7 +19,7 @@ members: 19
 - [[Quick Status (for chatTelegram)]] - document - .agents/skills/i-pm/SKILL.md
 - [[README.md Updates]] - document - .agents/skills/i-pm/SKILL.md
 - [[Risk Management]] - document - .agents/skills/i-pm/SKILL.md
-- [[Role_168]] - document - .agents/skills/i-pm/SKILL.md
+- [[Role_167]] - document - .agents/skills/i-pm/SKILL.md
 - [[Skill Project Management (PM)]] - document - .agents/skills/i-pm/SKILL.md
 - [[Status Reporting]] - document - .agents/skills/i-pm/SKILL.md
 - [[Task Coordination]] - document - .agents/skills/i-pm/SKILL.md

@@ -15,7 +15,7 @@ members: 15
 - [[ConsentFramework.validate_configs(configs)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Function Details_44]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Key Classes  Functions_46]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Purpose_174]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Purpose_172]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Related_48]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Responsibilities_51]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 - [[Secret Patterns in Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md

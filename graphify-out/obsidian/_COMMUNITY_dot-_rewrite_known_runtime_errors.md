@@ -31,9 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_dot-_filter_outbound]]
 
 ## Top bridge nodes
 - [[TestRuntimeRewriteHelpers]] - degree 13, connects to 2 communities
-- [[dot-_rewrite_known_runtime_errors()]] - degree 13, connects to 1 community
+- [[dot-_rewrite_known_runtime_errors()]] - degree 13, connects to 2 communities

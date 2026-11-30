@@ -24,7 +24,7 @@ members: 19
 - [[Issue uvx not found_6]] - document - .omp/agents/i-mcpm-doctor.md
 - [[Output Format_109]] - document - .omp/agents/i-mcpm-doctor.md
 - [[Related Skills_133]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Role_265]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Role_264]] - document - .omp/agents/i-mcpm-doctor.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - document - .omp/agents/i-mcpm-doctor.md
 - [[When to Invoke_22]] - document - .omp/agents/i-mcpm-doctor.md
 

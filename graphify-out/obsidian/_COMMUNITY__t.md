@@ -81,8 +81,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_WebContentScanner]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_asyncio_1]]
-- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
 - [[_t()]] - degree 46, connects to 1 community

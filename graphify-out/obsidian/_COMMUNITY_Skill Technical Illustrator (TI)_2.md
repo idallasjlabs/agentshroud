@@ -22,7 +22,7 @@ members: 22
 - [[Online renderer_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
 - [[Render locally with mmdc_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
 - [[Rendering and Export_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
-- [[Role_152]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Role_151]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
 - [[Rules_23]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
 - [[Sequence — Order of operations between systems_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
 - [[Skill Technical Illustrator (TI)_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md

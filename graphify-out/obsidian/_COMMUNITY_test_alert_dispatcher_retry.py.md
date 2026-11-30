@@ -8,13 +8,13 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Path_2]] - code
+- [[Path_3]] - code
 - [[Retry behavior of AlertDispatcher._send_notification (kaizen fix). Before this…]] - rationale - gateway/tests/test_alert_dispatcher_retry.py
 - [[The alert must already be in alert_log before notification runs. Before the…]] - rationale - gateway/tests/test_alert_dispatcher_retry.py
 - [[_alert()]] - code - gateway/tests/test_alert_dispatcher_retry.py
 - [[alert_dispatcher.py]] - code - gateway/security/alert_dispatcher.py
 - [[dispatcher()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[fixture_11]] - code
+- [[fixture_6]] - code
 - [[flaky()]] - code - gateway/tests/test_alert_dispatcher_retry.py
 - [[test_alert_dispatcher_retry.py]] - code - gateway/tests/test_alert_dispatcher_retry.py
 - [[test_all_attempts_fail_logs_warning_not_error()]] - code - gateway/tests/test_alert_dispatcher_retry.py
@@ -32,8 +32,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_AlertDispatcher]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
 - 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
 
 ## Top bridge nodes
 - [[alert_dispatcher.py]] - degree 4, connects to 3 communities

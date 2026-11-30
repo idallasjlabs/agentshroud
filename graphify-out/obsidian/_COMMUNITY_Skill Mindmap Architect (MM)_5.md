@@ -27,7 +27,7 @@ members: 27
 - [[Markmap Source Format_5]] - document - .github/agents/i-mm.agent.md
 - [[Outline Template_5]] - document - .github/agents/i-mm.agent.md
 - [[Project Planning Map_5]] - document - .github/agents/i-mm.agent.md
-- [[Role_190]] - document - .github/agents/i-mm.agent.md
+- [[Role_189]] - document - .github/agents/i-mm.agent.md
 - [[Rules_39]] - document - .github/agents/i-mm.agent.md
 - [[Skill Mindmap Architect (MM)_5]] - document - .github/agents/i-mm.agent.md
 - [[Use Case Patterns_5]] - document - .github/agents/i-mm.agent.md

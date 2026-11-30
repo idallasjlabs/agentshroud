@@ -28,7 +28,7 @@ members: 27
 - [[Markmap Source Format_6]] - document - .omp/agents/i-mm.md
 - [[Outline Template_6]] - document - .omp/agents/i-mm.md
 - [[Project Planning Map_6]] - document - .omp/agents/i-mm.md
-- [[Role_192]] - document - .omp/agents/i-mm.md
+- [[Role_191]] - document - .omp/agents/i-mm.md
 - [[Rules_41]] - document - .omp/agents/i-mm.md
 - [[Skill Mindmap Architect (MM)_6]] - document - .omp/agents/i-mm.md
 - [[Use Case Patterns_6]] - document - .omp/agents/i-mm.md

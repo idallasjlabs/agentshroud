@@ -1,11 +1,11 @@
 ---
 type: community
-members: 79
+members: 78
 ---
 
 # asyncio
 
-**Members:** 79 nodes
+**Members:** 78 nodes
 
 ## Members
 - [[dot-_no_docker()]] - code - gateway/tests/test_daily_cve_report.py
@@ -82,8 +82,7 @@ members: 79
 - [[_fake_trivy_scan()_3]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_trivy_scan()_4]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_trivy_scan()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[_run()_5]] - code - gateway/soc/router.py
-- [[asyncio_21]] - code
+- [[asyncio_17]] - code
 - [[check_upstream_cves(agent_id=...) selects that agent's OWN repo + list.]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…]] - rationale - gateway/tests/test_daily_cve_report.py
 - [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
@@ -101,19 +100,18 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
 - 4 edges to [[_COMMUNITY_daily_cve_report.py]]
 - 3 edges to [[_COMMUNITY_TestUpstreamAlertDedup]]
-- 2 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_parse_trivy_output]]
 - 2 edges to [[_COMMUNITY__build_image_targets]]
 - 2 edges to [[_COMMUNITY_dot-_run_proxy]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
 - 1 edge to [[_COMMUNITY_run_trivy_scan]]
-- 1 edge to [[_COMMUNITY_parse_trivy_output]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
 - 1 edge to [[_COMMUNITY__t]]
-- 1 edge to [[_COMMUNITY_GatewayBackedProvider]]
 - 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
 
 ## Top bridge nodes
 - [[run_and_send_cve_report()]] - degree 18, connects to 8 communities
-- [[asyncio_21]] - degree 40, connects to 4 communities
-- [[_run()_5]] - degree 3, connects to 2 communities
+- [[asyncio_17]] - degree 40, connects to 4 communities
 - [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community
 - [[TestRunAndSendCveReportImageScans]] - degree 7, connects to 1 community
+- [[_fake_trivy_scan()_5]] - degree 7, connects to 1 community

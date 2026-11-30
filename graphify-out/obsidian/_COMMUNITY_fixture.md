@@ -16,7 +16,7 @@ members: 9
 - [[Create temporary rules file for testing.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Mock authentication dependency.]] - rationale - gateway/tests/test_egress_approval.py
-- [[fixture_54]] - code
+- [[fixture_50]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -30,7 +30,7 @@ members: 27
 - [[Navigation_6]] - document - .omp/agents/i-ui.md
 - [[React  Next.js Component Architecture_6]] - document - .omp/agents/i-ui.md
 - [[Responsive Layout System_6]] - document - .omp/agents/i-ui.md
-- [[Role_193]] - document - .omp/agents/i-ui.md
+- [[Role_192]] - document - .omp/agents/i-ui.md
 - [[Rules_42]] - document - .omp/agents/i-ui.md
 - [[Skill UI Expert (UI)_6]] - document - .omp/agents/i-ui.md
 - [[UI Validation Checklist_6]] - document - .omp/agents/i-ui.md

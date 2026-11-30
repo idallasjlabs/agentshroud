@@ -23,7 +23,7 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_5]] - document - .github/agents/i-tw.agent.md
 - [[Query the control DB_5]] - document - .github/agents/i-tw.agent.md
 - [[README — Entry Point for a Repo or Service_5]] - document - .github/agents/i-tw.agent.md
-- [[Role_207]] - document - .github/agents/i-tw.agent.md
+- [[Role_206]] - document - .github/agents/i-tw.agent.md
 - [[Rules_48]] - document - .github/agents/i-tw.agent.md
 - [[Runbook — Operational Decision Tree_5]] - document - .github/agents/i-tw.agent.md
 - [[Skill Technical Writer (TW)_5]] - document - .github/agents/i-tw.agent.md

@@ -29,7 +29,7 @@ members: 27
 - [[Navigation_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[React  Next.js Component Architecture_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Responsive Layout System_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
-- [[Role_186]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Role_185]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Rules_38]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[Skill UI Expert (UI)_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 - [[UI Validation Checklist_4]] - document - docker/config/openclaw/skills/i-ui/SKILL.md

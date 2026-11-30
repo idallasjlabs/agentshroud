@@ -13,7 +13,7 @@ members: 7
 - [[Gateway Usage]] - document - docs/vault/05 - Dependencies/clamav.md
 - [[Installation_1]] - document - docs/vault/05 - Dependencies/clamav.md
 - [[Purpose_86]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Related Notes_60]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Related Notes_59]] - document - docs/vault/05 - Dependencies/clamav.md
 - [[clamav]] - document - docs/vault/05 - Dependencies/clamav.md
 
 ## Live Query (requires Dataview plugin)

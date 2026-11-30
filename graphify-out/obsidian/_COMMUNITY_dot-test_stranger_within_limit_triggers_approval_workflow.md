@@ -25,7 +25,7 @@ members: 19
 - [[fake_pending_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_rl_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_rl_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[read()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
@@ -40,8 +40,8 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_PassthroughPipeline]]
 - 4 edges to [[_COMMUNITY_asyncio]]
 - 3 edges to [[_COMMUNITY_fake_owner_notice]]
-- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
 - 1 edge to [[_COMMUNITY_RateLimiter]]
 
 ## Top bridge nodes

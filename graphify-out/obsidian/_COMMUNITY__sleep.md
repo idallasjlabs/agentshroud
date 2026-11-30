@@ -27,7 +27,7 @@ members: 42
 - [[TestGhsaIngestSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[TestUpstreamCveCheckSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[_boom()_23]] - code - gateway/tests/test_daily_cve_report.py
+- [[_boom()_20]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_all_agents()_1]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_all_agents()_2]] - code - gateway/tests/test_daily_cve_report.py

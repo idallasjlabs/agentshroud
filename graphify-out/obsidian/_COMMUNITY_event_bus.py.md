@@ -16,11 +16,11 @@ members: 14
 - [[Imports From  Exports To_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Key Classes  Functions_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Known Issues  Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Purpose_32]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Purpose_33]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Related_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Responsibilities_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[event_bus.py]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[make_event(event_type, summary, details, severity)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 
 ## Live Query (requires Dataview plugin)
@@ -34,4 +34,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview]]
 
 ## Top bridge nodes
-- [[event_bus.py]] - degree 2, connects to 1 community
+- [[event_bus.py_1]] - degree 2, connects to 1 community

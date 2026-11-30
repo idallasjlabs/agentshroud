@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 5 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
 - 3 edges to [[_COMMUNITY_MCPToolCall]]
 - 2 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 

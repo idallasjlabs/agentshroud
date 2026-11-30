@@ -60,11 +60,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 16 edges to [[_COMMUNITY_EgressAction]]
 - 6 edges to [[_COMMUNITY_EgressPolicy]]
-- 4 edges to [[_COMMUNITY_EgressFilter]]
-- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 5 edges to [[_COMMUNITY_EgressFilter]]
 
 ## Top bridge nodes
-- [[_make_filter()]] - degree 32, connects to 4 communities
+- [[_make_filter()]] - degree 32, connects to 3 communities
 - [[TestEnforceMode]] - degree 12, connects to 3 communities
 - [[TestIPRules]] - degree 11, connects to 3 communities
 - [[TestEgressAttempt]] - degree 6, connects to 2 communities

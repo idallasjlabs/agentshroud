@@ -22,8 +22,8 @@ members: 19
 - [[Issue npx not found_1]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
 - [[Issue uvx not found_1]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
 - [[Output Format_83]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_103]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Role_172]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_101]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
+- [[Role_171]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)_1]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
 - [[When to Invoke_15]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
 - [[openclawskillsi-mcpm-doctorSKILL]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md

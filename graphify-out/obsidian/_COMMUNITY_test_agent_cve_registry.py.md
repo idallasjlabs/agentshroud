@@ -103,11 +103,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_list_cve_agents]]
-- 2 edges to [[_COMMUNITY_sync-cve-registry.py]]
+- 8 edges to [[_COMMUNITY_list_cve_agents]]
 - 1 edge to [[_COMMUNITY_test_soc_bots.py]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
-- [[get_agent_cve_summary()]] - degree 27, connects to 4 communities
-- [[test_agent_cve_registry.py]] - degree 68, connects to 2 communities
+- [[get_agent_cve_summary()]] - degree 27, connects to 3 communities
+- [[test_agent_cve_registry.py]] - degree 68, connects to 1 community
