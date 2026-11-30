@@ -24,7 +24,7 @@
 #     version whose module path changes to `/v2`; slsa-verifier v2.7.1 imports the v1
 #     path -> cannot override without patching upstream source (unreleased).
 # Reproducible: pinned Go base digest + pinned module version + go.sum re-verified.
-FROM golang:1.26-trixie@sha256:f06b7122f888680048afb247c4e5f49c0069eb6c4c1ccae0f3f4834527a8d22c AS slsa-builder
+FROM golang:1.26-trixie@sha256:f9e99477a80ccd7adfb69780510b22c7249ce9169885f18aa762cd886e75e018 AS slsa-builder
 ARG SLSA_VERSION=2.7.1
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -67,7 +67,7 @@ RUN set -eux; \
 # — see slsa-builder above), so the base image is bumped instead of relaxing
 # that. Bumped this stage only: slsa/cosign/docker-cli builders above/below
 # still build clean on 1.26 with their own dep sets.
-FROM golang:1.27-trixie@sha256:2f84bc93ecfb2689f782b153fdcd368b5a7ab96c1386c65cdaccf35e726d6a44 AS falcoctl-builder
+FROM golang:1.27-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS falcoctl-builder
 ARG FALCOCTL_VERSION=0.14.3
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -97,7 +97,7 @@ RUN set -eux; \
 # falcoctl-builder above: rebuild from the same source tag with the deps
 # forced current, then overlay the result onto the release-binary install
 # below instead of using the download as-is.
-FROM golang:1.27-trixie@sha256:2f84bc93ecfb2689f782b153fdcd368b5a7ab96c1386c65cdaccf35e726d6a44 AS cosign-builder
+FROM golang:1.27-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS cosign-builder
 ARG COSIGN_VERSION=3.1.6
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -124,7 +124,7 @@ RUN set -eux; \
 # (vs. upstream's CGO_ENABLED=1 + external static link) trades PIE hardening
 # for build simplicity, consistent with every other builder stage in this
 # file — same static, self-contained binary either way.
-FROM golang:1.26-trixie@sha256:f06b7122f888680048afb247c4e5f49c0069eb6c4c1ccae0f3f4834527a8d22c AS docker-cli-builder
+FROM golang:1.26-trixie@sha256:f9e99477a80ccd7adfb69780510b22c7249ce9169885f18aa762cd886e75e018 AS docker-cli-builder
 ARG DOCKER_CLI_VERSION=29.10.1
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring, not the standard module layout every other
