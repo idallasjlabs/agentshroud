@@ -523,18 +523,19 @@ fi
 # Do NOT make that the default: it grants everything, which is precisely the
 # posture this change exists to avoid shipping to other people.
 EXTRA="--permission-mode ${SUNDAY_UPGRADE_PERMISSION_MODE:-dontAsk}"
-# The handoff dir (dev-result JSON, apply lock) sits outside the repo and is
-# NOT passed with --add-dir any more. On 2026-10-28 the committed
-# additionalDirectories entry (.claude/settings.json) did not make it readable
-# and --add-dir did; by Claude Code 2.1.326 that reversed. --add-dir now opens
-# a per-session folder-trust dialog ("Adding a new directory ... Is this a
-# directory you created or one you trust?") that dontAsk does not bypass, and
-# all five dev fires on 2026-11-29 sat on it for 170 minutes each. A dontAsk
-# probe on 2026-11-30 without --add-dir read the dir with both `ls` and Read
-# through additionalDirectories alone. The writes there are made by scripts
-# (sunday-upgrade-apply.sh, and sunday_publish_dev_merge_signal below), not by
-# the agent. If a future release brings any dialog back, the boot check below
+# The handoff dir (dev-result JSON, apply lock) sits outside the repo. With the
+# user-level blockReadsOutsideWorkingDirectories (prod), the committed
+# additionalDirectories entry did not make it readable — a dontAsk probe on
+# 2026-10-28 was denied `ls` on it until `--add-dir` was passed; the 2026-10-25
+# run died on exactly that read. --add-dir is variadic like --allowedTools; the
+# `--` before the mission terminates it.
+# Since Claude Code 2.1.326, --add-dir opens a folder-trust dialog unless the
+# account has trusted the dir by starting Claude Code in it once (dev did on
+# 2026-11-30, after all five 2026-11-29 fires sat on the dialog for 170
+# minutes). It stays: a 2026-11-30 probe without it ran only on dev, not under
+# prod's settings. If any dialog comes back, the boot check below
 # (_check_dialog) ends the run in seconds with exit 10, not 170 minutes.
+EXTRA="$EXTRA --add-dir ${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}"
 if [ "${SUNDAY_UPGRADE_AUTON:-0}" = "1" ]; then
   EXTRA="$EXTRA --allowedTools Bash,Read,Edit,Write,Glob,Grep"
 fi
@@ -661,8 +662,8 @@ while tmux has-session -t "$SESSION" 2>/dev/null; do
 done
 
 # Dev's merge signal for prod, published by this script rather than by the
-# agent (the session no longer gets --add-dir). Only once the merge SHA the
-# session recorded is on origin/main; prod waits for this file until 06:40.
+# agent, and only once the merge SHA the session recorded is on origin/main
+# (a signal is proof of state, not of a step); prod waits for it until 06:40.
 if [ "$(whoami)" = "agentshroud-bot" ]; then
   timeout 60 git fetch -q origin main 2>/dev/null || true
   echo "[sunday-upgrade] dev merge signal: $(sunday_publish_dev_merge_signal "$REPO" "$HANDOFF_DIR" "$TODAY" || true)"

@@ -57,7 +57,7 @@ Therefore:
 
 - **Shell commands under dontAsk.** This session runs in `dontAsk` mode: a command outside the allowlist is denied outright, never prompted, and the 2026-10-25 run ended on its first command that way. Shapes probed on 2026-10-28 under prod's settings:
   - **Never `cd`.** You are already in the repo root. `cd ~/Development/agentshroud && …` was denied; use repo-relative paths, or `git -C <dir>` / absolute paths.
-  - Reads stay inside the repo and the handoff dir `/Users/Shared/agentshroud-sunday` (readable through `additionalDirectories` in `.claude/settings.json`; since 2026-11-30 the launcher no longer passes `--add-dir`, whose trust dialog hung every 2026-11-29 dev fire). Never write into the handoff dir yourself: the scripts do. `ls ~/Development`, `/private/var/tmp` and other outside paths are denied.
+  - Reads stay inside the repo and the handoff dir `/Users/Shared/agentshroud-sunday` (passed with `--add-dir` at launch). Never write into the handoff dir yourself: the scripts do. `ls ~/Development`, `/private/var/tmp` and other outside paths are denied.
   - Plain commands, pipes, `;` chains, a `TZ=America/New_York date` prefix, `docker …` and `gh …` ran.
   - If a command is denied, rewrite it into an allowed shape (drop the `cd`, split the chain) and continue; record the denial in the report. Do not stop the run on a denial.
 
