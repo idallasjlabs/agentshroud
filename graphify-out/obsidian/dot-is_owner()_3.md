@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "UserSessionManager"
 location: "L169"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SharedMemoryManager
+  - community/UserSessionManager
 ---
 
 # .is_owner()
@@ -20,4 +20,4 @@ tags:
 - [[Check if user is the owner (any platform).]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SharedMemoryManager
+#graphify/code #graphify/INFERRED #community/UserSessionManager

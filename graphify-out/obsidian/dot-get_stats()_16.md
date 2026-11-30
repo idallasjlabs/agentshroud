@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/webhook_receiver.py"
+source_file: "gateway/proxy/slack_proxy.py"
 type: "code"
-community: "WebhookReceiver"
-location: "L363"
+community: "SlackAPIProxy"
+location: "L435"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebhookReceiver
+  - community/SlackAPIProxy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_68]] - `references` [EXTRACTED]
-- [[WebhookReceiver]] - `method` [EXTRACTED]
+- [[SlackAPIProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebhookReceiver
+#graphify/code #graphify/EXTRACTED #community/SlackAPIProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: "DNSFilterConfig"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/DNSFilterConfig
 ---
 
 # .dns_filter()
@@ -15,6 +15,6 @@ tags:
 - [[DNSFilter]] - `calls` [EXTRACTED]
 - [[DNSFilterConfig]] - `calls` [EXTRACTED]
 - [[TestDNSRebinding]] - `method` [EXTRACTED]
-- [[fixture_41]] - `references` [EXTRACTED]
+- [[fixture_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

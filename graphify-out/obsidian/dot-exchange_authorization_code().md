@@ -1,22 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "GatewayBackedProvider"
-location: "L217"
+community: "EdgeOAuthService"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/EdgeOAuthService
 ---
 
 # .exchange_authorization_code()
 
 ## Connections
-- [[dot-_token()]] - `calls` [EXTRACTED]
-- [[AuthorizationCode]] - `references` [EXTRACTED]
-- [[GatewayBackedProvider]] - `method` [EXTRACTED]
-- [[OAuthClientInformationFull]] - `references` [EXTRACTED]
-- [[OAuthToken]] - `references` [EXTRACTED]
-- [[TokenError]] - `calls` [INFERRED]
+- [[dot-_issue()]] - `calls` [EXTRACTED]
+- [[Any_46]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
+- [[OAuthFailure]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

@@ -2,7 +2,7 @@
 source_file: "cli/src/main.rs"
 type: "code"
 community: "main.rs"
-location: "L243"
+location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # .new()
 
 ## Connections
-- [[ReqwestTransport]] - `method` [EXTRACTED]
+- [[GatewayClientT]] - `method` [EXTRACTED]
 - [[Self]] - `references` [EXTRACTED]
+- [[T_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

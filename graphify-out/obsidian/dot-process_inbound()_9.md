@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "test_progressive_lockdown.py"
-location: "L60"
+community: "_TrustCaptor"
+location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/_TrustCaptor
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[FakePipelineResult_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline_1]] - `method` [EXTRACTED]
+- [[_TrustCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/_TrustCaptor

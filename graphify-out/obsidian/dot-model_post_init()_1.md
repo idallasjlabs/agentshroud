@@ -12,6 +12,6 @@ tags:
 # .model_post_init()
 
 ## Connections
-- [[AuditExportConfig_1]] - `method` [EXTRACTED]
+- [[AuditExportConfig]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

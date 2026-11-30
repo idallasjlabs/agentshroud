@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "EventBus"
-location: "L95"
+community: "WebProxyResult"
+location: "L628"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/WebProxyResult
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_7]] - `references` [EXTRACTED]
-- [[EventBus]] - `method` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
+- [[Get proxy statistics.]] - `rationale_for` [EXTRACTED]
+- [[WebProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EventBus
+#graphify/code #graphify/EXTRACTED #community/WebProxyResult

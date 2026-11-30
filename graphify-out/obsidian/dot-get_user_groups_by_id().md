@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "UserSessionManager"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/UserSessionManager
 ---
 
 # .get_user_groups_by_id()
@@ -16,4 +16,4 @@ tags:
 - [[RBACConfig]] - `method` [EXTRACTED]
 - [[Return member IDs of a group, or empty list if no teams config.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

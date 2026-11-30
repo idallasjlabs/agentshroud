@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "TestParanoidConfig"
-location: "L103"
+community: "TestMinimalConfig"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/TestMinimalConfig
 ---
 
 # .config()
 
 ## Connections
-- [[TestMinimalConfig]] - `method` [EXTRACTED]
+- [[TestRecommendedConfig]] - `method` [EXTRACTED]
 - [[_parse_env_file()]] - `calls` [EXTRACTED]
-- [[fixture_100]] - `references` [EXTRACTED]
+- [[fixture_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig

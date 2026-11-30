@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestFileSandbox"
+community: "FileSandbox"
 location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/FileSandbox
 ---
 
 # .monitor_sandbox()
@@ -16,6 +16,6 @@ tags:
 - [[FileSandboxConfig]] - `calls` [EXTRACTED]
 - [[Monitor-mode sandbox for comparison testing.]] - `rationale_for` [EXTRACTED]
 - [[TestFileSandbox]] - `method` [EXTRACTED]
-- [[fixture_121]] - `references` [EXTRACTED]
+- [[fixture_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

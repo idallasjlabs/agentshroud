@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/inbound_edge/service.py"
 type: "code"
 community: "EdgeStore"
-location: "L126"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .close()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
+- [[EdgeService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

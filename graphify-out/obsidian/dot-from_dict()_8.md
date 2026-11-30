@@ -16,7 +16,7 @@ tags:
 - [[dot-test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
 - [[dot-test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
 - [[dot-test_no_mcp_section_still_deny_by_default()]] - `calls` [EXTRACTED]
-- [[Any_51]] - `references` [EXTRACTED]
+- [[Any_50]] - `references` [EXTRACTED]
 - [[MCPPolicyAction]] - `calls` [EXTRACTED]
 - [[MCPPolicyConfig]] - `method` [EXTRACTED]
 - [[Parse a policy config from a plain dict (e.g. loaded from YAML).]] - `rationale_for` [EXTRACTED]

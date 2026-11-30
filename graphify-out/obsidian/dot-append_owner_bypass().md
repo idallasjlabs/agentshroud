@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-append()]] - `calls` [EXTRACTED]
-- [[Any_67]] - `references` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
 - [[AuditChain]] - `method` [EXTRACTED]
 - [[AuditChainEntry]] - `references` [EXTRACTED]
 - [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95). The owner…]] - `rationale_for` [EXTRACTED]

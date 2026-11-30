@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "test_cross_bot_trust_ledger.py"
 location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # .get_incidents()
@@ -16,4 +16,4 @@ tags:
 - [[IncidentRecord]] - `references` [EXTRACTED]
 - [[Return incidents, optionally filtered by source bot. Args source_bot If…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

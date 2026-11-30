@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: ".from_source"
+community: "ManifestEntry"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/from_source
+  - community/ManifestEntry
 ---
 
 # .from_file()
@@ -18,6 +18,6 @@ tags:
 - [[dot-test_serialise_roundtrip()]] - `calls` [EXTRACTED]
 - [[Build a ManifestEntry by reading path from disk.]] - `rationale_for` [EXTRACTED]
 - [[ManifestEntry]] - `method` [EXTRACTED]
-- [[Path_71]] - `references` [EXTRACTED]
+- [[Path_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/from_source
+#graphify/code #graphify/EXTRACTED #community/ManifestEntry

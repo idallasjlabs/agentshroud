@@ -12,7 +12,7 @@ tags:
 # .get_stats()
 
 ## Connections
-- [[Any_67]] - `references` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
 - [[SecurityPipeline]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AuditChain

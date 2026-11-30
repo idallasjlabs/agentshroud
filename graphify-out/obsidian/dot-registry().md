@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestNvdAppend]] - `method` [EXTRACTED]
 - [[_sync()]] - `calls` [EXTRACTED]
-- [[fixture_51]] - `references` [EXTRACTED]
+- [[fixture_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestNvdAppend

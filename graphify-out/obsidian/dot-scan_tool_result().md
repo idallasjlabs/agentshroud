@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/differential_pii_detector.py"
+source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "differential_pii_detector.py"
-location: "L371"
+community: "MiddlewareManager"
+location: "L1263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/differential_pii_detectorpy
+  - community/MiddlewareManager
 ---
 
 # .scan_tool_result()
 
 ## Connections
-- [[dot-_scan()]] - `calls` [EXTRACTED]
-- [[DifferentialPIIDetector]] - `method` [EXTRACTED]
-- [[Scan a tool result with the lower confidence floor. Args tool_name Name of…]] - `rationale_for` [EXTRACTED]
-- [[ToolResultPIIReport]] - `references` [EXTRACTED]
+- [[MiddlewareManager]] - `method` [EXTRACTED]
+- [[Scan tool result for injection attempts and return sanitized content. Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

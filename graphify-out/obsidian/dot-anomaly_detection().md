@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "KillSwitchMonitor"
+community: "Any"
 location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchMonitor
+  - community/Any
 ---
 
 # .anomaly_detection()
@@ -20,8 +20,8 @@ tags:
 - [[dot-_count_recent_events()]] - `calls` [EXTRACTED]
 - [[dot-_get_system_stats()]] - `calls` [EXTRACTED]
 - [[dot-_send_anomaly_alert()]] - `calls` [EXTRACTED]
-- [[Any_86]] - `references` [EXTRACTED]
+- [[Any_85]] - `references` [EXTRACTED]
 - [[Detect unusual patterns that might indicate rogue behavior. Args tool_calls…]] - `rationale_for` [EXTRACTED]
 - [[KillSwitchMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor
+#graphify/code #graphify/EXTRACTED #community/Any

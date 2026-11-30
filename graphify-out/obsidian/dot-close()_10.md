@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/middleware.py"
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "MiddlewareManager"
-location: "L1438"
+community: "EnhancedApprovalQueue"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/EnhancedApprovalQueue
 ---
 
 # .close()
 
 ## Connections
-- [[MiddlewareManager]] - `method` [EXTRACTED]
-- [[Shutdown middleware background tasks cleanly.]] - `rationale_for` [EXTRACTED]
+- [[ApprovalStore]] - `method` [EXTRACTED]
+- [[Close the database connection.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

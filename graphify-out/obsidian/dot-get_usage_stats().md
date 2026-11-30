@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "._get_disk_io_stats"
+community: "ResourceGuard"
 location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/ResourceGuard
 ---
 
 # .get_usage_stats()
 
 ## Connections
-- [[Any_12]] - `references` [EXTRACTED]
+- [[Any_61]] - `references` [EXTRACTED]
 - [[Get current usage statistics.]] - `rationale_for` [EXTRACTED]
 - [[ResourceGuard]] - `method` [EXTRACTED]
 - [[ResourceUsage]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

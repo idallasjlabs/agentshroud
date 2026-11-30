@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/security/drift_detector.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "drift_detector.py"
-location: "L39"
+community: "middleware.py"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/middlewarepy
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-get_baseline()]] - `calls` [EXTRACTED]
-- [[ContainerSnapshot]] - `method` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[Any_18]] - `references` [EXTRACTED]
+- [[Create from dictionary for JSON deserialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
+- [[ModificationSource]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "TestPIIDetection"
-location: "L43"
+community: "PromptGuard"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/PromptGuard
 ---
 
 # .sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `calls` [INFERRED]
+- [[PIIConfig]] - `calls` [EXTRACTED]
 - [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[TestPIIDetection_2]] - `method` [EXTRACTED]
-- [[fixture_121]] - `references` [EXTRACTED]
+- [[TestPIISanitizerPerformance]] - `method` [EXTRACTED]
+- [[fixture_76]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

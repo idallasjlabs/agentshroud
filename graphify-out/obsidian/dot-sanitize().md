@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "test_e2e_watchtower.py"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/test_e2e_watchtowerpy
 ---
 
 # .sanitize()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_BrokenSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

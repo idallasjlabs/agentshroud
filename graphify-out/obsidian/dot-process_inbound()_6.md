@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: ".test_encoding_detected_on_getUpdates"
-location: "L102"
+community: "ForwardRequest"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_encoding_detected_on_getUpdates
+  - community/ForwardRequest
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[BlockingPipeline]] - `method` [EXTRACTED]
-- [[FakePipelineResult]] - `calls` [EXTRACTED]
+- [[_PipelineCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_encoding_detected_on_getUpdates
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

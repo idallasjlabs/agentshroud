@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: ".process_request"
+community: "MiddlewareManager"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/process_request
+  - community/MiddlewareManager
 ---
 
 # .process_request()
@@ -28,4 +28,4 @@ tags:
 - [[RBACConfig]] - `calls` [EXTRACTED]
 - [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/process_request
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "GatewayBackedProvider"
+community: "test_edge_service_routes.py"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/test_edge_service_routespy
 ---
 
 # .ensure_keys()
 
 ## Connections
-- [[dot-load_access_token()]] - `calls` [EXTRACTED]
+- [[dot-load_access_token()_1]] - `calls` [EXTRACTED]
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

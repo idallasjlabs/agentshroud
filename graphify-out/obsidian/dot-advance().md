@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "FakeClock"
-location: "L431"
+community: "RateLimitGuard"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeClock
+  - community/RateLimitGuard
 ---
 
 # .advance()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeClock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeClock
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
