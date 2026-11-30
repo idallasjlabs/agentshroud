@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "middleware.py"
+community: "DNSFilterConfig"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/DNSFilterConfig
 ---
 
 # Tests for DNS exfiltration prevention.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dns_filter.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/DNSFilterConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestPrivilegeEscalation"
+community: "TrustManager"
 location: "L541"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPrivilegeEscalation
+  - community/TrustManager
 ---
 
 # Unregistered agents should not be trusted.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_unregistered_agent_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPrivilegeEscalation
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

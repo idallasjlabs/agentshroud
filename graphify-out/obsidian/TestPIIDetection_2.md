@@ -12,7 +12,7 @@ tags:
 # TestPIIDetection
 
 ## Connections
-- [[dot-sanitizer()_1]] - `method` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `method` [EXTRACTED]
 - [[dot-test_credit_card_amex()]] - `method` [EXTRACTED]
 - [[dot-test_credit_card_no_dashes()]] - `method` [EXTRACTED]
 - [[dot-test_credit_card_visa()]] - `method` [EXTRACTED]

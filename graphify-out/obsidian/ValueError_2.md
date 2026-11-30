@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/EdgeStore
 ---
 
 # ValueError
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ProfileError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

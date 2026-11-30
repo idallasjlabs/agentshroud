@@ -12,8 +12,8 @@ tags:
 # TestParanoidConfig
 
 ## Connections
-- [[dot-config()_3]] - `method` [EXTRACTED]
-- [[dot-test_approval_queue_enabled()]] - `method` [EXTRACTED]
+- [[dot-config()_1]] - `method` [EXTRACTED]
+- [[dot-test_approval_queue_enabled()_1]] - `method` [EXTRACTED]
 - [[dot-test_container_hardening()]] - `method` [EXTRACTED]
 - [[dot-test_drift_detector_enabled()]] - `method` [EXTRACTED]
 - [[dot-test_egress_filter_enabled()]] - `method` [EXTRACTED]
@@ -22,13 +22,13 @@ tags:
 - [[dot-test_has_auth_token_placeholder()]] - `method` [EXTRACTED]
 - [[dot-test_has_memory_limit()]] - `method` [EXTRACTED]
 - [[dot-test_has_seccomp_profile()]] - `method` [EXTRACTED]
-- [[dot-test_kill_switch_enabled()]] - `method` [EXTRACTED]
+- [[dot-test_kill_switch_enabled()_1]] - `method` [EXTRACTED]
 - [[dot-test_long_retention()]] - `method` [EXTRACTED]
-- [[dot-test_pii_enabled()]] - `method` [EXTRACTED]
+- [[dot-test_pii_enabled()_1]] - `method` [EXTRACTED]
 - [[dot-test_pii_engine_presidio()]] - `method` [EXTRACTED]
 - [[dot-test_prompt_guard_enabled()]] - `method` [EXTRACTED]
 - [[dot-test_rootless()]] - `method` [EXTRACTED]
-- [[dot-test_ssh_requires_approval()]] - `method` [EXTRACTED]
+- [[dot-test_ssh_requires_approval()_1]] - `method` [EXTRACTED]
 - [[dot-test_telemetry_disabled()]] - `method` [EXTRACTED]
 - [[dot-test_trust_manager_enabled()]] - `method` [EXTRACTED]
 - [[paranoid.env should enable ALL security features.]] - `rationale_for` [EXTRACTED]

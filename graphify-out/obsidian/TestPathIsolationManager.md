@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: "PathIsolationManager"
+community: "TestPathIsolationManager"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/TestPathIsolationManager
 ---
 
 # TestPathIsolationManager
 
 ## Connections
-- [[dot-config()]] - `method` [EXTRACTED]
+- [[dot-config()_3]] - `method` [EXTRACTED]
 - [[dot-manager()]] - `method` [EXTRACTED]
 - [[dot-temp_dir()]] - `method` [EXTRACTED]
 - [[dot-test_allow_own_namespace_access()]] - `method` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[Test path isolation manager.]] - `rationale_for` [EXTRACTED]
 - [[test_path_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "TestReadOnlyMemberGroupContext"
+community: "TestGroupRoleResolver"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReadOnlyMemberGroupContext
+  - community/TestGroupRoleResolver
 ---
 
 # TestReadOnlyMemberGroupContext
@@ -21,4 +21,4 @@ tags:
 - [[Read-only members must be denied high-risk tools in any group context.]] - `rationale_for` [EXTRACTED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReadOnlyMemberGroupContext
+#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver

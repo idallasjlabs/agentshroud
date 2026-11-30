@@ -12,7 +12,7 @@ tags:
 # ThreatLevel
 
 ## Connections
-- [[Enum_31]] - `inherits` [EXTRACTED]
+- [[Enum_30]] - `inherits` [EXTRACTED]
 - [[Threat levels for detected issues.]] - `rationale_for` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
 - [[str_14]] - `inherits` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "VRAMHeadroomError"
+community: "ResourceGuard"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VRAMHeadroomError
+  - community/ResourceGuard
 ---
 
 # TestVramHeadroom
@@ -18,4 +18,4 @@ tags:
 - [[VRAMHeadroomError]] - `uses` [INFERRED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VRAMHeadroomError
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

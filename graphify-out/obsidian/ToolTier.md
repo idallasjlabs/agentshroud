@@ -20,6 +20,6 @@ tags:
 - [[Tool security tiers for RBAC permissions.]] - `rationale_for` [EXTRACTED]
 - [[rbac.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[str_6]] - `inherits` [EXTRACTED]
+- [[str_7]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "BrowserSecurityGuard"
+community: "test_all_modules_enforce.py"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/test_all_modules_enforcepy
 ---
 
 # TestScreenshotAnalysis
@@ -16,7 +16,7 @@ tags:
 - [[dot-test_no_hook_returns_none_threat()]] - `method` [EXTRACTED]
 - [[dot-test_screenshot_hook_registered()]] - `method` [EXTRACTED]
 - [[ThreatAssessment]] - `uses` [INFERRED]
-- [[ThreatLevel_1]] - `uses` [INFERRED]
+- [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

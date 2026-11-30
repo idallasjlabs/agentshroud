@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # ToolResultInjectionScanner
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_59]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_142]] - `method` [EXTRACTED]
 - [[dot-_detect_encoded_injection()]] - `method` [EXTRACTED]
 - [[dot-_detect_unicode_obfuscation()]] - `method` [EXTRACTED]
-- [[dot-scan_tool_result()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_12]] - `calls` [EXTRACTED]
+- [[dot-scan_tool_result()_3]] - `method` [EXTRACTED]
+- [[dot-setup_method()_27]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[Scanner for detecting prompt injection in tool results.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultInjectionScanner]] - `uses` [INFERRED]
@@ -36,4 +36,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

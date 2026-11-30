@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
 community: "Browser — Secure Browser Automation"
-location: "L57"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
-- [[Click Element_3]] - `contains` [EXTRACTED]
-- [[Extract Data_3]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_2]] - `contains` [EXTRACTED]
-- [[Fill Form_2]] - `contains` [EXTRACTED]
-- [[Navigate to URL_3]] - `contains` [EXTRACTED]
-- [[Take Screenshot_3]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
+- [[Click Element_6]] - `contains` [EXTRACTED]
+- [[Extract Data_6]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - `contains` [EXTRACTED]
+- [[Fill Form_5]] - `contains` [EXTRACTED]
+- [[Navigate to URL_6]] - `contains` [EXTRACTED]
+- [[Take Screenshot_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

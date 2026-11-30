@@ -1,25 +1,22 @@
 ---
-source_file: "gateway/proxy/mcp_inspector.py"
+source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L66"
+community: "test_all_modules_enforce.py"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/test_all_modules_enforcepy
 ---
 
 # ThreatLevel
 
 ## Connections
-- [[dot-highest_threat()]] - `references` [EXTRACTED]
-- [[Enum_15]] - `inherits` [EXTRACTED]
-- [[TestInjectionDetection]] - `uses` [INFERRED]
-- [[TestPIIDetection]] - `uses` [INFERRED]
-- [[TestThreatLevelCalc]] - `uses` [INFERRED]
-- [[Threat level classification.]] - `rationale_for` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `contains` [EXTRACTED]
-- [[proxy__init__.py]] - `imports` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
+- [[dot-check_url_reputation()]] - `references` [EXTRACTED]
+- [[IntEnum_3]] - `inherits` [EXTRACTED]
+- [[TestScreenshotAnalysis]] - `uses` [INFERRED]
+- [[TestSocialEngineeringDetection]] - `uses` [INFERRED]
+- [[TestURLReputation]] - `uses` [INFERRED]
+- [[browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

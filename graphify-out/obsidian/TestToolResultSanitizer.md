@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "PIIConfig"
+community: "ingest_api/models.py"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/modelspy
 ---
 
 # TestToolResultSanitizer
 
 ## Connections
 - [[dot-default_config()]] - `method` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `method` [EXTRACTED]
+- [[dot-sanitizer()_3]] - `method` [EXTRACTED]
 - [[dot-test_empty_content_handling()]] - `method` [EXTRACTED]
 - [[dot-test_extract_scannable_content_dict()]] - `method` [EXTRACTED]
 - [[dot-test_extract_scannable_content_list()]] - `method` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy

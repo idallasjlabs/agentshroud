@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestMiddlewareSessionEnforcement"
+community: "UserSessionManager"
 location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMiddlewareSessionEnforcement
+  - community/UserSessionManager
 ---
 
 # TestMiddlewareSessionEnforcement
 
 ## Connections
 - [[dot-middleware_manager()]] - `method` [EXTRACTED]
-- [[dot-temp_workspace()_1]] - `method` [EXTRACTED]
+- [[dot-temp_workspace()]] - `method` [EXTRACTED]
 - [[dot-test_middleware_cross_session_blocking()]] - `method` [EXTRACTED]
 - [[dot-test_middleware_file_path_isolation()]] - `method` [EXTRACTED]
 - [[dot-test_middleware_normalizes_invisible_unicode()]] - `method` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

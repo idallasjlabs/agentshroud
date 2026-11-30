@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "aggregate_results"
+community: "test_scanner_integration.py"
 location: "L622"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aggregate_results
+  - community/test_scanner_integrationpy
 ---
 
 # TestScoreImageIntegrity
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_zero_when_no_sbom_no_trivy()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aggregate_results
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

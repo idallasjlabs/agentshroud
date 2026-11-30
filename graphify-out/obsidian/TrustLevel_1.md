@@ -12,7 +12,7 @@ tags:
 # TrustLevel
 
 ## Connections
-- [[dot-__init__()_103]] - `references` [EXTRACTED]
+- [[dot-__init__()_220]] - `references` [EXTRACTED]
 - [[dot-_force_demotion()]] - `calls` [EXTRACTED]
 - [[dot-_promotion_allowed()]] - `references` [EXTRACTED]
 - [[dot-_score_to_level()]] - `calls` [EXTRACTED]

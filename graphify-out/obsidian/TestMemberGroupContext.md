@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "TestMemberGroupContext"
+community: "TestGroupRoleResolver"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemberGroupContext
+  - community/TestGroupRoleResolver
 ---
 
 # TestMemberGroupContext
@@ -20,4 +20,4 @@ tags:
 - [[Regular members can use medium-risk tools but not privateadmin tools.]] - `rationale_for` [EXTRACTED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemberGroupContext
+#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver

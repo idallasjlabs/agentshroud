@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "TestParanoidConfig"
+community: "TestMinimalConfig"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/TestMinimalConfig
 ---
 
 # TestMinimalConfig
 
 ## Connections
-- [[dot-config()_2]] - `method` [EXTRACTED]
+- [[dot-config()]] - `method` [EXTRACTED]
 - [[dot-test_has_auth_token()]] - `method` [EXTRACTED]
 - [[dot-test_has_gateway_bind()]] - `method` [EXTRACTED]
 - [[dot-test_has_gateway_port()]] - `method` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[minimal.env should have reasonable defaults.]] - `rationale_for` [EXTRACTED]
 - [[test_config_validation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig
