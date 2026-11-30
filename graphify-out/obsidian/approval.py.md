@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "fastapi.md"
+community: "make_event"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/make_event
 ---
 
 # approval.py
@@ -18,11 +18,11 @@ tags:
 - [[ApprovalRequest]] - `imports` [EXTRACTED]
 - [[_validate_ws_token()]] - `imports` [EXTRACTED]
 - [[approval_websocket()]] - `contains` [EXTRACTED]
-- [[auth_dep()_1]] - `contains` [EXTRACTED]
+- [[auth_dep()]] - `contains` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
 - [[decide_approval()]] - `contains` [EXTRACTED]
-- [[event_bus.py_2]] - `imports_from` [EXTRACTED]
-- [[fastapi_1]] - `imports_from` [EXTRACTED]
+- [[event_bus.py]] - `imports_from` [EXTRACTED]
+- [[fastapi_4]] - `imports_from` [EXTRACTED]
 - [[ingest_apiauth.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[submit_approval_request()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/make_event

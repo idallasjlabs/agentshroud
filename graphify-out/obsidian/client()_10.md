@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "_engine"
-location: "L59"
+community: "SSHProxy"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_engine
+  - community/SSHProxy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_37]] - `references` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_59]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_engine
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

@@ -1,26 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/AgentTarget
 ---
 
 # asyncio
 
 ## Connections
-- [[test_inbound_base64_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_benign_base64_not_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_benign_rot13_prose_not_decoded_or_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_encoding_detector_error_fails_closed()]] - `references` [EXTRACTED]
-- [[test_inbound_hex_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_nested_base64_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_owner_encoded_injection_allowed()]] - `references` [EXTRACTED]
-- [[test_inbound_plain_benign_message_not_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_rot13_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_unicode_homoglyph_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_inbound_url_encoded_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_stream_ignores_lines_without_data_prefix()]] - `references` [EXTRACTED]
+- [[test_stream_payload_sets_stream_true()]] - `references` [EXTRACTED]
+- [[test_stream_raises_forward_error_on_connect_failure()]] - `references` [EXTRACTED]
+- [[test_stream_raises_forward_error_on_http_status_error()]] - `references` [EXTRACTED]
+- [[test_stream_raises_forward_error_on_malformed_json()]] - `references` [EXTRACTED]
+- [[test_stream_rejects_non_openai_compat_target()]] - `references` [EXTRACTED]
+- [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `references` [EXTRACTED]
+- [[test_stream_yields_content_deltas_in_order()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -15,7 +15,7 @@ tags:
 - [[Check system prerequisites for installation.]] - `rationale_for` [EXTRACTED]
 - [[PrerequisiteCheck]] - `calls` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
-- [[get_3]] - `references` [EXTRACTED]
+- [[get_4]] - `references` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/installerpy

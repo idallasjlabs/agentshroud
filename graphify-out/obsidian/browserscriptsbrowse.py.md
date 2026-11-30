@@ -12,7 +12,7 @@ tags:
 # browser/scripts/browse.py
 
 ## Connections
-- [[Enum_20]] - `imports_from` [EXTRACTED]
+- [[Enum_19]] - `imports_from` [EXTRACTED]
 - [[RiskLevel_1]] - `contains` [EXTRACTED]
 - [[SecureBrowser]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…]] - `rationale_for` [EXTRACTED]

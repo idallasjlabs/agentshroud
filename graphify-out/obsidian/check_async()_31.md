@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L498"
+community: "asyncio"
+location: "L6142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/asyncio
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_userinfo_url_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "ResourceGuard"
-location: "L88"
+community: "EdgeStore"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
-- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
-- [[ResourceGuard]] - `method` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[dot-__init__()_150]] - `calls` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[TokenService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

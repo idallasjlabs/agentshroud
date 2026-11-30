@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EdgeStore]] - `method` [EXTRACTED]
-- [[Path_55]] - `references` [EXTRACTED]
+- [[Path_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

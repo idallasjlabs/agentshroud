@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L41"
+community: "TestKeyRotationWorkflow"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/TestKeyRotationWorkflow
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[MockValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/TestKeyRotationWorkflow

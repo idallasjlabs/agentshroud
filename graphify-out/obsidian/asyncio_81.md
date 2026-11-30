@@ -1,28 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "test_http_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/test_http_proxypy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
-- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
-- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
-- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
-- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
+- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
+- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
+- [[test_http_proxy.py]] - `imports` [EXTRACTED]
+- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
+- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
+- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
+- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
+- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/ingest_api/routes/dashboard.py"
+source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
 community: "ingest_api/main.py"
-location: "L385"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Auth dependency that uses the app state config._3]] - `rationale_for` [EXTRACTED]
-- [[Request_8]] - `references` [EXTRACTED]
+- [[Request_9]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
-- [[dashboard.py]] - `contains` [EXTRACTED]
+- [[health.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

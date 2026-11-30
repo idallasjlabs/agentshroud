@@ -1,24 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "hermes_dashboard_ws_proxy"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
-- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
-- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
-- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
-- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
-- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
-- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
+- [[test_inbound_base64_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_benign_base64_not_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_benign_rot13_prose_not_decoded_or_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_encoding_detector_error_fails_closed()]] - `references` [EXTRACTED]
+- [[test_inbound_hex_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_nested_base64_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_owner_encoded_injection_allowed()]] - `references` [EXTRACTED]
+- [[test_inbound_plain_benign_message_not_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_rot13_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_unicode_homoglyph_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_url_encoded_injection_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_toolchain.py"
+community: "FalcoAlertWatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/FalcoAlertWatcher
 ---
 
 # datetime
@@ -14,4 +14,4 @@ tags:
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

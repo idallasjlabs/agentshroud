@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_jira_weekly_review.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "test_jira_weekly_review.py"
-location: "L203"
+community: "test_edge_service_routes.py"
+location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_jira_weekly_reviewpy
+  - community/test_edge_service_routespy
 ---
 
 # .__call__()
 
 ## Connections
-- [[_MockTransport_1]] - `method` [EXTRACTED]
+- [[dot-_send_plain()]] - `calls` [EXTRACTED]
+- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[replay()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_jira_weekly_reviewpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_1000_entries_under_5s()]] - `references` [EXTRACTED]
-- [[dot-test_1000_messages_under_10s()]] - `references` [EXTRACTED]
-- [[dot-test_100_inbound_messages_under_5s()]] - `references` [EXTRACTED]
-- [[dot-test_100_outbound_messages_under_5s()]] - `references` [EXTRACTED]
-- [[dot-test_pii_detection_accuracy_at_scale()]] - `references` [EXTRACTED]
-- [[dot-test_pii_inbound_latency()]] - `references` [EXTRACTED]
-- [[dot-test_query_after_1000_entries()]] - `references` [EXTRACTED]
-- [[dot-test_single_inbound_under_200ms()]] - `references` [EXTRACTED]
-- [[dot-test_single_message_pipeline_under_100ms()]] - `references` [EXTRACTED]
-- [[dot-test_single_outbound_under_200ms()]] - `references` [EXTRACTED]
-- [[dot-test_write_baseline_json()]] - `references` [EXTRACTED]
+- [[dot-test_both_owner_dm_and_group_notified()]] - `references` [EXTRACTED]
+- [[dot-test_default_send_stub_returns_ok()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_no_group_side_effect()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_routes_only_to_owner()]] - `references` [EXTRACTED]
+- [[dot-test_group_chat_receives_thread_reply()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_contains_action_type()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_references_group_chat_id()]] - `references` [EXTRACTED]
+- [[dot-test_owner_receives_dm_for_group_approval()]] - `references` [EXTRACTED]
+- [[dot-test_route_approval_auto_detects_group_context()]] - `references` [EXTRACTED]
+- [[dot-test_router_works_without_send_fn()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

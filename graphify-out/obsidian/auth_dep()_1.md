@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/ingest_api/routes/approval.py"
+source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "fastapi.md"
-location: "L33"
+community: "test_dashboard.py"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/test_dashboardpy
 ---
 
 # auth_dep()
 
 ## Connections
-- [[Auth dependency that uses the app state config.]] - `rationale_for` [EXTRACTED]
-- [[Request_1]] - `references` [EXTRACTED]
-- [[approval.py]] - `contains` [EXTRACTED]
+- [[Auth dependency that uses the app state config._1]] - `rationale_for` [EXTRACTED]
+- [[Request_2]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
+- [[dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

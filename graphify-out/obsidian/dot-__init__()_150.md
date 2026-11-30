@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "api.py"
-location: "L964"
+community: "EdgeStore"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_149]] - `calls` [EXTRACTED]
-- [[dot-__init__()_150]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[dot-__init__()_151]] - `calls` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

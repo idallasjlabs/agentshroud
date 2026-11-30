@@ -12,8 +12,8 @@ tags:
 # clock()
 
 ## Connections
-- [[FakeClock_1]] - `calls` [EXTRACTED]
-- [[fixture_67]] - `references` [EXTRACTED]
+- [[FakeClock]] - `calls` [EXTRACTED]
+- [[fixture_70]] - `references` [EXTRACTED]
 - [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

@@ -1,28 +1,17 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "lifespan.py"
-location: "L155"
+community: "WebProxy"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/WebProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `calls` [EXTRACTED]
-- [[DNSFilter]] - `calls` [EXTRACTED]
-- [[DNSFilterConfig]] - `calls` [EXTRACTED]
-- [[EgressMonitor]] - `calls` [EXTRACTED]
-- [[EgressMonitorConfig]] - `calls` [EXTRACTED]
-- [[NetworkValidator]] - `calls` [EXTRACTED]
-- [[OAuthSecurityValidator]] - `calls` [EXTRACTED]
-- [[RateLimiter_1]] - `calls` [EXTRACTED]
-- [[URLAnalyzer]] - `references` [EXTRACTED]
-- [[WebContentScanner]] - `references` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
-- [[WebProxyConfig]] - `references` [EXTRACTED]
+- [[RateLimiter_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

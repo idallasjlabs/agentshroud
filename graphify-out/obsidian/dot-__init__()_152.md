@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
 community: "EdgeStore"
-location: "L129"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,12 @@ tags:
 # .__init__()
 
 ## Connections
-- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[dot-__init__()_117]] - `calls` [EXTRACTED]
+- [[Any_46]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
 - [[EdgeStore]] - `references` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
-- [[Notifier]] - `references` [EXTRACTED]
+- [[Notify]] - `references` [EXTRACTED]
+- [[TokenService]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

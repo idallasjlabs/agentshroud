@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_cli()]] - `contains` [EXTRACTED]
 - [[archive_old_events()]] - `contains` [EXTRACTED]
-- [[datetime_5]] - `imports_from` [EXTRACTED]
+- [[datetime_4]] - `imports_from` [EXTRACTED]
 - [[purge_low_value_events()]] - `contains` [EXTRACTED]
 - [[test_audit_archive.py]] - `imports_from` [EXTRACTED]
 

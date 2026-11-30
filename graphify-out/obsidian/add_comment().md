@@ -18,6 +18,6 @@ tags:
 - [[build_comment_payload()_1]] - `calls` [EXTRACTED]
 - [[build_comment_url()_1]] - `calls` [EXTRACTED]
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy
