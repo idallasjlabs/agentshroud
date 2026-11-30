@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "_run_asgi"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/_run_asgi
 ---
 
 # websocket
 
 ## Connections
-- [[soc_websocket()]] - `references` [EXTRACTED]
+- [[hermes_dashboard_ws_proxy()]] - `references` [EXTRACTED]
+- [[slack_ws_relay()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/_run_asgi

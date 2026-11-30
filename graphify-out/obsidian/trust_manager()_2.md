@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "PromptGuard"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # trust_manager()
 
 ## Connections
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[fixture_78]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

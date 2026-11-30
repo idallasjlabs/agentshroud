@@ -16,7 +16,7 @@ tags:
 - [[Integration with Gateway]] - `contains` [EXTRACTED]
 - [[Key OSSEC Config Sections (Inferred)]] - `contains` [EXTRACTED]
 - [[Purpose_75]] - `contains` [EXTRACTED]
-- [[Related Notes_38]] - `contains` [EXTRACTED]
+- [[Related Notes_37]] - `contains` [EXTRACTED]
 - [[Relationship to Other Security Modules]] - `contains` [EXTRACTED]
 - [[What Wazuh Monitors in AgentShroud]] - `contains` [EXTRACTED]
 - [[wazuh-ossec]] - `contains` [EXTRACTED]

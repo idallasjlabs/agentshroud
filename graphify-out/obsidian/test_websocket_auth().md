@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test WebSocket authentication flow]] - `rationale_for` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
+- [[asyncio_10]] - `references` [EXTRACTED]
 - [[test_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_integrationpy

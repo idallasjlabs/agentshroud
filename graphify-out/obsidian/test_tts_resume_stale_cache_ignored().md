@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A resume cache older than the freshness window must not replay.]] - `rationale_for` [EXTRACTED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[asyncio_50]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

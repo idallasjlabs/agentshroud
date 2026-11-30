@@ -12,7 +12,7 @@ tags:
 # test_progressive_lockdown.py
 
 ## Connections
-- [[FakeClock]] - `contains` [EXTRACTED]
+- [[FakeClock_1]] - `contains` [EXTRACTED]
 - [[FakePipelineResult_1]] - `contains` [EXTRACTED]
 - [[FakeRBAC_1]] - `contains` [EXTRACTED]
 - [[FalcoAlertWatcher]] - `imports` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[_make_proxy()_2]] - `contains` [EXTRACTED]
 - [[_make_update()_1]] - `contains` [EXTRACTED]
 - [[_wrap()]] - `contains` [EXTRACTED]
-- [[asyncio_89]] - `imports` [EXTRACTED]
+- [[asyncio_66]] - `imports` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]

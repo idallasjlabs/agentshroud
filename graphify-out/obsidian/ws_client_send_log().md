@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_send_status_beacon()]] - `calls` [INFERRED]
-- [[esp_err_t_4]] - `references` [EXTRACTED]
+- [[esp_err_t_3]] - `references` [EXTRACTED]
 - [[rlog_task()]] - `calls` [INFERRED]
 - [[ws_client.c]] - `contains` [EXTRACTED]
 - [[ws_client_handle_t_1]] - `references` [EXTRACTED]

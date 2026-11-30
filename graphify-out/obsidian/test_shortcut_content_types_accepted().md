@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Every content_type an iOS Shortcut can emit is accepted with source=shortcut. -…]] - `rationale_for` [EXTRACTED]
 - [[ForwardRequest]] - `uses` [INFERRED]
-- [[parametrize_24]] - `references` [EXTRACTED]
+- [[parametrize_22]] - `references` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_securitypy

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[_on_vg_state()]] - `calls` [INFERRED]
-- [[app_main()_1]] - `calls` [INFERRED]
+- [[app_main()]] - `calls` [INFERRED]
 - [[tts_task()]] - `calls` [INFERRED]
 - [[ui_face.c]] - `contains` [EXTRACTED]
 - [[voice_task()]] - `calls` [INFERRED]
-- [[ws_vg_state_t_1]] - `references` [EXTRACTED]
+- [[ws_vg_state_t]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/app_mainc

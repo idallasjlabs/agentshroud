@@ -21,7 +21,7 @@ tags:
 - [[FastAPI WebSocket route handler for wssoc.]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `calls` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `calls` [EXTRACTED]
-- [[WebSocket_1]] - `references` [EXTRACTED]
+- [[WebSocket_3]] - `references` [EXTRACTED]
 - [[_get_config_token()]] - `calls` [EXTRACTED]
 - [[redeem_ws_token()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]

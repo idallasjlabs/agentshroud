@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "test_forward_stream.py"
+community: "AgentTarget"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/AgentTarget
 ---
 
 # test_stream_yields_content_deltas_in_order()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[_sse_lines()]] - `calls` [EXTRACTED]
-- [[asyncio_27]] - `references` [EXTRACTED]
-- [[mock_stream()_6]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[mock_stream()_23]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

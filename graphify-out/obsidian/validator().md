@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TokenValidator]] - `uses` [INFERRED]
-- [[fixture_43]] - `references` [EXTRACTED]
+- [[fixture_36]] - `references` [EXTRACTED]
 - [[test_token_validation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TokenValidator

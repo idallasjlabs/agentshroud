@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "test_forward_stream.py"
+community: "AgentTarget"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/AgentTarget
 ---
 
 # test_stream_payload_sets_stream_true()
 
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
-- [[asyncio_27]] - `references` [EXTRACTED]
-- [[mock_stream()_1]] - `contains` [EXTRACTED]
-- [[mock_stream()_6]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[mock_stream()_18]] - `contains` [EXTRACTED]
+- [[mock_stream()_23]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget
