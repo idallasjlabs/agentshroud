@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CompetitiveIntelReport"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/IntelReportStore
 ---
 
 # field_validator
@@ -14,4 +14,4 @@ tags:
 - [[dot-report_id_not_empty()]] - `references` [EXTRACTED]
 - [[dot-source_not_empty()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

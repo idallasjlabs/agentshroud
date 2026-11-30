@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L75"
+community: "middleware.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/middlewarepy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_41]] - `references` [EXTRACTED]
-- [[WebProxyResult]] - `method` [EXTRACTED]
+- [[Any_18]] - `references` [EXTRACTED]
+- [[Convert to dictionary for JSON serialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

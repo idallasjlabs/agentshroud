@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "PassthroughPipeline"
-location: "L1728"
+community: "test_llm_proxy.py"
+location: "L416"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - graphify/INFERRED
+  - community/test_llm_proxypy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_allowed_collaborator_model_command_with_mention_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[_make_fake_urlopen()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/INFERRED #community/test_llm_proxypy

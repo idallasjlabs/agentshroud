@@ -15,6 +15,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[Unknown model errors should be rewritten without leaking raw stack text.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_sanitizer

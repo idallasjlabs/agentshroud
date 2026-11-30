@@ -20,7 +20,7 @@ tags:
 - [[Global Singleton]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_48]] - `contains` [EXTRACTED]
 - [[Mode Enforce vs Monitor_7]] - `contains` [EXTRACTED]
-- [[Purpose_175]] - `contains` [EXTRACTED]
+- [[Purpose_173]] - `contains` [EXTRACTED]
 - [[Related_52]] - `contains` [EXTRACTED]
 - [[Responsibilities_52]] - `contains` [EXTRACTED]
 - [[Threat Model_22]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "MultiTurnTracker"
+community: "TestResponseConsistency"
 location: "L460"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/TestResponseConsistency
 ---
 
 # .tracker()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[MultiTurnTracker]] - `calls` [EXTRACTED]
 - [[TestResponseConsistency]] - `method` [EXTRACTED]
-- [[fixture_53]] - `references` [EXTRACTED]
+- [[fixture_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency

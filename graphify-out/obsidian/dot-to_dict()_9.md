@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/session_manager.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "UserSessionManager"
-location: "L62"
+community: "plan_remediation"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/plan_remediation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_71]] - `references` [EXTRACTED]
-- [[Convert session to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
-- [[UserSession]] - `method` [EXTRACTED]
+- [[Any_57]] - `references` [EXTRACTED]
+- [[RemediationPlan]] - `method` [EXTRACTED]
+- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

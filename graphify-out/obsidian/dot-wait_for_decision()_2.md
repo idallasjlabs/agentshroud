@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/approval_queue/enhanced_queue.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L341"
+community: "MCPPolicyEngine"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/MCPPolicyEngine
 ---
 
 # .wait_for_decision()
 
 ## Connections
-- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
-- [[Wait for an approval decision. Returns True if approved, False if deniedtimed…]] - `rationale_for` [EXTRACTED]
+- [[_FakeApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

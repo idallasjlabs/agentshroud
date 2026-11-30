@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "code"
-community: "test_canary.py"
+community: "run_canary"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/run_canary
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_85]] - `references` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
 - [[CanaryResult_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/run_canary

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: "TestOutputCanary"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/TestOutputCanary
 ---
 
 # .test_zero_width_character_detection()
@@ -15,4 +15,4 @@ tags:
 - [[Test detection of canaries with zero-width characters.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/TestOutputCanary

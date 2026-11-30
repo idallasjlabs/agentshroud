@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "EgressAction"
-location: "L354"
+community: "EdgeStore"
+location: "L102"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EgressAction
+  - graphify/INFERRED
+  - community/EdgeStore
 ---
 
 # emit()
 
 ## Connections
-- [[dot-test_emits_egress_event_to_event_bus()]] - `contains` [EXTRACTED]
+- [[edge()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/INFERRED #community/EdgeStore

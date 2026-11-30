@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "aggregate_results"
+community: "Any"
 location: "L551"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aggregate_results
+  - community/Any
 ---
 
 # .test_timestamp_present()
@@ -16,4 +16,4 @@ tags:
 - [[TestAggregateResults_1]] - `method` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aggregate_results
+#graphify/code #graphify/EXTRACTED #community/Any

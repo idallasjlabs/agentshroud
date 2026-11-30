@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestCoerceToWSEventExtra]] - `method` [EXTRACTED]
 - [[_coerce_to_ws_event()]] - `calls` [EXTRACTED]
-- [[parametrize_12]] - `references` [EXTRACTED]
+- [[parametrize_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
