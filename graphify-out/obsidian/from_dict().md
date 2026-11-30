@@ -12,7 +12,7 @@ tags:
 # from_dict()
 
 ## Connections
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
 - [[_map_severity()]] - `calls` [EXTRACTED]

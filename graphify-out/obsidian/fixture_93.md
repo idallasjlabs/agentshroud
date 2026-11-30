@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestProductionCompose"
+community: "ForwardRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProductionCompose
+  - community/ForwardRequest
 ---
 
 # fixture
 
 ## Connections
-- [[dot-compose()]] - `references` [EXTRACTED]
-- [[dot-compose()_1]] - `references` [EXTRACTED]
-- [[dot-compose()_2]] - `references` [EXTRACTED]
+- [[bypass_auth()_1]] - `references` [EXTRACTED]
+- [[client()_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProductionCompose
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

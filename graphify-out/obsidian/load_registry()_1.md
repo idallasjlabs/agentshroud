@@ -15,6 +15,6 @@ tags:
 - [[Any_57]] - `references` [EXTRACTED]
 - [[Import the committed OpenClaw registry.]] - `rationale_for` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_23]] - `calls` [EXTRACTED]
+- [[main()_25]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/plan_remediation

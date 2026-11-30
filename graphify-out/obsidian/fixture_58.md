@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_clamav_pipeline.py"
+community: "TestMultiBotIsolation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_clamav_pipelinepy
+  - community/TestMultiBotIsolation
 ---
 
 # fixture
 
 ## Connections
-- [[clamd_sock_path()]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

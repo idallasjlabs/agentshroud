@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/GroupRoleResolver
 ---
 
 # fixture
 
 ## Connections
-- [[store()_2]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_5]] - `references` [EXTRACTED]
+- [[teams()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServerConfig"
+community: "test_intel_endpoint.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/test_intel_endpointpy
 ---
 
 # fixture
 
 ## Connections
-- [[framework()]] - `references` [EXTRACTED]
+- [[client()_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

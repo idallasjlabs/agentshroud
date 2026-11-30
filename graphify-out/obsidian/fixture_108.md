@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_is_op_reference_allowed"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/ResourceGuard
 ---
 
 # fixture
 
 ## Connections
-- [[client()_17]] - `references` [EXTRACTED]
+- [[guard()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

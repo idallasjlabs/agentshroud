@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "._make_proxy"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[_no_owner_mirror()]] - `references` [EXTRACTED]
-- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
+- [[enforce_config()]] - `references` [EXTRACTED]
+- [[middleware_manager()]] - `references` [EXTRACTED]
+- [[strict_sandbox()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

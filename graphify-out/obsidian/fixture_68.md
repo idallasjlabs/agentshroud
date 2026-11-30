@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_benchmark_regression.py"
+community: "UserSessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/UserSessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[_write_results()]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
+- [[session_mgr()]] - `references` [EXTRACTED]
+- [[smm()_1]] - `references` [EXTRACTED]
+- [[tmp_workspace()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

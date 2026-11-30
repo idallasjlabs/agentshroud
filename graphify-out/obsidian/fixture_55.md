@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "fixture"
+community: ".config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/config
 ---
 
 # fixture
 
 ## Connections
-- [[app()]] - `references` [EXTRACTED]
-- [[client()_11]] - `references` [EXTRACTED]
-- [[tmp_version_db()]] - `references` [EXTRACTED]
+- [[dot-config()_4]] - `references` [EXTRACTED]
+- [[dot-hardening()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/config

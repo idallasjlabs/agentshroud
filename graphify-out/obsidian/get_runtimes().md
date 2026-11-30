@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Get available runtimes with recommendations.]] - `rationale_for` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
-- [[get_3]] - `references` [EXTRACTED]
+- [[get_4]] - `references` [EXTRACTED]
 - [[get_security_comparison()]] - `calls` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 

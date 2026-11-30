@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Path"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_5]] - `references` [EXTRACTED]
-- [[guard()_2]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

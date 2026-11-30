@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "ToolACLEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/ToolACLEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

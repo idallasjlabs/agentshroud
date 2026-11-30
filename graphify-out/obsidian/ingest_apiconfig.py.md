@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueueConfig]] - `contains` [EXTRACTED]
-- [[AuditExportConfig_1]] - `contains` [EXTRACTED]
+- [[AuditExportConfig]] - `contains` [EXTRACTED]
 - [[BotConfig]] - `imports` [EXTRACTED]
 - [[ChannelsConfig]] - `contains` [EXTRACTED]
 - [[GatewayConfig]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[PIIConfig]] - `contains` [EXTRACTED]
 - [[RouterConfig]] - `contains` [EXTRACTED]
 - [[SSHConfig]] - `imports` [EXTRACTED]
-- [[SecurityConfig_1]] - `contains` [EXTRACTED]
+- [[SecurityConfig_3]] - `contains` [EXTRACTED]
 - [[SecurityModuleConfig]] - `contains` [EXTRACTED]
 - [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[ToolRiskConfig]] - `contains` [EXTRACTED]

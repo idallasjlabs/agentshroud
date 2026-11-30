@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TestApprovalHardening"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_1]] - `references` [EXTRACTED]
-- [[dot-hardening()]] - `references` [EXTRACTED]
+- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
+- [[enhanced_queue()]] - `references` [EXTRACTED]
+- [[temp_store()]] - `references` [EXTRACTED]
+- [[tool_risk_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

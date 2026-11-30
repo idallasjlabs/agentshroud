@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/ToolChainAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[dot-analyzer()]] - `references` [EXTRACTED]
+- [[dot-analyzer()_1]] - `references` [EXTRACTED]
+- [[dot-analyzer()_2]] - `references` [EXTRACTED]
+- [[mock_alert_callback()_1]] - `references` [EXTRACTED]
+- [[tool_chain_analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

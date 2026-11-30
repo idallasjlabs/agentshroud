@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestKillSwitchScript"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKillSwitchScript
+  - community/A2APolicyEngine
 ---
 
 # fixture
 
 ## Connections
-- [[dot-script_content()]] - `references` [EXTRACTED]
+- [[engine()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

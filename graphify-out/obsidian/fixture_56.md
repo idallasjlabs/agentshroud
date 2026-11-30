@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "context_guard.py"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/PipelineAction
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_1]] - `references` [EXTRACTED]
+- [[clamd_sock_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

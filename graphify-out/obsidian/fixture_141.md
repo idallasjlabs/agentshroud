@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/A2AProxy
 ---
 
 # fixture
 
 ## Connections
-- [[app()_1]] - `references` [EXTRACTED]
-- [[client()_21]] - `references` [EXTRACTED]
+- [[forwarder()_1]] - `references` [EXTRACTED]
+- [[proxy()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

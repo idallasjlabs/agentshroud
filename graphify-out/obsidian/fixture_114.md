@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "test_dns_canvas_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/test_dns_canvas_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[clean_auth_env()]] - `references` [EXTRACTED]
+- [[fake_httpx_client()]] - `references` [EXTRACTED]
+- [[gateway_password()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

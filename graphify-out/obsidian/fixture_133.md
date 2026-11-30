@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_agentshroud_manager.py"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_agentshroud_managerpy
+  - community/test_dashboard_endpointspy
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_db()]] - `references` [EXTRACTED]
+- [[auth_headers()_4]] - `references` [EXTRACTED]
+- [[client()_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

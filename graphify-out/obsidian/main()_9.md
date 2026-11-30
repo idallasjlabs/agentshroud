@@ -12,7 +12,7 @@ tags:
 # main()
 
 ## Connections
-- [[_handle()]] - `indirect_call` [INFERRED]
+- [[_handle()_2]] - `indirect_call` [INFERRED]
 - [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

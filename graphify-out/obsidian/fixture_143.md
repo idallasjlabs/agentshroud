@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "CredentialInfo"
+community: "test_middleware_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInfo
+  - community/test_middleware_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()_2]] - `references` [EXTRACTED]
-- [[dot-sample_credential()]] - `references` [EXTRACTED]
-- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
+- [[mm()]] - `references` [EXTRACTED]
+- [[temp_workspace()_1]] - `references` [EXTRACTED]
+- [[usm()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInfo
+#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy

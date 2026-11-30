@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Request_3]] - `references` [EXTRACTED]
 - [[Serve the installer wizard HTML.]] - `rationale_for` [EXTRACTED]
-- [[get_3]] - `references` [EXTRACTED]
+- [[get_4]] - `references` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/installerpy

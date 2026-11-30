@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "SSHProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/SSHProxy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_1]] - `references` [EXTRACTED]
+- [[client()_10]] - `references` [EXTRACTED]
+- [[sync_client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

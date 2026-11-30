@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "MultiTurnTracker"
+community: "TestResponseConsistency"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/TestResponseConsistency
 ---
 
 # mock_alert_callback()
 
 ## Connections
 - [[Create a mock alert callback for testing.]] - `rationale_for` [EXTRACTED]
-- [[fixture_53]] - `references` [EXTRACTED]
+- [[fixture_20]] - `references` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency

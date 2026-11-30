@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "prompt_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - community/prompt_guardpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_16]] - `references` [EXTRACTED]
+- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[dot-pg()]] - `references` [EXTRACTED]
+- [[dot-pg()_1]] - `references` [EXTRACTED]
+- [[prompt_guard()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

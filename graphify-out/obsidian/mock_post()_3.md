@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_router.py"
+source_file: "gateway/tests/test_router_openai_translation.py"
 type: "code"
-community: "asyncio"
-location: "L268"
+community: "AgentTarget"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/AgentTarget
 ---
 
 # mock_post()
 
 ## Connections
-- [[test_forward_uses_chat_path()]] - `contains` [EXTRACTED]
+- [[_mock_response()]] - `calls` [EXTRACTED]
+- [[test_openai_malformed_response_raises_forward_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

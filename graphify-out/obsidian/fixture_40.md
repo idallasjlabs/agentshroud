@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_privilege_separation.py"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/EgressEvent
 ---
 
 # fixture
 
 ## Connections
-- [[enforce_config()]] - `references` [EXTRACTED]
-- [[middleware_manager()]] - `references` [EXTRACTED]
-- [[strict_sandbox()]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[monitor()]] - `references` [EXTRACTED]
+- [[monitor_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

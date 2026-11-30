@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lvgl_kawaii_face.c"
+community: "app_main.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lvgl_kawaii_facec
+  - community/app_mainc
 ---
 
 # lv_obj_t
 
 ## Connections
-- [[draw_eye()]] - `references` [EXTRACTED]
-- [[draw_mouth()]] - `references` [EXTRACTED]
-- [[face_get_container()]] - `references` [EXTRACTED]
+- [[_find_canvas()]] - `references` [EXTRACTED]
+- [[_report_and_place_canvas()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lvgl_kawaii_facec
+#graphify/code #graphify/EXTRACTED #community/app_mainc

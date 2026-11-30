@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
 community: "test_edge_service_routes.py"
-location: "L383"
+location: "L384"
 tags:
   - graphify/code
   - graphify/INFERRED

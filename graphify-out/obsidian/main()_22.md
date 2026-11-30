@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "scripts/list_registry_ghsa_ids.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L513"
+community: "list_cve_agents"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/list_cve_agents
 ---
 
 # main()
 
 ## Connections
-- [[create_app()]] - `calls` [EXTRACTED]
-- [[edge_app.py]] - `contains` [EXTRACTED]
-- [[settings_from_env()]] - `calls` [EXTRACTED]
-- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
+- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/list_cve_agents

@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/test_dashboard_endpointspy
 ---
 
 # get
 
 ## Connections
-- [[health_check()_1]] - `references` [EXTRACTED]
+- [[alerts_summary()]] - `references` [EXTRACTED]
+- [[logs_recent()]] - `references` [EXTRACTED]
+- [[proxy_status()_1]] - `references` [EXTRACTED]
+- [[ssh_hosts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

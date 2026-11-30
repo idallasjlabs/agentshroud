@@ -15,6 +15,6 @@ tags:
 - [[Return the latest validated competitive-intelligence report. Auth-gated (owner…]] - `rationale_for` [EXTRACTED]
 - [[_intel_store()]] - `calls` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]
-- [[get_5]] - `references` [EXTRACTED]
+- [[get_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apipy

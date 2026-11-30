@@ -1,19 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_3]] - `references` [EXTRACTED]
-- [[client()_15]] - `references` [EXTRACTED]
-- [[ssh_config()_2]] - `references` [EXTRACTED]
-- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
+- [[approval_queue()_1]] - `references` [EXTRACTED]
+- [[egress_filter()]] - `references` [EXTRACTED]
+- [[encrypted_store()]] - `references` [EXTRACTED]
+- [[full_pipeline_config()]] - `references` [EXTRACTED]
+- [[ledger()_2]] - `references` [EXTRACTED]
+- [[prompt_guard()]] - `references` [EXTRACTED]
+- [[sanitizer()_4]] - `references` [EXTRACTED]
+- [[trust_manager()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

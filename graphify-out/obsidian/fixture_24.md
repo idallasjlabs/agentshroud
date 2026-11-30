@@ -1,21 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-ledger()_1]] - `references` [EXTRACTED]
-- [[dot-ledger()]] - `references` [EXTRACTED]
-- [[dot-pipeline()]] - `references` [EXTRACTED]
-- [[dot-pipeline()_1]] - `references` [EXTRACTED]
-- [[dot-sanitizer()]] - `references` [EXTRACTED]
+- [[config()_1]] - `references` [EXTRACTED]
+- [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

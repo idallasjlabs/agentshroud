@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "ToolChainAnalyzer"
+community: "tool_chain_analyzer.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolChainAnalyzer
+  - community/tool_chain_analyzerpy
 ---
 
 # mock_alert_callback()
 
 ## Connections
 - [[Create a mock alert callback for testing._1]] - `rationale_for` [EXTRACTED]
-- [[fixture_128]] - `references` [EXTRACTED]
+- [[fixture_99]] - `references` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer
+#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-severity()]] - `indirect_call` [INFERRED]
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Convert AuditEvent (from AuditStore) to SecurityEvent. AuditEvent fields…]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
 - [[_map_severity()]] - `calls` [EXTRACTED]

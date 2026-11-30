@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_block_credentials.py"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/DelegationPrivilege
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()]] - `references` [EXTRACTED]
+- [[mgr()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
