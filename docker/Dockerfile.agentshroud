@@ -29,7 +29,7 @@ RUN apt-get update && \
 
 # Trivy vulnerability scanner — pinned version with checksum verification (M7 fix)
 # SCRUM-101: 0.69.3 → 0.72.0 (latest; patched Go stdlib).
-ARG TRIVY_VERSION=0.72.0
+ARG TRIVY_VERSION=0.76.2
 # R2-M1: Download Trivy with checksum verification for supply chain integrity
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
