@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "PIIConfig"
+community: "ingest_api/models.py"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/modelspy
 ---
 
 # .test_sanitize_disabled()
@@ -18,4 +18,4 @@ tags:
 - [[ToolResultSanitizer]] - `calls` [EXTRACTED]
 - [[asyncio_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy

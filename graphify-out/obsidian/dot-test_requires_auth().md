@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "app"
+community: "TestTelegramWebhook"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TestTelegramWebhook
 ---
 
 # .test_requires_auth()
@@ -16,4 +16,4 @@ tags:
 - [[TestTelegramWebhook]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TestTelegramWebhook

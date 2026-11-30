@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustConfig"
+community: "test_cross_bot_trust_ledger.py"
 location: "L552"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # .test_single_bot_has_no_peers_and_does_not_raise()
@@ -16,4 +16,4 @@ tags:
 - [[TestBuildFullMesh]] - `method` [EXTRACTED]
 - [[TrustConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

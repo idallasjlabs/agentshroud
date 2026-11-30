@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_status.py"
 type: "code"
-community: "fastapi.md"
+community: "StatusResponse"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/StatusResponse
 ---
 
 # .test_status_response_monitor_mode()
@@ -16,4 +16,4 @@ tags:
 - [[Test status response in monitor mode.]] - `rationale_for` [EXTRACTED]
 - [[TestEnhancedStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/StatusResponse

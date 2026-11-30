@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "SSHProxy"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/SSHProxy
 ---
 
 # .test_ssh_approval_sanitizes_command_pii()
@@ -19,4 +19,4 @@ tags:
 - [[TestApprovalQueuePIISanitization]] - `method` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

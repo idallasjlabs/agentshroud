@@ -15,7 +15,7 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[URLs with credentials should not be queued for web-fetch approvals.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
-- [[check_async()_62]] - `contains` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
+- [[check_async()_59]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_sanitizer

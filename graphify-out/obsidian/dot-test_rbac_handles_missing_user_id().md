@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test RBAC handling when user ID is missing.]] - `rationale_for` [EXTRACTED]
 - [[TestRBACIntegration]] - `method` [EXTRACTED]
-- [[asyncio_23]] - `references` [EXTRACTED]
+- [[asyncio_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

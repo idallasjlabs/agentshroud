@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "TestReadOnlyMemberGroupContext"
+community: "TestGroupRoleResolver"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReadOnlyMemberGroupContext
+  - community/TestGroupRoleResolver
 ---
 
 # .test_readonly_denied_skill_installation_in_group()
@@ -15,4 +15,4 @@ tags:
 - [[Read-only member denied skill_installation in group context.]] - `rationale_for` [EXTRACTED]
 - [[TestReadOnlyMemberGroupContext]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReadOnlyMemberGroupContext
+#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver
