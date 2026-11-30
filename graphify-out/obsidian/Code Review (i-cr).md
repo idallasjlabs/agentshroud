@@ -12,9 +12,9 @@ tags:
 
 ## Connections
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
-- [[Purpose_163]] - `contains` [EXTRACTED]
-- [[Related Skills_107]] - `contains` [EXTRACTED]
-- [[Usage_121]] - `contains` [EXTRACTED]
+- [[Purpose_161]] - `contains` [EXTRACTED]
+- [[Related Skills_105]] - `contains` [EXTRACTED]
+- [[Usage_118]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL

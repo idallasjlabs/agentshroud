@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "TestModuleInstantiationInEnforceMode"
+community: "CanaryConfig"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/CanaryConfig
 ---
 
 # Configuration for the Output Canary System.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CanaryConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig

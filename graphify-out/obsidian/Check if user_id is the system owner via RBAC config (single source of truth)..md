@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: ".process_request"
+community: "MiddlewareManager"
 location: "L1079"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/process_request
+  - community/MiddlewareManager
 ---
 
 # Check if user_id is the system owner via RBAC config (single source of truth).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_is_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/process_request
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

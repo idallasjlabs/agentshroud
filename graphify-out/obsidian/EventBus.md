@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "EventBus"
+community: "make_event"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/make_event
 ---
 
 # EventBus
 
 ## Connections
-- [[dot-__init__()_6]] - `method` [EXTRACTED]
+- [[dot-__init__()_5]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-get_recent()]] - `method` [EXTRACTED]
-- [[dot-get_stats()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_1]] - `method` [EXTRACTED]
 - [[dot-subscribe()]] - `method` [EXTRACTED]
 - [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
 - [[dot-unsubscribe()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[Simple in-process event bus with async support]] - `rationale_for` [EXTRACTED]
 - [[TestEdgeEventOverWebSocket]] - `uses` [INFERRED]
 - [[bus()]] - `uses` [INFERRED]
-- [[event_bus.py_2]] - `contains` [EXTRACTED]
+- [[event_bus.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_subscribed_relay_receives_bus_emissions()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EventBus
+#graphify/code #graphify/EXTRACTED #community/make_event

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "code"
-community: "middleware.py"
+community: "MetadataGuard"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/MetadataGuard
 ---
 
 # DocumentTag
@@ -19,4 +19,4 @@ tags:
 - [[metadata_guard.py]] - `contains` [EXTRACTED]
 - [[test_metadata_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

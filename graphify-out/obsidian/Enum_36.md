@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_memory_lifecycle.py"
+community: "EgressAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/EgressAction
 ---
 
 # Enum
 
 ## Connections
-- [[ModificationSource]] - `inherits` [EXTRACTED]
-- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/code #graphify/EXTRACTED #community/EgressAction

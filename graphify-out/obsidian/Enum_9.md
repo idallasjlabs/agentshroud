@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationConfig"
+community: "ApprovalMode"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/ApprovalMode
 ---
 
 # Enum
 
 ## Connections
-- [[RotationStatus]] - `inherits` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[ApprovalMode]] - `inherits` [EXTRACTED]
+- [[ApprovalResult]] - `inherits` [EXTRACTED]
+- [[RiskLevel]] - `inherits` [EXTRACTED]
+- [[egress_approval.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

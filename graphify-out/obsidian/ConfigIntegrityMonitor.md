@@ -12,7 +12,7 @@ tags:
 # ConfigIntegrityMonitor
 
 ## Connections
-- [[dot-__init__()_87]] - `method` [EXTRACTED]
+- [[dot-__init__()_86]] - `method` [EXTRACTED]
 - [[dot-_hash_file()]] - `method` [EXTRACTED]
 - [[dot-_load_baseline()]] - `method` [EXTRACTED]
 - [[dot-_save_baseline()]] - `method` [EXTRACTED]

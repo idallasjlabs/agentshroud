@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/middlewarepy
 ---
 
 # Enum
 
 ## Connections
-- [[MCPTransport]] - `inherits` [EXTRACTED]
-- [[PermissionLevel]] - `inherits` [EXTRACTED]
-- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
+- [[ModificationSource]] - `inherits` [EXTRACTED]
+- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

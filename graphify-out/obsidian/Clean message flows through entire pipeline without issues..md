@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "asyncio"
 location: "L115"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/asyncio
 ---
 
 # Clean message flows through entire pipeline without issues.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_full_pipeline_clean_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

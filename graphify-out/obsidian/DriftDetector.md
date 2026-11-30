@@ -12,16 +12,16 @@ tags:
 # DriftDetector
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_183]] - `method` [EXTRACTED]
-- [[dot-_init_db()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_182]] - `method` [EXTRACTED]
+- [[dot-_init_db()_1]] - `method` [EXTRACTED]
 - [[dot-acknowledge_alert()]] - `method` [EXTRACTED]
 - [[dot-check_drift()]] - `method` [EXTRACTED]
-- [[dot-close()_15]] - `method` [EXTRACTED]
+- [[dot-close()_16]] - `method` [EXTRACTED]
 - [[dot-get_alerts()]] - `method` [EXTRACTED]
 - [[dot-get_baseline()]] - `method` [EXTRACTED]
 - [[dot-set_baseline()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_11]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_12]] - `calls` [EXTRACTED]
 - [[dot-test_drift_detector_baseline()]] - `calls` [EXTRACTED]
 - [[dot-test_drift_detector_concurrent_writes()]] - `calls` [INFERRED]
 - [[dot-test_drift_detector_detects_change()]] - `calls` [EXTRACTED]

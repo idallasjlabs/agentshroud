@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-get_events()_1]] - `references` [EXTRACTED]
 - [[dot-record()]] - `references` [EXTRACTED]
-- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
+- [[dot-scan_response()_1]] - `calls` [EXTRACTED]
 - [[dot-test_alert_has_description()]] - `calls` [EXTRACTED]
 - [[dot-test_alert_has_severity()]] - `calls` [EXTRACTED]
 - [[dot-test_alert_monitor_mode_no_block()]] - `calls` [EXTRACTED]

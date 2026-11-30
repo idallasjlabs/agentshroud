@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "prompt_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/prompt_guardpy
 ---
 
 # Enum
 
 ## Connections
-- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
-- [[mcp_policy.py]] - `imports_from` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

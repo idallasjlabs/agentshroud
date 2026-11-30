@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "service.py"
+community: "EnvelopeSigner"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EnvelopeSigner
 ---
 
 # EnvelopeSigner
 
 ## Connections
-- [[dot-__init__()_208]] - `references` [EXTRACTED]
-- [[dot-__init__()_211]] - `method` [EXTRACTED]
+- [[dot-__init__()_206]] - `references` [EXTRACTED]
+- [[dot-__init__()_209]] - `method` [EXTRACTED]
 - [[dot-_compute_signature()]] - `method` [EXTRACTED]
 - [[dot-sign()]] - `method` [EXTRACTED]
 - [[dot-test_different_keys_fail_verification()]] - `calls` [EXTRACTED]
 - [[dot-test_different_signers_same_key_verify()]] - `calls` [EXTRACTED]
 - [[dot-test_outbound_response_is_signed_and_verifiable()]] - `calls` [EXTRACTED]
-- [[dot-verify()_1]] - `method` [EXTRACTED]
+- [[dot-verify()]] - `method` [EXTRACTED]
 - [[dot-wrap_system_prompt()]] - `method` [EXTRACTED]
 - [[dot-wrap_tool_result()]] - `method` [EXTRACTED]
 - [[HermesDelegate]] - `uses` [INFERRED]
@@ -47,4 +47,4 @@ tags:
 - [[unwrap_untrusted()]] - `references` [EXTRACTED]
 - [[wrap_untrusted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

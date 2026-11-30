@@ -12,8 +12,8 @@ tags:
 # ContextGuard
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_73]] - `method` [EXTRACTED]
 - [[dot-_detect_hidden_instructions()]] - `method` [EXTRACTED]
 - [[dot-_detect_instruction_injection()]] - `method` [EXTRACTED]
 - [[dot-_detect_rapid_context_growth()]] - `method` [EXTRACTED]
@@ -21,8 +21,8 @@ tags:
 - [[dot-analyze_message()]] - `method` [EXTRACTED]
 - [[dot-get_segment_provenance()]] - `method` [EXTRACTED]
 - [[dot-get_session_risk_level()]] - `method` [EXTRACTED]
-- [[dot-guard()_1]] - `calls` [EXTRACTED]
-- [[dot-guard()_5]] - `calls` [EXTRACTED]
+- [[dot-guard()_2]] - `calls` [EXTRACTED]
+- [[dot-guard()]] - `calls` [EXTRACTED]
 - [[dot-record_segment()]] - `method` [EXTRACTED]
 - [[dot-tag_segment()]] - `method` [EXTRACTED]
 - [[dot-test_context_guard_instantiates()]] - `calls` [EXTRACTED]

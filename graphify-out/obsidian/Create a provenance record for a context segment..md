@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "context_guard.py"
+community: "ContextGuard"
 location: "L452"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/ContextGuard
 ---
 
 # Create a provenance record for a context segment.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-tag_segment()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/context_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

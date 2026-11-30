@@ -12,8 +12,8 @@ tags:
 # DifferentialPIIConfig
 
 ## Connections
-- [[dot-__init__()_205]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_204]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_2]] - `method` [EXTRACTED]
 - [[Configuration for DifferentialPIIDetector. Attributes…]] - `rationale_for` [EXTRACTED]
 - [[TestDeterministicPresidioInit]] - `uses` [INFERRED]
 - [[TestPerToolConfiguration]] - `uses` [INFERRED]
