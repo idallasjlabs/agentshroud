@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/05 - Dependencies/aiosqlite.md"
 type: "document"
-community: "fastapi.md"
-location: "L24"
+community: "aiosqlite"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/aiosqlite
 ---
 
 # Where Used
 
 ## Connections
-- [[FastAPI_2]] - `contains` [EXTRACTED]
+- [[aiosqlite_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/fastapimd
+#graphify/document #graphify/EXTRACTED #community/aiosqlite

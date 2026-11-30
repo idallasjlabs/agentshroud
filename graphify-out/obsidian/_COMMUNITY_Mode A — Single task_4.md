@@ -22,8 +22,8 @@ members: 48
 - [[Mode B — Comprehensive review sweep_7]] - document - .agents/skills/i-odev/SKILL.md
 - [[Reviewers and fixer available to you_4]] - document - .agents/skills/i-hdev/SKILL.md
 - [[Reviewers and fixer available to you_5]] - document - .agents/skills/i-odev/SKILL.md
-- [[Role_198]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Role_199]] - document - .agents/skills/i-odev/SKILL.md
+- [[Role_197]] - document - .agents/skills/i-hdev/SKILL.md
+- [[Role_198]] - document - .agents/skills/i-odev/SKILL.md
 - [[Skill Hermes Dev Workflow (HDEV)_2]] - document - .agents/skills/i-hdev/SKILL.md
 - [[Skill OpenClaw Dev Workflow (ODEV)_2]] - document - .agents/skills/i-odev/SKILL.md
 - [[Step 1 — Sync and confirm clean state_4]] - document - .agents/skills/i-hdev/SKILL.md

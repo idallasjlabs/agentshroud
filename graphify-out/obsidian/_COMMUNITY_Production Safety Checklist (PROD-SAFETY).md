@@ -12,7 +12,7 @@ members: 5
 - [[Production Safety Checklist (PROD-SAFETY)_1]] - document - .agents/skills/i-ps/README.md
 - [[Purpose_107]] - document - .agents/skills/i-ps/README.md
 - [[Related Skills_37]] - document - .agents/skills/i-ps/README.md
-- [[Usage_48]] - document - .agents/skills/i-ps/README.md
+- [[Usage_47]] - document - .agents/skills/i-ps/README.md
 
 ## Live Query (requires Dataview plugin)
 

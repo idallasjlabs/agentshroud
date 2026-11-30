@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-agentsagentsatlas]] - document - .agents/agents/atlas.md
-- [[Atlas — Curriculum Architect_8]] - document - .agents/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_5]] - document - .agents/agents/atlas.md
-- [[Coverage Types_5]] - document - .agents/agents/atlas.md
-- [[Episode Closing_5]] - document - .agents/agents/atlas.md
-- [[Exam Weight Integration_5]] - document - .agents/agents/atlas.md
-- [[Gleim Unit Mapping_5]] - document - .agents/agents/atlas.md
-- [[Input Requirements_77]] - document - .agents/agents/atlas.md
-- [[Mandatory Acronym Expansion_5]] - document - .agents/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_5]] - document - .agents/agents/atlas.md
-- [[Output Format_119]] - document - .agents/agents/atlas.md
-- [[Persona_61]] - document - .agents/agents/atlas.md
-- [[Quality Checklist_69]] - document - .agents/agents/atlas.md
-- [[Role_285]] - document - .agents/agents/atlas.md
-- [[System Prompt_61]] - document - .agents/agents/atlas.md
-- [[User Prompt Template_29]] - document - .agents/agents/atlas.md
-- [[User Prompt Template — OKE Channel_5]] - document - .agents/agents/atlas.md
+- [[Atlas — Curriculum Architect_9]] - document - .agents/skills/atlas/SKILL.md
+- [[CPA Curriculum Frontmatter Addition_6]] - document - .agents/skills/atlas/SKILL.md
+- [[Coverage Types_6]] - document - .agents/skills/atlas/SKILL.md
+- [[Episode Closing_6]] - document - .agents/skills/atlas/SKILL.md
+- [[Exam Weight Integration_6]] - document - .agents/skills/atlas/SKILL.md
+- [[Gleim Unit Mapping_6]] - document - .agents/skills/atlas/SKILL.md
+- [[Input Requirements_78]] - document - .agents/skills/atlas/SKILL.md
+- [[Mandatory Acronym Expansion_6]] - document - .agents/skills/atlas/SKILL.md
+- [[OKE Channel — CPA Exam Context_6]] - document - .agents/skills/atlas/SKILL.md
+- [[Output Format_120]] - document - .agents/skills/atlas/SKILL.md
+- [[Persona_62]] - document - .agents/skills/atlas/SKILL.md
+- [[Quality Checklist_70]] - document - .agents/skills/atlas/SKILL.md
+- [[Role_287]] - document - .agents/skills/atlas/SKILL.md
+- [[System Prompt_62]] - document - .agents/skills/atlas/SKILL.md
+- [[User Prompt Template_30]] - document - .agents/skills/atlas/SKILL.md
+- [[User Prompt Template — OKE Channel_6]] - document - .agents/skills/atlas/SKILL.md
+- [[atlasSKILL]] - document - .agents/skills/atlas/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

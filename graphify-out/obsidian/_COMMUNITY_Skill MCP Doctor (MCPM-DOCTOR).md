@@ -23,8 +23,8 @@ members: 19
 - [[Issue npx not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 - [[Issue uvx not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 - [[Output Format_82]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_102]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Role_167]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_100]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Role_166]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 - [[When to Invoke_14]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 

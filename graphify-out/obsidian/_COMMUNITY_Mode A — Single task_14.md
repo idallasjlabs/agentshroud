@@ -15,7 +15,7 @@ members: 24
 - [[Mode A — Single task_15]] - document - .opencode/agents/i-odev.md
 - [[Mode B — Comprehensive review sweep_17]] - document - .opencode/agents/i-odev.md
 - [[Reviewers and fixer available to you_15]] - document - .opencode/agents/i-odev.md
-- [[Role_221]] - document - .opencode/agents/i-odev.md
+- [[Role_220]] - document - .opencode/agents/i-odev.md
 - [[Skill OpenClaw Dev Workflow (ODEV)_7]] - document - .opencode/agents/i-odev.md
 - [[Step 1 — Sync and confirm clean state_15]] - document - .opencode/agents/i-odev.md
 - [[Step 10 — Notify the owner_15]] - document - .opencode/agents/i-odev.md

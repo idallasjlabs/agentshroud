@@ -25,7 +25,7 @@ members: 21
 - [[Post-Deployment Verification_7]] - document - .opencode/agents/i-ps.md
 - [[Pre-Deployment Checklist_7]] - document - .opencode/agents/i-ps.md
 - [[Resume After Testing (MANDATORY)_7]] - document - .opencode/agents/i-ps.md
-- [[Role_243]] - document - .opencode/agents/i-ps.md
+- [[Role_242]] - document - .opencode/agents/i-ps.md
 - [[Short-Term (15 min – 24 hr)_7]] - document - .opencode/agents/i-ps.md
 - [[Sign-Off_7]] - document - .opencode/agents/i-ps.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_7]] - document - .opencode/agents/i-ps.md

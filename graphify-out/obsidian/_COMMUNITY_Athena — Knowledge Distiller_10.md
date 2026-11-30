@@ -14,7 +14,7 @@ members: 12
 - [[Output Format_97]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
 - [[Persona_50]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
 - [[Quality Checklist_58]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Role_240]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
+- [[Role_239]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
 - [[System Prompt_50]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
 - [[User Prompt Template_20]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
 - [[cheatsheet_8]] - document - docker/config/openclaw/skills/i-athena/SKILL.md

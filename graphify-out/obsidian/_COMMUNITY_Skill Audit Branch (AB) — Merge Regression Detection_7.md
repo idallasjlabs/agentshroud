@@ -14,7 +14,7 @@ members: 15
 - [[Guardrails_28]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Invocation Forms_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Jira  PR Comment Format_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Role_205]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Role_204]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Step 1 — Verify the script exists_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 - [[Step 2 — Determine the target_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md

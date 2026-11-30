@@ -15,7 +15,7 @@ members: 9
 - [[Mandatory Workflow  (10 steps)_5]] - document - .agents/skills/i-gg/SKILL.md
 - [[Protected Branch_5]] - document - .agents/skills/i-gg/SKILL.md
 - [[REFUSE These_5]] - document - .agents/skills/i-gg/SKILL.md
-- [[Role_276]] - document - .agents/skills/i-gg/SKILL.md
+- [[Role_275]] - document - .agents/skills/i-gg/SKILL.md
 - [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - document - .agents/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)

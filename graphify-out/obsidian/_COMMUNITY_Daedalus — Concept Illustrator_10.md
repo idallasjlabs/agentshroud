@@ -13,7 +13,7 @@ members: 11
 - [[Output Format_101]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[Persona_52]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[Quality Checklist_60]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Role_247]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Role_246]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[System Prompt_52]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[architecture.puml (PlantUML)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 - [[diagramsREADME_8]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md

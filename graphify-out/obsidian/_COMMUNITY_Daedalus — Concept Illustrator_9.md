@@ -13,7 +13,7 @@ members: 11
 - [[Output Format_100]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 - [[Persona_51]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 - [[Quality Checklist_59]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Role_246]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Role_245]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 - [[System Prompt_51]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 - [[architecture.puml (PlantUML)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 - [[diagramsREADME_7]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md

@@ -10,8 +10,8 @@ members: 5
 ## Members
 - [[dot-agentsskillsi-mcREADME]] - document - .agents/skills/i-mc/README.md
 - [[GSDE&G Development Master Checklist (MC)]] - document - .agents/skills/i-mc/README.md
-- [[Purpose_104]] - document - .agents/skills/i-mc/README.md
-- [[Related Skills_34]] - document - .agents/skills/i-mc/README.md
+- [[Purpose_105]] - document - .agents/skills/i-mc/README.md
+- [[Related Skills_35]] - document - .agents/skills/i-mc/README.md
 - [[Usage_45]] - document - .agents/skills/i-mc/README.md
 
 ## Live Query (requires Dataview plugin)

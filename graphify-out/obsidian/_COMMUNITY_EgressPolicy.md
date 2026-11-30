@@ -12,7 +12,7 @@ members: 47
 - [[dot-matches_ip()]] - code - gateway/security/egress_filter.py
 - [[dot-matches_port()]] - code - gateway/security/egress_filter.py
 - [[dot-set_agent_policy()]] - code - gateway/security/egress_filter.py
-- [[dot-setup_method()_7]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_6]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
@@ -65,22 +65,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 16 edges to [[_COMMUNITY_EgressAction]]
-- 10 edges to [[_COMMUNITY_EgressFilter]]
-- 6 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 12 edges to [[_COMMUNITY_EgressFilter]]
 - 6 edges to [[_COMMUNITY__make_filter]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
+- 4 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_deep_security_test]]
-- 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 2 edges to [[_COMMUNITY_MetadataGuard]]
+- 2 edges to [[_COMMUNITY_TestEgressFilter]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
 - 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
 
 ## Top bridge nodes
-- [[EgressPolicy]] - degree 58, connects to 14 communities
+- [[EgressPolicy]] - degree 58, connects to 13 communities
 - [[TestEgressSSRF]] - degree 14, connects to 3 communities
 - [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - degree 4, connects to 2 communities
 - [[dot-test_connect_proxy_policy_allows_smtp_mail_me_587()]] - degree 4, connects to 2 communities

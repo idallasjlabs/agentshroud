@@ -21,7 +21,7 @@ members: 19
 - [[HTML  CSS Brand Variables_6]] - document - .omp/agents/i-bs.md
 - [[Patterns by Output Type_6]] - document - .omp/agents/i-bs.md
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - document - .omp/agents/i-bs.md
-- [[Role_264]] - document - .omp/agents/i-bs.md
+- [[Role_263]] - document - .omp/agents/i-bs.md
 - [[Rules_65]] - document - .omp/agents/i-bs.md
 - [[Skill Branding Specialist (BS)_6]] - document - .omp/agents/i-bs.md
 - [[Typography Scale_6]] - document - .omp/agents/i-bs.md

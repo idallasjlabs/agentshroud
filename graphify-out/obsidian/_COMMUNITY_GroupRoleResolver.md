@@ -8,7 +8,7 @@ members: 65
 **Members:** 65 nodes
 
 ## Members
-- [[dot-__init__()_112]] - code - gateway/security/group_rbac.py
+- [[dot-__init__()_108]] - code - gateway/security/group_rbac.py
 - [[dot-can_use_high_risk()]] - code - gateway/security/group_rbac.py
 - [[dot-get_all_roles()]] - code - gateway/security/group_rbac.py
 - [[dot-get_role()]] - code - gateway/security/group_rbac.py
@@ -40,7 +40,7 @@ members: 65
 - [[dot-test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
 - [[dot-test_set_role_updates_existing_entry()]] - code - gateway/tests/test_group_rbac.py
 - [[An invalid role string in the map falls back to READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Enum_28]] - code
+- [[Enum_29]] - code
 - [[Group-context RBAC — per-member role resolution for Telegram group workspaces.…]] - rationale - gateway/security/group_rbac.py
 - [[GroupRole]] - code - gateway/security/group_rbac.py
 - [[GroupRoleResolver]] - code - gateway/security/group_rbac.py
@@ -64,13 +64,13 @@ members: 65
 - [[TestOwnerGroupContext]] - code - gateway/tests/test_group_rbac.py
 - [[acl_config()]] - code - gateway/tests/test_group_rbac.py
 - [[enforcer()_1]] - code - gateway/tests/test_group_rbac.py
-- [[fixture_90]] - code
+- [[fixture_86]] - code
 - [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
 - [[group_rbac.py]] - code - gateway/security/group_rbac.py
 - [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
 - [[rbac()_5]] - code - gateway/tests/test_group_rbac.py
 - [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
-- [[str_12]] - code
+- [[str_13]] - code
 - [[teams()_4]] - code - gateway/tests/test_group_rbac.py
 - [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
 
@@ -83,15 +83,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_RBACConfig]]
+- 5 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 4 edges to [[_COMMUNITY_TestGroupRoleResolver]]
 - 3 edges to [[_COMMUNITY_TeamsConfig]]
-- 3 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 2 edges to [[_COMMUNITY_TestGroupRoleResolver]]
-- 2 edges to [[_COMMUNITY_test_tool_acl.py]]
-- 1 edge to [[_COMMUNITY_TestReadOnlyMemberGroupContext]]
-- 1 edge to [[_COMMUNITY_TestMemberGroupContext]]
 
 ## Top bridge nodes
-- [[test_group_rbac.py]] - degree 21, connects to 7 communities
+- [[test_group_rbac.py]] - degree 21, connects to 4 communities
 - [[GroupRole]] - degree 14, connects to 3 communities
 - [[GroupRoleResolver]] - degree 27, connects to 1 community
 - [[group_rbac.py]] - degree 6, connects to 1 community

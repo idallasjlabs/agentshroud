@@ -16,7 +16,7 @@ members: 10
 - [[Available MCP Servers_4]] - document - .omp/agents/i-mcpm.md
 - [[Common Errors_3]] - document - .omp/agents/i-mcpm.md
 - [[MCP Troubleshooting_3]] - document - .omp/agents/i-mcpm.md
-- [[Role_74]] - document - .omp/agents/i-mcpm.md
+- [[Role_73]] - document - .omp/agents/i-mcpm.md
 - [[Skill MCP Tools Usage (MCP-TOOLS)_4]] - document - .omp/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)

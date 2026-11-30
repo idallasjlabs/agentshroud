@@ -12,7 +12,7 @@ tags:
 # VersionRequest
 
 ## Connections
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
+- [[BaseModel_14]] - `inherits` [EXTRACTED]
 - [[Request for version change operations.]] - `rationale_for` [EXTRACTED]
 - [[downgrade_version()]] - `references` [EXTRACTED]
 - [[review_version()]] - `references` [EXTRACTED]

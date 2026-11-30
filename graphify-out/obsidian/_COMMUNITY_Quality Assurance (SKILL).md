@@ -19,9 +19,9 @@ members: 19
 - [[Quality Assurance (QA)_1]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[Quality Assurance (README)]] - document - .agents/skills/i-qa/README.md
 - [[Quality Assurance (SKILL)]] - document - .agents/skills/i-qa/SKILL.md
-- [[Related Skills_19]] - document - .agents/skills/i-qa/README.md
-- [[Related Skills_20]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Related Skills_21]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Related Skills_20]] - document - .agents/skills/i-qa/README.md
+- [[Related Skills_21]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Related Skills_22]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[Usage_22]] - document - .agents/skills/i-qa/README.md
 - [[Usage_23]] - document - docker/config/hermes/skills/i-ps/README.md
 - [[Usage_24]] - document - docker/config/hermes/skills/i-qa/README.md

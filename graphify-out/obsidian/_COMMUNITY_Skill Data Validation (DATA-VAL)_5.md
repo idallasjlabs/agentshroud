@@ -14,7 +14,7 @@ members: 10
 - [[3. Data Quality Checks_5]] - document - .agents/skills/i-data/SKILL.md
 - [[4. Cross-Site Comparison_5]] - document - .agents/skills/i-data/SKILL.md
 - [[Critical Cost Control_5]] - document - .agents/skills/i-data/SKILL.md
-- [[Role_259]] - document - .agents/skills/i-data/SKILL.md
+- [[Role_258]] - document - .agents/skills/i-data/SKILL.md
 - [[Skill Data Validation (DATA-VAL)_5]] - document - .agents/skills/i-data/SKILL.md
 - [[Test Data Validation Pattern_5]] - document - .agents/skills/i-data/SKILL.md
 - [[Validation Layers_5]] - document - .agents/skills/i-data/SKILL.md

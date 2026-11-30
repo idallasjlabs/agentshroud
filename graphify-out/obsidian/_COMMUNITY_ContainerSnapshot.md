@@ -9,7 +9,7 @@ members: 22
 
 ## Members
 - [[dot-config_hash()]] - code - gateway/security/drift_detector.py
-- [[dot-setup_method()_11]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_12]] - code - gateway/tests/test_security_hardening.py
 - [[dot-teardown_method()_2]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_acknowledge_alert()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_alerts_persisted()]] - code - gateway/tests/test_security_hardening.py
@@ -26,7 +26,7 @@ members: 22
 - [[dot-test_removed_capability()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_seccomp_drift()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_set_and_get_baseline()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-to_dict()_4]] - code - gateway/security/drift_detector.py
+- [[dot-to_dict()_5]] - code - gateway/security/drift_detector.py
 - [[ContainerSnapshot]] - code - gateway/security/drift_detector.py
 - [[SHA-256 hash of the config for quick comparison.]] - rationale - gateway/security/drift_detector.py
 - [[TestDriftDetector]] - code - gateway/tests/test_security_hardening.py
@@ -45,11 +45,11 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_AgentRegistry]]
 - 2 edges to [[_COMMUNITY_TestConcurrency]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_PromptGuard]]
 - 1 edge to [[_COMMUNITY_AlertDispatcher]]
 
 ## Top bridge nodes
 - [[ContainerSnapshot]] - degree 37, connects to 9 communities
 - [[TestDriftDetector]] - degree 20, connects to 2 communities
-- [[dot-setup_method()_11]] - degree 3, connects to 1 community
+- [[dot-setup_method()_12]] - degree 3, connects to 1 community

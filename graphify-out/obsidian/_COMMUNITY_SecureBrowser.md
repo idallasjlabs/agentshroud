@@ -8,7 +8,7 @@ members: 45
 **Members:** 45 nodes
 
 ## Members
-- [[dot-__init__()_68]] - code - .agents/skills/browser/scripts/browse.py
+- [[dot-__init__()_70]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-_classify_risk()]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-_domain_matches()]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-_init_browser()]] - code - .agents/skills/browser/scripts/browse.py
@@ -19,7 +19,7 @@ members: 45
 - [[dot-_take_screenshot()]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-_validate_url()]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-click()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-close()_2]] - code - .agents/skills/browser/scripts/browse.py
+- [[dot-close()_3]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-extract()]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-fill_field()]] - code - .agents/skills/browser/scripts/browse.py
 - [[dot-get_audit_log()_5]] - code - .agents/skills/browser/scripts/browse.py
@@ -30,7 +30,7 @@ members: 45
 - [[Classify action risk level Security Determines if approval is needed]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Clean up browser resources]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Click an element Security Risk classification for destructive actions]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Enum_20]] - code
+- [[Enum_19]] - code
 - [[Exception_5]] - code
 - [[Extract data from page Security No credential extraction allowed]] - rationale - .agents/skills/browser/scripts/browse.py
 - [[Fill a single form field Security Risk classification, approval for sensitive…]] - rationale - .agents/skills/browser/scripts/browse.py
