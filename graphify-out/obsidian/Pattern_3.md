@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestHeuristicClassifier"
+community: "OutputCanary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHeuristicClassifier
+  - community/OutputCanary
 ---
 
 # Pattern
 
 ## Connections
-- [[dot-_score_signal()]] - `references` [EXTRACTED]
+- [[dot-_create_detection_patterns()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/OutputCanary

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: "LogSanitizer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/LogSanitizer
 ---
 
 # Pattern
 
 ## Connections
-- [[dot-_create_detection_patterns()]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

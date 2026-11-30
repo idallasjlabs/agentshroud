@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalQueueConfig (5)"
+community: "TestKillSwitchVerification"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalQueueConfig_5
+  - community/TestKillSwitchVerification
 ---
 
 # Path
 
 ## Connections
-- [[_read_env()]] - `references` [EXTRACTED]
-- [[_run_switch()]] - `references` [EXTRACTED]
+- [[dot-_make_monitor()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig_5
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchVerification

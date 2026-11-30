@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "rationale"
-community: "AgentTarget"
+community: "ForwardRequest"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ForwardRequest
 ---
 
 # Message forwarding routes. Core message forwarding endpoints: -…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[forward.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest

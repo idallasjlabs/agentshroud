@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "clamav_scanner.py"
+community: "test_lifespan_prune.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/clamav_scannerpy
+  - community/test_lifespan_prunepy
 ---
 
 # Path
 
 ## Connections
-- [[save_report()_1]] - `references` [EXTRACTED]
+- [[_make_md()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/clamav_scannerpy
+#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy

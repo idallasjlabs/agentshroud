@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "MiddlewareResult"
+community: "MiddlewareManager"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/MiddlewareManager
 ---
 
 # MiddlewareResult
@@ -33,4 +33,4 @@ tags:
 - [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

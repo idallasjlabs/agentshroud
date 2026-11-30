@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "test_cron_jobs_prompts.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/test_cron_jobs_promptspy
 ---
 
 # Path
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[_load_jobs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/test_cron_jobs_promptspy

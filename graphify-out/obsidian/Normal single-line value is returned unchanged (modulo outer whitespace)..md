@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_utils_secrets.py"
 type: "rationale"
-community: "secrets.py"
+community: "read_secret"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/secretspy
+  - community/read_secret
 ---
 
 # Normal single-line value is returned unchanged (modulo outer whitespace).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_clean_single_line()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/secretspy
+#graphify/rationale #graphify/EXTRACTED #community/read_secret

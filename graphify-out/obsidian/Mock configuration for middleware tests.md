@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "ingest_api/models.py"
 location: "L299"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/modelspy
 ---
 
 # Mock configuration for middleware tests
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-mock_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy

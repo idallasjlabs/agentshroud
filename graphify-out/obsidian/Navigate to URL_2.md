@@ -12,6 +12,6 @@ tags:
 # Navigate to URL
 
 ## Connections
-- [[Usage_101]] - `contains` [EXTRACTED]
+- [[Usage_98]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

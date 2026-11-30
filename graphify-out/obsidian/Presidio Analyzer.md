@@ -17,8 +17,8 @@ tags:
 - [[Configured Entities]] - `contains` [EXTRACTED]
 - [[NLP Backend]] - `contains` [EXTRACTED]
 - [[Purpose_76]] - `contains` [EXTRACTED]
-- [[Related Notes_40]] - `contains` [EXTRACTED]
-- [[Where Used_2]] - `contains` [EXTRACTED]
+- [[Related Notes_39]] - `contains` [EXTRACTED]
+- [[Where Used_1]] - `contains` [EXTRACTED]
 - [[presidio-analyzer]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Presidio_Analyzer

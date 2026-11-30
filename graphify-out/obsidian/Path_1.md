@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_run"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/triage-cve-mitigationspy
 ---
 
 # Path
 
 ## Connections
-- [[_versions_file()]] - `references` [EXTRACTED]
+- [[_rel()]] - `references` [EXTRACTED]
+- [[gap_report_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

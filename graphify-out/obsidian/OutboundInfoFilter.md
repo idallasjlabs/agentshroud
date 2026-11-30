@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "OutboundInfoFilter"
+community: "TestOutboundInfoFilter"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutboundInfoFilter
+  - community/TestOutboundInfoFilter
 ---
 
 # OutboundInfoFilter
 
 ## Connections
-- [[dot-__init__()_56]] - `method` [EXTRACTED]
+- [[dot-__init__()_22]] - `method` [EXTRACTED]
 - [[dot-_classify_response_risk()]] - `method` [EXTRACTED]
 - [[dot-_compile_patterns()]] - `method` [EXTRACTED]
 - [[dot-_is_allowed_for_trust()]] - `method` [EXTRACTED]
 - [[dot-filter_response()_2]] - `method` [EXTRACTED]
 - [[dot-get_stats()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_18]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_19]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_31]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_8]] - `calls` [EXTRACTED]
 - [[dot-test_custom_patterns()]] - `calls` [EXTRACTED]
 - [[dot-test_initialization_with_config()]] - `calls` [EXTRACTED]
 - [[dot-test_monitor_mode()]] - `calls` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[test_outbound_filter.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

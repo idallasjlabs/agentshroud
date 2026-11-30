@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_setup_store_one_cli.py"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_setup_store_one_clipy
+  - community/middlewarepy
 ---
 
 # Path
 
 ## Connections
-- [[_run()_6]] - `references` [EXTRACTED]
+- [[dot-__init__()_40]] - `references` [EXTRACTED]
+- [[dot-_compute_file_hash()]] - `references` [EXTRACTED]
+- [[dot-_detect_modification_source()]] - `references` [EXTRACTED]
+- [[dot-scan_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

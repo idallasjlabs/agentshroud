@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "plan_remediation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/plan_remediation
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_153]] - `references` [EXTRACTED]
+- [[read_pin()]] - `references` [EXTRACTED]
+- [[write_pin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

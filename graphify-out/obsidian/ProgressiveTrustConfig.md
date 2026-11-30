@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "TrustLevel"
+community: "ProgressiveTrustConfig"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/ProgressiveTrustConfig
 ---
 
 # ProgressiveTrustConfig
 
 ## Connections
-- [[dot-__init__()_103]] - `references` [EXTRACTED]
+- [[dot-__init__()_220]] - `references` [EXTRACTED]
 - [[dot-get_next_trust_level()]] - `method` [EXTRACTED]
 - [[dot-get_previous_trust_level()]] - `method` [EXTRACTED]
 - [[dot-get_trust_level_order()]] - `method` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[trust_manager()_3]] - `uses` [INFERRED]
 - [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

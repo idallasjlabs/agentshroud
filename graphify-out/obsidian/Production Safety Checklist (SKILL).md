@@ -14,7 +14,7 @@ tags:
 - [[Incident Response (SKILL)]] - `semantically_similar_to` [INFERRED]
 - [[Purpose_69]] - `contains` [EXTRACTED]
 - [[Quality Assurance (SKILL)]] - `semantically_similar_to` [INFERRED]
-- [[Related Skills_20]] - `contains` [EXTRACTED]
+- [[Related Skills_21]] - `contains` [EXTRACTED]
 - [[Usage_23]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 

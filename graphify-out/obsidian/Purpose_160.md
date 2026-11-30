@@ -1,18 +1,18 @@
 ---
-source_file: ".agents/skills/i-tdd/README.md"
+source_file: ".agents/skills/i-pm/README.md"
 type: "document"
-community: "Test-Driven Development README"
+community: "Project Management (SKILL)"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Test-Driven_Development_README
+  - community/Project_Management_SKILL
 ---
 
 # Purpose
 
 ## Connections
-- [[Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
-- [[Test-Driven Development README]] - `contains` [EXTRACTED]
+- [[Project Management (PM)_2]] - `contains` [EXTRACTED]
+- [[Project Management (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README
+#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL
