@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_round2_hardening.py"
+source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "GitGuard"
-location: "L62"
+community: "ProgressiveTrustConfig"
+location: "L345"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/ProgressiveTrustConfig
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[GitGuard]] - `calls` [EXTRACTED]
-- [[TestGitGuardDefaultEnforce]] - `method` [EXTRACTED]
+- [[TestEnforcementMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

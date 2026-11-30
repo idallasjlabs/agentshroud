@@ -12,6 +12,6 @@ tags:
 # .test_consent_framework_loads()
 
 ## Connections
-- [[TestAuth]] - `method` [EXTRACTED]
+- [[TestAuth_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAuth

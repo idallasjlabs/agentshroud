@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_egress_enforce.py"
 type: "code"
-community: "test_memory_lifecycle.py"
-location: "L35"
+community: "TestEgressFilterConfig"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/TestEgressFilterConfig
 ---
 
 # .test_default_config()
 
 ## Connections
-- [[MemoryIntegrityConfig]] - `calls` [EXTRACTED]
+- [[EgressFilterConfig]] - `calls` [EXTRACTED]
 - [[Test default configuration values._3]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryIntegrityConfig]] - `method` [EXTRACTED]
+- [[TestEgressFilterConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/code #graphify/EXTRACTED #community/TestEgressFilterConfig

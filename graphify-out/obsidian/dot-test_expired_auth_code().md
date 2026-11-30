@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "TestSingleUseGrants"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/TestSingleUseGrants
 ---
 
 # .test_expired_auth_code()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSingleUseGrants]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/TestSingleUseGrants

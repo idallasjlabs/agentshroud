@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "SOCWebSocketHandler"
+community: "_coerce_to_ws_event"
 location: "L691"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/_coerce_to_ws_event
 ---
 
 # .test_fan_out_honours_edge_subscription()
@@ -18,4 +18,4 @@ tags:
 - [[_send()_1]] - `indirect_call` [INFERRED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

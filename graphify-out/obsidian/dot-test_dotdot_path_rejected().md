@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "hermes_dashboard_ws_proxy"
+community: "TestHermesDashboardPathTraversal"
 location: "L373"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/TestHermesDashboardPathTraversal
 ---
 
 # .test_dotdot_path_rejected()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHermesDashboardPathTraversal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/TestHermesDashboardPathTraversal

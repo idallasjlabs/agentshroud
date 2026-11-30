@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestFileSandbox"
+community: "TestContextGuard"
 location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/TestContextGuard
 ---
 
 # .test_conversation_history_manipulation()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestContextGuard_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/TestContextGuard

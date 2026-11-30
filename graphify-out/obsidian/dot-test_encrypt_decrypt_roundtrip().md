@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "KeyVault"
+community: "lifespan.py"
 location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/lifespanpy
 ---
 
 # .test_encrypt_decrypt_roundtrip()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCryptography]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

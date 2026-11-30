@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_encoding_detected_on_getUpdates"
+community: "test_telegram_proxy_inbound.py"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_encoding_detected_on_getUpdates
+  - community/test_telegram_proxy_inboundpy
 ---
 
 # .test_encoding_detected_on_getUpdates()
@@ -18,6 +18,6 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_encoding_detected_on_getUpdates
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy

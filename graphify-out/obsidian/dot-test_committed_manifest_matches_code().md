@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "TestManifest"
-location: "L139"
+community: "FakeKeychain"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestManifest
+  - community/FakeKeychain
 ---
 
 # .test_committed_manifest_matches_code()
@@ -15,4 +15,4 @@ tags:
 - [[TestManifest]] - `method` [EXTRACTED]
 - [[The signed manifest in config must describe exactly the shipped descriptors.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestManifest
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_sanitizer"
+community: ".test_generic_sessions_spawn_json_is_rewritten"
 location: "L530"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/test_generic_sessions_spawn_json_is_rewritten
 ---
 
 # .test_generic_sessions_spawn_json_is_rewritten()
@@ -15,6 +15,6 @@ tags:
 - [[Generic session spawn JSON should be rewritten, not shown raw.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/test_generic_sessions_spawn_json_is_rewritten
