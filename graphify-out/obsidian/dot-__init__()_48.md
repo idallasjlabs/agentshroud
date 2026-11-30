@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "TestPresidioPathContract"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/TestPresidioPathContract
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[_FakeRecognizerResult_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract

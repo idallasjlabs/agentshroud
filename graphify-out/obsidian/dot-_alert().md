@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "EdgeCallPipeline"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/EdgeCallPipeline
 ---
 
 # ._alert()
@@ -17,4 +17,4 @@ tags:
 - [[EdgePrincipal]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

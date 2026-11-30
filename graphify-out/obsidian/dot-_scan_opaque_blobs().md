@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "SkillGuard"
+community: "ScanResult"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/ScanResult
 ---
 
 # ._scan_opaque_blobs()
 
 ## Connections
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
+- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
 - [[Finding]] - `calls` [EXTRACTED]
 - [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - `rationale_for` [EXTRACTED]
-- [[ScanResult_1]] - `references` [EXTRACTED]
+- [[ScanResult]] - `references` [EXTRACTED]
 - [[SkillGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L57"
+community: "test_progressive_lockdown.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/test_progressive_lockdownpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Facade_1]] - `method` [EXTRACTED]
+- [[FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

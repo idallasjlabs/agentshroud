@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/auth.py"
+source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "RateLimiter"
-location: "L37"
+community: "EgressEvent"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/EgressEvent
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args max_requests Maximum requests allowed in the time window window_seconds…]] - `rationale_for` [EXTRACTED]
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[EgressMonitor]] - `method` [EXTRACTED]
+- [[EgressMonitorConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

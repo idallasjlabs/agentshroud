@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/dns_blocklist.py"
+source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "DNSBlocklist"
-location: "L64"
+community: "MCPInspector"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/MCPInspector
 ---
 
 # .__init__()
 
 ## Connections
-- [[DNSBlocklist]] - `method` [EXTRACTED]
-- [[Path_65]] - `references` [EXTRACTED]
+- [[MCPInspector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

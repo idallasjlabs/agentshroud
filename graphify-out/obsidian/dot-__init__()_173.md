@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_jwt.py"
+source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L31"
+community: "IntelReportStore"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/IntelReportStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[Clock_1]] - `method` [EXTRACTED]
+- [[IntelReportStore]] - `method` [EXTRACTED]
+- [[Path_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

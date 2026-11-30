@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "._append_audit_event"
+community: "test_mfa_guard.py"
 location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_append_audit_event
+  - community/test_mfa_guardpy
 ---
 
 # ._persist_pending_store()
@@ -19,4 +19,4 @@ tags:
 - [[ApprovalQueue]] - `method` [EXTRACTED]
 - [[Persist queue items to disk for restart durability (best effort). Uses atomic…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_append_audit_event
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

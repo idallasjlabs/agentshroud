@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "outbound_filter.py"
+community: "TestOutboundInfoFilter"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/TestOutboundInfoFilter
 ---
 
 # ._classify_response_risk()
@@ -17,4 +17,4 @@ tags:
 - [[FilterMatch]] - `references` [EXTRACTED]
 - [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

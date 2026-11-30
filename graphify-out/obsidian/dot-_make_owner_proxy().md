@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "TestParseModeStrippedAfterPIIRedaction"
 location: "L4347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/TestParseModeStrippedAfterPIIRedaction
 ---
 
 # ._make_owner_proxy()
@@ -19,4 +19,4 @@ tags:
 - [[Return a TelegramAPIProxy configured with a mock owner RBAC.]] - `rationale_for` [EXTRACTED]
 - [[TestParseModeStrippedAfterPIIRedaction]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/TestParseModeStrippedAfterPIIRedaction

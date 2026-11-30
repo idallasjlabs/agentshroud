@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "TelegramAPIProxy"
+community: "._filter_outbound"
 location: "L3754"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/_filter_outbound
 ---
 
 # ._handle_outbound_tool_calls()
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
 - [[dot-_extract_embedded_tool_call_json()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
 - [[dot-_parse_tool_call_json()]] - `calls` [EXTRACTED]
 - [[dot-_quarantine_outbound_block()]] - `calls` [EXTRACTED]
 - [[dot-_resolve_collaborator_mode()]] - `calls` [EXTRACTED]
 - [[dot-_trigger_web_fetch_approval()]] - `calls` [EXTRACTED]
 - [[dot-_trigger_web_search_log()]] - `calls` [EXTRACTED]
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_5]] - `references` [EXTRACTED]
 - [[Intercept leaked raw tool-call JSON in outbound text. Shared by the JSON and…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/_filter_outbound

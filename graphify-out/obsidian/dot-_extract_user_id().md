@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: ".process_request"
+community: "MiddlewareManager"
 location: "L1019"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/process_request
+  - community/MiddlewareManager
 ---
 
 # ._extract_user_id()
@@ -17,4 +17,4 @@ tags:
 - [[Extract user ID from request data.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/process_request
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

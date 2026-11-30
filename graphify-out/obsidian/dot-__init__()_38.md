@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L66"
+community: "test_cross_bot_trust_ledger.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_Svc]] - `method` [EXTRACTED]
+- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
+- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

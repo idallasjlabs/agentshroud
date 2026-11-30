@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
 community: "A2AProxy"
-location: "L446"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[_Event]] - `method` [EXTRACTED]
+- [[HermesA2AForwarder]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "._append_audit_event"
+community: "test_mfa_guard.py"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_append_audit_event
+  - community/test_mfa_guardpy
 ---
 
 # ._append_audit_event()
@@ -15,8 +15,8 @@ tags:
 - [[dot-_expire_stale()]] - `calls` [EXTRACTED]
 - [[dot-decide()_1]] - `calls` [EXTRACTED]
 - [[dot-submit()_1]] - `calls` [EXTRACTED]
-- [[Any_87]] - `references` [EXTRACTED]
+- [[Any_86]] - `references` [EXTRACTED]
 - [[ApprovalQueue]] - `method` [EXTRACTED]
 - [[Best-effort JSONL persistence for queue lifecycle events.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_append_audit_event
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

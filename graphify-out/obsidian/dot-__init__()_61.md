@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "ReportIntegrityError"
-location: "L205"
+community: "AuditExportConfig"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/AuditExportConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Path_23]] - `references` [EXTRACTED]
+- [[dot-_default_jsonld_context()]] - `calls` [EXTRACTED]
+- [[AuditExportConfig_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/AuditExportConfig

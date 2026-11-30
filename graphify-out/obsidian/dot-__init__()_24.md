@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "_FakeBus"
-location: "L605"
+community: "make_proxy"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeBus
+  - community/make_proxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeBus]] - `method` [EXTRACTED]
+- [[Exception_1]] - `references` [EXTRACTED]
+- [[FakeConn]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeBus
+#graphify/code #graphify/EXTRACTED #community/make_proxy

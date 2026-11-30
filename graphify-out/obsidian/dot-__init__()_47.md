@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "middleware.py"
-location: "L39"
+community: "TokenValidator"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TokenValidator
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

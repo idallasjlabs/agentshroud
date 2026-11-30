@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/proxy/slack_proxy.py"
+source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "code"
 community: "SlackAPIProxy"
-location: "L65"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[SlackAPIProxy]] - `method` [EXTRACTED]
+- [[_RaisingRedactionResult]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SlackAPIProxy

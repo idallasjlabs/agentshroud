@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "MultiTurnTracker"
+community: "SessionContext"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/SessionContext
 ---
 
 # ._add_disclosure_event()
@@ -21,4 +21,4 @@ tags:
 - [[MultiTurnTracker]] - `method` [EXTRACTED]
 - [[SessionContext_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/SessionContext

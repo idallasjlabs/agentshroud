@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/subagent_monitor.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "test_all_modules_enforce.py"
-location: "L67"
+community: "KillSwitchError"
+location: "L964"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/KillSwitchError
 ---
 
 # .__init__()
 
 ## Connections
-- [[SubagentMonitor]] - `method` [EXTRACTED]
-- [[SubagentMonitorConfig]] - `references` [EXTRACTED]
+- [[dot-__init__()_64]] - `calls` [EXTRACTED]
+- [[dot-__init__()_65]] - `calls` [EXTRACTED]
+- [[SkillGuardBlocked]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchError

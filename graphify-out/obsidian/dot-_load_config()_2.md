@@ -15,6 +15,6 @@ tags:
 - [[dot-__init__()_78]] - `calls` [EXTRACTED]
 - [[Load security configuration_2]] - `rationale_for` [EXTRACTED]
 - [[SecureBrowser_2]] - `method` [EXTRACTED]
-- [[SecurityConfig_3]] - `calls` [EXTRACTED]
+- [[SecurityConfig_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser
