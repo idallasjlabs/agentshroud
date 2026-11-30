@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "test_key_rotation.py"
+community: "TestKeyRotationWorkflow"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/TestKeyRotationWorkflow
 ---
 
 # Test validator registration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_register_validator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestKeyRotationWorkflow

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TestFromAnomalyAlert"
+community: "Severity"
 location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFromAnomalyAlert
+  - community/Severity
 ---
 
 # TestFromAnomalyAlert
@@ -18,4 +18,4 @@ tags:
 - [[Severity]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFromAnomalyAlert
+#graphify/code #graphify/EXTRACTED #community/Severity

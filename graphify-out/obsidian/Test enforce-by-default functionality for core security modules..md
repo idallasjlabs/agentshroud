@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "rationale"
-community: "PIIConfig"
+community: "PromptGuard"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PromptGuard
 ---
 
 # Test enforce-by-default functionality for core security modules.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_enforce_defaults.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

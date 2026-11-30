@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "PromptGuard"
 location: "L139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # Test stats calculation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_get_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

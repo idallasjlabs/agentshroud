@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "TestMultiBotIsolation"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/TestMultiBotIsolation
 ---
 
 # TestInputValidation
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_special_chars_rejected()]] - `method` [EXTRACTED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

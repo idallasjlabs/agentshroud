@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_url_analyzer.py"
 type: "code"
-community: "test_url_analyzer.py"
+community: "URLAnalyzer"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/URLAnalyzer
 ---
 
 # TestBase64Heuristic
@@ -19,4 +19,4 @@ tags:
 - [[Test the _looks_like_base64 helper.]] - `rationale_for` [EXTRACTED]
 - [[test_url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

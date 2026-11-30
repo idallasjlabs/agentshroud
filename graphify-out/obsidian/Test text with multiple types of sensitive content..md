@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "ContextGuard"
+community: "run"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/run
 ---
 
 # Test text with multiple types of sensitive content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_multiple_redactions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/run

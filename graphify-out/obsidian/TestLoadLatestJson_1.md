@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Any"
+community: "get_trivy_summary"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/get_trivy_summary
 ---
 
 # TestLoadLatestJson
@@ -21,4 +21,4 @@ tags:
 - [[dot-test_skips_empty_files_returns_next_valid()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/get_trivy_summary

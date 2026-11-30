@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "ContextGuard"
+community: "run"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/run
 ---
 
 # Test that normal content passes through without redaction.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_normal_content_passes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/run

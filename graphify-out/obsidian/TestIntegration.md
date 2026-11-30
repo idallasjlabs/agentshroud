@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "OutboundInfoFilter"
+community: "TestOutboundInfoFilter"
 location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutboundInfoFilter
+  - community/TestOutboundInfoFilter
 ---
 
 # TestIntegration
@@ -18,4 +18,4 @@ tags:
 - [[OutboundInfoFilter]] - `uses` [INFERRED]
 - [[test_outbound_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

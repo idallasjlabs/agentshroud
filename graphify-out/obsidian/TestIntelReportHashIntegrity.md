@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_pipeline.py"
 type: "code"
-community: "TestIntelReportHashIntegrity"
+community: "IntelReportStore"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestIntelReportHashIntegrity
+  - community/IntelReportStore
 ---
 
 # TestIntelReportHashIntegrity
@@ -20,4 +20,4 @@ tags:
 - [[CompetitiveIntelReport]] - `uses` [INFERRED]
 - [[test_intel_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIntelReportHashIntegrity
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

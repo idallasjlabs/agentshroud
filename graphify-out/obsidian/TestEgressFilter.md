@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "EgressFilter"
+community: "TestEgressFilter"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/TestEgressFilter
 ---
 
 # TestEgressFilter
 
 ## Connections
-- [[dot-setup_method()_29]] - `method` [EXTRACTED]
+- [[dot-setup_method()_38]] - `method` [EXTRACTED]
 - [[dot-test_allowed_domain()]] - `method` [EXTRACTED]
 - [[dot-test_allowed_ip()_1]] - `method` [EXTRACTED]
 - [[dot-test_allowed_specific_ip()]] - `method` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[EgressPolicy]] - `uses` [INFERRED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/TestEgressFilter

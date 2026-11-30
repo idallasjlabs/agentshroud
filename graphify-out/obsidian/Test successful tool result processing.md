@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "ingest_api/models.py"
 location: "L348"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/modelspy
 ---
 
 # Test successful tool result processing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_process_tool_result_success()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy

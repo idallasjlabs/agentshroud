@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "test_privilege_separation.py"
+community: "TestEdgeCases"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestEdgeCases
 ---
 
 # Test edge cases and potential bypass attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEdgeCases]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestEdgeCases

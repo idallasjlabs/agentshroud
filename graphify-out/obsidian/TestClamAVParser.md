@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "parse_clamscan_output"
+community: "PipelineAction"
 location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_clamscan_output
+  - community/PipelineAction
 ---
 
 # TestClamAVParser
@@ -21,4 +21,4 @@ tags:
 - [[dot-test_parse_signatures()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

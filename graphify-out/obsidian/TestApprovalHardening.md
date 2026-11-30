@@ -12,7 +12,7 @@ tags:
 # TestApprovalHardening
 
 ## Connections
-- [[dot-config()_1]] - `method` [EXTRACTED]
+- [[dot-config()_4]] - `method` [EXTRACTED]
 - [[dot-hardening()]] - `method` [EXTRACTED]
 - [[dot-test_cleanup_old_denied_requests()]] - `method` [EXTRACTED]
 - [[dot-test_cooldown_disabled_when_feature_disabled()]] - `method` [EXTRACTED]
