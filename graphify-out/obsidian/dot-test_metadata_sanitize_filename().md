@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "middleware.py"
+community: "MetadataGuard"
 location: "L652"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/MetadataGuard
 ---
 
 # .test_metadata_sanitize_filename()
@@ -15,4 +15,4 @@ tags:
 - [[MetadataGuard]] - `calls` [EXTRACTED]
 - [[TestNetworkSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

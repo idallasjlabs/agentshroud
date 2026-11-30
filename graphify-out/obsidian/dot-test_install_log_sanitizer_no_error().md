@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_log_sanitizer.py"
 type: "code"
-community: "deep_security_test"
+community: "LogSanitizer"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/LogSanitizer
 ---
 
 # .test_install_log_sanitizer_no_error()
@@ -15,4 +15,4 @@ tags:
 - [[TestLogSanitizer]] - `method` [EXTRACTED]
 - [[install_log_sanitizer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

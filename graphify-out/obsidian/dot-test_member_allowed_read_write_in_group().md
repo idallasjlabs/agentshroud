@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "TestMemberGroupContext"
+community: "TestGroupRoleResolver"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemberGroupContext
+  - community/TestGroupRoleResolver
 ---
 
 # .test_member_allowed_read_write_in_group()
@@ -15,4 +15,4 @@ tags:
 - [[Regular member IS allowed readwrite in group context.]] - `rationale_for` [EXTRACTED]
 - [[TestMemberGroupContext]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemberGroupContext
+#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver
