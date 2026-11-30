@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "PIIConfig"
+community: "ingest_api/models.py"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/modelspy
 ---
 
 # RedactionResult
@@ -23,7 +23,7 @@ tags:
 - [[dot-test_sanitize_dict_with_pii()]] - `calls` [EXTRACTED]
 - [[dot-test_sanitize_string_with_pii()]] - `calls` [EXTRACTED]
 - [[dot-test_tool_specific_configuration()]] - `calls` [EXTRACTED]
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[Result of PII sanitization]] - `rationale_for` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy

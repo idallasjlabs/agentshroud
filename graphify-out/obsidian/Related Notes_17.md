@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
+source_file: "docs/vault/02 - Modules/JavaScript/apply-patches.js.md"
 type: "document"
-community: "Startup Sequence"
-location: "L173"
+community: "apply-patches.js"
+location: "L78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Startup_Sequence
+  - community/apply-patchesjs
 ---
 
 # Related Notes
 
 ## Connections
-- [[Startup Sequence]] - `contains` [EXTRACTED]
+- [[apply-patches.js_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Startup_Sequence
+#graphify/document #graphify/EXTRACTED #community/apply-patchesjs

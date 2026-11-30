@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/apollo.md"
+source_file: ".agents/agents/i-sec.md"
 type: "document"
-community: "Technical Specification"
-location: "L9"
+community: "Skill: Security Review (SEC)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Skill_Security_Review_SEC
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

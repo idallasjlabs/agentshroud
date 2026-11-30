@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "ServiceManager"
+community: "services.py"
 location: "L233"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/servicespy
 ---
 
 # Return ServiceDescriptor for each known container plus internal gateway…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-list_services()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ServiceManager
+#graphify/rationale #graphify/EXTRACTED #community/servicespy

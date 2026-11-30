@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/vulcan.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
 community: "Vulcan — Subject Matter Auditor"
-location: "L10"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

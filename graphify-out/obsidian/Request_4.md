@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_dashboard"
+community: "chat"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_dashboard
+  - community/chat
 ---
 
 # Request
 
 ## Connections
-- [[soc_dashboard()]] - `references` [EXTRACTED]
+- [[chat()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_dashboard
+#graphify/code #graphify/EXTRACTED #community/chat

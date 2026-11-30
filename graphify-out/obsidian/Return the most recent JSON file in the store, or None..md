@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "rationale"
-community: "ReportIntegrityError"
+community: "IntelReportStore"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/IntelReportStore
 ---
 
 # Return the most recent JSON file in the store, or None.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_load_latest_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore

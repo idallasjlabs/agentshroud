@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Purpose_70]] - `contains` [EXTRACTED]
-- [[Related Skills_21]] - `contains` [EXTRACTED]
+- [[Related Skills_22]] - `contains` [EXTRACTED]
 - [[Usage_24]] - `contains` [EXTRACTED]
 - [[hermesskillsi-qaREADME]] - `contains` [EXTRACTED]
 

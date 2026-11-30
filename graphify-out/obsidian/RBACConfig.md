@@ -12,14 +12,14 @@ tags:
 # RBACConfig
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_52]] - `calls` [EXTRACTED]
-- [[dot-__init__()_180]] - `calls` [EXTRACTED]
-- [[dot-__init__()_30]] - `calls` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_50]] - `calls` [EXTRACTED]
 - [[dot-__init__()_181]] - `calls` [EXTRACTED]
-- [[dot-__init__()_31]] - `references` [EXTRACTED]
-- [[dot-__post_init__()_6]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_109]] - `calls` [EXTRACTED]
+- [[dot-__init__()_87]] - `calls` [EXTRACTED]
+- [[dot-__init__()_30]] - `references` [EXTRACTED]
+- [[dot-__post_init__()_7]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
 - [[dot-_ensure_rbac()]] - `calls` [EXTRACTED]
 - [[dot-_filter_inbound_updates()]] - `calls` [EXTRACTED]
 - [[dot-_is_owner()]] - `calls` [EXTRACTED]

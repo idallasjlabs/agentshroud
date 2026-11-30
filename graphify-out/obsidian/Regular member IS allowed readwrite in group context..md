@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "TestMemberGroupContext"
+community: "TestGroupRoleResolver"
 location: "L243"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMemberGroupContext
+  - community/TestGroupRoleResolver
 ---
 
 # Regular member IS allowed read/write in group context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_member_allowed_read_write_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMemberGroupContext
+#graphify/rationale #graphify/EXTRACTED #community/TestGroupRoleResolver

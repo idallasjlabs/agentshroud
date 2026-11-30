@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-agentsskillsi-qaREADME]] - `contains` [EXTRACTED]
 - [[Purpose_68]] - `contains` [EXTRACTED]
-- [[Related Skills_19]] - `contains` [EXTRACTED]
+- [[Related Skills_20]] - `contains` [EXTRACTED]
 - [[Usage_22]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL

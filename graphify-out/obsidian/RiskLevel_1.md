@@ -15,7 +15,7 @@ tags:
 - [[dot-_classify_risk()]] - `references` [EXTRACTED]
 - [[dot-_log_action()]] - `references` [EXTRACTED]
 - [[dot-_requires_approval()]] - `references` [EXTRACTED]
-- [[Enum_20]] - `inherits` [EXTRACTED]
+- [[Enum_19]] - `inherits` [EXTRACTED]
 - [[Risk classification for browser actions]] - `rationale_for` [EXTRACTED]
 - [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 

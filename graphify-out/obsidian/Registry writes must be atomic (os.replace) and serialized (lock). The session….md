@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "TestAtomicRegistryWrites"
+community: "TestMultiBotIsolation"
 location: "L313"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAtomicRegistryWrites
+  - community/TestMultiBotIsolation
 ---
 
 # Registry writes must be atomic (os.replace) and serialized (lock). The session…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAtomicRegistryWrites]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAtomicRegistryWrites
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotIsolation
