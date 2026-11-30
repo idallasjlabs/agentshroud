@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_upgrade_hermes_restarts_the_real_container_name"
-location: "L2311"
+community: "test_dashboard_fallback_when_template_missing"
+location: "L2385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_upgrade_hermes_restarts_the_real_container_name
+  - community/test_dashboard_fallback_when_template_missing
 ---
 
 # __init__()
 
 ## Connections
-- [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
+- [[test_dashboard_fallback_when_template_missing()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_upgrade_hermes_restarts_the_real_container_name
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_fallback_when_template_missing

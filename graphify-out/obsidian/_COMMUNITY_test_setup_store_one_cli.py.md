@@ -9,9 +9,9 @@ members: 12
 
 ## Members
 - [[CompletedProcess_2]] - code
-- [[Path_22]] - code
+- [[Path_27]] - code
 - [[The CLI's flag parser rejects unknown arguments, so the name must be taken…]] - rationale - gateway/tests/test_setup_store_one_cli.py
-- [[_run()_6]] - code - gateway/tests/test_setup_store_one_cli.py
+- [[_run()_5]] - code - gateway/tests/test_setup_store_one_cli.py
 - [[dockersetup-secrets.sh store-one store exactly one named secret. `store`…]] - rationale - gateway/tests/test_setup_store_one_cli.py
 - [[test_dispatch_accepts_the_name_argument()]] - code - gateway/tests/test_setup_store_one_cli.py
 - [[test_empty_value_refuses_and_stores_nothing()]] - code - gateway/tests/test_setup_store_one_cli.py

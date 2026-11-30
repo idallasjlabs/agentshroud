@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "app"
+community: "_TrustCaptor"
 location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/_TrustCaptor
 ---
 
 # _TrustCaptor
 
 ## Connections
-- [[dot-__init__()_4]] - `method` [EXTRACTED]
-- [[dot-process_inbound()]] - `method` [EXTRACTED]
-- [[dot-process_outbound()]] - `method` [EXTRACTED]
+- [[dot-__init__()_183]] - `method` [EXTRACTED]
+- [[dot-process_inbound()_9]] - `method` [EXTRACTED]
+- [[dot-process_outbound()_6]] - `method` [EXTRACTED]
 - [[dot-test_empty_user_id_does_not_elevate_trust()]] - `calls` [EXTRACTED]
 - [[dot-test_no_user_id_does_not_elevate_trust()]] - `calls` [EXTRACTED]
 - [[dot-test_non_owner_user_id_does_not_elevate_trust()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[_make_trust_app_state()]] - `references` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/_TrustCaptor

@@ -12,7 +12,7 @@ tags:
 # _map_severity()
 
 ## Connections
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - `rationale_for` [EXTRACTED]
 - [[Severity]] - `uses` [INFERRED]
 - [[collect_recent_events()]] - `calls` [EXTRACTED]

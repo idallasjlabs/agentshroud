@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 55
 ---
 
 # test_security.py
 
-**Members:** 46 nodes
+**Members:** 55 nodes
 
 ## Members
 - [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
@@ -26,12 +26,17 @@ members: 46
 - [[Test that common false positives are handled]] - rationale - gateway/tests/test_security.py
 - [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
 - [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
+- [[Test that token verification uses constant-time comparison]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with invalid token]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with valid token]] - rationale - gateway/tests/test_auth.py
 - [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
 - [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
 - [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
-- [[asyncio_75]] - code
+- [[Verify token using constant-time comparison Uses hmac.compare_digest to prevent…]] - rationale - gateway/ingest_api/auth.py
+- [[asyncio_74]] - code
+- [[auth_check()]] - code - gateway/ingest_api/auth.py
 - [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
-- [[parametrize_24]] - code
+- [[parametrize_22]] - code
 - [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
 - [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
 - [[test_extremely_long_content()]] - code - gateway/tests/test_security.py
@@ -52,8 +57,12 @@ members: 46
 - [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
 - [[test_unicode_content()]] - code - gateway/tests/test_security.py
 - [[test_valid_sources()]] - code - gateway/tests/test_security.py
+- [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
 - [[test_very_large_content()]] - code - gateway/tests/test_security.py
 - [[test_xss_attempt()]] - code - gateway/tests/test_security.py
+- [[verify_token()]] - code - gateway/ingest_api/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,13 +72,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_AgentTarget]]
-- 4 edges to [[_COMMUNITY_fastapi]]
+- 9 edges to [[_COMMUNITY_ForwardRequest]]
+- 7 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 2 edges to [[_COMMUNITY_RateLimiter]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimodels.py]]
 
 ## Top bridge nodes
-- [[test_security.py]] - degree 27, connects to 3 communities
+- [[test_security.py]] - degree 27, connects to 4 communities
+- [[verify_token()]] - degree 12, connects to 3 communities
 - [[test_malformed_json_metadata()]] - degree 4, connects to 1 community
 - [[test_shortcut_content_types_accepted()]] - degree 4, connects to 1 community
-- [[test_constant_time_comparison()]] - degree 3, connects to 1 community
-- [[test_empty_content_rejection()]] - degree 3, connects to 1 community
+- [[test_verify_token_constant_time()]] - degree 3, connects to 1 community

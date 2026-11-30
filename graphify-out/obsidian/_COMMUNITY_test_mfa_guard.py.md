@@ -1,153 +1,65 @@
 ---
 type: community
-members: 224
+members: 109
 ---
 
 # test_mfa_guard.py
 
-**Members:** 224 nodes
+**Members:** 109 nodes
 
 ## Members
-- [[dot-__init__()_108]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-__init__()_109]] - code - gateway/approval_queue/store.py
-- [[dot-__init__()_110]] - code - gateway/security/mfa_guard.py
+- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
+- [[dot-__init__()_221]] - code - gateway/approval_queue/queue.py
+- [[dot-__init__()_222]] - code - gateway/security/mfa_guard.py
+- [[dot-_append_audit_event()]] - code - gateway/approval_queue/queue.py
 - [[dot-_decode_secret()]] - code - gateway/security/mfa_guard.py
-- [[dot-_notify_telegram()]] - code - gateway/approval_queue/enhanced_queue.py
+- [[dot-_expire_stale()]] - code - gateway/approval_queue/queue.py
+- [[dot-_load_pending_store()]] - code - gateway/approval_queue/queue.py
+- [[dot-_persist_pending_store()]] - code - gateway/approval_queue/queue.py
 - [[dot-_prune_used()]] - code - gateway/security/mfa_guard.py
-- [[dot-_schedule_timeout()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-_timeout_request()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-_totp_for_counter()]] - code - gateway/security/mfa_guard.py
-- [[dot-broadcast()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-close()_8]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-close()_9]] - code - gateway/approval_queue/store.py
-- [[dot-connect()_1]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-decide()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-disconnect()_1]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-from_env()]] - code - gateway/security/mfa_guard.py
-- [[dot-get_item()_1]] - code - gateway/approval_queue/enhanced_queue.py
+- [[dot-broadcast()_1]] - code - gateway/approval_queue/queue.py
+- [[dot-cleanup_decided()]] - code - gateway/approval_queue/queue.py
+- [[dot-connect()_2]] - code - gateway/approval_queue/queue.py
+- [[dot-decide()_1]] - code - gateway/approval_queue/queue.py
+- [[dot-disconnect()_1]] - code - gateway/approval_queue/queue.py
+- [[dot-from_env()_2]] - code - gateway/security/mfa_guard.py
 - [[dot-get_item()_2]] - code - gateway/approval_queue/queue.py
-- [[dot-get_pending()_1]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-get_policy_for_tier()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-get_tool_risk_tier()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-initialize()_1]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-initialize()_2]] - code - gateway/approval_queue/store.py
+- [[dot-get_pending()_2]] - code - gateway/approval_queue/queue.py
 - [[dot-is_required()]] - code - gateway/security/mfa_guard.py
-- [[dot-load_all()]] - code - gateway/approval_queue/store.py
-- [[dot-load_pending()]] - code - gateway/approval_queue/store.py
-- [[dot-requires_approval()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-save()_2]] - code - gateway/approval_queue/store.py
-- [[dot-send_json()_1]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-submit()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-submit()_1]] - code - gateway/approval_queue/queue.py
-- [[dot-submit_tool_request()_2]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-test_critical_tool_approval_flow()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_critical_tool_denial_flow()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_enforce_mode_disabled()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_get_tool_risk_tier()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_low_risk_tool_no_approval()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_requires_approval()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_restore_pending_items()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_store_expires_old_items()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_store_persists_across_reopen()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_store_save_and_load()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_store_update_status()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_timeout_auto_deny()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-test_wait_for_decision()]] - code - gateway/tests/test_enhanced_approval.py
-- [[dot-update_status()]] - code - gateway/approval_queue/store.py
-- [[dot-verify()]] - code - gateway/security/mfa_guard.py
-- [[dot-wait_for_decision()_2]] - code - gateway/approval_queue/enhanced_queue.py
-- [[A WebSocket stand-in whose send_json never returns. Models a real-world dead…]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[A pending approval request in the queue]] - rationale - gateway/ingest_api/models.py
-- [[Accept a WebSocket connection and add to connected set.]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[dot-verify()_1]] - code - gateway/security/mfa_guard.py
+- [[Accept a WebSocket connection and add to connected set Args websocket…]] - rationale - gateway/approval_queue/queue.py
 - [[Add an action to the approval queue Args request Approval request from agent…]] - rationale - gateway/approval_queue/queue.py
-- [[Add an action to the approval queue with policy-based timeout.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Any_43]] - code
-- [[ApprovalQueueItem]] - code - gateway/ingest_api/models.py
-- [[ApprovalStore]] - code - gateway/approval_queue/store.py
-- [[AuditStore same idempotency contract as ApprovalStore.]] - rationale - gateway/tests/test_approval_store.py
+- [[Any_86]] - code
+- [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
+- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
 - [[Build an MFAGuard from environment variables  Docker secret file. Recognized…]] - rationale - gateway/security/mfa_guard.py
-- [[Check if a tool requires approval based on risk tier and policy.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Close the database connection.]] - rationale - gateway/approval_queue/store.py
-- [[Close the store and cancel timeout tasks.]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Check all pending items and expire those past timeout Returns List of expired…]] - rationale - gateway/approval_queue/queue.py
 - [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
-- [[Create a temporary SQLite store for testing.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Create a test tool risk configuration.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Create an enhanced approval queue for testing.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Deciding an item persists the new status.]] - rationale - gateway/tests/test_approval_store.py
 - [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
 - [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
-- [[Enhanced approval queue with enforce mode and tool risk tiers. Features -…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[EnhancedApprovalQueue]] - code - gateway/approval_queue/enhanced_queue.py
-- [[Expired items are marked expired during load_pending.]] - rationale - gateway/tests/test_approval_store.py
 - [[Fetch a single queue item by ID Args request_id Request UUID Returns…]] - rationale - gateway/approval_queue/queue.py
-- [[Fetch a single queue item by ID.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Get all pending approval items.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Get the policy for a risk tier.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Get the risk tier for a tool.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Handle timeout for a pending request.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Initialize enhanced approval queue. Args config Basic approval queue…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Initialize the store and restore pending items.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Insert or replace an approval item.]] - rationale - gateway/approval_queue/store.py
-- [[Items saved by one store instance are visible to another.]] - rationale - gateway/tests/test_approval_store.py
-- [[Items saved to store can be reloaded.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Items survive store closereopen cycle.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Load all items (for auditdebugging).]] - rationale - gateway/approval_queue/store.py
-- [[Load all pending (non-expired, non-decided) items. Items whose expires_at is in…]] - rationale - gateway/approval_queue/store.py
+- [[Get all pending (not expired, not decided) items First expires any stale items.…]] - rationale - gateway/approval_queue/queue.py
+- [[In-memory approval queue with WebSocket notifications Actions requiring…]] - rationale - gateway/approval_queue/queue.py
+- [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - rationale - gateway/approval_queue/queue.py
+- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
 - [[MFAGuard]] - code - gateway/security/mfa_guard.py
 - [[MFAGuard — second factor for high-risk owner operations. SCRUM-93 · IEC 62443…]] - rationale - gateway/security/mfa_guard.py
 - [[MFAResult]] - code - gateway/security/mfa_guard.py
-- [[Open the database and create the schema. Idempotent a second call must not…]] - rationale - gateway/approval_queue/store.py
 - [[Outcome of an MFA verification. Attributes allowed True if the action may…]] - rationale - gateway/security/mfa_guard.py
-- [[Path_36]] - code
-- [[Path_37]] - code
-- [[Process an approval decision. IEC 62443 FR1 approving a high-risk action…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Queue persistence across restart.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…_1]] - rationale - gateway/tests/test_approval_store.py
-- [[Remove a WebSocket connection from connected set.]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Persist queue items to disk for restart durability (best effort). Uses atomic…]] - rationale - gateway/approval_queue/queue.py
+- [[Process an approval decision Args request_id Request UUID approved Whether…]] - rationale - gateway/approval_queue/queue.py
+- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
+- [[Remove a WebSocket connection from connected set Args websocket WebSocket…]] - rationale - gateway/approval_queue/queue.py
+- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.…]] - rationale - gateway/approval_queue/queue.py
 - [[Return True if ``action_type`` requires a second factor right now. Two classes…]] - rationale - gateway/security/mfa_guard.py
-- [[Risk policy configuration for a tool tier]] - rationale - gateway/ingest_api/config.py
-- [[SCRUM-110 restart recovery must reschedule the timeout with the item's…]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.…_1]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[SQLite-backed persistence for approval queue items.]] - rationale - gateway/approval_queue/store.py
-- [[Schedule a timeout task for a request.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Send Telegram notification for approval requests. Sends a formatted message to…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Send a JSON message to all connected WebSocket clients. SCRUM-154 bounds each…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Simulates a full restart cycle save, close, reopen, verify.]] - rationale - gateway/tests/test_approval_store.py
-- [[Status updates persist.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Store marks expired items on load.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Submit a tool call request for approval. Args tool_name The (possibly…]] - rationale - gateway/approval_queue/enhanced_queue.py
+- [[Send a JSON message to all connected WebSocket clients Silently removes clients…]] - rationale - gateway/approval_queue/queue.py
 - [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Test SQLite persistence across restarts.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test approval requirement logic.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test denial flow for critical tool.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test full approval flow for critical tool.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test risk tier lookup.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test that approval events are generated for WebSocket notification.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test that approval is bypassed when enforce mode is disabled.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test that low-risk tools don't require approval.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test that pending items are restored after restart.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test the complete approval workflow.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test timeout with auto-deny.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test tool risk tier classification.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[Test waiting for approval decision.]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[TestApprovalStorePersistence]] - code - gateway/tests/test_approval_stress.py
-- [[TestApprovalWorkflow]] - code - gateway/tests/test_enhanced_approval.py
-- [[TestPersistence_2]] - code - gateway/tests/test_enhanced_approval.py
-- [[TestToolRiskClassification]] - code - gateway/tests/test_enhanced_approval.py
-- [[Tests for Enhanced Approval Queue with Tool Risk Tiers]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[Tests for MFAGuard — second factor for high-risk owner operations. SCRUM-93 —…]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Tests for SQLite-backed approval queue persistence.]] - rationale - gateway/tests/test_approval_store.py
-- [[Tool risk tier configuration]] - rationale - gateway/ingest_api/config.py
-- [[ToolRiskConfig]] - code - gateway/ingest_api/config.py
-- [[ToolRiskPolicy]] - code - gateway/ingest_api/config.py
-- [[Update the status of an existing item.]] - rationale - gateway/approval_queue/store.py
 - [[Verify a TOTP second factor for high-risk operations (fail-closed). Args…]] - rationale - gateway/security/mfa_guard.py
 - [[Verify the second factor for a high-risk action. Args action_type The action…]] - rationale - gateway/security/mfa_guard.py
-- [[Wait for an approval decision. Returns True if approved, False if deniedtimed…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[WebSocket_3]] - code
-- [[_HangingWebSocket_1]] - code - gateway/tests/test_enhanced_approval.py
-- [[_make_item()]] - code - gateway/tests/test_approval_store.py
+- [[WebSocket_8]] - code
 - [[_none()]] - code - gateway/tests/test_mfa_guard.py
 - [[_queue()]] - code - gateway/tests/test_mfa_guard.py
 - [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
@@ -155,31 +67,13 @@ members: 224
 - [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
 - [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[approval_queuestore.py]] - code - gateway/approval_queue/store.py
-- [[approve_after_delay()]] - code - gateway/tests/test_enhanced_approval.py
-- [[asyncio_47]] - code
-- [[asyncio_48]] - code
-- [[asyncio_49]] - code
-- [[asyncio_50]] - code
-- [[broadcast() itself must bound its wait per-client, not just rely on callers…]] - rationale - gateway/tests/test_enhanced_approval.py
-- [[enhanced_mfa_queue()]] - code - gateway/tests/test_mfa_guard.py
-- [[enhanced_queue()]] - code - gateway/tests/test_enhanced_approval.py
-- [[enhanced_queue.py]] - code - gateway/approval_queue/enhanced_queue.py
-- [[env()]] - code - gateway/tests/test_edge_approvals.py
-- [[fixture_86]] - code
-- [[fixture_87]] - code
-- [[fixture_88]] - code
-- [[fixture_89]] - code
+- [[asyncio_86]] - code
+- [[fixture_140]] - code
 - [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
-- [[notifier()]] - code - gateway/tests/test_edge_approvals.py
-- [[now()_7]] - code - gateway/tests/test_mfa_guard.py
-- [[parametrize_13]] - code
+- [[now()_11]] - code - gateway/tests/test_mfa_guard.py
+- [[parametrize_31]] - code
+- [[queue.py]] - code - gateway/approval_queue/queue.py
 - [[spy()]] - code - gateway/tests/test_mfa_guard.py
-- [[store()_2]] - code - gateway/tests/test_approval_store.py
-- [[temp_store()]] - code - gateway/tests/test_enhanced_approval.py
-- [[test_approval_store.py]] - code - gateway/tests/test_approval_store.py
-- [[test_audit_store_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
-- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - code - gateway/tests/test_enhanced_approval.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
@@ -187,13 +81,11 @@ members: 224
 - [[test_decide_mfa_enabled_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_decide_mfa_enabled_replayed_code_denied()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_decide_mfa_enabled_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_persists()]] - code - gateway/tests/test_approval_store.py
 - [[test_decide_reject_never_requires_mfa()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_disabled_allows_even_high_risk_with_no_code()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_disabled_by_default_allows_without_factor()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_empty_code_denies()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_enabled_without_secret_denies_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_approval.py]] - code - gateway/tests/test_enhanced_approval.py
 - [[test_enhanced_decide_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_enhanced_decide_missing_item_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_enhanced_decide_reject_no_mfa()]] - code - gateway/tests/test_mfa_guard.py
@@ -203,7 +95,6 @@ members: 224
 - [[test_enhanced_tool_call_high_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_enhanced_tool_call_high_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_enhanced_tool_call_medium_not_gated()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_expired_items_on_reload()]] - code - gateway/tests/test_approval_store.py
 - [[test_expired_window_code_denies()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_from_env_bad_window_defaults_to_one()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_from_env_disabled_when_flag_unset()]] - code - gateway/tests/test_mfa_guard.py
@@ -211,7 +102,6 @@ members: 224
 - [[test_from_env_reads_secret_and_flag()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_from_env_reads_secret_file()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_from_env_unreadable_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_initialize_is_idempotent()_1]] - code - gateway/tests/test_approval_store.py
 - [[test_invalid_base32_secret_treated_as_unconfigured()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_invalid_code_denies()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_is_required_tool_call_disabled_never_required()]] - code - gateway/tests/test_mfa_guard.py
@@ -219,19 +109,14 @@ members: 224
 - [[test_mfa_guard.py]] - code - gateway/tests/test_mfa_guard.py
 - [[test_missing_code_denies_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_non_high_risk_action_not_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_persist_and_reload()]] - code - gateway/tests/test_approval_store.py
 - [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_store_survives_restart()]] - code - gateway/tests/test_approval_store.py
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - code - gateway/tests/test_enhanced_approval.py
+- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
 - [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_websocket_notifications()]] - code - gateway/tests/test_enhanced_approval.py
 - [[test_wrong_length_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[timeout_handler()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[tool_risk_config()]] - code - gateway/tests/test_enhanced_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -241,27 +126,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 26 edges to [[_COMMUNITY_test_edge_pipeline.py]]
-- 16 edges to [[_COMMUNITY_ApprovalRequest]]
-- 11 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 7 edges to [[_COMMUNITY_AgentTarget]]
-- 6 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 6 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 5 edges to [[_COMMUNITY_TestMCPProxyIntegration]]
-- 5 edges to [[_COMMUNITY_dot-_append_audit_event]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_lifespan]]
-- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 2 edges to [[_COMMUNITY_fastapi]]
-- 2 edges to [[_COMMUNITY_AuditStore]]
-- 1 edge to [[_COMMUNITY_MCPToolCall]]
-- 1 edge to [[_COMMUNITY_aiosqlite]]
+- 32 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 14 edges to [[_COMMUNITY_ApprovalRequest]]
+- 8 edges to [[_COMMUNITY_SSHProxy]]
+- 6 edges to [[_COMMUNITY_EdgeStore]]
+- 5 edges to [[_COMMUNITY_PromptGuard]]
+- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 2 edges to [[_COMMUNITY_ingest_apimodels.py]]
+- 1 edge to [[_COMMUNITY_run]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[EnhancedApprovalQueue]] - degree 59, connects to 9 communities
-- [[enhanced_queue.py]] - degree 23, connects to 8 communities
-- [[ApprovalStore]] - degree 44, connects to 6 communities
-- [[test_enhanced_approval.py]] - degree 26, connects to 6 communities
-- [[ApprovalQueueItem]] - degree 32, connects to 5 communities
+- [[queue.py]] - degree 16, connects to 7 communities
+- [[ApprovalQueue]] - degree 41, connects to 5 communities
+- [[test_mfa_guard.py]] - degree 63, connects to 4 communities
+- [[MFAGuard]] - degree 50, connects to 2 communities
+- [[mfa_guard.py]] - degree 10, connects to 2 communities

@@ -33,7 +33,7 @@ members: 46
 - [[_record_turn_latency()]] - code - voice_gateway/server.py
 - [[_sse_body()_1]] - code - gateway/tests/test_voice_latency_guard.py
 - [[_voice_forward_metadata()]] - code - voice_gateway/server.py
-- [[asyncio_78]] - code
+- [[asyncio_77]] - code
 - [[mock_stream()_24]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_25]] - code - gateway/tests/test_voice_latency_guard.py
 - [[mock_stream()_26]] - code - gateway/tests/test_voice_latency_guard.py

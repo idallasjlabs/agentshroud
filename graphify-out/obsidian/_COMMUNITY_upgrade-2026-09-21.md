@@ -24,7 +24,7 @@ members: 60
 - [[Lima ssh.config lacks keepalive directives]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
 - [[Local Trivy scan failures (DB mirror timeouts, local-image 401 fallback)]] - concept - reports/upgrade-2026-09-22.md
 - [[No-op gate false negative baseline captured after pin commits]] - concept - reports/upgrade-2026-09-25.md
-- [[PATH_6]] - code - scripts/sunday-upgrade.sh
+- [[PATH_8]] - code - scripts/sunday-upgrade.sh
 - [[Prod promotion blocked dev tested an unmerged branch]] - concept - reports/upgrade-2026-10-11.md
 - [[Refuse to build with uncommitted changes in build context]] - rationale - reports/upgrade-2026-09-22.md
 - [[Running dev images predate committed Dockerfile bumps]] - concept - reports/upgrade-2026-09-23.md

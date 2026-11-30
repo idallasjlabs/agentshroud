@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
-location: "L78"
+community: "test_progressive_lockdown.py"
+location: "L615"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/test_progressive_lockdownpy
 ---
 
 # __init__()
 
 ## Connections
-- [[make_fake_socket_module()]] - `contains` [EXTRACTED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

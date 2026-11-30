@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_dashboard_fallback_when_template_missing"
-location: "L2385"
+community: ".test_owner_activity_is_tracked_with_flag"
+location: "L5638"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_fallback_when_template_missing
+  - community/test_owner_activity_is_tracked_with_flag
 ---
 
 # __init__()
 
 ## Connections
-- [[test_dashboard_fallback_when_template_missing()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_activity_is_tracked_with_flag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_fallback_when_template_missing
+#graphify/code #graphify/EXTRACTED #community/test_owner_activity_is_tracked_with_flag

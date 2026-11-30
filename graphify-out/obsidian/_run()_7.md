@@ -1,25 +1,19 @@
 ---
-source_file: "gateway/tests/test_wazuh_watchdog.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "_run_4b"
-location: "L51"
+community: "MCPPolicyEngine"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/MCPPolicyEngine
 ---
 
 # _run()
 
 ## Connections
-- [[dot-test_all_daemons_dead_is_restarted_after_grace()]] - `calls` [EXTRACTED]
-- [[dot-test_daemons_it_does_not_require_are_ignored()]] - `calls` [EXTRACTED]
-- [[dot-test_failed_restart_is_reported_not_claimed()]] - `calls` [EXTRACTED]
-- [[dot-test_healthy_manager_is_left_alone()]] - `calls` [EXTRACTED]
-- [[dot-test_keeps_retrying_while_still_down()]] - `calls` [EXTRACTED]
-- [[dot-test_one_missing_daemon_is_enough()]] - `calls` [EXTRACTED]
-- [[dot-test_single_miss_within_grace_does_not_restart()]] - `calls` [EXTRACTED]
-- [[Path_35]] - `references` [EXTRACTED]
-- [[test_wazuh_watchdog.py]] - `contains` [EXTRACTED]
+- [[_base_config()]] - `calls` [EXTRACTED]
+- [[_real_queue()]] - `calls` [EXTRACTED]
+- [[test_enforce_real_queue_high_risk_not_downgraded_to_allow()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_4b
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

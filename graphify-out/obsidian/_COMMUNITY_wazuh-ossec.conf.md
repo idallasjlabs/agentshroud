@@ -12,7 +12,7 @@ members: 9
 - [[Integration with Gateway]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
 - [[Key OSSEC Config Sections (Inferred)]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
 - [[Purpose_75]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Related Notes_38]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Related Notes_37]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
 - [[Relationship to Other Security Modules]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
 - [[What Wazuh Monitors in AgentShroud]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
 - [[wazuh-ossec.conf]] - document - docs/vault/03 - Configuration/wazuh-ossec.md

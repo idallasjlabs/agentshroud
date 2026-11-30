@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
-location: "L4840"
+community: "ProxyResult"
+location: "L178"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - graphify/INFERRED
+  - community/ProxyResult
 ---
 
 # _capture()
 
 ## Connections
-- [[dot-test_activity_command_reports_tracker_unhealthy()]] - `contains` [EXTRACTED]
+- [[dot-test_body_agent_id_used_without_header()]] - `indirect_call` [INFERRED]
+- [[dot-test_header_user_id_overrides_body_agent_id()_1]] - `indirect_call` [INFERRED]
+- [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/INFERRED #community/ProxyResult

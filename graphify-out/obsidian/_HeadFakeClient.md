@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-__aenter__()_3]] - `method` [EXTRACTED]
 - [[dot-__aexit__()_3]] - `method` [EXTRACTED]
-- [[dot-__init__()_84]] - `method` [EXTRACTED]
+- [[dot-__init__()_83]] - `method` [EXTRACTED]
 - [[dot-stream()_1]] - `method` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 

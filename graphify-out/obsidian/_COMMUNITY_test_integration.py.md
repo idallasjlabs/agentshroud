@@ -14,7 +14,7 @@ members: 13
 - [[Test WebSocket authentication flow]] - rationale - gateway/tests/test_integration.py
 - [[Test ledger query endpoint]] - rationale - gateway/tests/test_integration.py
 - [[Test that status endpoint works without authentication]] - rationale - gateway/tests/test_integration.py
-- [[asyncio_13]] - code
+- [[asyncio_10]] - code
 - [[test_forward_with_auth()]] - code - gateway/tests/test_integration.py
 - [[test_forward_without_auth()]] - code - gateway/tests/test_integration.py
 - [[test_health_check_no_auth()]] - code - gateway/tests/test_integration.py

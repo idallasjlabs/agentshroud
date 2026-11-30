@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-block_credentials()_2]] - `method` [EXTRACTED]
 - [[dot-filter_xml_blocks()_2]] - `method` [EXTRACTED]
-- [[dot-sanitize()_4]] - `method` [EXTRACTED]
+- [[dot-sanitize()_3]] - `method` [EXTRACTED]
 - [[_make_proxy()_4]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 

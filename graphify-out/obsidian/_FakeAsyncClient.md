@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-__aenter__()]] - `method` [EXTRACTED]
 - [[dot-__aexit__()]] - `method` [EXTRACTED]
-- [[dot-__init__()_73]] - `method` [EXTRACTED]
+- [[dot-__init__()_72]] - `method` [EXTRACTED]
 - [[dot-request()]] - `method` [EXTRACTED]
 - [[Stands in for httpx.AsyncClient; records request kwargs.]] - `rationale_for` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]

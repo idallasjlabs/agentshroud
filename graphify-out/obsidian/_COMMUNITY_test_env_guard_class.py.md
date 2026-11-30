@@ -18,7 +18,7 @@ members: 13
 - [[Behavior tests for the EnvironmentGuard class (gatewaysecurityenv_guard.py).…]] - rationale - gateway/tests/test_env_guard_class.py
 - [[TestMonitorEnvironmentAccess]] - code - gateway/tests/test_env_guard_class.py
 - [[TestSummaryAndExport]] - code - gateway/tests/test_env_guard_class.py
-- [[fixture_94]] - code
+- [[fixture_91]] - code
 - [[guard()_3]] - code - gateway/tests/test_env_guard_class.py
 - [[test_env_guard_class.py]] - code - gateway/tests/test_env_guard_class.py
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
 - 1 edge to [[_COMMUNITY_TestCheckCommandExecution]]
 - 1 edge to [[_COMMUNITY_TestScrubCommandOutput]]
 - 1 edge to [[_COMMUNITY_TestCheckFileAccess]]

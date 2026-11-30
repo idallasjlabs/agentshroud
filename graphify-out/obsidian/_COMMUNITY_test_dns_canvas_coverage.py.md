@@ -8,7 +8,7 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_176]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[dot-__init__()_175]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_all_upstreams_fail_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_binds_and_returns_transport()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_compression_pointer()]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -32,15 +32,15 @@ members: 40
 - [[TestParseDomainName]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[TestStartDNSForwarder]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[_FakeUpstreamResponse]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[__init__()_18]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[__init__()_19]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[close()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dns_blocklist.py]] - code - gateway/proxy/dns_blocklist.py
 - [[dns_forwarder.py]] - code - gateway/proxy/dns_forwarder.py
 - [[fake_httpx_client()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[fixture_112]] - code
+- [[fixture_114]] - code
 - [[forward_query()]] - code - gateway/proxy/dns_forwarder.py
 - [[gateway_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[main()_30]] - code - gateway/proxy/dns_forwarder.py
+- [[main()_32]] - code - gateway/proxy/dns_forwarder.py
 - [[make_fake_socket_module()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[parse_domain_name()]] - code - gateway/proxy/dns_forwarder.py
 - [[recv()]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -62,15 +62,14 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY__run_asgi]]
 - 5 edges to [[_COMMUNITY_parse_query]]
 - 4 edges to [[_COMMUNITY_TestCanvasAuthHelpers]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY__FakeAsyncClient]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_canvas_proxy.py]]
 
 ## Top bridge nodes
 - [[test_dns_canvas_coverage.py]] - degree 38, connects to 8 communities
 - [[dns_forwarder.py]] - degree 11, connects to 4 communities
-- [[start_dns_forwarder()]] - degree 9, connects to 3 communities
+- [[start_dns_forwarder()]] - degree 9, connects to 2 communities
 - [[dns_blocklist.py]] - degree 6, connects to 2 communities
 - [[parse_domain_name()]] - degree 8, connects to 1 community

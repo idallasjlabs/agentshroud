@@ -1,19 +1,16 @@
 ---
 type: community
-members: 90
+members: 73
 ---
 
 # test_soc_edge.py
 
-**Members:** 90 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[dot-__init__()_204]] - code - gateway/tests/test_soc_edge.py
-- [[dot-close()_17]] - code - gateway/inbound_edge/service.py
-- [[dot-is_owner()_5]] - code - gateway/tests/test_soc_edge.py
-- [[dot-profiles()]] - code - gateway/inbound_edge/service.py
+- [[dot-__init__()_203]] - code - gateway/tests/test_soc_edge.py
+- [[dot-is_owner()_6]] - code - gateway/tests/test_soc_edge.py
 - [[dot-require()_2]] - code - gateway/tests/test_soc_edge.py
-- [[dot-service_token_ok()]] - code - gateway/inbound_edge/service.py
 - [[dot-test_agent_ids_are_unique()]] - code - gateway/tests/test_soc_edge.py
 - [[dot-test_bad_mode_rejected()]] - code - gateway/tests/test_soc_edge.py
 - [[dot-test_bad_scope_422()]] - code - gateway/tests/test_soc_edge.py
@@ -56,43 +53,29 @@ members: 90
 - [[dot-test_vendor_must_exist_and_be_enabled()]] - code - gateway/tests/test_soc_edge.py
 - [[dot-test_vendor_rows_carry_edge_counters()]] - code - gateway/tests/test_soc_edge.py
 - [[dot-test_vendor_status_values_are_honest()]] - code - gateway/tests/test_soc_edge.py
-- [[A vendor profile is invalid. The edge must not start.]] - rationale - gateway/inbound_edge/profiles.py
 - [[AGENTSHROUD_DEPLOYMENT (scriptslibdeployment-mode.sh) shown next to what runs.]] - rationale - gateway/tests/test_soc_edge.py
-- [[Draft202012Validator]] - code
-- [[EdgeService]] - code - gateway/inbound_edge/service.py
 - [[FakeCaller_1]] - code - gateway/tests/test_soc_edge.py
-- [[In-memory counters for the Command Center (reset on restart).]] - rationale - gateway/inbound_edge/call_pipeline.py
-- [[Load and validate every ``.yaml````.yml`` profile in ``directory``. Raises…]] - rationale - gateway/inbound_edge/profiles.py
-- [[Path_68]] - code
-- [[ProfileError]] - code - gateway/inbound_edge/profiles.py
 - [[RBAC is recorded, not enforced; owner is switchable.]] - rationale - gateway/tests/test_soc_edge.py
 - [[TestAgentsRegistry]] - code - gateway/tests/test_soc_edge.py
 - [[TestDeploymentMode]] - code - gateway/tests/test_soc_edge.py
 - [[TestEdgeEnroll]] - code - gateway/tests/test_soc_edge.py
 - [[TestEdgeKill]] - code - gateway/tests/test_soc_edge.py
 - [[TestLocalAgentHealthHelper]] - code - gateway/tests/test_soc_edge.py
-- [[The validated vendor profiles the pipeline enforces (read by the Command…]] - rationale - gateway/inbound_edge/service.py
-- [[ValueError_2]] - code
-- [[VendorStats]] - code - gateway/inbound_edge/call_pipeline.py
 - [[_bad()]] - code - gateway/tests/test_soc_edge.py
 - [[_bot()]] - code - gateway/tests/test_soc_edge.py
 - [[_lost_write()]] - code - gateway/tests/test_soc_edge.py
 - [[_lost_write()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_no_rows()]] - code - gateway/tests/test_soc_edge.py
-- [[_parse()]] - code - gateway/inbound_edge/profiles.py
-- [[_profile()_1]] - code - gateway/tests/test_soc_edge.py
+- [[_profile()_2]] - code - gateway/tests/test_soc_edge.py
 - [[_rows()]] - code - gateway/tests/test_soc_edge.py
-- [[_schema_validator()]] - code - gateway/inbound_edge/profiles.py
 - [[_timeout()_1]] - code - gateway/tests/test_soc_edge.py
 - [[client()_19]] - code - gateway/tests/test_soc_edge.py
 - [[edge()_1]] - code - gateway/tests/test_soc_edge.py
-- [[fixture_127]] - code
+- [[fixture_130]] - code
 - [[holder()_1]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()_2]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()_3]] - code - gateway/tests/test_soc_edge.py
-- [[load_profiles()]] - code - gateway/inbound_edge/profiles.py
-- [[parametrize_26]] - code
-- [[profiles.py]] - code - gateway/inbound_edge/profiles.py
+- [[parametrize_24]] - code
 - [[state()_1]] - code - gateway/tests/test_soc_edge.py
 - [[test_command_center_has_agents_and_edge_tabs()]] - code - gateway/tests/test_soc_edge.py
 - [[test_command_center_shows_deployment_and_connection()]] - code - gateway/tests/test_soc_edge.py
@@ -107,31 +90,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_test_edge_pipeline.py]]
-- 12 edges to [[_COMMUNITY_socrouter.py]]
-- 6 edges to [[_COMMUNITY_RBACConfig]]
-- 5 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 3 edges to [[_COMMUNITY__coerce_to_ws_event]]
-- 3 edges to [[_COMMUNITY_EdgeStore]]
+- 10 edges to [[_COMMUNITY_socrouter.py]]
+- 8 edges to [[_COMMUNITY_EdgeStore]]
+- 5 edges to [[_COMMUNITY__coerce_to_ws_event]]
+- 4 edges to [[_COMMUNITY_RBACConfig]]
+- 3 edges to [[_COMMUNITY_make_event]]
 - 3 edges to [[_COMMUNITY_LockdownLevel]]
-- 3 edges to [[_COMMUNITY_service.py]]
 - 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 2 edges to [[_COMMUNITY_socmodels.py]]
-- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_EventBus]]
-- 1 edge to [[_COMMUNITY_SOCWebSocketHandler]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_EdgeOAuthService]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY__write]]
-- 1 edge to [[_COMMUNITY_descriptors.py]]
-- 1 edge to [[_COMMUNITY_test_edge_oauth.py]]
+- 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_socmodels.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_soc_edge.py]] - degree 46, connects to 13 communities
-- [[profiles.py]] - degree 16, connects to 8 communities
-- [[EdgeService]] - degree 15, connects to 6 communities
-- [[load_profiles()]] - degree 11, connects to 4 communities
+- [[test_soc_edge.py]] - degree 46, connects to 11 communities
 - [[TestAgentsRegistry]] - degree 22, connects to 2 communities
+- [[edge()_1]] - degree 5, connects to 2 communities
+- [[TestEdgeKill]] - degree 15, connects to 1 community
+- [[FakeCaller_1]] - degree 11, connects to 1 community

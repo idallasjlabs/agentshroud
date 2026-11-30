@@ -11,7 +11,7 @@ members: 14
 - [[Configuration  Environment Variables_15]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Function Details_26]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Key Classes  Functions_28]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
-- [[Purpose_35]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Purpose_36]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Related_28]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Responsibilities_28]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[SSRF Detection Coverage]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
