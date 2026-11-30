@@ -1,23 +1,18 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
+source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "jira_dev_ticket.py"
-location: "L356"
+community: "TestMultiBotContextvarRouting"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_dev_ticketpy
+  - community/TestMultiBotContextvarRouting
 ---
 
 # run()
 
 ## Connections
-- [[Parse argv, resolve credentials, dispatch the subcommand. Returns exit code.]] - `rationale_for` [EXTRACTED]
-- [[_build_arg_parser()]] - `calls` [EXTRACTED]
-- [[add_comment()]] - `calls` [EXTRACTED]
-- [[create_issue()]] - `calls` [EXTRACTED]
-- [[fetch_credentials()]] - `calls` [EXTRACTED]
-- [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
-- [[transition_issue()]] - `calls` [EXTRACTED]
+- [[dot-test_proxy_request_resets_contextvar_after_return()]] - `contains` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting

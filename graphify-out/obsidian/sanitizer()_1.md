@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_e2e_watchtower.py"
+source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "PIISanitizer"
-location: "L49"
+community: "PromptGuard"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # sanitizer()
 
 ## Connections
+- [[Create a PIISanitizer instance for testing]] - `rationale_for` [EXTRACTED]
+- [[GatewayConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_23]] - `references` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
+- [[conftest.py]] - `contains` [EXTRACTED]
+- [[fixture_72]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

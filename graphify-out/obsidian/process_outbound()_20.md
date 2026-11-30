@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_sanitizer"
-location: "L86"
+community: "TestOutboundScanUnification"
+location: "L5236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/TestOutboundScanUnification
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_outbound_pipeline_called_when_available()]] - `contains` [EXTRACTED]
+- [[dot-test_json_caption_pipeline_block_replaces_caption()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/TestOutboundScanUnification

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_clamav_pipeline.py"
+community: "test_v1_models_synthetic.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_clamav_pipelinepy
+  - community/test_v1_models_syntheticpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_apt_repo_signatures_are_verified()]] - `references` [EXTRACTED]
-- [[test_clamav_comes_from_proposed_updates_and_nothing_else_does()]] - `references` [EXTRACTED]
+- [[test_v1_models_get_returns_synthetic_200()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_v1_models_syntheticpy

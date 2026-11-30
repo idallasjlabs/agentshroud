@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/tests/conftest.py"
+source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L173"
+community: "PromptGuard"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # sanitizer()
 
 ## Connections
-- [[Create a PIISanitizer instance for testing]] - `rationale_for` [EXTRACTED]
-- [[GatewayConfig]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_69]] - `references` [EXTRACTED]
+- [[fixture_75]] - `references` [EXTRACTED]
+- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

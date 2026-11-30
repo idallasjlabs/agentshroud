@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-sad/README.md
 
 ## Connections
-- [[System Audit Documentation_2]] - `contains` [EXTRACTED]
+- [[System Audit Documentation_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation

@@ -16,7 +16,7 @@ tags:
 - [[AgentShroud Blue Team Security Auditor_8]] - `contains` [EXTRACTED]
 - [[AgentShroud Red Team Adversarial Tester_1]] - `contains` [EXTRACTED]
 - [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
-- [[Atlas — Curriculum Architect_7]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
 - [[Branding Specialist (BS)_1]] - `contains` [EXTRACTED]
 - [[Browser — Secure Browser Automation_2]] - `contains` [EXTRACTED]
 - [[Browser — Secure Browser Automation_4]] - `contains` [EXTRACTED]

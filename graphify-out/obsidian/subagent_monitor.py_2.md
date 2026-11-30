@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SubagentMonitor"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SubagentMonitor
 ---
 
 # subagent_monitor.py
@@ -23,4 +23,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

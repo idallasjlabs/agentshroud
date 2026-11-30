@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_stub_client"
+community: "test_sanitizer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_stub_client
+  - community/test_sanitizerpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_kill_each_scope()]] - `references` [EXTRACTED]
-- [[dot-test_simple_get_subcommands()]] - `references` [EXTRACTED]
-- [[test_convenience_methods_hit_expected_endpoints()]] - `references` [EXTRACTED]
+- [[test_min_confidence_cannot_be_lowered_below_floor()]] - `references` [EXTRACTED]
+- [[test_monitor_mode_reports_but_never_mutates()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_stub_client
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

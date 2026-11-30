@@ -12,7 +12,7 @@ tags:
 # soc_redirect()
 
 ## Connections
-- [[get_6]] - `references` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

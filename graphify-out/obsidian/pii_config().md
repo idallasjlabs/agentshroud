@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "test_e2e_watchtower.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/test_e2e_watchtowerpy
 ---
 
 # pii_config()
 
 ## Connections
 - [[PIIConfig]] - `uses` [INFERRED]
-- [[fixture_23]] - `references` [EXTRACTED]
+- [[fixture_17]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

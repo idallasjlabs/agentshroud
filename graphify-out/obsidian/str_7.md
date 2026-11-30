@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/RBACConfig
 ---
 
 # str
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
+- [[Role]] - `inherits` [EXTRACTED]
+- [[ToolTier]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

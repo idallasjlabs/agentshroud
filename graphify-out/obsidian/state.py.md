@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/state.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "PromptGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # state.py
@@ -32,7 +32,7 @@ tags:
 - [[dashboard.py]] - `imports_from` [EXTRACTED]
 - [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
 - [[enhanced_queue.py]] - `imports_from` [EXTRACTED]
-- [[event_bus.py_2]] - `imports_from` [EXTRACTED]
+- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[health.py]] - `imports_from` [EXTRACTED]
 - [[http_proxy.py]] - `imports_from` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[test_telegram_proxy_outbound.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

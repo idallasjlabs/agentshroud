@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_approval_store.py"
+source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L38"
+community: "EdgeStore"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # store()
 
 ## Connections
-- [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_37]] - `references` [EXTRACTED]
-- [[fixture_86]] - `references` [EXTRACTED]
-- [[test_approval_store.py]] - `contains` [EXTRACTED]
+- [[EdgeStore]] - `uses` [INFERRED]
+- [[fixture_109]] - `references` [EXTRACTED]
+- [[test_edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

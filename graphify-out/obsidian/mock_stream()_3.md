@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_router_streaming.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_forward_stream.py"
-location: "L229"
+community: "mock_stream"
+location: "L1289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/mock_stream
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_response()]] - `calls` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_http_status_error()]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
+- [[test_call_agent_stream_non_400_http_error_falls_back()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/mock_stream

@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_block_credentials.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_block_credentials.py"
-location: "L19"
+community: "test_e2e_watchtower.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/test_e2e_watchtowerpy
 ---
 
 # sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_10]] - `references` [EXTRACTED]
-- [[test_block_credentials.py]] - `contains` [EXTRACTED]
+- [[fixture_17]] - `references` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

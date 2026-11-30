@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "test_e2e_watchtower.py"
 location: "L67"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PIISanitizer
+  - community/test_e2e_watchtowerpy
 ---
 
 # pipeline()
@@ -17,7 +17,7 @@ tags:
 - [[EncodingDetector]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
-- [[fixture_23]] - `references` [EXTRACTED]
+- [[fixture_17]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PIISanitizer
+#graphify/code #graphify/INFERRED #community/test_e2e_watchtowerpy

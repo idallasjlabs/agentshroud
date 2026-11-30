@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "FakeKeychain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/FakeKeychain
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_module_has_implementation()]] - `references` [EXTRACTED]
+- [[dot-test_unsafe_service_names_are_refused()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "service.py"
+community: "_make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/_make_proxy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
+- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - `references` [EXTRACTED]
+- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

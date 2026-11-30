@@ -12,9 +12,9 @@ tags:
 # system_control()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
 - [[System Control - Live Dashboard Shows real-time system status with links to…]] - `rationale_for` [EXTRACTED]
-- [[get_6]] - `references` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

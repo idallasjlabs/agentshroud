@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[socrouter.py]] - `contains` [EXTRACTED]
-- [[websocket_6]] - `references` [EXTRACTED]
+- [[websocket_7]] - `references` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

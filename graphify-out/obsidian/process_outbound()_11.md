@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_multipart_body"
-location: "L5213"
+community: ".test_form_outbound_pipeline_called_when_available"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_multipart_body
+  - community/test_form_outbound_pipeline_called_when_available
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_json_caption_sanitized_in_place()]] - `contains` [EXTRACTED]
+- [[dot-test_form_outbound_pipeline_called_when_available()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_multipart_body
+#graphify/code #graphify/EXTRACTED #community/test_form_outbound_pipeline_called_when_available

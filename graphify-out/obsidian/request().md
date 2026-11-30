@@ -12,7 +12,7 @@ tags:
 # request()
 
 ## Connections
-- [[dot-connect()_2]] - `calls` [EXTRACTED]
+- [[dot-connect()_1]] - `calls` [EXTRACTED]
 - [[_patch_http_connection()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_patch_http_connection

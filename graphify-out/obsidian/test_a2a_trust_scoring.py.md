@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "TrustLevel"
+community: "ProgressiveTrustConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/ProgressiveTrustConfig
 ---
 
 # test_a2a_trust_scoring.py
@@ -19,8 +19,8 @@ tags:
 - [[SCRUM-129 Phase 4 — A2A trust-scoring wiring. Reuses TrustManager as-is…]] - `rationale_for` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[ViolationType]] - `imports` [EXTRACTED]
-- [[_StubForwarder_1]] - `contains` [EXTRACTED]
-- [[_jsonrpc()_1]] - `contains` [EXTRACTED]
+- [[_StubForwarder_2]] - `contains` [EXTRACTED]
+- [[_jsonrpc()_2]] - `contains` [EXTRACTED]
 - [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 - [[a2a_proxy.py]] - `imports_from` [EXTRACTED]
 - [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[trust_manager()_3]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

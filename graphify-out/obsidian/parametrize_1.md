@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "_run"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/test_edge_network_isolationpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
-- [[dot-test_pulse_off_passes()]] - `references` [EXTRACTED]
+- [[test_check_fails_when_control_removed()]] - `references` [EXTRACTED]
+- [[test_gateway_mounts_edge_config_read_only()]] - `references` [EXTRACTED]
+- [[test_gateway_receives_pke_feed_list()]] - `references` [EXTRACTED]
+- [[test_isolation_control_holds()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
