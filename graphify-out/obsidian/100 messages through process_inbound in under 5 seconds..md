@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # 100 messages through process_inbound in under 5 seconds.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_100_inbound_messages_under_5s()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

@@ -25,7 +25,7 @@ tags:
 - [[agentshroud-gateway]] - `references` [EXTRACTED]
 - [[api.py]] - `references` [EXTRACTED]
 - [[auth.py]] - `references` [EXTRACTED]
-- [[event_bus.py]] - `references` [EXTRACTED]
+- [[event_bus.py_1]] - `references` [EXTRACTED]
 - [[falco-rules]] - `references` [EXTRACTED]
 - [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
 - [[i-sav.agent]] - `references` [EXTRACTED]

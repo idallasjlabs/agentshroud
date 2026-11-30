@@ -12,8 +12,8 @@ tags:
 # AWS Cloud Management & FinOps
 
 ## Connections
-- [[Purpose_96]] - `contains` [EXTRACTED]
-- [[Related Skills_26]] - `contains` [EXTRACTED]
+- [[Purpose_97]] - `contains` [EXTRACTED]
+- [[Related Skills_27]] - `contains` [EXTRACTED]
 - [[Usage_37]] - `contains` [EXTRACTED]
 - [[awsREADME]] - `contains` [EXTRACTED]
 

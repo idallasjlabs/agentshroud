@@ -12,8 +12,8 @@ tags:
 # A2APolicyAction
 
 ## Connections
-- [[dot-from_dict()_10]] - `calls` [EXTRACTED]
-- [[Enum_40]] - `inherits` [EXTRACTED]
+- [[dot-from_dict()_11]] - `calls` [EXTRACTED]
+- [[Enum_39]] - `inherits` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
 - [[The three terminal policy outcomes for an A2A request.]] - `rationale_for` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]

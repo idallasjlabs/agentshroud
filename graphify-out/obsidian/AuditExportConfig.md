@@ -1,26 +1,21 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "test_audit_export.py"
-location: "L25"
+community: "ingest_api/config.py"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_audit_exportpy
+  - community/ingest_api/configpy
 ---
 
 # AuditExportConfig
 
 ## Connections
-- [[dot-__init__()_182]] - `references` [EXTRACTED]
-- [[dot-__init__()_60]] - `method` [EXTRACTED]
-- [[dot-_default_jsonld_context()]] - `method` [EXTRACTED]
-- [[dot-export_config()]] - `calls` [EXTRACTED]
-- [[Configuration for audit export functionality.]] - `rationale_for` [EXTRACTED]
-- [[TestAuditExporter]] - `uses` [INFERRED]
-- [[audit_export.py]] - `contains` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[soc_export()]] - `uses` [INFERRED]
-- [[test_audit_export.py]] - `imports` [EXTRACTED]
+- [[dot-model_post_init()_1]] - `method` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[Configuration for compliance audit export functionality.]] - `rationale_for` [EXTRACTED]
+- [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
+- [[load_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_audit_exportpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

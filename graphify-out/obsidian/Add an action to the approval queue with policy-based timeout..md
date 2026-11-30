@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "EnhancedApprovalQueue"
 location: "L218"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EnhancedApprovalQueue
 ---
 
 # Add an action to the approval queue with policy-based timeout.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-submit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

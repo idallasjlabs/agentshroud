@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "test_url_analyzer.py"
+community: "URLAnalyzer"
 location: "L217"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/URLAnalyzer
 ---
 
 # Check if hostname is a private/reserved address (SSRF attempt).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_is_ssrf()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

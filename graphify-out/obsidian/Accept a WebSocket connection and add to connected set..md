@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "EnhancedApprovalQueue"
 location: "L499"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EnhancedApprovalQueue
 ---
 
 # Accept a WebSocket connection and add to connected set.
 
 ## Connections
-- [[dot-connect()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-connect()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

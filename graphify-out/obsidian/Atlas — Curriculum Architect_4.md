@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/hermes/skills/i-atlas/README.md"
+source_file: "docker/config/openclaw/skills/i-atlas/README.md"
 type: "document"
 community: "Atlas — Curriculum Architect"
 location: "L1"
@@ -12,10 +12,9 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Purpose_120]] - `contains` [EXTRACTED]
-- [[Related Skills_50]] - `contains` [EXTRACTED]
-- [[Usage_61]] - `contains` [EXTRACTED]
-- [[hermesskillsi-atlasREADME]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[Purpose_132]] - `contains` [EXTRACTED]
+- [[Related Skills_62]] - `contains` [EXTRACTED]
+- [[Usage_72]] - `contains` [EXTRACTED]
+- [[openclawskillsi-atlasREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

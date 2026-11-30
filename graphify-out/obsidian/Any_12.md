@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "._get_disk_io_stats"
+community: "TestOutboundInfoFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/TestOutboundInfoFilter
 ---
 
 # Any
 
 ## Connections
-- [[dot-_alert_high_usage()]] - `references` [EXTRACTED]
-- [[dot-_get_disk_io_stats()]] - `references` [EXTRACTED]
-- [[dot-add_alert_callback()]] - `references` [EXTRACTED]
-- [[dot-get_usage_stats()]] - `references` [EXTRACTED]
+- [[dot-__init__()_22]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

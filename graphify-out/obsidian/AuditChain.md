@@ -12,8 +12,8 @@ tags:
 # AuditChain
 
 ## Connections
-- [[dot-__init__()_180]] - `calls` [EXTRACTED]
-- [[dot-__init__()_179]] - `method` [EXTRACTED]
+- [[dot-__init__()_181]] - `calls` [EXTRACTED]
+- [[dot-__init__()_180]] - `method` [EXTRACTED]
 - [[dot-__len__()_1]] - `method` [EXTRACTED]
 - [[dot-append()]] - `method` [EXTRACTED]
 - [[dot-append_block()]] - `method` [EXTRACTED]

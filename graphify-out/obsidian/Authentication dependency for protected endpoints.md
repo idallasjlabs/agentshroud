@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "app"
+community: "ingest_api/main.py"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/ingest_api/mainpy
 ---
 
 # Authentication dependency for protected endpoints
 
 ## Connections
-- [[auth_dep()]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

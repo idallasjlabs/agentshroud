@@ -1,24 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/triage-cve-mitigationspy
 ---
 
 # Any
 
 ## Connections
-- [[_Override]] - `references` [EXTRACTED]
-- [[_compose()]] - `references` [EXTRACTED]
-- [[_environment()]] - `references` [EXTRACTED]
-- [[_load()]] - `references` [EXTRACTED]
-- [[_merge()]] - `references` [EXTRACTED]
-- [[_networks()]] - `references` [EXTRACTED]
-- [[_published()]] - `references` [EXTRACTED]
-- [[_strip()]] - `references` [EXTRACTED]
-- [[_subnets()]] - `references` [EXTRACTED]
+- [[summarize()]] - `references` [EXTRACTED]
+- [[triage_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

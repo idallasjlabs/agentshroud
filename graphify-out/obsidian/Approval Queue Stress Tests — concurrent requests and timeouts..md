@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "EnhancedApprovalQueue"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/EnhancedApprovalQueue
 ---
 
 # Approval Queue Stress Tests — concurrent requests and timeouts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_approval_stress.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "BotConfig"
+community: "installer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BotConfig
+  - community/installerpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[BotConfig]] - `inherits` [EXTRACTED]
+- [[InstallConfig]] - `inherits` [EXTRACTED]
+- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BotConfig
+#graphify/code #graphify/EXTRACTED #community/installerpy

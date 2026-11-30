@@ -12,7 +12,7 @@ tags:
 # AuditResult
 
 ## Connections
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum_37]] - `inherits` [EXTRACTED]
 - [[_decide_approval()]] - `uses` [INFERRED]
 - [[_log_audit()]] - `uses` [INFERRED]
 - [[_run_killswitch()]] - `uses` [INFERRED]

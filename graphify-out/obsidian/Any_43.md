@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_e2e_proxypy
 ---
 
 # Any
 
 ## Connections
-- [[dot-broadcast()]] - `references` [EXTRACTED]
-- [[dot-submit_tool_request()_2]] - `references` [EXTRACTED]
+- [[dot-get_stats()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

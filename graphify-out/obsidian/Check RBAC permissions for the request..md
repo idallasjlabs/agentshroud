@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: ".process_request"
+community: "MiddlewareManager"
 location: "L863"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/process_request
+  - community/MiddlewareManager
 ---
 
 # Check RBAC permissions for the request.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_check_rbac_permissions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/process_request
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

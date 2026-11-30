@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/ingest_api/routes/dashboard.py"
+source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
 community: "ingest_api/main.py"
-location: "L386"
+location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

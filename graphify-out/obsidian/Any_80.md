@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "service.py"
+community: "AppleContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/AppleContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-_parse()]] - `references` [EXTRACTED]
-- [[dot-run()_9]] - `references` [EXTRACTED]
-- [[dot-run()_10]] - `references` [EXTRACTED]
-- [[dot-run()_11]] - `references` [EXTRACTED]
+- [[dot-inspect()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

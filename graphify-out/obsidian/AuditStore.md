@@ -12,19 +12,19 @@ tags:
 # AuditStore
 
 ## Connections
-- [[dot-__init__()_182]] - `references` [EXTRACTED]
-- [[dot-__init__()_177]] - `method` [EXTRACTED]
+- [[dot-__init__()_62]] - `references` [EXTRACTED]
+- [[dot-__init__()_176]] - `method` [EXTRACTED]
 - [[dot-_get_latest_hash()]] - `method` [EXTRACTED]
 - [[dot-audit_store()]] - `calls` [EXTRACTED]
 - [[dot-audit_store()_1]] - `calls` [EXTRACTED]
-- [[dot-close()_14]] - `method` [EXTRACTED]
+- [[dot-close()_15]] - `method` [EXTRACTED]
 - [[dot-get_recent_entries()_1]] - `method` [EXTRACTED]
 - [[dot-get_stats()_14]] - `method` [EXTRACTED]
 - [[dot-initialize()_3]] - `method` [EXTRACTED]
 - [[dot-log_event()_1]] - `method` [EXTRACTED]
 - [[dot-query_events()]] - `method` [EXTRACTED]
-- [[dot-store()_1]] - `calls` [EXTRACTED]
 - [[dot-store()_2]] - `calls` [EXTRACTED]
+- [[dot-store()_3]] - `calls` [EXTRACTED]
 - [[dot-test_concurrent_log_event_single_store_keeps_linear_chain()]] - `calls` [EXTRACTED]
 - [[dot-test_concurrent_log_event_two_connections_keeps_linear_chain()]] - `calls` [EXTRACTED]
 - [[dot-test_migration_adds_bot_id_column()]] - `calls` [EXTRACTED]
