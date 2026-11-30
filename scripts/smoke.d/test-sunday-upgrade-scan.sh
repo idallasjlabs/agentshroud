@@ -1198,8 +1198,10 @@ check "T33: an empty pane is not blocking" \
 
 # ── T34: the launcher wiring for the dialog check and the handoff dir ───────
 _l34="$(grep -v '^[[:space:]]*#' "$LAUNCHER")"
-check "T34: the session is launched without --add-dir (its trust dialog hung 11-29)" \
-    "$(! printf '%s\n' "$_l34" | grep -q -- '--add-dir' && echo true || echo false)"
+# --add-dir stays (prod's 2026-10-28 probe: only it makes the dir readable under
+# blockReadsOutsideWorkingDirectories); the account trusts the dir instead.
+check "T34: the session still gets the handoff dir with --add-dir" \
+    "$(printf '%s\n' "$_l34" | grep -q -- '--add-dir' && echo true || echo false)"
 check "T34: the handoff dir stays readable via the committed additionalDirectories" \
     "$(python3 -I -c 'import json,sys; p=json.load(open(sys.argv[1]))["permissions"]; assert "/Users/Shared/agentshroud-sunday" in p["additionalDirectories"]' "$REPO/.claude/settings.json" && echo true || echo false)"
 check "T34: the pane is checked for a dialog at boot and again later" \
@@ -1225,9 +1227,9 @@ check "T35: the launcher uses sunday_finish_outcome" \
 # shellcheck disable=SC2016
 sum35() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_run_summary "$2" STACK_OK 1 0 "$3"' _ "$LIB" "$1" "$2"; }
 check "T35: the owner notice names BLOCKED (exit 9)" \
-    "$(sum35 9 'BLOCKED (dev handoff gate)' | grep -q 'BLOCKED (exit 9).*BLOCKED (dev handoff gate)' && echo true || echo false)" "got=$(sum35 9 'BLOCKED (dev handoff gate)' | head -1)"
+    "$(grep -q 'BLOCKED (exit 9).*BLOCKED (dev handoff gate)' <<<"$(sum35 9 'BLOCKED (dev handoff gate)')" && echo true || echo false)" "got=$(sum35 9 'BLOCKED (dev handoff gate)' | head -1)"
 check "T35: the owner notice names a blocking dialog (exit 10)" \
-    "$(sum35 10 '' | grep -q 'BLOCKED BY A DIALOG (exit 10)' && echo true || echo false)" "got=$(sum35 10 '' | head -1)"
+    "$(grep -q 'BLOCKED BY A DIALOG (exit 10)' <<<"$(sum35 10 '')" && echo true || echo false)" "got=$(sum35 10 '' | head -1)"
 check "T35: sunday_run_summary has exactly one case per exit code" \
     "$([ "$(sed -n '/^sunday_run_summary()/,/^}/p' "$LIB" | grep -cE '^[[:space:]]+8\)')" -eq 1 ] && echo true || echo false)"
 
