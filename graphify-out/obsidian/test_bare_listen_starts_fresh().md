@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - `rationale_for` [EXTRACTED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[asyncio_50]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

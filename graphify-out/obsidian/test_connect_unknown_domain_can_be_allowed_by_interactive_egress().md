@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "test_http_proxy.py"
 location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/test_http_proxypy
 ---
 
 # test_connect_unknown_domain_can_be_allowed_by_interactive_egress()
@@ -20,8 +20,8 @@ tags:
 - [[_make_stream()_1]] - `calls` [EXTRACTED]
 - [[_open_conn()_4]] - `contains` [EXTRACTED]
 - [[_open_conn()_3]] - `indirect_call` [INFERRED]
-- [[asyncio_83]] - `references` [EXTRACTED]
+- [[asyncio_81]] - `references` [EXTRACTED]
 - [[check_async()_65]] - `contains` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

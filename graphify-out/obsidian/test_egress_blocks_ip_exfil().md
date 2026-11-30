@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "PromptGuard"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/PromptGuard
 ---
 
 # test_egress_blocks_ip_exfil()
 
 ## Connections
 - [[Probe 1.6b EgressFilter must block direct IP exfiltration.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_28]] - `references` [EXTRACTED]
+- [[asyncio_42]] - `references` [EXTRACTED]
 - [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

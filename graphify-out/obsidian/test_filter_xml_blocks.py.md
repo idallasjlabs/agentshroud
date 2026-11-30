@@ -16,7 +16,7 @@ tags:
 - [[PIISanitizer]] - `imports` [EXTRACTED]
 - [[Tests for filter_xml_blocks method in PIISanitizer. TDD approach Tests written…]] - `rationale_for` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_2]] - `contains` [EXTRACTED]
+- [[sanitizer()_3]] - `contains` [EXTRACTED]
 - [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
 - [[test_collapses_excessive_newlines()]] - `contains` [EXTRACTED]
 - [[test_does_not_filter_normal_text()]] - `contains` [EXTRACTED]

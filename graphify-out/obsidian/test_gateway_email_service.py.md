@@ -19,7 +19,7 @@ tags:
 - [[Tests for GatewayEmailService (SCRUM-77). The transport is injected, so no test…]] - `rationale_for` [EXTRACTED]
 - [[_FakeSmtp]] - `contains` [EXTRACTED]
 - [[_service()]] - `contains` [EXTRACTED]
-- [[auth_dep()]] - `imports` [EXTRACTED]
+- [[auth_dep()_3]] - `imports` [EXTRACTED]
 - [[email_service.py]] - `imports_from` [EXTRACTED]
 - [[test_sender_property()]] - `contains` [EXTRACTED]
 

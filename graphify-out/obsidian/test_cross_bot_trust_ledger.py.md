@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "test_cross_bot_trust_ledger.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # test_cross_bot_trust_ledger.py
@@ -28,9 +28,9 @@ tags:
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[cross_bot_trust_ledger.py]] - `imports_from` [EXTRACTED]
 - [[hermes_tm()]] - `contains` [EXTRACTED]
-- [[ledger()_2]] - `contains` [EXTRACTED]
+- [[ledger()]] - `contains` [EXTRACTED]
 - [[openclaw_tm()]] - `contains` [EXTRACTED]
 - [[policy()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

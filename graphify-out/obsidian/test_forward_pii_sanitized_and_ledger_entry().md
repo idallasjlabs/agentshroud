@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "test_e2e.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_e2epy
 ---
 
 # test_forward_pii_sanitized_and_ledger_entry()
@@ -19,4 +19,4 @@ tags:
 - [[asyncio_70]] - `references` [EXTRACTED]
 - [[test_e2e.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

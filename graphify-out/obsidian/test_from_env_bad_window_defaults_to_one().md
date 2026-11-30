@@ -12,7 +12,7 @@ tags:
 # test_from_env_bad_window_defaults_to_one()
 
 ## Connections
-- [[dot-from_env()]] - `calls` [EXTRACTED]
+- [[dot-from_env()_2]] - `calls` [EXTRACTED]
 - [[MFAGuard]] - `uses` [INFERRED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 

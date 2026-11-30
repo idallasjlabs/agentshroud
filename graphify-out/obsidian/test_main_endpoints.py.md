@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "app"
+community: "ingest_api/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/ingest_api/mainpy
 ---
 
 # test_main_endpoints.py
@@ -29,8 +29,8 @@ tags:
 - [[TestScanParameterAllowlists]] - `contains` [EXTRACTED]
 - [[TestStatusEndpoint]] - `contains` [EXTRACTED]
 - [[TestStreamingProxyStatusPropagation]] - `contains` [EXTRACTED]
-- [[auth_dep()]] - `imports` [EXTRACTED]
-- [[fastapi_1]] - `imports_from` [EXTRACTED]
+- [[auth_dep()_3]] - `imports` [EXTRACTED]
+- [[fastapi_4]] - `imports_from` [EXTRACTED]
 - [[health.py]] - `imports_from` [EXTRACTED]
 - [[hermes_dashboard_proxy()]] - `imports` [EXTRACTED]
 - [[hermes_dashboard_ws_proxy()]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[middleware.py_2]] - `imports_from` [EXTRACTED]
 - [[receive_security_alert()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
