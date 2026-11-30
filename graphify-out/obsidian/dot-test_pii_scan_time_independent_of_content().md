@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestHTTPSecurity"
+community: "PromptGuard"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHTTPSecurity
+  - community/PromptGuard
 ---
 
 # .test_pii_scan_time_independent_of_content()
@@ -17,4 +17,4 @@ tags:
 - [[PIISanitizer]] - `calls` [INFERRED]
 - [[TestTimingAttacks]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHTTPSecurity
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

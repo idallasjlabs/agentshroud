@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "TestParseModeStrippedAfterPIIRedaction"
 location: "L4358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/TestParseModeStrippedAfterPIIRedaction
 ---
 
 # .test_parse_mode_preserved_and_placeholder_escaped_email_fallback_path()
@@ -16,6 +16,6 @@ tags:
 - [[PII redaction must not strip parse_mode for the whole message (owner, fallback…]] - `rationale_for` [EXTRACTED]
 - [[TestParseModeStrippedAfterPIIRedaction]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/TestParseModeStrippedAfterPIIRedaction

@@ -12,6 +12,6 @@ tags:
 # .test_private_key_in_response_flagged()
 
 ## Connections
-- [[TestPIIDetection_1]] - `method` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

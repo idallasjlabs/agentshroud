@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_permissions.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "PermissionLevel"
-location: "L398"
+community: "_check_rate_limit"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionLevel
+  - community/_check_rate_limit
 ---
 
 # .test_rate_limit_enforced()
 
 ## Connections
-- [[TestRateLimiting_2]] - `method` [EXTRACTED]
+- [[Exceeding the rate limit returns 429.]] - `rationale_for` [EXTRACTED]
+- [[TestRateLimit]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionLevel
+#graphify/code #graphify/EXTRACTED #community/_check_rate_limit

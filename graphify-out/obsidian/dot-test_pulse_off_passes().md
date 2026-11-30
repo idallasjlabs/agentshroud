@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestProvesTheOutcome]] - `method` [EXTRACTED]
 - [[_run()]] - `calls` [EXTRACTED]
-- [[parametrize_1]] - `references` [EXTRACTED]
+- [[parametrize]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run
