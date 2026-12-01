@@ -125,6 +125,10 @@ RUN /usr/local/bin/uv pip install --python /opt/hermes/.venv/bin/python3 \
 #   httplib2         0.31.2 -> 0.32.0  (CVE-2026-59939 unbounded memory growth/OOM)
 #   pillow           12.2.0 -> 12.3.0  (CVE-2026-55798 OS command injection via Image.show() on Windows)
 #   pyasn1           0.6.3  -> 0.6.4   (CVE-2026-59886 availability-only DoS)
+#                    0.6.4  -> 0.6.5   (2026-12-01: CVE-2026-119194/-119195/-119196/
+#                                       -119197, trivy offline scan; 0.6.5 is PyPI
+#                                       latest, uploaded 2026-10-27, clears the
+#                                       vendor's 3-day uv exclude-newer gate)
 #   pydantic-settings 2.13.1 -> 2.14.2 (CVE-2026-58203)
 #   pygments         2.19.2 -> 2.20.0  (CVE-2026-4539 local-access-only ReDoS)
 #   PyNaCl           1.5.0  -> 1.6.2   (CVE-2025-69277)
@@ -135,7 +139,7 @@ RUN /usr/local/bin/uv pip install --python /opt/hermes/.venv/bin/python3 \
 RUN /usr/local/bin/uv pip install --python /opt/hermes/.venv/bin/python3 \
         httplib2==0.32.0 \
         pillow==12.3.0 \
-        pyasn1==0.6.4 \
+        pyasn1==0.6.5 \
         pydantic-settings==2.14.2 \
         pygments==2.20.0 \
         PyNaCl==1.6.2
@@ -174,9 +178,36 @@ RUN /usr/local/bin/uv pip install --python /opt/hermes/.venv/bin/python3 \
 # requires tar>=7.5.19 itself, so bumping npm is the fix rather than patching tar
 # directly underneath it (npm manages that tree). Global npm self-update only;
 # no app code touches it.
-RUN npm install -g npm@12.0.2
+# 2026-12-01: 12.0.2 -> 12.2.3 (npm dist-tag latest, published 2026-11-18).
+# `npm install -g` here lands in the node toolchain's own prefix
+# (/opt/hermes/tools/node-26.12.1-linux-arm64, `npm config get prefix`), so the
+# stale 12.0.2 pin was REPLACING that node's bundled npm with an older copy
+# whose own deps Trivy flags: undici 6.27.0 (CVE-2026-109383/-109869/-19534/
+# -87018, fixed 6.29.1), brace-expansion 5.0.7 (CVE-2026-102276/-102278/-14257/
+# -69152, fixed 5.0.11), ip-address 10.2.0 (CVE-2026-69192, fixed 10.3.1), tar
+# 7.5.19 (CVE-2026-73566, fixed 7.5.21). npm 12.2.3 bundles undici 6.29.1,
+# brace-expansion 5.0.12, ip-address 10.7.5 and tar 7.5.22 (verified from the
+# `npm pack npm@12.2.3` tarball). The npm on PATH is the vendor's separate
+# /opt/hermes/tools/npm-12.2.2-* copy and is not touched by this line.
+RUN npm install -g npm@12.2.3
 
-# 2026-09-08: npm@12.0.2 (above) is already the latest npm release, but Trivy
+# 2026-12-01: the bundled python-build-standalone toolchain
+# (/opt/hermes/tools/python-3.14.*) ships pip 26.2.2, whose vendored-deps SBOM
+# (pip/_vendor/bom.cdx.json) lists msgpack 1.1.2 (CVE-2026-114613 fixed 1.2.3,
+# GHSA-6v7p-g79w-8964 fixed 1.2.1) and urllib3 2.7.0 (CVE-2026-97687/-97689,
+# fixed 2.8.0). pip 26.3 (PyPI latest, uploaded 2026-11-02) vendors msgpack
+# 1.2.4 and urllib3 2.8.0. The venv itself has no pip (uv manages it); this only
+# upgrades the toolchain interpreter's own pip. The glob must resolve to exactly
+# one toolchain dir or the build fails, so a vendor rename cannot make this a
+# silent no-op.
+RUN set -eu; \
+    set -- /opt/hermes/tools/python-3.*/bin/python3; \
+    [ "$#" -eq 1 ] && [ -x "$1" ] || { echo "ERROR: expected exactly one /opt/hermes/tools/python-3.* toolchain, got: $*" >&2; exit 1; }; \
+    "$1" -m pip install --no-cache-dir --root-user-action=ignore --upgrade "pip==26.3"; \
+    "$1" -m pip --version
+
+# 2026-09-08 (historical; superseded 2026-12-01 by the npm@12.2.3 bump above,
+# which carries fixed copies of all three): npm@12.0.2 was then the latest npm release, but Trivy
 # still flags its OWN bundled deps (tar 7.5.19, brace-expansion 5.0.7,
 # ip-address 10.2.0) for CVEs with a fix in a newer patch version npm hasn't
 # re-released with yet — genuinely upstream-blocked, no newer npm to bump to

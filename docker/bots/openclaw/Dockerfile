@@ -9,7 +9,7 @@
 # 8+ HIGH Go-stdlib CVEs with no dependency involved at all. Same fix already
 # applied in gateway/Dockerfile: rebuild the same tagged source against the
 # current patched Go base instead of using the release .deb.
-FROM golang:1.26-trixie@sha256:f9e99477a80ccd7adfb69780510b22c7249ce9169885f18aa762cd886e75e018 AS docker-cli-builder
+FROM golang:1.26-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS docker-cli-builder
 ARG DOCKER_CLI_VERSION=29.10.1
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring. Must clone into $GOPATH/src/... and build with
@@ -47,7 +47,7 @@ RUN set -eux; \
 # Re-pinned 2026-10-24 to Node v24.22.1: OpenClaw 2026.10.6 refuses to run on
 # the old pin's Node 24.21.0 ("openclaw requires Node >=24.22.1 <25, or
 # >=26.12.1"), which failed its compat check before Sunday's upgrade.
-FROM node:24-trixie-slim@sha256:4d00acb4bcc42c454c4eb801526f7ad7f772ea3bd4fd168c5cc2e384abcbb9d4
+FROM node:24-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Install system dependencies
@@ -98,7 +98,7 @@ RUN chmod +x /usr/local/bin/docker
 # 2026-09-21 Sunday upgrade: 0.72.0 -> 0.74.0, GitHub's current latest release
 # (verified: `gh`/GitHub API `releases/latest` for aquasecurity/trivy, matches
 # the Homebrew trivy already running on the host for this same run's scans).
-ARG TRIVY_VERSION=0.76.2  # SCRUM-100: patched Go
+ARG TRIVY_VERSION=0.77.0  # SCRUM-100: patched Go; 2026-12-01 latest (GitHub Releases)
 # R2-M1: Download Trivy with checksum verification for supply chain integrity
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
@@ -157,13 +157,19 @@ RUN curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors https://packages.wa
 # 2026-09-25 Sunday upgrade: 12.0.2 -> 12.1.0, latest stable per `npm view npm
 # version` (verified against the npm registry same day) — no CVE motivating
 # this one, routine latest-stable-release bump per the no-exceptions directive.
-RUN npm install -g npm@12.1.0
+# 2026-12-01: 12.1.0 -> 12.2.3 (npm dist-tag latest, published 2026-11-18). Trivy
+# flagged 12.1.0's bundled undici 6.28.0 (CVE-2026-109383/-109869/-19534/-87018,
+# fixed 6.29.1) and brace-expansion 5.0.9 (CVE-2026-102276/-102278, fixed
+# 5.0.11); 12.2.3 bundles undici 6.29.1 and brace-expansion 5.0.12 (verified
+# from the `npm pack npm@12.2.3` tarball).
+RUN npm install -g npm@12.2.3
 
 # Install bun via npm (avoids curl|bash supply chain risk)
 # M8: Pin bun to specific version for reproducible builds
 # 2026-09-25 Sunday upgrade: 1.2.4 -> 1.4.2, latest stable per GitHub Releases
 # (oven-sh/bun, verified same day) — routine latest-stable bump.
-RUN npm install -g bun@1.4.2
+# 2026-12-01: 1.4.2 -> 1.4.5, `npm view bun version` same day.
+RUN npm install -g bun@1.4.5
 
 # Enable pnpm (OpenClaw uses pnpm for package management)
 RUN corepack enable
@@ -192,6 +198,34 @@ RUN test -n "$OPENCLAW_VERSION" || { echo "ERROR: OPENCLAW_VERSION build arg is 
  && ACTUAL_VERSION="$(cat /app/.openclaw-image-version)" \
  && [ "$ACTUAL_VERSION" = "$OPENCLAW_VERSION" ] || { echo "ERROR: installed openclaw version ($ACTUAL_VERSION) does not match pinned OPENCLAW_VERSION ($OPENCLAW_VERSION)" >&2; exit 1; } \
  && npm cache clean --force
+# 2026-12-01: openclaw pins its own `npm` dependency to an exact version
+# (2026.11.13 -> npm 12.2.1), and npm ships its node_modules as
+# bundleDependencies, so an `overrides` entry cannot reach them. npm 12.2.1
+# bundles undici 6.29.0 (CVE-2026-109383/-109869/-87018, fixed 6.29.1). undici
+# 6.29.1 has zero dependencies, is a patch release on the same line, and its
+# only dependent in that tree (node-gyp) declares ^6.25.0 — so the fix is a
+# drop-in of the registry tarball (`npm pack` verifies it against the
+# registry's sha512 integrity). Guarded with semver so it only ever moves a
+# copy FORWARD: once openclaw's pinned npm bundles >= 6.29.1 this is a no-op,
+# and it fails the build if a dependent's declared range would not accept it.
+ARG OPENCLAW_NPM_UNDICI_FLOOR=6.29.1
+RUN set -eu; \
+    SEMVER="$(npm root -g)/npm/node_modules/semver"; \
+    cd /tmp; \
+    for pj in $(find "$(npm root -g)/openclaw/node_modules" -path '*/node_modules/npm/node_modules/undici/package.json'); do \
+      d="$(dirname "$pj")"; cur="$(node -p "require('$pj').version")"; \
+      if node -e "process.exit(require('$SEMVER').lt('$cur','$OPENCLAW_NPM_UNDICI_FLOOR')?0:1)"; then \
+        for dep in "$(dirname "$d")"/*/package.json; do \
+          node -e "const p=require('$dep'),r=(p.dependencies||{}).undici; if(r&&!require('$SEMVER').satisfies('$OPENCLAW_NPM_UNDICI_FLOOR',r)){console.error('undici range '+r+' in '+'$dep'+' rejects $OPENCLAW_NPM_UNDICI_FLOOR');process.exit(1)}"; \
+        done; \
+        tgz="$(npm pack "undici@$OPENCLAW_NPM_UNDICI_FLOOR" --silent)"; \
+        rm -rf "$d"; mkdir -p "$d"; tar -xzf "$tgz" -C "$d" --strip-components=1; rm -f "$tgz"; \
+        echo "openclaw bundled undici: $cur -> $(node -p "require('$pj').version") ($d)"; \
+      else \
+        echo "openclaw bundled undici: $cur already >= $OPENCLAW_NPM_UNDICI_FLOOR, unchanged ($d)"; \
+      fi; \
+    done; \
+    npm cache clean --force
 # 2026.9.6+ defers part of its own npm postinstall lifecycle to first CLI
 # invocation (writes/clears a `.openclaw-lifecycle-pending` marker inside its
 # own package directory — see scripts/lib/package-lifecycle-marker.mjs in the
@@ -215,7 +249,8 @@ RUN sh /usr/local/bin/patch-anthropic-sdk.sh
 # bump per the no-exceptions directive. `npx playwright install --with-deps
 # chromium` re-downloads the matching browser build for 1.63.0, so no stale
 # browser/driver mismatch.
-RUN npm install -g playwright@1.63.0 && \
+# 2026-12-01: 1.63.0 -> 1.65.1, `npm view playwright version` same day.
+RUN npm install -g playwright@1.65.1 && \
     npx playwright install --with-deps chromium
 
 # SECURITY: Route Telegram API through AgentShroud gateway
@@ -231,6 +266,13 @@ RUN sh /usr/local/bin/patch-slack-sdk.sh
 # Disk-level patch ensures the proxy routing is baked into the compiled bytecode.
 COPY docker/scripts/patch-ws-proxy.sh /usr/local/bin/patch-ws-proxy.sh
 RUN sh /usr/local/bin/patch-ws-proxy.sh
+# 1Password CLI floor (2026-12-01): `op` 2.42.0 was built with golang.org/x/net
+# 0.61.0 (CVE-2026-78661, fixed 0.62.0); 2.43.0 (stable channel, apt Packages
+# 2.43.0-1, published 2026-12-01) clears it in the rescan. The apt install stays
+# unpinned so it tracks the latest stable release, but the build fails if apt
+# hands back anything older than this floor. Referencing the ARG in the RUN also
+# invalidates a cached layer that still holds an older op.
+ARG OP_CLI_MIN_VERSION=2.43.0
 # Install 1Password CLI for secure secret management (multi-arch)
 # R2-H1: GPG signature verification for supply chain integrity
 RUN curl -sS https://downloads.1password.com/linux/keys/1password.asc | \
@@ -239,7 +281,10 @@ RUN curl -sS https://downloads.1password.com/linux/keys/1password.asc | \
     tee /etc/apt/sources.list.d/1password.list && \
     apt-get update \
     && apt-get install -y --no-install-recommends 1password-cli \
-    && rm -rf /var/cache/apt/archives/*.deb /var/lib/apt/lists/*
+    && rm -rf /var/cache/apt/archives/*.deb /var/lib/apt/lists/* \
+    && op_v="$(op --version)" \
+    && dpkg --compare-versions "$op_v" ge "$OP_CLI_MIN_VERSION" \
+    || { echo "ERROR: 1password-cli ${op_v:-missing} < required ${OP_CLI_MIN_VERSION}" >&2; exit 1; }
 # Create directories for AgentShroud configuration and workspace.
 # .openclaw is OpenClaw's canonical config dir; agentshroud-config volume mounts directly
 # here at runtime so there must be NO symlink — OpenClaw refuses exec approvals on symlink paths.
