@@ -1281,6 +1281,78 @@ check "T37: an existing signal is left alone" \
 check "T37: the launcher publishes it after the session, on dev only" \
     "$(grep -q 'sunday_publish_dev_merge_signal "\$REPO" "\$HANDOFF_DIR" "\$TODAY"' "$LAUNCHER" && echo true || echo false)"
 
+
+# ── T38: the apply records how far it got, in its run lock ──────────────────
+# 2026-12-01 attempt 3: deployed, post-deploy-check 15/15, then the 07:20 cutoff
+# killed it before verify/soak/promote. The launcher could not tell "still
+# building, old stack serving" (safe to stop) from "new stack live, verifying"
+# (stopping leaves it unverified and unpromoted). The phase file tells it.
+L38="$TMPROOT/t38/apply-running.lock.d"; mkdir -p "$(dirname "$L38")"
+sleep 0 & dead38=$!; wait "$dead38" 2>/dev/null || true
+# shellcheck disable=SC2016
+past38() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_apply_past_deploy "$2"' _ "$LIB" "$L38"; }
+# shellcheck disable=SC2016
+mark38() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_apply_phase_mark "$2" "$3"' _ "$LIB" "$L38" "$1"; }
+past38; rc38a=$?
+check "T38: no run lock -> not past deploy" "$([ "$rc38a" -ne 0 ] && echo true || echo false)" "rc=$rc38a"
+mkdir -p "$L38"; echo "$$" > "$L38/pid"; mark38 apply
+past38; rc38b=$?
+check "T38: live apply still building -> not past deploy" "$([ "$rc38b" -ne 0 ] && [ "$(cat "$L38/phase")" = apply ] && echo true || echo false)" "rc=$rc38b phase=$(cat "$L38/phase" 2>/dev/null)"
+mark38 deployed; past38; rc38c=$?
+check "T38: live apply that has deployed -> past deploy" "$([ "$rc38c" -eq 0 ] && echo true || echo false)" "rc=$rc38c"
+mark38 verify; past38; rc38d=$?
+check "T38: live apply verifying -> past deploy" "$([ "$rc38d" -eq 0 ] && echo true || echo false)" "rc=$rc38d"
+echo "$dead38" > "$L38/pid"; past38; rc38e=$?
+check "T38: dead apply pid -> not past deploy (nothing to wait for)" "$([ "$rc38e" -ne 0 ] && echo true || echo false)" "rc=$rc38e"
+mark38 'x;rm -rf /' 2>/dev/null; rc38f=$?
+check "T38: an unknown phase name is refused, not written" "$([ "$rc38f" -ne 0 ] && [ "$(cat "$L38/phase")" = verify ] && echo true || echo false)" "rc=$rc38f phase=$(cat "$L38/phase")"
+
+# ── T39: at the cutoff, a deployed apply gets a bounded grace period ────────
+echo "$$" > "$L38/pid"; echo verify > "$L38/phase"
+# shellcheck disable=SC2016
+act39() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_cutoff_action "$2" "$3" "$4"' _ "$LIB" "$L38" "$1" "$2"; }
+check "T39: deployed apply, inside grace -> wait" "$([ "$(act39 1000 2000)" = wait ] && echo true || echo false)" "got=$(act39 1000 2000)"
+check "T39: deployed apply, grace used up -> stop" "$([ "$(act39 2000 2000)" = stop ] && echo true || echo false)" "got=$(act39 2000 2000)"
+echo apply > "$L38/phase"
+check "T39: apply still building -> stop at once (old stack is serving)" "$([ "$(act39 1000 2000)" = stop ] && echo true || echo false)" "got=$(act39 1000 2000)"
+rm -rf "$L38"
+check "T39: no apply at all -> stop" "$([ "$(act39 1000 2000)" = stop ] && echo true || echo false)" "got=$(act39 1000 2000)"
+check "T39: both launcher stop paths consult sunday_cutoff_action" \
+    "$([ "$(grep -c 'sunday_cutoff_action "\$APPLY_LOCK_DIR"' "$LAUNCHER")" -ge 2 ] && echo true || echo false)" "count=$(grep -c 'sunday_cutoff_action' "$LAUNCHER")"
+
+# ── T40: a launcher that died mid-run reads as stale, not as its last stage ─
+# 2026-12-01: tmux restarted at 05:33, the launcher died, and its record said
+# stage "start" for the rest of the day.
+H40="$TMPROOT/t40"; mkdir -p "$H40"
+# shellcheck disable=SC2016
+w40() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_write_launcher_status "$2" 2026-12-06 "$3" 0 note "$4"' _ "$LIB" "$H40" "$1" "$2"; }
+# shellcheck disable=SC2016
+st40() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_launcher_state "$2"' _ "$LIB" "$1"; }
+w40 session 0; f40="$(ls "$H40"/launcher-*-2026-12-06.json)"
+check "T40: the record carries the launcher pid and final=false mid-run" \
+    "$(grep -q '"pid": [0-9]' "$f40" && grep -q '"final": false' "$f40" && echo true || echo false)" "$(tr -d '\n' < "$f40")"
+check "T40: writer's pid is dead (it exited) and not final -> stale" "$([ "$(st40 "$f40")" = stale ] && echo true || echo false)" "got=$(st40 "$f40")"
+w40 done 1
+check "T40: a final record keeps its stage" "$([ "$(st40 "$f40")" = done ] && echo true || echo false)" "got=$(st40 "$f40")"
+sed -i.bak -e 's/"final": true/"final": false/' -e "s/\"pid\": [0-9]*/\"pid\": $$/" "$f40"
+check "T40: a live launcher mid-run keeps its stage" "$([ "$(st40 "$f40")" = done ] && echo true || echo false)" "got=$(st40 "$f40")"
+printf '{\n  "stage": "start",\n  "exit_code": 0\n}\n' > "$H40/old.json"
+check "T40: an old record without pid is reported as-is" "$([ "$(st40 "$H40/old.json")" = start ] && echo true || echo false)" "got=$(st40 "$H40/old.json")"
+check "T40: the exit trap writes the final record" \
+    "$(grep -q 'sunday_write_launcher_status "\$HANDOFF_DIR" "\$TODAY" "\${LAUNCHER_STAGE:-unknown}" "\$rc" "\${LAUNCHER_NOTE:-}" 1' "$LAUNCHER" && echo true || echo false)"
+check "T40: the launcher reports a stale earlier record before overwriting it" \
+    "$(grep -q 'sunday_launcher_state' "$LAUNCHER" && echo true || echo false)"
+
+# ── T41: both scripts keep their own log, whoever started them ──────────────
+# 2026-12-01: the launcher ran in tmux, so its output died with tmux; and a
+# refused duplicate apply's `> attempt4.log` truncated the live run's log.
+check "T41: the launcher appends its own output to a per-day log" \
+    "$(grep -q 'exec > >(tee -a "\$LAUNCHER_LOG") 2>&1' "$LAUNCHER" && echo true || echo false)"
+check "T41: the apply appends its own output to a per-day log before taking the lock" \
+    "$(awk '/exec > >\(tee -a "\$APPLY_SELF_LOG"\) 2>&1/{t=NR} /_take_apply_lock \|\| exit 10/{l=NR} END{exit !(t && l && t<l)}' "$APPLY_SH" && echo true || echo false)"
+check "T41: the apply marks 'deployed' right after compose up succeeds" \
+    "$(grep -q '_mark_phase deployed' "$APPLY_SH" && echo true || echo false)"
+
 set -e
 
 # ── Summary ──────────────────────────────────────────────────────────────────

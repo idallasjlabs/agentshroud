@@ -1126,6 +1126,9 @@ phase_apply() {
     _attempt_rollback
     exit 30
   fi
+  # From here the new stack is serving: tell the launcher not to cut this run
+  # off before verify (2026-12-01 attempt 3).
+  _mark_phase deployed
   if printf '%s\n' "$build_list" | grep -qx 'hermes'; then
     if [ -x "$REPO/scripts/asb" ]; then
       log "apply: hermes was rebuilt — deploying via scripts/asb up hermes (handles secrets correctly)"
@@ -1573,7 +1576,15 @@ write_handoff() {
 # ═════════════════════════════════════════════════════════════════════════════
 # Main
 # ═════════════════════════════════════════════════════════════════════════════
-log "=== sunday-upgrade-apply start: env=$ENVIRONMENT phase=$PHASE dry_run=$DRY_RUN ==="
+# The apply keeps its own log, appended, whatever the caller redirects to. On
+# 2026-12-01 a duplicate run started with `> ...attempt4.log` truncated the live
+# run's log before this script's lock refused it; the shell's `>` happens before
+# any line here runs, so only a log the script owns survives that.
+APPLY_SELF_LOG="${SUNDAY_APPLY_SELF_LOG:-$REPO/reports/sunday/${TODAY}/apply-${ENVIRONMENT}.log}"
+if [ "$APPLY_SELF_LOG" != off ] && mkdir -p "$(dirname "$APPLY_SELF_LOG")" 2>/dev/null; then
+  exec > >(tee -a "$APPLY_SELF_LOG") 2>&1
+fi
+log "=== sunday-upgrade-apply start: env=$ENVIRONMENT phase=$PHASE dry_run=$DRY_RUN pid=$$ ==="
 
 # On any unexpected failure, record a FAIL handoff so prod stays blocked rather
 # than reading a stale PASS from a previous week.
@@ -1592,6 +1603,12 @@ _start_lock_heartbeat
 # Exclusive: refuse to run alongside another apply. Exit 10 = preconditions are
 # wrong, nothing has been mutated yet.
 _take_apply_lock || exit 10
+# Phase marker in the run lock, read by the launcher at its cutoff
+# (sunday_cutoff_action): a deployed run gets a grace period to verify.
+_mark_phase() {
+  [ "$APPLY_LOCK_HELD" = 1 ] || return 0
+  sunday_apply_phase_mark "$APPLY_LOCK_DIR" "$1" || true
+}
 _record_head
 
 PINS_BEFORE="$(_capture_pins)"
@@ -1632,12 +1649,14 @@ if [ "$ENVIRONMENT" = "prod" ]; then
   fi
 fi
 
-_should_run preflight && phase_preflight
-_should_run discover  && phase_discover
-_should_run baseline  && phase_baseline
-_should_run scan      && phase_scan
-_should_run apply     && phase_apply
-_should_run verify    && phase_verify
+_should_run preflight && { _mark_phase preflight; phase_preflight; }
+_should_run discover  && { _mark_phase discover; phase_discover; }
+_should_run baseline  && { _mark_phase baseline; phase_baseline; }
+_should_run scan      && { _mark_phase scan; phase_scan; }
+_should_run apply     && { _mark_phase apply; phase_apply; }
+_should_run verify    && { _mark_phase verify; phase_verify; }
+
+_mark_phase finalize
 
 # The no-op gate only judges a FULL run. A partial --phase invocation was never
 # trying to upgrade anything, so "no pin changed" says nothing about it.

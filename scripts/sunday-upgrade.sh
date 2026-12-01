@@ -126,6 +126,14 @@ fi
 PROMPT_FILE="$REPO/prompts/sunday-upgrade.md"
 TODAY="$(date +%F)"
 LOG="$REPO/reports/upgrade-run-${TODAY}.log"
+# The launcher keeps its own log, appended, whoever started it. launchd's
+# StandardOutPath only exists under launchd: on 2026-12-01 prod's run was
+# started in tmux, the tmux server restarted at 05:33, and every launcher line
+# of that run was lost. tee keeps the caller's stdout working as before.
+LAUNCHER_LOG="${SUNDAY_LAUNCHER_LOG:-$REPO/reports/sunday/${TODAY}/launcher-$(whoami).log}"
+mkdir -p "$(dirname "$LAUNCHER_LOG")" 2>/dev/null || true
+exec > >(tee -a "$LAUNCHER_LOG") 2>&1
+echo "[sunday-upgrade] $(date '+%F %H:%M:%S') launcher pid $$ started (log: $LAUNCHER_LOG)"
 # Prompt's own budget is 90 min. The hard stop must end the watcher (20s boot
 # + this + report staging) BEFORE the next 3-hourly retry fires: at 180 the
 # 08:00 run was killed at 11:00:40, so the 11:00 fire saw it still alive and
@@ -242,7 +250,7 @@ LAUNCHER_STAGE=start
 LAUNCHER_NOTE=""
 _notify_on_exit() {
   local rc=$? note
-  sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}"
+  sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}" 1
   [ "${NOTIFY_ON_EXIT:-0}" = 1 ] || return 0
   note="$(sunday_notify_direct \
     "${SUNDAY_NOTIFY_TOKEN_FILE:-$REPO/docker/secrets/telegram_bot_token_production.txt}" \
@@ -251,6 +259,12 @@ _notify_on_exit() {
   echo "[sunday-upgrade] direct owner notice: ${note}"
 }
 trap _notify_on_exit EXIT
+# A launcher that died without reaching its trap left a non-final record;
+# say so before this run overwrites it (2026-12-01: "start" all day).
+_prev_launcher="${HANDOFF_DIR}/launcher-$(whoami)-${TODAY}.json"
+if [ -f "$_prev_launcher" ] && [ "$(sunday_launcher_state "$_prev_launcher")" = stale ]; then
+  echo "[sunday-upgrade] WARN: an earlier launcher today died without finishing (stale record: $(tr -d '\n' < "$_prev_launcher"))" >&2
+fi
 sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" start 0 "launched: ${RUN_REASON}"
 
 # ── Catch-up days (2026-11-01) ───────────────────────────────────────────────
@@ -630,6 +644,13 @@ DEADLINE_EPOCH="$(sunday_deadline_epoch "${SUNDAY_UPGRADE_DEADLINE:-07:20}")"
 CUT_OFF=0
 [ -n "$DEADLINE_EPOCH" ] && echo "[sunday-upgrade] wall-clock cutoff armed for ${SUNDAY_UPGRADE_DEADLINE:-07:20}"
 FINISH_STATUS=""
+# Grace for an apply that has already deployed when the budget or the cutoff is
+# reached (sunday_cutoff_action): stopping it then leaves the new stack live but
+# unverified and unpromoted, as on 2026-12-01. 25 min after 07:20 is 07:45,
+# still inside the 08:00 directive; an apply still building is stopped at once.
+APPLY_LOCK_DIR="${HANDOFF_DIR}/apply-running.lock.d"
+APPLY_GRACE_SEC=$(( ${SUNDAY_APPLY_GRACE_MIN:-25} * 60 ))
+GRACE_UNTIL=""
 while tmux has-session -t "$SESSION" 2>/dev/null; do
   sleep 60
   if [ -f "$FINISHED_FILE" ]; then
@@ -642,6 +663,11 @@ while tmux has-session -t "$SESSION" 2>/dev/null; do
   [ "$elapsed" -eq 0 ] && _check_dialog "80 s after launch"
   elapsed=$((elapsed + 1))
   if [ "$elapsed" -ge "$WATCH_TIMEOUT_MIN" ]; then
+    [ -n "$GRACE_UNTIL" ] || GRACE_UNTIL=$(( $(date +%s) + APPLY_GRACE_SEC ))
+    if [ "$(sunday_cutoff_action "$APPLY_LOCK_DIR" "$(date +%s)" "$GRACE_UNTIL")" = wait ]; then
+      echo "[sunday-upgrade] $(date '+%H:%M:%S') ${WATCH_TIMEOUT_MIN}m budget reached, but the apply has deployed and is verifying — letting it finish (grace until $(date -r "$GRACE_UNTIL" '+%H:%M' 2>/dev/null || date -d "@$GRACE_UNTIL" '+%H:%M'))."
+      continue
+    fi
     # Actually STOP it. This previously logged a warning, broke out of the
     # wait loop and left the agent running: on 2026-09-20 an 11:00 run was
     # "timed out" at 14:00 and kept working until 21:09 — ten hours against a
@@ -653,6 +679,11 @@ while tmux has-session -t "$SESSION" 2>/dev/null; do
     break
   fi
   if [ -n "$DEADLINE_EPOCH" ] && [ "$(date +%s)" -ge "$DEADLINE_EPOCH" ]; then
+    [ -n "$GRACE_UNTIL" ] || GRACE_UNTIL=$(( $(date +%s) + APPLY_GRACE_SEC ))
+    if [ "$(sunday_cutoff_action "$APPLY_LOCK_DIR" "$(date +%s)" "$GRACE_UNTIL")" = wait ]; then
+      echo "[sunday-upgrade] $(date '+%H:%M:%S') cutoff ${SUNDAY_UPGRADE_DEADLINE:-07:20} reached, but the apply has deployed and is verifying — letting it finish (grace until $(date -r "$GRACE_UNTIL" '+%H:%M' 2>/dev/null || date -d "@$GRACE_UNTIL" '+%H:%M'))."
+      continue
+    fi
     echo "[sunday-upgrade] WARN: wall-clock cutoff ${SUNDAY_UPGRADE_DEADLINE:-07:20} reached — terminating the session now." >&2
     tmux kill-session -t "$SESSION" 2>/dev/null || true
     CUT_OFF=1

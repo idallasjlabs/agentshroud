@@ -534,15 +534,78 @@ sunday_move_aside_untracked_collisions() {
 #   One small JSON per account per day in the shared dir, rewritten at launch
 #   and on every exit. "Dev wrote nothing" used to be indistinguishable from
 #   "dev never fired"; now the other account can read how far the launcher got.
+# <final> is 1 only from the launcher's EXIT trap. A record left at final=false
+# whose pid is gone means the launcher died without reaching its trap (tmux
+# server restart, SIGKILL): sunday_launcher_state reports it as "stale".
 sunday_write_launcher_status() {
-  local dir="$1" today="$2" stage="$3" rc="$4" note="${5:-}" who f
+  local dir="$1" today="$2" stage="$3" rc="$4" note="${5:-}" final="${6:-0}" who f
   who="$(whoami 2>/dev/null || echo unknown)"
   f="${dir}/launcher-${who}-${today}.json"
   [ -d "$dir" ] && [ -w "$dir" ] || return 0
-  printf '{\n  "account": "%s",\n  "date": "%s",\n  "updated": "%s",\n  "stage": "%s",\n  "exit_code": %s,\n  "note": "%s"\n}\n' \
-    "$who" "$today" "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$stage" "$rc" "$(printf '%s' "$note" | tr -d '"\\' | cut -c1-300)" \
+  [ "$final" = 1 ] && final=true || final=false
+  printf '{\n  "account": "%s",\n  "date": "%s",\n  "updated": "%s",\n  "stage": "%s",\n  "exit_code": %s,\n  "pid": %s,\n  "final": %s,\n  "note": "%s"\n}\n' \
+    "$who" "$today" "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$stage" "$rc" "$$" "$final" "$(printf '%s' "$note" | tr -d '"\\' | cut -c1-300)" \
     > "$f" 2>/dev/null && chmod 664 "$f" 2>/dev/null
   return 0
+}
+
+# sunday_launcher_state <launcher-json>
+#   The record's stage, or "stale" when it is not final and its launcher pid is
+#   no longer running. Records from before the pid field are printed as-is.
+sunday_launcher_state() {
+  local f="$1" stage pid final
+  stage="$(sed -En 's/^  "stage": "(.*)",$/\1/p' "$f" 2>/dev/null | head -1)"
+  pid="$(sed -En 's/^  "pid": ([0-9]+),$/\1/p' "$f" 2>/dev/null | head -1)"
+  final="$(sed -En 's/^  "final": (true|false),$/\1/p' "$f" 2>/dev/null | head -1)"
+  if [ "$final" = false ] && [ -n "$pid" ] && ! kill -0 "$pid" 2>/dev/null; then
+    echo stale
+  else
+    echo "${stage:-unknown}"
+  fi
+}
+
+# ── How far an apply run has got (2026-12-01) ────────────────────────────────
+# The apply writes its current phase into its run lock. "deployed" is written
+# the moment compose up succeeds: from then on the NEW stack is serving, and
+# stopping the run leaves it live but unverified and unpromoted (attempt 3 on
+# 2026-12-01: post-deploy-check 15/15, then the 07:20 cutoff killed it).
+SUNDAY_APPLY_PHASES="preflight discover baseline scan apply deployed verify finalize"
+
+# sunday_apply_phase_mark <lockdir> <phase> — record the phase; refuses names
+# outside SUNDAY_APPLY_PHASES.
+sunday_apply_phase_mark() {
+  local lock="$1" phase="$2" p
+  for p in $SUNDAY_APPLY_PHASES; do
+    if [ "$p" = "$phase" ]; then
+      [ -d "$lock" ] || return 1
+      printf '%s\n' "$phase" > "$lock/phase.tmp" 2>/dev/null && mv -f "$lock/phase.tmp" "$lock/phase" 2>/dev/null
+      return $?
+    fi
+  done
+  return 1
+}
+
+# sunday_apply_past_deploy <lockdir> — 0 when a LIVE apply has deployed.
+sunday_apply_past_deploy() {
+  local lock="$1" pid phase
+  pid="$({ head -1 "$lock/pid" 2>/dev/null || true; } | tr -cd '0-9')"
+  [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null || return 1
+  phase="$(head -1 "$lock/phase" 2>/dev/null || true)"
+  case "$phase" in deployed|verify|finalize) return 0 ;; esac
+  return 1
+}
+
+# sunday_cutoff_action <lockdir> <now-epoch> <grace-until-epoch>
+#   What the launcher does when its budget or the wall-clock cutoff is reached:
+#   "wait" while a deployed apply is verifying and the grace has not run out,
+#   otherwise "stop". An apply still building is stopped at once: the old stack
+#   is still serving, which is what the 08:00 directive protects.
+sunday_cutoff_action() {
+  if sunday_apply_past_deploy "$1" && [ "$2" -lt "$3" ]; then
+    echo wait
+  else
+    echo stop
+  fi
 }
 
 # ── Wall-clock cutoff and stack restore (owner directive 2026-10-18) ─────────
