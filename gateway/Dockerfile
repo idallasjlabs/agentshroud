@@ -14,17 +14,27 @@
 #   - stdlib / x-crypto / x-net  -> fixed by the patched Go 1.26 toolchain
 #   - google.golang.org/grpc     -> CVE-2026-33186 fixed in 1.79.3   (same-major, overridden)
 #   - github.com/docker/cli      -> CVE-2025-15558 fixed in 29.2.0   (same-major, overridden)
-# NOTE: two vendored deps CANNOT be force-overridden in-place and are documented as
-# "currently unmitigable" in cve-mitigation-matrix.md (verified, no in-place fix exists):
-#   - github.com/sigstore/fulcio CVE-2025-66506: its fix (1.8.3) drags in a newer
-#     sigstore-common-go that removes cryptoutils.ValidatePubKey, which the pinned
-#     cosign v2.4.1 (transitive) still calls -> compile break. Requires an upstream
-#     slsa-verifier dependency-tree bump (unreleased).
+# 2026-12-01 (trivy offline scan of agentshroud-gateway:1.7.0, 8 fixable HIGH in
+# this binary): overrides raised to the first fixed release of each module —
+#   - golang.org/x/net        0.57.0 -> 0.62.0  (CVE-2026-78661, CVE-2026-78669)
+#   - go-jose/go-jose/v4      4.1.4  -> 4.1.6   (CVE-2026-116587)
+#   - klauspost/compress      1.18.1 -> 1.18.7  (CVE-2026-63209)
+#   - google.golang.org/grpc  1.83.1 -> 1.83.2  (CVE-2026-84445)
+#   - sigstore/fulcio         1.6.5  -> 1.8.6   (CVE-2025-66506, CVE-2026-49478)
+# The fulcio override USED to break the compile (its 1.8.3 fix pulled a
+# sigstore-common-go without cryptoutils.ValidatePubKey). Re-tested 2026-12-01
+# with the override set below: `go mod tidy && go build` succeeds, and the built
+# binary verifies slsa-verifier v2.7.1's own release provenance (PASSED) and
+# rejects the same artifact with one byte appended (hash mismatch, FAILED).
+# One residual remains, unfixable in-place:
 #   - github.com/sigstore/timestamp-authority CVE-2025-66564: fix (2.0.3) is a MAJOR
 #     version whose module path changes to `/v2`; slsa-verifier v2.7.1 imports the v1
-#     path -> cannot override without patching upstream source (unreleased).
+#     path, and the v1 line's newest release (v1.2.9, proxy.golang.org @latest,
+#     2025-09-08) predates the fix -> cannot override without patching upstream
+#     source (unreleased). The flaw is a DoS in the TSA *server* request parser
+#     (api.ParseJSONRequest / api.getContentType); slsa-verifier is a client.
 # Reproducible: pinned Go base digest + pinned module version + go.sum re-verified.
-FROM golang:1.26-trixie@sha256:f9e99477a80ccd7adfb69780510b22c7249ce9169885f18aa762cd886e75e018 AS slsa-builder
+FROM golang:1.26-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS slsa-builder
 ARG SLSA_VERSION=2.7.1
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -32,14 +42,16 @@ RUN set -eux; \
         https://github.com/slsa-framework/slsa-verifier /src; \
     cd /src; \
     go mod edit \
-        -require=google.golang.org/grpc@v1.83.1 \
+        -require=google.golang.org/grpc@v1.83.2 \
         -require=github.com/docker/cli@v29.2.0+incompatible \
         -require=golang.org/x/crypto@v0.55.0 \
-        -require=golang.org/x/net@v0.56.0 \
+        -require=golang.org/x/net@v0.62.0 \
         -require=golang.org/x/mod@v0.40.0 \
-        -require=github.com/go-jose/go-jose/v4@v4.1.4 \
+        -require=github.com/go-jose/go-jose/v4@v4.1.6 \
+        -require=github.com/klauspost/compress@v1.18.7 \
         -require=go.opentelemetry.io/otel@v1.41.0 \
-        -require=github.com/sigstore/rekor@v1.5.2; \
+        -require=github.com/sigstore/rekor@v1.5.2 \
+        -require=github.com/sigstore/fulcio@v1.8.6; \
     go mod tidy; \
     go build -o /out-slsa-verifier ./cli/slsa-verifier; \
     chmod 0755 /out-slsa-verifier; \
@@ -67,7 +79,7 @@ RUN set -eux; \
 # — see slsa-builder above), so the base image is bumped instead of relaxing
 # that. Bumped this stage only: slsa/cosign/docker-cli builders above/below
 # still build clean on 1.26 with their own dep sets.
-FROM golang:1.27-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS falcoctl-builder
+FROM golang:1.27-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28 AS falcoctl-builder
 ARG FALCOCTL_VERSION=0.14.3
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -76,7 +88,8 @@ RUN set -eux; \
     cd /src; \
     go mod edit \
         -require=golang.org/x/crypto@v0.55.0 \
-        -require=golang.org/x/net@v0.56.0 \
+        -require=golang.org/x/net@v0.62.0 \
+        -require=github.com/go-jose/go-jose/v4@v4.1.6 \
         -require=golang.org/x/text@v0.39.0 \
         -require=golang.org/x/mod@v0.40.0 \
         -require=google.golang.org/grpc@v1.83.1 \
@@ -97,7 +110,7 @@ RUN set -eux; \
 # falcoctl-builder above: rebuild from the same source tag with the deps
 # forced current, then overlay the result onto the release-binary install
 # below instead of using the download as-is.
-FROM golang:1.27-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS cosign-builder
+FROM golang:1.27-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28 AS cosign-builder
 ARG COSIGN_VERSION=3.1.6
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -124,7 +137,7 @@ RUN set -eux; \
 # (vs. upstream's CGO_ENABLED=1 + external static link) trades PIE hardening
 # for build simplicity, consistent with every other builder stage in this
 # file — same static, self-contained binary either way.
-FROM golang:1.26-trixie@sha256:f9e99477a80ccd7adfb69780510b22c7249ce9169885f18aa762cd886e75e018 AS docker-cli-builder
+FROM golang:1.26-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS docker-cli-builder
 ARG DOCKER_CLI_VERSION=29.10.1
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring, not the standard module layout every other
@@ -262,7 +275,7 @@ RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     rm "/tmp/syft_${SYFT_VERSION}_linux_${SYFT_ARCH}.deb"
 
 # Trivy vulnerability scanner — pinned version (M7 fix)
-ARG TRIVY_VERSION=0.76.2  # SCRUM-100: patched Go; SCRUM-174 bump
+ARG TRIVY_VERSION=0.77.0  # SCRUM-100: patched Go; SCRUM-174 bump; 2026-12-01 latest (GitHub Releases)
 # R2-M1: Download Trivy with SHA256 + cosign signature verification for supply chain integrity
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
@@ -437,6 +450,12 @@ COPY --from=builder /install /usr/local
 # GHSA-6q48-6c7w-9gw2 (CRITICAL): the base image's pip 26.2.1 vendors certifi 2026.06.17,
 # which bundles the compromised emSign roots. pip 26.2.2 vendors certifi 2026.10.19.
 # The base image's ensurepip wheel carries the same old copy and is never used at runtime.
+# 2026-12-01: this resolves to pip 26.3 (PyPI latest). Trivy still reports
+# setuptools 70.3.0 / CVE-2025-47273 from pip's vendored-deps SBOM
+# (pip/_vendor/bom.cdx.json): pip vendors ONLY pkg_resources from setuptools
+# 70.3.0 (vendor.txt), and pip main still pins setuptools==70.3.0 there, so no
+# pip release carries a newer copy. The CVE is a path traversal in
+# setuptools.package_index.PackageIndex.download, a module pip does not vendor.
 RUN pip install --no-cache-dir --upgrade "pip>=26.2.2" \
     && rm -f /usr/local/lib/python3.13/ensurepip/_bundled/pip-*.whl
 
