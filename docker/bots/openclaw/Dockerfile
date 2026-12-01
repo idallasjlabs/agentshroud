@@ -266,6 +266,13 @@ RUN sh /usr/local/bin/patch-slack-sdk.sh
 # Disk-level patch ensures the proxy routing is baked into the compiled bytecode.
 COPY docker/scripts/patch-ws-proxy.sh /usr/local/bin/patch-ws-proxy.sh
 RUN sh /usr/local/bin/patch-ws-proxy.sh
+# 1Password CLI floor (2026-12-01): `op` 2.42.0 was built with golang.org/x/net
+# 0.61.0 (CVE-2026-78661, fixed 0.62.0); 2.43.0 (stable channel, apt Packages
+# 2.43.0-1, published 2026-12-01) clears it in the rescan. The apt install stays
+# unpinned so it tracks the latest stable release, but the build fails if apt
+# hands back anything older than this floor. Referencing the ARG in the RUN also
+# invalidates a cached layer that still holds an older op.
+ARG OP_CLI_MIN_VERSION=2.43.0
 # Install 1Password CLI for secure secret management (multi-arch)
 # R2-H1: GPG signature verification for supply chain integrity
 RUN curl -sS https://downloads.1password.com/linux/keys/1password.asc | \
@@ -274,7 +281,10 @@ RUN curl -sS https://downloads.1password.com/linux/keys/1password.asc | \
     tee /etc/apt/sources.list.d/1password.list && \
     apt-get update \
     && apt-get install -y --no-install-recommends 1password-cli \
-    && rm -rf /var/cache/apt/archives/*.deb /var/lib/apt/lists/*
+    && rm -rf /var/cache/apt/archives/*.deb /var/lib/apt/lists/* \
+    && op_v="$(op --version)" \
+    && dpkg --compare-versions "$op_v" ge "$OP_CLI_MIN_VERSION" \
+    || { echo "ERROR: 1password-cli ${op_v:-missing} < required ${OP_CLI_MIN_VERSION}" >&2; exit 1; }
 # Create directories for AgentShroud configuration and workspace.
 # .openclaw is OpenClaw's canonical config dir; agentshroud-config volume mounts directly
 # here at runtime so there must be NO symlink — OpenClaw refuses exec approvals on symlink paths.

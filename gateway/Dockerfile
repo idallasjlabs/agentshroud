@@ -190,6 +190,13 @@ ENV PIP_ROOT_USER_ACTION=ignore
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1
 ENV DEBIAN_FRONTEND=noninteractive
 
+# 1Password CLI floor (2026-12-01): `op` 2.42.0 was built with golang.org/x/net
+# 0.61.0 (CVE-2026-78661, fixed 0.62.0); 2.43.0 (stable channel, apt Packages
+# 2.43.0-1, published 2026-12-01) clears it in the rescan. The apt install stays
+# unpinned so it tracks the latest stable release, but the build fails if apt
+# hands back anything older than this floor. Referencing the ARG in the RUN also
+# invalidates a cached layer that still holds an older op.
+ARG OP_CLI_MIN_VERSION=2.43.0
 # Install system dependencies: OpenSCAP (compliance), SSH client, ClamAV (malware scanning),
 # 1Password CLI, libelf1 (Falco dep) — consolidated single layer (~100MB saved).
 # Wazuh HIDS agent moved to its own sidecar container (docker/wazuh-agent/) 2026-09-06:
@@ -238,7 +245,10 @@ RUN mkdir -p /apt-dl/partial \
     && apt-get update \
     && apt-get -o Dir::Cache::archives=/apt-dl upgrade -y \
     && apt-get -o Dir::Cache::archives=/apt-dl install -y --no-install-recommends 1password-cli \
-    && rm -rf /apt-dl /var/lib/apt/lists/*
+    && rm -rf /apt-dl /var/lib/apt/lists/* \
+    && op_v="$(op --version)" \
+    && dpkg --compare-versions "$op_v" ge "$OP_CLI_MIN_VERSION" \
+    || { echo "ERROR: 1password-cli ${op_v:-missing} < required ${OP_CLI_MIN_VERSION}" >&2; exit 1; }
 
 # cosign bootstrap — supply-chain verification tool used to verify Trivy below.
 # Installed early so it is available during Trivy download/verification.
