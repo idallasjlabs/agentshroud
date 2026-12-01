@@ -21,7 +21,10 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 REPO_SLUG="idallasjlabs/agentshroud"
 DATE="${1:-$(date +%Y-%m-%d)}"
 BRANCH="chore/upgrade-${DATE}"
-REPORT="$REPO_DIR/reports/upgrade-${DATE}.md"
+# The PR is dev's run, so its report is dev's; runs before 2026-11-30 used
+# one shared name for both accounts.
+REPORT="$REPO_DIR/reports/upgrade-${DATE}-dev.md"
+[ -f "$REPORT" ] || REPORT="$REPO_DIR/reports/upgrade-${DATE}.md"
 
 command -v gh >/dev/null 2>&1 || { echo "ERROR: gh CLI not found." >&2; exit 1; }
 command -v jq >/dev/null 2>&1 || { echo "ERROR: jq not found." >&2; exit 1; }

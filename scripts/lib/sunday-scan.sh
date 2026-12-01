@@ -747,7 +747,8 @@ sunday_run_summary() {
     5) what="DEFERRED (exit 5): host memory pressure critical, next fire retries" ;;
     6) what="TIMED OUT (exit 6): no sentinel, next fire retries" ;;
     7) what="STACK DEGRADED (exit 7): restart and rollback both failed, human required" ;;
-    8) what="INCOMPLETE (exit 8): session ended with a missing or ABORTED/BLOCKED report, next fire retries" ;;
+    9) what="BLOCKED (exit 9): ${status:-the session reported BLOCKED}; nothing applied, no sentinel, next fire retries" ;;
+    10) what="BLOCKED BY A DIALOG (exit 10): ${status:-a Claude Code prompt} was waiting for input at boot; session killed, next fire retries" ;;
     *) what="FAILED (exit ${rc})" ;;
   esac
   printf 'AgentShroud Sunday upgrade %s on %s/%s: %s' \
@@ -756,6 +757,83 @@ sunday_run_summary() {
   [ "$cut" = 1 ] && printf '\nSession cut off at %s' "${SUNDAY_UPGRADE_DEADLINE:-07:20}"
   [ "$staged" = 1 ] || printf '\nReport not staged for Hermes: see reports/ on the host'
   printf '\n'
+}
+
+# sunday_blocking_dialog < pane_text
+#   Exit 0 and print the dialog's first line when the screen shows a Claude
+#   Code modal waiting for an answer; exit 1 otherwise. Unattended, nobody
+#   answers it: on 2026-11-29 all five dev fires sat 170 minutes each on the
+#   --add-dir folder-trust dialog. Accepts `tmux capture-pane -p` text or the
+#   raw pipe-pane bytes (cursor moves become spaces, other escapes go). A modal
+#   is recognised by its footer ("Enter to confirm" / "Esc to cancel"), never
+#   by question words alone: the session's own mission echo mentions prompts.
+sunday_blocking_dialog() {
+  local esc bel text note
+  esc="$(printf '\033')"; bel="$(printf '\007')"
+  text="$(LC_ALL=C sed -e "s#${esc}\[[0-9]*G# #g" \
+      -e "s#${esc}\][^${bel}]*${bel}##g" \
+      -e "s#${esc}\[[0-9;?<>=\$]*[ -/]*[@-~]##g" \
+      -e "s#${esc}[@-_]##g" | LC_ALL=C tr -d '\r' | LC_ALL=C tr -s ' ')"
+  printf '%s\n' "$text" | grep -qE 'Enter to confirm|Esc to cancel' || return 1
+  note="$(printf '%s\n' "$text" \
+    | grep -m1 -iE 'Adding a new directory|Do you trust|trust this folder|Is this a (directory|folder)|Do you want to|Allow ' \
+    | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//')"
+  [ -n "$note" ] || note="$(printf '%s\n' "$text" | grep -m1 -E 'Enter to confirm|Esc to cancel' | sed -e 's/^[[:space:]]*//')"
+  printf '%s\n' "$note"
+  return 0
+}
+
+# sunday_finish_outcome <finish_status>
+#   Prints "<launcher_stage> <exit_code> <write_sentinel 0|1>" for the status
+#   word the session wrote to session-finished (prompts/sunday-upgrade.md §7).
+#   Only reported results end the day. BLOCKED is not one: on 2026-11-29 prod
+#   reported "BLOCKED (dev handoff gate)" and the launcher recorded done/exit 0
+#   with the sentinel, a false success. A gate that blocked today may open on
+#   a later fire (dev's handoff lands late), so BLOCKED stays retryable. An
+#   unknown or missing word is never treated as success.
+sunday_finish_outcome() {
+  case "${1:-}" in
+    "ALL GREEN"*|PARTIAL*|"ROLLED BACK"*) echo "done 0 1" ;;
+    BLOCKED*) echo "blocked 9 0" ;;
+    *) echo "incomplete 8 0" ;;
+  esac
+}
+
+# sunday_report_path <repo> <date> <account>
+#   The run's report file. Dev and prod both wrote reports/upgrade-<date>.md,
+#   so prod's run overwrote dev's report in its own tree (2026-11-22/24).
+#   The dev account is agentshroud-bot (as in sunday_hermes_telegram_flag).
+sunday_report_path() {
+  local env=prod
+  [ "$3" = "agentshroud-bot" ] && env=dev
+  printf '%s/reports/upgrade-%s-%s.md\n' "$1" "$2" "$env"
+}
+
+# sunday_publish_dev_merge_signal <repo> <handoff_dir> <date>
+#   Copies reports/sunday/<date>/merge-commit.txt to the handoff dir as
+#   dev-merge-commit-<date>.txt, prod's start signal, but only when that SHA is
+#   on origin/main (the caller fetches first). Done by the launcher after the
+#   session, not by the agent: the session is no longer started with --add-dir
+#   (its trust dialog hung 2026-11-29), and a missing signal costs prod the
+#   week. An existing signal is left alone. Prints what it did.
+sunday_publish_dev_merge_signal() {
+  local repo="$1" dir="$2" d="$3" sig src sha
+  sig="${dir}/dev-merge-commit-${d}.txt"
+  src="${repo}/reports/sunday/${d}/merge-commit.txt"
+  if [ -f "$sig" ]; then echo "present"; return 0; fi
+  if [ ! -s "$src" ]; then echo "absent: no ${src}"; return 1; fi
+  sha="$(head -1 "$src" | tr -d ' \r\n')"
+  case "$sha" in
+    ''|*[!0-9a-f]*) echo "invalid: '${sha}' in ${src}"; return 1 ;;
+  esac
+  if ! git -C "$repo" merge-base --is-ancestor "$sha" origin/main 2>/dev/null; then
+    echo "not-on-main: ${sha}"
+    return 1
+  fi
+  [ -d "$dir" ] && [ -w "$dir" ] || { echo "unwritable: ${dir}"; return 1; }
+  printf '%s\n' "$sha" > "${sig}.tmp" && mv "${sig}.tmp" "$sig" || { echo "write-failed: ${sig}"; return 1; }
+  chmod 664 "$sig" 2>/dev/null
+  echo "published: ${sha}"
 }
 
 # sunday_hermes_container — prints the running Hermes container's name, or
