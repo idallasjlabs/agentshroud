@@ -2167,8 +2167,8 @@ else
 fi
 
 # It must actually reach trivy.
-if /usr/bin/grep -qE 'ignore_args=\(--ignorefile "\$ignore_file"\)' "$SCANLIB_R" \
-   && /usr/bin/grep -qE '"\$\{ignore_args\[@\]\}" --format json' "$SCANLIB_R"; then
+if /usr/bin/grep -qE '_SUNDAY_IGNORE_ARGS=\(--ignorefile "\$ignore_file"\)' "$SCANLIB_R" \
+   && /usr/bin/grep -qE '"\$\{_SUNDAY_IGNORE_ARGS\[@\]\}" --format json' "$SCANLIB_R"; then
     echo "  OK : the register is passed to trivy on every image scan"
 else
     echo "  FAIL: the register exists but trivy never sees it" >&2
