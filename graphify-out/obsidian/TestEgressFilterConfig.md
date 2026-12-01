@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "code"
-community: "EgressFilterConfig"
+community: "TestEgressFilterConfig"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/TestEgressFilterConfig
 ---
 
 # TestEgressFilterConfig
 
 ## Connections
-- [[dot-test_default_config()_6]] - `method` [EXTRACTED]
+- [[dot-test_default_config()_5]] - `method` [EXTRACTED]
 - [[dot-test_denylist_wildcards()]] - `method` [EXTRACTED]
 - [[dot-test_effective_allowlist_basic()]] - `method` [EXTRACTED]
 - [[dot-test_effective_allowlist_with_denylist()]] - `method` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Test EgressFilterConfig functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_egress_enforce.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/TestEgressFilterConfig

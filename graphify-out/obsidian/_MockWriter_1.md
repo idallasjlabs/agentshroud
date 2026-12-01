@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "test_http_proxy.py"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/test_http_proxypy
 ---
 
 # _MockWriter
 
 ## Connections
-- [[dot-__init__()_222]] - `method` [EXTRACTED]
-- [[dot-close()_23]] - `method` [EXTRACTED]
+- [[dot-__init__()_219]] - `method` [EXTRACTED]
+- [[dot-close()_22]] - `method` [EXTRACTED]
 - [[dot-drain()_3]] - `method` [EXTRACTED]
 - [[dot-get_extra_info()_1]] - `method` [EXTRACTED]
 - [[dot-write()_3]] - `method` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[test_system_bypass_domain_logs_external_decision()]] - `calls` [EXTRACTED]
 - [[test_system_bypass_without_egress_filter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

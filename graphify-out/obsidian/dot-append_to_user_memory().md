@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "UserSessionManager"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/UserSessionManager
 ---
 
 # .append_to_user_memory()
@@ -16,4 +16,4 @@ tags:
 - [[Append content to user's private memory file. Authorization (RT-5, WS-E HIGH)…]] - `rationale_for` [EXTRACTED]
 - [[SharedMemoryManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

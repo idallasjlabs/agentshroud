@@ -32,7 +32,7 @@ members: 31
 - [[build_op_proxy_request()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 - [[build_tenant_info_url()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 - [[build_weekly_summary()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[datetime_6]] - code
+- [[datetime_5]] - code
 - [[extract_scrum_items()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 - [[fetch_op_secret()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 - [[jira_weekly_review.py]] - code - docker/config/hermes/workspace/jira_weekly_review.py

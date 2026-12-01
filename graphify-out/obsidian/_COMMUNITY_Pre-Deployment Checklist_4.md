@@ -24,7 +24,7 @@ members: 21
 - [[Post-Deployment Verification_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 - [[Pre-Deployment Checklist_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 - [[Resume After Testing (MANDATORY)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
-- [[Role_238]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Role_237]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 - [[Short-Term (15 min – 24 hr)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 - [[Sign-Off_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md

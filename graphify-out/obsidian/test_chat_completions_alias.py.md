@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Alias for hermes v0.16.0's OpenAI client. POST chatcompletions (no v1…]] - `rationale_for` [EXTRACTED]
-- [[client()_1]] - `contains` [EXTRACTED]
+- [[client()]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[test_chat_completions_alias_passes_correct_path_to_proxy()]] - `contains` [EXTRACTED]
 - [[test_chat_completions_alias_routes_to_v1_path()]] - `contains` [EXTRACTED]

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_build_image_targets"
+community: "test_soc_egress_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_build_image_targets
+  - community/test_soc_egress_endpointspy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-_no_docker()_1]] - `references` [EXTRACTED]
-- [[dot-_no_docker()]] - `references` [EXTRACTED]
-- [[_isolated_alert_state()]] - `references` [EXTRACTED]
+- [[client()_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_build_image_targets
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

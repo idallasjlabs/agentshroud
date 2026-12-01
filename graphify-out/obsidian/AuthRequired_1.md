@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "fastapi.md"
+community: "StatusResponse"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/StatusResponse
 ---
 
 # AuthRequired
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[health_check_detail()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/StatusResponse

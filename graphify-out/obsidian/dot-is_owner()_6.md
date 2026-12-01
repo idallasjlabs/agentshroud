@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_progressive_lockdown.py"
-location: "L42"
+community: "test_soc_edge.py"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/test_soc_edgepy
 ---
 
 # .is_owner()
 
 ## Connections
-- [[FakeRBAC_1]] - `method` [EXTRACTED]
+- [[FakeCaller_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

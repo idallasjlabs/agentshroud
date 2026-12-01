@@ -15,7 +15,7 @@ tags:
 - [[dot-_check_encoded()]] - `calls` [EXTRACTED]
 - [[dot-_check_plain()]] - `calls` [EXTRACTED]
 - [[dot-_record()]] - `calls` [EXTRACTED]
-- [[dot-scan_response()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
 - [[CanaryResult_1]] - `calls` [EXTRACTED]
 - [[CanaryTripwire]] - `method` [EXTRACTED]
 

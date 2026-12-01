@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Purpose_49]] - `contains` [EXTRACTED]
-- [[Related Skills_14]] - `contains` [EXTRACTED]
+- [[Related Skills_15]] - `contains` [EXTRACTED]
 - [[Usage_16]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-hermesREADME]] - `contains` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # UserRole
 
 ## Connections
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum_37]] - `inherits` [EXTRACTED]
 - [[TestContributorRecord]] - `uses` [INFERRED]
 - [[_role_enum()]] - `uses` [INFERRED]
 - [[contributors.py]] - `imports` [EXTRACTED]

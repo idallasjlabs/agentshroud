@@ -12,7 +12,7 @@ tags:
 # MiddlewareManager
 
 ## Connections
-- [[dot-__init__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `method` [EXTRACTED]
 - [[dot-_analyze_request_for_rbac()]] - `method` [EXTRACTED]
 - [[dot-_check_cross_session_access()]] - `method` [EXTRACTED]
 - [[dot-_check_rbac_permissions()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-_is_path_allowed_for_user()]] - `method` [EXTRACTED]
 - [[dot-_is_tool_call_request()]] - `method` [EXTRACTED]
 - [[dot-_record_guard_init_failure()]] - `method` [EXTRACTED]
-- [[dot-close()_10]] - `method` [EXTRACTED]
+- [[dot-close()]] - `method` [EXTRACTED]
 - [[dot-filter_outbound_response()]] - `method` [EXTRACTED]
 - [[dot-get_alert_dispatcher()]] - `method` [EXTRACTED]
 - [[dot-get_dns_filter()]] - `method` [EXTRACTED]
@@ -40,9 +40,9 @@ tags:
 - [[dot-middleware_manager()]] - `calls` [EXTRACTED]
 - [[dot-process_request()]] - `method` [EXTRACTED]
 - [[dot-process_tool_result()]] - `method` [EXTRACTED]
-- [[dot-scan_tool_result()_3]] - `method` [EXTRACTED]
+- [[dot-scan_tool_result()]] - `method` [EXTRACTED]
 - [[dot-set_config()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_24]] - `calls` [EXTRACTED]
+- [[dot-setup_method()]] - `calls` [EXTRACTED]
 - [[dot-test_all_module_attrs_exist_after_init()]] - `calls` [EXTRACTED]
 - [[dot-test_context_guard_init_raise_recorded_and_logged()]] - `calls` [EXTRACTED]
 - [[dot-test_endpoint_reports_no_key_collisions_and_high_total()]] - `calls` [EXTRACTED]

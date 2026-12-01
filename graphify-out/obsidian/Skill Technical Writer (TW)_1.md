@@ -17,7 +17,7 @@ tags:
 - [[Core Discipline Understand → Structure → Write → Validate_1]] - `contains` [EXTRACTED]
 - [[Document Structure_1]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns_1]] - `contains` [EXTRACTED]
-- [[Role_141]] - `contains` [EXTRACTED]
+- [[Role_140]] - `contains` [EXTRACTED]
 - [[Rules_20]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd

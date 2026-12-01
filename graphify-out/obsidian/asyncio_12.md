@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "setup_resource_guard"
+community: "test_anthropic_openai_translator.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setup_resource_guard
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # asyncio
 
 ## Connections
-- [[TestResourceGuardLifecycle]] - `references` [EXTRACTED]
+- [[test_proxy_rewrites_claude_via_openai_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setup_resource_guard
+#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

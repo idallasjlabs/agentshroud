@@ -18,6 +18,6 @@ tags:
 - [[Unknown collaborator slash commands should stay blocked with…]] - `rationale_for` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

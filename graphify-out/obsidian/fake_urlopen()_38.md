@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
 community: "PassthroughPipeline"
-location: "L2944"
+location: "L4531"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_collaborator_file_metadata_question_gets_safe_info()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_healthcheck_is_handled_locally()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

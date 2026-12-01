@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "lifespan.py"
-location: "L24"
+community: "test_mcp_proxy.py"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/lifespanpy
+  - graphify/INFERRED
+  - community/test_mcp_proxypy
 ---
 
 # config()
 
 ## Connections
-- [[WebProxyConfig]] - `uses` [INFERRED]
-- [[fixture_106]] - `references` [EXTRACTED]
-- [[test_web_proxy.py]] - `contains` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[fixture_38]] - `references` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/test_mcp_proxypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "test_tool_acl.py"
+community: "ToolACLEnforcer"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/ToolACLEnforcer
 ---
 
 # _make_rbac()
@@ -20,4 +20,4 @@ tags:
 - [[rbac()_6]] - `calls` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

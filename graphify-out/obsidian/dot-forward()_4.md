@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
 community: "A2AProxy"
-location: "L37"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED

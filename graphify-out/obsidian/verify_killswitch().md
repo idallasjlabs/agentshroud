@@ -12,9 +12,9 @@ tags:
 # verify_killswitch()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
 - [[Run kill switch verification test. Args dry_run If True (default), only…]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
-- [[post_7]] - `references` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

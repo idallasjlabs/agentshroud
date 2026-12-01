@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_approval_hardening.py"
+source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "TestApprovalHardening"
-location: "L51"
+community: "TestMinimalConfig"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/TestMinimalConfig
 ---
 
 # .config()
 
 ## Connections
-- [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
-- [[Create test configuration._1]] - `rationale_for` [EXTRACTED]
-- [[TestApprovalHardening]] - `method` [EXTRACTED]
-- [[fixture_85]] - `references` [EXTRACTED]
+- [[TestParanoidConfig]] - `method` [EXTRACTED]
+- [[_parse_env_file()]] - `calls` [EXTRACTED]
+- [[fixture_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig

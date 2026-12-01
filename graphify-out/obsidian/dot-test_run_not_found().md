@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "clamav_scanner.py"
+community: "PipelineAction"
 location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/clamav_scannerpy
+  - community/PipelineAction
 ---
 
 # .test_run_not_found()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestClamAVRun]] - `method` [EXTRACTED]
 - [[patch_1]] - `references` [EXTRACTED]
-- [[run_clamscan()_1]] - `calls` [EXTRACTED]
+- [[run_clamscan()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/clamav_scannerpy
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_proxy"
+community: "test_lifespan_prune.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/test_lifespan_prunepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - `references` [EXTRACTED]
-- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
+- [[test_is_fixture_uid_blocks_short_numeric()]] - `references` [EXTRACTED]
+- [[test_is_fixture_uid_blocks_test_user_prefix()]] - `references` [EXTRACTED]
+- [[test_is_fixture_uid_passes_real_uids()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy

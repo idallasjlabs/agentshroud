@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Updated 2026-06-15 a plain 429 that escaped the upstream retry loop NOW…]] - `rationale_for` [EXTRACTED]
 - [[_call_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_20]] - `references` [EXTRACTED]
+- [[asyncio_16]] - `references` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
-- [[mock_forward()_16]] - `contains` [EXTRACTED]
-- [[mock_forward()_7]] - `indirect_call` [INFERRED]
+- [[mock_forward()_15]] - `contains` [EXTRACTED]
+- [[mock_forward()_6]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

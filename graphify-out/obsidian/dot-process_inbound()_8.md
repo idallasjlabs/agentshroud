@@ -1,18 +1,22 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: ".test_encoding_detected_on_getUpdates"
-location: "L147"
+community: "AuditChain"
+location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_encoding_detected_on_getUpdates
+  - community/AuditChain
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[FakePipelineResult]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `method` [EXTRACTED]
+- [[dot-_maybe_record_trust_violation()]] - `calls` [EXTRACTED]
+- [[dot-_process_inbound_core()]] - `calls` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
+- [[PipelineResult]] - `references` [EXTRACTED]
+- [[Process an inbound message through the full security pipeline. Thin wrapper…]] - `rationale_for` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_encoding_detected_on_getUpdates
+#graphify/code #graphify/EXTRACTED #community/AuditChain

@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-to_dict()_5]] - code - gateway/security/soc_correlation.py
+- [[dot-to_dict()_7]] - code - gateway/security/soc_correlation.py
 - [[Any_28]] - code
 - [[CorrelationSummary]] - code - gateway/security/soc_correlation.py
 - [[SOC correlation helpers. Builds a compact cross-signal security view by…]] - rationale - gateway/security/soc_correlation.py

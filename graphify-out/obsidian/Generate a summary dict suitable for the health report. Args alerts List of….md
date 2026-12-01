@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "test_security_toolchain.py"
+community: "FalcoAlertWatcher"
 location: "L269"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/FalcoAlertWatcher
 ---
 
 # Generate a summary dict suitable for the health report. Args: alerts: List of…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/rationale #graphify/EXTRACTED #community/FalcoAlertWatcher

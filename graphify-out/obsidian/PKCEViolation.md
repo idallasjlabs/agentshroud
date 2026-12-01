@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-validate_request()]] - `calls` [EXTRACTED]
 - [[OAuthError]] - `inherits` [EXTRACTED]
-- [[TestAuth]] - `uses` [INFERRED]
+- [[TestAuth_1]] - `uses` [INFERRED]
 - [[TestPKCE]] - `uses` [INFERRED]
 - [[oauth_security.py_2]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]

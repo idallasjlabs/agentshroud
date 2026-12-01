@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "SecurityConfig"
+community: "test_all_modules_enforce.py"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityConfig
+  - community/test_all_modules_enforcepy
 ---
 
 # .test_security_config_egress_filter_enforce()
 
 ## Connections
-- [[SecurityConfig_1]] - `calls` [EXTRACTED]
+- [[SecurityConfig_3]] - `calls` [EXTRACTED]
 - [[TestSecurityConfigDefaults]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityConfig
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

@@ -12,10 +12,10 @@ tags:
 # falco_alerts()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
 - [[Return recent Falco runtime security alerts with summary.]] - `rationale_for` [EXTRACTED]
 - [[generate_summary()]] - `calls` [EXTRACTED]
-- [[get_6]] - `references` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[read_alerts()]] - `calls` [EXTRACTED]
 

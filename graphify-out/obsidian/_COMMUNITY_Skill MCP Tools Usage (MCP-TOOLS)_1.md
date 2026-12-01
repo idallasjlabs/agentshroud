@@ -12,7 +12,7 @@ members: 7
 - [[2. Atlassian MCP (Jira + Confluence)_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[3. AWS API MCP_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[Available MCP Servers_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[Role_107]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
+- [[Role_106]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[hermesskillsi-mcpmSKILL]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 

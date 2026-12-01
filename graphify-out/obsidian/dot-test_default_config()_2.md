@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_result_pii.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "PIIConfig"
-location: "L29"
+community: "middleware.py"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/middlewarepy
 ---
 
 # .test_default_config()
 
 ## Connections
-- [[Test default configuration]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultPIIConfig]] - `method` [EXTRACTED]
-- [[ToolResultPIIConfig]] - `calls` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `calls` [EXTRACTED]
+- [[Test default configuration values._1]] - `rationale_for` [EXTRACTED]
+- [[TestMemoryIntegrityConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

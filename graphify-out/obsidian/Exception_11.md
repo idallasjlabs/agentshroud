@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "EdgeCallPipeline"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/EdgeCallPipeline
 ---
 
 # Exception
 
 ## Connections
-- [[global_exception_handler()]] - `references` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

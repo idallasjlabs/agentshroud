@@ -12,6 +12,6 @@ tags:
 # .test_clean_when_installed_not_running()
 
 ## Connections
-- [[TestClamavSummary]] - `method` [EXTRACTED]
+- [[TestClamavSummary_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

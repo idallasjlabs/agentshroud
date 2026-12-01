@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "test_key_rotation.py"
+community: "TestKeyRotationWorkflow"
 location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/TestKeyRotationWorkflow
 ---
 
 # .test_rotation_with_validation_failure()
@@ -15,6 +15,6 @@ tags:
 - [[MockValidator]] - `calls` [EXTRACTED]
 - [[Test rotation workflow with validation failure and rollback.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `method` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/TestKeyRotationWorkflow

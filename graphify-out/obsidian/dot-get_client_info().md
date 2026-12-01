@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "MemoryTokenStorage"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/MemoryTokenStorage
 ---
 
 # .get_client_info()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MemoryTokenStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/MemoryTokenStorage

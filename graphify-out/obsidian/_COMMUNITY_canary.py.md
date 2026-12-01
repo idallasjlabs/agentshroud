@@ -15,7 +15,7 @@ members: 14
 - [[Key Classes  Functions_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Purpose_37]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Purpose_38]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[Related_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[Responsibilities_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md

@@ -11,6 +11,6 @@ tags:
 # Any
 
 ## Connections
-- [[dot-inspect()_1]] - `references` [EXTRACTED]
+- [[dot-inspect()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DockerEngine

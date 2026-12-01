@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "EventBus"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[bus()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()]] - `references` [EXTRACTED]
+- [[rbac()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EventBus
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

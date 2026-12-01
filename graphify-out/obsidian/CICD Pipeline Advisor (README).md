@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[CICD Pipeline Advisor (SKILL)]] - `references` [INFERRED]
 - [[Purpose_89]] - `contains` [EXTRACTED]
-- [[Related Skills_22]] - `contains` [EXTRACTED]
+- [[Related Skills_23]] - `contains` [EXTRACTED]
 - [[Usage_30]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 

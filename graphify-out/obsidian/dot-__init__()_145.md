@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/soc/contributors.py"
+source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
 community: "ContributorManager"
-location: "L27"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[ContributorManager]] - `method` [EXTRACTED]
+- [[_FakeRBAC_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContributorManager

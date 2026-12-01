@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_mfa_guard.py"
+source_file: "gateway/tests/test_audit_archive.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L45"
+community: "archive_old_events"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/archive_old_events
 ---
 
 # now()
 
 ## Connections
-- [[fixture_89]] - `references` [EXTRACTED]
-- [[test_mfa_guard.py]] - `contains` [EXTRACTED]
+- [[fixture_100]] - `references` [EXTRACTED]
+- [[test_audit_archive.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

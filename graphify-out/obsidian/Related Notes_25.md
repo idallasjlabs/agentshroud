@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Security Pipeline Flow.md"
+source_file: "docs/vault/03 - Configuration/docker-compose.yml.md"
 type: "document"
-community: "Security Pipeline Flow"
-location: "L117"
+community: "docker-compose.yml"
+location: "L166"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Pipeline_Flow
+  - community/docker-composeyml
 ---
 
 # Related Notes
 
 ## Connections
-- [[Security Pipeline Flow_1]] - `contains` [EXTRACTED]
+- [[docker-compose.yml_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Pipeline_Flow
+#graphify/document #graphify/EXTRACTED #community/docker-composeyml

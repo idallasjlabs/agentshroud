@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L122"
+community: "PromptGuard"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # .ledger()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DataLedger]] - `calls` [EXTRACTED]
 - [[LedgerConfig]] - `calls` [EXTRACTED]
-- [[TestAuditChainPerformance]] - `method` [EXTRACTED]
-- [[fixture_24]] - `references` [EXTRACTED]
+- [[TestFullPipelineLatency]] - `method` [EXTRACTED]
+- [[fixture_76]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

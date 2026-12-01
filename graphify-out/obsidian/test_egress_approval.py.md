@@ -19,8 +19,8 @@ tags:
 - [[RiskLevel]] - `imports` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `contains` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `contains` [EXTRACTED]
-- [[asyncio_22]] - `imports` [EXTRACTED]
+- [[asyncio_19]] - `imports` [EXTRACTED]
 - [[egress_approval.py]] - `imports_from` [EXTRACTED]
-- [[httpx_1]] - `imports` [EXTRACTED]
+- [[httpx]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalMode

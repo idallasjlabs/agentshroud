@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "middleware.py"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ResourceGuard
 ---
 
 # test_security_audit.py
@@ -43,7 +43,7 @@ tags:
 - [[SubagentEvent]] - `imports` [EXTRACTED]
 - [[SubagentMonitor]] - `imports` [EXTRACTED]
 - [[TestAuditTrail_2]] - `contains` [EXTRACTED]
-- [[TestAuth]] - `contains` [EXTRACTED]
+- [[TestAuth_1]] - `contains` [EXTRACTED]
 - [[TestContainerSecurity]] - `contains` [EXTRACTED]
 - [[TestContextGuard_1]] - `contains` [EXTRACTED]
 - [[TestCryptography]] - `contains` [EXTRACTED]
@@ -62,9 +62,9 @@ tags:
 - [[health_report.py_2]] - `imports_from` [EXTRACTED]
 - [[parse_clamscan_output()]] - `imports` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
-- [[run_clamscan()_1]] - `imports` [EXTRACTED]
+- [[run_clamscan()]] - `imports` [EXTRACTED]
 - [[run_trivy_scan()]] - `imports` [EXTRACTED]
-- [[trivy_report.py]] - `imports_from` [EXTRACTED]
+- [[trivy_report.py_2]] - `imports_from` [EXTRACTED]
 - [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

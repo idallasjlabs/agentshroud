@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestUserSessionManager"
+community: "UserSessionManager"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestUserSessionManager
+  - community/UserSessionManager
 ---
 
 # .session_manager()
@@ -15,6 +15,6 @@ tags:
 - [[Create a session manager with temporary workspace.]] - `rationale_for` [EXTRACTED]
 - [[TestUserSessionManager]] - `method` [EXTRACTED]
 - [[UserSessionManager]] - `calls` [EXTRACTED]
-- [[fixture_15]] - `references` [EXTRACTED]
+- [[fixture_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestUserSessionManager
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

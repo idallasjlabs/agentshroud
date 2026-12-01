@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L208"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # TestFullPipelineLatency
 
 ## Connections
-- [[dot-ledger()]] - `method` [EXTRACTED]
+- [[dot-ledger()_1]] - `method` [EXTRACTED]
 - [[dot-test_single_message_pipeline_under_100ms()]] - `method` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
 - [[End-to-end pipeline latency for a single message.]] - `rationale_for` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PIISanitizer
+#graphify/code #graphify/INFERRED #community/PromptGuard

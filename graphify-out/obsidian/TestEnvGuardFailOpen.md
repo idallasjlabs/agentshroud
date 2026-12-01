@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "EnvironmentGuard"
+community: "deep_security_test"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/deep_security_test
 ---
 
 # TestEnvGuardFailOpen
@@ -17,4 +17,4 @@ tags:
 - [[EnvironmentGuard]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

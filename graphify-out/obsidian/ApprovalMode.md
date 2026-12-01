@@ -17,7 +17,7 @@ tags:
 - [[dot-approve()]] - `references` [EXTRACTED]
 - [[dot-deny()]] - `references` [EXTRACTED]
 - [[Approval modes for rules.]] - `rationale_for` [EXTRACTED]
-- [[Enum_10]] - `inherits` [EXTRACTED]
+- [[Enum_9]] - `inherits` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]

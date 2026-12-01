@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "Session"
+community: "SessionManager"
 location: "L1067"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Session
+  - community/SessionManager
 ---
 
 # .test_session_rate_limit()
@@ -15,4 +15,4 @@ tags:
 - [[Session]] - `calls` [EXTRACTED]
 - [[TestResourceProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Session
+#graphify/code #graphify/EXTRACTED #community/SessionManager

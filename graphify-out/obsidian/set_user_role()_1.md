@@ -12,8 +12,8 @@ tags:
 # set_user_role()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[Request_8]] - `references` [EXTRACTED]
 - [[Role]] - `uses` [INFERRED]
 - [[Set a user's role (owner only).]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]

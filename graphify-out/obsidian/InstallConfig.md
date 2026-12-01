@@ -12,7 +12,7 @@ tags:
 # InstallConfig
 
 ## Connections
-- [[BaseModel_2]] - `inherits` [EXTRACTED]
+- [[BaseModel_4]] - `inherits` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 - [[start_install()]] - `references` [EXTRACTED]
 

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "TestMCPResultEndpoint"
+community: "ProxyResult"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPResultEndpoint
+  - community/ProxyResult
 ---
 
 # .test_header_user_id_overrides_body_agent_id()
 
 ## Connections
 - [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
-- [[_capture()_4]] - `indirect_call` [INFERRED]
-- [[asyncio_66]] - `references` [EXTRACTED]
+- [[_capture()_6]] - `indirect_call` [INFERRED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPResultEndpoint
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

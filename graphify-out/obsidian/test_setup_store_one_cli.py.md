@@ -12,7 +12,7 @@ tags:
 # test_setup_store_one_cli.py
 
 ## Connections
-- [[_run()_6]] - `contains` [EXTRACTED]
+- [[_run()_5]] - `contains` [EXTRACTED]
 - [[dockersetup-secrets.sh store-one store exactly one named secret. `store`…]] - `rationale_for` [EXTRACTED]
 - [[test_dispatch_accepts_the_name_argument()]] - `contains` [EXTRACTED]
 - [[test_empty_value_refuses_and_stores_nothing()]] - `contains` [EXTRACTED]

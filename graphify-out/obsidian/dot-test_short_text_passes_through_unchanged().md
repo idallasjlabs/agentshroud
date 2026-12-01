@@ -15,9 +15,9 @@ tags:
 - [[TestSendTelegramTruncation]] - `method` [EXTRACTED]
 - [[__enter__()_3]] - `contains` [EXTRACTED]
 - [[__exit__()_3]] - `contains` [EXTRACTED]
-- [[_fake_urlopen()_1]] - `contains` [EXTRACTED]
-- [[_fake_urlopen()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_21]] - `references` [EXTRACTED]
+- [[_fake_urlopen()_3]] - `contains` [EXTRACTED]
+- [[_fake_urlopen()_4]] - `indirect_call` [INFERRED]
+- [[asyncio_17]] - `references` [EXTRACTED]
 - [[read()_6]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run_proxy

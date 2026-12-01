@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_security_integration.py"
+source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L91"
+community: "PromptGuard"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # ledger()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DataLedger]] - `uses` [INFERRED]
 - [[LedgerConfig]] - `uses` [INFERRED]
-- [[fixture_76]] - `references` [EXTRACTED]
-- [[test_security_integration.py]] - `contains` [EXTRACTED]
+- [[fixture_73]] - `references` [EXTRACTED]
+- [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

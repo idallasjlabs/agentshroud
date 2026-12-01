@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[GroupRoleResolver]] - `uses` [INFERRED]
-- [[fixture_90]] - `references` [EXTRACTED]
+- [[fixture_86]] - `references` [EXTRACTED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

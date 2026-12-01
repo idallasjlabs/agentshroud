@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/multi_turn_tracker.py"
+source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "MultiTurnTracker"
-location: "L427"
+community: "Any"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/Any
 ---
 
 # .get_global_stats()
 
 ## Connections
-- [[Any_27]] - `references` [EXTRACTED]
-- [[Get global tracking statistics.]] - `rationale_for` [EXTRACTED]
-- [[MultiTurnTracker]] - `method` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
+- [[Get global analyzer statistics.]] - `rationale_for` [EXTRACTED]
+- [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/Any

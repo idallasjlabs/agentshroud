@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md"
+source_file: "docs/vault/08 - Runbooks/Health Checks.md"
 type: "document"
-community: "Troubleshooting Matrix"
-location: "L143"
+community: "Health Checks"
+location: "L173"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Troubleshooting_Matrix
+  - community/Health_Checks
 ---
 
 # Related Notes
 
 ## Connections
-- [[Troubleshooting Matrix_1]] - `contains` [EXTRACTED]
+- [[Health Checks_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Troubleshooting_Matrix
+#graphify/document #graphify/EXTRACTED #community/Health_Checks

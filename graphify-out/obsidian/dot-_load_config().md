@@ -12,7 +12,7 @@ tags:
 # ._load_config()
 
 ## Connections
-- [[dot-__init__()_68]] - `calls` [EXTRACTED]
+- [[dot-__init__()_70]] - `calls` [EXTRACTED]
 - [[Load security configuration]] - `rationale_for` [EXTRACTED]
 - [[SecureBrowser]] - `method` [EXTRACTED]
 - [[SecurityConfig]] - `calls` [EXTRACTED]

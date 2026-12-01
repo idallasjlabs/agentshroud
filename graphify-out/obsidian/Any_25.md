@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: ".__init__"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/test_mcp_proxypy
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_56]] - `references` [EXTRACTED]
-- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_2]] - `references` [EXTRACTED]
+- [[dot-from_dict()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

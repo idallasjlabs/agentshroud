@@ -12,8 +12,8 @@ tags:
 # CanaryConfig
 
 ## Connections
-- [[dot-__init__()_98]] - `calls` [EXTRACTED]
-- [[dot-test_custom_config()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()_96]] - `calls` [EXTRACTED]
+- [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
 - [[dot-test_no_canaries()]] - `calls` [EXTRACTED]
 - [[dot-test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `uses` [INFERRED]

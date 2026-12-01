@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "TestApprovalHardening"
+community: "ApprovalHardening"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/ApprovalHardening
 ---
 
 # ApprovalHardening
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_107]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_3]] - `method` [EXTRACTED]
 - [[dot-_check_description_parameter_mismatch()]] - `method` [EXTRACTED]
 - [[dot-_check_misleading_language()]] - `method` [EXTRACTED]
 - [[dot-_check_parameter_obfuscation()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-_normalize_description()]] - `method` [EXTRACTED]
 - [[dot-analyze_request()]] - `method` [EXTRACTED]
 - [[dot-format_hardened_message()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_9]] - `method` [EXTRACTED]
+- [[dot-get_stats()_11]] - `method` [EXTRACTED]
 - [[dot-hardening()]] - `calls` [EXTRACTED]
 - [[dot-is_request_in_cooldown()]] - `method` [EXTRACTED]
 - [[dot-record_denied_request()]] - `method` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[run()]] - `calls` [EXTRACTED]
 - [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/ApprovalHardening

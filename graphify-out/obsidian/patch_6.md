@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolResultSanitizer"
+community: ".test_logging"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/test_logging
 ---
 
 # patch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[dot-test_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/test_logging

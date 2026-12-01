@@ -12,7 +12,7 @@ tags:
 # LogBuffer
 
 ## Connections
-- [[dot-__init__()_218]] - `method` [EXTRACTED]
+- [[dot-__init__()_216]] - `method` [EXTRACTED]
 - [[dot-append()_1]] - `method` [EXTRACTED]
 - [[dot-tail()]] - `method` [EXTRACTED]
 - [[Ring buffer for recent logaudit entries.]] - `rationale_for` [EXTRACTED]

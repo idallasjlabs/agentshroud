@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[A connection-level error (not a statustimeout) also falls back to the trouble-…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[asyncio_50]] - `references` [EXTRACTED]
 - [[mock_stream()_24]] - `contains` [EXTRACTED]
-- [[mock_stream()_15]] - `indirect_call` [INFERRED]
+- [[mock_stream()_12]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

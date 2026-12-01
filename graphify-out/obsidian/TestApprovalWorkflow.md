@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "ApprovalRequest"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ApprovalRequest
 ---
 
 # TestApprovalWorkflow
@@ -21,4 +21,4 @@ tags:
 - [[Test the complete approval workflow.]] - `rationale_for` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

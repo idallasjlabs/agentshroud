@@ -12,8 +12,8 @@ tags:
 # GatewayClient
 
 ## Connections
-- [[dot-__init__()_40]] - `references` [EXTRACTED]
-- [[dot-__init__()_140]] - `method` [EXTRACTED]
+- [[dot-__init__()_136]] - `references` [EXTRACTED]
+- [[dot-__init__()_137]] - `method` [EXTRACTED]
 - [[dot-aclose()]] - `method` [EXTRACTED]
 - [[dot-call()]] - `method` [EXTRACTED]
 - [[The edge's only client the gateway's edgev1rpc door.]] - `rationale_for` [EXTRACTED]

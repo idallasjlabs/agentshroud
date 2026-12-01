@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "PathIsolationManager"
+community: "._sanitize_user_id"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/_sanitize_user_id
 ---
 
 # ._sanitize_user_id()
@@ -18,4 +18,4 @@ tags:
 - [[PathIsolationManager]] - `method` [EXTRACTED]
 - [[Sanitize user ID to prevent path traversal attacks.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/_sanitize_user_id

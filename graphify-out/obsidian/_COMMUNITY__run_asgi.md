@@ -12,9 +12,9 @@ members: 37
 - [[dot-__aexit__()_5]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-__aiter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-__anext__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-__init__()_160]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-__init__()_161]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-close()_13]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[dot-__init__()_162]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[dot-close()_14]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-send()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_generic_exception_and_failing_close_swallowed()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_lifespan_startup_shutdown()]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -44,7 +44,7 @@ members: 37
 - [[send()_5]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[slack_ws_relay()]] - code - gateway/ingest_api/main.py
 - [[upstream()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
-- [[websocket_5]] - code
+- [[websocket_6]] - code
 
 ## Live Query (requires Dataview plugin)
 

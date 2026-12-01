@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "lvgl_kawaii_face.c"
+community: "CronStateMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lvgl_kawaii_facec
+  - community/CronStateMonitor
 ---
 
 # Task
@@ -13,7 +13,6 @@ tags:
 ## Connections
 - [[dot-start()]] - `references` [EXTRACTED]
 - [[app_main.c]] - `imports` [EXTRACTED]
-- [[main.c]] - `imports` [EXTRACTED]
 - [[wakeword.c]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lvgl_kawaii_facec
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: ".process_request"
+community: "MiddlewareManager"
 location: "L1197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/process_request
+  - community/MiddlewareManager
 ---
 
 # ._check_cross_session_access()
@@ -18,4 +18,4 @@ tags:
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[MiddlewareResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/process_request
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

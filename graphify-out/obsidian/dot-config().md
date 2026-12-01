@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_path_isolation.py"
+source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "PathIsolationManager"
-location: "L62"
+community: "TestMinimalConfig"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/TestMinimalConfig
 ---
 
 # .config()
 
 ## Connections
-- [[Create test configuration.]] - `rationale_for` [EXTRACTED]
-- [[PathIsolationConfig]] - `calls` [EXTRACTED]
-- [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[fixture_79]] - `references` [EXTRACTED]
+- [[TestMinimalConfig]] - `method` [EXTRACTED]
+- [[_parse_env_file()]] - `calls` [EXTRACTED]
+- [[fixture_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "test_edge_oauth.py"
+community: "_linked"
 location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_oauthpy
+  - community/_linked
 ---
 
 # .test_refresh_rotates_and_reuse_kills_family()
@@ -15,4 +15,4 @@ tags:
 - [[TestRefreshAndRevoke]] - `method` [EXTRACTED]
 - [[_linked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_oauthpy
+#graphify/code #graphify/EXTRACTED #community/_linked

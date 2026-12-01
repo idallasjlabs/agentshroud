@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "code"
-community: "ServiceManager"
+community: "soc/models.py"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/soc/modelspy
 ---
 
 # .test_unhealthy_service()
@@ -15,4 +15,4 @@ tags:
 - [[ServiceDescriptor]] - `calls` [EXTRACTED]
 - [[TestServiceDescriptorDefaults]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

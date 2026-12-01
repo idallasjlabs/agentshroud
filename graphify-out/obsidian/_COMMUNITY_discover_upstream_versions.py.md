@@ -32,7 +32,7 @@ members: 77
 - [[dot-test_single_attempt_never_sleeps()]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[A fetch that never returns must not hang the unattended run. 2026-10-16 the…]] - rationale - gateway/tests/test_discover_upstream_versions.py
 - [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
-- [[Any_58]] - code
+- [[Any_59]] - code
 - [[Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all…]] - rationale - scripts/discover_upstream_versions.py
 - [[Discover the latest upstream releases of the tools AgentShroud wraps. WHY THIS…]] - rationale - scripts/discover_upstream_versions.py
 - [[Every Docker Hub failure on marvin was on IPv6; curl -4 was 100% clean.]] - rationale - gateway/tests/test_discover_upstream_versions.py
@@ -76,7 +76,7 @@ members: 77
 - [[hub()_2]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[hub()_3]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[latest''main' float and would defeat the whole point of pinning.]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[main()_25]] - code - scripts/discover_upstream_versions.py
+- [[main()_27]] - code - scripts/discover_upstream_versions.py
 - [[npm()]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[pick_latest_hermes_tag()]] - code - scripts/discover_upstream_versions.py
 - [[recorder()]] - code - gateway/tests/test_discover_upstream_versions.py

@@ -14,12 +14,12 @@ tags:
 - [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[dot-agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
 - [[Mindmap Architect (MM)]] - `references` [EXTRACTED]
-- [[Purpose_176]] - `contains` [EXTRACTED]
-- [[Purpose_177]] - `contains` [EXTRACTED]
-- [[Related Skills_115]] - `contains` [EXTRACTED]
-- [[Related Skills_116]] - `contains` [EXTRACTED]
-- [[Usage_132]] - `contains` [EXTRACTED]
-- [[Usage_133]] - `contains` [EXTRACTED]
+- [[Purpose_174]] - `contains` [EXTRACTED]
+- [[Purpose_175]] - `contains` [EXTRACTED]
+- [[Related Skills_113]] - `contains` [EXTRACTED]
+- [[Related Skills_114]] - `contains` [EXTRACTED]
+- [[Usage_129]] - `contains` [EXTRACTED]
+- [[Usage_130]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti

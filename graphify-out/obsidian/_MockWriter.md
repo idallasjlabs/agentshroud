@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "HTTPConnectProxy"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/HTTPConnectProxy
 ---
 
 # _MockWriter
 
 ## Connections
-- [[dot-__init__()_215]] - `method` [EXTRACTED]
-- [[dot-close()_21]] - `method` [EXTRACTED]
+- [[dot-__init__()_213]] - `method` [EXTRACTED]
+- [[dot-close()_20]] - `method` [EXTRACTED]
 - [[dot-drain()_1]] - `method` [EXTRACTED]
 - [[dot-get_extra_info()]] - `method` [EXTRACTED]
 - [[dot-write()_1]] - `method` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[test_tunnel_retries_then_succeeds()]] - `calls` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

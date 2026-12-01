@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_confirmation_required()]] - `calls` [EXTRACTED]
 - [[dot-test_destructive_requires_confirmation()]] - `calls` [EXTRACTED]
-- [[BaseModel_11]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[TestConfirmationModel]] - `uses` [INFERRED]
 - [[TestSCLError]] - `uses` [INFERRED]
 - [[_confirmation_required()]] - `calls` [EXTRACTED]

@@ -1,19 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_regressions_v1_2.py"
+community: "test_scorecard_scoring.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_regressions_v1_2py
+  - community/test_scorecard_scoringpy
 ---
 
 # fixture
 
 ## Connections
-- [[session_manager()_1]] - `references` [EXTRACTED]
-- [[smm()]] - `references` [EXTRACTED]
-- [[tmp_workspace()]] - `references` [EXTRACTED]
-- [[trust_manager()_1]] - `references` [EXTRACTED]
+- [[clean_clamav()]] - `references` [EXTRACTED]
+- [[clean_falco()]] - `references` [EXTRACTED]
+- [[clean_openscap_with_zero_fails()]] - `references` [EXTRACTED]
+- [[clean_trivy()]] - `references` [EXTRACTED]
+- [[not_run_clamav()]] - `references` [EXTRACTED]
+- [[not_run_falco()]] - `references` [EXTRACTED]
+- [[not_run_openscap()]] - `references` [EXTRACTED]
+- [[not_run_trivy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_scoringpy

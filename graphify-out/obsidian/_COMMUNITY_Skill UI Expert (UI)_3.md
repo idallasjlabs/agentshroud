@@ -30,7 +30,7 @@ members: 27
 - [[Navigation_3]] - document - .cursor/agents/i-ui.md
 - [[React  Next.js Component Architecture_3]] - document - .cursor/agents/i-ui.md
 - [[Responsive Layout System_3]] - document - .cursor/agents/i-ui.md
-- [[Role_181]] - document - .cursor/agents/i-ui.md
+- [[Role_180]] - document - .cursor/agents/i-ui.md
 - [[Rules_36]] - document - .cursor/agents/i-ui.md
 - [[Skill UI Expert (UI)_3]] - document - .cursor/agents/i-ui.md
 - [[UI Validation Checklist_3]] - document - .cursor/agents/i-ui.md

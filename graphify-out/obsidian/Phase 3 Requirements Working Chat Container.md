@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
 type: "document"
-community: "_wrap_response() (5)"
+community: "Phase 3 Requirements: Working Chat Container"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_wrap_response_5
+  - community/Phase_3_Requirements_Working_Chat_Container
 ---
 
 # Phase 3 Requirements: Working Chat Container
@@ -23,4 +23,4 @@ tags:
 - [[Success Criteria_1]] - `contains` [EXTRACTED]
 - [[Timeline_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_wrap_response_5
+#graphify/document #graphify/EXTRACTED #community/Phase_3_Requirements_Working_Chat_Container

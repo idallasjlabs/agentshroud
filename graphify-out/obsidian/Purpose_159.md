@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/05 - Dependencies/pydantic.md"
+source_file: "docker/config/hermes/skills/i-tdd/README.md"
 type: "document"
-community: "AgentTarget"
-location: "L15"
+community: "Test-Driven Development README"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Test-Driven_Development_README
 ---
 
 # Purpose
 
 ## Connections
-- [[Pydantic_1]] - `contains` [EXTRACTED]
+- [[Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
+- [[Test-Driven Development README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentTarget
+#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README

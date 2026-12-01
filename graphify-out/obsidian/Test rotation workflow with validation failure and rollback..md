@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "test_key_rotation.py"
+community: "TestKeyRotationWorkflow"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/TestKeyRotationWorkflow
 ---
 
 # Test rotation workflow with validation failure and rollback.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_rotation_with_validation_failure()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestKeyRotationWorkflow

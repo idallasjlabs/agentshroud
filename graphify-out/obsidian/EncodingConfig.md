@@ -12,7 +12,7 @@ tags:
 # EncodingConfig
 
 ## Connections
-- [[dot-__init__()_144]] - `calls` [EXTRACTED]
+- [[dot-__init__()_141]] - `calls` [EXTRACTED]
 - [[dot-test_config_disable_base64()]] - `calls` [EXTRACTED]
 - [[TestEncodingDetector]] - `uses` [INFERRED]
 - [[encoding_detector.py]] - `contains` [EXTRACTED]

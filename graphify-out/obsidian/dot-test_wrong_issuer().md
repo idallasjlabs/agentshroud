@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "TestRejected"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/TestRejected
 ---
 
 # .test_wrong_issuer()
@@ -15,4 +15,4 @@ tags:
 - [[TestRejected]] - `method` [EXTRACTED]
 - [[_forge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/TestRejected

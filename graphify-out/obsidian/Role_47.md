@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-session-prompt.md"
+source_file: ".omp/agents/i-tdd.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L9"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_4]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

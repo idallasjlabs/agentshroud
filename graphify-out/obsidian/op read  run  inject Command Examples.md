@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/1password/references/cli-examples.md"
 type: "document"
-community: "GSDE&G Skills Reference Guide"
+community: "Pre-Purge Secret Rotation Checklist"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/Pre-Purge_Secret_Rotation_Checklist
 ---
 
 # op read / run / inject Command Examples
@@ -14,4 +14,4 @@ tags:
 - [[1Password CLI Skill]] - `cites` [EXTRACTED]
 - [[op Secret-Handling Guardrails]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/document #graphify/EXTRACTED #community/Pre-Purge_Secret_Rotation_Checklist

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_send_owner_pending_notice()]] - `indirect_call` [INFERRED]
-- [[dot-test_conversion_error_path()_3]] - `contains` [EXTRACTED]
+- [[dot-test_conversion_error_path()_2]] - `contains` [EXTRACTED]
 - [[from_egress_attempt()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Severity

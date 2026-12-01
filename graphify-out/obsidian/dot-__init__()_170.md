@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L128"
+community: "AlertDispatcher"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/AlertDispatcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_169]] - `calls` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[TokenService]] - `method` [EXTRACTED]
+- [[AlertDispatcher]] - `method` [EXTRACTED]
+- [[Path_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

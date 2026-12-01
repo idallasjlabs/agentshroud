@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "CredentialInfo"
+community: "TestKeyRotationManager"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInfo
+  - community/TestKeyRotationManager
 ---
 
 # .setup_manager_with_credential()
@@ -18,6 +18,6 @@ tags:
 - [[MockValidator]] - `calls` [EXTRACTED]
 - [[Set up manager with a credential that needs rotation.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `method` [EXTRACTED]
-- [[fixture_143]] - `references` [EXTRACTED]
+- [[fixture_135]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInfo
+#graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager

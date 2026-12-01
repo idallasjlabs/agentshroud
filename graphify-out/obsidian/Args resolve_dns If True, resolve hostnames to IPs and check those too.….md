@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "lifespan.py"
+community: "URLAnalyzer"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/URLAnalyzer
 ---
 
 # Args: resolve_dns: If True, resolve hostnames to IPs and check those too.…
 
 ## Connections
-- [[dot-__init__()_157]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_15]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

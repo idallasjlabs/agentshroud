@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-contributing()]] - `references` [EXTRACTED]
-- [[dot-readme()]] - `references` [EXTRACTED]
-- [[dot-security_md()]] - `references` [EXTRACTED]
+- [[scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

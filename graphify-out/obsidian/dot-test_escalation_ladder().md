@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
 community: "_token"
-location: "L430"
+location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED

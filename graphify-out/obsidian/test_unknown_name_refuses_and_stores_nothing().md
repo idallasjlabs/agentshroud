@@ -12,7 +12,7 @@ tags:
 # test_unknown_name_refuses_and_stores_nothing()
 
 ## Connections
-- [[_run()_6]] - `calls` [EXTRACTED]
+- [[_run()_5]] - `calls` [EXTRACTED]
 - [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy

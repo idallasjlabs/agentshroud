@@ -12,6 +12,6 @@ tags:
 # replay()
 
 ## Connections
-- [[dot-__call__()_9]] - `indirect_call` [INFERRED]
+- [[dot-__call__()_8]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/test_edge_service_routespy

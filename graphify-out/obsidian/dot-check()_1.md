@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: "DNSFilterConfig"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/DNSFilterConfig
 ---
 
 # .check()
@@ -19,4 +19,4 @@ tags:
 - [[DNSQuery]] - `calls` [EXTRACTED]
 - [[DNSVerdict]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

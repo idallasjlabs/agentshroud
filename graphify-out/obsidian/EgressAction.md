@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_record()_2]] - `references` [EXTRACTED]
-- [[Enum_37]] - `inherits` [EXTRACTED]
+- [[Enum_36]] - `inherits` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
 - [[TestEgressFilter]] - `uses` [INFERRED]
@@ -33,7 +33,7 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[http_proxy.py]] - `imports` [EXTRACTED]
 - [[run()]] - `uses` [INFERRED]
-- [[str_19]] - `inherits` [EXTRACTED]
+- [[str_20]] - `inherits` [EXTRACTED]
 - [[test_connect_denied_by_egress_filter_returns_403()]] - `uses` [INFERRED]
 - [[test_connect_system_bypass_domain_skips_policy_checks()]] - `uses` [INFERRED]
 - [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `uses` [INFERRED]

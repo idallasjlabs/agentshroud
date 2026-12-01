@@ -12,7 +12,7 @@ tags:
 # RiskLevel
 
 ## Connections
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum_37]] - `inherits` [EXTRACTED]
 - [[TestEgressRequest]] - `uses` [INFERRED]
 - [[TestEgressRequestModel]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestServiceManagerGetLogs"
+community: "test_credential_injector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestServiceManagerGetLogs
+  - community/test_credential_injectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
+- [[injector()]] - `references` [EXTRACTED]
+- [[secrets_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs
+#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy

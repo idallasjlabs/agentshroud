@@ -31,7 +31,7 @@ members: 31
 - [[Nielsen's 10 Heuristics — GSDE&G Application_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Progressive Disclosure_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Progressive Form Pattern (for multi-step workflows)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Role_159]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Role_158]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Rules_26]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Site Alarm Acknowledgment Flow_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 - [[Skill UX Expert (UX)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md

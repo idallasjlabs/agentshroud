@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "make_event"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/make_event
 ---
 
 # make_event()
@@ -24,7 +24,7 @@ tags:
 - [[dot-test_edge_gateway_event_is_forwarded()]] - `calls` [EXTRACTED]
 - [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
 - [[dot-test_unmapped_gateway_event_still_dropped()]] - `calls` [EXTRACTED]
-- [[Any_7]] - `references` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
 - [[GatewayEvent]] - `calls` [EXTRACTED]
 - [[Helper to create a GatewayEvent with current timestamp]] - `rationale_for` [EXTRACTED]
 - [[_alert_event()]] - `calls` [EXTRACTED]
@@ -45,7 +45,7 @@ tags:
 - [[egress_filter.py_2]] - `imports` [EXTRACTED]
 - [[egress_remove_rule()]] - `calls` [EXTRACTED]
 - [[egress_websocket()]] - `calls` [EXTRACTED]
-- [[event_bus.py_2]] - `contains` [EXTRACTED]
+- [[event_bus.py]] - `contains` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]
 - [[forward_content()]] - `calls` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
@@ -80,4 +80,4 @@ tags:
 - [[test_ws_egress_receives_privacy_event()]] - `calls` [EXTRACTED]
 - [[test_ws_egress_receives_scanner_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/make_event

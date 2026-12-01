@@ -12,7 +12,7 @@ tags:
 # FakeAuditStore
 
 ## Connections
-- [[dot-__init__()_165]] - `method` [EXTRACTED]
+- [[dot-__init__()_166]] - `method` [EXTRACTED]
 - [[dot-log_event()]] - `method` [EXTRACTED]
 - [[dot-test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
 - [[dot-test_deny_is_persisted_to_audit_store()]] - `calls` [EXTRACTED]

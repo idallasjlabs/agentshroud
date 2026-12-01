@@ -12,7 +12,7 @@ tags:
 # FakeCaller
 
 ## Connections
-- [[dot-__init__()_35]] - `method` [EXTRACTED]
+- [[dot-__init__()_33]] - `method` [EXTRACTED]
 - [[dot-is_group_admin()_1]] - `method` [EXTRACTED]
 - [[dot-is_owner()_2]] - `method` [EXTRACTED]
 - [[dot-require()_1]] - `method` [EXTRACTED]

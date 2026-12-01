@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "fastapi.md"
+community: "ingest_api/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/ingest_api/mainpy
 ---
 
 # health.py
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Health check endpoint for the AgentShroud Gateway]] - `rationale_for` [EXTRACTED]
 - [[StatusResponse]] - `imports` [EXTRACTED]
-- [[auth_dep()_2]] - `contains` [EXTRACTED]
+- [[auth_dep()_4]] - `contains` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
-- [[fastapi_1]] - `imports_from` [EXTRACTED]
+- [[fastapi_4]] - `imports_from` [EXTRACTED]
 - [[get_engine()]] - `imports` [EXTRACTED]
 - [[health_check()]] - `contains` [EXTRACTED]
 - [[health_check_detail()]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

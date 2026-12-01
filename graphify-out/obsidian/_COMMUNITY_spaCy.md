@@ -11,9 +11,9 @@ members: 8
 - [[Fallback Behavior]] - document - docs/vault/05 - Dependencies/spacy.md
 - [[First-Boot Performance]] - document - docs/vault/05 - Dependencies/spacy.md
 - [[Model]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Purpose_81]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Related Notes_50]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Where Used_4]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Purpose_80]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Related Notes_48]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Where Used_2]] - document - docs/vault/05 - Dependencies/spacy.md
 - [[spaCy_1]] - document - docs/vault/05 - Dependencies/spacy.md
 - [[spacy]] - document - docs/vault/05 - Dependencies/spacy.md
 

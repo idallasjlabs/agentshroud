@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-from_dict()_8]] - `calls` [EXTRACTED]
-- [[Enum_32]] - `inherits` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
 - [[The three terminal policy outcomes for an MCP tool call.]] - `rationale_for` [EXTRACTED]

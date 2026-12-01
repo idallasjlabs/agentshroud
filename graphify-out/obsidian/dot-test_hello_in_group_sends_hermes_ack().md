@@ -16,7 +16,7 @@ tags:
 - [[TestGroupPresenceProbe]] - `method` [EXTRACTED]
 - [[_make_group_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 - [[fake_send()_6]] - `contains` [EXTRACTED]
 - [[fake_send()_11]] - `indirect_call` [INFERRED]
 - [[hello' in a group triggers '✅ @agentshroud_hermes_bot online' when processed as…]] - `rationale_for` [EXTRACTED]

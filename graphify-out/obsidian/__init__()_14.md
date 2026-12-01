@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
 community: "test_edge_service_routes.py"
-location: "L147"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED

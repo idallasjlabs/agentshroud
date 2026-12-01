@@ -12,6 +12,6 @@ tags:
 # .test_reject_malformed_jwt()
 
 ## Connections
-- [[TestAuth]] - `method` [EXTRACTED]
+- [[TestAuth_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAuth

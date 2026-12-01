@@ -1,22 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "asyncio"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/asyncio
 ---
 
 # asyncio
 
 ## Connections
-- [[test_critical_alert_triggers_lockdown()]] - `references` [EXTRACTED]
-- [[test_deduplication_same_alert_twice()]] - `references` [EXTRACTED]
-- [[test_missing_alert_dir_noop()]] - `references` [EXTRACTED]
-- [[test_multiple_critical_alerts()]] - `references` [EXTRACTED]
-- [[test_no_progressive_lockdown_configured()]] - `references` [EXTRACTED]
-- [[test_stop_halts_run_loop()]] - `references` [EXTRACTED]
-- [[test_warning_alert_not_blocked()]] - `references` [EXTRACTED]
+- [[test_full_pipeline_clean_message()]] - `references` [EXTRACTED]
+- [[test_full_pipeline_pii_message()]] - `references` [EXTRACTED]
+- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
+- [[test_pii_and_prompt_guard_both_trigger()]] - `references` [EXTRACTED]
+- [[test_pipeline_concurrent_messages()]] - `references` [EXTRACTED]
+- [[test_response_credential_blocking()]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/asyncio

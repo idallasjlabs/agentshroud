@@ -13,7 +13,7 @@ members: 8
 - [[Output Format_94]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 - [[Persona_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 - [[Quality Checklist_56]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Role_225]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Role_224]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 - [[System Prompt_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 - [[hermesskillsi-mnemosyneSKILL]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 

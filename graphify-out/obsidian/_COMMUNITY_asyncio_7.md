@@ -34,7 +34,7 @@ members: 27
 - [[Test denial flow with rule creation.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Test that allowlist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Test that existing rules bypass the approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[asyncio_22]] - code
+- [[asyncio_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,7 +49,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
-- [[asyncio_22]] - degree 19, connects to 2 communities
+- [[asyncio_19]] - degree 19, connects to 2 communities
 - [[dot-test_get_egress_rules_endpoint()]] - degree 4, connects to 2 communities
 - [[dot-test_add_egress_rule_endpoint()]] - degree 3, connects to 1 community
 - [[dot-test_approve_endpoint_logic()]] - degree 3, connects to 1 community

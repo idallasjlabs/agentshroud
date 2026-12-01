@@ -16,7 +16,7 @@ tags:
 - [[dot-test_failover_to_second_upstream()]] - `calls` [EXTRACTED]
 - [[dot-test_first_upstream_succeeds()]] - `calls` [EXTRACTED]
 - [[Build a fake `socket` module namespace driving forward_query without IO. Each…]] - `rationale_for` [EXTRACTED]
-- [[__init__()_18]] - `contains` [EXTRACTED]
+- [[__init__()_19]] - `contains` [EXTRACTED]
 - [[close()_2]] - `contains` [EXTRACTED]
 - [[recv()]] - `contains` [EXTRACTED]
 - [[sendto()]] - `contains` [EXTRACTED]

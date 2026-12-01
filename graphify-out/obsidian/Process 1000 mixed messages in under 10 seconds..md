@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # Process 1000 mixed messages in under 10 seconds.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_1000_messages_under_10s()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

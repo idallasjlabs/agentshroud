@@ -18,8 +18,8 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[fake_urlopen()_35]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_48]] - `indirect_call` [INFERRED]
+- [[asyncio_15]] - `references` [EXTRACTED]
+- [[fake_urlopen()_36]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

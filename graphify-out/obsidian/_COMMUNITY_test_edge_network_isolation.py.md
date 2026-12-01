@@ -9,12 +9,12 @@ members: 63
 
 ## Members
 - [[A sequence tagged ``!override`` — replaces instead of merging.]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Any_6]] - code
+- [[Any_8]] - code
 - [[IPv4Network]] - code
 - [[Minimal compose merge mappings deep-merge, ``!override`` replaces,…]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[Node]] - code
 - [[Normalise a compose port (short or long syntax) to host_ippublishedtarget.]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Path_3]] - code
+- [[Path_4]] - code
 - [[SafeLoader]] - code
 - [[Static network-isolation contract for the Inbound MCP Edge (SCRUM-217). The…]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[The signed manifest and vendor profiles must reach the gateway at the path…]] - rationale - gateway/tests/test_edge_network_isolation.py
@@ -58,10 +58,10 @@ members: 63
 - [[check_issuer_matches()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[check_proxy_allowlist_excludes_dmz()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[check_serve_config_exposes_only_edge()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[fixture_12]] - code
+- [[fixture_7]] - code
 - [[list]] - code
 - [[mutate()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[parametrize_2]] - code
+- [[parametrize_1]] - code
 - [[service.py reads AGENTSHROUD_EDGE_PKE_FEEDS; without the passthrough the…]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[test_check_fails_when_control_removed()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[test_dev_and_prod_dmz_subnets_differ()]] - code - gateway/tests/test_edge_network_isolation.py

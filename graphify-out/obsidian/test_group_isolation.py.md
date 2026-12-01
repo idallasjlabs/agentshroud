@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "UserSessionManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/UserSessionManager
 ---
 
 # test_group_isolation.py
@@ -26,11 +26,11 @@ tags:
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[rbac()_2]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[session_manager()_2]] - `contains` [EXTRACTED]
+- [[session_manager()_1]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[shared_memory()_1]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
 - [[teams()_3]] - `contains` [EXTRACTED]
-- [[tmp_workspace()_1]] - `contains` [EXTRACTED]
+- [[tmp_workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

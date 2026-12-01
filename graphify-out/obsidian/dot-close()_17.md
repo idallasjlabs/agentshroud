@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L77"
+community: "HTTPConnectProxy"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/HTTPConnectProxy
 ---
 
 # .close()
 
 ## Connections
-- [[EdgeService]] - `method` [EXTRACTED]
+- [[_CloseRaisesTargetWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

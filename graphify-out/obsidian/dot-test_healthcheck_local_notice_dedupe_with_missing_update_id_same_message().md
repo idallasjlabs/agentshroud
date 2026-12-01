@@ -18,8 +18,8 @@ tags:
 - [[When update_id is missing, identical message_id should still dedupe repeated…]] - `rationale_for` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[fake_urlopen()_52]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_48]] - `indirect_call` [INFERRED]
+- [[asyncio_15]] - `references` [EXTRACTED]
+- [[fake_urlopen()_53]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "code"
-community: "test_canary.py"
+community: "PromptGuard"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_canarypy
+  - community/PromptGuard
 ---
 
 # canary_pipeline()
@@ -17,7 +17,7 @@ tags:
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_136]] - `references` [EXTRACTED]
+- [[fixture_88]] - `references` [EXTRACTED]
 - [[test_canary.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_canarypy
+#graphify/code #graphify/INFERRED #community/PromptGuard

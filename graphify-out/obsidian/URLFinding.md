@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "test_url_analyzer.py"
+community: "URLAnalyzer"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/URLAnalyzer
 ---
 
 # URLFinding
@@ -17,4 +17,4 @@ tags:
 - [[A single finding from URL analysis.]] - `rationale_for` [EXTRACTED]
 - [[url_analyzer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

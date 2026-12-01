@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EventBus"
+community: "TestAggregateResults"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/TestAggregateResults
 ---
 
 # Any
 
 ## Connections
-- [[dot-get_recent()]] - `references` [EXTRACTED]
-- [[dot-get_stats()]] - `references` [EXTRACTED]
-- [[dot-to_dict()]] - `references` [EXTRACTED]
-- [[make_event()]] - `references` [EXTRACTED]
+- [[_stub_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EventBus
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults

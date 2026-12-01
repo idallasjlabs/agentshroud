@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L132"
+community: "MCPPolicyEngine"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/MCPPolicyEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[_Window]] - `method` [EXTRACTED]
+- [[MCPPolicyConfig]] - `calls` [EXTRACTED]
+- [[MCPPolicyEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

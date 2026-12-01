@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "proxy_status.py"
-location: "L40"
+community: "FastAPI"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/proxy_statuspy
+  - community/FastAPI
 ---
 
 # Related Notes
 
 ## Connections
-- [[proxy_status.py_1]] - `contains` [EXTRACTED]
+- [[FastAPI_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/proxy_statuspy
+#graphify/document #graphify/EXTRACTED #community/FastAPI

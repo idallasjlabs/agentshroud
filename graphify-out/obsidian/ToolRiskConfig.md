@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EnhancedApprovalQueue"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EnhancedApprovalQueue
 ---
 
 # ToolRiskConfig
 
 ## Connections
-- [[dot-__init__()_108]] - `references` [EXTRACTED]
+- [[dot-__init__()_105]] - `references` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestPersistence_2]] - `uses` [INFERRED]
 - [[Tool risk tier configuration]] - `rationale_for` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 - [[tool_risk_config()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

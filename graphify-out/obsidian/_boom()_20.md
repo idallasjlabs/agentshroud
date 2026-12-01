@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_tts_kokoro_pipeline_load_failure_raises"
-location: "L188"
+community: "_sleep"
+location: "L1598"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_tts_kokoro_pipeline_load_failure_raises
+  - graphify/INFERRED
+  - community/_sleep
 ---
 
 # _boom()
 
 ## Connections
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
+- [[dot-test_per_agent_check_error_is_isolated_not_fatal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tts_kokoro_pipeline_load_failure_raises
+#graphify/code #graphify/INFERRED #community/_sleep

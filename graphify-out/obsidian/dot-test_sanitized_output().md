@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestPromptGuard"
+community: "prompt_guard.py"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/prompt_guardpy
 ---
 
 # .test_sanitized_output()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPromptGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

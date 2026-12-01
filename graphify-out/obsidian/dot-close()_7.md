@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "TrustManager"
-location: "L442"
+community: "PromptGuard"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/PromptGuard
 ---
 
 # .close()
 
 ## Connections
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[Close database connection]] - `rationale_for` [EXTRACTED]
+- [[DataLedger]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

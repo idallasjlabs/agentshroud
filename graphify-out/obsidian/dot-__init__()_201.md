@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "deep_security_test"
-location: "L20"
+community: "TestAuth"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/TestAuth
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_201]] - `calls` [EXTRACTED]
-- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
-- [[LogSanitizer]] - `method` [EXTRACTED]
+- [[OAuthSecurityValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/TestAuth

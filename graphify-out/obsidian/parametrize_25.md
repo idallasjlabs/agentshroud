@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "HeuristicClassifier"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/EnvelopeSigner
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
-- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
-- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # tool_result_injection.py
 
 ## Connections
-- [[Enum_17]] - `imports_from` [EXTRACTED]
+- [[Enum_34]] - `imports_from` [EXTRACTED]
 - [[InjectionAction]] - `contains` [EXTRACTED]
 - [[InjectionResult]] - `contains` [EXTRACTED]
 - [[InjectionRule]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_tool_result_injection.py]] - `imports_from` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

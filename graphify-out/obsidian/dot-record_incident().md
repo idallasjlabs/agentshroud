@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "test_cross_bot_trust_ledger.py"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # .record_incident()
@@ -18,4 +18,4 @@ tags:
 - [[IncidentRecord]] - `calls` [EXTRACTED]
 - [[Log an incident and propagate trust decay to registered peers. Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "code"
-community: "app"
-location: "L663"
+community: "run"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/run
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[Set up test fixtures.]] - `rationale_for` [EXTRACTED]
+- [[TestXMLLeakFilter]] - `method` [EXTRACTED]
+- [[XMLLeakFilter]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/run

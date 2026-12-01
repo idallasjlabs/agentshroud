@@ -12,7 +12,7 @@ tags:
 # .test_dashboard_cookie_auth_serves_html()
 
 ## Connections
-- [[GET dashboard with valid cookie serves HTML]] - `rationale_for` [EXTRACTED]
+- [[GET dashboard with valid cookie serves HTML_1]] - `rationale_for` [EXTRACTED]
 - [[TestDashboardCookieAuth]] - `method` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 

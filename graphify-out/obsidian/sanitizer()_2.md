@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_filter_xml_blocks.py"
+source_file: "gateway/tests/test_block_credentials.py"
 type: "code"
-community: "test_filter_xml_blocks.py"
+community: "PromptGuard"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_filter_xml_blockspy
+  - community/PromptGuard
 ---
 
 # sanitizer()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_27]] - `references` [EXTRACTED]
-- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
+- [[fixture_74]] - `references` [EXTRACTED]
+- [[test_block_credentials.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

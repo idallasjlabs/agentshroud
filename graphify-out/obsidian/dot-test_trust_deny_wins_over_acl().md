@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "ProgressiveTrustConfig"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/ProgressiveTrustConfig
 ---
 
 # .test_trust_deny_wins_over_acl()
@@ -17,4 +17,4 @@ tags:
 - [[_make_tm()]] - `calls` [EXTRACTED]
 - [[_set_state()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

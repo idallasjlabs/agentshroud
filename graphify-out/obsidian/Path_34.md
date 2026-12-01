@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scorecard_integrity.py"
+community: "_skills_reload_impl"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scorecard_integritypy
+  - community/_skills_reload_impl
 ---
 
 # Path
 
 ## Connections
-- [[_is_fresh()]] - `references` [EXTRACTED]
-- [[_load_latest_json()]] - `references` [EXTRACTED]
+- [[_skills_reload_paths()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy
+#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl

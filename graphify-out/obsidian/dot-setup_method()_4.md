@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_auth.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "issue_session_token"
-location: "L56"
+community: "EncryptedStore"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/issue_session_token
+  - community/EncryptedStore
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestSessionTokens]] - `method` [EXTRACTED]
+- [[EncryptedStore]] - `calls` [EXTRACTED]
+- [[TestEncryptedStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/issue_session_token
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

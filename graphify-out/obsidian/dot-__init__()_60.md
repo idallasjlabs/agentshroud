@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "test_audit_export.py"
-location: "L28"
+community: "ChainPattern"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_audit_exportpy
+  - community/ChainPattern
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_default_jsonld_context()]] - `calls` [EXTRACTED]
-- [[AuditExportConfig]] - `method` [EXTRACTED]
+- [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
+- [[dot-_load_default_patterns()]] - `calls` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
+- [[Initialize the tool chain analyzer. Args config Configuration dictionary with…]] - `rationale_for` [EXTRACTED]
+- [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_audit_exportpy
+#graphify/code #graphify/EXTRACTED #community/ChainPattern

@@ -28,7 +28,7 @@ members: 27
 - [[Markmap Source Format_7]] - document - .opencode/agents/i-mm.md
 - [[Outline Template_7]] - document - .opencode/agents/i-mm.md
 - [[Project Planning Map_7]] - document - .opencode/agents/i-mm.md
-- [[Role_194]] - document - .opencode/agents/i-mm.md
+- [[Role_193]] - document - .opencode/agents/i-mm.md
 - [[Rules_43]] - document - .opencode/agents/i-mm.md
 - [[Skill Mindmap Architect (MM)_7]] - document - .opencode/agents/i-mm.md
 - [[Use Case Patterns_7]] - document - .opencode/agents/i-mm.md

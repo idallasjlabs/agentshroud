@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "rationale"
-community: "TrustLevel"
+community: "ProgressiveTrustConfig"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/ProgressiveTrustConfig
 ---
 
 # SCRUM-129 Phase 4 — A2A trust-scoring wiring. Reuses TrustManager as-is…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_a2a_trust_scoring.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustLevel
+#graphify/rationale #graphify/EXTRACTED #community/ProgressiveTrustConfig

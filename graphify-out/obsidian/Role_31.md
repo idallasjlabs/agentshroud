@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-pca/SKILL.md"
+source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Skill: Pre-Change Analysis (PCA)"
-location: "L8"
+community: "Technical Specification"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Pre-Change_Analysis_PCA
+  - community/Technical_Specification
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_7]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Pre-Change_Analysis_PCA
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

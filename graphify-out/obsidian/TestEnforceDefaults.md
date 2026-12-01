@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "SecurityConfig"
+community: "test_all_modules_enforce.py"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityConfig
+  - community/test_all_modules_enforcepy
 ---
 
 # TestEnforceDefaults
@@ -21,9 +21,9 @@ tags:
 - [[dot-test_pii_sanitizer_default_action()]] - `method` [EXTRACTED]
 - [[dot-test_security_config_all_defaults_enforce()]] - `method` [EXTRACTED]
 - [[dot-test_security_module_config_defaults()]] - `method` [EXTRACTED]
-- [[SecurityConfig_1]] - `uses` [INFERRED]
+- [[SecurityConfig_3]] - `uses` [INFERRED]
 - [[SecurityModuleConfig]] - `uses` [INFERRED]
 - [[Test that core security modules default to enforce mode.]] - `rationale_for` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityConfig
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

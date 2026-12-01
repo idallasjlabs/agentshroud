@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MultiTurnTracker"
+community: "ContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/ContextGuard
 ---
 
 # fixture
 
 ## Connections
-- [[dot-tracker()]] - `references` [EXTRACTED]
-- [[mock_alert_callback()]] - `references` [EXTRACTED]
-- [[multi_turn_tracker()]] - `references` [EXTRACTED]
+- [[dot-guard()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

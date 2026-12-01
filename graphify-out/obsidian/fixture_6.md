@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "test_alert_dispatcher_retry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()_1]] - `references` [EXTRACTED]
-- [[client()_4]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

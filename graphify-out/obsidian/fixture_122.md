@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "ServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/ServerConfig
 ---
 
 # fixture
 
 ## Connections
-- [[engine()_1]] - `references` [EXTRACTED]
+- [[framework()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

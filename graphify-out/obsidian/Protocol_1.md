@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_pipeline.py"
+community: "EdgeCallPipeline"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/EdgeCallPipeline
 ---
 
 # Protocol
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Facade]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

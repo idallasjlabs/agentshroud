@@ -12,8 +12,8 @@ tags:
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[Purpose_97]] - `contains` [EXTRACTED]
-- [[Related Skills_27]] - `contains` [EXTRACTED]
+- [[Purpose_98]] - `contains` [EXTRACTED]
+- [[Related Skills_28]] - `contains` [EXTRACTED]
 - [[Usage_38]] - `contains` [EXTRACTED]
 - [[browserREADME]] - `contains` [EXTRACTED]
 

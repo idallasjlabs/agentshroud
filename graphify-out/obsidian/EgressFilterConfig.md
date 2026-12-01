@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "code"
-community: "EgressFilterConfig"
+community: "EgressFilter"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/EgressFilter
 ---
 
 # EgressFilterConfig
 
 ## Connections
-- [[dot-__init__()_220]] - `references` [EXTRACTED]
+- [[dot-__init__()_217]] - `references` [EXTRACTED]
 - [[dot-_matches_any_pattern()]] - `method` [EXTRACTED]
 - [[dot-from_environment()]] - `method` [EXTRACTED]
 - [[dot-get_effective_allowlist()]] - `method` [EXTRACTED]
 - [[dot-is_denylisted()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_29]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_38]] - `calls` [EXTRACTED]
 - [[dot-test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
 - [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `calls` [EXTRACTED]
 - [[dot-test_config_roundtrip()]] - `calls` [EXTRACTED]
 - [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - `calls` [EXTRACTED]
 - [[dot-test_connect_proxy_policy_allows_smtp_mail_me_587()]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_6]] - `calls` [EXTRACTED]
+- [[dot-test_default_config()_5]] - `calls` [EXTRACTED]
 - [[dot-test_deny_all_false()]] - `calls` [EXTRACTED]
 - [[dot-test_deny_is_persisted_to_audit_store()]] - `calls` [EXTRACTED]
 - [[dot-test_denylist_monitor_mode()]] - `calls` [EXTRACTED]
@@ -59,8 +59,8 @@ tags:
 - [[_make_filter()]] - `calls` [EXTRACTED]
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
 - [[egress_config.py_2]] - `contains` [EXTRACTED]
-- [[egress_filter()]] - `uses` [INFERRED]
 - [[egress_filter()_1]] - `uses` [INFERRED]
+- [[egress_filter()]] - `uses` [INFERRED]
 - [[egress_filter.py_2]] - `imports` [EXTRACTED]
 - [[get_egress_config()]] - `references` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
@@ -78,4 +78,4 @@ tags:
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 - [[update_egress_allowlist()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PermissionLevel"
+community: "EgressAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionLevel
+  - community/EgressAction
 ---
 
 # str
 
 ## Connections
-- [[MCPTransport]] - `inherits` [EXTRACTED]
-- [[PermissionLevel]] - `inherits` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionLevel
+#graphify/code #graphify/EXTRACTED #community/EgressAction

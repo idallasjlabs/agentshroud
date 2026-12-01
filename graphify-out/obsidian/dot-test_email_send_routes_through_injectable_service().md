@@ -15,7 +15,7 @@ tags:
 - [[POST emailsend to the owner sends via forward._email_service — proving the…]] - `rationale_for` [EXTRACTED]
 - [[TestEndpointUsesService]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[auth_dep()]] - `indirect_call` [INFERRED]
+- [[auth_dep()_3]] - `indirect_call` [INFERRED]
 - [[send()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GatewayEmailService

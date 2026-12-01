@@ -12,8 +12,8 @@ tags:
 # ToolChainAnalyzer
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_207]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_60]] - `method` [EXTRACTED]
 - [[dot-_calculate_risk_score()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_chain_patterns()]] - `method` [EXTRACTED]
@@ -21,14 +21,14 @@ tags:
 - [[dot-_load_default_patterns()]] - `method` [EXTRACTED]
 - [[dot-_matches_source_pattern()]] - `method` [EXTRACTED]
 - [[dot-_trigger_alert()_1]] - `method` [EXTRACTED]
-- [[dot-add_alert_callback()_2]] - `method` [EXTRACTED]
+- [[dot-add_alert_callback()]] - `method` [EXTRACTED]
 - [[dot-analyze_tool_call()]] - `method` [EXTRACTED]
 - [[dot-analyzer()]] - `calls` [EXTRACTED]
 - [[dot-analyzer()_1]] - `calls` [EXTRACTED]
 - [[dot-analyzer()_2]] - `calls` [EXTRACTED]
 - [[dot-approve_pending_call()]] - `method` [EXTRACTED]
-- [[dot-get_global_stats()_1]] - `method` [EXTRACTED]
-- [[dot-get_session_stats()_1]] - `method` [EXTRACTED]
+- [[dot-get_global_stats()]] - `method` [EXTRACTED]
+- [[dot-get_session_stats()]] - `method` [EXTRACTED]
 - [[dot-sanitize_tool_params()]] - `method` [EXTRACTED]
 - [[dot-score_reversibility()]] - `method` [EXTRACTED]
 - [[dot-test_custom_patterns()_1]] - `calls` [EXTRACTED]

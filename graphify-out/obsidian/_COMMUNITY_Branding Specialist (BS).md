@@ -10,8 +10,8 @@ members: 5
 ## Members
 - [[dot-agentsskillsi-bsREADME]] - document - .agents/skills/i-bs/README.md
 - [[Branding Specialist (BS)]] - document - .agents/skills/i-bs/README.md
-- [[Purpose_101]] - document - .agents/skills/i-bs/README.md
-- [[Related Skills_31]] - document - .agents/skills/i-bs/README.md
+- [[Purpose_102]] - document - .agents/skills/i-bs/README.md
+- [[Related Skills_32]] - document - .agents/skills/i-bs/README.md
 - [[Usage_42]] - document - .agents/skills/i-bs/README.md
 
 ## Live Query (requires Dataview plugin)

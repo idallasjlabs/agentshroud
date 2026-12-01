@@ -23,7 +23,7 @@ members: 22
 - [[Online renderer_4]] - document - .cursor/agents/i-ti.md
 - [[Render locally with mmdc_4]] - document - .cursor/agents/i-ti.md
 - [[Rendering and Export_4]] - document - .cursor/agents/i-ti.md
-- [[Role_231]] - document - .cursor/agents/i-ti.md
+- [[Role_230]] - document - .cursor/agents/i-ti.md
 - [[Rules_57]] - document - .cursor/agents/i-ti.md
 - [[Sequence — Order of operations between systems_4]] - document - .cursor/agents/i-ti.md
 - [[Skill Technical Illustrator (TI)_4]] - document - .cursor/agents/i-ti.md

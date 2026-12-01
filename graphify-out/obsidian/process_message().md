@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "asyncio"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/asyncio
 ---
 
 # process_message()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pipeline_concurrent_messages()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/asyncio

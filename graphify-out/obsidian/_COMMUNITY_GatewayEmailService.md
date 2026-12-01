@@ -10,8 +10,8 @@ members: 46
 ## Members
 - [[dot-__enter__()]] - code - gateway/tests/test_gateway_email_service.py
 - [[dot-__exit__()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-__init__()_63]] - code - gateway/ingest_api/email_service.py
-- [[dot-__init__()_64]] - code - gateway/tests/test_gateway_email_service.py
+- [[dot-__init__()_66]] - code - gateway/ingest_api/email_service.py
+- [[dot-__init__()_67]] - code - gateway/tests/test_gateway_email_service.py
 - [[dot-build_message()]] - code - gateway/ingest_api/email_service.py
 - [[dot-login()]] - code - gateway/ingest_api/email_service.py
 - [[dot-login()_1]] - code - gateway/tests/test_gateway_email_service.py
@@ -45,7 +45,7 @@ members: 46
 - [[_FakeSmtp]] - code - gateway/tests/test_gateway_email_service.py
 - [[__enter__()_1]] - code - gateway/tests/test_gateway_email_service.py
 - [[__exit__()_1]] - code - gateway/tests/test_gateway_email_service.py
-- [[__init__()_9]] - code - gateway/tests/test_gateway_email_service.py
+- [[__init__()_8]] - code - gateway/tests/test_gateway_email_service.py
 - [[_service()]] - code - gateway/tests/test_gateway_email_service.py
 - [[email_service.py]] - code - gateway/ingest_api/email_service.py
 - [[login()]] - code - gateway/tests/test_gateway_email_service.py
@@ -63,13 +63,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_app]]
-- 2 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_ForwardRequest]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_app]]
 - 1 edge to [[_COMMUNITY_canvas_proxy.py]]
 
 ## Top bridge nodes
+- [[dot-test_email_send_routes_through_injectable_service()]] - degree 5, connects to 2 communities
 - [[GatewayEmailService]] - degree 11, connects to 1 community
 - [[test_gateway_email_service.py]] - degree 10, connects to 1 community
-- [[dot-test_email_send_routes_through_injectable_service()]] - degree 5, connects to 1 community
 - [[email_service.py]] - degree 5, connects to 1 community
 - [[upstream_to_client()]] - degree 2, connects to 1 community

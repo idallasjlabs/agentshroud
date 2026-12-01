@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "generate_summary"
+community: "get_wazuh_summary"
 location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_summary
+  - community/get_wazuh_summary
 ---
 
 # .test_parse_fim_event()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestWazuhParser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_summary
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

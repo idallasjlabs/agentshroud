@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/HTTP_PROXY.md"
+source_file: "docs/vault/05 - Dependencies/openclaw.md"
 type: "document"
-community: "HTTP_PROXY / HTTPS_PROXY"
-location: "L49"
+community: "OpenClaw"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HTTP_PROXY_/_HTTPS_PROXY
+  - community/OpenClaw
 ---
 
 # Related Notes
 
 ## Connections
-- [[HTTP_PROXY  HTTPS_PROXY]] - `contains` [EXTRACTED]
+- [[OpenClaw_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HTTP_PROXY_/_HTTPS_PROXY
+#graphify/document #graphify/EXTRACTED #community/OpenClaw

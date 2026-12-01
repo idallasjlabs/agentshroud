@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "TestMultiBotContextvarRouting"
-location: "L302"
+community: "test_progressive_lockdown.py"
+location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotContextvarRouting
+  - community/test_progressive_lockdownpy
 ---
 
 # run()
 
 ## Connections
-- [[dot-test_proxy_request_contextvar_visible_inside_impl()]] - `contains` [EXTRACTED]
-- [[impl_capture()]] - `indirect_call` [INFERRED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

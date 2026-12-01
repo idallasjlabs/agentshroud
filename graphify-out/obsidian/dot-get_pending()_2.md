@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "._append_audit_event"
+community: "test_mfa_guard.py"
 location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_append_audit_event
+  - community/test_mfa_guardpy
 ---
 
 # .get_pending()
@@ -17,4 +17,4 @@ tags:
 - [[ApprovalQueueItem]] - `references` [EXTRACTED]
 - [[Get all pending (not expired, not decided) items First expires any stale items.…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_append_audit_event
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

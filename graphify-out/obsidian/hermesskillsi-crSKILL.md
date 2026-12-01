@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
 - [[Apollo — Audio Systems Producer_9]] - `contains` [EXTRACTED]
-- [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
 - [[Expected output]] - `contains` [EXTRACTED]
 - [[Expected ok]] - `contains` [EXTRACTED]
 - [[Expected INFO Re-queued 3 jobs]] - `contains` [EXTRACTED]

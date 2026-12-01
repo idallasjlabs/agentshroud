@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_security_fixes.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "app"
-location: "L29"
+community: "test_soc_router_coverage.py"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_soc_router_coveragepy
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_7]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_security_fixes.py]] - `contains` [EXTRACTED]
+- [[fixture_28]] - `references` [EXTRACTED]
+- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

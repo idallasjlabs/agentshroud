@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/runtime/apple_engine.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "AppleContainerEngine"
-location: "L31"
+community: "EnvelopeSigner"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[AppleContainerEngine]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[HermesDelegate]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

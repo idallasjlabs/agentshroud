@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # Initialize sanitizer Args: config: PII configuration from agentshroud.yaml
 
 ## Connections
-- [[dot-__init__()_17]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_94]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

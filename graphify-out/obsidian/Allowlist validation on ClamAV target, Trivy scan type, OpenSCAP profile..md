@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "app"
+community: "TestScanParameterAllowlists"
 location: "L661"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/TestScanParameterAllowlists
 ---
 
 # Allowlist validation on ClamAV target, Trivy scan type, OpenSCAP profile.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestScanParameterAllowlists]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/TestScanParameterAllowlists

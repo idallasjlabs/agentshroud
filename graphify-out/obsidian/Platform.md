@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ContributorManager]] - `uses` [INFERRED]
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum_37]] - `inherits` [EXTRACTED]
 - [[TestContributorRecord]] - `uses` [INFERRED]
 - [[contributors.py]] - `imports` [EXTRACTED]
 - [[socmodels.py]] - `contains` [EXTRACTED]

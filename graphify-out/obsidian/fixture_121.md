@@ -1,23 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestFileSandbox"
+community: "test_e2e.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/test_e2epy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_5]] - `references` [EXTRACTED]
-- [[dot-guard()_6]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
-- [[dot-sandbox()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
-- [[dot-store()_3]] - `references` [EXTRACTED]
-- [[dot-token_validator()]] - `references` [EXTRACTED]
+- [[client()_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

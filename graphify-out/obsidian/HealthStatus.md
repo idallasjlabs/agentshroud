@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "ServiceManager"
+community: "soc/models.py"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/soc/modelspy
 ---
 
 # HealthStatus
 
 ## Connections
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum_37]] - `inherits` [EXTRACTED]
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[TestDescribeService]] - `uses` [INFERRED]
 - [[TestListServices]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[test_soc_services.py]] - `imports` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

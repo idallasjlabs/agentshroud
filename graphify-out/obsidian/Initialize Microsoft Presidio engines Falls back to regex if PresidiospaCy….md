@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "PromptGuard"
 location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/PromptGuard
 ---
 
 # Initialize Microsoft Presidio engines Falls back to regex if Presidio/spaCy…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_init_presidio()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

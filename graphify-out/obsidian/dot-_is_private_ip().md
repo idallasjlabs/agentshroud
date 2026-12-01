@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "test_url_analyzer.py"
+community: "URLAnalyzer"
 location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/URLAnalyzer
 ---
 
 # ._is_private_ip()
@@ -17,4 +17,4 @@ tags:
 - [[Check if an IP address is privatereservedloopback.]] - `rationale_for` [EXTRACTED]
 - [[URLAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

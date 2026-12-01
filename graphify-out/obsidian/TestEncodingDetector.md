@@ -12,7 +12,7 @@ tags:
 # TestEncodingDetector
 
 ## Connections
-- [[dot-setup_method()_25]] - `method` [EXTRACTED]
+- [[dot-setup_method()_26]] - `method` [EXTRACTED]
 - [[dot-test_base64_detected()]] - `method` [EXTRACTED]
 - [[dot-test_config_disable_base64()]] - `method` [EXTRACTED]
 - [[dot-test_empty_input()_2]] - `method` [EXTRACTED]

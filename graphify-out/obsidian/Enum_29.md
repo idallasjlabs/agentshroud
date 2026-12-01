@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "outbound_filter.py"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/GroupRoleResolver
 ---
 
 # Enum
 
 ## Connections
-- [[InfoCategory]] - `inherits` [EXTRACTED]
-- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[group_rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

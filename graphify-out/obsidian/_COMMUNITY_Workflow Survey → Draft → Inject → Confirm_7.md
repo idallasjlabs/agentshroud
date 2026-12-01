@@ -9,7 +9,7 @@ members: 13
 
 ## Members
 - [[Re-injection Command (for reference)_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Role_227]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Role_226]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
 - [[Rules_53]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
 - [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
 - [[Step 1 — Survey the Repo_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md

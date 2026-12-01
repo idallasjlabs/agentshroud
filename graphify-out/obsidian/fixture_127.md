@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[client()_19]] - `references` [EXTRACTED]
-- [[edge()_1]] - `references` [EXTRACTED]
-- [[holder()_1]] - `references` [EXTRACTED]
-- [[state()_1]] - `references` [EXTRACTED]
+- [[dot-manager()_1]] - `references` [EXTRACTED]
+- [[manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/SessionManager

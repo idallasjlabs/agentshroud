@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security.py"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/test_soc_edgepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
+- [[dot-test_declared_mode_and_drift()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_securitypy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

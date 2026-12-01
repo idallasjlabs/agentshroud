@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "context_guard.py"
+community: "ContextGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/ContextGuard
 ---
 
 # context_guard.py
@@ -29,4 +29,4 @@ tags:
 - [[test_e2e_watchtower.py]] - `imports_from` [EXTRACTED]
 - [[test_redteam_probes.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

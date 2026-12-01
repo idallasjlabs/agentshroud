@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "test_session_manager.py"
+community: "TestMultiBotIsolation"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/TestMultiBotIsolation
 ---
 
 # Create session from dictionary.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-from_dict()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotIsolation

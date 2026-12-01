@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestParanoidConfig"
+community: "ScanResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/ScanResult
 ---
 
 # Path
 
 ## Connections
-- [[_parse_env_file()]] - `references` [EXTRACTED]
+- [[_build_tree()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/ScanResult

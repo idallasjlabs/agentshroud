@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_skill_guard.py"
+source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "Path"
-location: "L360"
+community: "TestSkillsReloadEndpoint"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/TestSkillsReloadEndpoint
 ---
 
 # .client()
 
 ## Connections
+- [[Path_74]] - `references` [EXTRACTED]
 - [[TestClient]] - `references` [EXTRACTED]
-- [[TestReloadIntegration]] - `method` [EXTRACTED]
-- [[fixture_83]] - `references` [EXTRACTED]
+- [[TestSkillsReloadEndpoint]] - `method` [EXTRACTED]
+- [[fixture_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint

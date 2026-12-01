@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-tdd.md"
+source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
-location: "L11"
+community: "Athena — Knowledge Distiller"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

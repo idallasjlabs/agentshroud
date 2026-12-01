@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-__init__()_16]] - code - gateway/security/egress_approval.py
+- [[dot-__init__()_17]] - code - gateway/security/egress_approval.py
 - [[dot-_append_decision()]] - code - gateway/security/egress_approval.py
 - [[dot-_load_rules()]] - code - gateway/security/egress_approval.py
 - [[dot-approve()]] - code - gateway/security/egress_approval.py
@@ -33,7 +33,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_EgressApprovalQueue]]
 - 4 edges to [[_COMMUNITY_EgressScope]]
 - 4 edges to [[_COMMUNITY_ApprovalMode]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_make_event]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes

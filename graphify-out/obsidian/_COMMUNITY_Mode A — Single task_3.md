@@ -14,7 +14,7 @@ members: 27
 - [[Mode A — Single task_3]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
 - [[Mode B — Comprehensive review sweep_5]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
 - [[Reviewers and fixer available to you_3]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Role_185]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Role_184]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
 - [[Skill OpenClaw Dev Workflow (ODEV)_1]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
 - [[Step 1 — One branch + worktree for the whole sweep_5]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
 - [[Step 1 — Sync and confirm clean state_3]] - document - docker/config/openclaw/skills/i-odev/SKILL.md

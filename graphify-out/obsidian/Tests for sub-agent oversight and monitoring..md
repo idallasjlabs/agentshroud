@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "rationale"
-community: "test_all_modules_enforce.py"
+community: "SubagentMonitor"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SubagentMonitor
 ---
 
 # Tests for sub-agent oversight and monitoring.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_subagent_monitor.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/rationale #graphify/EXTRACTED #community/SubagentMonitor

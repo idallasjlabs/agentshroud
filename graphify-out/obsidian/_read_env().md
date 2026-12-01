@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "code"
-community: "ApprovalQueueConfig (5)"
+community: "._run_and_read"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalQueueConfig_5
+  - community/_run_and_read
 ---
 
 # _read_env()
@@ -16,7 +16,7 @@ tags:
 - [[dot-_run_and_read()_1]] - `calls` [EXTRACTED]
 - [[dot-_run_twice()]] - `calls` [EXTRACTED]
 - [[Parse a docker.env file into a dict.]] - `rationale_for` [EXTRACTED]
-- [[Path_14]] - `references` [EXTRACTED]
+- [[Path_16]] - `references` [EXTRACTED]
 - [[test_switch_model_idempotent.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig_5
+#graphify/code #graphify/EXTRACTED #community/_run_and_read

@@ -1,17 +1,23 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "code"
-community: "test_progressive_lockdown.py"
-location: "L618"
+community: "jira_dev_ticket.py"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/jira_dev_ticketpy
 ---
 
 # run()
 
 ## Connections
-- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
+- [[Parse argv, resolve credentials, dispatch the subcommand. Returns exit code.]] - `rationale_for` [EXTRACTED]
+- [[_build_arg_parser()]] - `calls` [EXTRACTED]
+- [[add_comment()]] - `calls` [EXTRACTED]
+- [[create_issue()]] - `calls` [EXTRACTED]
+- [[fetch_credentials()]] - `calls` [EXTRACTED]
+- [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
+- [[transition_issue()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy

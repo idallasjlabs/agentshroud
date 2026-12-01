@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: "DNSFilterConfig"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/DNSFilterConfig
 ---
 
 # ._detect_tunneling()
@@ -17,4 +17,4 @@ tags:
 - [[DNSFilter]] - `method` [EXTRACTED]
 - [[TunnelingPattern]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

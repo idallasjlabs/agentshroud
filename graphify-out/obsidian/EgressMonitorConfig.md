@@ -12,9 +12,9 @@ tags:
 # EgressMonitorConfig
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_159]] - `calls` [EXTRACTED]
-- [[dot-__init__()_55]] - `references` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_57]] - `calls` [EXTRACTED]
+- [[dot-__init__()_58]] - `references` [EXTRACTED]
 - [[dot-test_egress_monitor_default_enforce()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]

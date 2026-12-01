@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/security/config_integrity.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
-location: "L67"
+community: "ConfigIntegrityMonitor"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/ConfigIntegrityMonitor
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
-- [[OutputCanary]] - `method` [EXTRACTED]
+- [[ConfigIntegrityMonitor]] - `method` [EXTRACTED]
+- [[Path_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

@@ -12,7 +12,7 @@ tags:
 # check()
 
 ## Connections
-- [[Path_21]] - `references` [EXTRACTED]
+- [[Path_26]] - `references` [EXTRACTED]
 - [[_compare()]] - `calls` [EXTRACTED]
 - [[_is_number()]] - `calls` [EXTRACTED]
 - [[_load_json()]] - `calls` [EXTRACTED]

@@ -16,7 +16,7 @@ tags:
 - [[Brand System Components_2]] - `contains` [EXTRACTED]
 - [[Core Discipline Audit → Define → Apply → Enforce_2]] - `contains` [EXTRACTED]
 - [[Patterns by Output Type_2]] - `contains` [EXTRACTED]
-- [[Role_171]] - `contains` [EXTRACTED]
+- [[Role_170]] - `contains` [EXTRACTED]
 - [[Rules_32]] - `contains` [EXTRACTED]
 - [[openclawskillsi-bsSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-severity()]] - `indirect_call` [INFERRED]
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
 - [[_map_severity()]] - `calls` [EXTRACTED]

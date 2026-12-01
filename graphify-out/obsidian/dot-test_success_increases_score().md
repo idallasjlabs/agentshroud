@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_trust_manager.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestTrustProgression"
-location: "L118"
+community: "TrustManager"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTrustProgression
+  - community/TrustManager
 ---
 
 # .test_success_increases_score()
 
 ## Connections
-- [[TestTrustProgression]] - `method` [EXTRACTED]
+- [[TestTrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTrustProgression
+#graphify/code #graphify/EXTRACTED #community/TrustManager

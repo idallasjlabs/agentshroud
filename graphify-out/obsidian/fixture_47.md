@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "fs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/fs
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_2]] - `references` [EXTRACTED]
-- [[monitor()]] - `references` [EXTRACTED]
-- [[monitor_config()_1]] - `references` [EXTRACTED]
+- [[flags()]] - `references` [EXTRACTED]
+- [[fs()]] - `references` [EXTRACTED]
+- [[tools()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/fs

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "service.py"
+community: "TestAuth"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/TestAuth
 ---
 
 # fixture
 
 ## Connections
-- [[signer()]] - `references` [EXTRACTED]
+- [[validator()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/TestAuth

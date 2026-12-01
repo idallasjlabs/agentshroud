@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
-community: "TestToolResultScan"
+community: "prompt_guard.py"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestToolResultScan
+  - community/prompt_guardpy
 ---
 
 # TestToolResultScan
@@ -22,4 +22,4 @@ tags:
 - [[Tests for indirect prompt injection detection in tool results.]] - `rationale_for` [EXTRACTED]
 - [[test_prompt_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestToolResultScan
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

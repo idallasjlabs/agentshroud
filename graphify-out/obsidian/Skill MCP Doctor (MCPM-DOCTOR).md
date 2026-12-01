@@ -17,8 +17,8 @@ tags:
 - [[Diagnostic Capabilities]] - `contains` [EXTRACTED]
 - [[Diagnostic Workflow]] - `contains` [EXTRACTED]
 - [[Output Format_82]] - `contains` [EXTRACTED]
-- [[Related Skills_102]] - `contains` [EXTRACTED]
-- [[Role_167]] - `contains` [EXTRACTED]
+- [[Related Skills_100]] - `contains` [EXTRACTED]
+- [[Role_166]] - `contains` [EXTRACTED]
 - [[When to Invoke_14]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

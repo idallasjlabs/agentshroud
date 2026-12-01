@@ -1,24 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/models.py"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/IntelReportStore
 ---
 
 # BaseModel
 
 ## Connections
-- [[AuditLogEntry]] - `inherits` [EXTRACTED]
-- [[ContributorRecord]] - `inherits` [EXTRACTED]
-- [[EgressRequest_1]] - `inherits` [EXTRACTED]
-- [[ResourceUsage_1]] - `inherits` [EXTRACTED]
-- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
-- [[SCLError]] - `inherits` [EXTRACTED]
-- [[SecurityEvent]] - `inherits` [EXTRACTED]
-- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
-- [[WSEvent]] - `inherits` [EXTRACTED]
+- [[Citation]] - `inherits` [EXTRACTED]
+- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
+- [[CompetitorEntry]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "TestModuleInstantiationInEnforceMode"
+community: "OutputCanary"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/OutputCanary
 ---
 
 # Create regex patterns to detect the canary in responses. Args: base_canary:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_create_detection_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/rationale #graphify/EXTRACTED #community/OutputCanary

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestHTTPSecurity"
+community: "PromptGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHTTPSecurity
+  - community/PromptGuard
 ---
 
 # test_security_audit_advanced.py
@@ -23,4 +23,4 @@ tags:
 - [[TestTimingAttacks]] - `contains` [EXTRACTED]
 - [[TestWebSecurity]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHTTPSecurity
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

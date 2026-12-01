@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm.md"
+source_file: ".agents/agents/i-gg.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L9"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

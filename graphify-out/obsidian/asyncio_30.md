@@ -1,25 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/PipelineAction
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
-- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
-- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
-- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
-- [[dot-test_requires_auth()_1]] - `references` [EXTRACTED]
-- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
+- [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_clamav_clean_payload()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_error_fail_open()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_malware_blocked()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_not_configured()]] - `references` [EXTRACTED]
+- [[test_pipeline_short_base64_not_scanned()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_binary_not_found()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_clean()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_empty_input()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_infected()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_timeout()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

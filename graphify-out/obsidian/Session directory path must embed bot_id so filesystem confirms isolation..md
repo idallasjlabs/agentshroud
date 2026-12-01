@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "test_security_regressions_v1_2.py"
+community: "TestSessionPathSeparation"
 location: "L541"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_regressions_v1_2py
+  - community/TestSessionPathSeparation
 ---
 
 # Session directory path must embed bot_id so filesystem confirms isolation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_user_session_paths_contain_bot_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_regressions_v1_2py
+#graphify/rationale #graphify/EXTRACTED #community/TestSessionPathSeparation

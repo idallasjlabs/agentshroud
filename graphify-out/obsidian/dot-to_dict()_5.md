@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/soc_correlation.py"
+source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "soc_correlation.py"
-location: "L44"
+community: "ContainerSnapshot"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/ContainerSnapshot
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_28]] - `references` [EXTRACTED]
-- [[CorrelationSummary]] - `method` [EXTRACTED]
+- [[dot-config_hash()]] - `calls` [EXTRACTED]
+- [[ContainerSnapshot]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchConfig"
+community: "test_edge_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_edge_fuzzpy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_4]] - `references` [EXTRACTED]
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[no_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy

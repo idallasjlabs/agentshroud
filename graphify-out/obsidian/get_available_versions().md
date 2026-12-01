@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[List available OpenClaw versions.]] - `rationale_for` [EXTRACTED]
-- [[get_8]] - `references` [EXTRACTED]
+- [[get_9]] - `references` [EXTRACTED]
 - [[list_available_versions()]] - `calls` [EXTRACTED]
 - [[version_routes.py_2]] - `contains` [EXTRACTED]
 

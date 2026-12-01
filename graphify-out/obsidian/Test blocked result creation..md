@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "PathIsolationManager"
+community: "PathRewriteResult"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/PathRewriteResult
 ---
 
 # Test blocked result creation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_blocked_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/rationale #graphify/EXTRACTED #community/PathRewriteResult

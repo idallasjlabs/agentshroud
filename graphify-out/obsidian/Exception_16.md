@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/EdgeStore
 ---
 
 # Exception
 
 ## Connections
-- [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
+- [[TokenRejected]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

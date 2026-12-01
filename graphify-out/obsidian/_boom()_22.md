@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L245"
+community: "MCPPolicyEngine"
+location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/MCPPolicyEngine
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_user_write_io_failure_returns_false()]] - `contains` [EXTRACTED]
+- [[_run()_8]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

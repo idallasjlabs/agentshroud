@@ -12,14 +12,14 @@ tags:
 # EncodingDetector
 
 ## Connections
-- [[dot-__init__()_144]] - `method` [EXTRACTED]
+- [[dot-__init__()_141]] - `method` [EXTRACTED]
 - [[dot-analyze()_2]] - `method` [EXTRACTED]
 - [[dot-decode_base64_segments()]] - `method` [EXTRACTED]
 - [[dot-decode_hex()]] - `method` [EXTRACTED]
 - [[dot-decode_rot13()]] - `method` [EXTRACTED]
 - [[dot-decode_url()]] - `method` [EXTRACTED]
 - [[dot-replace_homoglyphs()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_25]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_26]] - `calls` [EXTRACTED]
 - [[dot-strip_zero_width()]] - `method` [EXTRACTED]
 - [[dot-test_config_disable_base64()]] - `calls` [EXTRACTED]
 - [[TestEncodingDetector]] - `uses` [INFERRED]

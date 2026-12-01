@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: "CanaryConfig"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/CanaryConfig
 ---
 
 # .test_partial_canary_match_handling()
@@ -17,4 +17,4 @@ tags:
 - [[Test handling of partial canary matches.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/CanaryConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "EdgeCallPipeline"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/EdgeCallPipeline
 ---
 
 # ._idem_key()
@@ -16,4 +16,4 @@ tags:
 - [[ApprovalContext]] - `references` [EXTRACTED]
 - [[EdgeApprovals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/delegation.py"
+source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "DelegationPrivilege"
-location: "L73"
+community: "make_event"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/make_event
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Delegation]] - `method` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
+- [[GatewayEvent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/make_event

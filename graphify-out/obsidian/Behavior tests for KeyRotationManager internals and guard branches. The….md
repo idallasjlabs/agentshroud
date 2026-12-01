@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation_internals.py"
 type: "rationale"
-community: "KeyRotationConfig"
+community: "asyncio"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/asyncio
 ---
 
 # Behavior tests for KeyRotationManager internals and guard branches. The…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_key_rotation_internals.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

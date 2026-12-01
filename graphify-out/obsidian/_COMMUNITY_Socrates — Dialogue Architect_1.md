@@ -11,7 +11,7 @@ members: 5
 - [[Purpose_116]] - document - .agents/skills/socrates/README.md
 - [[Related Skills_46]] - document - .agents/skills/socrates/README.md
 - [[Socrates — Dialogue Architect_1]] - document - .agents/skills/socrates/README.md
-- [[Usage_57]] - document - .agents/skills/socrates/README.md
+- [[Usage_56]] - document - .agents/skills/socrates/README.md
 - [[socratesREADME]] - document - .agents/skills/socrates/README.md
 
 ## Live Query (requires Dataview plugin)

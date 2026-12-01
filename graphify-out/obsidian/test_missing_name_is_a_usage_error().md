@@ -12,7 +12,7 @@ tags:
 # test_missing_name_is_a_usage_error()
 
 ## Connections
-- [[_run()_6]] - `calls` [EXTRACTED]
+- [[_run()_5]] - `calls` [EXTRACTED]
 - [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy

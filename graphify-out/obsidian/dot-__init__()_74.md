@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "context_guard.py"
+community: "ContextGuard"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/ContextGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
+- [[Any_29]] - `references` [EXTRACTED]
 - [[ContextIntegrityScorer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: ".__init__"
+community: "TestOutboundInfoFilter"
 location: "L472"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/__init__
+  - community/TestOutboundInfoFilter
 ---
 
 # Get filter statistics.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_stats()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/__init__
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

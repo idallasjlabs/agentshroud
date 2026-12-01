@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "mock_stream"
-location: "L1353"
+community: "AgentTarget"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/AgentTarget
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
-- [[_sse_body()]] - `calls` [EXTRACTED]
-- [[test_ws_sentence_chunked_tts_calls_synthesize_per_sentence()]] - `contains` [EXTRACTED]
+- [[_mock_stream_response()]] - `calls` [EXTRACTED]
+- [[_sse_lines()]] - `calls` [EXTRACTED]
+- [[test_stream_payload_sets_stream_true()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

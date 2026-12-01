@@ -12,7 +12,7 @@ tags:
 # .validate_event()
 
 ## Connections
-- [[Any_77]] - `references` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
 - [[EventInjectionError]] - `calls` [EXTRACTED]
 - [[SessionError]] - `calls` [EXTRACTED]
 - [[SessionManager]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "parse_clamscan_output"
+community: "PipelineAction"
 location: "L882"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_clamscan_output
+  - community/PipelineAction
 ---
 
 # TestContainerSecurity
@@ -27,4 +27,4 @@ tags:
 - [[Test container hardening and runtime security.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

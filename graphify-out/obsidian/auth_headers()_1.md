@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_result_endpoint.py"
+source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L46"
+community: "SSHProxy"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/SSHProxy
 ---
 
 # auth_headers()
 
 ## Connections
-- [[fixture_72]] - `references` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_60]] - `references` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

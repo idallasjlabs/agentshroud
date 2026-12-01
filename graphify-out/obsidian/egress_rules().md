@@ -12,9 +12,9 @@ tags:
 # egress_rules()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
 - [[Return egress rules and emergency-block status.]] - `rationale_for` [EXTRACTED]
-- [[get_6]] - `references` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

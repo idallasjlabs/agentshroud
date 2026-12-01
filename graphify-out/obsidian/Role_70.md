@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: ".github/agents/i-data.agent.md"
 type: "document"
-community: "pick_latest_stable"
-location: "L7"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pick_latest_stable
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pick_latest_stable
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

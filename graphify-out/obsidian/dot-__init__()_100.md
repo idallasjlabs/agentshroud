@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "SkillGuard"
+community: "ScanResult"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/ScanResult
 ---
 
 # .__init__()
@@ -15,4 +15,4 @@ tags:
 - [[SkillGuard]] - `method` [EXTRACTED]
 - [[_Rule]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/ScanResult

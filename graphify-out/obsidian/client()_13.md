@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_mcp_result_endpoint.py"
+source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L51"
+community: "ForwardRequest"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/ForwardRequest
 ---
 
 # client()
 
 ## Connections
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_72]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_92]] - `references` [EXTRACTED]
+- [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

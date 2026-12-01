@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestPrivilegeEscalation"
+community: "TrustManager"
 location: "L561"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPrivilegeEscalation
+  - community/TrustManager
 ---
 
 # .test_session_cannot_impersonate()
@@ -16,4 +16,4 @@ tags:
 - [[Session]] - `calls` [INFERRED]
 - [[TestPrivilegeEscalation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPrivilegeEscalation
+#graphify/code #graphify/EXTRACTED #community/TrustManager

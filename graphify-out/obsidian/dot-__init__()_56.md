@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/security/outbound_filter.py"
+source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: ".__init__"
-location: "L73"
+community: "MCPAuditTrail"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/MCPAuditTrail
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_compile_patterns()]] - `calls` [EXTRACTED]
-- [[Any_25]] - `references` [EXTRACTED]
-- [[InfoCategory]] - `calls` [EXTRACTED]
-- [[Initialize the outbound information filter. Args config Configuration…]] - `rationale_for` [EXTRACTED]
-- [[OutboundInfoFilter]] - `method` [EXTRACTED]
+- [[MCPAuditTrail]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

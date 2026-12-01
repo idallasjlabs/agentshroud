@@ -24,8 +24,8 @@ members: 32
 - [[Manual Re-authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Option A Default AWS Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Option B Named Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Related Skills_108]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_177]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Related Skills_106]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_176]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Security Best Practices_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_6]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Step 1 Generate New Personal Access Token_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
@@ -33,7 +33,7 @@ members: 32
 - [[Step 3 Verify Authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Step 4 Restart Claude Code_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Troubleshooting_47]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_122]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Usage_119]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verification Checklist_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verify Authentication_14]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verify Authentication_15]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md

@@ -8,7 +8,7 @@ members: 66
 **Members:** 66 nodes
 
 ## Members
-- [[dot-__init__()_13]] - code - gateway/security/privacy_policy.py
+- [[dot-__init__()_12]] - code - gateway/security/privacy_policy.py
 - [[dot-_get_role_value()]] - code - gateway/security/privacy_policy.py
 - [[dot-_user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
 - [[dot-contains_private_data()]] - code - gateway/security/privacy_policy.py
@@ -69,7 +69,7 @@ members: 66
 - [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
 - [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
 - [[enforcer()]] - code - gateway/tests/test_privacy_policy.py
-- [[fixture_18]] - code
+- [[fixture_13]] - code
 - [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
 - [[rbac()]] - code - gateway/tests/test_privacy_policy.py
 - [[str_4]] - code
@@ -84,14 +84,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_RBACConfig]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
 - 3 edges to [[_COMMUNITY_TeamsConfig]]
-- 3 edges to [[_COMMUNITY_lifespan]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_test_soc_bots.py]]
 
 ## Top bridge nodes
-- [[PrivacyPolicyEnforcer]] - degree 23, connects to 2 communities
 - [[test_privacy_policy.py]] - degree 18, connects to 2 communities
-- [[PrivacyPolicy]] - degree 13, connects to 2 communities
 - [[_make_rbac()]] - degree 8, connects to 2 communities
 - [[dot-default()]] - degree 7, connects to 2 communities
+- [[PrivacyPolicyEnforcer]] - degree 23, connects to 1 community
+- [[PrivacyPolicy]] - degree 13, connects to 1 community

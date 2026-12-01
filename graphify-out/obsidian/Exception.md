@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "make_proxy"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/MiddlewareManager
 ---
 
 # Exception
 
 ## Connections
-- [[dot-__init__()_22]] - `references` [EXTRACTED]
+- [[dot-_record_guard_init_failure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

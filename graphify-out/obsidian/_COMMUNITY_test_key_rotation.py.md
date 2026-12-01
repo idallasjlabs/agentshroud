@@ -1,41 +1,30 @@
 ---
 type: community
-members: 28
+members: 17
 ---
 
 # test_key_rotation.py
 
-**Members:** 28 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-__init__()_131]] - code - gateway/tests/test_key_rotation.py
-- [[dot-test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
-- [[dot-test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
-- [[dot-test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
-- [[dot-test_register_validator()]] - code - gateway/tests/test_key_rotation.py
-- [[dot-test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
-- [[dot-test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
-- [[dot-validate()_2]] - code - gateway/tests/test_key_rotation.py
-- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
-- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the managecredentialshealth endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the managecredentialsstatus endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
+- [[dot-register_validator()]] - code - gateway/security/key_rotation.py
+- [[dot-test_default_policy_values()]] - code - gateway/tests/test_key_rotation.py
+- [[Base class for credential validators.]] - rationale - gateway/security/key_rotation.py
+- [[CredentialRotationPolicy]] - code - gateway/security/key_rotation_config.py
+- [[CredentialValidator]] - code - gateway/security/key_rotation.py
+- [[Enum_42]] - code
+- [[Register a validator for a credential type.]] - rationale - gateway/security/key_rotation.py
+- [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
+- [[RotationStatus]] - code - gateway/security/key_rotation.py
+- [[Status of a credential rotation.]] - rationale - gateway/security/key_rotation.py
+- [[Test credential rotation policy configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test default policy has reasonable values.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
 - [[Tests for automated key rotation (R-22)]] - rationale - gateway/tests/test_key_rotation.py
-- [[asyncio_55]] - code
-- [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
-- [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
+- [[key_rotation.py]] - code - gateway/security/key_rotation.py
+- [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
 - [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
-- [[test_rotate_credential_endpoint()]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,14 +34,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_KeyRotationConfig]]
-- 8 edges to [[_COMMUNITY_CredentialInfo]]
-- 3 edges to [[_COMMUNITY_KeyRotationManager]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
+- 10 edges to [[_COMMUNITY_CredentialInfo]]
+- 8 edges to [[_COMMUNITY_KeyRotationConfig]]
+- 8 edges to [[_COMMUNITY_TestKeyRotationWorkflow]]
+- 6 edges to [[_COMMUNITY_asyncio_3]]
+- 5 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_TestKeyRotationManager]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_run]]
 
 ## Top bridge nodes
-- [[test_key_rotation.py]] - degree 20, connects to 4 communities
-- [[TestKeyRotationWorkflow]] - degree 12, connects to 3 communities
-- [[dot-test_check_and_rotate_due_credentials()]] - degree 7, connects to 3 communities
-- [[MockValidator]] - degree 9, connects to 2 communities
-- [[dot-test_register_validator()]] - degree 3, connects to 1 community
+- [[test_key_rotation.py]] - degree 20, connects to 6 communities
+- [[key_rotation.py]] - degree 13, connects to 5 communities
+- [[CredentialValidator]] - degree 8, connects to 3 communities
+- [[RotationStatus]] - degree 8, connects to 3 communities
+- [[CredentialRotationPolicy]] - degree 16, connects to 2 communities

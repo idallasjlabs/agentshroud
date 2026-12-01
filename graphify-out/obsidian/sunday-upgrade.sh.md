@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Jira MCP writes blocked in unattended sessions (don't-ask mode  allowedTools)]] - `references` [EXTRACTED]
-- [[PATH_6]] - `defines` [EXTRACTED]
+- [[PATH_8]] - `defines` [EXTRACTED]
 - [[Same-day reinvocation verify-only, no rebuild]] - `conceptually_related_to` [EXTRACTED]
 - [[Shared working-tree collision between concurrent sessions]] - `conceptually_related_to` [EXTRACTED]
 - [[Wrapper 180-min timeout vs session cannot self-terminate]] - `references` [EXTRACTED]

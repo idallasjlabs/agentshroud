@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[__aenter__()_4]] - `contains` [EXTRACTED]
 - [[__aexit__()_4]] - `contains` [EXTRACTED]
-- [[__init__()_8]] - `contains` [EXTRACTED]
+- [[__init__()_7]] - `contains` [EXTRACTED]
 - [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[asyncio_50]] - `references` [EXTRACTED]
 - [[stream()]] - `contains` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 

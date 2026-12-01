@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GatewayBackedProvider"
+community: "TestResourceGuardAlertBridge"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/TestResourceGuardAlertBridge
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_141]] - `references` [EXTRACTED]
-- [[dot-_token()]] - `references` [EXTRACTED]
-- [[dot-call()]] - `references` [EXTRACTED]
-- [[dot-exchange_identity_assertion()]] - `references` [EXTRACTED]
-- [[dot-revoke_token()]] - `references` [EXTRACTED]
+- [[dot-_build_bridge()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/TestResourceGuardAlertBridge

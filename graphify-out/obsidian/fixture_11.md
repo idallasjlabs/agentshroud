@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "TestMinimalConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/TestMinimalConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[dot-config()]] - `references` [EXTRACTED]
+- [[dot-config()_1]] - `references` [EXTRACTED]
+- [[dot-config()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig

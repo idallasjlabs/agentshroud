@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
-community: "TestFileSandbox"
-location: "L219"
+community: "prompt_guard.py"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/prompt_guardpy
 ---
 
 # .guard()
 
 ## Connections
 - [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuard_1]] - `method` [EXTRACTED]
-- [[fixture_121]] - `references` [EXTRACTED]
+- [[TestSystemPromptHMAC]] - `method` [EXTRACTED]
+- [[fixture_98]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

@@ -12,6 +12,6 @@ tags:
 # .test_oauth_confused_deputy()
 
 ## Connections
-- [[TestAuth]] - `method` [EXTRACTED]
+- [[TestAuth_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAuth

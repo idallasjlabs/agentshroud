@@ -1,22 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "test_v1_models_synthetic.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/test_v1_models_syntheticpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-dns_filter()]] - `references` [EXTRACTED]
-- [[default_config()_1]] - `references` [EXTRACTED]
-- [[dns_filter()]] - `references` [EXTRACTED]
-- [[monitor_config()]] - `references` [EXTRACTED]
-- [[monitor_filter()]] - `references` [EXTRACTED]
-- [[strict_config()]] - `references` [EXTRACTED]
-- [[strict_filter()]] - `references` [EXTRACTED]
+- [[client()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/test_v1_models_syntheticpy

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "MultiHostResult"
+community: "Socrates — Dialogue Architect"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MultiHostResult
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Socrates — Dialogue Architect
@@ -19,10 +19,10 @@ tags:
 - [[Output Format_87]] - `contains` [EXTRACTED]
 - [[Persona_45]] - `contains` [EXTRACTED]
 - [[Quality Checklist_51]] - `contains` [EXTRACTED]
-- [[Role_173]] - `contains` [EXTRACTED]
+- [[Role_172]] - `contains` [EXTRACTED]
 - [[Speaker Definitions]] - `contains` [EXTRACTED]
 - [[System Prompt_45]] - `contains` [EXTRACTED]
 - [[User Prompt Template_17]] - `contains` [EXTRACTED]
 - [[hermesskillsi-socratesSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MultiHostResult
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

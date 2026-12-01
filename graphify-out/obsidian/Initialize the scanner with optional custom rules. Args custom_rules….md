@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "ToolResultInjectionScanner"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L177"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # Initialize the scanner with optional custom rules. Args: custom_rules:…
 
 ## Connections
-- [[dot-__init__()_59]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_142]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

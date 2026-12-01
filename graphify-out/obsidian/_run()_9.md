@@ -1,23 +1,19 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L515"
+community: "test_edge_service_routes.py"
+location: "L2833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/test_edge_service_routespy
 ---
 
 # _run()
 
 ## Connections
-- [[MCPProxy]] - `calls` [EXTRACTED]
-- [[MCPToolCall]] - `calls` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_boom()_25]] - `contains` [EXTRACTED]
-- [[_boom()_24]] - `indirect_call` [INFERRED]
-- [[_real_queue()]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
+- [[dot-_token()]] - `indirect_call` [INFERRED]
+- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[trigger_cve_report()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

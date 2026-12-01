@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_error_model()]] - `calls` [EXTRACTED]
 - [[dot-test_permission_denied_error()]] - `calls` [EXTRACTED]
-- [[BaseModel_11]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[TestConfirmationModel]] - `uses` [INFERRED]
 - [[TestSCLError]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "ContextGuard"
+community: "run"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/run
 ---
 
 # .test_hash_fingerprinting()
@@ -15,4 +15,4 @@ tags:
 - [[Test that content is properly fingerprinted with hashes.]] - `rationale_for` [EXTRACTED]
 - [[TestPromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/run

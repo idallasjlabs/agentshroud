@@ -1,74 +1,97 @@
 ---
 type: community
-members: 61
+members: 84
 ---
 
 # ToolACLEnforcer
 
-**Members:** 61 nodes
+**Members:** 84 nodes
 
 ## Members
+- [[dot-__init__()_185]] - code - gateway/security/tool_acl.py
 - [[dot-_can_use_tool_impl()]] - code - gateway/security/tool_acl.py
 - [[dot-_get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
 - [[dot-_get_role()]] - code - gateway/security/tool_acl.py
-- [[dot-can_use_tool()]] - code - gateway/security/tool_acl.py
+- [[dot-can_use_tool()_1]] - code - gateway/security/tool_acl.py
 - [[dot-can_use_tool_from_origin()]] - code - gateway/security/tool_acl.py
 - [[dot-can_use_tool_in_group_context()]] - code - gateway/security/tool_acl.py
 - [[dot-check_tool_rate_limit()]] - code - gateway/security/tool_acl.py
+- [[dot-effective_admin()]] - code - gateway/security/tool_acl.py
+- [[dot-effective_collaborator_allowed()]] - code - gateway/security/tool_acl.py
+- [[dot-effective_private()]] - code - gateway/security/tool_acl.py
+- [[dot-enforcer()]] - code - gateway/tests/test_tool_acl.py
 - [[dot-get_allowed_tools()]] - code - gateway/security/tool_acl.py
 - [[dot-get_denial_counts()]] - code - gateway/security/tool_acl.py
 - [[dot-get_denied_tools()]] - code - gateway/security/tool_acl.py
-- [[dot-test_default_mode_is_enforce()_7]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_enforcer_without_trust_manager_unchanged()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_is_tool_allowed_returns_none_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_trust_deny_wins_over_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_typed_penalty_from_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_unknown_tool_falls_through_to_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_unknown_tool_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_unregistered_agent_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_untyped_violation_uses_legacy_points()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_vouching_required_for_top_rung()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_admin_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_admin_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_admin_can_use_collaborator_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_admin_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_admin_denied_tools_contains_private()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_allowed_tools_does_not_include_private()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_can_use_allowed_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_can_use_unknown_tool_when_not_denied()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_denied_tools_includes_admin_and_private()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_collaborator_denied_unknown_by_default()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_group_allowlist_grants_extra_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_no_rbac_allows_read()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_no_rbac_defaults_to_viewer()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_owner_allowed_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_owner_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_owner_can_use_any_unknown_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_owner_can_use_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_owner_denied_tools_is_empty()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_per_minute_limit_exceeded_blocks()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_per_user_isolation()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_private_and_admin_do_not_overlap()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_private_and_admin_do_not_overlap_with_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_private_tool_still_blocked_even_when_deny_unknown_false()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_project_allowed_tools_grant_access()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_terminal_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_terminal_tool_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_terminal_tool_not_in_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_under_threshold_passes()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_unlisted_tool_always_passes()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_viewer_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_viewer_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_viewer_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
 - [[Authorize a tool call, refusing owner elevation over an unverified origin. WHY…]] - rationale - gateway/security/tool_acl.py
+- [[Calls within limits should pass.]] - rationale - gateway/tests/test_tool_acl.py
 - [[Check whether user_id may invoke the named tool. Returns (allowed bool,…]] - rationale - gateway/security/tool_acl.py
 - [[Check whether user_id may invoke tool_name when acting inside a group…]] - rationale - gateway/security/tool_acl.py
 - [[Collect additional tools granted to the user via their group memberships.]] - rationale - gateway/security/tool_acl.py
 - [[Enforces tool-level access control based on user role and group membership.…]] - rationale - gateway/security/tool_acl.py
-- [[High score with too few interactions must NOT climb the ladder.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[MALICIOUS_INTENT drops a level even when the score would not.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Exceeding per-minute limit should return False.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…]] - rationale - gateway/security/tool_acl.py
 - [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…]] - rationale - gateway/security/tool_acl.py
+- [[Rate limits are tracked independently per user.]] - rationale - gateway/tests/test_tool_acl.py
 - [[Return True if the user is within rate limits for the given tool. Side-effect…]] - rationale - gateway/security/tool_acl.py
 - [[Return per-user tool denial counts since last restart (V9-2 SOC correlation).]] - rationale - gateway/security/tool_acl.py
 - [[Return the list of tools the user is allowed to use (union of all sets).]] - rationale - gateway/security/tool_acl.py
 - [[Return tools explicitly denied for this user.]] - rationale - gateway/security/tool_acl.py
-- [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestGatedPromotion]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestToolACLComposition]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestAdminAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestCVE2026_9367TerminalToolDenied]] - code - gateway/tests/test_tool_acl.py
+- [[TestClassificationSets]] - code - gateway/tests/test_tool_acl.py
+- [[TestCollaboratorAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestDenyUnknownFalse]] - code - gateway/tests/test_tool_acl.py
+- [[TestGroupToolAllowlist]] - code - gateway/tests/test_tool_acl.py
+- [[TestNoRBACConfig]] - code - gateway/tests/test_tool_acl.py
+- [[TestOwnerAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestToolRateLimiting]] - code - gateway/tests/test_tool_acl.py
+- [[TestViewerAccess]] - code - gateway/tests/test_tool_acl.py
+- [[Tests for gatewaysecuritytool_acl.py — V9-T2 Tool-level access control.]] - rationale - gateway/tests/test_tool_acl.py
+- [[ToolACLConfig]] - code - gateway/security/tool_acl.py
 - [[ToolACLEnforcer]] - code - gateway/security/tool_acl.py
-- [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[_fast_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[_make_tm()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[_set_state()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[Tools not in the rate-limit map should always pass.]] - rationale - gateway/tests/test_tool_acl.py
+- [[_make_rbac()_1]] - code - gateway/tests/test_tool_acl.py
+- [[enforcer()_3]] - code - gateway/tests/test_tool_acl.py
+- [[fixture_123]] - code
+- [[rbac()_6]] - code - gateway/tests/test_tool_acl.py
+- [[terminal_tool must be in PRIVATE_TOOLS and blocked for non-owner principals.]] - rationale - gateway/tests/test_tool_acl.py
+- [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,19 +101,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_TrustLevel]]
-- 14 edges to [[_COMMUNITY_test_tool_acl.py]]
+- 9 edges to [[_COMMUNITY_RBACConfig]]
+- 9 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
 - 5 edges to [[_COMMUNITY_test_module_stats.py]]
-- 3 edges to [[_COMMUNITY_GroupRoleResolver]]
-- 2 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_TrustConfig]]
+- 5 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 4 edges to [[_COMMUNITY_TeamsConfig]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_TestOriginAwareAuthorization]]
 
 ## Top bridge nodes
-- [[ToolACLEnforcer]] - degree 44, connects to 7 communities
-- [[_make_tm()]] - degree 24, connects to 3 communities
-- [[_set_state()]] - degree 18, connects to 2 communities
-- [[_fast_ladder()]] - degree 13, connects to 1 community
-- [[TestEnforcementMode]] - degree 9, connects to 1 community
+- [[ToolACLEnforcer]] - degree 44, connects to 5 communities
+- [[test_tool_acl.py]] - degree 23, connects to 3 communities
+- [[ToolACLConfig]] - degree 18, connects to 2 communities
+- [[_make_rbac()_1]] - degree 7, connects to 2 communities
+- [[TestGroupToolAllowlist]] - degree 6, connects to 1 community

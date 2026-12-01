@@ -8,11 +8,11 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_99]] - code - gateway/security/data_exfil_volume_guard.py
+- [[dot-__init__()_97]] - code - gateway/security/data_exfil_volume_guard.py
 - [[dot-_size()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[dot-get_stats()_7]] - code - gateway/security/data_exfil_volume_guard.py
+- [[dot-get_stats()_8]] - code - gateway/security/data_exfil_volume_guard.py
 - [[dot-observe()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[dot-reset_session()_1]] - code - gateway/security/data_exfil_volume_guard.py
+- [[dot-reset_session()]] - code - gateway/security/data_exfil_volume_guard.py
 - [[A blocked (undelivered) response must not consume the session budget, otherwise…]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
 - [[Clear cumulative + baseline state for a session (e.g. on new session).]] - rationale - gateway/security/data_exfil_volume_guard.py
 - [[Configuration for class`DataExfilVolumeGuard`.]] - rationale - gateway/security/data_exfil_volume_guard.py
@@ -57,14 +57,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_lifespan.py]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_PIISanitizer]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_lifespan]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
 
 ## Top bridge nodes
-- [[DataExfilVolumeGuard]] - degree 25, connects to 2 communities
-- [[DataExfilVolumeConfig]] - degree 21, connects to 2 communities
 - [[_make_pipeline()_3]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
+- [[DataExfilVolumeGuard]] - degree 25, connects to 1 community
 - [[test_data_exfil_volume_guard.py]] - degree 23, connects to 1 community
+- [[DataExfilVolumeConfig]] - degree 21, connects to 1 community

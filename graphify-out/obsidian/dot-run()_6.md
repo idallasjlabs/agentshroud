@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "EdgeStore"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/EdgeStore
 ---
 
 # .run()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Facade_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

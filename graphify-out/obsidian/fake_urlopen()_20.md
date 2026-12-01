@@ -1,17 +1,20 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "RateLimiter"
-location: "L3876"
+community: ".test_stranger_within_limit_triggers_approval_workflow"
+location: "L7828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/test_stranger_within_limit_triggers_approval_workflow
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `contains` [EXTRACTED]
+- [[dot-test_stranger_rate_limit_notice_includes_reset_time()]] - `contains` [EXTRACTED]
+- [[__enter__()]] - `contains` [EXTRACTED]
+- [[__exit__()]] - `contains` [EXTRACTED]
+- [[read()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow

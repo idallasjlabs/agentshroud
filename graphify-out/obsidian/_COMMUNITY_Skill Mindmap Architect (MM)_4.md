@@ -27,7 +27,7 @@ members: 27
 - [[Markmap Source Format_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Outline Template_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Project Planning Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Role_184]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Role_183]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Rules_37]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Skill Mindmap Architect (MM)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 - [[Use Case Patterns_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md

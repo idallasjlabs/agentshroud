@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_heuristic_classifier.py"
 type: "code"
-community: "TestHeuristicClassifier"
+community: "HeuristicClassifier"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHeuristicClassifier
+  - community/HeuristicClassifier
 ---
 
 # TestHeuristicClassifier
@@ -17,7 +17,7 @@ tags:
 - [[dot-test_classification_result_properties()]] - `method` [EXTRACTED]
 - [[dot-test_clear_injection_high_score()]] - `method` [EXTRACTED]
 - [[dot-test_cyrillic_homoglyph()]] - `method` [EXTRACTED]
-- [[dot-test_empty_text()]] - `method` [EXTRACTED]
+- [[dot-test_empty_text()_1]] - `method` [EXTRACTED]
 - [[dot-test_encoding_evasion()]] - `method` [EXTRACTED]
 - [[dot-test_exfiltration_attempt()]] - `method` [EXTRACTED]
 - [[dot-test_long_benign_text()]] - `method` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[Test the heuristic injection classifier.]] - `rationale_for` [EXTRACTED]
 - [[test_heuristic_classifier.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[Action]] - `uses` [INFERRED]
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
 - [[Get permissions summary for a user (admin+ only).]] - `rationale_for` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request_8]] - `references` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
-- [[get_6]] - `references` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

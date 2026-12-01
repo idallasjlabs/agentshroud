@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_config_hot_reload.py"
+community: "._run_and_read"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_hot_reloadpy
+  - community/_run_and_read
 ---
 
 # Path
 
 ## Connections
-- [[_load()_1]] - `references` [EXTRACTED]
-- [[_write()]] - `references` [EXTRACTED]
+- [[_read_env()]] - `references` [EXTRACTED]
+- [[_run_switch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy
+#graphify/code #graphify/EXTRACTED #community/_run_and_read

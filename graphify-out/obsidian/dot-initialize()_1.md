@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EnhancedApprovalQueue"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EnhancedApprovalQueue
 ---
 
 # .initialize()
@@ -16,4 +16,4 @@ tags:
 - [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
 - [[Initialize the store and restore pending items.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

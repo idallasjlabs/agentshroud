@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: "DNSFilterConfig"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/DNSFilterConfig
 ---
 
 # DNSFilter
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_159]] - `calls` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_57]] - `calls` [EXTRACTED]
 - [[dot-__init__()_46]] - `method` [EXTRACTED]
 - [[dot-_cleanup_rate_window()]] - `method` [EXTRACTED]
 - [[dot-_detect_tunneling()]] - `method` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_dns_filter.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

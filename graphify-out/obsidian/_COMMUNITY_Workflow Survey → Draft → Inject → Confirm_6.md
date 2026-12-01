@@ -10,7 +10,7 @@ members: 13
 ## Members
 - [[dot-agentsskillsi-session-promptSKILL]] - document - .agents/skills/i-session-prompt/SKILL.md
 - [[Re-injection Command (for reference)_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Role_223]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Role_222]] - document - .agents/skills/i-session-prompt/SKILL.md
 - [[Rules_51]] - document - .agents/skills/i-session-prompt/SKILL.md
 - [[Skill Session Prompt Generator (SESSION-PROMPT)_6]] - document - .agents/skills/i-session-prompt/SKILL.md
 - [[Step 1 — Survey the Repo_6]] - document - .agents/skills/i-session-prompt/SKILL.md

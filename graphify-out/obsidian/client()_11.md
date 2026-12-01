@@ -1,18 +1,25 @@
 ---
-source_file: "gateway/tests/test_version_routes.py"
+source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "fixture"
-location: "L28"
+community: "SSHProxy"
+location: "L79"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/fixture
+  - graphify/INFERRED
+  - community/SSHProxy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_55]] - `references` [EXTRACTED]
-- [[test_version_routes.py]] - `contains` [EXTRACTED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[MultiAgentRouter]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[SSHProxy]] - `uses` [INFERRED]
+- [[Set up app state and provide TestClient.]] - `rationale_for` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_60]] - `references` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/INFERRED #community/SSHProxy

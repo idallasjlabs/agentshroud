@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "test_cross_bot_trust_ledger.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # cross_bot_trust_ledger.py
@@ -22,4 +22,4 @@ tags:
 - [[test_cross_bot_trust_ledger.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

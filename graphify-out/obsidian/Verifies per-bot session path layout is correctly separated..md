@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "test_security_regressions_v1_2.py"
+community: "TestSessionPathSeparation"
 location: "L538"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_regressions_v1_2py
+  - community/TestSessionPathSeparation
 ---
 
 # Verifies per-bot session path layout is correctly separated.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSessionPathSeparation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_regressions_v1_2py
+#graphify/rationale #graphify/EXTRACTED #community/TestSessionPathSeparation

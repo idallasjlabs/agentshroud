@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[Export dated competitive-report .md files (the source content actually emailed…]] - rationale - scripts/export-email-reports.py
 - [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…]] - rationale - scripts/export-email-reports.py
-- [[Path_17]] - code
+- [[Path_20]] - code
 - [[Why report .md source files stand in for a missing sent-mail ledger]] - rationale - scripts/export-email-reports.py
 - [[_list_report_files()]] - code - scripts/export-email-reports.py
 - [[_parse_since()]] - code - scripts/export-email-reports.py

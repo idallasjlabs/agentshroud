@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "_coerce_to_ws_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/_coerce_to_ws_event
 ---
 
 # WebSocket
 
 ## Connections
-- [[dot-connect()_1]] - `references` [EXTRACTED]
-- [[dot-disconnect()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_101]] - `references` [EXTRACTED]
+- [[ws_soc_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

@@ -1,16 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_telegram_replay.py"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/test_mcp_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[buf()]] - `references` [EXTRACTED]
+- [[audit()]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[inspector()]] - `references` [EXTRACTED]
+- [[passthrough_proxy()]] - `references` [EXTRACTED]
+- [[proxy()]] - `references` [EXTRACTED]
+- [[strict_inspector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

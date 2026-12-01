@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_212]] - code - gateway/security/credential_injector.py
+- [[dot-__init__()_210]] - code - gateway/security/credential_injector.py
 - [[dot-_load_credentials()]] - code - gateway/security/credential_injector.py
 - [[dot-_load_default_mappings()]] - code - gateway/security/credential_injector.py
 - [[dot-get_all_loaded_values()]] - code - gateway/security/credential_injector.py
@@ -28,7 +28,7 @@ members: 21
 - [[Return all loaded credential values for use in outbound scrubbing…]] - rationale - gateway/security/credential_injector.py
 - [[Return status for managemodules endpoint.]] - rationale - gateway/security/credential_injector.py
 - [[Scan outbound content for credential patterns. Returns description of detected…]] - rationale - gateway/security/credential_injector.py
-- [[fixture_130]] - code
+- [[fixture_132]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +42,16 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_TestCredentialInjector]]
 - 2 edges to [[_COMMUNITY_TestCredentialLeakDetection]]
 - 2 edges to [[_COMMUNITY_TestOAuthInjection]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
 - 2 edges to [[_COMMUNITY_test_credential_injector.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_load_all_secret_file_values]]
 - 1 edge to [[_COMMUNITY_TestLeakDetection]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_test_credential_isolation.py]]
 
 ## Top bridge nodes
-- [[CredentialInjector]] - degree 28, connects to 11 communities
+- [[CredentialInjector]] - degree 28, connects to 10 communities
 - [[dot-injector()]] - degree 4, connects to 2 communities
 - [[dot-injector_with_secrets()]] - degree 4, connects to 2 communities
 - [[dot-injector()_1]] - degree 4, connects to 2 communities
-- [[dot-__init__()_212]] - degree 4, connects to 1 community
+- [[dot-__init__()_210]] - degree 4, connects to 1 community

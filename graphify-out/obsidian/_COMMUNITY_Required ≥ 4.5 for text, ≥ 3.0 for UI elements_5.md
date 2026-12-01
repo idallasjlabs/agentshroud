@@ -20,7 +20,7 @@ members: 19
 - [[HTML  CSS Brand Variables_5]] - document - .github/agents/i-bs.agent.md
 - [[Patterns by Output Type_5]] - document - .github/agents/i-bs.agent.md
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_5]] - document - .github/agents/i-bs.agent.md
-- [[Role_260]] - document - .github/agents/i-bs.agent.md
+- [[Role_259]] - document - .github/agents/i-bs.agent.md
 - [[Rules_64]] - document - .github/agents/i-bs.agent.md
 - [[Skill Branding Specialist (BS)_5]] - document - .github/agents/i-bs.agent.md
 - [[Typography Scale_5]] - document - .github/agents/i-bs.agent.md

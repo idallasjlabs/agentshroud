@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PathIsolationManager"
+community: "TestEgressTelegramNotify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/TestEgressTelegramNotify
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()]] - `references` [EXTRACTED]
-- [[dot-manager()]] - `references` [EXTRACTED]
-- [[dot-temp_dir()]] - `references` [EXTRACTED]
+- [[dot-notifier()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

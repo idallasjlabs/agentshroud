@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "test_http_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/test_http_proxypy
 ---
 
 # test_http_proxy.py
@@ -20,7 +20,7 @@ tags:
 - [[_DummyTargetWriter_1]] - `contains` [EXTRACTED]
 - [[_MockWriter_1]] - `contains` [EXTRACTED]
 - [[_make_stream()_1]] - `contains` [EXTRACTED]
-- [[asyncio_83]] - `imports` [EXTRACTED]
+- [[asyncio_81]] - `imports` [EXTRACTED]
 - [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
 - [[http_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_agent_id_for_peer_cached_after_first_lookup()]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[web_config.py_2]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

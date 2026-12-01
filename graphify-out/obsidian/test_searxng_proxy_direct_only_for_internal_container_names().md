@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "service.py"
+community: "EnvelopeSigner"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EnvelopeSigner
 ---
 
 # test_searxng_proxy_direct_only_for_internal_container_names()
 
 ## Connections
 - [[_searxng_proxy()]] - `calls` [EXTRACTED]
-- [[parametrize_28]] - `references` [EXTRACTED]
+- [[parametrize_25]] - `references` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

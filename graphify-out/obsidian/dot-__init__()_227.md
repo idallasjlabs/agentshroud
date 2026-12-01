@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
 community: "A2AProxy"
-location: "L449"
+location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[_StubAuditStore]] - `method` [EXTRACTED]
+- [[A2APolicyConfig]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

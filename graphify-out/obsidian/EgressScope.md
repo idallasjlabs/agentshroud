@@ -17,7 +17,7 @@ tags:
 - [[dot-add_rule()]] - `calls` [EXTRACTED]
 - [[dot-from_dict()_3]] - `method` [EXTRACTED]
 - [[dot-matches()]] - `method` [EXTRACTED]
-- [[dot-to_dict()_2]] - `method` [EXTRACTED]
+- [[dot-to_dict()_3]] - `method` [EXTRACTED]
 - [[Defines who an egress rule applies to. kind values all — applies to every…]] - `rationale_for` [EXTRACTED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 - [[override_egress_rule()]] - `uses` [INFERRED]

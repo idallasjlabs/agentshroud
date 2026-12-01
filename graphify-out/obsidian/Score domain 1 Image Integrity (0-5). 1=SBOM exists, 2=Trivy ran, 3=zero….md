@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "aggregate_results"
+community: "test_scanner_integration.py"
 location: "L927"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/aggregate_results
+  - community/test_scanner_integrationpy
 ---
 
 # Score domain 1: Image Integrity (0-5). 1=SBOM exists, 2=Trivy ran, 3=zero…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_score_image_integrity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/aggregate_results
+#graphify/rationale #graphify/EXTRACTED #community/test_scanner_integrationpy

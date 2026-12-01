@@ -15,7 +15,7 @@ members: 24
 - [[Mode A — Single task_8]] - document - .cursor/agents/i-hdev.md
 - [[Mode B — Comprehensive review sweep_10]] - document - .cursor/agents/i-hdev.md
 - [[Reviewers and fixer available to you_8]] - document - .cursor/agents/i-hdev.md
-- [[Role_212]] - document - .cursor/agents/i-hdev.md
+- [[Role_211]] - document - .cursor/agents/i-hdev.md
 - [[Skill Hermes Dev Workflow (HDEV)_4]] - document - .cursor/agents/i-hdev.md
 - [[Step 1 — Sync and confirm clean state_8]] - document - .cursor/agents/i-hdev.md
 - [[Step 10 — Notify the owner_8]] - document - .cursor/agents/i-hdev.md

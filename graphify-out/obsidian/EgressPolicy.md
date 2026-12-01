@@ -12,14 +12,14 @@ tags:
 # EgressPolicy
 
 ## Connections
-- [[dot-__init__()_220]] - `calls` [EXTRACTED]
+- [[dot-__init__()_217]] - `calls` [EXTRACTED]
 - [[dot-get_policy()_1]] - `references` [EXTRACTED]
 - [[dot-matches_domain()]] - `method` [EXTRACTED]
 - [[dot-matches_ip()]] - `method` [EXTRACTED]
 - [[dot-matches_port()]] - `method` [EXTRACTED]
 - [[dot-set_agent_policy()]] - `references` [EXTRACTED]
-- [[dot-setup_method()_29]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_38]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
 - [[dot-test_agent_specific_policy()]] - `calls` [EXTRACTED]
 - [[dot-test_allowed_cidr()]] - `calls` [EXTRACTED]
 - [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - `calls` [EXTRACTED]
@@ -54,8 +54,8 @@ tags:
 - [[_make_deny_all_filter()]] - `calls` [EXTRACTED]
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
 - [[deep_security_test()]] - `uses` [INFERRED]
-- [[egress_filter()]] - `uses` [INFERRED]
 - [[egress_filter()_1]] - `uses` [INFERRED]
+- [[egress_filter()]] - `uses` [INFERRED]
 - [[egress_filter.py_2]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]

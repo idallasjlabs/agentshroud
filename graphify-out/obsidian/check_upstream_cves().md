@@ -19,7 +19,7 @@ tags:
 - [[dot-test_skips_advisory_without_ghsa_id()]] - `calls` [EXTRACTED]
 - [[dot-test_skips_ghsa_already_in_registry()]] - `calls` [EXTRACTED]
 - [[dot-test_uses_github_token_in_header()]] - `calls` [EXTRACTED]
-- [[Any_52]] - `references` [EXTRACTED]
+- [[Any_51]] - `references` [EXTRACTED]
 - [[Fetch one agent's GitHub Security Advisories and return advisories we don't…]] - `rationale_for` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[get_agent_ghsa_repo()]] - `calls` [EXTRACTED]

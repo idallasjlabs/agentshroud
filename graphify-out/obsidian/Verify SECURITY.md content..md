@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "test_docs_accuracy.py"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/test_docs_accuracypy
 ---
 
 # Verify SECURITY.md content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSecurityMdAccuracy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/test_docs_accuracypy

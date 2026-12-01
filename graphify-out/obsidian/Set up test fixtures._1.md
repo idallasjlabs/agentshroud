@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "ToolResultInjectionScanner"
-location: "L24"
+community: "CanaryConfig"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/CanaryConfig
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_12]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestPrivilegeEscalation"
+community: "TrustManager"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPrivilegeEscalation
+  - community/TrustManager
 ---
 
 # TestPrivilegeEscalation
@@ -25,4 +25,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPrivilegeEscalation
+#graphify/code #graphify/EXTRACTED #community/TrustManager

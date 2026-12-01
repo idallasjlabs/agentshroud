@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-blocked()]] - `indirect_call` [INFERRED]
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
 - [[Severity]] - `uses` [INFERRED]

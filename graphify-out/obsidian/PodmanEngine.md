@@ -12,7 +12,7 @@ tags:
 # PodmanEngine
 
 ## Connections
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
+- [[dot-__init__()_92]] - `method` [EXTRACTED]
 - [[dot-_cmd()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_compose()]] - `method` [EXTRACTED]
 - [[dot-build()_2]] - `method` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[dot-rm()_2]] - `method` [EXTRACTED]
 - [[dot-run()_3]] - `method` [EXTRACTED]
 - [[dot-setup_method()_3]] - `calls` [EXTRACTED]
-- [[dot-stop()_7]] - `method` [EXTRACTED]
+- [[dot-stop()_8]] - `method` [EXTRACTED]
 - [[dot-unpause()_2]] - `method` [EXTRACTED]
 - [[dot-volume_create()_2]] - `method` [EXTRACTED]
 - [[dot-volume_rm()_2]] - `method` [EXTRACTED]

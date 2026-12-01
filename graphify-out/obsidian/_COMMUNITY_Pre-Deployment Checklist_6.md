@@ -25,7 +25,7 @@ members: 21
 - [[Post-Deployment Verification_6]] - document - .omp/agents/i-ps.md
 - [[Pre-Deployment Checklist_6]] - document - .omp/agents/i-ps.md
 - [[Resume After Testing (MANDATORY)_6]] - document - .omp/agents/i-ps.md
-- [[Role_242]] - document - .omp/agents/i-ps.md
+- [[Role_241]] - document - .omp/agents/i-ps.md
 - [[Short-Term (15 min – 24 hr)_6]] - document - .omp/agents/i-ps.md
 - [[Sign-Off_6]] - document - .omp/agents/i-ps.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_6]] - document - .omp/agents/i-ps.md

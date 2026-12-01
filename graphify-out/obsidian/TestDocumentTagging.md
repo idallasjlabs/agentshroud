@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "code"
-community: "middleware.py"
+community: "MetadataGuard"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/MetadataGuard
 ---
 
 # TestDocumentTagging
 
 ## Connections
-- [[dot-guard()]] - `method` [EXTRACTED]
+- [[dot-guard()_3]] - `method` [EXTRACTED]
 - [[dot-test_document_tag_creation()]] - `method` [EXTRACTED]
 - [[dot-test_document_tag_lookup_by_hash()]] - `method` [EXTRACTED]
 - [[dot-test_document_tag_untrusted_source()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[MetadataGuard]] - `uses` [INFERRED]
 - [[test_metadata_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

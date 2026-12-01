@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "code"
-community: "ApprovalQueueConfig (5)"
+community: "._run_and_read"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalQueueConfig_5
+  - community/_run_and_read
 ---
 
 # ._run_and_read()
@@ -16,4 +16,4 @@ tags:
 - [[_read_env()]] - `calls` [EXTRACTED]
 - [[_run_switch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig_5
+#graphify/code #graphify/EXTRACTED #community/_run_and_read

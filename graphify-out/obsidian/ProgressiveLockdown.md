@@ -12,8 +12,8 @@ tags:
 # ProgressiveLockdown
 
 ## Connections
-- [[dot-__init__()_30]] - `calls` [EXTRACTED]
-- [[dot-__init__()_113]] - `method` [EXTRACTED]
+- [[dot-__init__()_109]] - `calls` [EXTRACTED]
+- [[dot-__init__()_110]] - `method` [EXTRACTED]
 - [[dot-_action()]] - `method` [EXTRACTED]
 - [[dot-_claim_notify()]] - `method` [EXTRACTED]
 - [[dot-_effective_level()]] - `method` [EXTRACTED]

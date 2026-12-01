@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "CredentialInjector"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInjector
+  - community/test_soc_edgepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-injector()]] - `references` [EXTRACTED]
-- [[dot-injector()_1]] - `references` [EXTRACTED]
-- [[dot-injector_with_secrets()]] - `references` [EXTRACTED]
+- [[client()_19]] - `references` [EXTRACTED]
+- [[edge()_1]] - `references` [EXTRACTED]
+- [[holder()_1]] - `references` [EXTRACTED]
+- [[state()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInjector
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

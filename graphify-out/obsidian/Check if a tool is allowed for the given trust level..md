@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "rationale"
-community: "TrustLevel"
+community: "ProgressiveTrustConfig"
 location: "L230"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/ProgressiveTrustConfig
 ---
 
 # Check if a tool is allowed for the given trust level.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-is_tool_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustLevel
+#graphify/rationale #graphify/EXTRACTED #community/ProgressiveTrustConfig

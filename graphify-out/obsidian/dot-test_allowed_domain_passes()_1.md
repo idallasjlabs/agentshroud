@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "lifespan.py"
+community: "WebProxy"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/WebProxy
 ---
 
 # .test_allowed_domain_passes()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDomainDenylist]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

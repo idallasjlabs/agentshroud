@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "SSHProxy"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/SSHProxy
 ---
 
 # Set up app state and provide TestClient.
 
 ## Connections
-- [[client()_15]] - `rationale_for` [EXTRACTED]
+- [[client()_12]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

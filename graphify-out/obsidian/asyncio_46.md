@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "ingest_api/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/modelspy
 ---
 
 # asyncio
@@ -22,4 +22,4 @@ tags:
 - [[dot-test_sanitize_string_with_pii()]] - `references` [EXTRACTED]
 - [[dot-test_tool_specific_configuration()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy

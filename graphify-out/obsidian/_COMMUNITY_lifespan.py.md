@@ -1,129 +1,116 @@
 ---
 type: community
-members: 116
+members: 103
 ---
 
 # lifespan.py
 
-**Members:** 116 nodes
+**Members:** 103 nodes
 
 ## Members
 - [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
-- [[NOTE api.telegram.org is intentionally NOT listed here. The bot is]] - rationale - gateway/proxy/http_proxy.py
-- [[dot-__init__()_156]] - code - gateway/proxy/http_proxy.py
-- [[dot-__init__()_157]] - code - gateway/proxy/url_analyzer.py
-- [[dot-__init__()_158]] - code - gateway/proxy/web_proxy.py
-- [[dot-__init__()_159]] - code - gateway/proxy/web_proxy.py
-- [[dot-allowlist_config()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-check()_5]] - code - gateway/proxy/web_proxy.py
-- [[dot-get_domain_settings()]] - code - gateway/proxy/web_config.py
-- [[dot-is_domain_allowed()]] - code - gateway/proxy/web_config.py
-- [[dot-is_domain_denied()]] - code - gateway/proxy/web_config.py
-- [[dot-reset()_2]] - code - gateway/proxy/web_proxy.py
-- [[dot-test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_case_insensitive()_2]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_custom_denylist()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_denied_domain_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_denied_domain_malware()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_denied_subdomain_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_denylist_mode_still_works()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_different_domains_independent()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_domain_denied()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_domain_not_in_denylist_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_empty_allowlist_blocks_everything()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_exact_match()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_get_domain_settings_custom()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_get_domain_settings_default()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_github_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_passthrough_adds_header()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_passthrough_allows_everything()_1]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_passthrough_mode_default_off()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_passthrough_skips_content_scan()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_rate_limiter_reset()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_response_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_suspicious_content_type_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_unlisted_domain_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_wildcard_deeper_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_wildcard_does_not_match_other_root()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_wildcard_domain_settings()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_wildcard_matches_root_domain()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_wildcard_matches_subdomain()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[Analyze URLs for SSRF, data exfiltration, and suspicious patterns.]] - rationale - gateway/proxy/url_analyzer.py
+- [[dot-__init__()_27]] - code - gateway/security/key_vault.py
+- [[dot-__init__()_28]] - code - gateway/security/key_vault.py
+- [[dot-__init__()_29]] - code - gateway/security/key_vault.py
+- [[dot-_agent_in_scope()]] - code - gateway/security/key_vault.py
+- [[dot-_log_audit()]] - code - gateway/security/key_vault.py
+- [[dot-check_value_match()]] - code - gateway/security/key_vault.py
+- [[dot-delete_key()]] - code - gateway/security/key_vault.py
+- [[dot-get_audit_log()]] - code - gateway/security/key_vault.py
+- [[dot-get_key()]] - code - gateway/security/key_vault.py
+- [[dot-inject_for_request()]] - code - gateway/security/key_vault.py
+- [[dot-list_keys()]] - code - gateway/security/key_vault.py
+- [[dot-redact()]] - code - gateway/security/key_vault.py
+- [[dot-rotate_key()]] - code - gateway/security/key_vault.py
+- [[dot-scan_outbound()]] - code - gateway/security/key_vault.py
+- [[dot-store_key()]] - code - gateway/security/key_vault.py
+- [[dot-test_ciphertext_not_plaintext()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_default_config()_1]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_delete_key()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_detect_api_key_patterns()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_detect_key_in_outbound()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_different_plaintexts_different_ciphertexts()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_encrypt_decrypt_roundtrip()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_encrypt_json()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_key_not_found()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_key_rotation()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_leak_detection_logged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_no_leak_clean_message()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_rotate_key()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_tampered_ciphertext_fails()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_wrong_key_fails()_1]] - code - gateway/tests/test_security_audit.py
 - [[Application lifespan management for the AgentShroud Gateway]] - rationale - gateway/ingest_api/lifespan.py
-- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - rationale - gateway/proxy/url_analyzer.py
-- [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse…]] - rationale - gateway/tests/test_http_proxy.py
-- [[Check if a domain is on the allowlist (used when mode == 'allowlist'). Supports…]] - rationale - gateway/proxy/web_config.py
-- [[Check if a domain is on the denylist.]] - rationale - gateway/proxy/web_config.py
-- [[Check if request is within rate limit. Returns True if allowed.]] - rationale - gateway/proxy/web_proxy.py
-- [[Configuration for the web traffic proxy. Default-allow all URLs pass unless…]] - rationale - gateway/proxy/web_config.py
-- [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
-- [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
-- [[DomainSettings]] - code - gateway/proxy/web_config.py
-- [[Enum_35]] - code
-- [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
-- [[HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…]] - rationale - gateway/proxy/http_proxy.py
-- [[HTTP web traffic proxy for OpenClaw. Intercepts all outbound web requests, runs…]] - rationale - gateway/proxy/web_proxy.py
-- [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
-- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
-- [[ProxyAction]] - code - gateway/proxy/web_proxy.py
-- [[RateLimiter_1]] - code - gateway/proxy/web_proxy.py
-- [[Simple in-memory per-domain rate limiter using sliding window.]] - rationale - gateway/proxy/web_proxy.py
-- [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
-- [[TestAuditChain]] - code - gateway/tests/test_web_proxy.py
-- [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
-- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
-- [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
-- [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
-- [[TestPassthroughMode_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestRateLimiting_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestResponseSizeLimits]] - code - gateway/tests/test_web_proxy.py
-- [[TestStats]] - code - gateway/tests/test_web_proxy.py
-- [[TestWebProxyConfig]] - code - gateway/tests/test_web_proxy.py
-- [[Tests for Web Proxy — comprehensive security tests. Covers URL…]] - rationale - gateway/tests/test_web_proxy.py
-- [[URLAnalyzer]] - code - gateway/proxy/url_analyzer.py
-- [[Unit tests for WebProxyConfig.is_domain_allowed().]] - rationale - gateway/tests/test_web_proxy.py
-- [[Verify hc-ping.com (Healthchecks.io) is on the egress allowlist. Without this…]] - rationale - gateway/tests/test_heartbeat_egress.py
-- [[WebProxy]] - code - gateway/proxy/web_proxy.py
-- [[WebProxyConfig]] - code - gateway/proxy/web_config.py
-- [[_allowlist_proxy()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
-- [[config()_2]] - code - gateway/tests/test_web_proxy.py
-- [[fixture_106]] - code
-- [[http_proxy.py]] - code - gateway/proxy/http_proxy.py
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
+- [[FastAPI_2]] - code
+- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
+- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Key rotation should re-encrypt all blobs.]] - rationale - gateway/tests/test_security_audit.py
+- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
+- [[KeyEntry]] - code - gateway/security/key_vault.py
+- [[KeyInjector]] - code - gateway/security/key_vault.py
+- [[KeyLeakDetector]] - code - gateway/security/key_vault.py
+- [[KeyVault]] - code - gateway/security/key_vault.py
+- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
+- [[LeakScanResult]] - code - gateway/security/key_vault.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.…]] - rationale - gateway/ingest_api/lifespan.py
+- [[Same plaintext encrypted twice should produce different ciphertext (random IV).]] - rationale - gateway/tests/test_security_audit.py
+- [[Test encryption, key management, and secret handling.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestCryptography]] - code - gateway/tests/test_security_audit.py
+- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyLeakDetection]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
+- [[Tests for API key isolation and vault.]] - rationale - gateway/tests/test_key_vault.py
+- [[_alert_sanitize()]] - code - gateway/ingest_api/lifespan.py
+- [[_audit_chain_heartbeat()]] - code - gateway/ingest_api/lifespan.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_check_trivy_report()]] - code - gateway/ingest_api/lifespan.py
+- [[_handle()]] - code - gateway/ingest_api/lifespan.py
+- [[_handle()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[_on_config_reload()]] - code - gateway/ingest_api/lifespan.py
+- [[_op_authenticate()]] - code - gateway/ingest_api/lifespan.py
+- [[_pipe()]] - code - gateway/ingest_api/lifespan.py
+- [[_pipe()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_prewarm_op()]] - code - gateway/ingest_api/lifespan.py
+- [[_report_sanitize()]] - code - gateway/ingest_api/lifespan.py
+- [[_resource_alert_bridge()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_canvas_proxy()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_hermes_api_forwarder()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_hermes_dashboard_forwarder()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_initial_scan_if_needed()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_security_scheduler()]] - code - gateway/ingest_api/lifespan.py
+- [[_verify_bot_image()]] - code - gateway/ingest_api/lifespan.py
+- [[_wazuh_periodic()]] - code - gateway/ingest_api/lifespan.py
+- [[config()_1]] - code - gateway/tests/test_key_vault.py
+- [[fixture_24]] - code
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[key_vault.py]] - code - gateway/security/key_vault.py
+- [[lifespan()]] - code - gateway/ingest_api/lifespan.py
 - [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
-- [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
-- [[proxy()_2]] - code - gateway/tests/test_web_proxy.py
-- [[str_18]] - code
-- [[test_hc_ping_allowed()]] - code - gateway/tests/test_heartbeat_egress.py
-- [[test_hc_ping_subdomain_not_blocked()]] - code - gateway/tests/test_heartbeat_egress.py
-- [[test_heartbeat_egress.py]] - code - gateway/tests/test_heartbeat_egress.py
-- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
-- [[web_config.py_2]] - code - gateway/proxy/web_config.py
-- [[web_proxy.py_2]] - code - gateway/proxy/web_proxy.py
+- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
+- [[vault()]] - code - gateway/tests/test_key_vault.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -133,108 +120,93 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 11 edges to [[_COMMUNITY_EgressEvent]]
-- 10 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 10 edges to [[_COMMUNITY_TestWebProxySecurityIntegration]]
-- 9 edges to [[_COMMUNITY_test_url_analyzer.py]]
-- 8 edges to [[_COMMUNITY_middleware.py]]
-- 8 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 7 edges to [[_COMMUNITY_lifespan]]
-- 5 edges to [[_COMMUNITY_NetworkValidator]]
-- 4 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 4 edges to [[_COMMUNITY_BrowserSecurityGuard]]
-- 4 edges to [[_COMMUNITY_TrustLevel]]
-- 4 edges to [[_COMMUNITY_WebContentScanner]]
-- 4 edges to [[_COMMUNITY_TestAuth]]
-- 4 edges to [[_COMMUNITY_AgentRegistry]]
-- 4 edges to [[_COMMUNITY_EgressFilterConfig]]
-- 3 edges to [[_COMMUNITY_KeyVault]]
-- 3 edges to [[_COMMUNITY_test_mfa_guard.py]]
-- 3 edges to [[_COMMUNITY_EgressFilter]]
+- 11 edges to [[_COMMUNITY_SecurityPipeline]]
+- 10 edges to [[_COMMUNITY_PromptGuard]]
+- 9 edges to [[_COMMUNITY_middleware.py]]
+- 8 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 7 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 7 edges to [[_COMMUNITY_WebProxy]]
+- 7 edges to [[_COMMUNITY_AgentRegistry]]
+- 5 edges to [[_COMMUNITY_run]]
+- 5 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
+- 5 edges to [[_COMMUNITY_ResourceGuard]]
+- 5 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 5 edges to [[_COMMUNITY_MCPPolicyEngine]]
+- 5 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 4 edges to [[_COMMUNITY_FalcoAlertWatcher]]
+- 4 edges to [[_COMMUNITY_EncryptedStore]]
+- 4 edges to [[_COMMUNITY_SSHProxy]]
+- 4 edges to [[_COMMUNITY_RateLimitGuard]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
+- 4 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
+- 4 edges to [[_COMMUNITY_test_dashboard_endpoints.py]]
+- 4 edges to [[_COMMUNITY_EgressFilter]]
+- 4 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 3 edges to [[_COMMUNITY_make_event]]
+- 3 edges to [[_COMMUNITY_TestOutboundInfoFilter]]
+- 3 edges to [[_COMMUNITY_UserSessionManager]]
+- 3 edges to [[_COMMUNITY_AgentTarget]]
+- 3 edges to [[_COMMUNITY_EdgeStore]]
+- 3 edges to [[_COMMUNITY_PipelineAction]]
 - 3 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 3 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_DelegationPrivilege]]
+- 2 edges to [[_COMMUNITY_ReportStore]]
+- 2 edges to [[_COMMUNITY_CronStateMonitor]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_LLMProxy]]
 - 2 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 2 edges to [[_COMMUNITY_PIISanitizer]]
-- 2 edges to [[_COMMUNITY_RateLimitGuard]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
-- 2 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 2 edges to [[_COMMUNITY_AuditChain]]
-- 2 edges to [[_COMMUNITY_UserSessionManager]]
-- 2 edges to [[_COMMUNITY_SecurityConfig]]
-- 2 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
+- 2 edges to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
+- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
+- 2 edges to [[_COMMUNITY_CanaryTripwire]]
+- 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 2 edges to [[_COMMUNITY_OutputSchemaEnforcer]]
+- 2 edges to [[_COMMUNITY_GroupRegistry]]
+- 2 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 2 edges to [[_COMMUNITY_AlertTelegramRelay]]
+- 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
+- 2 edges to [[_COMMUNITY_AlertDispatcher]]
+- 2 edges to [[_COMMUNITY_AuditStore]]
+- 2 edges to [[_COMMUNITY_DriftDetector]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 2 edges to [[_COMMUNITY_DNSBlocklist]]
+- 2 edges to [[_COMMUNITY_NetworkValidator]]
+- 2 edges to [[_COMMUNITY_EgressTelegramNotifier]]
+- 2 edges to [[_COMMUNITY_HeuristicClassifier]]
+- 2 edges to [[_COMMUNITY_DifferentialPIIDetector]]
+- 2 edges to [[_COMMUNITY_EnvelopeSigner]]
+- 2 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 2 edges to [[_COMMUNITY_TrustLevel]]
+- 2 edges to [[_COMMUNITY_app]]
+- 2 edges to [[_COMMUNITY_read_secret]]
 - 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_secrets.py]]
-- 2 edges to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 2 edges to [[_COMMUNITY_clamav_scanner.py]]
-- 2 edges to [[_COMMUNITY_test_security_toolchain.py]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_EventBus]]
-- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
-- 1 edge to [[_COMMUNITY_ReportStore]]
-- 1 edge to [[_COMMUNITY_CronStateMonitor]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_EgressPolicy]]
-- 1 edge to [[_COMMUNITY_TestSSRFBlocking]]
-- 1 edge to [[_COMMUNITY_MemoryLifecycleConfig]]
-- 1 edge to [[_COMMUNITY_RBACConfig]]
-- 1 edge to [[_COMMUNITY_TestPromptInjectionDetection]]
-- 1 edge to [[_COMMUNITY_LLMProxy]]
-- 1 edge to [[_COMMUNITY_ToolResultInjectionScanner]]
-- 1 edge to [[_COMMUNITY_context_guard.py]]
-- 1 edge to [[_COMMUNITY_TestHiddenContent]]
-- 1 edge to [[_COMMUNITY_TestPIIDetection_1]]
-- 1 edge to [[_COMMUNITY_SSHProxy]]
-- 1 edge to [[_COMMUNITY_TestZeroWidthAttacks]]
-- 1 edge to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_CanaryTripwire]]
-- 1 edge to [[_COMMUNITY_OutboundInfoFilter]]
-- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_OutputSchemaEnforcer]]
-- 1 edge to [[_COMMUNITY_GroupRegistry]]
-- 1 edge to [[_COMMUNITY_MemoryLifecycleManager]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 1 edge to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_test_memory_lifecycle.py]]
-- 1 edge to [[_COMMUNITY_EgressAction]]
-- 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
-- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
-- 1 edge to [[_COMMUNITY_AlertDispatcher]]
-- 1 edge to [[_COMMUNITY_AuditStore]]
-- 1 edge to [[_COMMUNITY_DriftDetector]]
-- 1 edge to [[_COMMUNITY_DNSBlocklist]]
-- 1 edge to [[_COMMUNITY_EgressTelegramNotifier]]
-- 1 edge to [[_COMMUNITY_HeuristicClassifier]]
-- 1 edge to [[_COMMUNITY_DifferentialPIIDetector]]
-- 1 edge to [[_COMMUNITY_service.py]]
-- 1 edge to [[_COMMUNITY_FalcoAlertWatcher]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 2 edges to [[_COMMUNITY_run_canary]]
+- 2 edges to [[_COMMUNITY_get_wazuh_summary]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_setup_resource_guard]]
+- 1 edge to [[_COMMUNITY_test_cross_bot_trust_ledger.py]]
+- 1 edge to [[_COMMUNITY__t]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY_test_main_simple.py]]
+- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
 - 1 edge to [[_COMMUNITY_get_trivy_summary]]
-- 1 edge to [[_COMMUNITY_test_config_hot_reload.py]]
-- 1 edge to [[_COMMUNITY_get_wazuh_summary]]
 - 1 edge to [[_COMMUNITY_canvas_proxy.py]]
 - 1 edge to [[_COMMUNITY_test_image_verifier.py]]
 - 1 edge to [[_COMMUNITY_test_lifespan_prune.py]]
-- 1 edge to [[_COMMUNITY_test_canary.py]]
-- 1 edge to [[_COMMUNITY_generate_report]]
-- 1 edge to [[_COMMUNITY_generate_summary]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_outbound_filter.py]]
+- 1 edge to [[_COMMUNITY_parse_trivy_output]]
 - 1 edge to [[_COMMUNITY_KillSwitchConfig]]
+- 1 edge to [[_COMMUNITY_prompt_guard.py]]
+- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
 - 1 edge to [[_COMMUNITY_test_hermes_forwarder_drops_non_http]]
 
 ## Top bridge nodes
-- [[lifespan.py]] - degree 137, connects to 84 communities
-- [[WebProxy]] - degree 51, connects to 10 communities
-- [[web_proxy.py_2]] - degree 30, connects to 10 communities
-- [[test_web_proxy.py]] - degree 31, connects to 7 communities
-- [[http_proxy.py]] - degree 16, connects to 7 communities
+- [[lifespan.py]] - degree 137, connects to 76 communities
+- [[lifespan()]] - degree 119, connects to 67 communities
+- [[TestCryptography]] - degree 14, connects to 3 communities
+- [[KeyVault]] - degree 26, connects to 2 communities
+- [[KeyVaultConfig]] - degree 14, connects to 2 communities

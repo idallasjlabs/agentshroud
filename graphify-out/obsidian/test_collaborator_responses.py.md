@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "TeamsConfig"
+community: "telegram_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/telegram_proxypy
 ---
 
 # test_collaborator_responses.py
@@ -37,6 +37,6 @@ tags:
 - [[format_unknown_group()]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[project()]] - `contains` [EXTRACTED]
-- [[teams()]] - `contains` [EXTRACTED]
+- [[teams()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

@@ -17,7 +17,7 @@ members: 13
 - [[Layer 4 Data Flow Security_6]] - document - .agents/skills/i-sec/SKILL.md
 - [[Output Format_93]] - document - .agents/skills/i-sec/SKILL.md
 - [[Review Layers_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Role_222]] - document - .agents/skills/i-sec/SKILL.md
+- [[Role_221]] - document - .agents/skills/i-sec/SKILL.md
 - [[SecureClaw-Specific Threat Model_6]] - document - .agents/skills/i-sec/SKILL.md
 - [[Skill Security Review (SEC)_6]] - document - .agents/skills/i-sec/SKILL.md
 - [[Verification Commands_6]] - document - .agents/skills/i-sec/SKILL.md

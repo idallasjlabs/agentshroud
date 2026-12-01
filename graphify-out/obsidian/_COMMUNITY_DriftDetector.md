@@ -8,10 +8,10 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[dot-__init__()_183]] - code - gateway/security/drift_detector.py
-- [[dot-_init_db()_2]] - code - gateway/security/drift_detector.py
+- [[dot-__init__()_182]] - code - gateway/security/drift_detector.py
+- [[dot-_init_db()_1]] - code - gateway/security/drift_detector.py
 - [[dot-acknowledge_alert()]] - code - gateway/security/drift_detector.py
-- [[dot-close()_15]] - code - gateway/security/drift_detector.py
+- [[dot-close()_16]] - code - gateway/security/drift_detector.py
 - [[dot-get_alerts()]] - code - gateway/security/drift_detector.py
 - [[dot-set_baseline()]] - code - gateway/security/drift_detector.py
 - [[dot-test_drift_detector_baseline()]] - code - gateway/tests/test_security_audit.py
@@ -41,16 +41,15 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_AlertDispatcher]]
 - 3 edges to [[_COMMUNITY_drift_detector.py]]
 - 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 2 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_TestConcurrency]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
 
 ## Top bridge nodes
-- [[DriftDetector]] - degree 29, connects to 11 communities
+- [[DriftDetector]] - degree 29, connects to 10 communities
 - [[TestDriftDetectorHardened]] - degree 5, connects to 2 communities
 - [[test_drift_detection_in_pipeline()]] - degree 4, connects to 2 communities
 - [[dot-test_drift_detector_baseline()]] - degree 3, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "service.py"
-location: "L51"
+community: "EnvelopeSigner"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "rationale"
-community: "AgentTarget"
+community: "ForwardRequest"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ForwardRequest
 ---
 
 # Auth dependency that uses the app state config.
 
 ## Connections
-- [[auth_dep()_3]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest

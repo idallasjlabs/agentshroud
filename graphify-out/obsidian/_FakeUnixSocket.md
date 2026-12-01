@@ -12,9 +12,9 @@ tags:
 # _FakeUnixSocket
 
 ## Connections
-- [[dot-__init__()_148]] - `method` [EXTRACTED]
+- [[dot-__init__()_147]] - `method` [EXTRACTED]
 - [[dot-close()_11]] - `method` [EXTRACTED]
-- [[dot-connect()_2]] - `method` [EXTRACTED]
+- [[dot-connect()_1]] - `method` [EXTRACTED]
 - [[dot-settimeout()]] - `method` [EXTRACTED]
 - [[Stand-in for socket.socket — records calls, never opens a real fd.]] - `rationale_for` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]

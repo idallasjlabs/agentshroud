@@ -1,28 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "TestMiddlewareSessionEnforcement"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMiddlewareSessionEnforcement
+  - community/make_event
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_complete_user_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_cross_session_blocking()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_file_path_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_normalizes_invisible_unicode()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_own_workspace_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_user_identification()]] - `references` [EXTRACTED]
-- [[dot-test_multi_turn_block_reason_hides_score()]] - `references` [EXTRACTED]
-- [[dot-test_owner_admin_access()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_conversation_logging()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_user_id_extraction()]] - `references` [EXTRACTED]
+- [[test_async_subscriber()]] - `references` [EXTRACTED]
+- [[test_auth_failure_escalation()]] - `references` [EXTRACTED]
+- [[test_emit_no_subscribers_no_error()]] - `references` [EXTRACTED]
+- [[test_emit_to_multiple_subscribers()]] - `references` [EXTRACTED]
+- [[test_event_has_required_fields()]] - `references` [EXTRACTED]
+- [[test_get_recent()]] - `references` [EXTRACTED]
+- [[test_get_stats()]] - `references` [EXTRACTED]
+- [[test_subscribe_receive_events()]] - `references` [EXTRACTED]
+- [[test_unsubscribe_stops_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement
+#graphify/code #graphify/EXTRACTED #community/make_event

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_coerce()]] - `indirect_call` [INFERRED]
 - [[Highest severity across all findings (``NONE`` when clean).]] - `rationale_for` [EXTRACTED]
-- [[ScanResult_1]] - `method` [EXTRACTED]
+- [[ScanResult]] - `method` [EXTRACTED]
 - [[Severity_1]] - `references` [EXTRACTED]
 - [[from_anomaly_alert()]] - `indirect_call` [INFERRED]
 - [[from_audit_chain_entry()]] - `indirect_call` [INFERRED]

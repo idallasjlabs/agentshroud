@@ -1,26 +1,21 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "FakeClock"
-location: "L424"
+community: "RateLimitGuard"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeClock
+  - community/RateLimitGuard
 ---
 
 # FakeClock
 
 ## Connections
-- [[dot-__call__()_3]] - `method` [EXTRACTED]
-- [[dot-__init__()_26]] - `method` [EXTRACTED]
+- [[dot-__call__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_91]] - `method` [EXTRACTED]
 - [[dot-advance()]] - `method` [EXTRACTED]
-- [[dot-test_blocks_inside_window_still_escalate()]] - `calls` [EXTRACTED]
-- [[dot-test_decay_off_by_default_blocks_never_age_out()]] - `calls` [EXTRACTED]
-- [[dot-test_level_of_reflects_decay_without_new_blocks()]] - `calls` [EXTRACTED]
-- [[dot-test_old_blocks_age_out_when_window_set()]] - `calls` [EXTRACTED]
-- [[dot-test_realert_after_full_decay()]] - `calls` [EXTRACTED]
-- [[dot-test_suspension_is_sticky_under_decay()]] - `calls` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
+- [[clock()]] - `calls` [EXTRACTED]
+- [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeClock
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

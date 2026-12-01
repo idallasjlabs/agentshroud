@@ -12,8 +12,8 @@ tags:
 # RBACManager
 
 ## Connections
-- [[dot-__init__()_32]] - `references` [EXTRACTED]
-- [[dot-__init__()_31]] - `method` [EXTRACTED]
+- [[dot-__init__()_31]] - `references` [EXTRACTED]
+- [[dot-__init__()_30]] - `method` [EXTRACTED]
 - [[dot-_build_permission_matrix()]] - `method` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `method` [EXTRACTED]
 - [[dot-audit_privilege_change()]] - `method` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-is_privilege_escalation()]] - `method` [EXTRACTED]
 - [[dot-list_users_and_roles()]] - `method` [EXTRACTED]
 - [[dot-set_user_role()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_9]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_10]] - `calls` [EXTRACTED]
 - [[dot-test_invalid_action_resource_combinations()]] - `calls` [EXTRACTED]
 - [[dot-test_invalid_user_id()]] - `calls` [EXTRACTED]
 - [[dot-test_permission_check_with_context()]] - `calls` [EXTRACTED]

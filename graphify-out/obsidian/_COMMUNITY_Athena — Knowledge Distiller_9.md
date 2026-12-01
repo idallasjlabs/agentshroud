@@ -14,7 +14,7 @@ members: 12
 - [[Output Format_96]] - document - docker/config/hermes/skills/i-athena/SKILL.md
 - [[Persona_49]] - document - docker/config/hermes/skills/i-athena/SKILL.md
 - [[Quality Checklist_57]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Role_239]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Role_238]] - document - docker/config/hermes/skills/i-athena/SKILL.md
 - [[System Prompt_49]] - document - docker/config/hermes/skills/i-athena/SKILL.md
 - [[User Prompt Template_19]] - document - docker/config/hermes/skills/i-athena/SKILL.md
 - [[cheatsheet_7]] - document - docker/config/hermes/skills/i-athena/SKILL.md

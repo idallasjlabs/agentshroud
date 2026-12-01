@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: ".test_stranger_within_limit_triggers_approval_workflow"
-location: "L7828"
+community: "test_llm_proxy_failover.py"
+location: "L763"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_stranger_within_limit_triggers_approval_workflow
+  - community/test_llm_proxy_failoverpy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_stranger_rate_limit_notice_includes_reset_time()]] - `contains` [EXTRACTED]
-- [[__enter__()]] - `contains` [EXTRACTED]
-- [[__exit__()]] - `contains` [EXTRACTED]
-- [[read()_3]] - `contains` [EXTRACTED]
+- [[test_forward_request_slow_read_does_not_block_event_loop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-apollo.agent.md"
+source_file: ".omp/agents/apollo.md"
 type: "document"
 community: "Technical Specification"
-location: "L13"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer_3]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Specification

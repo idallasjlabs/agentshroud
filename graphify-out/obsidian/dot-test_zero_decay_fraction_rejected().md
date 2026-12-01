@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "test_cross_bot_trust_ledger.py"
 location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # .test_zero_decay_fraction_rejected()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestTrustDecayPolicyValidation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "soc/models.py"
+community: "ContributorManager"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/ContributorManager
 ---
 
 # .test_construction()
@@ -15,4 +15,4 @@ tags:
 - [[ContributorRecord]] - `calls` [EXTRACTED]
 - [[TestContributorRecord]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/ContributorManager

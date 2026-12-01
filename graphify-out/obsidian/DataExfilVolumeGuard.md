@@ -12,11 +12,11 @@ tags:
 # DataExfilVolumeGuard
 
 ## Connections
-- [[dot-__init__()_99]] - `method` [EXTRACTED]
+- [[dot-__init__()_97]] - `method` [EXTRACTED]
 - [[dot-_size()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_7]] - `method` [EXTRACTED]
+- [[dot-get_stats()_8]] - `method` [EXTRACTED]
 - [[dot-observe()]] - `method` [EXTRACTED]
-- [[dot-reset_session()_1]] - `method` [EXTRACTED]
+- [[dot-reset_session()]] - `method` [EXTRACTED]
 - [[Cumulative + adaptive outbound-volume anomaly detector, per session.]] - `rationale_for` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]

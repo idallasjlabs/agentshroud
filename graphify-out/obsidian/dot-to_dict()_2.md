@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "EgressScope"
-location: "L85"
+community: "DelegationPrivilege"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/DelegationPrivilege
 ---
 
 # .to_dict()
 
 ## Connections
-- [[EgressScope]] - `method` [EXTRACTED]
+- [[Delegation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressScope
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
 community: "TestWebProxySecurityIntegration"
-location: "L24"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[MockDNSVerdict]] - `method` [EXTRACTED]
+- [[MockURLResult]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

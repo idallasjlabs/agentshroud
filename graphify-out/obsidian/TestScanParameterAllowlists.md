@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "app"
+community: "TestScanParameterAllowlists"
 location: "L660"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TestScanParameterAllowlists
 ---
 
 # TestScanParameterAllowlists
 
 ## Connections
-- [[dot-setup_method()_1]] - `method` [EXTRACTED]
+- [[dot-setup_method()_9]] - `method` [EXTRACTED]
 - [[dot-teardown_method()]] - `method` [EXTRACTED]
 - [[dot-test_clamav_default_target_passes_allowlist()]] - `method` [EXTRACTED]
 - [[dot-test_clamav_invalid_target_returns_400()]] - `method` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Allowlist validation on ClamAV target, Trivy scan type, OpenSCAP profile.]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TestScanParameterAllowlists

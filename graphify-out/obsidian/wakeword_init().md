@@ -12,8 +12,8 @@ tags:
 # wakeword_init()
 
 ## Connections
-- [[app_main()_1]] - `calls` [INFERRED]
-- [[esp_err_t_6]] - `references` [EXTRACTED]
+- [[app_main()]] - `calls` [INFERRED]
+- [[esp_err_t_5]] - `references` [EXTRACTED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app_mainc

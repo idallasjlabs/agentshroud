@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EnhancedApprovalQueue"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EnhancedApprovalQueue
 ---
 
 # test_enhanced_approval.py
@@ -27,7 +27,7 @@ tags:
 - [[ToolRiskPolicy]] - `imports` [EXTRACTED]
 - [[_HangingWebSocket_1]] - `contains` [EXTRACTED]
 - [[approval_queuestore.py]] - `imports_from` [EXTRACTED]
-- [[asyncio_49]] - `imports` [EXTRACTED]
+- [[asyncio_48]] - `imports` [EXTRACTED]
 - [[enhanced_queue()]] - `contains` [EXTRACTED]
 - [[enhanced_queue.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[test_websocket_notifications()]] - `contains` [EXTRACTED]
 - [[tool_risk_config()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

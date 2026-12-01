@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-agentsagentsi-mcpm-auth-reset]] - `contains` [EXTRACTED]
 - [[Authentication Reset Procedures]] - `contains` [EXTRACTED]
-- [[Related Skills_96]] - `contains` [EXTRACTED]
-- [[Role_145]] - `contains` [EXTRACTED]
+- [[Related Skills_94]] - `contains` [EXTRACTED]
+- [[Role_144]] - `contains` [EXTRACTED]
 - [[Security Best Practices_1]] - `contains` [EXTRACTED]
 - [[Troubleshooting_29]] - `contains` [EXTRACTED]
-- [[Usage_104]] - `contains` [EXTRACTED]
+- [[Usage_101]] - `contains` [EXTRACTED]
 - [[Verification Checklist_1]] - `contains` [EXTRACTED]
 - [[When to Invoke_8]] - `contains` [EXTRACTED]
 

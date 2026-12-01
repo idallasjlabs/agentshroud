@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "code"
-community: "test_config_hot_reload.py"
+community: "ingest_api/config.py"
 location: "L208"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_config_hot_reloadpy
+  - community/ingest_api/configpy
 ---
 
 # _fake_mtime()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_drive()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_config_hot_reloadpy
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

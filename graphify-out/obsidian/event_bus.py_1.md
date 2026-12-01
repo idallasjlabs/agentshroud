@@ -2,26 +2,17 @@
 source_file: "docs/vault/02 - Modules/Gateway Core/event_bus.py.md"
 type: "document"
 community: "event_bus.py"
-location: "L10"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
   - community/event_buspy
 ---
 
-# event_bus.py
+# event_bus.py.md
 
 ## Connections
-- [[Config Keys Read_6]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_6]] - `contains` [EXTRACTED]
-- [[Event Types Emitted by main.py]] - `contains` [EXTRACTED]
-- [[Function Details_24]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_6]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_26]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_6]] - `contains` [EXTRACTED]
-- [[Purpose_32]] - `contains` [EXTRACTED]
-- [[Related_26]] - `contains` [EXTRACTED]
-- [[Responsibilities_26]] - `contains` [EXTRACTED]
-- [[event_bus.py]] - `contains` [EXTRACTED]
+- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[event_bus.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/event_buspy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "EventBus"
+community: "make_event"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/make_event
 ---
 
 # A single gateway event
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GatewayEvent]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EventBus
+#graphify/rationale #graphify/EXTRACTED #community/make_event

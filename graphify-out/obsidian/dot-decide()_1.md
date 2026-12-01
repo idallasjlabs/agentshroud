@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "._append_audit_event"
+community: "test_mfa_guard.py"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_append_audit_event
+  - community/test_mfa_guardpy
 ---
 
 # .decide()
@@ -19,4 +19,4 @@ tags:
 - [[ApprovalQueueItem]] - `references` [EXTRACTED]
 - [[Process an approval decision Args request_id Request UUID approved Whether…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_append_audit_event
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

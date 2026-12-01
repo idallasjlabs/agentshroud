@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestClassicOverride]] - `method` [EXTRACTED]
 - [[_any_detector_fires()]] - `calls` [EXTRACTED]
-- [[parametrize_25]] - `references` [EXTRACTED]
+- [[parametrize_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

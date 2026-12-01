@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_run_4b"
+community: "ConfigIntegrityMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/ConfigIntegrityMonitor
 ---
 
 # Path
 
 ## Connections
-- [[_run()_7]] - `references` [EXTRACTED]
-- [[_run_4b()]] - `references` [EXTRACTED]
+- [[dot-__init__()_86]] - `references` [EXTRACTED]
+- [[dot-_hash_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_4b
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

@@ -12,7 +12,7 @@ tags:
 # FakePipelineResult
 
 ## Connections
-- [[dot-process_inbound()_9]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_7]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

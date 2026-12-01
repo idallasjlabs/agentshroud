@@ -28,7 +28,7 @@ members: 27
 - [[Markmap Source Format_3]] - document - .cursor/agents/i-mm.md
 - [[Outline Template_3]] - document - .cursor/agents/i-mm.md
 - [[Project Planning Map_3]] - document - .cursor/agents/i-mm.md
-- [[Role_180]] - document - .cursor/agents/i-mm.md
+- [[Role_179]] - document - .cursor/agents/i-mm.md
 - [[Rules_35]] - document - .cursor/agents/i-mm.md
 - [[Skill Mindmap Architect (MM)_3]] - document - .cursor/agents/i-mm.md
 - [[Use Case Patterns_3]] - document - .cursor/agents/i-mm.md

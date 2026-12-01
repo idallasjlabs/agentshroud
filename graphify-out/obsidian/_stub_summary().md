@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "P2 High Priority Incidents"
+community: "TestAggregateResults"
 location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/P2_High_Priority_Incidents
+  - community/TestAggregateResults
 ---
 
 # _stub_summary()
 
 ## Connections
 - [[dot-_patch_all()]] - `calls` [EXTRACTED]
-- [[Any_5]] - `references` [EXTRACTED]
+- [[Any_7]] - `references` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/P2_High_Priority_Incidents
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults

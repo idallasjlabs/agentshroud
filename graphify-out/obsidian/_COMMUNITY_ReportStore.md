@@ -8,7 +8,7 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[dot-__init__()_8]] - code - gateway/security/report_store.py
+- [[dot-__init__()_7]] - code - gateway/security/report_store.py
 - [[dot-_check_size()]] - code - gateway/security/report_store.py
 - [[dot-_enforce_count_cap()]] - code - gateway/security/report_store.py
 - [[dot-_path()]] - code - gateway/security/report_store.py
@@ -38,10 +38,9 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_test_report_store.py]]
 - 3 edges to [[_COMMUNITY_TestReportAPI]]
 - 3 edges to [[_COMMUNITY_TestSecurity]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[ReportStore]] - degree 36, connects to 8 communities
+- [[ReportStore]] - degree 36, connects to 7 communities
 - [[dot-delete()]] - degree 4, connects to 1 community
 - [[dot-_path()]] - degree 4, connects to 1 community

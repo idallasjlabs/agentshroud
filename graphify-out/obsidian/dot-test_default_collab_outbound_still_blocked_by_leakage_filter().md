@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "MiddlewareResult"
+community: "asyncio"
 location: "L9567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/asyncio
 ---
 
 # .test_default_collab_outbound_still_blocked_by_leakage_filter()
@@ -15,7 +15,7 @@ tags:
 - [[dot-_contains_high_risk_collaborator_leakage()]] - `calls` [EXTRACTED]
 - [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[TestFullAccessMiddlewareBypass]] - `method` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 - [[local_only collaborators must still be blocked by the leakage filter.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/code #graphify/EXTRACTED #community/asyncio

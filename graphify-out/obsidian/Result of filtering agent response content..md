@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "outbound_filter.py"
+community: "TestOutboundInfoFilter"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/TestOutboundInfoFilter
 ---
 
 # Result of filtering agent response content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FilterResult_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

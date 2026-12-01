@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/make_event
 ---
 
 # fixture
 
 ## Connections
-- [[client()_6]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/make_event

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Serve the main management dashboard.]] - `rationale_for` [EXTRACTED]
-- [[get_4]] - `references` [EXTRACTED]
+- [[get_6]] - `references` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/managementpy

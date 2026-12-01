@@ -17,16 +17,16 @@ members: 42
 - [[Output Format_90]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
 - [[Persona_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
 - [[Production-Specific Review Checks_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Purpose_166]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Purpose_167]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Purpose_168]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Purpose_164]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Purpose_165]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Purpose_166]] - document - docker/config/openclaw/skills/i-mcpm/README.md
 - [[Quality Checklist_53]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Related Skills_109]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Related Skills_110]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Related Skills_111]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Related Skills_107]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Related Skills_108]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Related Skills_109]] - document - docker/config/openclaw/skills/i-mcpm/README.md
 - [[Review Principles_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Role_187]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Role_188]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Role_186]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[Role_187]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
 - [[Skill Code Review (CR)_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
 - [[Skill cd_7]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
 - [[Skill ci_7]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
@@ -35,9 +35,9 @@ members: 42
 - [[Skill kaizen_7]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
 - [[Skill kanban_7]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
 - [[System Prompt_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Usage_123]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Usage_124]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Usage_125]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Usage_120]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Usage_121]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Usage_122]] - document - docker/config/openclaw/skills/i-mcpm/README.md
 - [[macOS System Administrator (MAC)_1]] - document - docker/config/openclaw/skills/i-mac/README.md
 - [[openclawskillsi-cdSKILL]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
 - [[openclawskillsi-ciSKILL]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
@@ -74,10 +74,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation_4]]
 - 1 edge to [[_COMMUNITY_iCloud Services_1]]
 - 1 edge to [[_COMMUNITY_Skill Technical Illustrator (TI)_2]]
-- 1 edge to [[_COMMUNITY_Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_1]]
+- 1 edge to [[_COMMUNITY_Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_2]]
 - 1 edge to [[_COMMUNITY_Skill MCP Doctor (MCPM-DOCTOR)_1]]
-- 1 edge to [[_COMMUNITY_Test-Driven Development README_1]]
-- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect_7]]
+- 1 edge to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester_1]]
+- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect_6]]
 - 1 edge to [[_COMMUNITY_Skill Audit Branch (AB) — Merge Regression Detection_7]]
 - 1 edge to [[_COMMUNITY_Technical Specification_7]]
 - 1 edge to [[_COMMUNITY_Skill Create PR with Pre-Flight Audit (CRPR)_7]]

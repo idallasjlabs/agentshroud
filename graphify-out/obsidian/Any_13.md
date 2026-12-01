@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "parse_trivy_output"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/parse_trivy_output
 ---
 
 # Any
 
 ## Connections
-- [[dot-check_permission()_1]] - `references` [EXTRACTED]
-- [[dot-get_user_permissions_summary()]] - `references` [EXTRACTED]
+- [[generate_summary()_1]] - `references` [EXTRACTED]
+- [[parse_trivy_output()]] - `references` [EXTRACTED]
+- [[run_trivy_scan()]] - `references` [EXTRACTED]
+- [[save_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

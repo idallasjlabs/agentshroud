@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/A2AProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
-- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
+- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `references` [EXTRACTED]
+- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `references` [EXTRACTED]
+- [[test_task_ownership_violation_records_a2a_violation_type()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "rationale"
-community: "test_block_credentials.py"
+community: "PromptGuard"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/PromptGuard
 ---
 
 # API is a trusted source.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_api_source_not_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

@@ -21,7 +21,7 @@ members: 19
 - [[HTML  CSS Brand Variables_4]] - document - .cursor/agents/i-bs.md
 - [[Patterns by Output Type_4]] - document - .cursor/agents/i-bs.md
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - document - .cursor/agents/i-bs.md
-- [[Role_254]] - document - .cursor/agents/i-bs.md
+- [[Role_253]] - document - .cursor/agents/i-bs.md
 - [[Rules_63]] - document - .cursor/agents/i-bs.md
 - [[Skill Branding Specialist (BS)_4]] - document - .cursor/agents/i-bs.md
 - [[Typography Scale_4]] - document - .cursor/agents/i-bs.md

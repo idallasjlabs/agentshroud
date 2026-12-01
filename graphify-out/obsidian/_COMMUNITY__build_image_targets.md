@@ -28,7 +28,7 @@ members: 21
 - [[_fake_running()]] - code - gateway/tests/test_daily_cve_report.py
 - [[_isolated_alert_state()]] - code - gateway/tests/test_daily_cve_report.py
 - [[_running_image()]] - code - gateway/security/daily_cve_report.py
-- [[fixture_96]] - code
+- [[fixture_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,4 +48,4 @@ SORT file.name ASC
 - [[TestBuildImageTargets]] - degree 9, connects to 1 community
 - [[_running_image()]] - degree 3, connects to 1 community
 - [[_isolated_alert_state()]] - degree 3, connects to 1 community
-- [[fixture_96]] - degree 3, connects to 1 community
+- [[fixture_94]] - degree 3, connects to 1 community

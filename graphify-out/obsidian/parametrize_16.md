@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ToolChainAnalyzer
 ---
 
 # parametrize
 
 ## Connections
-- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - `references` [EXTRACTED]
+- [[dot-test_shell_bleed_bypass_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

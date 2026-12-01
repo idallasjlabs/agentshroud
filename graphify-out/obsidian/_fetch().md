@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: ".verify_entry"
+community: "DraftEntry"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify_entry
+  - community/DraftEntry
 ---
 
 # _fetch()
@@ -16,4 +16,4 @@ tags:
 - [[FetchOutcome]] - `calls` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/verify_entry
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

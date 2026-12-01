@@ -24,7 +24,7 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_7]] - document - .opencode/agents/i-tw.md
 - [[Query the control DB_7]] - document - .opencode/agents/i-tw.md
 - [[README — Entry Point for a Repo or Service_7]] - document - .opencode/agents/i-tw.md
-- [[Role_209]] - document - .opencode/agents/i-tw.md
+- [[Role_208]] - document - .opencode/agents/i-tw.md
 - [[Rules_50]] - document - .opencode/agents/i-tw.md
 - [[Runbook — Operational Decision Tree_7]] - document - .opencode/agents/i-tw.md
 - [[Skill Technical Writer (TW)_7]] - document - .opencode/agents/i-tw.md

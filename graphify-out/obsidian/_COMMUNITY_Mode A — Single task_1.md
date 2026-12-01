@@ -14,7 +14,7 @@ members: 27
 - [[Mode A — Single task_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 - [[Mode B — Comprehensive review sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 - [[Reviewers and fixer available to you_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Role_182]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Role_181]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 - [[Skill OpenClaw Dev Workflow (ODEV)]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 - [[Step 1 — One branch + worktree for the whole sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 - [[Step 1 — Sync and confirm clean state_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md

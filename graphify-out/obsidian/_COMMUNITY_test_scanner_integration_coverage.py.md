@@ -35,8 +35,8 @@ members: 35
 - [[TestAccessControl_2]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestAiModelSupplyChain]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestAppStateHas_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestClamavSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComputeScorecard_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestClamavSummary_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComputeScorecard]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestDataConfidentiality]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestIdentityAuth]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestIncidentResponse]] - code - gateway/tests/test_scanner_integration_coverage.py
@@ -55,7 +55,7 @@ SORT file.name ASC
 - 20 edges to [[_COMMUNITY__w]]
 - 4 edges to [[_COMMUNITY__age]]
 - 3 edges to [[_COMMUNITY_fs]]
-- 2 edges to [[_COMMUNITY_P2 High Priority Incidents]]
+- 2 edges to [[_COMMUNITY_TestAggregateResults]]
 - 2 edges to [[_COMMUNITY_TestIsContainerRunning]]
 - 1 edge to [[_COMMUNITY_TestContainerRuntimeIsolation]]
 - 1 edge to [[_COMMUNITY_TestComplianceMaths]]

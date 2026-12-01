@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_pipeline.py"
 type: "code"
-community: "TestIntelReportHashIntegrity"
+community: "IntelReportStore"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestIntelReportHashIntegrity
+  - community/IntelReportStore
 ---
 
 # .test_report_has_content_hash()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIntelReportHashIntegrity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIntelReportHashIntegrity
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

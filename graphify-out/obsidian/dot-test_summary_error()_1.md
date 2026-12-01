@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "parse_clamscan_output"
+community: "PipelineAction"
 location: "L525"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_clamscan_output
+  - community/PipelineAction
 ---
 
 # .test_summary_error()
 
 ## Connections
-- [[TestClamAVSummary_1]] - `method` [EXTRACTED]
+- [[TestClamAVSummary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

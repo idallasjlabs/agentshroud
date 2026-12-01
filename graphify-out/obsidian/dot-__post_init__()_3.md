@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/security/differential_pii_detector.py"
+source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "test_differential_pii_detector.py"
-location: "L279"
+community: "RBACConfig"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/RBACConfig
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[DifferentialPIIConfig]] - `method` [EXTRACTED]
+- [[Initialize user roles based on configuration.]] - `rationale_for` [EXTRACTED]
+- [[RBACConfig]] - `method` [EXTRACTED]
+- [[load_persisted_collaborators()]] - `calls` [EXTRACTED]
+- [[load_removed_collaborator_ids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

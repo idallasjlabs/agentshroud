@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/middlewarepy
 ---
 
 # Enum
 
 ## Connections
-- [[FindingType]] - `inherits` [EXTRACTED]
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `imports_from` [EXTRACTED]
+- [[ContentThreatType]] - `inherits` [EXTRACTED]
+- [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

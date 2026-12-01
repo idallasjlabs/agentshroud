@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_fuzz.py"
+source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "test_edge_fuzz.py"
-location: "L125"
+community: "_linked"
+location: "L347"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_edge_fuzzpy
+  - community/_linked
 ---
 
 # boom()
 
 ## Connections
-- [[no_exec()]] - `indirect_call` [INFERRED]
+- [[dot-test_failing_hook_never_breaks_the_refusal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_fuzzpy
+#graphify/code #graphify/INFERRED #community/_linked

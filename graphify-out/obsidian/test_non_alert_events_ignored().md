@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AlertTelegramRelay]] - `uses` [INFERRED]
 - [[_SendSpy]] - `calls` [EXTRACTED]
-- [[asyncio_64]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `contains` [EXTRACTED]
 

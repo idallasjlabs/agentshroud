@@ -25,7 +25,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY__make_sanitizer]]
+- 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 
 ## Top bridge nodes
 - [[dot-_sanitize_reason()]] - degree 7, connects to 2 communities

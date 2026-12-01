@@ -14,7 +14,7 @@ members: 63
 - [[COMPOSE_CMD]] - code - scripts/sunday-upgrade-apply.sh
 - [[Compose profile gating (voicehermesfull)]] - rationale - scripts/asb
 - [[HEAD_AT_START]] - code - scripts/sunday-upgrade-apply.sh
-- [[PATH_7]] - code - scripts/sunday-upgrade-apply.sh
+- [[PATH_9]] - code - scripts/sunday-upgrade-apply.sh
 - [[PROJECT (compose project name)]] - code - scripts/asb
 - [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - concept - tests/startup_smoke/test_bot_boot_static.sh

@@ -15,6 +15,6 @@ tags:
 - [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - `rationale_for` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]
 - [[check_bot_updates()]] - `calls` [EXTRACTED]
-- [[get_5]] - `references` [EXTRACTED]
+- [[get_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apipy

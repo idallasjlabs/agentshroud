@@ -23,7 +23,7 @@ members: 22
 - [[Online renderer]] - document - .agents/skills/i-ti/SKILL.md
 - [[Render locally with mmdc]] - document - .agents/skills/i-ti/SKILL.md
 - [[Rendering and Export]] - document - .agents/skills/i-ti/SKILL.md
-- [[Role_149]] - document - .agents/skills/i-ti/SKILL.md
+- [[Role_148]] - document - .agents/skills/i-ti/SKILL.md
 - [[Rules_21]] - document - .agents/skills/i-ti/SKILL.md
 - [[Sequence — Order of operations between systems]] - document - .agents/skills/i-ti/SKILL.md
 - [[Skill Technical Illustrator (TI)]] - document - .agents/skills/i-ti/SKILL.md

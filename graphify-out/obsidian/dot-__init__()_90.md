@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_rate_limit_guard.py"
+source_file: "gateway/security/rate_limit_guard.py"
 type: "code"
 community: "RateLimitGuard"
-location: "L29"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[FakeClock_1]] - `method` [EXTRACTED]
+- [[RateLimitConfig]] - `calls` [EXTRACTED]
+- [[RateLimitGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

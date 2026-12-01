@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ReportIntegrityError"
+community: "test_main_simple.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/test_main_simplepy
 ---
 
 # Exception
 
 ## Connections
-- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+- [[global_exception_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

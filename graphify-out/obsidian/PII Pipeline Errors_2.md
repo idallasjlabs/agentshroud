@@ -17,7 +17,7 @@ tags:
 - [[PII Not Being Detected]] - `contains` [EXTRACTED]
 - [[PII Pipeline Errors_1]] - `contains` [EXTRACTED]
 - [[Redaction Breaking JSONStructured Data]] - `contains` [EXTRACTED]
-- [[Related Notes_42]] - `contains` [EXTRACTED]
+- [[Related Notes_41]] - `contains` [EXTRACTED]
 - [[Tool Result PII Not Scanned]] - `contains` [EXTRACTED]
 - [[spaCy Model Issues]] - `contains` [EXTRACTED]
 

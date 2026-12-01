@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/deploy.sh"
+source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "deploy.sh"
-location: "L12"
+community: "colima-health-check.sh"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deploysh
+  - community/colima-health-checksh
 ---
 
 # PATH
 
 ## Connections
-- [[deploy.sh]] - `defines` [EXTRACTED]
+- [[colima-health-check.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deploysh
+#graphify/code #graphify/EXTRACTED #community/colima-health-checksh

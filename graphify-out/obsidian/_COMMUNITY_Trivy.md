@@ -11,7 +11,7 @@ members: 7
 - [[ARM64 Support]] - document - docs/vault/05 - Dependencies/trivy.md
 - [[Gateway Usage_1]] - document - docs/vault/05 - Dependencies/trivy.md
 - [[Purpose_88]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Related Notes_62]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Related Notes_61]] - document - docs/vault/05 - Dependencies/trivy.md
 - [[Script Usage]] - document - docs/vault/05 - Dependencies/trivy.md
 - [[Trivy_1]] - document - docs/vault/05 - Dependencies/trivy.md
 - [[trivy]] - document - docs/vault/05 - Dependencies/trivy.md

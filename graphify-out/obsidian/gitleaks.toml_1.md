@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Integration_1]] - `contains` [EXTRACTED]
-- [[Purpose_84]] - `contains` [EXTRACTED]
-- [[Related Notes_56]] - `contains` [EXTRACTED]
+- [[Purpose_83]] - `contains` [EXTRACTED]
+- [[Related Notes_54]] - `contains` [EXTRACTED]
 - [[Usage_28]] - `contains` [EXTRACTED]
 - [[What It Checks]] - `contains` [EXTRACTED]
 - [[gitleaks.toml]] - `contains` [EXTRACTED]

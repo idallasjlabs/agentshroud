@@ -12,8 +12,8 @@ tags:
 # Hermes — Podcast Production Orchestrator
 
 ## Connections
-- [[Purpose_100]] - `contains` [EXTRACTED]
-- [[Related Skills_30]] - `contains` [EXTRACTED]
+- [[Purpose_101]] - `contains` [EXTRACTED]
+- [[Related Skills_31]] - `contains` [EXTRACTED]
 - [[Usage_41]] - `contains` [EXTRACTED]
 - [[hermesREADME]] - `contains` [EXTRACTED]
 

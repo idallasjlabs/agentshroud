@@ -12,9 +12,9 @@ tags:
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Purpose_41]] - `contains` [EXTRACTED]
-- [[Related Skills_7]] - `contains` [EXTRACTED]
-- [[Usage_8]] - `contains` [EXTRACTED]
+- [[Purpose_42]] - `contains` [EXTRACTED]
+- [[Related Skills_8]] - `contains` [EXTRACTED]
+- [[Usage_9]] - `contains` [EXTRACTED]
 - [[hermesskillsi-daedalusREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

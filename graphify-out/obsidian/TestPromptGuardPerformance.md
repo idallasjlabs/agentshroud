@@ -12,7 +12,7 @@ tags:
 # TestPromptGuardPerformance
 
 ## Connections
-- [[dot-guard()_2]] - `method` [EXTRACTED]
+- [[dot-guard()_4]] - `method` [EXTRACTED]
 - [[dot-test_1000_messages_under_5s()]] - `method` [EXTRACTED]
 - [[dot-test_detection_accuracy_at_scale()]] - `method` [EXTRACTED]
 - [[Prompt guard 1000 messages in  5s.]] - `rationale_for` [EXTRACTED]

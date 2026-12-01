@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "code"
-community: "service.py"
+community: "EnvelopeSigner"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EnvelopeSigner
 ---
 
 # .test_sign_and_verify_roundtrip()
@@ -15,4 +15,4 @@ tags:
 - [[TestEnvelopeSigner]] - `method` [EXTRACTED]
 - [[sign() + verify() should return True for unmodified content.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

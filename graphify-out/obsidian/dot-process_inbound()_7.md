@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: ".test_encoding_detected_on_getUpdates"
-location: "L123"
+community: "test_progressive_lockdown.py"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_encoding_detected_on_getUpdates
+  - community/test_progressive_lockdownpy
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[EncodingDetectingPipeline]] - `method` [EXTRACTED]
-- [[FakePipelineResult]] - `calls` [EXTRACTED]
+- [[FakePipelineResult_1]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_encoding_detected_on_getUpdates
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

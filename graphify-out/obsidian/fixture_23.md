@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "TestServiceManagerGetLogs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/TestServiceManagerGetLogs
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()]] - `references` [EXTRACTED]
-- [[pipeline()]] - `references` [EXTRACTED]
-- [[sanitizer()_1]] - `references` [EXTRACTED]
-- [[trust_manager()]] - `references` [EXTRACTED]
+- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs

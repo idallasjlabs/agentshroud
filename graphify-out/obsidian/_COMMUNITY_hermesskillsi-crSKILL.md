@@ -27,8 +27,8 @@ members: 45
 - [[Query the control DB]] - document - docker/config/hermes/skills/i-tw/SKILL.md
 - [[README — Entry Point for a Repo or Service]] - document - docker/config/hermes/skills/i-tw/SKILL.md
 - [[Review Principles_1]] - document - docker/config/hermes/skills/i-cr/SKILL.md
-- [[Role_68]] - document - docker/config/hermes/skills/i-cr/SKILL.md
-- [[Role_69]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Role_67]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Role_68]] - document - docker/config/hermes/skills/i-tw/SKILL.md
 - [[Rules_11]] - document - docker/config/hermes/skills/i-tw/SKILL.md
 - [[Runbook — Operational Decision Tree]] - document - docker/config/hermes/skills/i-tw/SKILL.md
 - [[Skill Code Review (CR)_1]] - document - docker/config/hermes/skills/i-cr/SKILL.md
@@ -65,7 +65,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Required ≥ 4.5 for text, ≥ 3.0 for UI elements_1]]
 - 1 edge to [[_COMMUNITY_Skill Audit Branch (AB) — Merge Regression Detection_6]]
 - 1 edge to [[_COMMUNITY_Technical Specification_6]]
-- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect_6]]
+- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect_5]]
 - 1 edge to [[_COMMUNITY_AWS Cloud Management & FinOps Agent_7]]
 - 1 edge to [[_COMMUNITY_CICD Pipeline Advisor (SKILL)]]
 - 1 edge to [[_COMMUNITY_Skill Create PR with Pre-Flight Audit (CRPR)_6]]
@@ -79,7 +79,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Skill Mindmap Architect (MM)_1]]
 - 1 edge to [[_COMMUNITY_Skill Project Management (PM)_1]]
 - 1 edge to [[_COMMUNITY_Pre-Deployment Checklist_1]]
-- 1 edge to [[_COMMUNITY_Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]]
+- 1 edge to [[_COMMUNITY_Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_1]]
 - 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]]
 - 1 edge to [[_COMMUNITY_Skill Security Review (SEC)_7]]
 - 1 edge to [[_COMMUNITY_Skill Test-Driven Development (TDD)_6]]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-default()]] - `calls` [EXTRACTED]
 - [[PrivacyPolicy]] - `uses` [INFERRED]
-- [[fixture_18]] - `references` [EXTRACTED]
+- [[fixture_13]] - `references` [EXTRACTED]
 - [[test_privacy_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

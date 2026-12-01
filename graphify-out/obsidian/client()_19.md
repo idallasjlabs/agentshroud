@@ -12,7 +12,7 @@ tags:
 # client()
 
 ## Connections
-- [[fixture_127]] - `references` [EXTRACTED]
+- [[fixture_130]] - `references` [EXTRACTED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

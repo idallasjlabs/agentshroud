@@ -37,7 +37,7 @@ members: 32
 - [[dot-run_scan()]] - code - gateway/cli/client.py
 - [[dot-set_group_mode()]] - code - gateway/cli/client.py
 - [[dot-stop_service()]] - code - gateway/cli/client.py
-- [[Any_18]] - code
+- [[Any_22]] - code
 - [[Minimal synchronous httpx-free client for the SCL API.]] - rationale - gateway/cli/client.py
 - [[SCLClient]] - code - gateway/cli/client.py
 

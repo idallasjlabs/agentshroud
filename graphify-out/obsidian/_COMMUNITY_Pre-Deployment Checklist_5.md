@@ -24,7 +24,7 @@ members: 21
 - [[Post-Deployment Verification_5]] - document - .github/agents/i-ps.agent.md
 - [[Pre-Deployment Checklist_5]] - document - .github/agents/i-ps.agent.md
 - [[Resume After Testing (MANDATORY)_5]] - document - .github/agents/i-ps.agent.md
-- [[Role_241]] - document - .github/agents/i-ps.agent.md
+- [[Role_240]] - document - .github/agents/i-ps.agent.md
 - [[Short-Term (15 min – 24 hr)_5]] - document - .github/agents/i-ps.agent.md
 - [[Sign-Off_5]] - document - .github/agents/i-ps.agent.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - document - .github/agents/i-ps.agent.md

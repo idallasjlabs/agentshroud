@@ -30,7 +30,7 @@ members: 27
 - [[Navigation_2]] - document - .agents/agents/i-ui.md
 - [[React  Next.js Component Architecture_2]] - document - .agents/agents/i-ui.md
 - [[Responsive Layout System_2]] - document - .agents/agents/i-ui.md
-- [[Role_179]] - document - .agents/agents/i-ui.md
+- [[Role_178]] - document - .agents/agents/i-ui.md
 - [[Rules_34]] - document - .agents/agents/i-ui.md
 - [[Skill UI Expert (UI)_2]] - document - .agents/agents/i-ui.md
 - [[UI Validation Checklist_2]] - document - .agents/agents/i-ui.md

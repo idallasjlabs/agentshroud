@@ -1,23 +1,19 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L33"
+community: "lifespan.py"
+location: "L20"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_mcp_proxypy
+  - graphify/EXTRACTED
+  - community/lifespanpy
 ---
 
 # config()
 
 ## Connections
-- [[MCPProxyConfig]] - `uses` [INFERRED]
-- [[MCPServerConfig]] - `uses` [INFERRED]
-- [[MCPToolConfig]] - `uses` [INFERRED]
-- [[MCPTransport]] - `uses` [INFERRED]
-- [[PermissionLevel]] - `uses` [INFERRED]
-- [[fixture_46]] - `references` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
+- [[KeyVaultConfig]] - `uses` [INFERRED]
+- [[fixture_24]] - `references` [EXTRACTED]
+- [[test_key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

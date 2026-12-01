@@ -12,8 +12,8 @@ tags:
 # RateLimiter
 
 ## Connections
-- [[dot-__init__()_30]] - `calls` [EXTRACTED]
-- [[dot-__init__()_58]] - `method` [EXTRACTED]
+- [[dot-__init__()_109]] - `calls` [EXTRACTED]
+- [[dot-__init__()_59]] - `method` [EXTRACTED]
 - [[dot-check()_2]] - `method` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `calls` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - `calls` [EXTRACTED]

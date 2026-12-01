@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "TestFileSandbox"
-location: "L693"
+community: "AuditStore"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/AuditStore
 ---
 
 # .store()
 
 ## Connections
-- [[EncryptedStore]] - `calls` [EXTRACTED]
-- [[TestCryptography]] - `method` [EXTRACTED]
-- [[fixture_121]] - `references` [EXTRACTED]
+- [[AuditStore]] - `calls` [EXTRACTED]
+- [[TestAuditStoreBotId]] - `method` [EXTRACTED]
+- [[fixture_115]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/AuditStore

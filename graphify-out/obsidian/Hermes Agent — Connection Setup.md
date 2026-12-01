@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/HERMES_SETUP.md"
 type: "document"
-community: "check_command"
+community: "Hermes Agent — Connection Setup"
 location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/check_command
+  - community/Hermes_Agent__Connection_Setup
 ---
 
 # Hermes Agent — Connection Setup
@@ -21,4 +21,4 @@ tags:
 - [[Table of Contents_1]] - `contains` [EXTRACTED]
 - [[Troubleshooting_35]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/check_command
+#graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup

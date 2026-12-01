@@ -27,7 +27,7 @@ tags:
 - [[create_group()]] - `uses` [INFERRED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[teams()]] - `uses` [INFERRED]
+- [[teams()_2]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[test_group_config.py]] - `imports` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # test_rate_limit_guard.py
 
 ## Connections
-- [[FakeClock_1]] - `contains` [EXTRACTED]
+- [[FakeClock]] - `contains` [EXTRACTED]
 - [[RateLimitConfig]] - `imports` [EXTRACTED]
 - [[RateLimitGuard]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]

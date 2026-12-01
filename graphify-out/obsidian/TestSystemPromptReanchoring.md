@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestSystemPromptReanchoring"
+community: "TestMultiBotIsolation"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSystemPromptReanchoring
+  - community/TestMultiBotIsolation
 ---
 
 # TestSystemPromptReanchoring
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_reanchor_preserves_original_content()]] - `method` [EXTRACTED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSystemPromptReanchoring
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

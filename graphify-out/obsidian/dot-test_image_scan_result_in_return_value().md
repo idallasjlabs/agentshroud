@@ -18,6 +18,6 @@ tags:
 - [[_fake_send()_5]] - `indirect_call` [INFERRED]
 - [[_fake_trivy_scan()_2]] - `contains` [EXTRACTED]
 - [[_fake_trivy_scan()_5]] - `indirect_call` [INFERRED]
-- [[asyncio_21]] - `references` [EXTRACTED]
+- [[asyncio_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

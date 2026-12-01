@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "test_e2e.py"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_e2epy
 ---
 
 # Forward without auth returns 401/403.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forward_without_auth_rejected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/test_e2epy

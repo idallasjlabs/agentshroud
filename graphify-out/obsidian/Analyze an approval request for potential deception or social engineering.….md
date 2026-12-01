@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "TestApprovalHardening"
+community: "ApprovalHardening"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/ApprovalHardening
 ---
 
 # Analyze an approval request for potential deception or social engineering.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-analyze_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardening

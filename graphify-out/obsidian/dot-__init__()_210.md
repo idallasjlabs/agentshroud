@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/credential_injector.py"
 type: "code"
-community: "service.py"
-location: "L81"
+community: "CredentialInjector"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/CredentialInjector
 ---
 
 # .__init__()
 
 ## Connections
-- [[PkeStatus]] - `method` [EXTRACTED]
-- [[datetime_9]] - `references` [EXTRACTED]
+- [[dot-_load_credentials()]] - `calls` [EXTRACTED]
+- [[dot-_load_default_mappings()]] - `calls` [EXTRACTED]
+- [[CredentialInjector]] - `method` [EXTRACTED]
+- [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/CredentialInjector

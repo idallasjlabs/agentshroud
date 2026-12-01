@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_differential_pii_detector.py"
+community: "_engine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/_engine
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[detector()]] - `references` [EXTRACTED]
+- [[_module_state_guard()]] - `references` [EXTRACTED]
+- [[client()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/_engine

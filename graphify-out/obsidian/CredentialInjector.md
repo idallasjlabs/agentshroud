@@ -12,8 +12,8 @@ tags:
 # CredentialInjector
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_212]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_210]] - `method` [EXTRACTED]
 - [[dot-_load_credentials()]] - `method` [EXTRACTED]
 - [[dot-_load_default_mappings()]] - `method` [EXTRACTED]
 - [[dot-_make_anthropic_injector()]] - `references` [EXTRACTED]

@@ -15,7 +15,7 @@ members: 10
 - [[Available MCP Servers_3]] - document - .github/agents/i-mcpm.agent.md
 - [[Common Errors_2]] - document - .github/agents/i-mcpm.agent.md
 - [[MCP Troubleshooting_2]] - document - .github/agents/i-mcpm.agent.md
-- [[Role_72]] - document - .github/agents/i-mcpm.agent.md
+- [[Role_71]] - document - .github/agents/i-mcpm.agent.md
 - [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - document - .github/agents/i-mcpm.agent.md
 - [[i-mcpm.agent]] - document - .github/agents/i-mcpm.agent.md
 

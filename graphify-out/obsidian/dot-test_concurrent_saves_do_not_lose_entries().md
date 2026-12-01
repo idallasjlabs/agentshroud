@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestAtomicRegistryWrites"
+community: "TestMultiBotIsolation"
 location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAtomicRegistryWrites
+  - community/TestMultiBotIsolation
 ---
 
 # .test_concurrent_saves_do_not_lose_entries()
@@ -16,4 +16,4 @@ tags:
 - [[TestAtomicRegistryWrites]] - `method` [EXTRACTED]
 - [[worker()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation

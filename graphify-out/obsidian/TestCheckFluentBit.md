@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "_patch_open"
+community: "test_soc_services_coverage.py"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/test_soc_services_coveragepy
 ---
 
 # TestCheckFluentBit
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_stopped_when_no_pid_and_no_process()]] - `method` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestUserSessionManager"
+community: "UserSessionManager"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestUserSessionManager
+  - community/UserSessionManager
 ---
 
 # TestUserSessionManager
 
 ## Connections
 - [[dot-session_manager()]] - `method` [EXTRACTED]
-- [[dot-temp_workspace()]] - `method` [EXTRACTED]
+- [[dot-temp_workspace()_2]] - `method` [EXTRACTED]
 - [[dot-test_conversation_history_isolation()]] - `method` [EXTRACTED]
 - [[dot-test_memory_file_isolation()]] - `method` [EXTRACTED]
 - [[dot-test_owner_access_control()]] - `method` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestUserSessionManager
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

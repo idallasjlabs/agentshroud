@@ -1,8 +1,8 @@
 ---
-source_file: "docs/vault/05 - Dependencies/pydantic.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
 community: "AgentTarget"
-location: "L22"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Where Used
 
 ## Connections
-- [[Pydantic_1]] - `contains` [EXTRACTED]
+- [[httpx_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentTarget

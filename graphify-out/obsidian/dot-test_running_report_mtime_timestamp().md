@@ -12,7 +12,7 @@ tags:
 # .test_running_report_mtime_timestamp()
 
 ## Connections
-- [[TestClamavSummary]] - `method` [EXTRACTED]
+- [[TestClamavSummary_1]] - `method` [EXTRACTED]
 - [[_w()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

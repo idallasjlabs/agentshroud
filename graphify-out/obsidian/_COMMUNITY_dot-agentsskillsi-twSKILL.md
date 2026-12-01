@@ -24,7 +24,7 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_1]] - document - .agents/skills/i-tw/SKILL.md
 - [[Query the control DB_1]] - document - .agents/skills/i-tw/SKILL.md
 - [[README — Entry Point for a Repo or Service_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Role_141]] - document - .agents/skills/i-tw/SKILL.md
+- [[Role_140]] - document - .agents/skills/i-tw/SKILL.md
 - [[Rules_20]] - document - .agents/skills/i-tw/SKILL.md
 - [[Runbook — Operational Decision Tree_1]] - document - .agents/skills/i-tw/SKILL.md
 - [[Skill Technical Writer (TW)_1]] - document - .agents/skills/i-tw/SKILL.md

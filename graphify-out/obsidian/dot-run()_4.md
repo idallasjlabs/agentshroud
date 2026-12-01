@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L77"
+community: "_coerce_to_ws_event"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_coerce_to_ws_event
 ---
 
 # .run()
 
 ## Connections
-- [[Any_50]] - `references` [EXTRACTED]
-- [[Facade]] - `method` [EXTRACTED]
+- [[dot-_event_fan_out()]] - `calls` [EXTRACTED]
+- [[dot-_keepalive_loop()]] - `calls` [EXTRACTED]
+- [[Main connection loop.]] - `rationale_for` [EXTRACTED]
+- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

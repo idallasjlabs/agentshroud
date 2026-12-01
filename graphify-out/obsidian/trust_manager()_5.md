@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_140]] - `references` [EXTRACTED]
+- [[fixture_142]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble

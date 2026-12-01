@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
 
 ## Top bridge nodes
 - [[TestPromptInjectionDetection]] - degree 8, connects to 1 community

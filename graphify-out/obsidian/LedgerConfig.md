@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "PromptGuard"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PromptGuard
 ---
 
 # LedgerConfig
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-__init__()_93]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-ledger()_1]] - `calls` [EXTRACTED]
 - [[dot-ledger()]] - `calls` [EXTRACTED]
+- [[dot-ledger()_1]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[Data ledger configuration]] - `rationale_for` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
 - [[TestAuditChainPerformance]] - `uses` [INFERRED]
@@ -27,13 +27,13 @@ tags:
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[full_pipeline_config()]] - `uses` [INFERRED]
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
-- [[ledger()]] - `uses` [INFERRED]
 - [[ledger()_1]] - `uses` [INFERRED]
+- [[ledger()_2]] - `uses` [INFERRED]
 - [[ledger.py_2]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[test_audit_chain.py]] - `imports` [EXTRACTED]
-- [[test_config()]] - `uses` [INFERRED]
 - [[test_config()_1]] - `uses` [INFERRED]
+- [[test_config()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()_1]] - `uses` [INFERRED]
 - [[test_initialize_is_idempotent()]] - `uses` [INFERRED]
@@ -45,4 +45,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

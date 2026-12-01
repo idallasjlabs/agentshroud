@@ -12,7 +12,7 @@ tags:
 # ConsentFramework
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
 - [[dot-__init__()_184]] - `method` [EXTRACTED]
 - [[dot-add_to_blacklist()]] - `method` [EXTRACTED]
 - [[dot-add_to_whitelist()]] - `method` [EXTRACTED]

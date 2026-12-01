@@ -16,7 +16,7 @@ tags:
 - [[Network Enforcement]] - `contains` [EXTRACTED]
 - [[Priority Levels]] - `contains` [EXTRACTED]
 - [[Purpose_73]] - `contains` [EXTRACTED]
-- [[Related Notes_36]] - `contains` [EXTRACTED]
+- [[Related Notes_35]] - `contains` [EXTRACTED]
 - [[Rules Defined]] - `contains` [EXTRACTED]
 - [[Shell Spawning Exceptions]] - `contains` [EXTRACTED]
 - [[falco-rules]] - `contains` [EXTRACTED]

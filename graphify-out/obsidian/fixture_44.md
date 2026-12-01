@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TestReportAPI"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReportAPI
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_4]] - `references` [EXTRACTED]
-- [[store()]] - `references` [EXTRACTED]
+- [[default_config()_3]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReportAPI
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

@@ -12,7 +12,7 @@ tags:
 # MFAResult
 
 ## Connections
-- [[dot-verify()]] - `calls` [EXTRACTED]
+- [[dot-verify()_1]] - `calls` [EXTRACTED]
 - [[Outcome of an MFA verification. Attributes allowed True if the action may…]] - `rationale_for` [EXTRACTED]
 - [[mfa_guard.py]] - `contains` [EXTRACTED]
 - [[test_disabled_by_default_allows_without_factor()]] - `uses` [INFERRED]

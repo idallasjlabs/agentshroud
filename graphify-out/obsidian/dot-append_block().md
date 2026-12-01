@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-append()]] - `calls` [EXTRACTED]
-- [[Any_67]] - `references` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
 - [[Append to the chain with guaranteed SQLite persistence. Used exclusively for…]] - `rationale_for` [EXTRACTED]
 - [[AuditChain]] - `method` [EXTRACTED]
 - [[AuditChainEntry]] - `references` [EXTRACTED]

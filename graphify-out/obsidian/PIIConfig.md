@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "PIIConfig"
+community: "PromptGuard"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PromptGuard
 ---
 
 # PIIConfig
 
 ## Connections
-- [[dot-__init__()_101]] - `references` [EXTRACTED]
-- [[dot-__init__()_17]] - `references` [EXTRACTED]
+- [[dot-__init__()_98]] - `references` [EXTRACTED]
+- [[dot-__init__()_94]] - `references` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-default_config()]] - `calls` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
@@ -22,8 +22,8 @@ tags:
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-sanitizer()]] - `calls` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `calls` [INFERRED]
+- [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `calls` [INFERRED]
 - [[dot-set_config()]] - `calls` [EXTRACTED]
 - [[dot-test_default_bot_and_sanitizer_configured()]] - `calls` [EXTRACTED]
 - [[dot-test_default_pii_config_meets_floor()]] - `calls` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[dot-test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
 - [[dot-test_tool_specific_config()]] - `calls` [EXTRACTED]
 - [[dot-test_unicode_normalization_bypass()]] - `calls` [INFERRED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[PII detection and redaction configuration]] - `rationale_for` [EXTRACTED]
 - [[PIISanitizer]] - `uses` [INFERRED]
@@ -78,14 +78,14 @@ tags:
 - [[pii_config()]] - `uses` [INFERRED]
 - [[profiles.py]] - `imports` [EXTRACTED]
 - [[run()]] - `calls` [INFERRED]
-- [[sanitizer()]] - `uses` [INFERRED]
 - [[sanitizer()_2]] - `uses` [INFERRED]
+- [[sanitizer()_3]] - `uses` [INFERRED]
 - [[sanitizer.py_2]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_block_credentials.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
-- [[test_config()]] - `uses` [INFERRED]
 - [[test_config()_1]] - `uses` [INFERRED]
+- [[test_config()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()_1]] - `uses` [INFERRED]
 - [[test_disabled_config_not_blocked()]] - `uses` [INFERRED]
@@ -113,4 +113,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

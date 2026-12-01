@@ -1,11 +1,11 @@
 ---
 type: community
-members: 101
+members: 107
 ---
 
 # asyncio
 
-**Members:** 101 nodes
+**Members:** 107 nodes
 
 ## Members
 - [[agent=direct must route to _call_llm (fast path), not forward.]] - rationale - gateway/tests/test_voice_gateway.py
@@ -17,6 +17,7 @@ members: 101
 - [[A bare 'use Claude' must NOT reach any agent the server updates the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A device 'STOP' text frame during the TTS send phase must abort the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A drop mid-upload must not force a full resend the next connection sends…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A resume cache older than the freshness window must not replay.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A wedged TTS synthesis (e.g. blocked voice-pack download — live incident…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Before any set, 'what is the volume' speaks the unknown-state reply and still…]] - rationale - gateway/tests/test_voice_gateway.py
@@ -55,6 +56,8 @@ members: 101
 - [[_capture_synth()_10]] - code - gateway/tests/test_voice_gateway.py
 - [[_capture_synth()_11]] - code - gateway/tests/test_voice_gateway.py
 - [[_capture_synth2()]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_transcribe()]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_transcribe()_1]] - code - gateway/tests/test_voice_gateway.py
 - [[_hung_synthesize()]] - code - gateway/tests/test_voice_gateway.py
 - [[_llm_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
 - [[_llm_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
@@ -80,11 +83,14 @@ members: 101
 - [[_push_stop_on_first_pcm()]] - code - gateway/tests/test_voice_gateway.py
 - [[_receive()]] - code - gateway/tests/test_voice_gateway.py
 - [[_send_bytes_then_die()]] - code - gateway/tests/test_voice_gateway.py
-- [[asyncio_53]] - code
+- [[asyncio_50]] - code
+- [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[set volume X%' must NOT reach the agent the server sends a…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[test_bare_listen_starts_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_offset_resumes_partial_upload()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_listen_offset_with_stale_cache_degrades_to_fresh()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_listen_without_end_times_out()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_pcm_buffer_bounded()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_switch_overrides_persist_across_reconnect()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_resume_after_mid_stream_disconnect()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_resume_stale_cache_ignored()]] - code - gateway/tests/test_voice_gateway.py
@@ -118,17 +124,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_test_voice_gateway.py]]
-- 11 edges to [[_COMMUNITY_mock_stream]]
-- 5 edges to [[_COMMUNITY__call_llm_stream]]
-- 3 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_app]]
-- 3 edges to [[_COMMUNITY_test_listen_offset_resumes_partial_upload]]
+- 30 edges to [[_COMMUNITY_test_voice_gateway.py]]
+- 16 edges to [[_COMMUNITY_mock_stream]]
+- 4 edges to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_app]]
 - 1 edge to [[_COMMUNITY_test_voice_latency_guard.py]]
 
 ## Top bridge nodes
-- [[asyncio_53]] - degree 42, connects to 5 communities
-- [[_mock_ws()]] - degree 26, connects to 3 communities
-- [[_pcm_bytes()]] - degree 26, connects to 2 communities
+- [[asyncio_50]] - degree 42, connects to 3 communities
+- [[_pcm_bytes()]] - degree 26, connects to 3 communities
+- [[_mock_ws()]] - degree 26, connects to 2 communities
 - [[test_ws_hermes_agent_calls_call_agent()]] - degree 9, connects to 2 communities
 - [[test_ws_stop_during_speaking_aborts_tts()]] - degree 9, connects to 2 communities

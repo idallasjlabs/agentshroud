@@ -12,7 +12,7 @@ tags:
 # collect_recent_events()
 
 ## Connections
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `uses` [INFERRED]
 - [[Severity]] - `uses` [INFERRED]

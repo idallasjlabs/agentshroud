@@ -12,7 +12,7 @@ tags:
 # ._load_rules()
 
 ## Connections
-- [[dot-__init__()_16]] - `calls` [EXTRACTED]
+- [[dot-__init__()_17]] - `calls` [EXTRACTED]
 - [[dot-from_dict()_3]] - `calls` [EXTRACTED]
 - [[ApprovalMode]] - `calls` [EXTRACTED]
 - [[EgressApprovalQueue]] - `method` [EXTRACTED]

@@ -14,14 +14,14 @@ members: 16
 - [[Atlassian OAuth_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[GitHub PAT_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_170]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_113]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_114]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_189]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Purpose_168]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Related Skills_111]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Related Skills_112]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_188]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Security Best Practices_8]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_127]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Usage_128]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Usage_124]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Usage_125]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verification Checklist_8]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[When to Invoke_17]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 

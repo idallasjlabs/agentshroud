@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-__post_init__()_3]] - code - gateway/security/differential_pii_detector.py
+- [[dot-__post_init__()_2]] - code - gateway/security/differential_pii_detector.py
 - [[dot-test_default_config_has_correct_floors()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_tool_specific_floor_override()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_unknown_tool_uses_default_floor()]] - code - gateway/tests/test_differential_pii_detector.py
@@ -19,7 +19,7 @@ members: 13
 - [[Tests for Module 28 — Differential PII Detector for Tool Results. IEC 62443 FR3…]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[default_config()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[detector()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[fixture_32]] - code
+- [[fixture_26]] - code
 - [[test_differential_pii_detector.py]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)

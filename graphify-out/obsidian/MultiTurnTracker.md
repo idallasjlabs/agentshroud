@@ -12,8 +12,8 @@ tags:
 # MultiTurnTracker
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_67]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_160]] - `method` [EXTRACTED]
 - [[dot-_add_disclosure_event()]] - `method` [EXTRACTED]
 - [[dot-_analyze_agent_response()]] - `method` [EXTRACTED]
 - [[dot-_analyze_user_message()]] - `method` [EXTRACTED]
@@ -24,10 +24,10 @@ tags:
 - [[dot-_score_message_patterns()]] - `method` [EXTRACTED]
 - [[dot-_score_response_patterns()]] - `method` [EXTRACTED]
 - [[dot-_trigger_alert()]] - `method` [EXTRACTED]
-- [[dot-add_alert_callback()_1]] - `method` [EXTRACTED]
-- [[dot-get_global_stats()]] - `method` [EXTRACTED]
-- [[dot-get_session_stats()]] - `method` [EXTRACTED]
-- [[dot-reset_session()]] - `method` [EXTRACTED]
+- [[dot-add_alert_callback()_2]] - `method` [EXTRACTED]
+- [[dot-get_global_stats()_1]] - `method` [EXTRACTED]
+- [[dot-get_session_stats()_1]] - `method` [EXTRACTED]
+- [[dot-reset_session()_1]] - `method` [EXTRACTED]
 - [[dot-score_response_consistency()]] - `method` [EXTRACTED]
 - [[dot-test_disabled_tracker()]] - `calls` [EXTRACTED]
 - [[dot-test_multi_turn_tracker_instantiates()]] - `calls` [EXTRACTED]

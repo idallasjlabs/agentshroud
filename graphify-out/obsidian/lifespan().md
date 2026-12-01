@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan"
+community: "lifespan.py"
 location: "L108"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespan
+  - community/lifespanpy
 ---
 
 # lifespan()
@@ -45,7 +45,7 @@ tags:
 - [[EnvelopeSigner]] - `uses` [INFERRED]
 - [[EventBus]] - `uses` [INFERRED]
 - [[FalcoAlertWatcher]] - `uses` [INFERRED]
-- [[FastAPI_4]] - `references` [EXTRACTED]
+- [[FastAPI_2]] - `references` [EXTRACTED]
 - [[FastAPI lifespan - startup and shutdown]] - `rationale_for` [EXTRACTED]
 - [[GroupRegistry]] - `uses` [INFERRED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
@@ -99,7 +99,7 @@ tags:
 - [[_op_authenticate()]] - `contains` [EXTRACTED]
 - [[_prewarm_op()]] - `indirect_call` [INFERRED]
 - [[_report_sanitize()]] - `indirect_call` [INFERRED]
-- [[_resource_alert_bridge()_1]] - `indirect_call` [INFERRED]
+- [[_resource_alert_bridge()]] - `indirect_call` [INFERRED]
 - [[_run_canvas_proxy()]] - `contains` [EXTRACTED]
 - [[_run_hermes_api_forwarder()]] - `contains` [EXTRACTED]
 - [[_run_hermes_dashboard_forwarder()]] - `contains` [EXTRACTED]
@@ -110,13 +110,13 @@ tags:
 - [[_wazuh_periodic()]] - `contains` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[check_monitor_mode_warnings()]] - `calls` [EXTRACTED]
-- [[client()_2]] - `calls` [INFERRED]
+- [[client()_1]] - `calls` [INFERRED]
 - [[client()_20]] - `calls` [INFERRED]
-- [[client()_3]] - `calls` [INFERRED]
-- [[client()_12]] - `calls` [INFERRED]
-- [[client()_13]] - `calls` [INFERRED]
-- [[client()_5]] - `calls` [INFERRED]
-- [[client()_16]] - `calls` [INFERRED]
+- [[client()_18]] - `calls` [INFERRED]
+- [[client()_2]] - `calls` [INFERRED]
+- [[client()_6]] - `calls` [INFERRED]
+- [[client()_10]] - `calls` [INFERRED]
+- [[client()_15]] - `calls` [INFERRED]
 - [[config_watcher()]] - `calls` [EXTRACTED]
 - [[configure_rules()]] - `calls` [EXTRACTED]
 - [[get_module_mode()]] - `calls` [EXTRACTED]
@@ -132,4 +132,4 @@ tags:
 - [[start_edge_forwarder()]] - `calls` [EXTRACTED]
 - [[test_lifespan_initialization()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/lifespan
+#graphify/code #graphify/INFERRED #community/lifespanpy

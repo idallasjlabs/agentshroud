@@ -11,7 +11,9 @@ tags:
 # fixture
 
 ## Connections
-- [[proxy()_1]] - `references` [EXTRACTED]
-- [[ssh_config()]] - `references` [EXTRACTED]
+- [[auth_headers()_2]] - `references` [EXTRACTED]
+- [[client()_12]] - `references` [EXTRACTED]
+- [[ssh_config()_2]] - `references` [EXTRACTED]
+- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SSHProxy

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
 community: "MCPPolicyEngine"
-location: "L478"
+location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,12 @@ tags:
 # _run()
 
 ## Connections
+- [[MCPProxy]] - `calls` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[_base_config()]] - `calls` [EXTRACTED]
+- [[_boom()_22]] - `contains` [EXTRACTED]
+- [[_boom()_21]] - `indirect_call` [INFERRED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
-- [[test_enforce_real_queue_high_risk_not_downgraded_to_allow()]] - `contains` [EXTRACTED]
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

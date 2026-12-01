@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "AgentTarget"
+community: "ingest_api/models.py"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ingest_api/modelspy
 ---
 
 # test_approval_decision_valid()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalDecision]] - `uses` [INFERRED]
 - [[Test ApprovalDecision with valid data]] - `rationale_for` [EXTRACTED]
-- [[asyncio_52]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy

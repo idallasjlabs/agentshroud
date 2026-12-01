@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Guardrails_40]] - `contains` [EXTRACTED]
 - [[Invocation_24]] - `contains` [EXTRACTED]
-- [[Role_232]] - `contains` [EXTRACTED]
+- [[Role_231]] - `contains` [EXTRACTED]
 - [[Steps_8]] - `contains` [EXTRACTED]
 - [[i-releaseSKILL]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_pipeline.py"
 type: "rationale"
-community: "CompetitiveIntelReport"
+community: "IntelReportStore"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/IntelReportStore
 ---
 
 # Tests for B.2 — Competitive Intel Pipeline (schema validation + hash…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_intel_pipeline.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore

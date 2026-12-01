@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SubagentMonitor
 ---
 
 # Enum
@@ -14,4 +14,4 @@ tags:
 - [[SubagentEventType]] - `inherits` [EXTRACTED]
 - [[subagent_monitor.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

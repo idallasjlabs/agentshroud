@@ -9,8 +9,8 @@ members: 5
 
 ## Members
 - [[Daedalus — Concept Illustrator_8]] - document - .agents/skills/daedalus/README.md
-- [[Purpose_98]] - document - .agents/skills/daedalus/README.md
-- [[Related Skills_28]] - document - .agents/skills/daedalus/README.md
+- [[Purpose_99]] - document - .agents/skills/daedalus/README.md
+- [[Related Skills_29]] - document - .agents/skills/daedalus/README.md
 - [[Usage_39]] - document - .agents/skills/daedalus/README.md
 - [[daedalusREADME]] - document - .agents/skills/daedalus/README.md
 

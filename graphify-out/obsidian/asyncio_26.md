@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "test_forward_stream.py"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_redaction_applies_to_released_sentence()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_releases_sentences_in_order()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_single_sentence_flushed_alone()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_single_delta_full_sentence()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_splits_on_boundaries()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
+- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_requires_auth()_1]] - `references` [EXTRACTED]
+- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

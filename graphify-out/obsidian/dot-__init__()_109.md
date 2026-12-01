@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/approval_queue/store.py"
+source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L43"
+community: "ProgressiveLockdown"
+location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ProgressiveLockdown
 ---
 
 # .__init__()
 
 ## Connections
-- [[ApprovalStore]] - `method` [EXTRACTED]
-- [[Path_36]] - `references` [EXTRACTED]
+- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[load_paused_collaborator_ids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

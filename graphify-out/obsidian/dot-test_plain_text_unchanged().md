@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "mask_credentials"
+community: "version_routes.py"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mask_credentials
+  - community/version_routespy
 ---
 
 # .test_plain_text_unchanged()
@@ -15,4 +15,4 @@ tags:
 - [[TestMaskCredentials]] - `method` [EXTRACTED]
 - [[mask_credentials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mask_credentials
+#graphify/code #graphify/EXTRACTED #community/version_routespy

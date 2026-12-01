@@ -19,7 +19,7 @@ members: 19
 - [[Quick Status (for chatTelegram)_7]] - document - .opencode/agents/i-pm.md
 - [[README.md Updates_7]] - document - .opencode/agents/i-pm.md
 - [[Risk Management_7]] - document - .opencode/agents/i-pm.md
-- [[Role_271]] - document - .opencode/agents/i-pm.md
+- [[Role_270]] - document - .opencode/agents/i-pm.md
 - [[Skill Project Management (PM)_7]] - document - .opencode/agents/i-pm.md
 - [[Status Reporting_7]] - document - .opencode/agents/i-pm.md
 - [[Task Coordination_7]] - document - .opencode/agents/i-pm.md

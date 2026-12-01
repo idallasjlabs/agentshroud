@@ -12,9 +12,9 @@ tags:
 # .test_proxy_request_contextvar_visible_inside_impl()
 
 ## Connections
-- [[dot-_make_proxy()_4]] - `calls` [EXTRACTED]
+- [[dot-_make_proxy()_5]] - `calls` [EXTRACTED]
 - [[TestMultiBotContextvarRouting]] - `method` [EXTRACTED]
 - [[The contextvar set by proxy_request is visible throughout _proxy_request_impl.…]] - `rationale_for` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting

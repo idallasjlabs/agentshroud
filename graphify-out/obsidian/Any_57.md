@@ -11,7 +11,7 @@ tags:
 # Any
 
 ## Connections
-- [[dot-to_dict()_7]] - `references` [EXTRACTED]
+- [[dot-to_dict()_9]] - `references` [EXTRACTED]
 - [[load_registry()_1]] - `references` [EXTRACTED]
 - [[plan_remediation()]] - `references` [EXTRACTED]
 

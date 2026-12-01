@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "ReportIntegrityError"
+community: "IntelReportStore"
 location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/IntelReportStore
 ---
 
 # ._load_latest_file()
 
 ## Connections
 - [[dot-load_latest()]] - `calls` [EXTRACTED]
-- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[dot-save()_2]] - `calls` [EXTRACTED]
 - [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Path_23]] - `references` [EXTRACTED]
+- [[Path_61]] - `references` [EXTRACTED]
 - [[Return the most recent JSON file in the store, or None.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

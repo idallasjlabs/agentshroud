@@ -12,8 +12,8 @@ tags:
 # SessionManager
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_197]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `calls` [EXTRACTED]
+- [[dot-__init__()_196]] - `method` [EXTRACTED]
 - [[dot-_fingerprint()]] - `method` [EXTRACTED]
 - [[dot-cleanup_expired()_3]] - `method` [EXTRACTED]
 - [[dot-create_session()]] - `method` [EXTRACTED]

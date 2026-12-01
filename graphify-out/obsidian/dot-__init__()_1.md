@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/context_guard.py"
+source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "ContextGuard"
-location: "L70"
+community: "run"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/run
 ---
 
 # .__init__()
 
 ## Connections
-- [[ContextGuard]] - `method` [EXTRACTED]
+- [[Initialize the filter with predefined patterns.]] - `rationale_for` [EXTRACTED]
+- [[XMLLeakFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/run

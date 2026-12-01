@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Purpose_115]] - `contains` [EXTRACTED]
 - [[Related Skills_45]] - `contains` [EXTRACTED]
-- [[Usage_56]] - `contains` [EXTRACTED]
+- [[Usage_55]] - `contains` [EXTRACTED]
 - [[sec-offenseREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Red_Team_Adversarial_Tester_SEC-OFFENSE

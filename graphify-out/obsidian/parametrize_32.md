@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_lifespan_prune.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_lifespan_prunepy
+  - community/A2AProxy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_is_fixture_uid_blocks_short_numeric()]] - `references` [EXTRACTED]
-- [[test_is_fixture_uid_blocks_test_user_prefix()]] - `references` [EXTRACTED]
-- [[test_is_fixture_uid_passes_real_uids()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

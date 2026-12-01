@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "test_e2e_watchtower.py"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/test_e2e_watchtowerpy
 ---
 
 # TestE2E01PromptGuardBlocking
@@ -19,4 +19,4 @@ tags:
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

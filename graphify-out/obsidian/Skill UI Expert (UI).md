@@ -23,7 +23,7 @@ tags:
 - [[Dependencies_6]] - `contains` [EXTRACTED]
 - [[React  Next.js Component Architecture]] - `contains` [EXTRACTED]
 - [[Responsive Layout System]] - `contains` [EXTRACTED]
-- [[Role_133]] - `contains` [EXTRACTED]
+- [[Role_132]] - `contains` [EXTRACTED]
 - [[Rules_17]] - `contains` [EXTRACTED]
 - [[UI Validation Checklist]] - `contains` [EXTRACTED]
 

@@ -14,7 +14,7 @@ members: 15
 - [[dot-matches()]] - code - gateway/security/egress_approval.py
 - [[dot-remove_rule()]] - code - gateway/security/egress_approval.py
 - [[dot-revoke_decision()]] - code - gateway/security/egress_approval.py
-- [[dot-to_dict()_2]] - code - gateway/security/egress_approval.py
+- [[dot-to_dict()_3]] - code - gateway/security/egress_approval.py
 - [[Add or modify an egress rule. Args domain Target domain action allow or…]] - rationale - gateway/security/egress_approval.py
 - [[Defines who an egress rule applies to. kind values all — applies to every…]] - rationale - gateway/security/egress_approval.py
 - [[EgressScope]] - code - gateway/security/egress_approval.py

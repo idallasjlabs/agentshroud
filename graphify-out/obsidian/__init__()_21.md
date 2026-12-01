@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_executor.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_hermes_forwarder_drops_non_http"
-location: "L56"
+community: "HTTPConnectProxy"
+location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_forwarder_drops_non_http
+  - community/HTTPConnectProxy
 ---
 
 # __init__()
 
 ## Connections
-- [[test_hermes_forwarder_drops_non_http()]] - `contains` [EXTRACTED]
+- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

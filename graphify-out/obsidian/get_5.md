@@ -1,27 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "health_check"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/health_check
 ---
 
 # get
 
 ## Connections
-- [[check_agentshroud_updates()]] - `references` [EXTRACTED]
-- [[check_bot_updates()]] - `references` [EXTRACTED]
-- [[check_openclaw_updates()]] - `references` [EXTRACTED]
-- [[export_config()]] - `references` [EXTRACTED]
-- [[get_competitive_intel()]] - `references` [EXTRACTED]
-- [[get_competitive_intel_history()]] - `references` [EXTRACTED]
-- [[get_config()]] - `references` [EXTRACTED]
-- [[get_logs()_1]] - `references` [EXTRACTED]
-- [[get_mode()]] - `references` [EXTRACTED]
-- [[get_status()]] - `references` [EXTRACTED]
-- [[security_report()]] - `references` [EXTRACTED]
-- [[update_history()]] - `references` [EXTRACTED]
+- [[health_check()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/health_check

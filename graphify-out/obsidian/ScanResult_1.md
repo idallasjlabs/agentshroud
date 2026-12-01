@@ -1,30 +1,22 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "SkillGuard"
-location: "L107"
+community: "prompt_guard.py"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/prompt_guardpy
 ---
 
 # ScanResult
 
 ## Connections
-- [[dot-_scan_opaque_blobs()]] - `references` [EXTRACTED]
-- [[dot-blocked()]] - `method` [EXTRACTED]
-- [[dot-extend()]] - `method` [EXTRACTED]
-- [[dot-recommendation()]] - `method` [EXTRACTED]
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
-- [[dot-scan_skill_tree()]] - `calls` [EXTRACTED]
-- [[dot-severity()]] - `method` [EXTRACTED]
-- [[Aggregated result of scanning a skill file or an entire skill tree.]] - `rationale_for` [EXTRACTED]
-- [[TestAggregation]] - `uses` [INFERRED]
-- [[_finding_categories()]] - `uses` [INFERRED]
-- [[_print_findings()]] - `uses` [INFERRED]
-- [[scan.py]] - `imports` [EXTRACTED]
-- [[skill_guard.py]] - `contains` [EXTRACTED]
-- [[test_skill_guard.py]] - `imports` [EXTRACTED]
+- [[dot-_blocking_prompt_guard()]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-scan_tool_result()_2]] - `calls` [EXTRACTED]
+- [[TestPromptGuardToolResultTrustGate]] - `uses` [INFERRED]
+- [[prompt_guard.py_2]] - `contains` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/prompt_guardpy

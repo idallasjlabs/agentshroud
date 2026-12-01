@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "_make_proxy"
+community: "test_progressive_lockdown.py"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/test_progressive_lockdownpy
 ---
 
 # ._run_owner_cmd()
@@ -27,4 +27,4 @@ tags:
 - [[capture_notice()_1]] - `contains` [EXTRACTED]
 - [[capture_notice()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_168]] - `references` [EXTRACTED]
-- [[dot-_describe_service()]] - `references` [EXTRACTED]
-- [[dot-_get_engine()]] - `references` [EXTRACTED]
-- [[_inspect_via_socket()]] - `references` [EXTRACTED]
+- [[build_edge_service()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

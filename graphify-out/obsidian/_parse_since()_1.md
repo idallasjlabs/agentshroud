@@ -15,7 +15,7 @@ tags:
 - [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…_1]] - `rationale_for` [EXTRACTED]
 - [[_parse_since()]] - `semantically_similar_to` [INFERRED]
 - [[_parse_since()_2]] - `semantically_similar_to` [INFERRED]
-- [[datetime_7]] - `references` [EXTRACTED]
+- [[datetime_6]] - `references` [EXTRACTED]
 - [[export-bot-conversations.py]] - `contains` [EXTRACTED]
 - [[main()_36]] - `calls` [EXTRACTED]
 

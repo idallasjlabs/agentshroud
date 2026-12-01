@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: "._scan_for_canary"
 location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/_scan_for_canary
 ---
 
 # .check_response()
@@ -17,4 +17,4 @@ tags:
 - [[Check if response contains the session's canary (prompt leakage detected).…]] - `rationale_for` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/_scan_for_canary

@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "daily_cve_report.py"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/archive_old_events
 ---
 
 # datetime
 
 ## Connections
-- [[_already_checked_upstream_today()]] - `references` [EXTRACTED]
-- [[_already_ingested_ghsa_today()]] - `references` [EXTRACTED]
-- [[_already_sent_today()]] - `references` [EXTRACTED]
-- [[daily_cve_report.py]] - `imports_from` [EXTRACTED]
+- [[archive_old_events()]] - `references` [EXTRACTED]
+- [[audit_archive.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

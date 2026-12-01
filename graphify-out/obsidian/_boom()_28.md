@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L180"
+community: "test_soc_services_coverage.py"
+location: "L513"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_http_proxy_coveragepy
+  - graphify/EXTRACTED
+  - community/test_soc_services_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_handle_client_swallows_generic_exception()]] - `indirect_call` [INFERRED]
+- [[dot-test_falls_back_to_openclaw_only_on_config_load_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestHTTPSecurity"
+community: "TestWebSecurity"
 location: "L738"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestHTTPSecurity
+  - community/TestWebSecurity
 ---
 
 # Dashboard should not load HTTP resources.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_no_mixed_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestHTTPSecurity
+#graphify/rationale #graphify/EXTRACTED #community/TestWebSecurity

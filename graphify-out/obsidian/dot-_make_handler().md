@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "SOCWebSocketHandler"
+community: "_coerce_to_ws_event"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/_coerce_to_ws_event
 ---
 
 # ._make_handler()
@@ -19,4 +19,4 @@ tags:
 - [[SOCWebSocketHandler]] - `references` [EXTRACTED]
 - [[TestSubscriptionFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event

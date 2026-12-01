@@ -19,7 +19,7 @@ members: 45
 - [[dot-_take_screenshot()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[dot-_validate_url()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[dot-click()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
-- [[dot-close()_4]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[dot-close()_5]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[dot-extract()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[dot-fill_field()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[dot-get_audit_log()_7]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
@@ -30,7 +30,7 @@ members: 45
 - [[Classify action risk level Security Determines if approval is needed_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[Clean up browser resources_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[Click an element Security Risk classification for destructive actions_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
-- [[Enum_22]] - code
+- [[Enum_21]] - code
 - [[Exception_7]] - code
 - [[Extract data from page Security No credential extraction allowed_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[Fill a single form field Security Risk classification, approval for sensitive…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
@@ -47,7 +47,7 @@ members: 45
 - [[SecureBrowser_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[Security configuration for browser automation_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
-- [[SecurityConfig_3]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[SecurityConfig_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[SecurityError_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[Take screenshot and save to audit directory_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
 - [[Validate URL against allowlistblocklist Security This is the primary URL…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py

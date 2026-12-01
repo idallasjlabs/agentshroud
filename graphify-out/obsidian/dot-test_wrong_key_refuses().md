@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "TestManifest"
-location: "L111"
+community: "FakeKeychain"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestManifest
+  - community/FakeKeychain
 ---
 
 # .test_wrong_key_refuses()
@@ -16,4 +16,4 @@ tags:
 - [[_keypair()]] - `calls` [EXTRACTED]
 - [[_sign()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestManifest
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

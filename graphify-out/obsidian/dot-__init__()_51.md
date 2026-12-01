@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/proxy/mcp_inspector.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
 community: "test_mcp_proxy.py"
-location: "L133"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[MCPInspector]] - `method` [EXTRACTED]
+- [[ConnectionPool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

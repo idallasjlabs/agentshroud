@@ -25,8 +25,8 @@ members: 32
 - [[Manual Re-authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Option A Default AWS Profile_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Option B Named Profile_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Related Skills_97]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Role_146]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Related Skills_95]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Role_145]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Security Best Practices_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Step 1 Generate New Personal Access Token_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
@@ -34,7 +34,7 @@ members: 32
 - [[Step 3 Verify Authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Step 4 Restart Claude Code_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Troubleshooting_30]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Usage_105]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Usage_102]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Verification Checklist_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_3]] - document - .cursor/agents/i-mcpm-auth-reset.md

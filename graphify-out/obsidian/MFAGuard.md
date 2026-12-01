@@ -12,15 +12,15 @@ tags:
 # MFAGuard
 
 ## Connections
-- [[dot-__init__()_108]] - `references` [EXTRACTED]
-- [[dot-__init__()_92]] - `references` [EXTRACTED]
-- [[dot-__init__()_110]] - `method` [EXTRACTED]
+- [[dot-__init__()_105]] - `references` [EXTRACTED]
+- [[dot-__init__()_221]] - `references` [EXTRACTED]
+- [[dot-__init__()_222]] - `method` [EXTRACTED]
 - [[dot-_decode_secret()]] - `method` [EXTRACTED]
 - [[dot-_prune_used()]] - `method` [EXTRACTED]
 - [[dot-_totp_for_counter()]] - `method` [EXTRACTED]
-- [[dot-from_env()]] - `method` [EXTRACTED]
+- [[dot-from_env()_2]] - `method` [EXTRACTED]
 - [[dot-is_required()]] - `method` [EXTRACTED]
-- [[dot-verify()]] - `method` [EXTRACTED]
+- [[dot-verify()_1]] - `method` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[Verify a TOTP second factor for high-risk operations (fail-closed). Args…]] - `rationale_for` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # ._build_permission_matrix()
 
 ## Connections
-- [[dot-__init__()_31]] - `calls` [EXTRACTED]
+- [[dot-__init__()_30]] - `calls` [EXTRACTED]
 - [[Action]] - `references` [EXTRACTED]
 - [[Build the permission matrix for all roles.]] - `rationale_for` [EXTRACTED]
 - [[RBACManager]] - `method` [EXTRACTED]

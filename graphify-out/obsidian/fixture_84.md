@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustLevel"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_3]] - `references` [EXTRACTED]
+- [[env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

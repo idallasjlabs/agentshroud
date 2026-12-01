@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "export-bot-conversations.py"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/sync-cve-registrypy
 ---
 
 # Path
 
 ## Connections
-- [[export()]] - `references` [EXTRACTED]
+- [[run_ghsa_sync()]] - `references` [EXTRACTED]
+- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

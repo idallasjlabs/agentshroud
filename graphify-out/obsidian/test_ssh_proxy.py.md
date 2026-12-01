@@ -22,10 +22,10 @@ tags:
 - [[TestSSHDisabled]] - `contains` [EXTRACTED]
 - [[TestValidateCommand]] - `contains` [EXTRACTED]
 - [[Tests for SSH Proxy module]] - `rationale_for` [EXTRACTED]
-- [[asyncio_34]] - `imports` [EXTRACTED]
+- [[asyncio_31]] - `imports` [EXTRACTED]
 - [[proxy()_1]] - `contains` [EXTRACTED]
 - [[proxy.py]] - `imports_from` [EXTRACTED]
-- [[ssh_config()]] - `contains` [EXTRACTED]
+- [[ssh_config()_1]] - `contains` [EXTRACTED]
 - [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SSHProxy

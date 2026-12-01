@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L169"
+community: "middleware.py"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/middlewarepy
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[MCPPolicyConfig]] - `method` [EXTRACTED]
-- [[RBACConfig]] - `calls` [EXTRACTED]
-- [[_norm()]] - `calls` [EXTRACTED]
+- [[RetentionAction]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

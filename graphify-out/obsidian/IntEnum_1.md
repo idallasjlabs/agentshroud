@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "test_cross_bot_trust_ledger.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/test_cross_bot_trust_ledgerpy
 ---
 
 # IntEnum
 
 ## Connections
-- [[AlertSeverity]] - `inherits` [EXTRACTED]
+- [[BotIncidentSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy

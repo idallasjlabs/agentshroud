@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L102"
+community: "test_edge_service_routes.py"
+location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_edge_pipelinepy
+  - community/test_edge_service_routespy
 ---
 
 # emit()
 
 ## Connections
-- [[edge()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_pipelinepy
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

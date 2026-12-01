@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "SSHResult"
+community: "SSHProxy"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHResult
+  - community/SSHProxy
 ---
 
 # .test_ssh_exec_cwd_none_forwards_none()
@@ -16,4 +16,4 @@ tags:
 - [[SSHResult]] - `calls` [EXTRACTED]
 - [[TestSSHExec]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHResult
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

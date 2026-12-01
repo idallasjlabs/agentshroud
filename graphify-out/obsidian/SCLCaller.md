@@ -12,7 +12,7 @@ tags:
 # SCLCaller
 
 ## Connections
-- [[dot-__init__()_32]] - `method` [EXTRACTED]
+- [[dot-__init__()_31]] - `method` [EXTRACTED]
 - [[dot-is_group_admin()_2]] - `method` [EXTRACTED]
 - [[dot-is_owner()]] - `method` [EXTRACTED]
 - [[dot-require()]] - `method` [EXTRACTED]

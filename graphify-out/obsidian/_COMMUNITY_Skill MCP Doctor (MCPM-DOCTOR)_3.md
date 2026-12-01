@@ -23,8 +23,8 @@ members: 19
 - [[Issue npx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
 - [[Issue uvx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
 - [[Output Format_106]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Related Skills_118]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Role_255]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Related Skills_116]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Role_254]] - document - .cursor/agents/i-mcpm-doctor.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - document - .cursor/agents/i-mcpm-doctor.md
 - [[When to Invoke_19]] - document - .cursor/agents/i-mcpm-doctor.md
 

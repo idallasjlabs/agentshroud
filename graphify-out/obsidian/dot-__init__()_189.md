@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/proxy/dns_blocklist.py"
 type: "code"
-community: "A2APolicyEngine"
-location: "L393"
+community: "DNSBlocklist"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/DNSBlocklist
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `calls` [EXTRACTED]
-- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[DNSBlocklist]] - `method` [EXTRACTED]
+- [[Path_68]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

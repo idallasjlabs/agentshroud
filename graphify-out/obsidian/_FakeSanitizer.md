@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-block_credentials()_1]] - `method` [EXTRACTED]
 - [[dot-filter_xml_blocks()_1]] - `method` [EXTRACTED]
-- [[dot-sanitize()_3]] - `method` [EXTRACTED]
+- [[dot-sanitize()_2]] - `method` [EXTRACTED]
 - [[_run_stream()]] - `calls` [EXTRACTED]
 - [[test_credential_injector_called_in_streaming_path()]] - `calls` [EXTRACTED]
 - [[test_credential_injector_does_not_overwrite_existing_bearer()]] - `calls` [EXTRACTED]

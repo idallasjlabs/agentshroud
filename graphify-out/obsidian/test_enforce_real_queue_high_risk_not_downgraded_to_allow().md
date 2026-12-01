@@ -16,7 +16,7 @@ tags:
 - [[MCPPolicyAction]] - `uses` [INFERRED]
 - [[MCPPolicyDecision]] - `uses` [INFERRED]
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
-- [[_run()_8]] - `contains` [EXTRACTED]
+- [[_run()_7]] - `contains` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

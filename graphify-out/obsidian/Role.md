@@ -12,7 +12,7 @@ tags:
 # Role
 
 ## Connections
-- [[dot-__init__()_32]] - `references` [EXTRACTED]
+- [[dot-__init__()_31]] - `references` [EXTRACTED]
 - [[dot-_build_permission_matrix()]] - `references` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `references` [EXTRACTED]
 - [[dot-audit_privilege_change()]] - `references` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[TestSCLCaller]] - `uses` [INFERRED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[User roles in AgentShroud RBAC system. Hierarchy (highest to lowest) OWNER …]] - `rationale_for` [EXTRACTED]
-- [[_FakeRBAC_2]] - `uses` [INFERRED]
+- [[_FakeRBAC_1]] - `uses` [INFERRED]
 - [[_make_m6_caller()]] - `uses` [INFERRED]
 - [[_make_owner_caller()]] - `uses` [INFERRED]
 - [[_make_rbac()]] - `uses` [INFERRED]
@@ -55,7 +55,7 @@ tags:
 - [[set_user_role()]] - `uses` [INFERRED]
 - [[socauth.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_6]] - `inherits` [EXTRACTED]
+- [[str_7]] - `inherits` [EXTRACTED]
 - [[test_e2e.py]] - `imports` [EXTRACTED]
 - [[test_forward_pii_sanitized_and_ledger_entry()]] - `uses` [INFERRED]
 - [[test_privacy_policy.py]] - `imports` [EXTRACTED]

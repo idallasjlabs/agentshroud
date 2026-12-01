@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "BrowserSecurityGuard"
+community: "test_all_modules_enforce.py"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/test_all_modules_enforcepy
 ---
 
 # TestURLReputation
@@ -19,7 +19,7 @@ tags:
 - [[dot-test_known_phishing_pattern()]] - `method` [EXTRACTED]
 - [[dot-test_legitimate_url()]] - `method` [EXTRACTED]
 - [[dot-test_suspicious_subdomain()]] - `method` [EXTRACTED]
-- [[ThreatLevel_1]] - `uses` [INFERRED]
+- [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

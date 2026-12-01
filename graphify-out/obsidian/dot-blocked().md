@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_process_inbound_core()]] - `indirect_call` [INFERRED]
 - [[dot-_process_outbound_core()]] - `indirect_call` [INFERRED]
-- [[ScanResult_1]] - `method` [EXTRACTED]
+- [[ScanResult]] - `method` [EXTRACTED]
 - [[from_egress_attempt()]] - `indirect_call` [INFERRED]
 - [[from_pipeline_result()]] - `indirect_call` [INFERRED]
 
