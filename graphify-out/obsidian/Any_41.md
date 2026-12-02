@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_coerce_to_ws_event"
+community: "Community 47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/Community_47
 ---
 
 # Any
 
 ## Connections
-- [[dot-_handler()]] - `references` [EXTRACTED]
+- [[._handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/Community_47

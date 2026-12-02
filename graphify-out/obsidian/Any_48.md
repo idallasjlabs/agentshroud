@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeCallPipeline"
+community: "Community 218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/Community_218
 ---
 
 # Any
@@ -14,4 +14,4 @@ tags:
 - [[args_sha256()]] - `references` [EXTRACTED]
 - [[render_card()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_218

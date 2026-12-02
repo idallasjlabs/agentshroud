@@ -1,25 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalHardening"
+community: "Community 453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalHardening
+  - community/Community_453
 ---
 
 # Any
 
 ## Connections
-- [[dot-_check_description_parameter_mismatch()]] - `references` [EXTRACTED]
-- [[dot-_check_parameter_obfuscation()]] - `references` [EXTRACTED]
-- [[dot-_check_repeat_request_patterns()]] - `references` [EXTRACTED]
-- [[dot-_create_parameter_fingerprint()]] - `references` [EXTRACTED]
-- [[dot-_format_parameters_with_highlighting()]] - `references` [EXTRACTED]
-- [[dot-analyze_request()]] - `references` [EXTRACTED]
-- [[dot-format_hardened_message()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_11]] - `references` [EXTRACTED]
-- [[dot-is_request_in_cooldown()]] - `references` [EXTRACTED]
-- [[dot-record_denied_request()]] - `references` [EXTRACTED]
+- [[._check_description_parameter_mismatch()]] - `references` [EXTRACTED]
+- [[._check_parameter_obfuscation()]] - `references` [EXTRACTED]
+- [[._check_repeat_request_patterns()]] - `references` [EXTRACTED]
+- [[._create_parameter_fingerprint()]] - `references` [EXTRACTED]
+- [[._format_parameters_with_highlighting()]] - `references` [EXTRACTED]
+- [[.analyze_request()]] - `references` [EXTRACTED]
+- [[.format_hardened_message()]] - `references` [EXTRACTED]
+- [[.get_stats()_11]] - `references` [EXTRACTED]
+- [[.is_request_in_cooldown()]] - `references` [EXTRACTED]
+- [[.record_denied_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/Community_453

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: ".get_private_access_events"
+community: "Community 1863"
 location: "L295"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get_private_access_events
+  - community/Community_1863
 ---
 
 # Aggregate recent private-tool violations for SOC reporting.
 
 ## Connections
-- [[dot-get_private_access_summary()]] - `rationale_for` [EXTRACTED]
+- [[.get_private_access_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get_private_access_events
+#graphify/rationale #graphify/EXTRACTED #community/Community_1863

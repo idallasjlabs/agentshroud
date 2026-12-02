@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: ".rewrite_path"
+community: "Community 34"
 location: "L198"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/rewrite_path
+  - community/Community_34
 ---
 
 # Apply path rewriting rules to isolate paths per user.
 
 ## Connections
-- [[dot-_apply_path_rewriting()]] - `rationale_for` [EXTRACTED]
+- [[._apply_path_rewriting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/rewrite_path
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

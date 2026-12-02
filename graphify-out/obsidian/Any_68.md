@@ -1,21 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "AlertDispatcher"
+community: "Community 135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/Community_135
 ---
 
 # Any
 
 ## Connections
-- [[dot-_format_alert_message()]] - `references` [EXTRACTED]
-- [[dot-_log_alert()]] - `references` [EXTRACTED]
-- [[dot-_send_notification()]] - `references` [EXTRACTED]
-- [[dot-dispatch()]] - `references` [EXTRACTED]
-- [[dot-get_digest()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_12]] - `references` [EXTRACTED]
+- [[._format_alert_message()]] - `references` [EXTRACTED]
+- [[._log_alert()]] - `references` [EXTRACTED]
+- [[._send_notification()]] - `references` [EXTRACTED]
+- [[.dispatch()]] - `references` [EXTRACTED]
+- [[.get_digest()]] - `references` [EXTRACTED]
+- [[.get_stats()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/Community_135

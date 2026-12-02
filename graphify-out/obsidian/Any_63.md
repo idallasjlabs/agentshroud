@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "Community 24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/Community_24
 ---
 
 # Any
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[build_edge_service()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/Community_24

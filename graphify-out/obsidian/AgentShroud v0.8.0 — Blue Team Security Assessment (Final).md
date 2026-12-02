@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md"
 type: "document"
-community: "LOW — Informational"
+community: "Community 386"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LOW__Informational
+  - community/Community_386
 ---
 
 # AgentShroud v0.8.0 — Blue Team Security Assessment (Final)
@@ -18,4 +18,4 @@ tags:
 - [[Summary_39]] - `contains` [EXTRACTED]
 - [[blue-team-assessment-v0.8.0-final]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LOW__Informational
+#graphify/document #graphify/EXTRACTED #community/Community_386

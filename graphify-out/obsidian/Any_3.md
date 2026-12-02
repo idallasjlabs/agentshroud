@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "WebProxyResult"
+community: "Community 1016"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/Community_1016
 ---
 
 # Any
 
 ## Connections
-- [[dot-_audit()]] - `references` [EXTRACTED]
-- [[dot-get_stats()]] - `references` [EXTRACTED]
-- [[dot-to_dict()]] - `references` [EXTRACTED]
+- [[._audit()]] - `references` [EXTRACTED]
+- [[.get_stats()]] - `references` [EXTRACTED]
+- [[.to_dict()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/Community_1016

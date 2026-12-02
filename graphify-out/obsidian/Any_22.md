@@ -1,20 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "SCLClient"
+community: "Community 270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/Community_270
 ---
 
 # Any
 
 ## Connections
-- [[dot-_request()]] - `references` [EXTRACTED]
-- [[dot-delete()_1]] - `references` [EXTRACTED]
-- [[dot-get()]] - `references` [EXTRACTED]
-- [[dot-post()]] - `references` [EXTRACTED]
-- [[dot-put()]] - `references` [EXTRACTED]
+- [[._request()]] - `references` [EXTRACTED]
+- [[.delete()_1]] - `references` [EXTRACTED]
+- [[.get()]] - `references` [EXTRACTED]
+- [[.post()]] - `references` [EXTRACTED]
+- [[.put()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/Community_270

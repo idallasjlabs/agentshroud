@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "parse_trivy_output"
+community: "Community 277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/Community_277
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[run_trivy_scan()]] - `references` [EXTRACTED]
 - [[save_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/Community_277

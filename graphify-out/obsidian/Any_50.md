@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # Any
 
 ## Connections
-- [[dot-enforce()]] - `references` [EXTRACTED]
-- [[dot-evaluate()]] - `references` [EXTRACTED]
-- [[dot-from_dict()_8]] - `references` [EXTRACTED]
+- [[.enforce()]] - `references` [EXTRACTED]
+- [[.evaluate()]] - `references` [EXTRACTED]
+- [[.from_dict()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

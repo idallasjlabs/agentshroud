@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "AgentShroud Security Scripts Reference"
+community: "Community 539"
 location: "L261"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Scripts_Reference
+  - community/Community_539
 ---
 
 # Alerting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Monitoring Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Scripts_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_539

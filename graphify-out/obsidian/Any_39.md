@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "Community 292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/Community_292
 ---
 
 # Any
@@ -22,4 +22,4 @@ tags:
 - [[render_manual_review()]] - `references` [EXTRACTED]
 - [[rewrite_registry_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/EXTRACTED #community/Community_292

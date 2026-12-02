@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "model_usage.py"
+community: "Community 608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/model_usagepy
+  - community/Community_608
 ---
 
 # Any
@@ -21,4 +21,4 @@ tags:
 - [[pick_current_model()]] - `references` [EXTRACTED]
 - [[run_codexbar_cost()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/model_usagepy
+#graphify/code #graphify/EXTRACTED #community/Community_608

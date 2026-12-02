@@ -1,22 +1,22 @@
 ---
 source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 956"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_956
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[dot-ompagentsapollo]] - `contains` [EXTRACTED]
+- [[.ompagentsapollo]] - `contains` [EXTRACTED]
 - [[Input Requirements_8]] - `contains` [EXTRACTED]
 - [[Output_4]] - `contains` [EXTRACTED]
 - [[Quality Checklist_8]] - `contains` [EXTRACTED]
 - [[Role_32]] - `contains` [EXTRACTED]
 - [[Technical Specification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_956

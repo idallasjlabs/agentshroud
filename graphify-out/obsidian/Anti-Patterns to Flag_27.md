@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: ".opencode/agents/i-ux.md"
 type: "document"
-community: "Community 1495"
-location: "L42"
+community: "Community 305"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1495
+  - community/Community_305
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_3]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1495
+#graphify/document #graphify/EXTRACTED #community/Community_305

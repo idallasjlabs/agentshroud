@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "plan_remediation"
+community: "Community 86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_9]] - `references` [EXTRACTED]
+- [[.to_dict()_9]] - `references` [EXTRACTED]
 - [[load_registry()_1]] - `references` [EXTRACTED]
 - [[plan_remediation()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/Community_86

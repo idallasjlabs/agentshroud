@@ -1,26 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeOAuthService"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/Community_3
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_152]] - `references` [EXTRACTED]
-- [[dot-_issue()]] - `references` [EXTRACTED]
-- [[dot-authorize()]] - `references` [EXTRACTED]
-- [[dot-consent_view()]] - `references` [EXTRACTED]
-- [[dot-exchange_authorization_code()]] - `references` [EXTRACTED]
-- [[dot-exchange_refresh_token()]] - `references` [EXTRACTED]
-- [[dot-get_client()]] - `references` [EXTRACTED]
-- [[dot-load_access_token()]] - `references` [EXTRACTED]
-- [[dot-load_authorization_code()]] - `references` [EXTRACTED]
-- [[dot-load_refresh_token()]] - `references` [EXTRACTED]
-- [[dot-register_client()]] - `references` [EXTRACTED]
+- [[.__init__()_151]] - `references` [EXTRACTED]
+- [[._issue()]] - `references` [EXTRACTED]
+- [[.authorize()]] - `references` [EXTRACTED]
+- [[.consent_view()]] - `references` [EXTRACTED]
+- [[.exchange_authorization_code()]] - `references` [EXTRACTED]
+- [[.exchange_refresh_token()]] - `references` [EXTRACTED]
+- [[.get_client()]] - `references` [EXTRACTED]
+- [[.load_access_token()]] - `references` [EXTRACTED]
+- [[.load_authorization_code()]] - `references` [EXTRACTED]
+- [[.load_refresh_token()]] - `references` [EXTRACTED]
+- [[.register_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/Community_3

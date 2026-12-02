@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 384"
-location: "L234"
+community: "Community 303"
+location: "L238"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_303
 ---
 
 # Alert Prioritization Display
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Dashboard UX_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_303

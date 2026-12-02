@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "rationale"
-community: "AlertTelegramRelay"
+community: "Community 46"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AlertTelegramRelay
+  - community/Community_46
 ---
 
 # Alert → owner Telegram relay (SCRUM-61). Event-bus subscriber that forwards…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[alert_telegram_relay.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AlertTelegramRelay
+#graphify/rationale #graphify/EXTRACTED #community/Community_46

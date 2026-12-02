@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "get_wazuh_summary"
+community: "Community 580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_580
 ---
 
 # Any
@@ -17,4 +17,4 @@ tags:
 - [[parse_alert()_1]] - `references` [EXTRACTED]
 - [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/Community_580

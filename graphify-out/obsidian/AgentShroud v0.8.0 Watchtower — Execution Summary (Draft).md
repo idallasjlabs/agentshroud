@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/v0.8.0-execution-summary-draft.md"
 type: "document"
-community: "AgentShroud v0.8.0 \"Watchtower\" — Execution Summary (Draft)"
+community: "Community 450"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v080_Watchtower__Execution_Summary_Draft
+  - community/Community_450
 ---
 
 # AgentShroud v0.8.0 "Watchtower" — Execution Summary (Draft)
@@ -20,11 +20,11 @@ tags:
 - [[5) Notes]] - `contains` [EXTRACTED]
 - [[6) Owner Readout — Daily Telegram Validation Checklist]] - `contains` [EXTRACTED]
 - [[Bot container verification (2026-03-14)]] - `contains` [EXTRACTED]
-- [[Executive Summary_11]] - `contains` [EXTRACTED]
+- [[Executive Summary_10]] - `contains` [EXTRACTED]
 - [[Gateway regression suites]] - `contains` [EXTRACTED]
 - [[P0P1 Fixes Applied (2026-03-14 cycle)]] - `contains` [EXTRACTED]
 - [[Security assessment (V8-7 quality loop pass — 2026-03-14)]] - `contains` [EXTRACTED]
 - [[Targeted stabilization tests addedexercised]] - `contains` [EXTRACTED]
 - [[v0.8.0-execution-summary-draft]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Execution_Summary_Draft
+#graphify/document #graphify/EXTRACTED #community/Community_450

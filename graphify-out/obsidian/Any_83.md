@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "cli/main.py"
+community: "Community 17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/Community_17
 ---
 
 # Any
 
 ## Connections
-- [[_edge_result()]] - `references` [EXTRACTED]
-- [[_output()]] - `references` [EXTRACTED]
+- [[.to_dict()_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_17

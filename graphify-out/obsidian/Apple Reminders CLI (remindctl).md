@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/apple-reminders/SKILL.md"
 type: "document"
-community: "Apple Reminders CLI (remindctl)"
+community: "Community 836"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_Reminders_CLI_remindctl
+  - community/Community_836
 ---
 
 # Apple Reminders CLI (remindctl)
@@ -15,9 +15,9 @@ tags:
 - [[Common Commands]] - `contains` [EXTRACTED]
 - [[Date Formats]] - `contains` [EXTRACTED]
 - [[Example Clarifying User Intent]] - `contains` [EXTRACTED]
-- [[Setup_11]] - `contains` [EXTRACTED]
+- [[Setup_10]] - `contains` [EXTRACTED]
 - [[When NOT to Use_1]] - `contains` [EXTRACTED]
 - [[When to Use_2]] - `contains` [EXTRACTED]
 - [[apple-remindersSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl
+#graphify/document #graphify/EXTRACTED #community/Community_836

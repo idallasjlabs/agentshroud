@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-apollo.agent.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 954"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_954
 ---
 
 # Apollo — Audio Systems Producer
@@ -19,4 +19,4 @@ tags:
 - [[Technical Specification_3]] - `contains` [EXTRACTED]
 - [[i-apollo.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_954
