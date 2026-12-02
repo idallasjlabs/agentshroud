@@ -1,17 +1,14 @@
 ---
 source_file: "gateway/__init__.py"
 type: "code"
-community: "agentshroud-gateway pyproject config"
+community: "Community 2651"
 location: "7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agentshroud-gateway_pyproject_config
+  - community/Community_2651
 ---
 
 # AgentShroud Gateway Package (__init__.py)
 
-## Connections
-- [[agentshroud-gateway pyproject config]] - `shares_data_with` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/agentshroud-gateway_pyproject_config
+#graphify/code #graphify/EXTRACTED #community/Community_2651

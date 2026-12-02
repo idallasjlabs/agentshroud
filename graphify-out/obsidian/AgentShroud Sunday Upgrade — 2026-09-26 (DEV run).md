@@ -1,18 +1,18 @@
 ---
 source_file: "reports/upgrade-2026-09-26.md"
 type: "document"
-community: "Community 1551"
+community: "Community 1050"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1551
+  - community/Community_1050
 ---
 
 # AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)
 
 ## Connections
-- [[Summary line_5]] - `contains` [EXTRACTED]
+- [[Summary line]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-26]] - `contains` [EXTRACTED]
 - [[§0 Preflight]] - `contains` [EXTRACTED]
 - [[§1 Environment mapping]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[§8 Time spent]] - `contains` [EXTRACTED]
 - [[§9 0800 ET relaunch reconciliation (separate session)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1551
+#graphify/document #graphify/EXTRACTED #community/Community_1050

@@ -1,24 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
+source_file: ".omp/agents/sec-offense.md"
 type: "document"
-community: "Community 526"
-location: "L6"
+community: "Community 722"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_526
+  - community/Community_722
 ---
 
 # AgentShroud Red Team Adversarial Tester
 
 ## Connections
+- [[.ompagentssec-offense]] - `contains` [EXTRACTED]
 - [[Adversary Model_6]] - `contains` [EXTRACTED]
 - [[Attack Phases_6]] - `contains` [EXTRACTED]
-- [[Critical Rules_20]] - `contains` [EXTRACTED]
-- [[Infrastructure_14]] - `contains` [EXTRACTED]
-- [[Output_13]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[SKILL_125]] - `contains` [EXTRACTED]
+- [[Critical Rules_23]] - `contains` [EXTRACTED]
+- [[Infrastructure_19]] - `contains` [EXTRACTED]
+- [[Output_16]] - `contains` [EXTRACTED]
 - [[Writing Exploit Tests_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_526
+#graphify/document #graphify/EXTRACTED #community/Community_722

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/00-information-disclosure.md"
 type: "document"
-community: "Add information filtering to prevent agent self-disclosure"
+community: "Community 1123"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Add_information_filtering_to_prevent_agent_self-disclosure
+  - community/Community_1123
 ---
 
 # Add information filtering to prevent agent self-disclosure
@@ -21,4 +21,4 @@ tags:
 - [[Severity_8]] - `contains` [EXTRACTED]
 - [[Verification_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Add_information_filtering_to_prevent_agent_self-disclosure
+#graphify/document #graphify/EXTRACTED #community/Community_1123

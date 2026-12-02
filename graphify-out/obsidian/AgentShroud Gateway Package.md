@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/__init__.py"
 type: "rationale"
-community: "gateway/__init__.py"
+community: "Community 2183"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/gateway/__init__py
+  - community/Community_2183
 ---
 
 # AgentShroud Gateway Package
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gateway__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/gateway/__init__py
+#graphify/rationale #graphify/EXTRACTED #community/Community_2183

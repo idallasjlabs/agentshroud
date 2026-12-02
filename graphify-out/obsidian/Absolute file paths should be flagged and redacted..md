@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_output_schema.py"
 type: "rationale"
-community: "OutputSchemaEnforcer"
+community: "Community 231"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_231
 ---
 
 # Absolute file paths should be flagged and redacted.
 
 ## Connections
-- [[dot-test_raw_file_path_stripped()]] - `rationale_for` [EXTRACTED]
+- [[.test_raw_file_path_stripped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_231

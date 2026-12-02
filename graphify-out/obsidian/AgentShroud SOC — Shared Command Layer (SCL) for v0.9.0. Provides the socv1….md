@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/__init__.py"
 type: "rationale"
-community: "soc/__init__.py"
+community: "Community 2193"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/__init__py
+  - community/Community_2193
 ---
 
 # AgentShroud SOC — Shared Command Layer (SCL) for v0.9.0. Provides the /soc/v1/…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[soc__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/__init__py
+#graphify/rationale #graphify/EXTRACTED #community/Community_2193

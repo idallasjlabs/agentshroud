@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "GroupRegistry"
+community: "Community 232"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRegistry
+  - community/Community_232
 ---
 
 # Add a user to a group (auto-groups are updated in-memory only).
 
 ## Connections
-- [[dot-add_member()]] - `rationale_for` [EXTRACTED]
+- [[.add_member()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRegistry
+#graphify/rationale #graphify/EXTRACTED #community/Community_232

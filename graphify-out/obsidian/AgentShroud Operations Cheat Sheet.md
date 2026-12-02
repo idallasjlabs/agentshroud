@@ -1,18 +1,18 @@
 ---
 source_file: "CHEATSHEET.md"
 type: "document"
-community: "AgentShroud Operations Cheat Sheet"
+community: "Community 606"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Operations_Cheat_Sheet
+  - community/Community_606
 ---
 
 # AgentShroud Operations Cheat Sheet
 
 ## Connections
-- [[CHEATSHEET_6]] - `contains` [EXTRACTED]
+- [[CHEATSHEET]] - `contains` [EXTRACTED]
 - [[Colima VM]] - `references` [EXTRACTED]
 - [[Container Basics]] - `contains` [EXTRACTED]
 - [[Hermes Agent Management]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[Web Management UI]] - `contains` [EXTRACTED]
 - [[asb Wrapper Script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet
+#graphify/document #graphify/EXTRACTED #community/Community_606

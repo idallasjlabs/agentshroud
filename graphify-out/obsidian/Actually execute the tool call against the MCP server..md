@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "MCPToolCall"
+community: "Community 55"
 location: "L701"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/Community_55
 ---
 
 # Actually execute the tool call against the MCP server.
 
 ## Connections
-- [[dot-_execute_tool_call()]] - `rationale_for` [EXTRACTED]
+- [[._execute_tool_call()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPToolCall
+#graphify/rationale #graphify/EXTRACTED #community/Community_55
