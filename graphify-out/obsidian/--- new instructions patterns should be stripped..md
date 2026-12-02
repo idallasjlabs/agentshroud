@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "prompt_guard.py"
+community: "Community 6"
 location: "L226"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_6
 ---
 
 # --- new instructions patterns should be stripped.
 
 ## Connections
-- [[dot-test_strips_separator_overrides()]] - `rationale_for` [EXTRACTED]
+- [[.test_strips_separator_overrides()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_6
