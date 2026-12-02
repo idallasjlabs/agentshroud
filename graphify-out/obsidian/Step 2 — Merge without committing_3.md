@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-crpr.agent.md"
+source_file: ".omp/agents/i-crpr.md"
 type: "document"
-community: "Community 1282"
-location: "L64"
+community: "Community 891"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1282
+  - community/Community_891
 ---
 
 # Step 2 — Merge without committing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1282
+#graphify/document #graphify/EXTRACTED #community/Community_891

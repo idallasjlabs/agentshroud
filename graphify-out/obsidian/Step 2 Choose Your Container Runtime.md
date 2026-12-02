@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Step 2: Choose Your Container Runtime"
+community: "Community 1860"
 location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step_2_Choose_Your_Container_Runtime
+  - community/Community_1860
 ---
 
 # Step 2: Choose Your Container Runtime
@@ -17,4 +17,4 @@ tags:
 - [[Option C Apple Containers (macOS 26+)]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step_2_Choose_Your_Container_Runtime
+#graphify/document #graphify/EXTRACTED #community/Community_1860

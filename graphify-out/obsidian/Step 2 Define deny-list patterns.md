@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/06-outbound-info-filter.md"
 type: "document"
-community: "Implement gateway-level outbound information filtering module"
+community: "Community 769"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_filtering_module
+  - community/Community_769
 ---
 
 # Step 2: Define deny-list patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Remediation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module
+#graphify/document #graphify/EXTRACTED #community/Community_769

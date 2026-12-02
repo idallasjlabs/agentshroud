@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/graphify.md"
+source_file: ".cursor/agents/graphify.md"
 type: "document"
-community: "Community 936"
-location: "L147"
+community: "Community 564"
+location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_936
+  - community/Community_564
 ---
 
 # Step 3 - Extract entities and relationships
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_936
+#graphify/document #graphify/EXTRACTED #community/Community_564
