@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "document"
-community: "Community 491"
+community: "Community 786"
 location: "L210"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_491
+  - community/Community_786
 ---
 
 # ConfigurationSetting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Configuration Entities]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_491
+#graphify/document #graphify/EXTRACTED #community/Community_786

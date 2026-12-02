@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: ".from_source"
+community: "Community 91"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/from_source
+  - community/Community_91
 ---
 
 # Compute the deploy plan without mutating the filesystem. Pure with respect to…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[plan_deploy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/from_source
+#graphify/rationale #graphify/EXTRACTED #community/Community_91

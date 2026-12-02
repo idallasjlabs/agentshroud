@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "document"
-community: "Himalaya Email CLI"
+community: "Community 786"
 location: "L208"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Himalaya_Email_CLI
+  - community/Community_786
 ---
 
 # Configuration Entities
@@ -16,4 +16,4 @@ tags:
 - [[Configuration Setup]] - `contains` [EXTRACTED]
 - [[ConfigurationSetting]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Himalaya_Email_CLI
+#graphify/document #graphify/EXTRACTED #community/Community_786

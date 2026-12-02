@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/competitive-analysis.md"
 type: "document"
-community: "REPORT STRUCTURE"
+community: "Community 1209"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/REPORT_STRUCTURE
+  - community/Community_1209
 ---
 
 # Competitive Intelligence Report — Standard Prompt (Hermes Agent)
@@ -18,4 +18,4 @@ tags:
 - [[REPORT STRUCTURE]] - `contains` [EXTRACTED]
 - [[hermesworkspacecompetitive-analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/REPORT_STRUCTURE
+#graphify/document #graphify/EXTRACTED #community/Community_1209

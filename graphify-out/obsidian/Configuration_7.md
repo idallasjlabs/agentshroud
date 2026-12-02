@@ -1,17 +1,18 @@
 ---
-source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
+source_file: "docs/architecture/WORKSPACE_DECISION.md"
 type: "document"
-community: "ADR-009: Enforce-by-Default Security Philosophy"
-location: "L51"
+community: "Community 169"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-009_Enforce-by-Default_Security_Philosophy
+  - community/Community_169
 ---
 
 # Configuration
 
 ## Connections
-- [[Decision_2]] - `contains` [EXTRACTED]
+- [[Current Setup (Kept)]] - `contains` [EXTRACTED]
+- [[Workspace Configuration Decision]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-009_Enforce-by-Default_Security_Philosophy
+#graphify/document #graphify/EXTRACTED #community/Community_169

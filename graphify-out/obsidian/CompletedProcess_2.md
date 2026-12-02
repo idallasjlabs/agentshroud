@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_setup_store_one_cli.py"
+community: "Community 1110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_setup_store_one_clipy
+  - community/Community_1110
 ---
 
 # CompletedProcess
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_run()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy
+#graphify/code #graphify/EXTRACTED #community/Community_1110

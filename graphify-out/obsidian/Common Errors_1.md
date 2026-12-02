@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-mcpm.md"
 type: "document"
-community: "Available MCP Servers"
+community: "Community 1204"
 location: "L142"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_1204
 ---
 
 # Common Errors
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCP Troubleshooting_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_1204

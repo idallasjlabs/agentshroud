@@ -1,17 +1,17 @@
 ---
-source_file: "docker/scripts/README.md"
+source_file: "examples/docker-commands.md"
 type: "document"
-community: "OpenClaw Management Scripts"
-location: "L195"
+community: "Community 871"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Management_Scripts
+  - community/Community_871
 ---
 
-# Container Management
+# Container management
 
 ## Connections
-- [[Direct Docker Commands]] - `contains` [EXTRACTED]
+- [[Docker Commands Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts
+#graphify/document #graphify/EXTRACTED #community/Community_871

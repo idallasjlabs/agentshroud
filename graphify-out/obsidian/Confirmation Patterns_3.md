@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ux.agent.md"
+source_file: ".cursor/agents/i-ux.md"
 type: "document"
-community: "Community 332"
-location: "L119"
+community: "Community 293"
+location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_332
+  - community/Community_293
 ---
 
 # Confirmation Patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Interaction Design Patterns_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_332
+#graphify/document #graphify/EXTRACTED #community/Community_293

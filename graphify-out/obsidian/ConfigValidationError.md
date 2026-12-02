@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "ServerConfig"
+community: "Community 575"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/Community_575
 ---
 
 # ConfigValidationError
@@ -16,4 +16,4 @@ tags:
 - [[ShellInjectionDetected]] - `inherits` [EXTRACTED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_575

@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/proxy/collaborator_greeter.py"
 type: "code"
-community: "test_collaborator_greeter.py"
+community: "Community 161"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_greeterpy
+  - community/Community_161
 ---
 
 # CollaboratorGreeter
 
 ## Connections
-- [[dot-__init__()_19]] - `method` [EXTRACTED]
-- [[dot-_get_client()]] - `method` [EXTRACTED]
-- [[dot-_load_state()]] - `method` [EXTRACTED]
-- [[dot-_load_taglines()]] - `method` [EXTRACTED]
-- [[dot-_persist_state()]] - `method` [EXTRACTED]
-- [[dot-maybe_greet()]] - `method` [EXTRACTED]
+- [[.__init__()_19]] - `method` [EXTRACTED]
+- [[._get_client()]] - `method` [EXTRACTED]
+- [[._load_state()]] - `method` [EXTRACTED]
+- [[._load_taglines()]] - `method` [EXTRACTED]
+- [[._persist_state()]] - `method` [EXTRACTED]
+- [[.maybe_greet()]] - `method` [EXTRACTED]
 - [[Sends a branded greeting photo to each (bot, user) pair once per 24 h.]] - `rationale_for` [EXTRACTED]
 - [[_make_greeter()]] - `calls` [EXTRACTED]
 - [[collaborator_greeter.py]] - `contains` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[test_persist_state_exception_is_swallowed()]] - `calls` [EXTRACTED]
 - [[test_state_file_corruption_recovers()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy
+#graphify/code #graphify/EXTRACTED #community/Community_161

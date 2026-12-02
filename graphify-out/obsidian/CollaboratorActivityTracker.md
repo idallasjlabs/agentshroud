@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "CollaboratorActivityTracker"
+community: "Community 455"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/Community_455
 ---
 
 # CollaboratorActivityTracker
 
 ## Connections
-- [[dot-__init__()_140]] - `method` [EXTRACTED]
-- [[dot-_append_contributor_log()]] - `method` [EXTRACTED]
-- [[dot-_coerce_timestamp()]] - `method` [EXTRACTED]
-- [[dot-_normalize_preview()]] - `method` [EXTRACTED]
-- [[dot-_normalize_username()]] - `method` [EXTRACTED]
-- [[dot-get_activity()]] - `method` [EXTRACTED]
-- [[dot-get_activity_summary()]] - `method` [EXTRACTED]
-- [[dot-get_health()_1]] - `method` [EXTRACTED]
-- [[dot-record_activity()]] - `method` [EXTRACTED]
-- [[dot-test_failed_write_makes_unhealthy()]] - `calls` [EXTRACTED]
-- [[dot-test_initial_state_healthy()]] - `calls` [EXTRACTED]
+- [[.__init__()_139]] - `method` [EXTRACTED]
+- [[._append_contributor_log()]] - `method` [EXTRACTED]
+- [[._coerce_timestamp()]] - `method` [EXTRACTED]
+- [[._normalize_preview()]] - `method` [EXTRACTED]
+- [[._normalize_username()]] - `method` [EXTRACTED]
+- [[.get_activity()]] - `method` [EXTRACTED]
+- [[.get_activity_summary()]] - `method` [EXTRACTED]
+- [[.get_health()_1]] - `method` [EXTRACTED]
+- [[.record_activity()]] - `method` [EXTRACTED]
+- [[.test_failed_write_makes_unhealthy()]] - `calls` [EXTRACTED]
+- [[.test_initial_state_healthy()]] - `calls` [EXTRACTED]
 - [[TestTrackerGetHealth]] - `uses` [INFERRED]
 - [[Tracks collaborator messages at the gateway level. Records every inbound…]] - `rationale_for` [EXTRACTED]
 - [[_prune_fixture_markdown()]] - `uses` [INFERRED]
@@ -41,4 +41,4 @@ tags:
 - [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - `calls` [EXTRACTED]
 - [[tracker()_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/code #graphify/EXTRACTED #community/Community_455

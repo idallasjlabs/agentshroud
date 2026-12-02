@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Color Usage"
+community: "Community 1960"
 location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Color_Usage
+  - community/Community_1960
 ---
 
 # Color Usage
@@ -16,4 +16,4 @@ tags:
 - [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
 - [[Primary Color Application]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Color_Usage
+#graphify/document #graphify/EXTRACTED #community/Community_1960

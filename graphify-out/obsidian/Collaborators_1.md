@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup-telegram.md"
 type: "document"
-community: "Collaborators"
+community: "Community 1726"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Collaborators
+  - community/Community_1726
 ---
 
 # Collaborators
@@ -15,4 +15,4 @@ tags:
 - [[Collaborators]] - `conceptually_related_to` [EXTRACTED]
 - [[Telegram Channel Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Collaborators
+#graphify/document #graphify/EXTRACTED #community/Community_1726

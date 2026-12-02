@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Skill: UI Expert (UI)"
+community: "Community 366"
 location: "L364"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/Community_366
 ---
 
 # Component contract rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[React  Next.js Component Architecture_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/document #graphify/EXTRACTED #community/Community_366

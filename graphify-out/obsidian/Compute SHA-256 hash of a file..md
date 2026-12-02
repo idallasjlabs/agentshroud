@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "middleware.py"
+community: "Community 489"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_489
 ---
 
 # Compute SHA-256 hash of a file.
 
 ## Connections
-- [[dot-_compute_file_hash()]] - `rationale_for` [EXTRACTED]
+- [[._compute_file_hash()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_489
