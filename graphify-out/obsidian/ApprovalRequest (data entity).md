@@ -1,11 +1,11 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "concept"
-community: "TrustManager"
+community: "Community 731"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/TrustManager
+  - community/Community_731
 ---
 
 # ApprovalRequest (data entity)
@@ -15,4 +15,4 @@ tags:
 - [[TrustLevel (data entity)]] - `conceptually_related_to` [INFERRED]
 - [[approval_requests SQLite table]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/TrustManager
+#graphify/concept #graphify/INFERRED #community/Community_731

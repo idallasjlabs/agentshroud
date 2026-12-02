@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-atlas.agent.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
+community: "Community 761"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_761
 ---
 
 # Atlas — Curriculum Architect
@@ -23,4 +23,4 @@ tags:
 - [[User Prompt Template — OKE Channel]] - `contains` [EXTRACTED]
 - [[i-atlas.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_761

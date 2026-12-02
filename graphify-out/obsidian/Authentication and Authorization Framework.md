@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Authentication and Authorization Framework"
+community: "Community 1937"
 location: "L343"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Authentication_and_Authorization_Framework
+  - community/Community_1937
 ---
 
 # Authentication and Authorization Framework
@@ -17,4 +17,4 @@ tags:
 - [[Approval Queue Workflow]] - `contains` [EXTRACTED]
 - [[Trust Level Progression]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Authentication_and_Authorization_Framework
+#graphify/document #graphify/EXTRACTED #community/Community_1937

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: ".agents/skills/sec-offense/SKILL.md"
 type: "document"
-community: "Community 1075"
-location: "L26"
+community: "Community 686"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1075
+  - community/Community_686
 ---
 
 # Attack Phases
@@ -20,4 +20,4 @@ tags:
 - [[Phase 5 Exploitation Chains_3]] - `contains` [EXTRACTED]
 - [[Phase 6 Detection Validation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1075
+#graphify/document #graphify/EXTRACTED #community/Community_686

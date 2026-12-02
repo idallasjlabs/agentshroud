@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 107"
 location: "L200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_107
 ---
 
 # Atomically persist current sessions to the metadata file. Writes are serialized…
 
 ## Connections
-- [[dot-_save_sessions()]] - `rationale_for` [EXTRACTED]
+- [[._save_sessions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_107

@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "ApprovalHardeningConfig"
+community: "Community 1017"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalHardeningConfig
+  - community/Community_1017
 ---
 
 # ApprovalHardeningConfig
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_3]] - `references` [EXTRACTED]
-- [[dot-config()_4]] - `calls` [EXTRACTED]
-- [[dot-test_cooldown_disabled_when_feature_disabled()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_config()]] - `calls` [EXTRACTED]
-- [[dot-test_deception_detection_disabled()]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()]] - `calls` [EXTRACTED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_3]] - `references` [EXTRACTED]
+- [[.config()_4]] - `calls` [EXTRACTED]
+- [[.test_cooldown_disabled_when_feature_disabled()]] - `calls` [EXTRACTED]
+- [[.test_custom_config()]] - `calls` [EXTRACTED]
+- [[.test_deception_detection_disabled()]] - `calls` [EXTRACTED]
+- [[.test_default_config()]] - `calls` [EXTRACTED]
 - [[Configuration for approval queue hardening.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestApprovalHardening]] - `uses` [INFERRED]
@@ -29,4 +29,4 @@ tags:
 - [[run()]] - `calls` [EXTRACTED]
 - [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig
+#graphify/code #graphify/EXTRACTED #community/Community_1017

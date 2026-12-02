@@ -1,20 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/README.md"
+source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 1225"
-location: "L1"
+community: "Community 1070"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1225
+  - community/Community_1070
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[Purpose_75]] - `contains` [EXTRACTED]
-- [[README_80]] - `contains` [EXTRACTED]
-- [[Related Skills_96]] - `contains` [EXTRACTED]
-- [[Usage_99]] - `contains` [EXTRACTED]
+- [[Input Requirements_65]] - `contains` [EXTRACTED]
+- [[Output Format_88]] - `contains` [EXTRACTED]
+- [[Persona_49]] - `contains` [EXTRACTED]
+- [[Role_238]] - `contains` [EXTRACTED]
+- [[hermesskillsi-athenaSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1225
+#graphify/document #graphify/EXTRACTED #community/Community_1070

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # BaseModel
@@ -35,4 +35,4 @@ tags:
 - [[SetUserModeRequest]] - `inherits` [EXTRACTED]
 - [[UpdateDisplayNameRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

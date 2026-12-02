@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Architecture Overview"
+community: "Community 1306"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overview
+  - community/Community_1306
 ---
 
 # Architecture Overview
@@ -20,4 +20,4 @@ tags:
 - [[Related Notes_32]] - `contains` [EXTRACTED]
 - [[Summary_20]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overview
+#graphify/document #graphify/EXTRACTED #community/Community_1306

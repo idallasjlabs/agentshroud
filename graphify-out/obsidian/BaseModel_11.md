@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "IntelReportStore"
+community: "Community 229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/Community_229
 ---
 
 # BaseModel
@@ -15,4 +15,4 @@ tags:
 - [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
 - [[CompetitorEntry]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/Community_229

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "StatusResponse"
+community: "Community 752"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StatusResponse
+  - community/Community_752
 ---
 
 # AuthRequired
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[health_check_detail()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StatusResponse
+#graphify/code #graphify/EXTRACTED #community/Community_752

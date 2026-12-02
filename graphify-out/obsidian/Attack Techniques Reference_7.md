@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 528"
-location: "L334"
+community: "Community 724"
+location: "L335"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_528
+  - community/Community_724
 ---
 
 # Attack Techniques Reference
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Exploit Tests_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_528
+#graphify/document #graphify/EXTRACTED #community/Community_724

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Workstream B: Security Features from Competitive Intel"
+community: "Community 1534"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workstream_B_Security_Features_from_Competitive_Intel
+  - community/Community_1534
 ---
 
 # B.1 — Lock the lead: 26+ modules
@@ -15,4 +15,4 @@ tags:
 - [[Workstream B — Security features from competitive intel]] - `contains` [EXTRACTED]
 - [[Workstream B Security Features from Competitive Intel]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workstream_B_Security_Features_from_Competitive_Intel
+#graphify/document #graphify/EXTRACTED #community/Community_1534

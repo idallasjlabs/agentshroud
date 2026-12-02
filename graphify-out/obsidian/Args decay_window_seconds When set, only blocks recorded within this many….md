@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "ProgressiveLockdown"
+community: "Community 130"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/Community_130
 ---
 
 # Args: decay_window_seconds: When set, only blocks recorded within this many…
 
 ## Connections
-- [[dot-__init__()_110]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_109]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/rationale #graphify/EXTRACTED #community/Community_130

@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # ApprovalQueueConfig
 
 ## Connections
-- [[dot-__init__()_105]] - `references` [EXTRACTED]
-- [[dot-__init__()_221]] - `references` [EXTRACTED]
-- [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
-- [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
-- [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
+- [[.__init__()_104]] - `references` [EXTRACTED]
+- [[.__init__()_219]] - `references` [EXTRACTED]
+- [[.disabled_client()]] - `calls` [EXTRACTED]
+- [[.no_approval_client()]] - `calls` [EXTRACTED]
+- [[.test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
+- [[.test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
+- [[.test_restore_pending_items()]] - `calls` [EXTRACTED]
 - [[Approval queue configuration]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_0

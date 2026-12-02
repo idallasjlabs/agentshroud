@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-atlas/README.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
+community: "Community 1686"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_1686
 ---
 
 # Atlas — Curriculum Architect
@@ -17,4 +17,4 @@ tags:
 - [[Usage_72]] - `contains` [EXTRACTED]
 - [[openclawskillsi-atlasREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_1686

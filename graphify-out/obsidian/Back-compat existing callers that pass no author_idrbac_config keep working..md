@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "TestUserMemoryWriteACL"
+community: "Community 31"
 location: "L200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestUserMemoryWriteACL
+  - community/Community_31
 ---
 
 # Back-compat: existing callers that pass no author_id/rbac_config keep working.
 
 ## Connections
-- [[dot-test_legacy_no_author_write_still_appends()]] - `rationale_for` [EXTRACTED]
+- [[.test_legacy_no_author_write_still_appends()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestUserMemoryWriteACL
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

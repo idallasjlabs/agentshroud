@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "telegram_egress_notify.py"
+community: "Community 1317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_egress_notifypy
+  - community/Community_1317
 ---
 
 # BaseException
@@ -15,4 +15,4 @@ tags:
 - [[_is_stale_callback_error()]] - `references` [EXTRACTED]
 - [[_is_stale_edit_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_egress_notifypy
+#graphify/code #graphify/EXTRACTED #community/Community_1317

@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/sec-defense.md"
 type: "document"
-community: "Community 1332"
+community: "Community 893"
 location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1332
+  - community/Community_893
 ---
 
 # Audit Procedure
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 Configuration Audit_4]] - `contains` [EXTRACTED]
 - [[Phase 5 Steve Hay's Specific Probes_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1332
+#graphify/document #graphify/EXTRACTED #community/Community_893

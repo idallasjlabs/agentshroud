@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "rationale"
-community: "lifespan.py"
+community: "Community 89"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_89
 ---
 
 # Attach BufferHandler to the root agentshroud logger.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[install_log_handler()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_89

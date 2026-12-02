@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "TestBotIdIsolationInSharedMemory"
+community: "Community 1246"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestBotIdIsolationInSharedMemory
+  - community/Community_1246
 ---
 
 # BT-H4 (reverse): Writing to Hermes workspace does not bleed into OpenClaw.
 
 ## Connections
-- [[dot-test_hermes_memory_write_does_not_appear_in_openclaw_memory()]] - `rationale_for` [EXTRACTED]
+- [[.test_hermes_memory_write_does_not_appear_in_openclaw_memory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestBotIdIsolationInSharedMemory
+#graphify/rationale #graphify/EXTRACTED #community/Community_1246

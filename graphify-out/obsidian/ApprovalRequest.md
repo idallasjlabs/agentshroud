@@ -1,37 +1,37 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 0"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_0
 ---
 
 # ApprovalRequest
 
 ## Connections
-- [[dot-_build_group_reply_text()]] - `references` [EXTRACTED]
-- [[dot-_build_owner_dm_text()]] - `references` [EXTRACTED]
-- [[dot-request()_1]] - `calls` [EXTRACTED]
-- [[dot-route_approval()]] - `references` [EXTRACTED]
-- [[dot-submit()]] - `references` [EXTRACTED]
-- [[dot-submit()_1]] - `references` [EXTRACTED]
-- [[dot-test_both_owner_dm_and_group_notified()]] - `calls` [EXTRACTED]
-- [[dot-test_concurrent_submit_and_decide()]] - `calls` [EXTRACTED]
-- [[dot-test_dm_approval_no_group_side_effect()]] - `calls` [EXTRACTED]
-- [[dot-test_dm_approval_routes_only_to_owner()]] - `calls` [EXTRACTED]
-- [[dot-test_double_decide_raises()]] - `calls` [EXTRACTED]
-- [[dot-test_expired_request_cannot_be_decided()]] - `calls` [EXTRACTED]
-- [[dot-test_get_pending_expires_stale()]] - `calls` [EXTRACTED]
-- [[dot-test_group_chat_receives_thread_reply()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_dm_contains_action_type()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_dm_references_group_chat_id()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_receives_dm_for_group_approval()]] - `calls` [EXTRACTED]
-- [[dot-test_route_approval_auto_detects_group_context()]] - `calls` [EXTRACTED]
-- [[dot-test_router_works_without_send_fn()]] - `calls` [EXTRACTED]
-- [[dot-test_timeout_auto_deny()]] - `calls` [EXTRACTED]
+- [[._build_group_reply_text()]] - `references` [EXTRACTED]
+- [[._build_owner_dm_text()]] - `references` [EXTRACTED]
+- [[.request()_1]] - `calls` [EXTRACTED]
+- [[.route_approval()]] - `references` [EXTRACTED]
+- [[.submit()]] - `references` [EXTRACTED]
+- [[.submit()_1]] - `references` [EXTRACTED]
+- [[.test_both_owner_dm_and_group_notified()]] - `calls` [EXTRACTED]
+- [[.test_concurrent_submit_and_decide()]] - `calls` [EXTRACTED]
+- [[.test_dm_approval_no_group_side_effect()]] - `calls` [EXTRACTED]
+- [[.test_dm_approval_routes_only_to_owner()]] - `calls` [EXTRACTED]
+- [[.test_double_decide_raises()]] - `calls` [EXTRACTED]
+- [[.test_expired_request_cannot_be_decided()]] - `calls` [EXTRACTED]
+- [[.test_get_pending_expires_stale()]] - `calls` [EXTRACTED]
+- [[.test_group_chat_receives_thread_reply()]] - `calls` [EXTRACTED]
+- [[.test_owner_dm_contains_action_type()]] - `calls` [EXTRACTED]
+- [[.test_owner_dm_references_group_chat_id()]] - `calls` [EXTRACTED]
+- [[.test_owner_receives_dm_for_group_approval()]] - `calls` [EXTRACTED]
+- [[.test_route_approval_auto_detects_group_context()]] - `calls` [EXTRACTED]
+- [[.test_router_works_without_send_fn()]] - `calls` [EXTRACTED]
+- [[.test_timeout_auto_deny()]] - `calls` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[EdgeApprovals]] - `uses` [INFERRED]
@@ -87,4 +87,4 @@ tags:
 - [[test_submit_approval_request()]] - `uses` [INFERRED]
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_0
