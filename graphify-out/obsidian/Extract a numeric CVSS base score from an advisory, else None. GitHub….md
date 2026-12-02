@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "sync-cve-registry.py"
+community: "Community 64"
 location: "L418"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/Community_64
 ---
 
 # Extract a numeric CVSS base score from an advisory, else None. GitHub…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_ghsa_cvss_score()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_64

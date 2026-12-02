@@ -1,20 +1,20 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
+community: "Community 59"
 location: "L905"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # FakeTransport
 
 ## Connections
-- [[dot-ok()_2]] - `method` [EXTRACTED]
-- [[dot-request()_2]] - `method` [EXTRACTED]
-- [[dot-with()]] - `method` [EXTRACTED]
+- [[.ok()_2]] - `method` [EXTRACTED]
+- [[.request()_2]] - `method` [EXTRACTED]
+- [[.with()]] - `method` [EXTRACTED]
 - [[HttpResponse]] - `references` [EXTRACTED]
 - [[HttpTransport]] - `implements` [EXTRACTED]
 - [[Method_1]] - `references` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[Vec]] - `references` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "app"
+community: "Community 29"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_29
 ---
 
 # External uptime monitors (e.g. UptimeRobot) probe with HEAD; a 405 makes a…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_health_supports_head()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/Community_29

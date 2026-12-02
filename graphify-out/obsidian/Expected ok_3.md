@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 724"
-location: "L119"
+community: "Community 422"
+location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_422
 ---
 
 # Expected: "ok"
 
 ## Connections
-- [[i-tw.agent]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-tw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_422

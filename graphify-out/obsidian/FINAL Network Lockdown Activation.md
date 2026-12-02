@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
-community: "Plan: AgentShroud Security Hardening — Real Agent Containment"
+community: "Community 196"
 location: "L228"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment
+  - community/Community_196
 ---
 
 # FINAL: Network Lockdown Activation
@@ -19,4 +19,4 @@ tags:
 - [[Verification_5]] - `contains` [EXTRACTED]
 - [[Verification_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment
+#graphify/document #graphify/EXTRACTED #community/Community_196

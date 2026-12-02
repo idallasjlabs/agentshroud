@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "FalcoAlertWatcher"
+community: "Community 177"
 location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_177
 ---
 
 # Extend AGENTSHROUD_RULES with bot-specific name prefixes. Called at gateway…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[configure_rules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/rationale #graphify/EXTRACTED #community/Community_177

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 685"
-location: "L307"
+community: "Community 405"
+location: "L311"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_685
+  - community/Community_405
 ---
 
 # Export and Sharing Conventions
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_685
+#graphify/document #graphify/EXTRACTED #community/Community_405

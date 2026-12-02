@@ -1,16 +1,13 @@
 ---
 source_file: ""
 type: "code"
-community: "TokenValidator"
+community: "Community 2701"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/Community_2701
 ---
 
 # Exception
 
-## Connections
-- [[TokenError]] - `inherits` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/Community_2701

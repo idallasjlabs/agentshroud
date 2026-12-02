@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "rationale"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L455"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # Fetch a single queue item by ID.
 
 ## Connections
-- [[dot-get_item()_1]] - `rationale_for` [EXTRACTED]
+- [[.get_item()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

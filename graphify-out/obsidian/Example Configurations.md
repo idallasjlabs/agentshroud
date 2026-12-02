@@ -1,17 +1,17 @@
 ---
-source_file: "README.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "AgentShroud™ README"
-location: "L467"
+community: "Community 1731"
+location: "L617"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_README
+  - community/Community_1731
 ---
 
 # Example Configurations
 
 ## Connections
-- [[AgentShroud™ README]] - `contains` [EXTRACTED]
+- [[Configuration Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_README
+#graphify/document #graphify/EXTRACTED #community/Community_1731

@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 58"
-location: "L107"
+community: "Community 440"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_440
 ---
 
 # Expected: [INFO] Re-queued 3 jobs
 
 ## Connections
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_195]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-tw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_440

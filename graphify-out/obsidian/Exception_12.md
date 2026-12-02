@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeCallPipeline"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/Community_3
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_Denied]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_3

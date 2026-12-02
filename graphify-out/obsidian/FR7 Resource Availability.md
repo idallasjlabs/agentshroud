@@ -1,11 +1,11 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "concept"
-community: "IEC 62443 Compliance Matrix — AgentShroud"
+community: "Community 258"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IEC_62443_Compliance_Matrix__AgentShroud
+  - community/Community_258
 ---
 
 # FR7: Resource Availability
@@ -14,4 +14,4 @@ tags:
 - [[backup-bot-memory.sh]] - `references` [EXTRACTED]
 - [[iec-62443-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud
+#graphify/concept #graphify/EXTRACTED #community/Community_258

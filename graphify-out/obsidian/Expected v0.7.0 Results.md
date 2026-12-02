@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/live-assessment-results.md"
 type: "document"
-community: "v0.6.0 Baseline Results"
+community: "Community 998"
 location: "L95"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/v060_Baseline_Results
+  - community/Community_998
 ---
 
 # Expected v0.7.0 Results
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v0.7.0 Remediation (In Progress)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/v060_Baseline_Results
+#graphify/document #graphify/EXTRACTED #community/Community_998

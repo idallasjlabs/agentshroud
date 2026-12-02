@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/reviews/blue-team-audit-v0.7.0.md"
+source_file: "docs/planning/recovery/RECOVERY_PLAN.md"
 type: "document"
-community: "AgentShroud v0.7.0 - Blue Team Security Audit Report"
-location: "L8"
+community: "Community 768"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v070_-_Blue_Team_Security_Audit_Report
+  - community/Community_768
 ---
 
-# Executive Summary
+# EXECUTIVE SUMMARY
 
 ## Connections
-- [[AgentShroud v0.7.0 - Blue Team Security Audit Report]] - `contains` [EXTRACTED]
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - `contains` [EXTRACTED]
+- [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070_-_Blue_Team_Security_Audit_Report
+#graphify/document #graphify/EXTRACTED #community/Community_768

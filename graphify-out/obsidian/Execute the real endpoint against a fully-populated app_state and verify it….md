@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "Community 71"
 location: "L193"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_71
 ---
 
 # Execute the real endpoint against a fully-populated app_state and verify it…
 
 ## Connections
-- [[dot-test_endpoint_reports_no_key_collisions_and_high_total()]] - `rationale_for` [EXTRACTED]
+- [[.test_endpoint_reports_no_key_collisions_and_high_total()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_71
