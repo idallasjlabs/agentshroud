@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "DeceptionDetection"
+community: "Community 942"
 location: "L428"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DeceptionDetection
+  - community/Community_942
 ---
 
 # Test basic detection result creation.
 
 ## Connections
-- [[dot-test_basic_detection()]] - `rationale_for` [EXTRACTED]
+- [[.test_basic_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DeceptionDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_942

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "app"
+community: "Community 18"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_18
 ---
 
 # Test MCP proxy endpoint basic functionality.
 
 ## Connections
-- [[dot-test_mcp_proxy_endpoint()]] - `rationale_for` [EXTRACTED]
+- [[.test_mcp_proxy_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/Community_18

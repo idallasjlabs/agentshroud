@@ -1,18 +1,18 @@
 ---
 source_file: ".agents/skills/i-ti/SKILL.md"
 type: "document"
-community: "Technical Illustrator (i-ti)"
+community: "Community 977"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_i-ti
+  - community/Community_977
 ---
 
 # Technical Illustrator (i-ti)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
 - [[Mindmap Architect (MM)]] - `references` [EXTRACTED]
 - [[Purpose_174]] - `contains` [EXTRACTED]
 - [[Purpose_175]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[Usage_130]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti
+#graphify/document #graphify/EXTRACTED #community/Community_977

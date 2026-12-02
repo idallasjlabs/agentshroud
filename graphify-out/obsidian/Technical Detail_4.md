@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-pr.md"
 type: "document"
-community: "Community 1960"
+community: "Community 1339"
 location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1960
+  - community/Community_1339
 ---
 
 # Technical Detail
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Content Requirements_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1960
+#graphify/document #graphify/EXTRACTED #community/Community_1339

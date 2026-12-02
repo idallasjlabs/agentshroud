@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "rationale"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # Telegram update replay buffer — SQLite WAL, bot-agnostic. Records every…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[telegram_replay.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_121

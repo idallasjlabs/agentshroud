@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "Community 129"
 location: "L281"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_129
 ---
 
 # Take screenshot and save to audit directory
 
 ## Connections
-- [[dot-_take_screenshot()_2]] - `rationale_for` [EXTRACTED]
+- [[._take_screenshot()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/Community_129

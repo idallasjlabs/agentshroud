@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: ".test_cleanup_abandoned_directories"
+community: "Community 34"
 location: "L224"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_cleanup_abandoned_directories
+  - community/Community_34
 ---
 
 # Test cleanup of abandoned user directories.
 
 ## Connections
-- [[dot-test_cleanup_abandoned_directories()]] - `rationale_for` [EXTRACTED]
+- [[.test_cleanup_abandoned_directories()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_cleanup_abandoned_directories
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

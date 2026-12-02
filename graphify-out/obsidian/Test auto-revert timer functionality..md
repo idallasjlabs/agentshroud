@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "ModeRequest"
+community: "Community 1171"
 location: "L423"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ModeRequest
+  - community/Community_1171
 ---
 
 # Test auto-revert timer functionality.
 
 ## Connections
-- [[dot-test_auto_revert_timer_logic()]] - `rationale_for` [EXTRACTED]
+- [[.test_auto_revert_timer_logic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ModeRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_1171

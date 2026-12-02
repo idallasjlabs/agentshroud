@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "test_approval_hardening.py"
+community: "Community 1095"
 location: "L450"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_approval_hardeningpy
+  - community/Community_1095
 ---
 
 # Test DeniedRequest dataclass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDeniedRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_approval_hardeningpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1095

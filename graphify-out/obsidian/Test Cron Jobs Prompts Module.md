@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_cron_jobs_prompts.py"
 type: "code"
-community: "Test Cron Jobs Prompts Module"
+community: "Community 2728"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Test_Cron_Jobs_Prompts_Module
+  - community/Community_2728
 ---
 
 # Test Cron Jobs Prompts Module
 
-#graphify/code #graphify/EXTRACTED #community/Test_Cron_Jobs_Prompts_Module
+#graphify/code #graphify/EXTRACTED #community/Community_2728

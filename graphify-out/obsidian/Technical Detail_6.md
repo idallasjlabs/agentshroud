@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
+source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 962"
-location: "L21"
+community: "Community 1277"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_962
+  - community/Community_1277
 ---
 
 # Technical Detail
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Content Requirements_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_962
+#graphify/document #graphify/EXTRACTED #community/Community_1277

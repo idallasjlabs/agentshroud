@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "rationale"
-community: "TestMultilingualInjection"
+community: "Community 210"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultilingualInjection
+  - community/Community_210
 ---
 
 # Test Japanese injection detection.
 
 ## Connections
-- [[dot-test_tier1_japanese_injection()]] - `rationale_for` [EXTRACTED]
+- [[.test_tier1_japanese_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultilingualInjection
+#graphify/rationale #graphify/EXTRACTED #community/Community_210

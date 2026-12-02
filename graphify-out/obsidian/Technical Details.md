@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "Technical Details"
+community: "Community 1933"
 location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Details
+  - community/Community_1933
 ---
 
 # Technical Details
@@ -17,4 +17,4 @@ tags:
 - [[Files]] - `contains` [EXTRACTED]
 - [[Security Features]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Details
+#graphify/document #graphify/EXTRACTED #community/Community_1933

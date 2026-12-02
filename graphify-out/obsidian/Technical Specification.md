@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/apollo.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 906"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_906
 ---
 
 # Technical Specification
@@ -21,4 +21,4 @@ tags:
 - [[Script Parsing]] - `contains` [EXTRACTED]
 - [[Voice Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_906

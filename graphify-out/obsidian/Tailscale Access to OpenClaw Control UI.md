@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TAILSCALE_SETUP.md"
 type: "document"
-community: "docs/README.md"
+community: "Community 508"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docs/READMEmd
+  - community/Community_508
 ---
 
 # Tailscale Access to OpenClaw Control UI
@@ -20,4 +20,4 @@ tags:
 - [[Tailscale ACLs (Recommended)]] - `contains` [EXTRACTED]
 - [[Verification_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docs/READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_508
