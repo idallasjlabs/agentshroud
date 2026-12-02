@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "LLMProxy"
+community: "Community 20"
 location: "L1991"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/Community_20
 ---
 
 # Filter buffered SSE-like streaming responses for XML/credential leaks and…
 
 ## Connections
-- [[dot-_filter_outbound_streaming()]] - `rationale_for` [EXTRACTED]
+- [[._filter_outbound_streaming()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/LLMProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_20

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/trivy_report.py.md"
 type: "document"
-community: "trivy_report.py"
+community: "Community 936"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trivy_reportpy
+  - community/Community_936
 ---
 
 # Function Details
@@ -18,4 +18,4 @@ tags:
 - [[save_report(report, log_dir)_1]] - `contains` [EXTRACTED]
 - [[trivy_report.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trivy_reportpy
+#graphify/document #graphify/EXTRACTED #community/Community_936

@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-mc/SKILL.md"
 type: "concept"
-community: "Hermes Dev Workflow (HDEV) Skill"
+community: "Community 976"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Hermes_Dev_Workflow_HDEV_Skill
+  - graphify/INFERRED
+  - community/Community_976
 ---
 
 # GSDE&G SDLC Lifecycle (Plan-TDD-QA-CR-PR-CI-Deploy)
@@ -14,4 +14,4 @@ tags:
 - [[GIT-GUARD Skill]] - `conceptually_related_to` [INFERRED]
 - [[GSDE&G Development Master Checklist Skill]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hermes_Dev_Workflow_HDEV_Skill
+#graphify/concept #graphify/INFERRED #community/Community_976

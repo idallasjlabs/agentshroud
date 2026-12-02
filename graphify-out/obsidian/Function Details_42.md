@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
 type: "document"
-community: "browser_security.py"
+community: "Community 903"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/browser_securitypy
+  - community/Community_903
 ---
 
 # Function Details
@@ -19,4 +19,4 @@ tags:
 - [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - `contains` [EXTRACTED]
 - [[browser_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/browser_securitypy
+#graphify/document #graphify/EXTRACTED #community/Community_903

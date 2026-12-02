@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "rationale"
-community: "LogSanitizer"
+community: "Community 78"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/Community_78
 ---
 
 # Filter log record, sanitizing sensitive content.
 
 ## Connections
-- [[dot-filter()_1]] - `rationale_for` [EXTRACTED]
+- [[.filter()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/LogSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_78

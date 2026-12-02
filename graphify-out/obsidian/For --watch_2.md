@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/graphify/references/add-watch.md"
 type: "document"
-community: "graphify reference: extra exports and benchmark"
+community: "Community 419"
 location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/Community_419
 ---
 
 # For --watch
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[graphify reference add a URL and watch a folder_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/document #graphify/EXTRACTED #community/Community_419

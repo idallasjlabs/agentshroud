@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "Community 133"
 location: "L294"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_133
 ---
 
 # Fill a single form field Security: Risk classification, approval for sensitive…
 
 ## Connections
-- [[dot-fill_field()_3]] - `rationale_for` [EXTRACTED]
+- [[.fill_field()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/Community_133

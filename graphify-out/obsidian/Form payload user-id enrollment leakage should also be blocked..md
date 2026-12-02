@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOutboundPipelineIntegration"
+community: "Community 52"
 location: "L1306"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/Community_52
 ---
 
 # Form payload user-id enrollment leakage should also be blocked.
 
 ## Connections
-- [[dot-test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()]] - `rationale_for` [EXTRACTED]
+- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/rationale #graphify/EXTRACTED #community/Community_52

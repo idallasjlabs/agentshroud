@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
 type: "document"
-community: "trust_manager.py"
+community: "Community 708"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/trust_managerpy
+  - community/Community_708
 ---
 
 # Function Details
@@ -19,4 +19,4 @@ tags:
 - [[TrustManager.is_action_allowed(agent_id, action)]] - `contains` [EXTRACTED]
 - [[trust_manager.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/trust_managerpy
+#graphify/document #graphify/EXTRACTED #community/Community_708

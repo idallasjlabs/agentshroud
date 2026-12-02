@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 35"
 location: "L1083"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_35
 ---
 
 # Form caption field should be filtered the same as text/draft/message fields.
 
 ## Connections
-- [[dot-test_collaborator_form_caption_tool_payload_is_normalized()]] - `rationale_for` [EXTRACTED]
+- [[.test_collaborator_form_caption_tool_payload_is_normalized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_35
