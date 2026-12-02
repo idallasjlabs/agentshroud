@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 966
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Constraints_7]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Content Requirements_7]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Header_7]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Objective_14]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Role_279]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[SKILL_179]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Safety_7]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Skill Pull Request (PR) Generator_7]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
-- [[Technical Detail_7]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
+- [[1. Summary line_1]] - document - reports/upgrade-2026-11-22.md
+- [[2. Environment mapping_1]] - document - reports/upgrade-2026-11-22.md
+- [[3b. Not updated this run — plan for the week_1]] - document - reports/upgrade-2026-11-22.md
+- [[7. Rollback]] - document - reports/upgrade-2026-11-22.md
+- [[Attempt 1 of dev apply (0118-0142) — exit 30, rolled back automatically]] - document - reports/upgrade-2026-11-22.md
+- [[Attempt 3 of dev apply (0400-0449) — exit 40, rolled back — ROOT CAUSE self-inflicted state downgrade]] - document - reports/upgrade-2026-11-22.md
+- [[Attempt 4 of dev apply (0504-0600) — exit 0, PASS]] - document - reports/upgrade-2026-11-22.md
+- [[Conduit plugin (conduit_push) — HELD BACK (stays 0.58.0 @ f56bbb963f01, wanted 0.193.2 @ ff7734190d44)]] - document - reports/upgrade-2026-11-22.md
+- [[Inventory — tool pins vs upstream (2026-11-22, cited commands `gh release list -R repo --exclude-pre-releases --limit 1`, `npm view openclaw version`)]] - document - reports/upgrade-2026-11-22.md
+- [[OpenClaw 2026.11.3 - 2026.11.6 — HELD BACK (stays 2026.11.3)]] - document - reports/upgrade-2026-11-22.md
+- [[Preflight incident (0100-0118)]] - document - reports/upgrade-2026-11-22.md
+- [[Sunday Upgrade 2026-11-22 (DEV run, account `agentshroud-bot`)]] - document - reports/upgrade-2026-11-22.md
+- [[Upstream discovery (010x, `scriptsdiscover_upstream_versions.py`)]] - document - reports/upgrade-2026-11-22.md
+- [[upgrade-2026-11-22]] - document - reports/upgrade-2026-11-22.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +29,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_966
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Skill Pull Request (PR) Generator_7]] - degree 6, connects to 1 community

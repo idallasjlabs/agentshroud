@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 769
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Conditional memory writes (memoryYYYY-MM-DD.md, MEMORY.md)]] - concept - skills/openclaw/healthcheck/SKILL.md
-- [[Core rules]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Logging and audit trail]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Memory writes (conditional)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[OpenClaw Host Hardening]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[OpenClaw command accuracy]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Overview_32]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Periodic checks]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Required confirmations (always)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Required prompt to schedule (always)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[SKILL_222]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Stable-named cron scheduling for periodic audits]] - concept - skills/openclaw/healthcheck/SKILL.md
-- [[openclaw security audit command family]] - concept - skills/openclaw/healthcheck/SKILL.md
+- [[06-outbound-info-filter]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Constraints_6]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Evidence]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Implement gateway-level outbound information filtering module]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Problem_3]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Relationship to chunk 00-information-disclosure]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Remediation_1]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Root Cause_2]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Severity_2]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 1 Create the Outbound Information Filter module]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 2 Define deny-list patterns]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 3 Implement the filter engine]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 4 Configure per-trust-level disclosure rules]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 5 Add response classification for high-density matches]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 6 Integrate with the PII Sanitizer pipeline]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Step 7 Add the module to gateway configuration]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Verification_12]] - document - docs/planning/redteam/06-outbound-info-filter.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +32,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_769
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 923]]
-- 1 edge to [[_COMMUNITY_Community 1103]]
-
-## Top bridge nodes
-- [[OpenClaw Host Hardening]] - degree 9, connects to 1 community
-- [[Stable-named cron scheduling for periodic audits]] - degree 3, connects to 1 community

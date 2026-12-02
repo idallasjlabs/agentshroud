@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 878
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Guardrails_29]] - document - .opencode/agents/i-hdev.md
-- [[Invocation_17]] - document - .opencode/agents/i-hdev.md
-- [[Jira ticket — every development batch gets one_10]] - document - .opencode/agents/i-hdev.md
-- [[Mode A — Single task_10]] - document - .opencode/agents/i-hdev.md
-- [[Mode B — Comprehensive review sweep_12]] - document - .opencode/agents/i-hdev.md
-- [[Reviewers and fixer available to you_10]] - document - .opencode/agents/i-hdev.md
-- [[Role_196]] - document - .opencode/agents/i-hdev.md
-- [[Skill Hermes Dev Workflow (HDEV)_5]] - document - .opencode/agents/i-hdev.md
-- [[Step 1 — Sync and confirm clean state_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 10 — Notify the owner_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 12 — Clean up_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 2 — Create a branch + worktree_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 2b — Create the Jira ticket_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 3 — Write and edit code_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 4 — Test and lint_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 5 — Multi-LLM review_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 6 — Build and validate containers_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 7 — Update documentation and website_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 8 — Update the knowledge graph_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 9 — Push and open the PR_10]] - document - .opencode/agents/i-hdev.md
-- [[Step 9b — Update the Jira ticket with the PR link_10]] - document - .opencode/agents/i-hdev.md
-- [[Tools you have for this workflow_10]] - document - .opencode/agents/i-hdev.md
-- [[i-hdev_3]] - document - .opencode/agents/i-hdev.md
+- [[.test_argv_shape()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_custom_user()]] - code - gateway/tests/test_multi_host_test.py
+- [[Build the ssh argv for a host. Non-interactive, fail-fast on connect.…]] - rationale - gateway/tools/multi_host_test.py
+- [[Describe exactly what would run, without executing anything.]] - rationale - gateway/tools/multi_host_test.py
+- [[Enum_4]] - code
+- [[HostStatus]] - code - gateway/tools/multi_host_test.py
+- [[Outcome classification for a single host.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestBuildSshArgv]] - code - gateway/tests/test_multi_host_test.py
+- [[Turn argparse REMAINDER tokens into a command string. Drops a leading ``--``…]] - rationale - gateway/tools/multi_host_test.py
+- [[_dry_run_report()]] - code - gateway/tools/multi_host_test.py
+- [[_resolve_command()]] - code - gateway/tools/multi_host_test.py
+- [[_run()_1]] - code - gateway/tools/multi_host_test.py
+- [[build_ssh_argv()]] - code - gateway/tools/multi_host_test.py
+- [[multi_host_test.py]] - code - gateway/tools/multi_host_test.py
+- [[str_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +30,19 @@ members: 24
 TABLE source_file, type FROM #community/Community_878
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 877]]
+- 5 edges to [[_COMMUNITY_Community 666]]
+- 4 edges to [[_COMMUNITY_Community 587]]
+- 3 edges to [[_COMMUNITY_Community 399]]
+- 2 edges to [[_COMMUNITY_Community 1028]]
+- 1 edge to [[_COMMUNITY_Community 1169]]
+- 1 edge to [[_COMMUNITY_Community 1409]]
+
+## Top bridge nodes
+- [[multi_host_test.py]] - degree 15, connects to 7 communities
+- [[HostStatus]] - degree 10, connects to 4 communities
+- [[build_ssh_argv()]] - degree 7, connects to 1 community
+- [[_dry_run_report()]] - degree 4, connects to 1 community
+- [[TestBuildSshArgv]] - degree 3, connects to 1 community

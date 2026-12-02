@@ -1,99 +1,72 @@
 ---
 type: community
-members: 86
+members: 59
 ---
 
 # Community 88
 
-**Members:** 86 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[.__init__()_81]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.__post_init__()_3]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[._missing_()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[._propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[._shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.get_incidents()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[.test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_bot_without_registered_trust_manager_is_skipped()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_critical_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_default_policy_is_sane()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_empty_ledger_has_no_incidents()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_fraction_above_one_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_from_string()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_get_incidents_by_source()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_get_incidents_with_limit()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_high_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incident_limit_retained()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incident_record_fields()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_incidents_are_recorded()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_invalid_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_low_severity_not_propagated()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_medium_severity_propagates_to_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_no_self_propagation()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_non_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_ordering()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_propagated_to_is_empty_for_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_propagation_registers_unregistered_peer_agent()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_register_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_register_peer_is_bidirectional_by_default()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_unregistered_bot_has_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_zero_decay_fraction_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[.test_zero_max_depth_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[A single cross-bot incident recorded in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[An incident on openclaw should not re-apply to openclaw via the ledger.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[BotIncidentSeverity]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Build a ledger where every bot in bot_ids is a mutual peer of         every ot]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Configuration for how incidents decay peer trust scores.      Attributes]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[CrossBotTrustLedger_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Default propagation policy.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[End-to-end a real incident on bot A decays trust on bots B and C         in a 3]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[IncidentRecord]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Log an incident and propagate trust decay to registered peers.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Ordered severity levels for cross-bot incidents.      Values map to IEC 62443 SL]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Peer agent not registered in TrustManager should be auto-registered.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Propagation to a peer with no registered TrustManager must not raise.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Register bot_b as a peer of bot_a.          Args             bot_a Source bot]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return incidents, optionally filtered by source bot.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Shared trust decay channel for multi-bot deployments.      Usage          ledg]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[TestBotIncidentSeverity]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestCrossBotTrustLedgerConstruction]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestGetIncidentsLimit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestIncidentAudit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestIncidentPropagation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestTrustDecayPolicyValidation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TrustDecayPolicy]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[TrustDecayPolicy_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TrustManager]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[TrustManager_3]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[build_full_mesh N-agent-scalable topology construction.      Adding a 3rd4thN]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[cross_bot_trust_ledger.py]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[hermes_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[ledger()_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[openclaw_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[policy()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[test_cross_bot_trust_ledger.py]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[._apply_outbound_model_error_rewrites()]] - code - gateway/proxy/telegram_proxy.py
+- [[._build_ack_only_updates()]] - code - gateway/proxy/telegram_proxy.py
+- [[._collaborator_safe_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._escape_pii_placeholders()]] - code - gateway/proxy/telegram_proxy.py
+- [[._extract_embedded_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
+- [[._filter_outbound()]] - code - gateway/proxy/telegram_proxy.py
+- [[._filter_outbound_multipart()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_outbound_tool_calls()]] - code - gateway/proxy/telegram_proxy.py
+- [[._html_tags_balanced()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_boundary()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_get_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_replace_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._parse_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
+- [[._quarantine_outbound_block()]] - code - gateway/proxy/telegram_proxy.py
+- [[._redact_owner_ids()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_text_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._scan_outbound_text()]] - code - gateway/proxy/telegram_proxy.py
+- [[._set_outbound_block_cascade()]] - code - gateway/proxy/telegram_proxy.py
+- [[._strip_collaborator_html_markup()]] - code - gateway/proxy/telegram_proxy.py
+- [[._strip_json_fence()]] - code - gateway/proxy/telegram_proxy.py
+- [[._suppress_duplicate_system_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._trigger_web_fetch_approval()]] - code - gateway/proxy/telegram_proxy.py
+- [[._trigger_web_search_log()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_collaborator_safe_notice_maps_internal_network_probe_to_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_safe_notice_maps_metadata_probe_to_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_safe_notice_maps_obfuscated_probe_to_scope_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_safe_notice_uses_canonical_header_with_blank_line()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_resolve_text_field_prefers_first_non_empty_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Activate per-chat cascade window to prevent streaming-fragment leak-through.…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Any_5]] - code
+- [[Collaborator-safe notices must use the canonical protected header format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Concise collaborator-safe reason text without internal leakage.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Core outbound security scan shared by JSON, form, and multipart branches. Runs…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Extract a non-file text field value from a multipartform-data body.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Extract the boundary token from a multipart Content-Type header.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Filter multipartform-data outbound bodies (sendPhotosendDocument). Text parts…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Filter outbound bot messages (sendMessage, etc.).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Find first embedded tool-call JSON object inside arbitrary text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[HTML-escape PII redaction placeholders so they render as literal text instead…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Intercept leaked raw tool-call JSON in outbound text. Shared by the JSON and…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Log a web_search egress event with user attribution when raw JSON leaks.…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Parse leaked model tool-call JSON blobs (e.g. {'name' 'NO_REPLY', ...}).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Persist blocked outbound messages for admin review.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Queue an interactive egress approval when raw web_fetch JSON leaks.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Redact the owner's Telegram user ID from collaborator-bound text. Strips the ID…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Remove Telegram HTML formatting tags from collaborator outbound text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Replace a non-file text field value in a multipartform-data body. Only the…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Result of the shared outbound text security scan. processed a scan path…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True only when every Telegram-supported HTML open tag has a matching…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Rewrite raw modelruntime error texts to actionable user-facing messages. Pure…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Strip optional markdown json fences around model output.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Suppress repeated startupshutdown system notices in short windows.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestOutboundTextFieldResolution]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for outbound text field resolution helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
+- [[_canonical_notice()]] - code - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,19 +76,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 11]]
-- 15 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 36 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 99]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 941]]
+- 1 edge to [[_COMMUNITY_Community 431]]
+- 1 edge to [[_COMMUNITY_Community 574]]
 
 ## Top bridge nodes
-- [[BotIncidentSeverity]] - degree 25, connects to 5 communities
-- [[CrossBotTrustLedger]] - degree 38, connects to 3 communities
-- [[cross_bot_trust_ledger.py]] - degree 6, connects to 2 communities
-- [[CrossBotTrustLedger_1]] - degree 26, connects to 1 community
-- [[TrustManager_3]] - degree 25, connects to 1 community
+- [[._trigger_web_fetch_approval()]] - degree 9, connects to 5 communities
+- [[._filter_outbound()]] - degree 19, connects to 4 communities
+- [[._collaborator_safe_notice()]] - degree 18, connects to 3 communities
+- [[._filter_outbound_multipart()]] - degree 12, connects to 3 communities
+- [[._trigger_web_search_log()]] - degree 6, connects to 3 communities

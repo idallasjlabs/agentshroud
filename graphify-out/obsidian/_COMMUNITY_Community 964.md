@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 964
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Branch Naming_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Commit Messages  (Conventional Commits)_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Emergency Hotfix_14]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Mandatory Workflow  (10 steps)_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Protected Branch_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[REFUSE These_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Role_266]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[SKILL_158]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_7]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
+- [[1. Summary line_5]] - document - reports/upgrade-2026-09-20-dev.md
+- [[2. Environment mapping_4]] - document - reports/upgrade-2026-09-20-dev.md
+- [[3. Upgrade table_3]] - document - reports/upgrade-2026-09-20-dev.md
+- [[4. Security findings_3]] - document - reports/upgrade-2026-09-20-dev.md
+- [[5. Verification evidence_3]] - document - reports/upgrade-2026-09-20-dev.md
+- [[6. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-20-dev.md
+- [[7. Rollback instructions_3]] - document - reports/upgrade-2026-09-20-dev.md
+- [[8. Time spent_3]] - document - reports/upgrade-2026-09-20-dev.md
+- [[AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-09-20-dev.md
+- [[Appendix Detailed preflighttroubleshooting log]] - document - reports/upgrade-2026-09-20-dev.md
+- [[DockerColima health]] - document - reports/upgrade-2026-09-20-dev.md
+- [[Git hygiene]] - document - reports/upgrade-2026-09-20-dev.md
+- [[Host-level network restriction on PythonNode (found during discovery, workaround applied)]] - document - reports/upgrade-2026-09-20-dev.md
+- [[Status ABORTED — 90-minute time budget exceeded during preflightdiscovery. Dev stack healthy, nothing builtdeployed. Prod untouched.]] - document - reports/upgrade-2026-09-20-dev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[Skill Git Workflow Guardian (GIT-GUARD)_7]] - degree 9, connects to 1 community
+- [[AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account agentshroud-bot)]] - degree 11, connects to 1 community

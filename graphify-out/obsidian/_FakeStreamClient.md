@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "_FakeStreamClient"
+community: "Community 1591"
 location: "L1431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeStreamClient
+  - community/Community_1591
 ---
 
 # _FakeStreamClient
 
 ## Connections
-- [[dot-__aenter__()_1]] - `method` [EXTRACTED]
-- [[dot-__aexit__()_1]] - `method` [EXTRACTED]
-- [[dot-__init__()_75]] - `method` [EXTRACTED]
-- [[dot-stream()]] - `method` [EXTRACTED]
+- [[.__aenter__()_1]] - `method` [EXTRACTED]
+- [[.__aexit__()_1]] - `method` [EXTRACTED]
+- [[.__init__()_74]] - `method` [EXTRACTED]
+- [[.stream()]] - `method` [EXTRACTED]
 - [[Stands in for httpx.AsyncClient inside LLMProxy._stream().]] - `rationale_for` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeStreamClient
+#graphify/code #graphify/EXTRACTED #community/Community_1591

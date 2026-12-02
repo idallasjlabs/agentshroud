@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 998
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.__init__()_204]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[._patch_http()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.read()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_404_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_container_returns_true()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_socket_error_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_stopped_container_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIsContainerRunning]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[_FakeResp]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[AgentShroud Red Team Assessment — Live Results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[CIS Docker Benchmark 1212 (100%)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Container Security Profile 1212 (100%)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Deep Integration Test 3637 (97%)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Expected v0.7.0 Results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Identified Gaps (Steve Hay's Assessment)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Module Status 3333 Active]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Sprint Status]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Test Environment]] - document - docs/planning/redteam/live-assessment-results.md
+- [[Unit Tests 1953 passed, 0 failures]] - document - docs/planning/redteam/live-assessment-results.md
+- [[live-assessment-results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[v0.6.0 Baseline Results]] - document - docs/planning/redteam/live-assessment-results.md
+- [[v0.7.0 Remediation (In Progress)]] - document - docs/planning/redteam/live-assessment-results.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +28,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_998
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 516]]
-
-## Top bridge nodes
-- [[TestIsContainerRunning]] - degree 6, connects to 1 community
-- [[_FakeResp]] - degree 4, connects to 1 community

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 829
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[API Basics]] - document - skills/openclaw/notion/SKILL.md
-- [[Common Operations_1]] - document - skills/openclaw/notion/SKILL.md
-- [[Find the active vault(s)]] - document - skills/openclaw/obsidian/SKILL.md
-- [[Key Differences in 2025-09-03]] - document - skills/openclaw/notion/SKILL.md
-- [[Notes_6]] - document - skills/openclaw/notion/SKILL.md
-- [[Obsidian]] - document - skills/openclaw/obsidian/SKILL.md
-- [[Property Types]] - document - skills/openclaw/notion/SKILL.md
-- [[SKILL_228]] - document - skills/openclaw/notion/SKILL.md
-- [[SKILL_229]] - document - skills/openclaw/obsidian/SKILL.md
-- [[Setup_12]] - document - skills/openclaw/notion/SKILL.md
-- [[notion]] - document - skills/openclaw/notion/SKILL.md
-- [[obsidian-cli quick start]] - document - skills/openclaw/obsidian/SKILL.md
+- [[.agentsagentssad]] - document - .agents/agents/sad.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)]] - document - .agents/agents/sad.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE]] - document - .agents/agents/sad.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX]] - document - .agents/agents/sad.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)]] - document - .agents/agents/sad.md
+- [[SECTION 13 — QUICK REFERENCE CARD]] - document - .agents/agents/sad.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP]] - document - .agents/agents/sad.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE]] - document - .agents/agents/sad.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES]] - document - .agents/agents/sad.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)]] - document - .agents/agents/sad.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)]] - document - .agents/agents/sad.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE]] - document - .agents/agents/sad.md
+- [[SECTION 8 — DATA FLOW]] - document - .agents/agents/sad.md
+- [[SECTION 9 — ERROR CATALOG]] - document - .agents/agents/sad.md
+- [[System Audit & Documentation]] - document - .agents/agents/sad.md
 
 ## Live Query (requires Dataview plugin)
 

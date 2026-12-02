@@ -1,24 +1,30 @@
 ---
 type: community
-members: 11
+members: 17
 ---
 
 # Community 771
 
-**Members:** 11 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Attaching files (`--file`)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Commands (preferred)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Engines (API vs browser)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Golden path]] - document - skills/openclaw/oracle/SKILL.md
-- [[Main use case (browser, GPT‑5.2 Pro)]] - document - skills/openclaw/oracle/SKILL.md
-- [[Prompt template (high signal)]] - document - skills/openclaw/oracle/SKILL.md
-- [[SKILL_233]] - document - skills/openclaw/oracle/SKILL.md
-- [[Safety_8]] - document - skills/openclaw/oracle/SKILL.md
-- [[Sessions + slugs]] - document - skills/openclaw/oracle/SKILL.md
-- [[oracle — best use]] - document - skills/openclaw/oracle/SKILL.md
-- [[“Exhaustive prompt” restoration pattern]] - document - skills/openclaw/oracle/SKILL.md
+- [[Configuration  Environment Variables_27]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Function Details_40]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Key Classes  Functions_43]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.__init__(allowed_redirect_uris, require_pkce)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.create_consent_cookie(client_id, scopes, user_id)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.record_state_used(state)  check_state_reuse(state)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.register_known_shared_ids(ids)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.validate_consent_cookie(cookie, client_id, scopes, user_id)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.validate_redirect_uri(uri)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.validate_request(req)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[OAuthSecurityValidator.verify_pkce(verifier, challenge, method)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Purpose_162]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Related_44]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Responsibilities_47]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[oauth_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[oauth_security.py]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 
 ## Live Query (requires Dataview plugin)
 

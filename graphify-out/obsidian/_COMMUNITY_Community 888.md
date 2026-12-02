@@ -1,32 +1,28 @@
 ---
 type: community
-members: 19
+members: 15
 ---
 
 # Community 888
 
-**Members:** 19 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_clean_fresh_and_stale_reports()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_clean_no_report_three()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_critical_high_medium_branches()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_failures_score_two()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_fresh_clean_is_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_malware_30h_old_scan_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_malware_fresh_scan_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_malware_running_but_nothing_scanned()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_run_no_binary()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_oscap_binary_present_not_run()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_runtime_noncritical_findings_scores_four()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_stale_report_caps_at_one()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_two_day_old_clean_is_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Path_41]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Set a file's mtime to `hours` hours in the past.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComplianceAuditing]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestRuntimeProtectionAndMalware]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestVulnerabilityManagement]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[_age()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Context]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Daily Brief backfill — in progress, not complete]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Fixes (all verified live)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Fixes applied (liveruntime, working as of 0550 EDT)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[For dev  prod sync]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[INCIDENT-2026-10-16-conduit-and-stability]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[OpenClaw rebuild (makes the sandbox stopgap durable) — and what it dragged in]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Other state]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Root cause (proven with live calls, not inferred)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Second half (0600–0735 EDT) the real cause of no replies in Telegram]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Still open (unchanged)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Telegram token findings (corrections included)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Unresolved — flagged, not fixed tonight]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[What requires a code change (deferred, needs review — NOT done tonight)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +30,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_888
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 219]]
-- 4 edges to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 2319]]
-
-## Top bridge nodes
-- [[_age()]] - degree 7, connects to 2 communities
-- [[TestComplianceAuditing]] - degree 6, connects to 1 community
-- [[TestVulnerabilityManagement]] - degree 5, connects to 1 community
-- [[TestRuntimeProtectionAndMalware]] - degree 5, connects to 1 community
-- [[.test_two_day_old_clean_is_measured()]] - degree 3, connects to 1 community

@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 812
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[description of what this does_7]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Athena — Knowledge Distiller_10]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Input Requirements_71]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Output Format_98]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Persona_56]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Quality Checklist_64]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Role_258]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[SKILL_142]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[System Prompt_56]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[User Prompt Template_28]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[cheatsheet_7]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[show_notes_7]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
+- [[.opencodeagentsi-pca]] - document - .opencode/agents/i-pca.md
+- [[1. Scope of Change_4]] - document - .opencode/agents/i-pca.md
+- [[2. What Changes and Why_4]] - document - .opencode/agents/i-pca.md
+- [[3. Scalability Gate_4]] - document - .opencode/agents/i-pca.md
+- [[4. Blast Radius_4]] - document - .opencode/agents/i-pca.md
+- [[5. Known Limits and Assumptions_4]] - document - .opencode/agents/i-pca.md
+- [[6. Alternatives Considered_4]] - document - .opencode/agents/i-pca.md
+- [[7. Open Questions_4]] - document - .opencode/agents/i-pca.md
+- [[8. Verification Plan_4]] - document - .opencode/agents/i-pca.md
+- [[9. Current Production Status Reviewed_4]] - document - .opencode/agents/i-pca.md
+- [[Closing Gate_4]] - document - .opencode/agents/i-pca.md
+- [[Output Format Rules_4]] - document - .opencode/agents/i-pca.md
+- [[Output Sections (ALL required)_4]] - document - .opencode/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)_4]] - document - .opencode/agents/i-pca.md
+- [[Role_12]] - document - .opencode/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)_4]] - document - .opencode/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 

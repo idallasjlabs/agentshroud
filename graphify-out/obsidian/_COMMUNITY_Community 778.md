@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 778
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AgentShroud Red Team Assessment — Live Results]] - document - docs/planning/redteam/live-assessment-results.md
-- [[CIS Docker Benchmark 1212 (100%)]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Container Security Profile 1212 (100%)]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Deep Integration Test 3637 (97%)]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Expected v0.7.0 Results]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Identified Gaps (Steve Hay's Assessment)]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Module Status 3333 Active]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Sprint Status]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Test Environment]] - document - docs/planning/redteam/live-assessment-results.md
-- [[Unit Tests 1953 passed, 0 failures]] - document - docs/planning/redteam/live-assessment-results.md
-- [[live-assessment-results]] - document - docs/planning/redteam/live-assessment-results.md
-- [[v0.6.0 Baseline Results]] - document - docs/planning/redteam/live-assessment-results.md
-- [[v0.7.0 Remediation (In Progress)]] - document - docs/planning/redteam/live-assessment-results.md
+- [[ADR-005-sha256-hash-chain-audit-integrity]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[ADR-005 SHA-256 Hash Chain Audit Integrity]] - concept - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[ADR-005 SHA-256 Hash Chain for Audit Integrity]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[AuditEntry (data entity)]] - concept - docs/data/data-dictionary.md
+- [[Consequences_3]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Context_5]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Decision_6]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Hash Chain Structure_2]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Implementation Details]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Ledger DB (SQLiteaiosqlite)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
+- [[Negative Consequences_2]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Positive Consequences_2]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Status_6]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[audit_entries SQLite table]] - code - docs/data/schema-documentation.md
+- [[ledger.py (audit trail, SHA-256 hashing)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
+- [[mcp_audit_entries SQLite table]] - code - docs/data/schema-documentation.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +31,12 @@ members: 13
 TABLE source_file, type FROM #community/Community_778
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 560]]
+- 1 edge to [[_COMMUNITY_Community 682]]
+- 1 edge to [[_COMMUNITY_Community 982]]
+
+## Top bridge nodes
+- [[ADR-005 SHA-256 Hash Chain Audit Integrity]] - degree 10, connects to 2 communities
+- [[Ledger DB (SQLiteaiosqlite)]] - degree 2, connects to 1 community

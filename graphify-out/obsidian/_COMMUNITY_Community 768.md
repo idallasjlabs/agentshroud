@@ -1,38 +1,30 @@
 ---
 type: community
-members: 25
+members: 17
 ---
 
 # Community 768
 
-**Members:** 25 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - document - .github/agents/i-eightd.agent.md
-- [[Agent Interaction Protocol_3]] - document - .github/agents/i-eightd.agent.md
-- [[Architecture Context_3]] - document - .github/agents/i-eightd.agent.md
-- [[Critical Rules_9]] - document - .github/agents/i-eightd.agent.md
-- [[D0 — Planning & Scoping_3]] - document - .github/agents/i-eightd.agent.md
-- [[D1 — Team & Expertise Identification_3]] - document - .github/agents/i-eightd.agent.md
-- [[D2 — Problem Description (Data Collection & Characterization)_3]] - document - .github/agents/i-eightd.agent.md
-- [[D3 — Interim Containment Assessment_3]] - document - .github/agents/i-eightd.agent.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_3]] - document - .github/agents/i-eightd.agent.md
-- [[D5 — Permanent Corrective Action Definition_3]] - document - .github/agents/i-eightd.agent.md
-- [[D6 — Implementation Verification_3]] - document - .github/agents/i-eightd.agent.md
-- [[D7 — Systemic Prevention_3]] - document - .github/agents/i-eightd.agent.md
-- [[D8 — Documentation & Recognition_3]] - document - .github/agents/i-eightd.agent.md
-- [[How to Collaborate with the AWS Agent_3]] - document - .github/agents/i-eightd.agent.md
-- [[How to Interact with the Human Investigator_3]] - document - .github/agents/i-eightd.agent.md
-- [[Input Requirements_34]] - document - .github/agents/i-eightd.agent.md
-- [[Learning System and XML Configuration Parsing_3]] - document - .github/agents/i-eightd.agent.md
-- [[Overview_4]] - document - .github/agents/i-eightd.agent.md
-- [[Step 1 Collect the Error Event Data_3]] - document - .github/agents/i-eightd.agent.md
-- [[Step 2 Collect ALL Data in the Time Window_3]] - document - .github/agents/i-eightd.agent.md
-- [[Step 3 Collect Alarms and Events_3]] - document - .github/agents/i-eightd.agent.md
-- [[Step 4 Build the IS  IS NOT Matrix_3]] - document - .github/agents/i-eightd.agent.md
-- [[Step 5 Establish Baseline_3]] - document - .github/agents/i-eightd.agent.md
-- [[The 8D Investigation Process_3]] - document - .github/agents/i-eightd.agent.md
-- [[i-eightd.agent]] - document - .github/agents/i-eightd.agent.md
+- [[0.1 Code Inventory ✅]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[0.2 Current State ✅]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[2.1 Top Up Anthropic API Credits]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[2.2 Grant iMessage Automation Permission]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[2.3 Verify Both Working]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[4.1 Remove Obsolete CodeDocs]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[4.2 Update README]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[4.3 Create CHANGELOG]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[4.4 Tag v0.4.0]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[4.5 Deploy to Production]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[AgentShroud Recovery Plan v0.4.0]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[EXECUTIVE SUMMARY]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[NEXT STEPS]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[PHASE 0 STABILIZATION ✅ COMPLETE]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[PHASE 2 USER ACTIONS REQUIRED]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[PHASE 4 CLEANUP & v0.4.0 RELEASE]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[RECOVERY_PLAN]] - document - docs/planning/recovery/RECOVERY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,3 +32,10 @@ members: 25
 TABLE source_file, type FROM #community/Community_768
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1616]]
+- 1 edge to [[_COMMUNITY_Community 1768]]
+
+## Top bridge nodes
+- [[AgentShroud Recovery Plan v0.4.0]] - degree 8, connects to 2 communities

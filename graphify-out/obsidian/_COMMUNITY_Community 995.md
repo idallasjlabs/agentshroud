@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 995
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_credential_never_in_logs()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_get_status_structure()]] - code - gateway/tests/test_credential_injector.py
-- [[Create a temp secrets directory with a test credential.]] - rationale - gateway/tests/test_credential_injector.py
-- [[CredentialInjector with a custom mapping pointing at the temp secrets.]] - rationale - gateway/tests/test_credential_injector.py
-- [[TestStatus]] - code - gateway/tests/test_credential_injector.py
-- [[Verify that raw credential values never appear in log output.]] - rationale - gateway/tests/test_credential_injector.py
-- [[injector()]] - code - gateway/tests/test_credential_injector.py
-- [[secrets_dir()]] - code - gateway/tests/test_credential_injector.py
-- [[test_credential_injector.py]] - code - gateway/tests/test_credential_injector.py
+- [[Anti-Patterns to Flag_4]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Core Principle_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 1 Application Security_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 2 Container Security_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 3 Network Security_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Layer 4 Data Flow Security_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Output Format_16]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Review Layers_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Role_40]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[SecureClaw-Specific Threat Model_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Skill Security Review (SEC)_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[Verification Commands_2]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[openclawskillsi-secSKILL]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +28,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_995
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 939]]
-- 1 edge to [[_COMMUNITY_Community 1068]]
-- 1 edge to [[_COMMUNITY_Community 1125]]
-- 1 edge to [[_COMMUNITY_Community 596]]
-- 1 edge to [[_COMMUNITY_Community 641]]
-
-## Top bridge nodes
-- [[test_credential_injector.py]] - degree 7, connects to 4 communities
-- [[injector()]] - degree 3, connects to 1 community

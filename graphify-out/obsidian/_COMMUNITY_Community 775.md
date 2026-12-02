@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 775
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_3]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Function Details_9]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[MCPProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[MCPProxyConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[MCPServerConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[PermissionLevel Ordering]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[PermissionLevel comparison operators]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Purpose_130]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Related_15]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Responsibilities_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[mcp_config.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[mcp_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Common Queries]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Count messages and tokens in a session]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Daily cost summary]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Extract user messages from a session]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Fast text-only hint (low noise)]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Find sessions from a specific day]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Get total cost for a session]] - document - skills/openclaw/session-logs/SKILL.md
+- [[List all sessions by date and size]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Location]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Search across ALL sessions for a phrase]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Search for keyword in assistant responses]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Structure]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Tips]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Tool usage breakdown]] - document - skills/openclaw/session-logs/SKILL.md
+- [[Trigger]] - document - skills/openclaw/session-logs/SKILL.md
+- [[session-logs]] - document - skills/openclaw/session-logs/SKILL.md
+- [[session-logsSKILL]] - document - skills/openclaw/session-logs/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

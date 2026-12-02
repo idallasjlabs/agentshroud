@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 982
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[v0.9.0 Sentinel — Data Isolation + SOC + Remediation (37 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🔴 Private Service Data Isolation (6 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🔴 Security Operations Center (SOC) (6 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟡 Apple Messages Integration (4 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟡 Security Tools — Full Integration (5 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟡 Steve Hay Remediation (4 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟢 Development Infrastructure (4 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟢 Infrastructure (5 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟢 Multi-Agent Architecture (3 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[1Password (credential vault)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[1Password Integration (service account)]] - document - docs/api/integration-guide.md
+- [[AgentShroud (system, C4 context)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[AgentShroud Bot Container (Node.js 22OpenClaw 18789)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
+- [[Anthropic API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Brave Search API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[External Collaborators]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Gateway Container (Python 3.11FastAPI 8080)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
+- [[GitHub (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Isaiah Jefferson (ArchitectOwner)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[OpenAI API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Running Containers (gateway + bot, healthy)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
+- [[Telegram (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 406]]
+- 1 edge to [[_COMMUNITY_Community 1271]]
+- 1 edge to [[_COMMUNITY_Community 731]]
+- 1 edge to [[_COMMUNITY_Community 253]]
+- 1 edge to [[_COMMUNITY_Community 778]]
 
 ## Top bridge nodes
-- [[v0.9.0 Sentinel — Data Isolation + SOC + Remediation (37 items)]] - degree 9, connects to 1 community
+- [[Gateway Container (Python 3.11FastAPI 8080)]] - degree 9, connects to 3 communities
+- [[AgentShroud (system, C4 context)]] - degree 9, connects to 1 community

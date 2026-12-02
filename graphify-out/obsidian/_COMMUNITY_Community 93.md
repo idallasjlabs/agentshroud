@@ -1,36 +1,70 @@
 ---
 type: community
-members: 23
+members: 57
 ---
 
 # Community 93
 
-**Members:** 23 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[.__init__()_56]] - code - gateway/proxy/web_content_scanner.py
-- [[._scan_encoded_payloads()]] - code - gateway/proxy/web_content_scanner.py
-- [[._scan_hidden_content()]] - code - gateway/proxy/web_content_scanner.py
-- [[._scan_pii()]] - code - gateway/proxy/web_content_scanner.py
-- [[._scan_prompt_injection()]] - code - gateway/proxy/web_content_scanner.py
-- [[._scan_xml_dtd()]] - code - gateway/proxy/web_content_scanner.py
-- [[._scan_zero_width()]] - code - gateway/proxy/web_content_scanner.py
-- [[.flagged()_1]] - code - gateway/proxy/web_content_scanner.py
-- [[.scan()_1]] - code - gateway/proxy/web_content_scanner.py
-- [[A single finding from content scanning.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[ContentFinding]] - code - gateway/proxy/web_content_scanner.py
-- [[Detect DTDentity constructs that drive XML parser memory-safety bugs.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Detect zero-width character sequences (steganographic attacks).]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Result of scanning web content.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan HTML for hidden instructions in comments, invisible elements, meta tags.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan content for security issues.          Args             content The web co]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan for base64-encoded or otherwise obfuscated payloads.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan for prompt injection patterns.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan response content for PII.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan web content for prompt injection, PII, and hidden payloads.      All findin]] - rationale - gateway/proxy/web_content_scanner.py
-- [[ScanResult]] - code - gateway/proxy/web_content_scanner.py
-- [[WebContentScanner]] - code - gateway/proxy/web_content_scanner.py
-- [[web_content_scanner.py]] - code - gateway/proxy/web_content_scanner.py
+- [[.__init__()_37]] - code - gateway/tests/test_forward_stream.py
+- [[.process_inbound()]] - code - gateway/tests/test_forward_stream.py
+- [[.process_outbound()]] - code - gateway/tests/test_forward_stream.py
+- [[.process_outbound()_1]] - code - gateway/tests/test_forward_stream.py
+- [[2-sentence sliding window over `sentences` each window (previous + current,…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Buffer streamed text deltas and yield each complete sentence as soon as its…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Build a mock app_state whose router streams `sentences_out` as raw text deltas…]] - rationale - gateway/tests/test_forward_stream.py
+- [[Mock pipeline that blocks any window containing the word 'secret'.]] - rationale - gateway/tests/test_forward_stream.py
+- [[Mock pipeline whose process_outbound returns the window text unchanged —…]] - rationale - gateway/tests/test_forward_stream.py
+- [[Resolve the outbound trust level for `request`, shared by the blocking and…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Tests for POST forwardstream — the streaming voice pipeline. Covers the…]] - rationale - gateway/tests/test_forward_stream.py
+- [[_BlockingPipeline]] - code - gateway/tests/test_forward_stream.py
+- [[_PassthroughPipeline]] - code - gateway/tests/test_forward_stream.py
+- [[_aiter()]] - code - gateway/tests/test_forward_stream.py
+- [[_event_stream()]] - code - gateway/ingest_api/routes/forward.py
+- [[_filtered_sentence_stream()]] - code - gateway/ingest_api/routes/forward.py
+- [[_make_stream_app_state()]] - code - gateway/tests/test_forward_stream.py
+- [[_parse_sse_events()]] - code - gateway/tests/test_forward_stream.py
+- [[_post_stream()]] - code - gateway/tests/test_forward_stream.py
+- [[_queued()]] - code - gateway/tests/test_forward_stream.py
+- [[_raise_forward_error()]] - code - gateway/tests/test_forward_stream.py
+- [[_raise_unexpected()]] - code - gateway/tests/test_forward_stream.py
+- [[_request()]] - code - gateway/tests/test_forward_stream.py
+- [[_resolve_user_trust_level()]] - code - gateway/ingest_api/routes/forward.py
+- [[_sentences_from_deltas()]] - code - gateway/ingest_api/routes/forward.py
+- [[_stream()]] - code - gateway/tests/test_forward_stream.py
+- [[_target()]] - code - gateway/tests/test_forward_stream.py
+- [[asyncio_23]] - code
+- [[parametrize_6]] - code
+- [[process_outbound()_1]] - code - gateway/tests/test_forward_stream.py
+- [[process_outbound()_2]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_redaction_applies_to_released_sentence()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_releases_sentences_in_order()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_single_sentence_flushed_alone()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream.py]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_503_when_no_pipeline_configured()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_drops_credential_bearing_sentence()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_emits_sentence_events_then_done()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_forward_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_ledger_failure_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_records_ledger_entry_with_full_assembled_text()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_rejects_non_openai_compat_target()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_returns_early_response_when_queued_for_approval()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_unexpected_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_no_trust_info_for_target_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_no_trust_manager_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_non_owner_user_id_does_not_upgrade()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_owner_user_id_upgrades_to_full()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_single_delta_full_sentence()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_splits_on_boundaries()]] - code - gateway/tests/test_forward_stream.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +74,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 647]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 792]]
-- 2 edges to [[_COMMUNITY_Community 562]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 2037]]
-- 1 edge to [[_COMMUNITY_Community 2038]]
-- 1 edge to [[_COMMUNITY_Community 1808]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[WebContentScanner]] - degree 34, connects to 11 communities
-- [[web_content_scanner.py]] - degree 6, connects to 3 communities
+- [[test_forward_stream.py]] - degree 44, connects to 5 communities
+- [[_resolve_user_trust_level()]] - degree 12, connects to 3 communities
+- [[_make_stream_app_state()]] - degree 15, connects to 2 communities
+- [[test_forward_stream_rejects_non_openai_compat_target()]] - degree 5, connects to 2 communities
+- [[_event_stream()]] - degree 4, connects to 2 communities

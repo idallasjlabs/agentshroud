@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 896
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Schema Validation_1]] - document - .agents/skills/i-data/SKILL.md
-- [[2. Partition Coverage_1]] - document - .agents/skills/i-data/SKILL.md
-- [[3. Data Quality Checks_1]] - document - .agents/skills/i-data/SKILL.md
-- [[4. Cross-Site Comparison_1]] - document - .agents/skills/i-data/SKILL.md
-- [[Critical Cost Control_1]] - document - .agents/skills/i-data/SKILL.md
-- [[Role_49]] - document - .agents/skills/i-data/SKILL.md
-- [[SKILL_22]] - document - .agents/skills/i-data/SKILL.md
-- [[Skill Data Validation (DATA-VAL)_1]] - document - .agents/skills/i-data/SKILL.md
-- [[Test Data Validation Pattern_1]] - document - .agents/skills/i-data/SKILL.md
-- [[Validation Layers_1]] - document - .agents/skills/i-data/SKILL.md
+- [[.opencodeagentssad]] - document - .opencode/agents/sad.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_7]] - document - .opencode/agents/sad.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_7]] - document - .opencode/agents/sad.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_7]] - document - .opencode/agents/sad.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_7]] - document - .opencode/agents/sad.md
+- [[SECTION 13 — QUICK REFERENCE CARD_7]] - document - .opencode/agents/sad.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_7]] - document - .opencode/agents/sad.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_7]] - document - .opencode/agents/sad.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_7]] - document - .opencode/agents/sad.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_7]] - document - .opencode/agents/sad.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_7]] - document - .opencode/agents/sad.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_7]] - document - .opencode/agents/sad.md
+- [[SECTION 8 — DATA FLOW_7]] - document - .opencode/agents/sad.md
+- [[SECTION 9 — ERROR CATALOG_7]] - document - .opencode/agents/sad.md
+- [[System Audit & Documentation_7]] - document - .opencode/agents/sad.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +30,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_896
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-
-## Top bridge nodes
-- [[Skill Data Validation (DATA-VAL)_1]] - degree 6, connects to 1 community

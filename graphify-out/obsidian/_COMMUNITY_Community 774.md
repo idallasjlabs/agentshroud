@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 774
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[._handle_query()]] - code - gateway/proxy/dns_forwarder.py
-- [[.datagram_received()]] - code - gateway/proxy/dns_forwarder.py
-- [[.test_malformed_pointer_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_too_short()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_truncated_after_name()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_valid_a_query()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_valid_aaaa_query()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_zero_qdcount()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Extract domain name and query type from a DNS query packet.      Returns (domai]] - rationale - gateway/proxy/dns_forwarder.py
-- [[Handle incoming DNS query.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[Process a single DNS query log, forward, respond.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[TestParseQuery]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[parse_query()]] - code - gateway/proxy/dns_forwarder.py
+- [[Additional Options]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Downloads directory]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Editor for composing]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Folder Aliases]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Gmail Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Himalaya Configuration Reference]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Minimal IMAP + SMTP Setup]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Multiple Accounts]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Notmuch Backend (local mail)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[OAuth2 Authentication (for providers that support it)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Password Options]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Password from command (recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Raw password (testing only, not recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Signature]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[System keyring (requires keyring feature)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[configuration]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[iCloud Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +32,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_774
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 590]]
-- 3 edges to [[_COMMUNITY_Community 452]]
-- 2 edges to [[_COMMUNITY_Community 683]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 1057]]
-
-## Top bridge nodes
-- [[TestParseQuery]] - degree 9, connects to 3 communities
-- [[parse_query()]] - degree 11, connects to 2 communities
-- [[._handle_query()]] - degree 5, connects to 2 communities
-- [[.datagram_received()]] - degree 3, connects to 1 community
-- [[.test_valid_a_query()]] - degree 3, connects to 1 community

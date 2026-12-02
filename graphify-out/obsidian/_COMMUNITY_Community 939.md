@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 939
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_anthropic_default_strips_x_api_key()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_credential_injected_into_request()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_credential_not_injected_for_unknown_domain()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_has_credential_false_for_missing()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_has_credential_true_for_loaded()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_injection_disabled()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_strip_headers_removes_conflicting_header()]] - code - gateway/tests/test_credential_injector.py
-- [[Default Anthropic mapping must strip x-api-key (regression guard).]] - rationale - gateway/tests/test_credential_injector.py
-- [[TestCredentialInjection]] - code - gateway/tests/test_credential_injector.py
-- [[strip_headers must remove x-api-key before injecting Authorization Bearer.]] - rationale - gateway/tests/test_credential_injector.py
+- [[._agent_id_for_peer()]] - code - gateway/proxy/http_proxy.py
+- [[._clamav_scan_bytes()]] - code - gateway/proxy/http_proxy.py
+- [[._handle_client()]] - code - gateway/proxy/http_proxy.py
+- [[._process_connect()]] - code - gateway/proxy/http_proxy.py
+- [[._relay()]] - code - gateway/proxy/http_proxy.py
+- [[._relay_and_scan()]] - code - gateway/proxy/http_proxy.py
+- [[Copy bytes from reader to writer until EOF. ``idle_timeout`` (default 120 s)…]] - rationale - gateway/proxy/http_proxy.py
+- [[Copy bytes from reader to writer, sampling the first scan_limit bytes for…]] - rationale - gateway/proxy/http_proxy.py
+- [[Handle a single incoming client connection.]] - rationale - gateway/proxy/http_proxy.py
+- [[Parse CONNECT request, check allowlist, relay or block.]] - rationale - gateway/proxy/http_proxy.py
+- [[Resolve source IP to a bot_id; lazily extends registry via DNS. The startup…]] - rationale - gateway/proxy/http_proxy.py
+- [[StreamReader_2]] - code
+- [[StreamWriter_2]] - code
+- [[Write data to a temp file and scan with ClamAV. Runs in a thread executor so it…]] - rationale - gateway/proxy/http_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 641]]
-- 1 edge to [[_COMMUNITY_Community 995]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 872]]
 
 ## Top bridge nodes
-- [[TestCredentialInjection]] - degree 9, connects to 2 communities
-- [[.test_strip_headers_removes_conflicting_header()]] - degree 3, connects to 1 community
-- [[.test_anthropic_default_strips_x_api_key()]] - degree 3, connects to 1 community
-- [[.test_injection_disabled()]] - degree 2, connects to 1 community
+- [[._clamav_scan_bytes()]] - degree 4, connects to 2 communities
+- [[._relay()]] - degree 10, connects to 1 community
+- [[._process_connect()]] - degree 8, connects to 1 community
+- [[._relay_and_scan()]] - degree 7, connects to 1 community
+- [[._handle_client()]] - degree 5, connects to 1 community

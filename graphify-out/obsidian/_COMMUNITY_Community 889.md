@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 889
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Prerequisites_9]] - document - docs/setup-telegram.md
-- [[Step 1 Create a Bot]] - document - docs/setup-telegram.md
-- [[Step 2 Write the Token to Secrets]] - document - docs/setup-telegram.md
-- [[Step 3 Find Your Telegram User ID]] - document - docs/setup-telegram.md
-- [[Step 4 Configure Environment]] - document - docs/setup-telegram.md
-- [[Step 6 Rebuild and Start]] - document - docs/setup-telegram.md
-- [[Step 7 Verify]] - document - docs/setup-telegram.md
-- [[Step 8 Configure Environment]] - document - docs/setup-slack.md
-- [[Telegram Channel Setup]] - document - docs/setup-telegram.md
-- [[Troubleshooting_45]] - document - docs/setup-telegram.md
-- [[setup-telegram]] - document - docs/setup-telegram.md
+- [[Gateway hermes-dashboard reverse proxy 502 from hostTailscale]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[cmd_persist()]] - code - scripts/tailscale-serve.sh
+- [[cmd_start()]] - code - scripts/tailscale-serve.sh
+- [[cmd_status()_1]] - code - scripts/tailscale-serve.sh
+- [[cmd_stop()]] - code - scripts/tailscale-serve.sh
+- [[edge_funnel_off()]] - code - scripts/tailscale-serve.sh
+- [[edge_funnel_on()]] - code - scripts/tailscale-serve.sh
+- [[edge_funnel_plan()]] - code - scripts/tailscale-serve.sh
+- [[edge_funnel_status()]] - code - scripts/tailscale-serve.sh
+- [[edge_port_handlers()]] - code - scripts/tailscale-serve.sh
+- [[edge_require_root()]] - code - scripts/tailscale-serve.sh
+- [[edge_validate_ports()]] - code - scripts/tailscale-serve.sh
+- [[hermes-dashboard-relay container (9119 Tailscale bypass of gateway)]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[tailscale-serve.sh]] - code - scripts/tailscale-serve.sh
+- [[tailscale-serve.sh script]] - code - scripts/tailscale-serve.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_889
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 324]]
-- 1 edge to [[_COMMUNITY_Community 1970]]
-- 1 edge to [[_COMMUNITY_Community 816]]
-
-## Top bridge nodes
-- [[Telegram Channel Setup]] - degree 12, connects to 2 communities
-- [[Step 8 Configure Environment]] - degree 2, connects to 1 community

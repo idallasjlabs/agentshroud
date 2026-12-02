@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "AlertTelegramRelay"
+community: "Community 46"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertTelegramRelay
+  - community/Community_46
 ---
 
 # _SendSpy
 
 ## Connections
-- [[dot-__call__()_12]] - `method` [EXTRACTED]
-- [[dot-__init__()_168]] - `method` [EXTRACTED]
+- [[.__call__()_12]] - `method` [EXTRACTED]
+- [[.__init__()_167]] - `method` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `contains` [EXTRACTED]
 - [[test_async_sanitizer_supported()]] - `calls` [EXTRACTED]
 - [[test_critical_alert_relayed_to_owner()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[test_warning_alert_relayed_with_orange_marker()]] - `calls` [EXTRACTED]
 - [[test_warning_flood_cannot_starve_critical()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay
+#graphify/code #graphify/EXTRACTED #community/Community_46

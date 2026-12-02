@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 798
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[1. Architecture Overview]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[10. Known Gaps  Open Items]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[11. Quick Reference — Switching to Local Mode]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[2. Source Files]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[3. How Provider Detection Works (`llm_proxy.py95-153`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[5. Model Switching CLI (`scriptsswitch_model.sh`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[6. Three Local Backends]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[7. Test Coverage (`gatewayteststest_llm_proxy.py`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[8. Telegram Integration]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[9. Bot Startup Flow (local mode)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[LOCAL_LLM_REVIEW]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[Local LLM Support — Implementation Review]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[Multi-model mode (`local-multi`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[Quick Reference — Switching to Turbo Fieldflare]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[ANTHROPIC_BASE_URL_1]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[ANTHROPIC_BASE_URL]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Configuration_4]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Description]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Description_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[GATEWAY_URL_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[GATEWAY_URL]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[How It Works]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Related Notes_1]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Related Notes_2]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[SDK Patch]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Set In]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Typical Value]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Usage Contexts]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Value]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[Why It's Critical]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 429]]
-- 1 edge to [[_COMMUNITY_Community 739]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Local LLM Support — Implementation Review]] - degree 13, connects to 2 communities
+- [[ANTHROPIC_BASE_URL]] - degree 3, connects to 1 community

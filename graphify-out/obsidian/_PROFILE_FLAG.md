@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L594-L596"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # _PROFILE_FLAG
@@ -17,4 +17,4 @@ tags:
 - [[asb rebuild fullhermes]] - `shares_data_with` [EXTRACTED]
 - [[asb up fullhermes]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 883
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. System Profiler (most comprehensive single source)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[10. Spotlight Catch-All_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[2. Applications Folders (catch drag-and-drop installs)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[3. Homebrew (formulae + casks)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[4. Mac App Store (via `mas` CLI)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[5. Setapp Detection_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[6. Package Receipts (direct .pkg installs)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[7. CLI Tools & Utilities (non-.app installs)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[8. Launch Agents & Daemons (background services)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[9. Browser Extensions (optional but useful)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Discovery Strategy_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Error Handling_11]] - document - .opencode/agents/mac-app-discovery.md
-- [[Future Extensions (for collaborative sharing)_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Mac App Discovery Skill_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Performance Notes_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 1 — Raw Collection_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 2 — Deduplication & Normalization_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 3 — Categorization_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 4 — Enrichment_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 5 — Output Generation_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[When to Use This Skill_5]] - document - .opencode/agents/mac-app-discovery.md
-- [[mac-app-discovery_3]] - document - .opencode/agents/mac-app-discovery.md
+- [[.test_applies_to_any_agent_not_just_openclaw()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_denial_is_counted_for_soc_correlation()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_non_owner_over_unverified_origin_is_unchanged()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_claim_over_unverified_origin_is_refused_elevation()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_over_verified_origin_keeps_full_authority()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_unknown_origin_defaults_to_unverified()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_unverified_origin_still_allows_public_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[A non-owner gains nothing and loses nothing from origin checking.]] - rationale - gateway/tests/test_tool_acl.py
+- [[AgentShroud-side mitigation for the 'channel skips the check' CVE class.…]] - rationale - gateway/tests/test_tool_acl.py
+- [[Fail closed an origin nobody vouched for is not trusted. A caller that forgets…]] - rationale - gateway/tests/test_tool_acl.py
+- [[Refusing ELEVATION is not the same as blanket denial — an unverified origin…]] - rationale - gateway/tests/test_tool_acl.py
+- [[TestOriginAwareAuthorization]] - code - gateway/tests/test_tool_acl.py
+- [[The control is agent-agnostic by construction it takes an origin and an…]] - rationale - gateway/tests/test_tool_acl.py
+- [[The core of the CVE class a side channel claiming to be the owner.…]] - rationale - gateway/tests/test_tool_acl.py
+- [[The legitimate path must not regress.]] - rationale - gateway/tests/test_tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +30,9 @@ members: 24
 TABLE source_file, type FROM #community/Community_883
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 5]]
+
+## Top bridge nodes
+- [[TestOriginAwareAuthorization]] - degree 9, connects to 1 community

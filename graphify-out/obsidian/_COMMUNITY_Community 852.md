@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 852
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Commands_4]] - document - skills/openclaw/weather/SKILL.md
-- [[Current Weather]] - document - skills/openclaw/weather/SKILL.md
-- [[Forecasts]] - document - skills/openclaw/weather/SKILL.md
-- [[Format Codes]] - document - skills/openclaw/weather/SKILL.md
-- [[Format Options]] - document - skills/openclaw/weather/SKILL.md
-- [[Location_1]] - document - skills/openclaw/weather/SKILL.md
-- [[Notes_10]] - document - skills/openclaw/weather/SKILL.md
-- [[Quick Responses]] - document - skills/openclaw/weather/SKILL.md
-- [[SKILL_249]] - document - skills/openclaw/weather/SKILL.md
-- [[Weather Skill]] - document - skills/openclaw/weather/SKILL.md
-- [[When NOT to Use_3]] - document - skills/openclaw/weather/SKILL.md
-- [[When to Use_4]] - document - skills/openclaw/weather/SKILL.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 13 — QUICK REFERENCE CARD_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 8 — DATA FLOW_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[SECTION 9 — ERROR CATALOG_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[System Audit & Documentation_4]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
+- [[openclawskillsi-sadSKILL]] - document - docker/config/openclaw/skills/i-sad/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_852
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 428]]
-
-## Top bridge nodes
-- [[SKILL_249]] - degree 2, connects to 1 community

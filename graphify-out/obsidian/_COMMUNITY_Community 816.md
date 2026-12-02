@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 816
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[First Time Setup_1]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Prerequisites_13]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Related Notes_66]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 1 Create Secret Files]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 2 Configure agentshroud.yaml]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 3 Configure 1Password Items]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 4 Build Container Images]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 5 Configure agentshroud.yaml]] - document - docs/setup-telegram.md
-- [[Step 5 Start Containers]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 6 Verify Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 7 Configure iOS Shortcuts (Optional)]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Step 8 Verify Security Posture]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Troubleshooting First Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[02-human-in-the-loop]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Constraints_7]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Evidence_1]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Problem_4]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Remediation_2]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Root Cause_3]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Severity_3]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 1 Define MCP tool risk tiers]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 2 Configure approval requirements per tier]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 3 Wire MCP Proxy to Approval Queue]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 4 Set Approval Queue to enforce mode]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 5 Add approval UI to the control center dashboard]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 6 Add Telegram admin notification for critical-tier tools]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Step 7 Return clear error messages to the agent]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Verification_13]] - document - docs/planning/redteam/02-human-in-the-loop.md
+- [[Wire the Approval Queue to enforce mode for high-risk tool calls]] - document - docs/planning/redteam/02-human-in-the-loop.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +31,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_816
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 889]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-
-## Top bridge nodes
-- [[First Time Setup_1]] - degree 13, connects to 1 community
-- [[Step 5 Configure agentshroud.yaml]] - degree 2, connects to 1 community

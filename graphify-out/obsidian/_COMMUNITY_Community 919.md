@@ -1,32 +1,27 @@
 ---
 type: community
-members: 19
+members: 14
 ---
 
 # Community 919
 
-**Members:** 19 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[The shipped baseline must carry every mean key the checker gates on.]] - rationale - gateway/tests/test_check_benchmark_regression.py
-- [[_current()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[_load_checker()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[_run()_1]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_baseline_missing_mean_key_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_batch_metric_regression_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_check_benchmark_regression.py]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_empty_current_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_baseline_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_current_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_expected_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_percentile_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_non_numeric_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_percentile_regression_against_recorded_baseline_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_percentiles_without_baseline_are_reported_not_failed()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_real_baseline_has_every_gated_mean_key()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_regression_beyond_threshold_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_regression_just_under_threshold_exits_zero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_within_threshold_exits_zero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[1. Scope of Change_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[2. What Changes and Why_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[3. Scalability Gate_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[4. Blast Radius_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[5. Known Limits and Assumptions_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[6. Alternatives Considered_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[7. Open Questions_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[8. Verification Plan_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Closing Gate_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Output Format Rules_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Output Sections (ALL required)_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Role_29]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[Skill Pre-Change Analysis (PCA)_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[hermesskillsi-pcaSKILL]] - document - docker/config/hermes/skills/i-pca/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

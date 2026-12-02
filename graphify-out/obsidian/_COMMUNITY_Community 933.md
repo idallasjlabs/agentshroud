@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 933
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[check()_2]] - code - scripts/preflight-check.sh
-- [[fail()_4]] - code - scripts/tailscale-check.sh
-- [[infra-check.sh]] - code - scripts/infra-check.sh
-- [[infra-check.sh script]] - code - scripts/infra-check.sh
-- [[ok()_1]] - code - scripts/tailscale-check.sh
-- [[preflight-check.sh]] - code - scripts/preflight-check.sh
-- [[preflight-check.sh script]] - code - scripts/preflight-check.sh
-- [[tailscale-check.sh]] - code - scripts/tailscale-check.sh
-- [[tailscale-check.sh script]] - code - scripts/tailscale-check.sh
-- [[warn()_6]] - code - scripts/tailscale-check.sh
+- [[Configuration  Environment Variables_16]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Function Details_27]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Key Classes  Functions_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Purpose_37]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Related_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Responsibilities_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Security Feature Registry]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[_validate_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[get_features_for_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[get_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[get_security_options(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[security.py_1]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[security.py]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[warn_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +29,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_933
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 43]]
-
-## Top bridge nodes
-- [[preflight-check.sh]] - degree 4, connects to 1 community

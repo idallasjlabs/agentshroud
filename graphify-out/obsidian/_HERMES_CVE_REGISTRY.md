@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "Community 90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/Community_90
 ---
 
 # _HERMES_CVE_REGISTRY
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_AGENT_CVE_REGISTRIES]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

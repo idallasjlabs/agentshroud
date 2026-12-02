@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 962
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Constraints_6]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Content Requirements_6]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Header_6]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Objective_12]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Role_243]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[SKILL_116]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Safety_6]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Skill Pull Request (PR) Generator_6]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Technical Detail_6]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Immediate (Day 1)]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Monitor Installations]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Month 1]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[View Skill Stats]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Week 1]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[✅ Success Indicators]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[🎉 You're Done!]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[🎯 Marketing Checklist]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[💬 Skill Listing Template]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[📊 Track Success]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[📦 What We Built]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[🔄 Update Published Skill]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[🚀 Quick Publish (3 Commands)]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 1473]]
+- 1 edge to [[_COMMUNITY_Community 1526]]
+- 1 edge to [[_COMMUNITY_Community 1770]]
+- 1 edge to [[_COMMUNITY_Community 1935]]
 
 ## Top bridge nodes
-- [[Skill Pull Request (PR) Generator_6]] - degree 6, connects to 1 community
+- [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - degree 12, connects to 4 communities

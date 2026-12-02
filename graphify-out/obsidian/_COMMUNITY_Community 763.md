@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 763
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[check_container()]] - code - docker/scripts/workspace.sh
-- [[cmd_cat()]] - code - docker/scripts/workspace.sh
-- [[cmd_cp_from()]] - code - docker/scripts/workspace.sh
-- [[cmd_cp_to()]] - code - docker/scripts/workspace.sh
-- [[cmd_ls()]] - code - docker/scripts/workspace.sh
-- [[cmd_mkdir()]] - code - docker/scripts/workspace.sh
-- [[cmd_rm()]] - code - docker/scripts/workspace.sh
-- [[cmd_shell()]] - code - docker/scripts/workspace.sh
-- [[cmd_tree()]] - code - docker/scripts/workspace.sh
-- [[main command dispatcher (case $COMMAND)]] - code - docker/scripts/workspace.sh
-- [[usage()_2]] - code - docker/scripts/workspace.sh
-- [[workspace.sh]] - code - docker/scripts/workspace.sh
-- [[workspace.sh script]] - code - docker/scripts/workspace.sh
+- [[.ompagentsatlas]] - document - .omp/agents/atlas.md
+- [[Atlas — Curriculum Architect_1]] - document - .omp/agents/atlas.md
+- [[CPA Curriculum Frontmatter Addition_1]] - document - .omp/agents/atlas.md
+- [[Coverage Types_1]] - document - .omp/agents/atlas.md
+- [[Episode Closing_1]] - document - .omp/agents/atlas.md
+- [[Exam Weight Integration_1]] - document - .omp/agents/atlas.md
+- [[Gleim Unit Mapping_1]] - document - .omp/agents/atlas.md
+- [[Input Requirements_1]] - document - .omp/agents/atlas.md
+- [[Mandatory Acronym Expansion_1]] - document - .omp/agents/atlas.md
+- [[OKE Channel — CPA Exam Context_1]] - document - .omp/agents/atlas.md
+- [[Output Format_1]] - document - .omp/agents/atlas.md
+- [[Persona_1]] - document - .omp/agents/atlas.md
+- [[Quality Checklist_1]] - document - .omp/agents/atlas.md
+- [[Role_3]] - document - .omp/agents/atlas.md
+- [[System Prompt_1]] - document - .omp/agents/atlas.md
+- [[User Prompt Template_1]] - document - .omp/agents/atlas.md
+- [[User Prompt Template — OKE Channel_1]] - document - .omp/agents/atlas.md
 
 ## Live Query (requires Dataview plugin)
 

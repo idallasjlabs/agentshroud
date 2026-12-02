@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 805
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AgentShroud Bot Capabilities]] - document - docker/bot-capabilities.md
-- [[Docker Compose Override — Raspberry Pi Bot Host]] - code - docker/docker-compose.agentshroud-bot.raspberrypi.yml
-- [[Gateway credentialsop-proxy Endpoint (1Password isolation)]] - concept - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Never Display Credentials in Chat Policy (Ultra-Conservative)]] - rationale - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Option 1 — Professional (email, formal)]] - document - docker/bot-capabilities.md
-- [[Option 2 — Compact (Telegram, Slack — default)]] - document - docker/bot-capabilities.md
-- [[Option 3 — Full Collaborator Notice (first contact only)]] - document - docker/bot-capabilities.md
-- [[Rules_49]] - document - docker/bot-capabilities.md
-- [[SYSTEM-INSTRUCTIONS-SECURITY]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Trademark Statements]] - document - docker/bot-capabilities.md
-- [[Which statement to use]] - document - docker/bot-capabilities.md
-- [[bot-capabilities]] - document - docker/bot-capabilities.md
+- [[._make_anthropic_injector()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_adds_oauth_beta_header_when_injecting()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_anthropic_version_auto_injected_when_absent()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_existing_anthropic_beta_preserved_and_oauth_appended_no_duplicate()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_existing_anthropic_version_preserved()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_inject_if_absent_skips_when_bearer_already_present()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_x_api_key_stripped_and_bearer_plus_beta_injected()]] - code - gateway/tests/test_credential_injector.py
+- [[Caller-supplied anthropic-version (e.g. a newer beta date) must not be…]] - rationale - gateway/tests/test_credential_injector.py
+- [[Existing anthropic-beta values are kept; oauth-2025-04-20 is appended once.]] - rationale - gateway/tests/test_credential_injector.py
+- [[Path_46]] - code
+- [[TestOAuthInjection]] - code - gateway/tests/test_credential_injector.py
+- [[Verify gateway-side OAuth-token translation for the Anthropic path. Root cause…]] - rationale - gateway/tests/test_credential_injector.py
+- [[anthropic-version is required on every v1messages call; the gateway adds it…]] - rationale - gateway/tests/test_credential_injector.py
+- [[inject_headers does NOT overwrite an existing Authorization Bearer token, but…]] - rationale - gateway/tests/test_credential_injector.py
+- [[inject_headers sets anthropic-beta oauth-2025-04-20 when Bearer is injected.]] - rationale - gateway/tests/test_credential_injector.py
+- [[x-api-key is stripped; Authorization Bearer and anthropic-beta are added.]] - rationale - gateway/tests/test_credential_injector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 376]]
-- 1 edge to [[_COMMUNITY_Community 807]]
-- 1 edge to [[_COMMUNITY_Community 806]]
+- 1 edge to [[_COMMUNITY_Community 1494]]
 
 ## Top bridge nodes
-- [[AgentShroud Bot Capabilities]] - degree 4, connects to 2 communities
-- [[SYSTEM-INSTRUCTIONS-SECURITY]] - degree 4, connects to 1 community
+- [[TestOAuthInjection]] - degree 9, connects to 1 community

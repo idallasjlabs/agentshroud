@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 806
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Advanced 1Password Access]] - document - docker/bot-capabilities.md
-- [[Available Commands]] - document - docker/bot-capabilities.md
-- [[Credential Management - 1Password Integration]] - document - docker/bot-capabilities.md
-- [[Security Decision Tree]] - document - docker/bot-capabilities.md
-- [[Security Rules (Ultra-Conservative)]] - document - docker/bot-capabilities.md
-- [[Troubleshooting_27]] - document - docker/bot-capabilities.md
-- [[Usage Examples]] - document - docker/bot-capabilities.md
-- [[Vault Access]] - document - docker/bot-capabilities.md
-- [[Why Ultra-Conservative]] - document - docker/bot-capabilities.md
-- [[🔴 Chat Interfaces (NEVER display credentials)]] - document - docker/bot-capabilities.md
-- [[🟢 Console Commands (ALWAYS display)]] - document - docker/bot-capabilities.md
-- [[🟢 Internal Use (ALWAYS allowed)]] - document - docker/bot-capabilities.md
+- [[.setup_method()_13]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.teardown_method()_3]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_expected_write_window()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_file_monitoring_new_file()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_hash_computation()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_integrity_database_persistence()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_tampering_detection()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[Clean up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Set up test environment._3]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test detection of unauthorized modifications.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test file hash computation.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test integrity database saves and loads correctly.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test memory integrity monitoring.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test monitoring a new file.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test write grace window prevents false alerts.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[TestMemoryIntegrityMonitor]] - code - gateway/tests/test_memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 805]]
+- 4 edges to [[_COMMUNITY_Community 343]]
+- 3 edges to [[_COMMUNITY_Community 489]]
 
 ## Top bridge nodes
-- [[Credential Management - 1Password Integration]] - degree 9, connects to 1 community
+- [[TestMemoryIntegrityMonitor]] - degree 12, connects to 2 communities
+- [[.setup_method()_13]] - degree 4, connects to 2 communities
+- [[.test_integrity_database_persistence()]] - degree 3, connects to 1 community

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "Community 1168"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/Community_1168
 ---
 
 # _DummyTargetWriter
 
 ## Connections
-- [[dot-__init__()_211]] - `method` [EXTRACTED]
-- [[dot-close()_19]] - `method` [EXTRACTED]
-- [[dot-drain()]] - `method` [EXTRACTED]
-- [[dot-write()]] - `method` [EXTRACTED]
+- [[.__init__()_209]] - `method` [EXTRACTED]
+- [[.close()_18]] - `method` [EXTRACTED]
+- [[.drain()]] - `method` [EXTRACTED]
+- [[.write()]] - `method` [EXTRACTED]
 - [[_CloseRaisesTargetWriter]] - `inherits` [EXTRACTED]
 - [[_capture_open()]] - `calls` [EXTRACTED]
 - [[_flaky_open()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[_uvloop_like_open()]] - `calls` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/Community_1168

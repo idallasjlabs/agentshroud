@@ -1,33 +1,29 @@
 ---
 type: community
-members: 20
+members: 16
 ---
 
 # Community 818
 
-**Members:** 20 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Configuration Drift]] - document - docs/operations/incident-response.md
-- [[Configuration File]] - document - docs/ssh-configuration.md
-- [[Example Production Server with Strict Restrictions]] - document - docs/ssh-configuration.md
-- [[Field Reference]] - document - docs/ssh-configuration.md
-- [[Full Annotated Example]] - document - docs/ssh-configuration.md
-- [[How AllowDeny Lists Work]] - document - docs/ssh-configuration.md
-- [[How Auto-Approve Works]] - document - docs/ssh-configuration.md
-- [[How to Add a New Trusted Host]] - document - docs/ssh-configuration.md
-- [[MML (MIME Meta Language)]] - concept - skills/openclaw/himalaya/references/message-composition.md
-- [[P4 Low Priority Incidents]] - document - docs/operations/incident-response.md
-- [[SKILL_223]] - document - skills/openclaw/himalaya/SKILL.md
-- [[SSH Configuration Guide]] - document - docs/ssh-configuration.md
-- [[Step 1 Choose a logical name]] - document - docs/ssh-configuration.md
-- [[Step 2 Add the host entry]] - document - docs/ssh-configuration.md
-- [[Step 3 Set up SSH keys]] - document - docs/ssh-configuration.md
-- [[Step 4 Pre-populate known_hosts (recommended)]] - document - docs/ssh-configuration.md
-- [[Step 5 Restart the gateway]] - document - docs/ssh-configuration.md
-- [[himalaya CLI]] - concept - skills/openclaw/himalaya/SKILL.md
-- [[message-composition]] - document - skills/openclaw/himalaya/references/message-composition.md
-- [[ssh-configuration]] - document - docs/ssh-configuration.md
+- [[05-credential-isolation]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Constraints_9]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Evidence_3]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Problem_6]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Remediation_4]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Remove secret mounts from agent container and implement transparent credential injection]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Severity_5]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 1 Audit current secret mounts]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 2 Move all secrets to gateway-only Docker Secrets]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 3 Remove credential environment variables from agent container]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 4 Implement transparent credential injection in the gateway]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 5 Route all outbound requests through the gateway egress proxy]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 6 Handle 1Password specifically]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 7 Add credential leak detection to egress filtering]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Step 8 Verify no credentials remain in agent container]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Verification_15]] - document - docs/planning/redteam/05-credential-isolation.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +31,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_818
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 610]]
-- 1 edge to [[_COMMUNITY_Community 874]]
-- 1 edge to [[_COMMUNITY_Community 475]]
-
-## Top bridge nodes
-- [[ssh-configuration]] - degree 5, connects to 2 communities
-- [[SKILL_223]] - degree 4, connects to 1 community
-- [[P4 Low Priority Incidents]] - degree 3, connects to 1 community
-- [[message-composition]] - degree 3, connects to 1 community

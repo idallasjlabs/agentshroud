@@ -1,80 +1,71 @@
 ---
 type: community
-members: 67
+members: 58
 ---
 
 # Community 91
 
-**Members:** 67 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[1) v0.8.0 Baseline Delivery (Documented)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[2) Additional v0.8.0 Stabilization Work (Current Execution Cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[3) Verification Evidence (Current Cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[4) v0.8.0 Done Gate — 2026-03-14 Status]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[5) Items Still Remaining (Tracked Separately)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[5) Notes]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[AgentShroud (security proxy)]] - concept - docs/project/glossary.md
-- [[AgentShroud v0.8.0 Watchtower Release Plan]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[AgentShroud v0.8.0 Watchtower — Execution Summary (Draft)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[AgentShroud v0.9.0 Deep Hardening Release Notes]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[AgentShroud v0.9.0 Multi-Runtime & Multi-Platform Release Plan]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[Approval Queue_2]] - concept - docs/project/glossary.md
-- [[Assessmentquality loop support delivered]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[Audit Trail_1]] - concept - docs/project/glossary.md
-- [[Bot container verification (2026-03-14)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[CVE-2026-22708 (Prompt Injection bypass)]] - concept - docs/project/glossary.md
-- [[CVE-2026-25253 (DNS Tunneling)]] - concept - docs/project/glossary.md
-- [[Competitive Analysis Reports Archive]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[Container Runtime]] - concept - docs/project/glossary.md
-- [[DNS Tunneling]] - concept - docs/project/glossary.md
-- [[Default Selection Notes]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[Delivered capability groups (baseline)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[Enforce Mode]] - concept - docs/project/glossary.md
-- [[Executive Summary_6]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[Functional Requirements Coverage]] - document - docs/security/audit-specification.md
-- [[Gateway regression suites]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[HERMES_SETUP]] - document - docs/setup/HERMES_SETUP.md
-- [[Hash Chain]] - concept - docs/project/glossary.md
-- [[Hermes Agent (OpenAI-compatible LLM endpoint)]] - concept - docs/setup/HERMES_SETUP.md
-- [[IEC 62443 Industrial Security Framework]] - document - docs/security/audit-specification.md
-- [[Kill Switch_2]] - concept - docs/project/glossary.md
-- [[MCP (Model Context Protocol)]] - concept - docs/project/glossary.md
-- [[Marvin (proddev host)]] - concept - docs/runbooks/colima-docker-guide.md
-- [[Monitor Mode_1]] - concept - docs/project/glossary.md
-- [[NFKC Normalization]] - concept - docs/project/glossary.md
-- [[OPENCLAW_SETUP]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw_2]] - concept - docs/project/glossary.md
-- [[P0P1 Fixes Applied (2026-03-14 cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[PII (Personally Identifiable Information)]] - concept - docs/project/glossary.md
-- [[Prompt Injection]] - concept - docs/project/glossary.md
-- [[Proxy Mode]] - concept - docs/project/glossary.md
-- [[Raspberry Pi (host, arm64, low-resource)]] - concept - docs/runbooks/colima-docker-guide.md
-- [[Reports]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[SSRF (Server-Side Request Forgery)]] - concept - docs/project/glossary.md
-- [[STPA-Sec (Systems-Theoretic Process Analysis for Security)]] - concept - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Security Levels Mapping]] - document - docs/security/audit-specification.md
-- [[Security assessment (V8-7 quality loop pass — 2026-03-14)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[Sidecar Mode_1]] - concept - docs/project/glossary.md
-- [[Steven Hay (Security Advisor)]] - concept - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[TELEGRAM_GMAIL_SETUP]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Targeted stabilization tests addedexercised]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[Telegram securityUX hardening delivered]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[Trillian (host, x86_64)]] - concept - docs/runbooks/colima-docker-guide.md
-- [[Trust Level]] - concept - docs/project/glossary.md
-- [[Trust Management]] - concept - docs/project/glossary.md
-- [[WEB_CONTROL_CENTER_SUMMARY]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[Zero-Config Deployment]] - concept - docs/project/glossary.md
-- [[Zero-Trust Architecture]] - concept - docs/project/glossary.md
-- [[access-control-matrix]] - document - docs/security/access-control-matrix.md
-- [[audit-specification]] - document - docs/security/audit-specification.md
-- [[colima-docker-guide]] - document - docs/runbooks/colima-docker-guide.md
-- [[competitive-analysis-reports-archive]] - document - docs/security/competitive-analysis-reports-archive.md
-- [[incident-response_1]] - document - docs/security/incident-response.md
-- [[setup-guide]] - document - docs/setup/setup-guide.md
-- [[system-requirements]] - document - docs/requirements/system-requirements.md
-- [[use-cases]] - document - docs/requirements/use-cases.md
-- [[v0.8.0-execution-summary-draft]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[.from_source()]] - code - gateway/skills/manifest.py
+- [[.test_build_excludes_manifest_json_itself()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_build_includes_all_files()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_build_is_sorted_deterministically()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_by_name_lookup()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_deploy_copies_files_to_dest()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_deploy_is_idempotent()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_deploy_overwrites_changed_content()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_deploy_to_multiple_destinations()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_deploy_writes_manifest_json()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_drift_detected_on_hash_mismatch()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_drift_detected_on_missing_file()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_dry_run_does_not_mutate_existing_dest()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_dry_run_writes_nothing_to_empty_dest()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_from_empty_source_raises()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_manifest_json_in_source_is_excluded()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_missing_source_raises()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_no_drift_returns_empty_list()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_plan_classifies_create_when_dest_absent()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_plan_classifies_skip_when_hash_matches()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_plan_classifies_update_when_content_differs()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_plan_is_deterministic()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_plan_is_pure_writes_nothing()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_plan_maps_canonical_to_each_bot_destination()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_planned_action_is_immutable()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_real_deploy_returns_actions_too()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_returns_all_drifted_items()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_serialise_contains_version_and_timestamp()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.to_dict()_13]] - code - gateway/skills/manifest.py
+- [[.to_json()]] - code - gateway/skills/manifest.py
+- [[An empty source directory must raise ValueError.]] - rationale - gateway/tests/test_skills_manifest_sync.py
+- [[Build a manifest by walking source (``~.llm_settings``). Raises…]] - rationale - gateway/skills/manifest.py
+- [[Compute the deploy plan without mutating the filesystem. Pure with respect to…]] - rationale - gateway/skills/manifest.py
+- [[Copy all files in manifest from source to each per-bot destination.…]] - rationale - gateway/skills/manifest.py
+- [[In-memory representation of the skillsagentsMCP manifest.]] - rationale - gateway/skills/manifest.py
+- [[One unit of work in a deploy plan (canonical entry - per-bot path). ``action``…]] - rationale - gateway/skills/manifest.py
+- [[Path_54]] - code
+- [[Path_55]] - code
+- [[PlannedAction]] - code - gateway/skills/manifest.py
+- [[Return names of entries that are missing or hash-mismatched in dest. Returns…]] - rationale - gateway/skills/manifest.py
+- [[Skills manifest — build, deploy, and validate the canonical skillsagentsMCP…]] - rationale - gateway/skills/manifest.py
+- [[SkillsManifest]] - code - gateway/skills/manifest.py
+- [[TestDeployDryRun]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestDeployManifest]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestPlanDeploy]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestSkillsManifest]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestValidateManifest]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[Tests for skills manifest sync (Workstream D). TDD these tests were written…]] - rationale - gateway/tests/test_skills_manifest_sync.py
+- [[The plan is a pure function it maps canonical source entries to each per-bot…]] - rationale - gateway/tests/test_skills_manifest_sync.py
+- [[Write {relative_path content} under root.]] - rationale - gateway/tests/test_skills_manifest_sync.py
+- [[_write_tree()_1]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[deploy_manifest()]] - code - gateway/skills/manifest.py
+- [[manifest.json must never appear as an entry even when present in source.]] - rationale - gateway/tests/test_skills_manifest_sync.py
+- [[manifest.py]] - code - gateway/skills/manifest.py
+- [[plan_deploy()]] - code - gateway/skills/manifest.py
+- [[test_skills_manifest_sync.py]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[validate_manifest()]] - code - gateway/skills/manifest.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,28 +75,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 164]]
-- 5 edges to [[_COMMUNITY_Community 734]]
-- 4 edges to [[_COMMUNITY_Community 287]]
-- 2 edges to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 366]]
-- 1 edge to [[_COMMUNITY_Community 561]]
-- 1 edge to [[_COMMUNITY_Community 508]]
-- 1 edge to [[_COMMUNITY_Community 779]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 615]]
-- 1 edge to [[_COMMUNITY_Community 433]]
-- 1 edge to [[_COMMUNITY_Community 696]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 218]]
-- 1 edge to [[_COMMUNITY_Community 244]]
-- 1 edge to [[_COMMUNITY_Community 350]]
+- 11 edges to [[_COMMUNITY_Community 1163]]
+- 5 edges to [[_COMMUNITY_Community 1603]]
+- 3 edges to [[_COMMUNITY_Community 300]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 1250]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[system-requirements]] - degree 16, connects to 3 communities
-- [[OPENCLAW_SETUP]] - degree 9, connects to 3 communities
-- [[AgentShroud v0.8.0 Watchtower — Execution Summary (Draft)]] - degree 22, connects to 2 communities
-- [[setup-guide]] - degree 11, connects to 2 communities
-- [[access-control-matrix]] - degree 8, connects to 2 communities
+- [[SkillsManifest]] - degree 20, connects to 5 communities
+- [[test_skills_manifest_sync.py]] - degree 20, connects to 5 communities
+- [[.from_source()]] - degree 33, connects to 3 communities
+- [[Path_55]] - degree 33, connects to 2 communities
+- [[deploy_manifest()]] - degree 24, connects to 2 communities

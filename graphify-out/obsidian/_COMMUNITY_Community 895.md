@@ -1,35 +1,28 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Community 895
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ASCII Art (fallback — no renderer available)_4]] - document - .omp/agents/i-ti.md
-- [[Anti-Patterns to Flag_36]] - document - .omp/agents/i-ti.md
-- [[Architecture (C4  block) — System boundaries and components_4]] - document - .omp/agents/i-ti.md
-- [[Brand Theme Block (Mermaid)_4]] - document - .omp/agents/i-ti.md
-- [[Core Discipline Understand → Diagram → Validate → Export_4]] - document - .omp/agents/i-ti.md
-- [[Data Flow — How data moves and transforms_4]] - document - .omp/agents/i-ti.md
-- [[Dependencies_26]] - document - .omp/agents/i-ti.md
-- [[Diagram Types and Data Lakehouse Examples_4]] - document - .omp/agents/i-ti.md
-- [[ER Diagram — Table relationships and control schema_4]] - document - .omp/agents/i-ti.md
-- [[File and Directory Conventions_4]] - document - .omp/agents/i-ti.md
-- [[Gantt — Daily pipeline schedule_4]] - document - .omp/agents/i-ti.md
-- [[Online renderer_4]] - document - .omp/agents/i-ti.md
-- [[Render locally with mmdc_4]] - document - .omp/agents/i-ti.md
-- [[Rendering and Export_4]] - document - .omp/agents/i-ti.md
-- [[Role_176]] - document - .omp/agents/i-ti.md
-- [[Rules_36]] - document - .omp/agents/i-ti.md
-- [[Sequence — Order of operations between systems_4]] - document - .omp/agents/i-ti.md
-- [[Skill Technical Illustrator (TI)_4]] - document - .omp/agents/i-ti.md
-- [[State Diagram — Job or process lifecycle_4]] - document - .omp/agents/i-ti.md
-- [[Validate syntax without exporting_4]] - document - .omp/agents/i-ti.md
-- [[Validation Checklist_13]] - document - .omp/agents/i-ti.md
-- [[i-ti_2]] - document - .omp/agents/i-ti.md
+- [[.opencodeagentsi-crpr]] - document - .opencode/agents/i-crpr.md
+- [[Guardrails_9]] - document - .opencode/agents/i-crpr.md
+- [[Invocation_4]] - document - .opencode/agents/i-crpr.md
+- [[Role_24]] - document - .opencode/agents/i-crpr.md
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 0 — Pre-flight checks_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 1 — Check for an in-progress merge_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 2 — Merge without committing_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 3 — Audit the pending merge_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 3a — Present and resolve confirmed regressions_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 3b — Re-audit to confirm clean_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 3c — Commit the merge_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 4 — Push the branch_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 5 — Generate the PR description_4]] - document - .opencode/agents/i-crpr.md
+- [[Step 6 — Create the PR_4]] - document - .opencode/agents/i-crpr.md
 
 ## Live Query (requires Dataview plugin)
 

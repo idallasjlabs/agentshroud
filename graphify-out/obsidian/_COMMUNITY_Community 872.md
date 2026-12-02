@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 872
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Guardrails_25]] - document - .omp/agents/i-odev.md
-- [[Invocation_15]] - document - .omp/agents/i-odev.md
-- [[Jira ticket — every development batch gets one_9]] - document - .omp/agents/i-odev.md
-- [[Mode A — Single task_9]] - document - .omp/agents/i-odev.md
-- [[Mode B — Comprehensive review sweep_11]] - document - .omp/agents/i-odev.md
-- [[Reviewers and fixer available to you_9]] - document - .omp/agents/i-odev.md
-- [[Role_166]] - document - .omp/agents/i-odev.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_4]] - document - .omp/agents/i-odev.md
-- [[Step 1 — Sync and confirm clean state_9]] - document - .omp/agents/i-odev.md
-- [[Step 10 — Notify the owner_9]] - document - .omp/agents/i-odev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_9]] - document - .omp/agents/i-odev.md
-- [[Step 12 — Clean up_9]] - document - .omp/agents/i-odev.md
-- [[Step 2 — Create a branch + worktree_9]] - document - .omp/agents/i-odev.md
-- [[Step 2b — Create the Jira ticket_9]] - document - .omp/agents/i-odev.md
-- [[Step 3 — Write and edit code_9]] - document - .omp/agents/i-odev.md
-- [[Step 4 — Test and lint_9]] - document - .omp/agents/i-odev.md
-- [[Step 5 — Multi-LLM review_9]] - document - .omp/agents/i-odev.md
-- [[Step 6 — Build and validate containers_9]] - document - .omp/agents/i-odev.md
-- [[Step 7 — Update documentation and website_9]] - document - .omp/agents/i-odev.md
-- [[Step 8 — Update the knowledge graph_9]] - document - .omp/agents/i-odev.md
-- [[Step 9 — Push and open the PR_9]] - document - .omp/agents/i-odev.md
-- [[Step 9b — Update the Jira ticket with the PR link_9]] - document - .omp/agents/i-odev.md
-- [[Tools you have for this workflow_9]] - document - .omp/agents/i-odev.md
-- [[i-odev_2]] - document - .omp/agents/i-odev.md
+- [[.test_clamav_binary_not_found()]] - code - gateway/tests/test_security_audit.py
+- [[.test_run_not_found()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_update_db_not_found()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_30]] - code
+- [[Generate a summary dict suitable for the health report. Args report Parsed…_1]] - rationale - gateway/security/clamav_scanner.py
+- [[Path_20]] - code
+- [[Run ClamAV scan and return parsed results. Args target Directory or file to…]] - rationale - gateway/security/clamav_scanner.py
+- [[Save a ClamAV report to the log directory.]] - rationale - gateway/security/clamav_scanner.py
+- [[TestClamAVRun]] - code - gateway/tests/test_security_toolchain.py
+- [[Update ClamAV virus database using freshclam. Args freshclam_bin Path to…]] - rationale - gateway/security/clamav_scanner.py
+- [[clamav_scanner.py_2]] - code - gateway/security/clamav_scanner.py
+- [[generate_summary()_2]] - code - gateway/security/clamav_scanner.py
+- [[run_clamscan()]] - code - gateway/security/clamav_scanner.py
+- [[save_report()_1]] - code - gateway/security/clamav_scanner.py
+- [[update_virus_db()]] - code - gateway/security/clamav_scanner.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +30,22 @@ members: 24
 TABLE source_file, type FROM #community/Community_872
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 177]]
+- 4 edges to [[_COMMUNITY_Community 454]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 875]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 939]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[clamav_scanner.py_2]] - degree 13, connects to 6 communities
+- [[run_clamscan()]] - degree 11, connects to 6 communities
+- [[Any_30]] - degree 6, connects to 2 communities
+- [[generate_summary()_2]] - degree 5, connects to 2 communities
+- [[update_virus_db()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 41"
+community: "Community 24"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_24
 ---
 
 # _app_state()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
+- [[emit()_6]] - `indirect_call` [INFERRED]
 - [[test_builds_with_everything_enabled()]] - `calls` [EXTRACTED]
 - [[test_disabled_by_default()]] - `calls` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[test_no_audit_store_refuses()]] - `calls` [EXTRACTED]
 - [[test_unsigned_descriptors_refuse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_24

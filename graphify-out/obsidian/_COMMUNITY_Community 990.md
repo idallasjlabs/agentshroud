@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 990
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[confirm()]] - code - docker/scripts/killswitch.sh
-- [[killswitch.sh]] - code - docker/scripts/killswitch.sh
-- [[killswitch.sh script]] - code - docker/scripts/killswitch.sh
-- [[op-auth-common.sh]] - code - docker/scripts/op-auth-common.sh
-- [[op-auth-common.sh script]] - code - docker/scripts/op-auth-common.sh
-- [[op-wrapper.sh]] - code - docker/scripts/op-wrapper.sh
-- [[op-wrapper.sh script]] - code - docker/scripts/op-wrapper.sh
-- [[op_authenticate()]] - code - docker/scripts/op-auth-common.sh
-- [[usage()_1]] - code - docker/scripts/killswitch.sh
+- [[.cursoragentssf]] - document - .cursor/agents/sf.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_2]] - document - .cursor/agents/sf.md
+- [[Command Map_2]] - document - .cursor/agents/sf.md
+- [[Data investigation_2]] - document - .cursor/agents/sf.md
+- [[Failed deploy triage_2]] - document - .cursor/agents/sf.md
+- [[Identity_2]] - document - .cursor/agents/sf.md
+- [[Operating Rules (non-negotiable)_2]] - document - .cursor/agents/sf.md
+- [[Output Format_15]] - document - .cursor/agents/sf.md
+- [[Risks_2]] - document - .cursor/agents/sf.md
+- [[Safe deploy_2]] - document - .cursor/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent_2]] - document - .cursor/agents/sf.md
+- [[Verify the Environment_2]] - document - .cursor/agents/sf.md
+- [[Workflows_2]] - document - .cursor/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 

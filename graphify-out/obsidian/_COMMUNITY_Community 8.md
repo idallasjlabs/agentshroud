@@ -1,132 +1,227 @@
 ---
 type: community
-members: 119
+members: 214
 ---
 
 # Community 8
 
-**Members:** 119 nodes
+**Members:** 214 nodes
 
 ## Members
-- [[.__init__()_134]] - code - gateway/security/tool_chain_analyzer.py
-- [[._calculate_risk_score()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._cleanup_old_sessions()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[._detect_chain_patterns()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._load_custom_patterns()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._load_default_patterns()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._matches_source_pattern()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._trigger_alert()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[.add_alert_callback()_2]] - code - gateway/security/tool_chain_analyzer.py
-- [[.analyze_tool_call()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.analyzer()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.analyzer()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.approve_pending_call()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.get_global_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[.get_session_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[.sanitize_tool_params()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.score_reversibility()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_approval_system()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_basic_tool_call_tracking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_custom_patterns()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_delete_file_mostly_irreversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_disabled_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_initialization()_4]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_legitimate_file_path_passes()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_file_fully_reversible()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_to_http_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_read_to_message_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_reversibility_below_threshold_has_reasoning()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_risk_score_calculation()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_session_cleanup()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_session_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_shell_bleed_bypass_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_time_window_expiry()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_unknown_tool_defaults_low()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[A detected suspicious chain.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Add a callback function for chain detection alerts.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Analyze a tool call for suspicious chain patterns.          Args             se]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Any_68]] - code - gateway/security/tool_chain_analyzer.py
-- [[Approve a pending tool call that required approval.          Args             s]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Calculate risk score for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
-- [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
-- [[ChainPattern]] - code - gateway/security/tool_chain_analyzer.py
-- [[Check if a call matches the source pattern, including parameter analysis.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Create a ToolChainAnalyzer instance for testing.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Definition of a suspicious tool call pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Detect if current call completes a suspicious pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Get global analyzer statistics.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Get statistics for a session._1]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Initialize the tool chain analyzer.          Args             config Configura]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Load custom patterns from configuration.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Load default suspicious chain patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Main tool chain analysis engine.      Tracks sequences of tool calls and identif]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
-- [[Remove old sessions to prevent memory bloat._1]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Represents a single tool call.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 = irrevers]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
-- [[Risk levels for tool call chains.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[RiskLevel_4]] - code - gateway/security/tool_chain_analyzer.py
-- [[Scan tool parameters for injection payloads and return sanitized copy.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[SessionChainContext]] - code - gateway/security/tool_chain_analyzer.py
-- [[Test alert callback functionality._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test approval system interface.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test basic tool call tracking functionality.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test cases for ToolChainAnalyzer class.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test cleanup of old sessions._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of config file access → outbound pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of exec → network communication pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of rapid file enumeration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of read → HTTP exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test detection of read → message exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test edge cases and error conditions._2]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test loading custom patterns from configuration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test risk score calculation for detected chains.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that chain length limits are respected.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that credential access → outbound tools are blocked.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that disabled analyzer allows all calls.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestReversibilityScoring]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestShellBleedPatterns]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[Tool call chain context for a session.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ToolCall]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer._load_custom_patterns]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer._load_default_patterns]] - code - gateway/security/tool_chain_analyzer.py
-- [[Trigger alert callbacks for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Verify expanded _PARAM_INJECTION_PATTERNS catch piped-interpreter and     heredo]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[callable_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[tool_chain_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[tool_chain_analyzer.py]] - code - gateway/security/tool_chain_analyzer.py
+- [[._analyze_request_for_rbac()]] - code - gateway/ingest_api/middleware.py
+- [[.is_owner()]] - code - gateway/soc/auth.py
+- [[.require()]] - code - gateway/soc/auth.py
+- [[.resolved_container_name()]] - code - gateway/ingest_api/bot_config.py
+- [[.test_disabled_state()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_enabled_state()]] - code - gateway/tests/test_soc_edge.py
+- [[A kill switch action did not fully take effect. ``status_code`` is 503 when no…]] - rationale - gateway/web/api.py
+- [[Action]] - code - gateway/security/rbac.py
+- [[Actions that can be performed in the system.]] - rationale - gateway/security/rbac.py
+- [[Add or override a specific egress domain rule (CC-10). Supports optional scope…]] - rationale - gateway/soc/router.py
+- [[AddCollaboratorRequest]] - code - gateway/soc/router.py
+- [[AddGroupMemberRequest]] - code - gateway/soc/router.py
+- [[Analyze request to determine RBAC action, resource, and tool tier.]] - rationale - gateway/ingest_api/middleware.py
+- [[Any_1]] - code
+- [[ApprovalDecisionRequest]] - code - gateway/soc/router.py
+- [[AuditResult]] - code - gateway/soc/models.py
+- [[BaseModel]] - code
+- [[Change the root log level at runtime without restart (CC-44).]] - rationale - gateway/soc/router.py
+- [[Clear shared memory for a group workspace (owner only).]] - rationale - gateway/soc/router.py
+- [[Container Security Scorecard — 12-domain maturity assessment. Standards basis…]] - rationale - gateway/soc/router.py
+- [[Container name → health, or its status when not running. Empty when the…]] - rationale - gateway/soc/router.py
+- [[Create a new group at runtime (owner only).]] - rationale - gateway/soc/router.py
+- [[Create a time-bounded privilege delegation (owner only).]] - rationale - gateway/soc/router.py
+- [[CreateDelegationRequest]] - code - gateway/soc/router.py
+- [[CreateGroupRequest]] - code - gateway/soc/router.py
+- [[Cross-signal SOC correlation summary.]] - rationale - gateway/ingest_api/main.py
+- [[Delete a group at runtime (owner only).]] - rationale - gateway/soc/router.py
+- [[DisconnectRequest]] - code - gateway/soc/router.py
+- [[EdgeEnrollRequest]] - code - gateway/soc/router.py
+- [[EdgeKillRequest]] - code - gateway/soc/router.py
+- [[EdgeUnkillRequest]] - code - gateway/soc/router.py
+- [[EgressApproveRequest]] - code - gateway/soc/router.py
+- [[EgressRuleOverrideRequest]] - code - gateway/soc/router.py
+- [[EgressScopeRequest]] - code - gateway/soc/router.py
+- [[EmergencyBlockRequest]] - code - gateway/soc/router.py
+- [[Enum]] - code
+- [[Exchange gateway token for a session cookie.]] - rationale - gateway/soc/router.py
+- [[Execute a kill switch mode via the shared engine-backed implementation.…]] - rationale - gateway/soc/router.py
+- [[Get tool allowdeny lists for a user or group entity.]] - rationale - gateway/soc/router.py
+- [[HTTPException]] - code
+- [[How a vendor connects and whether its custom-MCP support is documented.]] - rationale - gateway/soc/router.py
+- [[In-memory counters for the Command Center (reset on restart).]] - rationale - gateway/inbound_edge/call_pipeline.py
+- [[In-place openclaw upgrade runs npm install -g inside the bot container. No…]] - rationale - gateway/soc/router.py
+- [[Inbound MCP Edge state for the Command Center; ``enabled false`` when off.]] - rationale - gateway/soc/router.py
+- [[Issue a short-lived WebSocket token for wssoc.]] - rationale - gateway/soc/router.py
+- [[JSONResponse]] - code
+- [[KillSwitchError]] - code - gateway/web/api.py
+- [[Lift a kill. Lifting a kill that does not exist is a 404, never a silent ok.]] - rationale - gateway/soc/router.py
+- [[List all active privilege delegations.]] - rationale - gateway/soc/router.py
+- [[List security modules with availability, mode, and descriptions (CC-42, CC-43).]] - rationale - gateway/soc/router.py
+- [[List service privacy policies (read-only view).]] - rationale - gateway/soc/router.py
+- [[Live per-module enforcement heat-map (SCRUM-80). Real allowblocksanitize…]] - rationale - gateway/soc/router.py
+- [[LoginRequest]] - code - gateway/soc/router.py
+- [[One registry of every agent AgentShroud proxies or watches (SCRUM-216).…]] - rationale - gateway/soc/router.py
+- [[Open a one-time enrollment window for a vendor and return its code once. The…]] - rationale - gateway/soc/router.py
+- [[Operator-ready risk summary with plain-English bullets and per-user risk map…]] - rationale - gateway/soc/router.py
+- [[Pause a contributor's bot access without removing their record.]] - rationale - gateway/soc/router.py
+- [[Per-vendor view of profiles, process counters, clients and kills.]] - rationale - gateway/soc/router.py
+- [[Pull the latest Hermes Agent image and restart the container. Unlike OpenClaw…]] - rationale - gateway/soc/router.py
+- [[Pull the latest image for a container and restart it.]] - rationale - gateway/soc/router.py
+- [[Raise 403 if the caller lacks the required permission.]] - rationale - gateway/soc/auth.py
+- [[Read raw shared memory for a group workspace.]] - rationale - gateway/soc/router.py
+- [[Read the live per-module enforcement counters (SCRUM-80); tolerate absence.]] - rationale - gateway/soc/router.py
+- [[Recent scanner events from the in-process startupscheduled scan history.…]] - rationale - gateway/soc/router.py
+- [[Remove an egress rule for a domain (CC-10).]] - rationale - gateway/soc/router.py
+- [[Rename a group (CC-34).]] - rationale - gateway/soc/router.py
+- [[RenameGroupRequest]] - code - gateway/soc/router.py
+- [[Reset the config integrity baseline to the current file state. Use after a…]] - rationale - gateway/soc/router.py
+- [[Resolved identity of the SCL caller, including role and user_id.]] - rationale - gateway/soc/auth.py
+- [[Resource]] - code - gateway/security/rbac.py
+- [[Resources that can be accessed in the system.]] - rationale - gateway/security/rbac.py
+- [[Resume a paused contributor's bot access.]] - rationale - gateway/soc/router.py
+- [[Return all active egress rules preloaded permanent, user-created permanent,…]] - rationale - gateway/soc/router.py
+- [[Return current LLM quota failover statistics.]] - rationale - gateway/soc/router.py
+- [[Return egress decision history (approvedenytimeout) (CC-40).]] - rationale - gateway/soc/router.py
+- [[Return full collaborator activity log. limit=0 returns all entries. Returns…]] - rationale - gateway/soc/router.py
+- [[Return the latest Software Bill of Materials (SBOM) in SPDX JSON format.…]] - rationale - gateway/soc/router.py
+- [[Return the latest Trivy vulnerability scan results. Trivy scans are run at…]] - rationale - gateway/soc/router.py
+- [[Revoke a privilege delegation. Omit privilege to revoke all for the user.]] - rationale - gateway/soc/router.py
+- [[Revoke a vendor, client or token. The store is read on every edge call, so the…]] - rationale - gateway/soc/router.py
+- [[Revoke an active rule from a past approval decision (CC-40).]] - rationale - gateway/soc/router.py
+- [[Route a SOC approvedeny to EnhancedApprovalQueue.decide() (SCRUM-200). oktrue…]] - rationale - gateway/soc/router.py
+- [[Run a Trivy CVE scan immediately and send the report via Telegram. Requires…]] - rationale - gateway/soc/router.py
+- [[Run a shell command on the Docker Compose host via SSH. Requires…]] - rationale - gateway/soc/router.py
+- [[RuntimeError]] - code
+- [[SCLCaller]] - code - gateway/soc/auth.py
+- [[SOC Shared Command Layer — socv1 REST router. Implements all SCL verb-noun…]] - rationale - gateway/soc/router.py
+- [[ScanRequest]] - code - gateway/soc/router.py
+- [[ServiceActionRequest]] - code - gateway/soc/router.py
+- [[Set per-user collab mode override (persists across restarts).]] - rationale - gateway/soc/router.py
+- [[SetLogLevelRequest]] - code - gateway/soc/router.py
+- [[SetModeRequest]] - code - gateway/soc/router.py
+- [[SetModuleModeRequest]] - code - gateway/soc/router.py
+- [[SetRoleRequest]] - code - gateway/soc/router.py
+- [[SetUserModeRequest]] - code - gateway/soc/router.py
+- [[Switch a security module between enforcemonitordisabled modes at runtime…]] - rationale - gateway/soc/router.py
+- [[TestEdgeStatus]] - code - gateway/tests/test_soc_edge.py
+- [[The declared AGENTSHROUD_DEPLOYMENT and whether the running edge matches it.…]] - rationale - gateway/soc/router.py
+- [[The real docker container name for this bot — see container_name field.]] - rationale - gateway/ingest_api/bot_config.py
+- [[Unified scanner aggregation Trivy, Falco, ClamAV, Wazuh, OpenSCAP. Returns…]] - rationale - gateway/soc/router.py
+- [[Update a user's display name (CC-35).]] - rationale - gateway/soc/router.py
+- [[UpdateDisplayNameRequest]] - code - gateway/soc/router.py
+- [[VendorStats]] - code - gateway/inbound_edge/call_pipeline.py
+- [[_app_state()]] - code - gateway/soc/router.py
+- [[_confirmation_required()]] - code - gateway/soc/router.py
+- [[_decide_approval()]] - code - gateway/soc/router.py
+- [[_deployment_state()]] - code - gateway/soc/router.py
+- [[_edge_service()]] - code - gateway/soc/router.py
+- [[_edge_snapshot()]] - code - gateway/soc/router.py
+- [[_hosted_edge_rows()]] - code - gateway/soc/router.py
+- [[_hosted_status()]] - code - gateway/soc/router.py
+- [[_kill_present()]] - code - gateway/soc/router.py
+- [[_local_agent_health()]] - code - gateway/soc/router.py
+- [[_log_audit()]] - code - gateway/soc/router.py
+- [[_module_stats_snapshot()]] - code - gateway/soc/router.py
+- [[_not_found()]] - code - gateway/soc/router.py
+- [[_profile_catalog()]] - code - gateway/soc/router.py
+- [[_require_edge()]] - code - gateway/soc/router.py
+- [[_require_edge_owner()]] - code - gateway/soc/router.py
+- [[_risk_level_label()]] - code - gateway/soc/router.py
+- [[_run_killswitch()]] - code - gateway/soc/router.py
+- [[_ssh_compose()]] - code - gateway/soc/router.py
+- [[_unhooked_hosted_rows()]] - code - gateway/soc/router.py
+- [[_worst_lockdown()]] - code - gateway/soc/router.py
+- [[acknowledge_config_integrity()]] - code - gateway/soc/router.py
+- [[add_collaborator()]] - code - gateway/soc/router.py
+- [[add_group_member()]] - code - gateway/soc/router.py
+- [[approve_egress()]] - code - gateway/soc/router.py
+- [[approve_request()]] - code - gateway/soc/router.py
+- [[auth_login()]] - code - gateway/soc/router.py
+- [[auth_ws_token()]] - code - gateway/soc/router.py
+- [[build_correlation_summary()]] - code - gateway/security/soc_correlation.py
+- [[clear_group_memory()]] - code - gateway/soc/router.py
+- [[create_delegation()]] - code - gateway/soc/router.py
+- [[create_group()]] - code - gateway/soc/router.py
+- [[delete]] - code
+- [[delete_group()]] - code - gateway/soc/router.py
+- [[deny_egress()]] - code - gateway/soc/router.py
+- [[deny_request()]] - code - gateway/soc/router.py
+- [[edge_enroll()]] - code - gateway/soc/router.py
+- [[edge_kill()]] - code - gateway/soc/router.py
+- [[edge_unkill()]] - code - gateway/soc/router.py
+- [[emergency_block_egress()]] - code - gateway/soc/router.py
+- [[export_audit()]] - code - gateway/soc/router.py
+- [[get]] - code
+- [[get_collaborator_activity()]] - code - gateway/soc/router.py
+- [[get_edge_status()]] - code - gateway/soc/router.py
+- [[get_egress_history()]] - code - gateway/soc/router.py
+- [[get_egress_log()]] - code - gateway/soc/router.py
+- [[get_egress_pending()]] - code - gateway/soc/router.py
+- [[get_egress_rules()]] - code - gateway/soc/router.py
+- [[get_group()]] - code - gateway/soc/router.py
+- [[get_group_memory()]] - code - gateway/soc/router.py
+- [[get_health()]] - code - gateway/soc/router.py
+- [[get_llm_failover_stats()]] - code - gateway/soc/router.py
+- [[get_modules()]] - code - gateway/soc/router.py
+- [[get_modules_heatmap()]] - code - gateway/soc/router.py
+- [[get_privacy_policies()]] - code - gateway/soc/router.py
+- [[get_risk_score()]] - code - gateway/soc/router.py
+- [[get_risk_summary()]] - code - gateway/soc/router.py
+- [[get_sbom()]] - code - gateway/soc/router.py
+- [[get_scan_results()]] - code - gateway/soc/router.py
+- [[get_scanner_recent_events()]] - code - gateway/soc/router.py
+- [[get_scanner_results()]] - code - gateway/soc/router.py
+- [[get_security_alerts()]] - code - gateway/soc/router.py
+- [[get_security_events()]] - code - gateway/soc/router.py
+- [[get_security_scorecard()]] - code - gateway/soc/router.py
+- [[get_service_logs()]] - code - gateway/soc/router.py
+- [[get_soc_correlation()]] - code - gateway/soc/router.py
+- [[get_tool_acl()]] - code - gateway/soc/router.py
+- [[get_trivy_results()]] - code - gateway/soc/router.py
+- [[get_updates()]] - code - gateway/soc/router.py
+- [[get_user()]] - code - gateway/soc/router.py
+- [[killswitch_disconnect()]] - code - gateway/soc/router.py
+- [[killswitch_freeze()]] - code - gateway/soc/router.py
+- [[killswitch_shutdown()]] - code - gateway/soc/router.py
+- [[list_agents()]] - code - gateway/soc/router.py
+- [[list_delegations()]] - code - gateway/soc/router.py
+- [[list_groups()]] - code - gateway/soc/router.py
+- [[list_pending_approvals()]] - code - gateway/soc/router.py
+- [[list_services()]] - code - gateway/soc/router.py
+- [[list_users()]] - code - gateway/soc/router.py
+- [[override_egress_rule()]] - code - gateway/soc/router.py
+- [[pause_collaborator_endpoint()]] - code - gateway/soc/router.py
+- [[post]] - code
+- [[put]] - code
+- [[rebuild_all_services()]] - code - gateway/soc/router.py
+- [[remove_egress_rule()]] - code - gateway/soc/router.py
+- [[remove_group_member()]] - code - gateway/soc/router.py
+- [[rename_group()]] - code - gateway/soc/router.py
+- [[restart_service()]] - code - gateway/soc/router.py
+- [[revoke_collaborator()]] - code - gateway/soc/router.py
+- [[revoke_delegation()]] - code - gateway/soc/router.py
+- [[revoke_egress_history()]] - code - gateway/soc/router.py
+- [[rollback_gateway()]] - code - gateway/soc/router.py
+- [[run_scanner()]] - code - gateway/soc/router.py
+- [[set_group_mode()]] - code - gateway/soc/router.py
+- [[set_log_level()]] - code - gateway/soc/router.py
+- [[set_module_mode()]] - code - gateway/soc/router.py
+- [[set_user_collab_mode()]] - code - gateway/soc/router.py
+- [[set_user_role()]] - code - gateway/soc/router.py
+- [[socrouter.py]] - code - gateway/soc/router.py
+- [[soc_correlation()]] - code - gateway/ingest_api/main.py
+- [[start_service()]] - code - gateway/soc/router.py
+- [[stop_service()]] - code - gateway/soc/router.py
+- [[str]] - code
+- [[trigger_cve_report()]] - code - gateway/soc/router.py
+- [[unpause_collaborator_endpoint()]] - code - gateway/soc/router.py
+- [[update_display_name()]] - code - gateway/soc/router.py
+- [[update_service()]] - code - gateway/soc/router.py
+- [[upgrade_bot()]] - code - gateway/soc/router.py
+- [[upgrade_gateway()]] - code - gateway/soc/router.py
+- [[upgrade_hermes()]] - code - gateway/soc/router.py
+- [[verify_audit_chain()]] - code - gateway/soc/router.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -136,18 +231,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 2071]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 1281]]
+- 55 edges to [[_COMMUNITY_Community 5]]
+- 47 edges to [[_COMMUNITY_Community 40]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 14 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 101]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 1158]]
+- 3 edges to [[_COMMUNITY_Community 1020]]
+- 3 edges to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 1582]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 547]]
+- 2 edges to [[_COMMUNITY_Community 1032]]
+- 2 edges to [[_COMMUNITY_Community 874]]
+- 2 edges to [[_COMMUNITY_Community 1738]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 515]]
+- 2 edges to [[_COMMUNITY_Community 189]]
+- 2 edges to [[_COMMUNITY_Community 578]]
+- 2 edges to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 1866]]
+- 1 edge to [[_COMMUNITY_Community 751]]
+- 1 edge to [[_COMMUNITY_Community 1250]]
+- 1 edge to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 359]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 1021]]
+- 1 edge to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[ToolChainAnalyzer]] - degree 48, connects to 4 communities
-- [[tool_chain_analyzer.py]] - degree 11, connects to 2 communities
-- [[RiskLevel_4]] - degree 10, connects to 2 communities
-- [[ChainAction]] - degree 10, connects to 2 communities
-- [[TestToolChainAnalyzer_1]] - degree 29, connects to 1 community
+- [[socrouter.py]] - degree 193, connects to 25 communities
+- [[Action]] - degree 102, connects to 9 communities
+- [[Resource]] - degree 102, connects to 9 communities
+- [[_app_state()]] - degree 69, connects to 5 communities
+- [[SCLCaller]] - degree 114, connects to 3 communities

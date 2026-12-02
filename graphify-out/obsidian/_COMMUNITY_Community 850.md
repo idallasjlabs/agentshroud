@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 850
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Additional Controls Checklist]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Context_12]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Critical Files (v0.8.0 Changes)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[DELIVERABLE 2 — Maturity Scorecard]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[DELIVERABLE 4 — v1.0 Roadmap]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Implementation Sequence (v0.8.0 Execution Order)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Phase 1 Foundation Hardening (v0.8.0, completed)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Phase 2 Detection Enhancement (v0.9.3–v0.9.5, Weeks 5-10)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Phase 3 Operational Maturity (v0.9.6–v1.0.0, Weeks 11-16)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Top-10 Gaps by Exploitability x Impact (Post v0.8.0)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[security-assessment-v0.8.0-25-domain]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Check A — Substantive change on the losing side_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Check B — Tied to a real ticket_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Check C — Still broken at HEAD (not self-healed)_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Guardrails_28]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Invocation Forms_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Jira  PR Comment Format_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Role_204]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Step 1 — Verify the script exists_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Step 2 — Determine the target_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Step 3 — Run the audit script_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Step 4 — Triage each finding_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Step 5 — Classify findings_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Step 6 — Output the report_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[openclawskillsi-abSKILL]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 1132]]
-- 1 edge to [[_COMMUNITY_Community 961]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - degree 11, connects to 3 communities
+- [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - degree 12, connects to 1 community

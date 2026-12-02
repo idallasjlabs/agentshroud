@@ -1,37 +1,29 @@
 ---
 type: community
-members: 24
+members: 16
 ---
 
 # Community 824
 
-**Members:** 24 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Guardrails_19]] - document - .github/agents/i-hdev.agent.md
-- [[Invocation_11]] - document - .github/agents/i-hdev.agent.md
-- [[Jira ticket — every development batch gets one_6]] - document - .github/agents/i-hdev.agent.md
-- [[Mode A — Single task_6]] - document - .github/agents/i-hdev.agent.md
-- [[Mode B — Comprehensive review sweep_8]] - document - .github/agents/i-hdev.agent.md
-- [[Reviewers and fixer available to you_6]] - document - .github/agents/i-hdev.agent.md
-- [[Role_123]] - document - .github/agents/i-hdev.agent.md
-- [[Skill Hermes Dev Workflow (HDEV)_3]] - document - .github/agents/i-hdev.agent.md
-- [[Step 1 — Sync and confirm clean state_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 10 — Notify the owner_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 11 — Merge (only on explicit owner instruction)_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 12 — Clean up_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 2 — Create a branch + worktree_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 2b — Create the Jira ticket_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 3 — Write and edit code_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 4 — Test and lint_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 5 — Multi-LLM review_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 6 — Build and validate containers_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 7 — Update documentation and website_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 8 — Update the knowledge graph_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 9 — Push and open the PR_6]] - document - .github/agents/i-hdev.agent.md
-- [[Step 9b — Update the Jira ticket with the PR link_6]] - document - .github/agents/i-hdev.agent.md
-- [[Tools you have for this workflow_6]] - document - .github/agents/i-hdev.agent.md
-- [[i-hdev.agent]] - document - .github/agents/i-hdev.agent.md
+- [[AgentShroud Security Assessment — v0.8.0]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[CRITICAL-1 `history.env` committed to git with live Telegram credentials]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[CRITICAL-2 No request body size limits on API models]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[Critical Findings]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[Executive Summary_9]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[HIGH-1 ML injection classifier is entirely a stub]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[HIGH-2 Approval queue Telegram notifications unimplemented]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[HIGH-3 Credential generation in key rotation is a placeholder]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[HIGH-4 In-memory audit chain not persisted]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[High-Priority Gaps]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[Low-Priority  Informational]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[Medium-Priority Gaps]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[Remediation Status (Post-v0.8.0)]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[Scorecard Are We Achieving Our Goal]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[What's Working Well_1]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[security-assessment-v0.8.0]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
 
 ## Live Query (requires Dataview plugin)
 

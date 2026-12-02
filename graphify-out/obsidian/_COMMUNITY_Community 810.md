@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 810
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[description of what this does_6]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Athena — Knowledge Distiller_8]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Input Requirements_61]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Output Format_85]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Persona_48]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Quality Checklist_55]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Role_222]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[SKILL_79]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[System Prompt_48]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[User Prompt Template_24]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[cheatsheet_6]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[show_notes_6]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[AgentShroud Semgrep SAST Configuration]] - document - .semgrep.yml
+- [[Checklist]] - document - .github/PULL_REQUEST_TEMPLATE.md
+- [[IEC 62443 Reference]] - document - .github/PULL_REQUEST_TEMPLATE.md
+- [[PULL_REQUEST_TEMPLATE]] - document - .github/PULL_REQUEST_TEMPLATE.md
+- [[Rule agentshroud-assert-security-check]] - concept - .semgrep.yml
+- [[Rule agentshroud-hardcoded-password]] - concept - .semgrep.yml
+- [[Rule agentshroud-log-sensitive-key]] - concept - .semgrep.yml
+- [[Rule agentshroud-path-traversal-open]] - concept - .semgrep.yml
+- [[Rule agentshroud-pickle-load]] - concept - .semgrep.yml
+- [[Rule agentshroud-sql-injection]] - concept - .semgrep.yml
+- [[Rule agentshroud-ssrf-httpx]] - concept - .semgrep.yml
+- [[Rule agentshroud-ssrf-requests]] - concept - .semgrep.yml
+- [[Rule agentshroud-subprocess-shell-true]] - concept - .semgrep.yml
+- [[Rule agentshroud-subprocess-unvalidated-input]] - concept - .semgrep.yml
+- [[Summary]] - document - .github/PULL_REQUEST_TEMPLATE.md
+- [[Type of Change]] - document - .github/PULL_REQUEST_TEMPLATE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +31,11 @@ members: 12
 TABLE source_file, type FROM #community/Community_810
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 385]]
+- 1 edge to [[_COMMUNITY_Community 258]]
+
+## Top bridge nodes
+- [[AgentShroud Semgrep SAST Configuration]] - degree 12, connects to 1 community
+- [[PULL_REQUEST_TEMPLATE]] - degree 6, connects to 1 community
