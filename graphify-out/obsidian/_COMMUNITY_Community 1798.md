@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1798
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ToolChainAnalyzer.score_reversibility (C37)]] - code - gateway/security/tool_chain_analyzer.py
+- [[.agentsagentsi-system-nfr]] - document - .agents/agents/i-system-nfr.md
+- [[Playbook_5]] - document - .agents/agents/i-system-nfr.md
+- [[Testing types owned (priority order)_5]] - document - .agents/agents/i-system-nfr.md
+- [[i-system-nfr — System and non-functional tester (pre-release)]] - document - .agents/agents/i-system-nfr.md
 
 ## Live Query (requires Dataview plugin)
 

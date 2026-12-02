@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2013
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Feedback Guidelines]] - document - .agents/agents/i-cr.md
-- [[Output Format_4]] - document - .agents/agents/i-cr.md
-- [[Production-Specific Review Checks]] - document - .agents/agents/i-cr.md
-- [[Review Principles]] - document - .agents/agents/i-cr.md
-- [[Role_11]] - document - .agents/agents/i-cr.md
-- [[Skill Code Review (CR)]] - document - .agents/agents/i-cr.md
-- [[i-cr]] - document - .agents/agents/i-cr.md
+- [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Whitespace in leaked URL should queue approval using first URL token.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_51]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +18,11 @@ members: 7
 TABLE source_file, type FROM #community/Community_2013
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - degree 5, connects to 3 communities

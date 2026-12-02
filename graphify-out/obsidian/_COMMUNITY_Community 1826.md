@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1826
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ToolResultInjectionScanner Test Suite]] - code - gateway/tests/test_tool_injection_scan.py
+- [[.cursoragentsi-release-gate]] - document - .cursor/agents/i-release-gate.md
+- [[Playbook_11]] - document - .cursor/agents/i-release-gate.md
+- [[Testing types owned (priority order)_11]] - document - .cursor/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_1]] - document - .cursor/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 

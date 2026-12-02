@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1770
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[wakeword.h (PTTWakeNet public API)]] - code - firmware/voice-terminal/main/wakeword.h
+- [[Authentication required]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Permission denied]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Skill validation failed]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[clawhub command not found]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[🆘 Troubleshooting]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1770
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 962]]
+
+## Top bridge nodes
+- [[🆘 Troubleshooting]] - degree 5, connects to 1 community

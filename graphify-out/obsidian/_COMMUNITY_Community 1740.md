@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1740
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Diagram 12 Credential Flow]] - image - docs/diagrams/images/diagram-12-credential-flow.svg
+- [[.config()_4]] - code - gateway/tests/test_approval_hardening.py
+- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
+- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Create test configuration._1]] - rationale - gateway/tests/test_approval_hardening.py
+- [[fixture_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,12 @@ members: 1
 TABLE source_file, type FROM #community/Community_1740
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 1017]]
+- 1 edge to [[_COMMUNITY_Community 453]]
+
+## Top bridge nodes
+- [[.config()_4]] - degree 4, connects to 2 communities
+- [[.hardening()]] - degree 4, connects to 2 communities

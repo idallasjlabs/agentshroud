@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1823
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[SSH Exec Endpoint Tests (allowlist, deny, injection)]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.cursoragentsi-code-reviewer]] - document - .cursor/agents/i-code-reviewer.md
+- [[Playbook_8]] - document - .cursor/agents/i-code-reviewer.md
+- [[Testing types owned (priority order)_8]] - document - .cursor/agents/i-code-reviewer.md
+- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_1]] - document - .cursor/agents/i-code-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

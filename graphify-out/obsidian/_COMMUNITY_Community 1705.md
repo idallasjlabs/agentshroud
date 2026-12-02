@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1705
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Jira Ticket Per Dev Batch (Standing Rule)]] - rationale - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Production Safety Checklist (PROD-SAFETY)_2]] - document - docker/config/openclaw/skills/i-ps/README.md
+- [[Purpose_145]] - document - docker/config/openclaw/skills/i-ps/README.md
+- [[Related Skills_75]] - document - docker/config/openclaw/skills/i-ps/README.md
+- [[Usage_85]] - document - docker/config/openclaw/skills/i-ps/README.md
+- [[openclawskillsi-psREADME]] - document - docker/config/openclaw/skills/i-ps/README.md
 
 ## Live Query (requires Dataview plugin)
 

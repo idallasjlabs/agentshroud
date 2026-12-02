@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1825
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ToolChainAnalyzer Exfiltration Pattern Detection Tests]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.cursoragentsi-integration-qa]] - document - .cursor/agents/i-integration-qa.md
+- [[Playbook_10]] - document - .cursor/agents/i-integration-qa.md
+- [[Testing types owned (priority order)_10]] - document - .cursor/agents/i-integration-qa.md
+- [[i-integration-qa — Integration and regression QA (PRCI)_1]] - document - .cursor/agents/i-integration-qa.md
 
 ## Live Query (requires Dataview plugin)
 

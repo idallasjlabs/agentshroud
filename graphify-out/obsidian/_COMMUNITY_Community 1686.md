@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1686
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[--watch debounce avoids per-file rebuild storms]] - rationale - docker/config/hermes/skills/graphify/references/add-watch.md
+- [[Atlas — Curriculum Architect_4]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Purpose_132]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Related Skills_62]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[Usage_72]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[openclawskillsi-atlasREADME]] - document - docker/config/openclaw/skills/i-atlas/README.md
 
 ## Live Query (requires Dataview plugin)
 

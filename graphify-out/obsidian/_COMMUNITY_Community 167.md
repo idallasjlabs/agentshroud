@@ -1,56 +1,54 @@
 ---
 type: community
-members: 43
+members: 41
 ---
 
 # Community 167
 
-**Members:** 43 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[--noproxy gateway is required so the call reaches the control-plane directly.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[A command with quotesmetacharacters cannot inject extra JSON fields.      This]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[An explicitly set GATEWAY_AUTH_TOKEN takes priority over the _FILE (back-compat]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Belt-and-suspenders the wrapper must not contain a literal empty Bearer.      T]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[CompletedProcess_2]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Extract the 'Bearer token' value from the captured curl argv.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[GATEWAY_AUTH_TOKEN_FILE contents become the Bearer token (Hermes path).]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Hermes' belt-and-suspenders tirith trust must be scoped, never blanket.      It]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Literal newlinestabsbackslashesquotes round-trip through JSON safely.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[OPENCLAW_GATEWAY_PASSWORD_FILE contents become the Bearer token.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Proof the exemption is NARROW an EXTERNAL http curl is still flaggable.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Pull the _json_escape helper + payload-build block out of the wrapper.      We r]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Return the contents of ``` fenced code blocks (the runnable recipes).]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Run the real wrapper with a fake `curl` that records its argv.      The stub cur]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Run the wrapper's shell payload builder and return the emitted JSON text.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The documented agent-facing RECIPE (fenced code) must be scanner-clean.      Thi]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The interpreter-free builder produces valid JSON for a normal command.      PATH]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The wrapper hard-codes the internal control-plane endpoint and nothing else.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[The wrapper must NOT shell out to python3python for JSON building.      Regress]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[With NO token source the wrapper must fail loudly and NOT call curl.      Guards]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[Wrapper is COPY'd into and chmod'd in BOTH bot Dockerfiles.]] - rationale - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[_bearer_from_argv()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[_build_payload_via_shell()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[_extract_payload_builder()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[_fenced_code_blocks()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[_run_wrapper_capture_bearer()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_both_bot_images_bake_in_the_wrapper()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_bots_ssh_exec_wrapper.py]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_external_http_curl_still_matches_the_flagged_pattern()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_hermes_tirith_trust_is_scoped_not_blanket()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_no_token_source_exits_nonzero_and_sends_no_request()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_shell_payload_builder_emits_valid_json_without_python()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_shell_payload_builder_encodes_newlines_and_tabs()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_shell_payload_builder_escapes_shell_metacharacters_injection_safe()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_token_env_var_wins_over_file()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_token_resolved_from_hermes_auth_token_file()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_token_resolved_from_openclaw_password_file()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_wrapper_agent_facing_invocation_has_no_plain_http_url()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_wrapper_exists_and_is_executable()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_wrapper_forces_noproxy_gateway()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_wrapper_has_no_python_dependency()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_wrapper_never_sends_empty_bearer()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
-- [[test_wrapper_targets_only_internal_gateway_endpoint()]] - code - gateway/tests/test_bots_ssh_exec_wrapper.py
+- [[Best-effort model warm-up. Preloading the STT model and TTS pipeline at startup…]] - rationale - voice_gateway/server.py
+- [[Build a system message with the current datetime for voice context.]] - rationale - voice_gateway/server.py
+- [[Build the per-device OTA token allowlist (SCRUM-58). Owner-gated rollout only…]] - rationale - voice_gateway/server.py
+- [[Constant-time allowlist check for an OTA ``token=`` value. Returns True when…]] - rationale - voice_gateway/server.py
+- [[Enum_1]] - code
+- [[FastAPI]] - code
+- [[Parse a spoken usetellaskswitch to modelagent command. Returns (kind,…]] - rationale - voice_gateway/server.py
+- [[Request]] - code
+- [[Response]] - code
+- [[Return the requested volume (0-100, clamped) for a spoken set the volume…]] - rationale - voice_gateway/server.py
+- [[Send a heartbeat every 4 s to keep Tailscale Funnel relay and hotspot NAT alive.]] - rationale - voice_gateway/server.py
+- [[Serve the current ESP32 firmware binary for OTA (SCRUM-58). Contract expected…]] - rationale - voice_gateway/server.py
+- [[Spoken answer for a volume READ query the tracked level, or a calibration hint…]] - rationale - voice_gateway/server.py
+- [[True for a spoken READ of the current volume (what's the volume, current…]] - rationale - voice_gateway/server.py
+- [[Voice Gateway — FastAPI app exposing GET health and WebSocket voice. Per-…]] - rationale - voice_gateway/server.py
+- [[WebSocket]] - code
+- [[_State]] - code - voice_gateway/server.py
+- [[__main__.py]] - code - voice_gateway/__main__.py
+- [[_answer_volume_query()]] - code - voice_gateway/server.py
+- [[_effective_voice_model()]] - code - voice_gateway/server.py
+- [[_get_firmware_etag()]] - code - voice_gateway/server.py
+- [[_is_volume_query()]] - code - voice_gateway/server.py
+- [[_keepalive()]] - code - voice_gateway/server.py
+- [[_lifespan()]] - code - voice_gateway/server.py
+- [[_load_ota_tokens()]] - code - voice_gateway/server.py
+- [[_ota_token_ok()]] - code - voice_gateway/server.py
+- [[_parse_model_switch_command()]] - code - voice_gateway/server.py
+- [[_parse_volume_command()]] - code - voice_gateway/server.py
+- [[_raw_text_chunks()]] - code - voice_gateway/server.py
+- [[_send_state()]] - code - voice_gateway/server.py
+- [[_synthesize_all()]] - code - voice_gateway/server.py
+- [[_voice_system_message()]] - code - voice_gateway/server.py
+- [[_warm()]] - code - voice_gateway/server.py
+- [[_watch_for_stop()]] - code - voice_gateway/server.py
+- [[api_route]] - code
+- [[firmware_bin()]] - code - voice_gateway/server.py
+- [[health()]] - code - voice_gateway/server.py
+- [[server.py]] - code - voice_gateway/server.py
+- [[switch_model.sh main flow]] - code - scripts/switch_model.sh
+- [[voice_endpoint()]] - code - voice_gateway/server.py
+- [[voice_gateway__init__.py]] - code - voice_gateway/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,3 +56,18 @@ members: 43
 TABLE source_file, type FROM #community/Community_167
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 403]]
+- 1 edge to [[_COMMUNITY_Community 244]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 760]]
+
+## Top bridge nodes
+- [[server.py]] - degree 31, connects to 6 communities
+- [[voice_endpoint()]] - degree 15, connects to 2 communities
+- [[_effective_voice_model()]] - degree 4, connects to 1 community
+- [[health()]] - degree 3, connects to 1 community

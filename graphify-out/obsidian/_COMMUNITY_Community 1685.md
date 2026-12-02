@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1685
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Weekly Hermes Stability Report_1]] - document - docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt
+- [[Athena — Knowledge Distiller_8]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Purpose_131]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Related Skills_61]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Usage_71]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[openclawskillsi-athenaREADME]] - document - docker/config/openclaw/skills/i-athena/README.md
 
 ## Live Query (requires Dataview plugin)
 

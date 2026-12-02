@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1681
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Newsletter Coding Agent CLIs]] - document - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Purpose_129]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Related Skills_59]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[Usage_69]] - document - docker/config/hermes/skills/i-sec-defense/README.md
+- [[hermesskillsi-sec-defenseREADME]] - document - docker/config/hermes/skills/i-sec-defense/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1681
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 83]]
+
+## Top bridge nodes
+- [[Blue Team Security Auditor (SEC-DEFENSE)_1]] - degree 5, connects to 1 community

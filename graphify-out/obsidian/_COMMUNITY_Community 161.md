@@ -1,57 +1,54 @@
 ---
 type: community
-members: 44
+members: 41
 ---
 
 # Community 161
 
-**Members:** 44 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[._n()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_agent_reply_from_log()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_angle_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_blockquote_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_bold_double_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_bold_double_underscore_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_bullet_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_code_fence_delimiter_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_credential_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_credential_var_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_email_address_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_heading_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_horizontal_rule_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_image_link_reduced_to_alt()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_inline_code_backtick_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_internal_host_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_internal_url_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_italic_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_lock_emoji_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_lowercase_bracket_not_matched()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_markdown_link_reduced_to_text()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_model_info_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_numbered_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_person_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_phone_number_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_plain_prose_unchanged()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_port_inline_colon()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_port_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_raw_secret_value_not_present_after_normalise()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_secret_path_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_security_module_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_tool_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_unknown_angle_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_unknown_bracket_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_us_ssn_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_user_id_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[.test_user_id_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[If a secret somehow reaches normalise (shouldn't — pipeline redacted it),]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Reproduces the 2026-06-27 1238 agent reply that triggered SCRUM-46.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Reproduces the exact log pattern httpgatewayPORT]] - rationale - gateway/tests/test_voice_gateway.py
-- [[TestNormalizeForSpeech]] - code - gateway/tests/test_voice_gateway.py
-- [[Unit tests for voice_gateway.tts.normalize_for_speech.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[1, possible, note — not uppercase-only, must not be touched.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[🔒 REDACTED Credentials cannot be displayed via Telegram]] - rationale - gateway/tests/test_voice_gateway.py
+- [[.__init__()_19]] - code - gateway/proxy/collaborator_greeter.py
+- [[._get_client()]] - code - gateway/proxy/collaborator_greeter.py
+- [[._load_state()]] - code - gateway/proxy/collaborator_greeter.py
+- [[._load_taglines()]] - code - gateway/proxy/collaborator_greeter.py
+- [[._persist_state()]] - code - gateway/proxy/collaborator_greeter.py
+- [[.maybe_greet()]] - code - gateway/proxy/collaborator_greeter.py
+- [[AsyncClient]] - code
+- [[CollaboratorGreeter]] - code - gateway/proxy/collaborator_greeter.py
+- [[CollaboratorGreeter creates its own httpx client lazily.]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[Greet user if cooldown has expired. Returns True when greeting was sent.]] - rationale - gateway/proxy/collaborator_greeter.py
+- [[Sends a branded greeting photo to each (bot, user) pair once per 24 h.]] - rationale - gateway/proxy/collaborator_greeter.py
+- [[Tests for CollaboratorGreeter (gatewayproxycollaborator_greeter.py).]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[Unexpected exception in maybe_greet must be caught and return False.]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[When state JSON is corrupt AND writing the empty recovery file fails, no…]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[_err_response()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[_load_state reads and returns a pre-existing valid JSON dict.]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[_load_state returns {} when state file is a JSON list (not a dict).]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[_load_taglines falls back to default when JSON is valid but not a list.]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[_make_greeter()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[_ok_response()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[_persist_state failure must not raise.]] - rationale - gateway/tests/test_collaborator_greeter.py
+- [[asyncio_9]] - code
+- [[test_bot_isolation()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_caption_length_clamped()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_collaborator_greeter.py]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_exception_in_maybe_greet_returns_false()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_first_call_sends_greeting_and_persists_state()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_first_name_none_uses_there_fallback()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_get_client_creates_own_when_not_injected()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_load_state_loads_existing_valid_dict()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_load_state_non_dict_json_returns_empty()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_load_state_write_empty_fails_silently()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_load_taglines_with_non_list_json_falls_back()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_missing_logo_returns_false()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_missing_taglines_falls_back_to_default()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_persist_state_exception_is_swallowed()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_random_tagline_pulled_from_file()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_repeat_after_24h_greets_again()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_repeat_within_24h_is_suppressed()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_send_failure_does_not_persist_state()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[test_state_file_corruption_recovers()]] - code - gateway/tests/test_collaborator_greeter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,9 +58,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 688]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[TestNormalizeForSpeech]] - degree 39, connects to 1 community
-- [[._n()]] - degree 38, connects to 1 community
+- [[CollaboratorGreeter]] - degree 21, connects to 2 communities
+- [[test_collaborator_greeter.py]] - degree 25, connects to 1 community

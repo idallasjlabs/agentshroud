@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1596
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Prime Directive — no new files, minimal diffs]] - rationale - CLAUDE.md
+- [[.test_clean_message_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_dict_message_handled()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_direct_no_session_manager_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_non_owner_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestCrossSessionAccess]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +21,12 @@ members: 1
 TABLE source_file, type FROM #community/Community_1596
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+
+## Top bridge nodes
+- [[TestCrossSessionAccess]] - degree 6, connects to 1 community
+- [[.test_non_owner_blocked()]] - degree 2, connects to 1 community
+- [[.test_owner_allowed()]] - degree 2, connects to 1 community

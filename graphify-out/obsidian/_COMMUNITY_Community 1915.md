@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1915
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Project Management (PM)]] - document - .agents/skills/i-pm/README.md
-- [[Project Management (PM)_1]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Project Management (README)]] - document - .agents/skills/i-pm/README.md
-- [[Purpose_18]] - document - .agents/skills/i-pm/README.md
-- [[Purpose_59]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[README_18]] - document - .agents/skills/i-pm/README.md
-- [[README_64]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Related Skills_24]] - document - .agents/skills/i-pm/README.md
-- [[Related Skills_80]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Usage_24]] - document - .agents/skills/i-pm/README.md
-- [[Usage_82]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[.ompagentsi-release-gate]] - document - .omp/agents/i-release-gate.md
+- [[Playbook_27]] - document - .omp/agents/i-release-gate.md
+- [[Testing types owned (priority order)_27]] - document - .omp/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_3]] - document - .omp/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +19,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1915
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-
-## Top bridge nodes
-- [[Project Management (README)]] - degree 11, connects to 3 communities

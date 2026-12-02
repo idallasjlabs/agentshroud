@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1682
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Newsletter Mac Clustering_1]] - document - docker/config/hermes/cron/prompts/newsletter-mac-clustering.txt
+- [[Purpose_45]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Related Skills_11]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Socrates — Dialogue Architect]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Usage_12]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[hermesskillsi-socratesREADME]] - document - docker/config/hermes/skills/i-socrates/README.md
 
 ## Live Query (requires Dataview plugin)
 

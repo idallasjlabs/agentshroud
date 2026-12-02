@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1683
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Newsletter Model Version Tracker_1]] - document - docker/config/hermes/cron/prompts/newsletter-model-version-tracker.txt
+- [[Deterministic prefetch for the CVE Triage cron job. Fetches both GitHub…]] - rationale - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[curl_json()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[cve_prefetch.py]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[known_ghsa_ids()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[main()_14]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1785
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[__init__.py_1]] - code - gateway/__init__.py
+- [[API key]] - document - skills/openclaw/openai-whisper-api/SKILL.md
+- [[OpenAI Whisper API (curl)]] - document - skills/openclaw/openai-whisper-api/SKILL.md
+- [[Quick start_2]] - document - skills/openclaw/openai-whisper-api/SKILL.md
+- [[Useful flags_1]] - document - skills/openclaw/openai-whisper-api/SKILL.md
+- [[openai-whisper-apiSKILL]] - document - skills/openclaw/openai-whisper-api/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1626
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Favicon 128x128 (AgentShroud logo mark)]] - image - branding/favicons/favicon-128x128.png
+- [[7) CODEX CLI OPERATIONAL RULES]] - document - AGENTS.md
+- [[Network-looking failures on marvin are NOT DNS until proven (owner rule, 2026-10-24)]] - document - AGENTS.md
+- [[What You Can Own]] - document - AGENTS.md
+- [[When to Defer to Claude Code]] - document - AGENTS.md
+- [[Your Role in the Multi-Agent System]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1626
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 971]]
+
+## Top bridge nodes
+- [[7) CODEX CLI OPERATIONAL RULES]] - degree 5, connects to 1 community

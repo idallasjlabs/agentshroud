@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1613
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[EnhancedApprovalQueue.submit_tool_request]] - code - gateway/approval_queue/enhanced_queue.py
+- [[Approval Required By]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Blast Radius]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Effort]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Outcome]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[Problem_1]] - document - .github/ISSUE_TEMPLATE/gsd.md
+- [[gsd]] - document - .github/ISSUE_TEMPLATE/gsd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1998
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Hermes — Reference Verifier_5]] - document - .opencode/agents/hermes.md
-- [[Input Requirements_55]] - document - .opencode/agents/hermes.md
-- [[Output Format_74]] - document - .opencode/agents/hermes.md
-- [[Persona_43]] - document - .opencode/agents/hermes.md
-- [[Quality Checklist_49]] - document - .opencode/agents/hermes.md
-- [[Role_188]] - document - .opencode/agents/hermes.md
-- [[System Prompt_43]] - document - .opencode/agents/hermes.md
-- [[hermes_3]] - document - .opencode/agents/hermes.md
+- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner form messages still pass through when the pipeline crashes.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_15]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,11 @@ members: 8
 TABLE source_file, type FROM #community/Community_1998
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - degree 5, connects to 3 communities

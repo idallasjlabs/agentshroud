@@ -1,52 +1,51 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Community 193
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[Action requires approval but none granted_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Browser timeout_9]] - document - skills/custom/securebrowser/SKILL.md
-- [[CAPTCHA detected_9]] - document - skills/custom/securebrowser/SKILL.md
-- [[Rate limit exceeded_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[URL not in allowlist_9]] - document - skills/custom/securebrowser/SKILL.md
-- [[1. Always Specify Risk Level_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[1Password Integration_2]] - document - skills/custom/securebrowser/SKILL.md
-- [[2. Use Allowlisting Liberally_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[3. Take Screenshots for Audit Trail_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[4. Handle CAPTCHAs Gracefully_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[5. Never Extract Credentials_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Approval Integration_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Audit Logging_9]] - document - skills/custom/securebrowser/SKILL.md
-- [[Best Practices_17]] - document - skills/custom/securebrowser/SKILL.md
-- [[Click Element_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Core Security Principles_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Example Apple ID Creation (Semi-Automated)_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Extract Data_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Gateway Integration]] - document - skills/custom/securebrowser/SKILL.md
-- [[Integration with AgentShroud]] - document - skills/custom/securebrowser/SKILL.md
-- [[Limitations_9]] - document - skills/custom/securebrowser/SKILL.md
-- [[Navigate to URL_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Risk Levels_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[SKILL_204]] - document - skills/custom/securebrowser/SKILL.md
-- [[SecureBrowser - Enterprise Secure Browser Automation]] - document - skills/custom/securebrowser/SKILL.md
-- [[SecureBrowser SKILL]] - document - skills/custom/securebrowser/SKILL.md
-- [[Security Architecture_10]] - document - skills/custom/securebrowser/SKILL.md
-- [[Security Configuration_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Security Guarantees_10]] - document - skills/custom/securebrowser/SKILL.md
-- [[See Also]] - document - skills/custom/securebrowser/SKILL.md
-- [[Take Screenshot_8]] - document - skills/custom/securebrowser/SKILL.md
-- [[Troubleshooting_58]] - document - skills/custom/securebrowser/SKILL.md
-- [[Usage_145]] - document - skills/custom/securebrowser/SKILL.md
-- [[appendLog()_3]] - code - skills/custom/browser-fetch/browser-fetch.js
-- [[browser-fetch.js]] - code - skills/custom/browser-fetch/browser-fetch.js
-- [[browserFetch()_3]] - code - skills/custom/browser-fetch/browser-fetch.js
-- [[fs_4]] - code - skills/custom/browser-fetch/browser-fetch.js
-- [[path_4]] - code - skills/custom/browser-fetch/browser-fetch.js
-- [[{ chromium }_3]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[1. Security Module Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[1.1 Module Integration Status]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[1.2 Critical Security Pipeline Flow]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[10. Steve Hay Assessment Alignment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[2. Steve Hay Heat Map Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[2.1 Loss Categories]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[2.2 Heat Map Matrix]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[2.3 Coverage Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[3. Critical Findings & Risks]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[3.1 HIGH Priority Issues]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[3.2 MEDIUM Priority Issues]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[3.3 LOW Priority Issues]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[4. Configuration Security Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[4.1 Default Configuration Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[4.2 Global Mode Override Testing]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[4.3 Module-Specific Configuration]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[5. Integration Gap Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[5.1 New v0.7.0 Features Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[5.2 Pipeline Integration Verification]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[6. Test Coverage Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[6.1 Enforcement Test Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[6.2 Attack Simulation Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7. Recommendations by Severity]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.1 Pre-Red Team (Critical)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.2 Short-term (High Priority)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.3 Medium-term (Medium Priority)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[7.4 Long-term (Low Priority)]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[8. Red Team Readiness Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[8.1 Attack Surface Hardening]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[8.2 Monitoring & Detection]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[8.3 Resilience Testing]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[9. Final Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[9.1 Security Maturity Level]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[9.2 Threat Model Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[9.3 GONO-GO Decision]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[AgentShroud v0.7.0 - Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[Executive Summary]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[blue-team-audit-v0.7.0]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,3 +53,13 @@ members: 39
 TABLE source_file, type FROM #community/Community_193
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 225]]
+
+## Top bridge nodes
+- [[7. Recommendations by Severity]] - degree 6, connects to 1 community
+- [[2. Steve Hay Heat Map Assessment]] - degree 5, connects to 1 community
+- [[3. Critical Findings & Risks]] - degree 5, connects to 1 community
+- [[4. Configuration Security Assessment]] - degree 5, connects to 1 community
+- [[8. Red Team Readiness Assessment]] - degree 5, connects to 1 community

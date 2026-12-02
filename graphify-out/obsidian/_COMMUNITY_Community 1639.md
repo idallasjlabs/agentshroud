@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1639
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Badge Icon 60x60]] - image - branding/logos/variants/badge-60x60.png
+- [[Mode B — Comprehensive review sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[Step 1 — One branch + worktree for the whole sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[Step 2 — Work through directories one at a time]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[Step 3 — After the last directory (or a natural stopping point)]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[i-hdevreferencesmode-b-sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
 
 ## Live Query (requires Dataview plugin)
 

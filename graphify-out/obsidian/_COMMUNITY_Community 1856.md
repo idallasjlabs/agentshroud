@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1856
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[chaos-engineering SKILL stub (OpenClaw)]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
+- [[Current Status_7]] - document - docs/project/README.md
+- [[Planned Documents_4]] - document - docs/project/README.md
+- [[Project Documentation]] - document - docs/project/README.md
+- [[projectREADME]] - document - docs/project/README.md
 
 ## Live Query (requires Dataview plugin)
 

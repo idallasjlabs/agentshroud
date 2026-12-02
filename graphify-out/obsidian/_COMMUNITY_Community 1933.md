@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1933
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[author]] - code - .agents/skills/browser/package.json
-- [[description]] - code - .agents/skills/browser/package.json
-- [[keywords]] - code - .agents/skills/browser/package.json
-- [[license]] - code - .agents/skills/browser/package.json
-- [[main]] - code - .agents/skills/browser/package.json
-- [[name]] - code - .agents/skills/browser/package.json
-- [[package.json]] - code - .agents/skills/browser/package.json
-- [[scripts]] - code - .agents/skills/browser/package.json
-- [[test]] - code - .agents/skills/browser/package.json
-- [[version]] - code - .agents/skills/browser/package.json
+- [[Architecture_1]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Files]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Security Features]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Technical Details]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +19,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_1933
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1124]]
+
+## Top bridge nodes
+- [[Technical Details]] - degree 4, connects to 1 community

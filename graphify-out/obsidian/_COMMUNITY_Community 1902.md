@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1902
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[S1 start-agentshroud.sh launches openclaw with --stack-size=65536]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[Environment]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Key Testing Requirements]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Primary Focus]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Repository Context]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1902
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Repository Context]] - degree 4, connects to 1 community

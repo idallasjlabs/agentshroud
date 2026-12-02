@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1774
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[audio.h_1]] - code - firmware/voice-terminal/test/test_playback_state/stubs/audio.h
+- [[DOCKER_HOST]] - code - scripts/launch-instance.sh
+- [[PATH_2]] - code - scripts/launch-instance.sh
+- [[find_port()]] - code - scripts/launch-instance.sh
+- [[launch-instance.sh]] - code - scripts/launch-instance.sh
+- [[launch-instance.sh script]] - code - scripts/launch-instance.sh
 
 ## Live Query (requires Dataview plugin)
 

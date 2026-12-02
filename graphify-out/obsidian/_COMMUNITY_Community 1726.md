@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1726
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.githubworkflowsmerge-regression-audit.yml_1]] - concept - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Advisory Collaborators (Brett, Chris, Gabriel, TJ)]] - concept - docs/TEAM.md
+- [[Collaborator Session Isolation (blocked functionsskills)]] - concept - docs/claude-security-audit-prompt.md
+- [[Collaborators]] - document - docs/setup-slack.md
+- [[Collaborators_1]] - document - docs/setup-telegram.md
+- [[Steve Hay — Collaborator (Telegram ID 8279589982)]] - concept - docs/TEAM.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,13 @@ members: 1
 TABLE source_file, type FROM #community/Community_1726
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 927]]
+- 1 edge to [[_COMMUNITY_Community 1085]]
+- 1 edge to [[_COMMUNITY_Community 1383]]
+
+## Top bridge nodes
+- [[Collaborators]] - degree 3, connects to 1 community
+- [[Collaborators_1]] - degree 2, connects to 1 community
+- [[Steve Hay — Collaborator (Telegram ID 8279589982)]] - degree 2, connects to 1 community

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1907
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[__init__.py_16]] - code - gateway/utils/__init__.py
+- [[5. Governance & Risk Doctrine]] - document - .github/copilot-instructions.md
+- [[Governance Principles]] - document - .github/copilot-instructions.md
+- [[Security Posture]] - document - .github/copilot-instructions.md
+- [[Standards Alignment]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1907
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1117]]
+
+## Top bridge nodes
+- [[5. Governance & Risk Doctrine]] - degree 4, connects to 1 community

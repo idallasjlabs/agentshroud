@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 2001
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[A. One-Click Install & Updates]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[B. Professional Branded Web Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[C. TextCLI Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[D. SSH Chat Interface]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[E. Full Documentation]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[F. Final Hardening + Release]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[G. Trademark  IP]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[v1.0.0 — Fortress (Polish + Public Release)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[.test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Cooldown dedupe must not suppress approvals when schemeport risk changes.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_39]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 560]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[v1.0.0 — Fortress (Polish + Public Release)]] - degree 8, connects to 1 community
+- [[.test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped()]] - degree 5, connects to 3 communities

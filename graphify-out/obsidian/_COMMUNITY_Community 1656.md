@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1656
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Chatbot Service Dependencies (requirements.txt)]] - code - chatbot/requirements.txt
+- [[10. Infrastructure & Runtime]] - document - docs/architecture/agentic-os.md
+- [[Container Architecture]] - document - docs/architecture/agentic-os.md
+- [[Container Hardening Summary]] - document - docs/architecture/agentic-os.md
+- [[Multi-Runtime Support]] - document - docs/architecture/agentic-os.md
+- [[`asb` CLI — Deployment Tool]] - document - docs/architecture/agentic-os.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1656
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 168]]
+
+## Top bridge nodes
+- [[10. Infrastructure & Runtime]] - degree 5, connects to 1 community

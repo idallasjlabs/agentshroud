@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1917
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_3]] - document - .cursor/agents/daedalus.md
-- [[Input Requirements_23]] - document - .cursor/agents/daedalus.md
-- [[Output Format_31]] - document - .cursor/agents/daedalus.md
-- [[Persona_18]] - document - .cursor/agents/daedalus.md
-- [[Quality Checklist_21]] - document - .cursor/agents/daedalus.md
-- [[Role_79]] - document - .cursor/agents/daedalus.md
-- [[System Prompt_18]] - document - .cursor/agents/daedalus.md
-- [[architecture.puml (PlantUML)_2]] - document - .cursor/agents/daedalus.md
-- [[daedalus_1]] - document - .cursor/agents/daedalus.md
-- [[diagramsREADME_2]] - document - .cursor/agents/daedalus.md
-- [[flow.mmd (Mermaid)_2]] - document - .cursor/agents/daedalus.md
+- [[.ompagentsi-system-nfr]] - document - .omp/agents/i-system-nfr.md
+- [[Playbook_29]] - document - .omp/agents/i-system-nfr.md
+- [[Testing types owned (priority order)_29]] - document - .omp/agents/i-system-nfr.md
+- [[i-system-nfr — System and non-functional tester (pre-release)_3]] - document - .omp/agents/i-system-nfr.md
 
 ## Live Query (requires Dataview plugin)
 

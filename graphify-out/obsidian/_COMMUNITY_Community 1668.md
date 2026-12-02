@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1668
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[DNSQuery (data entity)]] - concept - docs/data/data-dictionary.md
+- [[Daedalus — Concept Illustrator]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Purpose_42]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Related Skills_8]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Usage_9]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[hermesskillsi-daedalusREADME]] - document - docker/config/hermes/skills/i-daedalus/README.md
 
 ## Live Query (requires Dataview plugin)
 

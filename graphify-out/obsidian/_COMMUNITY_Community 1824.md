@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1824
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Lifespan 64-Worker Executor and HTTP Peek Filter Tests]] - code - gateway/tests/test_telegram_executor.py
+- [[.cursoragentsi-data-ai-ot]] - document - .cursor/agents/i-data-ai-ot.md
+- [[Playbook_9]] - document - .cursor/agents/i-data-ai-ot.md
+- [[Testing types owned (priority order)_9]] - document - .cursor/agents/i-data-ai-ot.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_1]] - document - .cursor/agents/i-data-ai-ot.md
 
 ## Live Query (requires Dataview plugin)
 

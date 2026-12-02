@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1952
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Branch Naming_3]] - document - .github/agents/i-gg.agent.md
-- [[Commit Messages  (Conventional Commits)_3]] - document - .github/agents/i-gg.agent.md
-- [[Emergency Hotfix_6]] - document - .github/agents/i-gg.agent.md
-- [[Mandatory Workflow  (10 steps)_3]] - document - .github/agents/i-gg.agent.md
-- [[Protected Branch_3]] - document - .github/agents/i-gg.agent.md
-- [[REFUSE These_3]] - document - .github/agents/i-gg.agent.md
-- [[Role_122]] - document - .github/agents/i-gg.agent.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_3]] - document - .github/agents/i-gg.agent.md
-- [[i-gg.agent]] - document - .github/agents/i-gg.agent.md
+- [[.agentsskillsgraphifyreferencestranscribe]] - document - .agents/skills/graphify/references/transcribe.md
+- [[Step 2.5 - Transcribe video  audio files (only if video files detected)]] - document - .agents/skills/graphify/references/transcribe.md
+- [[graphify reference transcribe video and audio]] - document - .agents/skills/graphify/references/transcribe.md
 
 ## Live Query (requires Dataview plugin)
 

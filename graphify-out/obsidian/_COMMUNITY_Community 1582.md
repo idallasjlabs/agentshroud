@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1582
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Build-config pinning — sdkconfig.defaults pins TCP_MSSstackWDTTCP buffers]] - rationale - CHANGELOG.md
+- [[Fallback minimal dashboard when template file is missing.]] - rationale - gateway/soc/router.py
+- [[Request_5]] - code
+- [[Serve the unified SOC web dashboard.]] - rationale - gateway/soc/router.py
+- [[_minimal_dashboard_html()]] - code - gateway/soc/router.py
+- [[soc_dashboard()]] - code - gateway/soc/router.py
+- [[test_minimal_dashboard_html_contents()]] - code - gateway/tests/test_soc_router_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +21,12 @@ members: 1
 TABLE source_file, type FROM #community/Community_1582
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+
+## Top bridge nodes
+- [[soc_dashboard()]] - degree 5, connects to 1 community
+- [[_minimal_dashboard_html()]] - degree 4, connects to 1 community
+- [[test_minimal_dashboard_html_contents()]] - degree 2, connects to 1 community

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1803
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[test_unknown_bot_id_raises_key_error]] - code - gateway/tests/test_agent_cve_registry.py
+- [[Owned testing types_2]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[Skill Integration and regression QA (PRCI)]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[Steps_2]] - document - .agents/skills/i-integration-qa/SKILL.md
+- [[i-integration-qaSKILL]] - document - .agents/skills/i-integration-qa/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

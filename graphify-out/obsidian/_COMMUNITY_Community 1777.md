@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1777
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[audio.h_2]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/audio.h
+- [[check()_4]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[make_fake_bin()]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[run_detect()]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[test-container-runtime.sh]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[test-container-runtime.sh script]] - code - scripts/smoke.d/test-container-runtime.sh
 
 ## Live Query (requires Dataview plugin)
 

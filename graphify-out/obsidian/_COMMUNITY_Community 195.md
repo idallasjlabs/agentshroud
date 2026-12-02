@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # Community 195
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[75 Security Modules]] - document - README.md
-- [[Acknowledgments]] - document - README.md
-- [[Agent Containment]] - document - README.md
-- [[AgentShroud vs Unprotected Agent]] - document - README.md
-- [[AgentShroud™ README]] - document - README.md
-- [[Architecture]] - document - README.md
-- [[Content & Context Guards]] - document - README.md
-- [[Control Centers]] - document - README.md
-- [[Core Objectives]] - document - README.md
-- [[Core Security Pipeline]] - document - README.md
-- [[Development]] - document - README.md
-- [[Development Resources]] - document - README.md
-- [[Documentation_1]] - document - README.md
-- [[Example Configurations]] - document - README.md
-- [[GitHub Pages Deploy Workflow]] - document - .github/workflows/pages.yml
-- [[Infrastructure & Monitoring]] - document - README.md
-- [[Media]] - document - README.md
-- [[OpenClaw Bot]] - concept - README.md
-- [[Proxy & Network Layer]] - document - README.md
-- [[Quick Start]] - document - README.md
-- [[README_37]] - document - README.md
-- [[Supporting Infrastructure]] - document - README.md
-- [[TABLE I Security Module Inventory (52 Modules)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[Technical Documentation]] - document - README.md
-- [[Terminal Control Center]] - document - README.md
-- [[V-A. PII Sanitizer]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-B. Prompt Injection Defense]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-C. Credential Isolation]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-D. Encrypted Container Communication]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-E. DNS-Layer Enforcement]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-F. Tamper-Evident Audit]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V. Security Modules]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[Web Control Center]] - document - README.md
-- [[What's New — Local agents, hosted agents, or both the Inbound MCP Edge (in pilot, SCRUM-198)]] - document - README.md
-- [[What's New — v1.2.2 (June 2026)]] - document - README.md
-- [[What's New — v1.3.0 Reliability (July 2026)]] - document - README.md
-- [[Who It's For]] - document - README.md
-- [[Why AgentShroud]] - document - README.md
-- [[v1.0.0 Fortress foundations (March 2026)]] - document - README.md
-- [[v1.1.x Hermes (May–June 2026)]] - document - README.md
-- [[v1.2.0 Voice (June 2026)]] - document - README.md
-- [[v1.2.1 (2026-06-27) — Quality sweep]] - document - README.md
+- [[1. Add Public Key to Target Host]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[2. Add Host Configuration (Optional but Recommended)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[3. Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Adding Additional Hosts]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Backup SSH Keys]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Backup and Recovery]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Configured Hosts_1]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Default Settings (All Hosts)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[From Docker Command Line]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[From OpenClaw Bot (Natural Language)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Next Steps_5]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[OPENCLAW_SSH_SETUP]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[One-Liner to Add to Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[OpenClaw Bot SSH Configuration]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Problem Bad owner or permissions on ~.sshconfig]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Problem Connection timeout]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Problem Host key verification failed]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Problem Permission denied (publickey)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Public Key]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Public Key (Copy-Paste Ready)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Quick Reference_4]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Raspberry Pi (pi-dev)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Restore SSH Keys]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[SSH Config File Location]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[SSH Configuration Details]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[SSH Key Generated]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Security Considerations_1]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Setup Instructions]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Step 1 Add Public Key to Raspberry Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Step 2 Test SSH Connection from OpenClaw Bot]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Step 3 Verify from OpenClaw UI or Telegram]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Troubleshooting_10]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Usage Examples]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Verification Checklist]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[⚠️ Important Security Notes]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[✅ Security Features Enabled]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[🔐 Credentials in 1Password]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,16 +53,3 @@ members: 42
 TABLE source_file, type FROM #community/Community_195
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 441]]
-- 2 edges to [[_COMMUNITY_Community 330]]
-- 2 edges to [[_COMMUNITY_Community 1260]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 192]]
-
-## Top bridge nodes
-- [[AgentShroud™ README]] - degree 19, connects to 4 communities
-- [[75 Security Modules]] - degree 18, connects to 2 communities
-- [[README_37]] - degree 14, connects to 1 community
-- [[V. Security Modules]] - degree 8, connects to 1 community

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1764
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ota.c (self-update over HTTPS)]] - code - firmware/voice-terminal/main/ota.c
+- [[Install Script]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Installation]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Windows]] - document - .github/COPILOT_CLI_SETUP.md
+- [[macOS  Linux]] - document - .github/COPILOT_CLI_SETUP.md
+- [[npm (Cross-platform)]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1764
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Installation]] - degree 5, connects to 1 community

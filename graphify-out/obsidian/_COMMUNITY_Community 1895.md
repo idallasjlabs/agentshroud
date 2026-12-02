@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1895
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[__init__.py_12]] - code - gateway/soc/__init__.py
+- [[Playbook_19]] - document - .github/agents/i-release-gate.agent.md
+- [[Testing types owned (priority order)_19]] - document - .github/agents/i-release-gate.agent.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_2]] - document - .github/agents/i-release-gate.agent.md
+- [[i-release-gate.agent]] - document - .github/agents/i-release-gate.agent.md
 
 ## Live Query (requires Dataview plugin)
 

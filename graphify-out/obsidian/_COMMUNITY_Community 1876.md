@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1876
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_4]] - document - .github/agents/i-daedalus.agent.md
-- [[Input Requirements_33]] - document - .github/agents/i-daedalus.agent.md
-- [[Output Format_46]] - document - .github/agents/i-daedalus.agent.md
-- [[Persona_26]] - document - .github/agents/i-daedalus.agent.md
-- [[Quality Checklist_30]] - document - .github/agents/i-daedalus.agent.md
-- [[Role_120]] - document - .github/agents/i-daedalus.agent.md
-- [[System Prompt_26]] - document - .github/agents/i-daedalus.agent.md
-- [[architecture.puml (PlantUML)_3]] - document - .github/agents/i-daedalus.agent.md
-- [[diagramsREADME_3]] - document - .github/agents/i-daedalus.agent.md
-- [[flow.mmd (Mermaid)_3]] - document - .github/agents/i-daedalus.agent.md
-- [[i-daedalus.agent]] - document - .github/agents/i-daedalus.agent.md
+- [[.test_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_with_fresh_log()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_without_logs()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestFluentBitSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +19,11 @@ members: 11
 TABLE source_file, type FROM #community/Community_1876
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+
+## Top bridge nodes
+- [[TestFluentBitSummary]] - degree 4, connects to 1 community
+- [[.test_running_with_fresh_log()]] - degree 2, connects to 1 community

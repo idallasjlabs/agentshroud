@@ -1,57 +1,51 @@
 ---
 type: community
-members: 44
+members: 38
 ---
 
 # Community 196
 
-**Members:** 44 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.__init__()_72]] - code - gateway/security/browser_security.py
-- [[.analyze_content()]] - code - gateway/security/browser_security.py
-- [[.analyze_screenshot()]] - code - gateway/security/browser_security.py
-- [[.can_enter_credentials()]] - code - gateway/security/browser_security.py
-- [[.check_url_reputation()]] - code - gateway/security/browser_security.py
-- [[.register_screenshot_hook()]] - code - gateway/security/browser_security.py
-- [[.test_browser_security_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_data_uri_blocked()]] - code - gateway/tests/test_browser_security.py
-- [[.test_excessive_subdomains()]] - code - gateway/tests/test_browser_security.py
-- [[.test_fake_captcha()]] - code - gateway/tests/test_browser_security.py
-- [[.test_fake_dialog_detected()]] - code - gateway/tests/test_browser_security.py
-- [[.test_fake_windows_alert()]] - code - gateway/tests/test_browser_security.py
-- [[.test_homograph_attack()]] - code - gateway/tests/test_browser_security.py
-- [[.test_hook_can_flag_threat()]] - code - gateway/tests/test_browser_security.py
-- [[.test_http_blocked()]] - code - gateway/tests/test_browser_security.py
-- [[.test_https_allowed()]] - code - gateway/tests/test_browser_security.py
-- [[.test_ip_address_url()]] - code - gateway/tests/test_browser_security.py
-- [[.test_ip_blocked_for_credentials()]] - code - gateway/tests/test_browser_security.py
-- [[.test_known_phishing_pattern()]] - code - gateway/tests/test_browser_security.py
-- [[.test_legitimate_url()]] - code - gateway/tests/test_browser_security.py
-- [[.test_localhost_allowed()]] - code - gateway/tests/test_browser_security.py
-- [[.test_multiple_threats_aggregated()]] - code - gateway/tests/test_browser_security.py
-- [[.test_no_hook_returns_none_threat()]] - code - gateway/tests/test_browser_security.py
-- [[.test_safe_content_passes()]] - code - gateway/tests/test_browser_security.py
-- [[.test_screenshot_hook_registered()]] - code - gateway/tests/test_browser_security.py
-- [[.test_suspicious_domain_blocked()]] - code - gateway/tests/test_browser_security.py
-- [[.test_suspicious_subdomain()]] - code - gateway/tests/test_browser_security.py
-- [[.test_tech_support_scam()]] - code - gateway/tests/test_browser_security.py
-- [[.test_urgent_action_required()]] - code - gateway/tests/test_browser_security.py
-- [[BrowserSecurityGuard]] - code - gateway/security/browser_security.py
-- [[CredentialEntryBlocked]] - code - gateway/security/browser_security.py
-- [[TestCredentialProtection]] - code - gateway/tests/test_browser_security.py
-- [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
-- [[TestSocialEngineeringDetection]] - code - gateway/tests/test_browser_security.py
-- [[TestURLReputation]] - code - gateway/tests/test_browser_security.py
-- [[Threat levels for detected issues.]] - rationale - gateway/security/git_guard.py
-- [[ThreatAssessment]] - code - gateway/security/browser_security.py
-- [[ThreatLevel_1]] - code - gateway/security/browser_security.py
-- [[ThreatLevel_2]] - code - gateway/security/git_guard.py
-- [[Wu et al. 2026 (arXiv2601.07263) — Browser-based agent social engineering attacks]] - paper - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Wu et al. 2026 — Browser-based attacks on AI agents (arXiv2601.07263)]] - paper - gateway/security/browser_security.py
-- [[browser_security.py]] - code - gateway/security/browser_security.py
-- [[guard()]] - code - gateway/tests/test_browser_security.py
-- [[test_browser_security.py]] - code - gateway/tests/test_browser_security.py
+- [[AGENTSHROUD_PLAN-RESET-20260222-0912]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Changes]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Changes_1]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Changes_2]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Changes_3]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Changes_4]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Changes_5]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Context_4]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Execution Order & Parallelism]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[FINAL Network Lockdown Activation]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Files to Modify]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[GitHub Workflow Rules]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[P0 Fix 54 Pre-Existing Test Failures ✅ DONE — PR 23 open]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[P1 HTTP CONNECT Proxy + Domain Allowlist]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[P2 Credential Isolation (op-proxy)]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[P3 Channel Ownership — Telegram + Email]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[P4 Wire MCP Proxy]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[P5 Wire SecurityPipeline to forward]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Plan AgentShroud Security Hardening — Real Agent Containment]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Pre-Flight Checklist]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Root Causes (5 distinct bugs)]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Tests_6]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Tests_7]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Tests (TDD)]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Tests (TDD)_1]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Tests (TDD)_2]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_5]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_6]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_7]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_8]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_9]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_10]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[Verification_11]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[What Exists]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[What Exists_1]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[What Exists_2]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[What Exists_3]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[What Exists_4]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,27 +53,3 @@ members: 44
 TABLE source_file, type FROM #community/Community_196
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 312]]
-
-## Top bridge nodes
-- [[BrowserSecurityGuard]] - degree 33, connects to 5 communities
-- [[browser_security.py]] - degree 10, connects to 4 communities
-- [[ThreatAssessment]] - degree 22, connects to 3 communities
-- [[ThreatLevel_2]] - degree 5, connects to 3 communities
-- [[ThreatLevel_1]] - degree 9, connects to 2 communities

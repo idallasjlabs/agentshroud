@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1847
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Production testing guidelines (test isolation patterns)]] - rationale - .llm_settings/docs/SKILLS_REFERENCE.md
+- [[alert_critical()]] - code - docker/scripts/security-entrypoint.sh
+- [[log()_8]] - code - docker/scripts/security-entrypoint.sh
+- [[security-entrypoint.sh]] - code - docker/scripts/security-entrypoint.sh
+- [[security-entrypoint.sh script]] - code - docker/scripts/security-entrypoint.sh
 
 ## Live Query (requires Dataview plugin)
 

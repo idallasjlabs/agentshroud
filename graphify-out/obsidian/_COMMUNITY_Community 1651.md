@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1651
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud TwitterX Profile Image]] - image - branding/social/twitter-profile-400x400.png
+- [[Blue Team Security Auditor (SEC-DEFENSE)]] - document - .agents/skills/sec-defense/README.md
+- [[Purpose_114]] - document - .agents/skills/sec-defense/README.md
+- [[Related Skills_44]] - document - .agents/skills/sec-defense/README.md
+- [[Usage_54]] - document - .agents/skills/sec-defense/README.md
+- [[sec-defenseREADME]] - document - .agents/skills/sec-defense/README.md
 
 ## Live Query (requires Dataview plugin)
 

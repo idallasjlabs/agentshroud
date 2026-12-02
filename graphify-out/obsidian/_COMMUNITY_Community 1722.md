@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1722
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cumulative Token Cost Tracker]] - concept - docker/config/openclaw/skills/graphify/SKILL.md
+- [[log()_6]] - code - docker/wazuh/services.d/wazuh-watchdog/run
+- [[missing()]] - code - docker/wazuh/services.d/wazuh-watchdog/run
+- [[restart()_1]] - code - docker/wazuh/services.d/wazuh-watchdog/run
+- [[run]] - code - docker/wazuh/services.d/wazuh-watchdog/run
+- [[run script]] - code - docker/wazuh/services.d/wazuh-watchdog/run
 
 ## Live Query (requires Dataview plugin)
 

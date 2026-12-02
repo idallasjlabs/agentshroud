@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1997
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_47]] - document - .omp/agents/oracle.md
-- [[Oracle — Feedback Analyst_5]] - document - .omp/agents/oracle.md
-- [[Output Format_66]] - document - .omp/agents/oracle.md
-- [[Persona_37]] - document - .omp/agents/oracle.md
-- [[Quality Checklist_42]] - document - .omp/agents/oracle.md
-- [[Role_181]] - document - .omp/agents/oracle.md
-- [[System Prompt_37]] - document - .omp/agents/oracle.md
-- [[oracle_2]] - document - .omp/agents/oracle.md
+- [[.test_embedded_web_fetch_json_queues_approval_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embedded web_fetch JSON should still queue interactive egress approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_36]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,11 @@ members: 8
 TABLE source_file, type FROM #community/Community_1997
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_embedded_web_fetch_json_queues_approval_when_available()]] - degree 5, connects to 3 communities

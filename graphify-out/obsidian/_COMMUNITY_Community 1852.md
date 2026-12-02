@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1852
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[app.json]] - code - docs/vault/.obsidian/app.json
+- [[Current Status_6]] - document - docs/integrations/README.md
+- [[Integrations Documentation]] - document - docs/integrations/README.md
+- [[Planned Documents_3]] - document - docs/integrations/README.md
+- [[integrationsREADME]] - document - docs/integrations/README.md
 
 ## Live Query (requires Dataview plugin)
 

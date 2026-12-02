@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1903
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[S2 apply-patches.js sets channels.telegram.apiRoot]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[0.1) MULTI-AGENT HIERARCHY (CLAUDE CODE IS PRIMARY)]] - document - .github/copilot-instructions.md
+- [[PRIMARY Developer Claude Code (You)]] - document - .github/copilot-instructions.md
+- [[SECONDARYTERTIARY Developers Gemini CLI & ChatGPT Codex]] - document - .github/copilot-instructions.md
+- [[When to Use Each Agent]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1903
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1117]]
+
+## Top bridge nodes
+- [[0.1) MULTI-AGENT HIERARCHY (CLAUDE CODE IS PRIMARY)]] - degree 4, connects to 1 community

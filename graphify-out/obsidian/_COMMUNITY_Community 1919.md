@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1919
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[_dashboard_auth_env_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_dashboard_host_default()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_feedbin_env_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_secret_mount_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_wait_for_gateway_healthy()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_down()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_logs()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_status()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_up()]] - code - docker/bots/hermes/run-standalone.sh
-- [[run-standalone.sh]] - code - docker/bots/hermes/run-standalone.sh
-- [[run-standalone.sh script]] - code - docker/bots/hermes/run-standalone.sh
+- [[.ompagentsi-unit-tdd]] - document - .omp/agents/i-unit-tdd.md
+- [[Playbook_31]] - document - .omp/agents/i-unit-tdd.md
+- [[Testing types owned (priority order)_31]] - document - .omp/agents/i-unit-tdd.md
+- [[i-unit-tdd — Unit-level TDD owner (implement)_3]] - document - .omp/agents/i-unit-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1860
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[esp_log.h stub (playback state test)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/esp_log.h
+- [[Option A Docker (Most Common)]] - document - docs/setup/setup-guide.md
+- [[Option B Podman (Red HatEnterprise)]] - document - docs/setup/setup-guide.md
+- [[Option C Apple Containers (macOS 26+)]] - document - docs/setup/setup-guide.md
+- [[Step 2 Choose Your Container Runtime]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1860
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1000]]
+
+## Top bridge nodes
+- [[Step 2 Choose Your Container Runtime]] - degree 4, connects to 1 community

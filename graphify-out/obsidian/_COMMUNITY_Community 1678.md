@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1678
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[docker-compose.secure.yml — Proxy Mode Deployment]] - document - docker-compose.secure.yml
+- [[Pull Request Generator (PR)_1]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[Purpose_128]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[Related Skills_58]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[Usage_68]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[hermesskillsi-prREADME]] - document - docker/config/hermes/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 

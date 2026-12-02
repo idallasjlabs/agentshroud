@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 201
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.__enter__()_2]] - code - gateway/tests/test_gateway_email_service.py
-- [[.__exit__()_2]] - code - gateway/tests/test_gateway_email_service.py
-- [[.__init__()_26]] - code - gateway/ingest_api/email_service.py
-- [[.__init__()_177]] - code - gateway/tests/test_gateway_email_service.py
-- [[.build_message()]] - code - gateway/ingest_api/email_service.py
-- [[.login()]] - code - gateway/ingest_api/email_service.py
-- [[.login()_1]] - code - gateway/tests/test_gateway_email_service.py
-- [[.send()]] - code - gateway/ingest_api/email_service.py
-- [[.sender()]] - code - gateway/ingest_api/email_service.py
-- [[.sendmail()]] - code - gateway/ingest_api/email_service.py
-- [[.sendmail()_1]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_default_transport_is_smtp_ssl()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_email_send_routes_through_injectable_service()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_html_message_has_plain_fallback_then_html()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_plain_message_has_single_plain_part()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_send_html_uses_html_payload()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_send_logs_in_and_sendmails_over_injected_transport()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_send_propagates_auth_error()]] - code - gateway/tests/test_gateway_email_service.py
-- [[.test_send_propagates_generic_smtp_error()]] - code - gateway/tests/test_gateway_email_service.py
-- [[Build the MIME message string (multipartalternative).          For HTML mail th]] - rationale - gateway/ingest_api/email_service.py
-- [[GatewayEmailService]] - code - gateway/ingest_api/email_service.py
-- [[GatewayEmailService_1]] - code - gateway/tests/test_gateway_email_service.py
-- [[POST emailsend to the owner sends via forward._email_service — proving]] - rationale - gateway/tests/test_gateway_email_service.py
-- [[Protocol]] - code
-- [[Records loginsendmail; usable as a context manager like SMTP_SSL.]] - rationale - gateway/tests/test_gateway_email_service.py
-- [[Send one email synchronously.  Blocking — call in an executor.          Raises t]] - rationale - gateway/ingest_api/email_service.py
-- [[Sends owner-comms email over an injectable SMTP transport.]] - rationale - gateway/ingest_api/email_service.py
-- [[SmtpLike]] - code - gateway/ingest_api/email_service.py
-- [[TestBuildMessage]] - code - gateway/tests/test_gateway_email_service.py
-- [[TestEndpointUsesService]] - code - gateway/tests/test_gateway_email_service.py
-- [[TestSend]] - code - gateway/tests/test_gateway_email_service.py
-- [[The subset of ``smtplib.SMTP_SSL`` the service uses.]] - rationale - gateway/ingest_api/email_service.py
-- [[TransportFactory]] - code - gateway/ingest_api/email_service.py
-- [[_FakeSmtp]] - code - gateway/tests/test_gateway_email_service.py
-- [[_service()]] - code - gateway/tests/test_gateway_email_service.py
-- [[email_service.py]] - code - gateway/ingest_api/email_service.py
-- [[test_gateway_email_service.py]] - code - gateway/tests/test_gateway_email_service.py
-- [[test_sender_property()]] - code - gateway/tests/test_gateway_email_service.py
+- [[Access Denied_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Token expired (SSO)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Unable to locate credentials_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[.agentsskillsi-mcpm-aws-profileSKILL]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[AWS Profile Basics_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[AWS SSO Configuration_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Best Practices_4]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Check Current Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Configuration Files_3]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Configure New Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Default Profile vs Named Profiles_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Initial SSO Setup_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[List Available Profiles_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Login to SSO_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP Not Using Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP-Specific_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 1 Set Environment Variable (Session)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 2 Set Permanently (Shell Config)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 3 Configure in .mcp.json_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Multi-Account AWS Access_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Option 1 Interactive Configuration_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Option 2 Manual Configuration_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Organization_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Quick Reference_5]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Related Skills_87]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Role_130]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Scenario Development → Production_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Security_12]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Switch AWS Profile for MCP_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Troubleshooting_17]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Use SSO Profile with MCP_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Using AssumeRole for Cross-Account Access_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[View Configured Profiles_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[What is an AWS Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[When to Invoke_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,11 +53,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 2154]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
+- 1 edge to [[_COMMUNITY_Community 786]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[GatewayEmailService]] - degree 16, connects to 1 community
-- [[test_gateway_email_service.py]] - degree 8, connects to 1 community
-- [[email_service.py]] - degree 3, connects to 1 community
-- [[Protocol]] - degree 2, connects to 1 community
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - degree 16, connects to 2 communities

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1926
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[M4 Pi-hole Auth Token Passed in URL Query String]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M5 LLM Proxy Endpoint `v1{path}` Has No Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M6 Telegram API Proxy Passes Raw Bot Token Without Validation]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M7 Dockerfile Uses `curl  sh` for Trivy Installation]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M8 Unpinned Base Images and `@latest` Tags]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[MEDIUM — Fix Soon]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[.opencodeagentsi-security-scanner]] - document - .opencode/agents/i-security-scanner.md
+- [[Playbook_36]] - document - .opencode/agents/i-security-scanner.md
+- [[Testing types owned (priority order)_36]] - document - .opencode/agents/i-security-scanner.md
+- [[i-security-scanner — Security scanner (pre-commit)_4]] - document - .opencode/agents/i-security-scanner.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1926
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 354]]
-
-## Top bridge nodes
-- [[MEDIUM — Fix Soon]] - degree 6, connects to 1 community
