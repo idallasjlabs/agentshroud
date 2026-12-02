@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
+source_file: ".omp/agents/i-mm.md"
 type: "document"
-community: "Community 318"
-location: "L276"
+community: "Community 407"
+location: "L278"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_407
 ---
 
 # Markdown-to-Mindmap Conversion
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Mindmap Architect (MM)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_318
+#graphify/document #graphify/EXTRACTED #community/Community_407

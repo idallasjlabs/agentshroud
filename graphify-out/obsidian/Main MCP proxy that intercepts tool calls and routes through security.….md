@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L225"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # Main MCP proxy that intercepts tool calls and routes through security.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPProxy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_21

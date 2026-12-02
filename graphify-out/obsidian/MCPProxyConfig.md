@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # MCPProxyConfig
 
 ## Connections
-- [[dot-__init__()_50]] - `references` [EXTRACTED]
-- [[dot-__init__()_53]] - `references` [EXTRACTED]
-- [[dot-from_dict()_6]] - `method` [EXTRACTED]
-- [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
+- [[.__init__()_49]] - `references` [EXTRACTED]
+- [[.__init__()_52]] - `references` [EXTRACTED]
+- [[.from_dict()_6]] - `method` [EXTRACTED]
+- [[.test_disabled_server_blocked()]] - `calls` [EXTRACTED]
 - [[MCPPermissionManager]] - `uses` [INFERRED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[TestAllowDenyList]] - `uses` [INFERRED]
@@ -34,4 +34,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_21

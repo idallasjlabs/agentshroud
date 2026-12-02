@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # MCPPolicyEngine
 
 ## Connections
-- [[dot-__init__()_125]] - `method` [EXTRACTED]
-- [[dot-_decide()]] - `method` [EXTRACTED]
-- [[dot-_tier_for()]] - `method` [EXTRACTED]
-- [[dot-enforce()]] - `method` [EXTRACTED]
-- [[dot-evaluate()]] - `method` [EXTRACTED]
-- [[dot-test_engine_allows_known_server_under_default()]] - `calls` [EXTRACTED]
-- [[dot-test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
-- [[dot-test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
-- [[dot-test_no_mcp_section_still_deny_by_default()]] - `calls` [EXTRACTED]
+- [[.__init__()_124]] - `method` [EXTRACTED]
+- [[._decide()]] - `method` [EXTRACTED]
+- [[._tier_for()]] - `method` [EXTRACTED]
+- [[.enforce()]] - `method` [EXTRACTED]
+- [[.evaluate()]] - `method` [EXTRACTED]
+- [[.test_engine_allows_known_server_under_default()]] - `calls` [EXTRACTED]
+- [[.test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
+- [[.test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
+- [[.test_no_mcp_section_still_deny_by_default()]] - `calls` [EXTRACTED]
 - [[Decides allow  deny  require-approval for MCP tool calls. Usage engine =…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
@@ -59,4 +59,4 @@ tags:
 - [[test_server_and_tool_matching_is_case_insensitive()]] - `uses` [INFERRED]
 - [[test_unknown_server_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "rationale"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # MCP (Model Context Protocol) security policy engine (SCRUM-84). The enforcement…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mcp_policy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

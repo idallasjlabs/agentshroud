@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0.md"
 type: "document"
-community: "Findings"
+community: "Community 570"
 location: "L45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Findings
+  - community/Community_570
 ---
 
 # MEDIUM — Recommended
@@ -17,4 +17,4 @@ tags:
 - [[M2 subprocess Calls Use Lists (Good) but No Resource Limits]] - `contains` [EXTRACTED]
 - [[M3 Pi-hole Web Password in Secrets File]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Findings
+#graphify/document #graphify/EXTRACTED #community/Community_570

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "AuditStore"
+community: "Community 392"
 location: "L181"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/Community_392
 ---
 
 # Log a new audit event with hash chain integrity. Args: bot_id: Identifier of…
 
 ## Connections
-- [[dot-log_event()_1]] - `rationale_for` [EXTRACTED]
+- [[.log_event()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_392

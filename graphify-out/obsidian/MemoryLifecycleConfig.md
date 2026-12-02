@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "middleware.py"
+community: "Community 1399"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_1399
 ---
 
 # MemoryLifecycleConfig
 
 ## Connections
-- [[dot-__init__()_41]] - `references` [EXTRACTED]
-- [[dot-setup_method()_14]] - `calls` [EXTRACTED]
+- [[.__init__()_41]] - `references` [EXTRACTED]
+- [[.setup_method()_14]] - `calls` [EXTRACTED]
 - [[Configuration for memory lifecycle management.]] - `rationale_for` [EXTRACTED]
 - [[MemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[memory_lifecycle.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/Community_1399

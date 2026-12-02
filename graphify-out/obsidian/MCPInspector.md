@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "MCPInspector"
+community: "Community 710"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPInspector
+  - community/Community_710
 ---
 
 # MCPInspector
 
 ## Connections
-- [[dot-__init__()_53]] - `references` [EXTRACTED]
-- [[dot-__init__()_191]] - `method` [EXTRACTED]
-- [[dot-_redact_pii()]] - `method` [EXTRACTED]
-- [[dot-_scan_text()]] - `method` [EXTRACTED]
-- [[dot-_scan_value()]] - `method` [EXTRACTED]
-- [[dot-_should_block()]] - `method` [EXTRACTED]
-- [[dot-inspect_tool_call()]] - `method` [EXTRACTED]
-- [[dot-inspect_tool_result()]] - `method` [EXTRACTED]
-- [[dot-test_egress_allows_non_url_tool_call()]] - `calls` [EXTRACTED]
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - `calls` [EXTRACTED]
+- [[.__init__()_190]] - `method` [EXTRACTED]
+- [[.__init__()_52]] - `references` [EXTRACTED]
+- [[._redact_pii()]] - `method` [EXTRACTED]
+- [[._scan_text()]] - `method` [EXTRACTED]
+- [[._scan_value()]] - `method` [EXTRACTED]
+- [[._should_block()]] - `method` [EXTRACTED]
+- [[.inspect_tool_call()]] - `method` [EXTRACTED]
+- [[.inspect_tool_result()]] - `method` [EXTRACTED]
+- [[.test_egress_allows_non_url_tool_call()]] - `calls` [EXTRACTED]
+- [[.test_egress_denied_blocks_url_tool_call()]] - `calls` [EXTRACTED]
 - [[Inspects MCP tool calls and responses for security threats.]] - `rationale_for` [EXTRACTED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[TestProxyInterception]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPInspector
+#graphify/code #graphify/EXTRACTED #community/Community_710

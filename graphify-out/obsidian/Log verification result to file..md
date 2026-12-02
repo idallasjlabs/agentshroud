@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Any"
+community: "Community 802"
 location: "L575"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Any
+  - community/Community_802
 ---
 
 # Log verification result to file.
 
 ## Connections
-- [[dot-_log_verification_result()]] - `rationale_for` [EXTRACTED]
+- [[._log_verification_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Any
+#graphify/rationale #graphify/EXTRACTED #community/Community_802

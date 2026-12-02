@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md"
 type: "document"
-community: "Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)"
+community: "Community 571"
 location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_3_Final
+  - community/Community_571
 ---
 
 # MEDIUM Findings
@@ -17,4 +17,4 @@ tags:
 - [[R3-M3 Stale Version String in Root Dashboard HTML]] - `contains` [EXTRACTED]
 - [[Round 3 New Findings]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_3_Final
+#graphify/document #graphify/EXTRACTED #community/Community_571

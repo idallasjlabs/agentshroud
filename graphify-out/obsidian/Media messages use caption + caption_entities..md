@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "._bot_is_mentioned"
+community: "Community 1015"
 location: "L8905"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_bot_is_mentioned
+  - community/Community_1015
 ---
 
 # Media messages use caption + caption_entities.
 
 ## Connections
-- [[dot-test_caption_entities_supported()]] - `rationale_for` [EXTRACTED]
+- [[.test_caption_entities_supported()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_bot_is_mentioned
+#graphify/rationale #graphify/EXTRACTED #community/Community_1015
