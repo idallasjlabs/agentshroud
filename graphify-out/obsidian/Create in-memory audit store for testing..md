@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "AuditStore"
+community: "Community 392"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/Community_392
 ---
 
 # Create in-memory audit store for testing.
 
 ## Connections
-- [[dot-audit_store()_1]] - `rationale_for` [EXTRACTED]
+- [[.audit_store()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_392

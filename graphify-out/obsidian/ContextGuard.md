@@ -1,37 +1,37 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "ContextGuard"
+community: "Community 6"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/Community_6
 ---
 
 # ContextGuard
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_73]] - `method` [EXTRACTED]
-- [[dot-_detect_hidden_instructions()]] - `method` [EXTRACTED]
-- [[dot-_detect_instruction_injection()]] - `method` [EXTRACTED]
-- [[dot-_detect_rapid_context_growth()]] - `method` [EXTRACTED]
-- [[dot-_detect_repetition_attacks()]] - `method` [EXTRACTED]
-- [[dot-analyze_message()]] - `method` [EXTRACTED]
-- [[dot-get_segment_provenance()]] - `method` [EXTRACTED]
-- [[dot-get_session_risk_level()]] - `method` [EXTRACTED]
-- [[dot-guard()_2]] - `calls` [EXTRACTED]
-- [[dot-guard()]] - `calls` [EXTRACTED]
-- [[dot-record_segment()]] - `method` [EXTRACTED]
-- [[dot-tag_segment()]] - `method` [EXTRACTED]
-- [[dot-test_context_guard_instantiates()]] - `calls` [EXTRACTED]
-- [[dot-test_context_guard_session_isolation_under_load()]] - `calls` [INFERRED]
-- [[dot-test_context_guard_tool_manipulation()]] - `calls` [INFERRED]
-- [[dot-test_deeply_nested_context_attacks()]] - `calls` [INFERRED]
-- [[dot-test_empty_inputs_everywhere()]] - `calls` [INFERRED]
-- [[dot-test_json_injection_in_context()]] - `calls` [INFERRED]
-- [[dot-test_oversized_json_payload()]] - `calls` [INFERRED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_72]] - `method` [EXTRACTED]
+- [[._detect_hidden_instructions()]] - `method` [EXTRACTED]
+- [[._detect_instruction_injection()]] - `method` [EXTRACTED]
+- [[._detect_rapid_context_growth()]] - `method` [EXTRACTED]
+- [[._detect_repetition_attacks()]] - `method` [EXTRACTED]
+- [[.analyze_message()]] - `method` [EXTRACTED]
+- [[.get_segment_provenance()]] - `method` [EXTRACTED]
+- [[.get_session_risk_level()]] - `method` [EXTRACTED]
+- [[.guard()_2]] - `calls` [EXTRACTED]
+- [[.guard()]] - `calls` [EXTRACTED]
+- [[.record_segment()]] - `method` [EXTRACTED]
+- [[.tag_segment()]] - `method` [EXTRACTED]
+- [[.test_context_guard_instantiates()]] - `calls` [EXTRACTED]
+- [[.test_context_guard_session_isolation_under_load()]] - `calls` [INFERRED]
+- [[.test_context_guard_tool_manipulation()]] - `calls` [INFERRED]
+- [[.test_deeply_nested_context_attacks()]] - `calls` [INFERRED]
+- [[.test_empty_inputs_everywhere()]] - `calls` [INFERRED]
+- [[.test_json_injection_in_context()]] - `calls` [INFERRED]
+- [[.test_oversized_json_payload()]] - `calls` [INFERRED]
 - [[Guard against context window poisoning attacks.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestConcurrency_1]] - `uses` [INFERRED]
@@ -57,4 +57,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/Community_6

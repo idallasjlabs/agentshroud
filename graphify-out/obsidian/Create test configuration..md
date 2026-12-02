@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: ".config"
+community: "Community 34"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/config
+  - community/Community_34
 ---
 
 # Create test configuration.
 
 ## Connections
-- [[dot-config()_3]] - `rationale_for` [EXTRACTED]
+- [[.config()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/config
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

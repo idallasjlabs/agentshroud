@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 401"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_401
 ---
 
 # Create a session manager with temporary workspace.
 
 ## Connections
-- [[dot-session_manager()]] - `rationale_for` [EXTRACTED]
+- [[.session_manager()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_401

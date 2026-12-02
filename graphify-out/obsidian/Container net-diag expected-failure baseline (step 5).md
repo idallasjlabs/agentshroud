@@ -1,14 +1,14 @@
 ---
 source_file: "docker/scripts/colima-health-check.sh"
 type: "rationale"
-community: "Container net-diag expected-failure baseline (step 5)"
+community: "Community 2573"
 location: "docker/scripts/colima-health-check.sh:470"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Container_net-diag_expected-failure_baseline_step_5
+  - community/Community_2573
 ---
 
 # Container net-diag expected-failure baseline (step 5)
 
-#graphify/rationale #graphify/EXTRACTED #community/Container_net-diag_expected-failure_baseline_step_5
+#graphify/rationale #graphify/EXTRACTED #community/Community_2573

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "differential_pii_detector.py"
+community: "Community 873"
 location: "L406"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/differential_pii_detectorpy
+  - community/Community_873
 ---
 
 # Core scan: normalize adversarial patterns, then run PII recognition.
 
 ## Connections
-- [[dot-_scan()]] - `rationale_for` [EXTRACTED]
+- [[._scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/differential_pii_detectorpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_873

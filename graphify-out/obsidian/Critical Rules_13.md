@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sec-defense.md"
+source_file: ".agents/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 1332"
-location: "L143"
+community: "Community 444"
+location: "L475"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1332
+  - community/Community_444
 ---
 
 # Critical Rules
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_4]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1332
+#graphify/document #graphify/EXTRACTED #community/Community_444

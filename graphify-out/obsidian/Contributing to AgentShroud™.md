@@ -1,25 +1,25 @@
 ---
 source_file: "CONTRIBUTING.md"
 type: "document"
-community: "Contributing to AgentShroud™"
+community: "Community 1289"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Contributing_to_AgentShroud
+  - community/Community_1289
 ---
 
 # Contributing to AgentShroud™
 
 ## Connections
-- [[CONTRIBUTING_1]] - `contains` [EXTRACTED]
+- [[CONTRIBUTING]] - `contains` [EXTRACTED]
 - [[Code Style]] - `contains` [EXTRACTED]
 - [[Code of Conduct]] - `contains` [EXTRACTED]
 - [[Development Setup]] - `contains` [EXTRACTED]
 - [[Pull Request Process]] - `contains` [EXTRACTED]
-- [[Questions_2]] - `contains` [EXTRACTED]
+- [[Questions_1]] - `contains` [EXTRACTED]
 - [[Response SLA]] - `contains` [EXTRACTED]
 - [[Test Guidelines]] - `contains` [EXTRACTED]
 - [[What to Contribute]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Contributing_to_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_1289

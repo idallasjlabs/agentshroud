@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/agentshroud-redteam/SKILL.md"
 type: "document"
-community: "Community 519"
+community: "Community 727"
 location: "L323"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_519
+  - community/Community_727
 ---
 
 # Coverage Requirements
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Exploit Tests_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_519
+#graphify/document #graphify/EXTRACTED #community/Community_727

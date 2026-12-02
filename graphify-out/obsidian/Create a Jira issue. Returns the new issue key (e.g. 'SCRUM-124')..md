@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "rationale"
-community: "jira_dev_ticket.py"
+community: "Community 170"
 location: "L273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/jira_dev_ticketpy
+  - community/Community_170
 ---
 
 # Create a Jira issue. Returns the new issue key (e.g. 'SCRUM-124').
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[create_issue()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/jira_dev_ticketpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_170

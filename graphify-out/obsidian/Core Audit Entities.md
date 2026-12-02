@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "document"
-community: "AgentShroud Data Dictionary"
+community: "Community 691"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Data_Dictionary
+  - community/Community_691
 ---
 
 # Core Audit Entities
@@ -16,4 +16,4 @@ tags:
 - [[AuditEntry]] - `contains` [EXTRACTED]
 - [[MCPAuditEntry_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Data_Dictionary
+#graphify/document #graphify/EXTRACTED #community/Community_691

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
 type: "document"
-community: "Community 1083"
-location: "L377"
+community: "Community 445"
+location: "L481"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1083
+  - community/Community_445
 ---
 
 # Critical Rules
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_4]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1083
+#graphify/document #graphify/EXTRACTED #community/Community_445

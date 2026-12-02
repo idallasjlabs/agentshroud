@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-data.md"
+source_file: ".agents/skills/i-data/SKILL.md"
 type: "document"
-community: "Community 1940"
-location: "L13"
+community: "Community 1196"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1940
+  - community/Community_1196
 ---
 
 # Critical: Cost Control
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Data Validation (DATA-VAL)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1940
+#graphify/document #graphify/EXTRACTED #community/Community_1196

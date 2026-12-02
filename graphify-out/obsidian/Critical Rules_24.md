@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 692"
-location: "L142"
+community: "Community 724"
+location: "L377"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_692
+  - community/Community_724
 ---
 
 # Critical Rules
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_8]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_692
+#graphify/document #graphify/EXTRACTED #community/Community_724

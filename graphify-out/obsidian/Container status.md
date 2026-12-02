@@ -1,17 +1,18 @@
 ---
-source_file: "examples/docker-commands.md"
+source_file: "docs/security/VERIFICATION_RESULTS.md"
 type: "document"
-community: "Docker Commands Reference"
-location: "L25"
+community: "Community 451"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Docker_Commands_Reference
+  - community/Community_451
 ---
 
-# Container status
+# Container Status
 
 ## Connections
-- [[Docker Commands Reference]] - `contains` [EXTRACTED]
+- [[OpenClaw Bot Logs (Recent)]] - `contains` [EXTRACTED]
+- [[Phase 3A3B Implementation Verification Results]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Docker_Commands_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_451

@@ -1,13 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "document"
-community: "Cron: Monthly Chaos Engineering Drill"
+community: "Community 2491"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cron_Monthly_Chaos_Engineering_Drill
+  - community/Community_2491
 ---
 
 # Cron: Monthly Chaos Engineering Drill
 
-#graphify/document #graphify/EXTRACTED #community/Cron_Monthly_Chaos_Engineering_Drill
+#graphify/document #graphify/EXTRACTED #community/Community_2491

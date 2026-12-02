@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "document"
-community: "Core Components"
+community: "Community 984"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Core_Components
+  - community/Community_984
 ---
 
 # Core Components
@@ -26,4 +26,4 @@ tags:
 - [[9. DNS Filter]] - `contains` [EXTRACTED]
 - [[Component Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Core_Components
+#graphify/document #graphify/EXTRACTED #community/Community_984

@@ -1,17 +1,19 @@
 ---
-source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
+source_file: "docker/config/openclaw/workspace/memory/context.md"
 type: "document"
-community: "Incident Log — Conduit connectivity + prod stability, 2026-10-15/16"
-location: "L8"
+community: "Community 1837"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Incident_Log__Conduit_connectivity__prod_stability_2026-10-15/16
+  - community/Community_1837
 ---
 
-# Context
+# context.md
 
 ## Connections
-- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - `contains` [EXTRACTED]
+- [[Active Projects]] - `contains` [EXTRACTED]
+- [[Key Facts_1]] - `contains` [EXTRACTED]
+- [[Pending Tasks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Incident_Log__Conduit_connectivity__prod_stability_2026-10-15/16
+#graphify/document #graphify/EXTRACTED #community/Community_1837
