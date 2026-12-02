@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: "asyncio"
+community: "Community 155"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_155
 ---
 
 # TestTamperDetection
 
 ## Connections
-- [[dot-test_delete_entry_removes_it()]] - `method` [EXTRACTED]
-- [[dot-test_delete_nonexistent_returns_false()]] - `method` [EXTRACTED]
-- [[dot-test_entry_retrieval_by_id()]] - `method` [EXTRACTED]
-- [[dot-test_nonexistent_entry_returns_none()]] - `method` [EXTRACTED]
+- [[.test_delete_entry_removes_it()]] - `method` [EXTRACTED]
+- [[.test_delete_nonexistent_returns_false()]] - `method` [EXTRACTED]
+- [[.test_entry_retrieval_by_id()]] - `method` [EXTRACTED]
+- [[.test_nonexistent_entry_returns_none()]] - `method` [EXTRACTED]
 - [[Tamper detection at various chain positions.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_155

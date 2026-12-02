@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TrustManager"
+community: "Community 950"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_950
 ---
 
 # TestPrivilegeEscalation
 
 ## Connections
-- [[dot-test_consent_required_for_sensitive_ops()]] - `method` [EXTRACTED]
-- [[dot-test_session_cannot_impersonate()]] - `method` [EXTRACTED]
-- [[dot-test_subagent_monitor_tracks_events()]] - `method` [EXTRACTED]
-- [[dot-test_trust_cannot_exceed_max()]] - `method` [EXTRACTED]
-- [[dot-test_unregistered_agent_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_violation_drops_trust_significantly()]] - `method` [EXTRACTED]
+- [[.test_consent_required_for_sensitive_ops()]] - `method` [EXTRACTED]
+- [[.test_session_cannot_impersonate()]] - `method` [EXTRACTED]
+- [[.test_subagent_monitor_tracks_events()]] - `method` [EXTRACTED]
+- [[.test_trust_cannot_exceed_max()]] - `method` [EXTRACTED]
+- [[.test_unregistered_agent_blocked()]] - `method` [EXTRACTED]
+- [[.test_violation_drops_trust_significantly()]] - `method` [EXTRACTED]
 - [[ConsentDecision]] - `uses` [INFERRED]
 - [[Session]] - `uses` [INFERRED]
 - [[SubagentEventType]] - `uses` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/Community_950

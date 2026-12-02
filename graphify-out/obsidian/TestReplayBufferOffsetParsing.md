@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestReplayBufferOffsetParsing"
+community: "Community 718"
 location: "L4609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReplayBufferOffsetParsing
+  - community/Community_718
 ---
 
 # TestReplayBufferOffsetParsing
 
 ## Connections
-- [[dot-_fake_get_updates_urlopen()]] - `method` [EXTRACTED]
-- [[dot-_make_proxy_with_mock_buffer()]] - `method` [EXTRACTED]
-- [[dot-test_json_body_still_calls_mark_delivered()]] - `method` [EXTRACTED]
-- [[dot-test_url_encoded_body_calls_mark_delivered()]] - `method` [EXTRACTED]
+- [[._fake_get_updates_urlopen()]] - `method` [EXTRACTED]
+- [[._make_proxy_with_mock_buffer()]] - `method` [EXTRACTED]
+- [[.test_json_body_still_calls_mark_delivered()]] - `method` [EXTRACTED]
+- [[.test_url_encoded_body_calls_mark_delivered()]] - `method` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[Verify URL-encoded and JSON getUpdates bodies both trigger mark_delivered…]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReplayBufferOffsetParsing
+#graphify/code #graphify/EXTRACTED #community/Community_718

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "Community 302"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_302
 ---
 
 # TestOwnerBypassContentPatternChecks
 
 ## Connections
-- [[dot-test_non_owner_cross_path_plain_message_still_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_owner_message_mentioning_other_users_file_not_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_owner_plain_message_with_path_not_blocked()]] - `method` [EXTRACTED]
+- [[.test_non_owner_cross_path_plain_message_still_blocked()]] - `method` [EXTRACTED]
+- [[.test_owner_message_mentioning_other_users_file_not_blocked()]] - `method` [EXTRACTED]
+- [[.test_owner_plain_message_with_path_not_blocked()]] - `method` [EXTRACTED]
 - [[Owner (8096968754) must not be blocked by content-pattern scanning. They should…]] - `rationale_for` [EXTRACTED]
 - [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/Community_302

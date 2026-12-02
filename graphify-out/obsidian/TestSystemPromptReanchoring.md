@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestMultiBotIsolation"
+community: "Community 1505"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/Community_1505
 ---
 
 # TestSystemPromptReanchoring
 
 ## Connections
-- [[dot-test_reanchor_contains_security_notice()]] - `method` [EXTRACTED]
-- [[dot-test_reanchor_prepends_preamble()]] - `method` [EXTRACTED]
-- [[dot-test_reanchor_preserves_original_content()]] - `method` [EXTRACTED]
+- [[.test_reanchor_contains_security_notice()]] - `method` [EXTRACTED]
+- [[.test_reanchor_prepends_preamble()]] - `method` [EXTRACTED]
+- [[.test_reanchor_preserves_original_content()]] - `method` [EXTRACTED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/code #graphify/EXTRACTED #community/Community_1505

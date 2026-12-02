@@ -1,22 +1,22 @@
 ---
 source_file: "chatbot/test_main.py"
 type: "code"
-community: "TestLifespan"
+community: "Community 63"
 location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLifespan
+  - community/Community_63
 ---
 
 # TestLifespan
 
 ## Connections
-- [[dot-test_lifespan_logs_when_auth_token_configured()]] - `method` [EXTRACTED]
-- [[dot-test_lifespan_reads_api_key_from_secret_file()]] - `method` [EXTRACTED]
-- [[dot-test_lifespan_with_api_key_initializes_async_client()]] - `method` [EXTRACTED]
-- [[dot-test_lifespan_without_api_key_leaves_client_none()]] - `method` [EXTRACTED]
+- [[.test_lifespan_logs_when_auth_token_configured()]] - `method` [EXTRACTED]
+- [[.test_lifespan_reads_api_key_from_secret_file()]] - `method` [EXTRACTED]
+- [[.test_lifespan_with_api_key_initializes_async_client()]] - `method` [EXTRACTED]
+- [[.test_lifespan_without_api_key_leaves_client_none()]] - `method` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[test_main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLifespan
+#graphify/code #graphify/EXTRACTED #community/Community_63

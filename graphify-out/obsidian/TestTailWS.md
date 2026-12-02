@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "test_cli_coverage.py"
+community: "Community 206"
 location: "L704"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cli_coveragepy
+  - community/Community_206
 ---
 
 # TestTailWS
 
 ## Connections
-- [[dot-test_tail_ws_events_stream()]] - `method` [EXTRACTED]
-- [[dot-test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - `method` [EXTRACTED]
-- [[dot-test_tail_ws_missing_websockets_package()]] - `method` [EXTRACTED]
+- [[.test_tail_ws_events_stream()]] - `method` [EXTRACTED]
+- [[.test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - `method` [EXTRACTED]
+- [[.test_tail_ws_missing_websockets_package()]] - `method` [EXTRACTED]
 - [[test_cli_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_206

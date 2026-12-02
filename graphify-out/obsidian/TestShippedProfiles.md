@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 541"
+community: "Community 190"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_541
+  - community/Community_190
 ---
 
 # TestShippedProfiles
@@ -18,7 +18,6 @@ tags:
 - [[.test_delegate_is_write_everywhere()]] - `method` [EXTRACTED]
 - [[.test_every_shipped_vendor_is_disabled_and_enforcing()]] - `method` [EXTRACTED]
 - [[.test_unconfirmed_vendors_cannot_register_or_write()]] - `method` [EXTRACTED]
-- [[PIIConfig]] - `uses` [INFERRED]
 - [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_541
+#graphify/code #graphify/EXTRACTED #community/Community_190

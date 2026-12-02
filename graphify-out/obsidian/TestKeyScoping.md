@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 230"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_230
 ---
 
 # TestKeyScoping
 
 ## Connections
-- [[dot-test_scope_enforcement_logged()]] - `method` [EXTRACTED]
-- [[dot-test_scoped_agent_can_access()]] - `method` [EXTRACTED]
-- [[dot-test_unscoped_agent_denied()]] - `method` [EXTRACTED]
-- [[dot-test_wildcard_scope_allows_all()]] - `method` [EXTRACTED]
+- [[.test_scope_enforcement_logged()]] - `method` [EXTRACTED]
+- [[.test_scoped_agent_can_access()]] - `method` [EXTRACTED]
+- [[.test_unscoped_agent_denied()]] - `method` [EXTRACTED]
+- [[.test_wildcard_scope_allows_all()]] - `method` [EXTRACTED]
 - [[test_key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_230

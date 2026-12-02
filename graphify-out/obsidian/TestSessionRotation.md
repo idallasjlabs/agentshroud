@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "SessionManager"
+community: "Community 1992"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_1992
 ---
 
 # TestSessionRotation
 
 ## Connections
-- [[dot-test_rotate_session()]] - `method` [EXTRACTED]
-- [[dot-test_rotated_session_valid()]] - `method` [EXTRACTED]
+- [[.test_rotate_session()]] - `method` [EXTRACTED]
+- [[.test_rotated_session_valid()]] - `method` [EXTRACTED]
 - [[SessionError]] - `uses` [INFERRED]
 - [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_1992

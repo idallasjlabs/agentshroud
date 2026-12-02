@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "test_docs_accuracy.py"
+community: "Community 7"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/Community_7
 ---
 
 # TestLifespanWiresEveryPipelineModule
 
 ## Connections
-- [[dot-test_every_pipeline_module_attr_is_a_lifespan_kwarg()]] - `method` [EXTRACTED]
+- [[.test_every_pipeline_module_attr_is_a_lifespan_kwarg()]] - `method` [EXTRACTED]
 - [[Every SecurityPipeline.ALL_MODULE_ATTRS name must be passed as a kwarg in…]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[test_docs_accuracy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/Community_7

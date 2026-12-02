@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "Community 1316"
+community: "Community 804"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1316
+  - community/Community_804
 ---
 
 # TestPostDeployDnsServers
@@ -17,4 +17,4 @@ tags:
 - [[.test_probe_matches_the_health_check()]] - `method` [EXTRACTED]
 - [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1316
+#graphify/code #graphify/EXTRACTED #community/Community_804

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "Community 135"
+community: "Community 3"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_3
 ---
 
 # TestRevocationAndKill
@@ -19,7 +19,6 @@ tags:
 - [[.test_revoked_jti()]] - `method` [EXTRACTED]
 - [[.test_unkill_restores()]] - `method` [EXTRACTED]
 - [[TokenRejected]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
 - [[test_edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_3

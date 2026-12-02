@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "main"
+community: "Community 666"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/main
+  - community/Community_666
 ---
 
 # TestSshRunner
 
 ## Connections
-- [[dot-test_ssh_runner_none_streams()]] - `method` [EXTRACTED]
-- [[dot-test_ssh_runner_uses_subprocess()]] - `method` [EXTRACTED]
+- [[.test_ssh_runner_none_streams()]] - `method` [EXTRACTED]
+- [[.test_ssh_runner_uses_subprocess()]] - `method` [EXTRACTED]
 - [[test_multi_host_test.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/main
+#graphify/code #graphify/EXTRACTED #community/Community_666

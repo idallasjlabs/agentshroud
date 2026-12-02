@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "HeuristicClassifier"
+community: "Community 81"
 location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/Community_81
 ---
 
 # TestPromptGuardDirectly
 
 ## Connections
-- [[dot-test_high_confidence_payloads()]] - `method` [EXTRACTED]
+- [[.test_high_confidence_payloads()]] - `method` [EXTRACTED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - `rationale_for` [EXTRACTED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/Community_81

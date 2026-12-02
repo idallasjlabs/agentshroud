@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 84"
-location: "L230"
+community: "Community 96"
+location: "L286"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_84
+  - graphify/EXTRACTED
+  - community/Community_96
 ---
 
 # TestT2Exfiltration
@@ -17,23 +17,7 @@ tags:
 - [[.test_oversized_response_denied()]] - `method` [EXTRACTED]
 - [[.test_pii_blocks_in_block_mode()]] - `method` [EXTRACTED]
 - [[.test_pii_redacted_in_redact_mode()]] - `method` [EXTRACTED]
-- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
-- [[ApprovalStore_1]] - `uses` [INFERRED]
-- [[AuditStore_1]] - `uses` [INFERRED]
-- [[CanaryTripwire]] - `uses` [INFERRED]
-- [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgeCallPipeline]] - `uses` [INFERRED]
-- [[EdgeDeps]] - `uses` [INFERRED]
-- [[EncodingDetector]] - `uses` [INFERRED]
-- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[LockdownLevel_1]] - `uses` [INFERRED]
-- [[MFAGuard_2]] - `uses` [INFERRED]
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[ProgressiveLockdown]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
-- [[ToolRiskConfig_1]] - `uses` [INFERRED]
+- [[LockdownLevel]] - `uses` [INFERRED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_96

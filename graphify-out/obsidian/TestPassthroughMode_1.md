@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 136"
 location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_136
 ---
 
 # TestPassthroughMode
 
 ## Connections
-- [[dot-test_passthrough_adds_header()]] - `method` [EXTRACTED]
-- [[dot-test_passthrough_allows_everything()_1]] - `method` [EXTRACTED]
-- [[dot-test_passthrough_skips_content_scan()]] - `method` [EXTRACTED]
+- [[.test_passthrough_adds_header()]] - `method` [EXTRACTED]
+- [[.test_passthrough_allows_everything()_1]] - `method` [EXTRACTED]
+- [[.test_passthrough_skips_content_scan()]] - `method` [EXTRACTED]
 - [[ProxyAction]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/Community_136

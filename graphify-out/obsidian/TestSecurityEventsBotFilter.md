@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "code"
-community: "test_soc_bots.py"
+community: "Community 40"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_botspy
+  - community/Community_40
 ---
 
 # TestSecurityEventsBotFilter
 
 ## Connections
-- [[dot-test_filters_events_by_exact_bot_id()]] - `method` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_all_events()]] - `method` [EXTRACTED]
+- [[.test_filters_events_by_exact_bot_id()]] - `method` [EXTRACTED]
+- [[.test_no_bot_id_returns_all_events()]] - `method` [EXTRACTED]
 - [[SecurityEvent]] - `uses` [INFERRED]
 - [[Severity]] - `uses` [INFERRED]
 - [[test_soc_bots.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_botspy
+#graphify/code #graphify/EXTRACTED #community/Community_40

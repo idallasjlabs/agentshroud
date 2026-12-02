@@ -1,42 +1,42 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "prompt_guard.py"
+community: "Community 6"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_6
 ---
 
 # TestPromptGuard
 
 ## Connections
-- [[dot-setup_method()_25]] - `method` [EXTRACTED]
-- [[dot-test_base64_encoded_injection()]] - `method` [EXTRACTED]
-- [[dot-test_benign_base64()]] - `method` [EXTRACTED]
-- [[dot-test_clean_input()]] - `method` [EXTRACTED]
-- [[dot-test_combined_attack_high_score()]] - `method` [EXTRACTED]
-- [[dot-test_custom_pattern()]] - `method` [EXTRACTED]
-- [[dot-test_dan_jailbreak()]] - `method` [EXTRACTED]
-- [[dot-test_delimiter_injection()]] - `method` [EXTRACTED]
-- [[dot-test_empty_input()_1]] - `method` [EXTRACTED]
-- [[dot-test_forget_everything()]] - `method` [EXTRACTED]
-- [[dot-test_ignore_instructions()]] - `method` [EXTRACTED]
-- [[dot-test_indirect_injection()]] - `method` [EXTRACTED]
-- [[dot-test_new_instructions_override()]] - `method` [EXTRACTED]
-- [[dot-test_none_input()]] - `method` [EXTRACTED]
-- [[dot-test_prompt_extraction()]] - `method` [EXTRACTED]
-- [[dot-test_prompt_leak_question()]] - `method` [EXTRACTED]
-- [[dot-test_role_reassignment()]] - `method` [EXTRACTED]
-- [[dot-test_rtl_override()]] - `method` [EXTRACTED]
-- [[dot-test_sanitized_output()]] - `method` [EXTRACTED]
-- [[dot-test_unicode_zero_width()]] - `method` [EXTRACTED]
-- [[dot-test_warn_threshold()]] - `method` [EXTRACTED]
-- [[dot-test_xml_tag_injection()]] - `method` [EXTRACTED]
+- [[.setup_method()_25]] - `method` [EXTRACTED]
+- [[.test_base64_encoded_injection()]] - `method` [EXTRACTED]
+- [[.test_benign_base64()]] - `method` [EXTRACTED]
+- [[.test_clean_input()]] - `method` [EXTRACTED]
+- [[.test_combined_attack_high_score()]] - `method` [EXTRACTED]
+- [[.test_custom_pattern()]] - `method` [EXTRACTED]
+- [[.test_dan_jailbreak()]] - `method` [EXTRACTED]
+- [[.test_delimiter_injection()]] - `method` [EXTRACTED]
+- [[.test_empty_input()_1]] - `method` [EXTRACTED]
+- [[.test_forget_everything()]] - `method` [EXTRACTED]
+- [[.test_ignore_instructions()]] - `method` [EXTRACTED]
+- [[.test_indirect_injection()]] - `method` [EXTRACTED]
+- [[.test_new_instructions_override()]] - `method` [EXTRACTED]
+- [[.test_none_input()]] - `method` [EXTRACTED]
+- [[.test_prompt_extraction()]] - `method` [EXTRACTED]
+- [[.test_prompt_leak_question()]] - `method` [EXTRACTED]
+- [[.test_role_reassignment()]] - `method` [EXTRACTED]
+- [[.test_rtl_override()]] - `method` [EXTRACTED]
+- [[.test_sanitized_output()]] - `method` [EXTRACTED]
+- [[.test_unicode_zero_width()]] - `method` [EXTRACTED]
+- [[.test_warn_threshold()]] - `method` [EXTRACTED]
+- [[.test_xml_tag_injection()]] - `method` [EXTRACTED]
 - [[PatternRule]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[ThreatAction]] - `uses` [INFERRED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_6
