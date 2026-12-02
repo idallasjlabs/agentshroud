@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "test_differential_pii_detector.py"
+community: "Community 1019"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/Community_1019
 ---
 
 # Tests for Module 28 — Differential PII Detector for Tool Results. IEC 62443 FR3…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_differential_pii_detector.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1019

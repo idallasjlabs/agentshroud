@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 62"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_62
 ---
 
 # Tests for gateway/security/tool_result_injection.py — detect injections in tool…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_tool_result_injection.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_62

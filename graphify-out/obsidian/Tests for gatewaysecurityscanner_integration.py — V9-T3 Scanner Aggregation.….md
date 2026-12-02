@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "test_scanner_integration.py"
+community: "Community 233"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/Community_233
 ---
 
 # Tests for gateway/security/scanner_integration.py — V9-T3: Scanner Aggregation.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_scanner_integration.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_233

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "rationale"
-community: "test_scorecard_scoring.py"
+community: "Community 1174"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_scorecard_scoringpy
+  - community/Community_1174
 ---
 
 # Tests verifying each scorecard domain scorer can reach its maximum score (5/5).…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_scorecard_scoring.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_scorecard_scoringpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1174

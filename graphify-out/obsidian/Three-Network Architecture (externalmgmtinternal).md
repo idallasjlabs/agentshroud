@@ -1,13 +1,13 @@
 ---
 source_file: "docs/architecture/deployment-diagram.md"
 type: "concept"
-community: "Three-Network Architecture (external/mgmt/internal)"
+community: "Community 2410"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Three-Network_Architecture_external/mgmt/internal
+  - community/Community_2410
 ---
 
 # Three-Network Architecture (external/mgmt/internal)
 
-#graphify/concept #graphify/EXTRACTED #community/Three-Network_Architecture_external/mgmt/internal
+#graphify/concept #graphify/EXTRACTED #community/Community_2410

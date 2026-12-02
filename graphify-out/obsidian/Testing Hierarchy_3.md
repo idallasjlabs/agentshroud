@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-qa.agent.md"
+source_file: ".agents/agents/i-qa.md"
 type: "document"
-community: "Community 975"
-location: "L23"
+community: "Community 601"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_975
+  - community/Community_601
 ---
 
 # Testing Hierarchy
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Quality Assurance (QA)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_975
+#graphify/document #graphify/EXTRACTED #community/Community_601

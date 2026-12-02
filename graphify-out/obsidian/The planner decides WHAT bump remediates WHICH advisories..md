@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auto_remediate_cves.py"
 type: "rationale"
-community: "plan_remediation"
+community: "Community 86"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # The planner decides WHAT bump remediates WHICH advisories.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPlanRemediation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/plan_remediation
+#graphify/rationale #graphify/EXTRACTED #community/Community_86

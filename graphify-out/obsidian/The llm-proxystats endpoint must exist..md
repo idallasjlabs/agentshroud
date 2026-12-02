@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "rationale"
-community: "TestLLMProxyEndpoints"
+community: "Community 1503"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestLLMProxyEndpoints
+  - community/Community_1503
 ---
 
 # The /llm-proxy/stats endpoint must exist.
 
 ## Connections
-- [[dot-test_llm_stats_endpoint_is_defined()]] - `rationale_for` [EXTRACTED]
+- [[.test_llm_stats_endpoint_is_defined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestLLMProxyEndpoints
+#graphify/rationale #graphify/EXTRACTED #community/Community_1503

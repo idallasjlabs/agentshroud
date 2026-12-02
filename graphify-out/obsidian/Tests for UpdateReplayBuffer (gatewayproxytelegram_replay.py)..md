@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_replay.py"
 type: "rationale"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # Tests for UpdateReplayBuffer (gateway/proxy/telegram_replay.py).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_telegram_replay.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_121

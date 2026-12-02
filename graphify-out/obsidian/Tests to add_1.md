@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 2034"
-location: "L99"
+community: "Community 1624"
+location: "L215"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2034
+  - community/Community_1624
 ---
 
 # Tests to add
 
 ## Connections
-- [[Workstream B — Security features from competitive intel]] - `contains` [EXTRACTED]
+- [[Workstream E — Blue + red team security scan, both bots]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2034
+#graphify/document #graphify/EXTRACTED #community/Community_1624

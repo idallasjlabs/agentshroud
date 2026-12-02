@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "test_docs_accuracy.py"
+community: "Community 278"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/Community_278
 ---
 
 # The test command in CONTRIBUTING.md should be valid.
 
 ## Connections
-- [[dot-test_pytest_command_syntax()]] - `rationale_for` [EXTRACTED]
+- [[.test_pytest_command_syntax()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

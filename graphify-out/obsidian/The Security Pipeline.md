@@ -1,20 +1,20 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
 type: "document"
-community: "AgentShroud™ — Project Knowledge Base"
+community: "Community 337"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__Project_Knowledge_Base
+  - community/Community_337
 ---
 
 # The Security Pipeline
 
 ## Connections
-- [[Architecture_10]] - `contains` [EXTRACTED]
+- [[Architecture_9]] - `contains` [EXTRACTED]
 - [[Egress Pipeline (Agent → Internet)]] - `contains` [EXTRACTED]
 - [[Inbound Pipeline (User → Agent)]] - `contains` [EXTRACTED]
 - [[Outbound Pipeline (Agent → User)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__Project_Knowledge_Base
+#graphify/document #graphify/EXTRACTED #community/Community_337

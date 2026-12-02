@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/things-mac/SKILL.md"
 type: "document"
-community: "things-mac/SKILL.md"
+community: "Community 2361"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/things-mac/SKILLmd
+  - community/Community_2361
 ---
 
 # Things 3 CLI
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[things-macSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/things-mac/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2361

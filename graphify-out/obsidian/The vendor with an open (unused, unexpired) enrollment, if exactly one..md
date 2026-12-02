@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "rationale"
-community: "Community 50"
+community: "Community 3"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_3
 ---
 
 # The vendor with an open (unused, unexpired) enrollment, if exactly one.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.enrollment_window_vendor()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_50
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

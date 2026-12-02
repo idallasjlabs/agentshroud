@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "code"
-community: "NetworkValidator"
+community: "Community 57"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/Community_57
 ---
 
 # TestValidatorAPI
 
 ## Connections
-- [[dot-test_get_security_report_shape()]] - `method` [EXTRACTED]
+- [[.test_get_security_report_shape()]] - `method` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/Community_57
