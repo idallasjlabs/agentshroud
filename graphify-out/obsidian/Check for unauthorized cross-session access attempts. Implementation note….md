@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "Community 71"
 location: "L1200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_71
 ---
 
 # Check for unauthorized cross-session access attempts. **Implementation note:**…
 
 ## Connections
-- [[dot-_check_cross_session_access()]] - `rationale_for` [EXTRACTED]
+- [[._check_cross_session_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_71

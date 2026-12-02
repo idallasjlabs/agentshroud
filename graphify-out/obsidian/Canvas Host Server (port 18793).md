@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/canvas/SKILL.md"
 type: "concept"
-community: "Canvas Skill"
+community: "Community 446"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/Community_446
 ---
 
 # Canvas Host Server (port 18793)
@@ -14,4 +14,4 @@ tags:
 - [[Node Bridge (port 18790)]] - `conceptually_related_to` [EXTRACTED]
 - [[canvasSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/concept #graphify/EXTRACTED #community/Community_446

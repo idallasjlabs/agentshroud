@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "rationale"
-community: "IntelReportStore"
+community: "Community 229"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/Community_229
 ---
 
 # Citation verifier for competitive-intelligence reports (SCRUM-75). IEC 62443…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[citation_verifier.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_229

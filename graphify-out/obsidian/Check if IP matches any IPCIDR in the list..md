@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 39"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_39
 ---
 
 # Check if IP matches any IP/CIDR in the list.
 
 ## Connections
-- [[dot-_matches_ip_list()]] - `rationale_for` [EXTRACTED]
+- [[._matches_ip_list()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_39

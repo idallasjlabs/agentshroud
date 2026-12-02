@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "rationale"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # Close the SQLite connection (idempotent).
 
 ## Connections
-- [[dot-close()_1]] - `rationale_for` [EXTRACTED]
+- [[.close()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_121

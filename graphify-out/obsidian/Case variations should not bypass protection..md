@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestEdgeCases"
+community: "Community 41"
 location: "L334"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEdgeCases
+  - community/Community_41
 ---
 
 # Case variations should not bypass protection.
 
 ## Connections
-- [[dot-test_case_sensitivity()]] - `rationale_for` [EXTRACTED]
+- [[.test_case_sensitivity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEdgeCases
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

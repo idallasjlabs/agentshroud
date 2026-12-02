@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "Community 126"
 location: "L321"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_126
 ---
 
 # Click an element Security: Risk classification for destructive actions
 
 ## Connections
-- [[dot-click()]] - `rationale_for` [EXTRACTED]
+- [[.click()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/Community_126

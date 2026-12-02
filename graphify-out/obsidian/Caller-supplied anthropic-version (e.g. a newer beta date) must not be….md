@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "rationale"
-community: "TestOAuthInjection"
+community: "Community 805"
 location: "L264"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOAuthInjection
+  - community/Community_805
 ---
 
 # Caller-supplied anthropic-version (e.g. a newer beta date) must not be…
 
 ## Connections
-- [[dot-test_existing_anthropic_version_preserved()]] - `rationale_for` [EXTRACTED]
+- [[.test_existing_anthropic_version_preserved()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOAuthInjection
+#graphify/rationale #graphify/EXTRACTED #community/Community_805

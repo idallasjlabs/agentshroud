@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # Cached correlation for the channel → no Slack history call; outbound is…
 
 ## Connections
-- [[dot-test_cached_inbound_corr_skips_history_lookup()]] - `rationale_for` [EXTRACTED]
+- [[.test_cached_inbound_corr_skips_history_lookup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

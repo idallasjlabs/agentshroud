@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "rationale"
-community: "run_canary"
+community: "Community 17"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/Community_17
 ---
 
 # Canary should fail when no pipeline configured.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary_fails_without_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_canary
+#graphify/rationale #graphify/EXTRACTED #community/Community_17

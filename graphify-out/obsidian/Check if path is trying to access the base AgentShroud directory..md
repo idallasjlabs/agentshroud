@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: ".rewrite_path"
+community: "Community 34"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/rewrite_path
+  - community/Community_34
 ---
 
 # Check if path is trying to access the base AgentShroud directory.
 
 ## Connections
-- [[dot-_is_base_directory_access()]] - `rationale_for` [EXTRACTED]
+- [[._is_base_directory_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/rewrite_path
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

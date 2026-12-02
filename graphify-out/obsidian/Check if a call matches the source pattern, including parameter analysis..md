@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: ".analyze_tool_call"
+community: "Community 713"
 location: "L439"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/analyze_tool_call
+  - community/Community_713
 ---
 
 # Check if a call matches the source pattern, including parameter analysis.
 
 ## Connections
-- [[dot-_matches_source_pattern()]] - `rationale_for` [EXTRACTED]
+- [[._matches_source_pattern()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/analyze_tool_call
+#graphify/rationale #graphify/EXTRACTED #community/Community_713

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "AlertDispatcher"
+community: "Community 135"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/Community_135
 ---
 
 # Check if we've exceeded the rate limit.
 
 ## Connections
-- [[dot-_is_rate_limited()]] - `rationale_for` [EXTRACTED]
+- [[._is_rate_limited()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/rationale #graphify/EXTRACTED #community/Community_135

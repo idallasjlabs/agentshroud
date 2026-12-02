@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "ApprovalHardening"
+community: "Community 453"
 location: "L206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalHardening
+  - community/Community_453
 ---
 
 # Check for mismatch between description and actual parameters.
 
 ## Connections
-- [[dot-_check_description_parameter_mismatch()]] - `rationale_for` [EXTRACTED]
+- [[._check_description_parameter_mismatch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardening
+#graphify/rationale #graphify/EXTRACTED #community/Community_453

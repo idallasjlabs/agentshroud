@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "ToolACLEnforcer"
+community: "Community 58"
 location: "L377"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/Community_58
 ---
 
 # Check whether user_id may invoke tool_name when acting inside a group…
 
 ## Connections
-- [[dot-can_use_tool_in_group_context()]] - `rationale_for` [EXTRACTED]
+- [[.can_use_tool_in_group_context()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_58

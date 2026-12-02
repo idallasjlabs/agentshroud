@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "PermissionCheck"
+community: "Community 21"
 location: "L404"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/Community_21
 ---
 
 # Check if an agent can access a server at all.
 
 ## Connections
-- [[dot-check_agent_server_access()]] - `rationale_for` [EXTRACTED]
+- [[.check_agent_server_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PermissionCheck
+#graphify/rationale #graphify/EXTRACTED #community/Community_21

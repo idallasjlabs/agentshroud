@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "concept"
-community: "check-vendor-compat.sh"
+community: "Community 1286"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_1286
 ---
 
 # Colima/Docker VM Storage Exhaustion
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/concept #graphify/EXTRACTED #community/Community_1286
