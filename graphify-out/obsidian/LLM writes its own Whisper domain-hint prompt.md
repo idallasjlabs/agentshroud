@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/graphify/references/transcribe.md"
 type: "rationale"
-community: "LLM writes its own Whisper domain-hint prompt"
+community: "Community 2510"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LLM_writes_its_own_Whisper_domain-hint_prompt
+  - community/Community_2510
 ---
 
 # LLM writes its own Whisper domain-hint prompt
 
-#graphify/rationale #graphify/EXTRACTED #community/LLM_writes_its_own_Whisper_domain-hint_prompt
+#graphify/rationale #graphify/EXTRACTED #community/Community_2510

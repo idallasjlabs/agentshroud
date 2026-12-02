@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ingest_api/models.py"
+community: "Community 2"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_2
 ---
 
 # LedgerQueryResponse
 
 ## Connections
-- [[dot-query()]] - `references` [EXTRACTED]
+- [[.query()]] - `references` [EXTRACTED]
 - [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
 - [[Paginated ledger query results]] - `rationale_for` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[ledger.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_2

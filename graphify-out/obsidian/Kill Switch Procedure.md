@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Kill Switch Procedure.md"
 type: "document"
-community: "Kill Switch Procedure"
+community: "Community 1011"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Kill_Switch_Procedure
+  - community/Community_1011
 ---
 
 # Kill Switch Procedure
@@ -23,4 +23,4 @@ tags:
 - [[Related Notes_14]] - `contains` [EXTRACTED]
 - [[When to Use]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Kill_Switch_Procedure
+#graphify/document #graphify/EXTRACTED #community/Community_1011

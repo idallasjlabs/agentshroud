@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "Community 106"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_106
 ---
 
 # Lightweight container metadata returned by ps/inspect.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ContainerInfo]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_106

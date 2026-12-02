@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 208"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_208
 ---
 
 # KeyEntry
 
 ## Connections
-- [[dot-store_key()]] - `calls` [EXTRACTED]
+- [[.store_key()]] - `calls` [EXTRACTED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_208

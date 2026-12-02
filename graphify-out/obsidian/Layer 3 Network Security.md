@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-sec.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
+community: "Community 972"
 location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_972
 ---
 
 # Layer 3: Network Security
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Review Layers]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_972

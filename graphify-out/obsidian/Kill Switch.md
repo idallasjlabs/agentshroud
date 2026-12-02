@@ -1,12 +1,12 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
+community: "Community 844"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/Community_844
 ---
 
 # Kill Switch
@@ -16,4 +16,4 @@ tags:
 - [[Features]] - `contains` [EXTRACTED]
 - [[container-policy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/Community_844

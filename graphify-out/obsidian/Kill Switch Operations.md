@@ -1,11 +1,11 @@
 ---
 source_file: "CHEATSHEET.md"
 type: "concept"
-community: "AgentShroud™ Security Policy"
+community: "Community 913"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/AgentShroud_Security_Policy
+  - graphify/INFERRED
+  - community/Community_913
 ---
 
 # Kill Switch Operations
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Operations Cheat Sheet]] - `references` [EXTRACTED]
 - [[AgentShroud™ Security Policy]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Security_Policy
+#graphify/concept #graphify/INFERRED #community/Community_913

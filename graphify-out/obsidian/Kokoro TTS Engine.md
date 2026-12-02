@@ -1,11 +1,11 @@
 ---
 source_file: "voice_gateway/requirements.txt"
 type: "concept"
-community: "Voice Gateway Service (STT/TTS WebSocket Bridge to Governed Path)"
+community: "Community 1623"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Voice_Gateway_Service_STT/TTS_WebSocket_Bridge_to_Governed_Path
+  - community/Community_1623
 ---
 
 # Kokoro TTS Engine
@@ -14,4 +14,4 @@ tags:
 - [[Voice Gateway Python Requirements (faster-whisper, kokoro)]] - `references` [EXTRACTED]
 - [[Voice Gateway Service (STTTTS WebSocket Bridge to Governed Path)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Voice_Gateway_Service_STT/TTS_WebSocket_Bridge_to_Governed_Path
+#graphify/concept #graphify/EXTRACTED #community/Community_1623

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md"
 type: "document"
-community: "Learning System (Continuous Improvement)"
+community: "Community 1275"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Learning_System_Continuous_Improvement
+  - community/Community_1275
 ---
 
 # Knowledge Base Schema
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Learning System (Continuous Improvement)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Learning_System_Continuous_Improvement
+#graphify/document #graphify/EXTRACTED #community/Community_1275

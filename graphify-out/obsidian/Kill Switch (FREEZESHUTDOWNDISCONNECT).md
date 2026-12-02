@@ -1,16 +1,16 @@
 ---
-source_file: "docs/user-guide.md"
+source_file: "docs/papers/agentshroud-whitepaper.md"
 type: "concept"
-community: "Community 1249"
+community: "Community 225"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/Community_1249
+  - graphify/EXTRACTED
+  - community/Community_225
 ---
 
-# Kill Switch (freeze/shutdown/disconnect)
+# Kill Switch (FREEZE/SHUTDOWN/DISCONNECT)
 
 ## Connections
-- [[SOC Command Center — Five Pillars]] - `conceptually_related_to` [INFERRED]
+- [[AgentShroud White Paper v1.1 (Feb 2026)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_1249
+#graphify/concept #graphify/EXTRACTED #community/Community_225

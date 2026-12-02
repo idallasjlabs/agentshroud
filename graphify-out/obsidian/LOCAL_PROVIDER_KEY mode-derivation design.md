@@ -1,14 +1,14 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "rationale"
-community: "LOCAL_PROVIDER_KEY mode-derivation design"
+community: "Community 2536"
 location: "lines 45-60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LOCAL_PROVIDER_KEY_mode-derivation_design
+  - community/Community_2536
 ---
 
 # LOCAL_PROVIDER_KEY mode-derivation design
 
-#graphify/rationale #graphify/EXTRACTED #community/LOCAL_PROVIDER_KEY_mode-derivation_design
+#graphify/rationale #graphify/EXTRACTED #community/Community_2536
