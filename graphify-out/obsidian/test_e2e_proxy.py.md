@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # test_e2e_proxy.py
@@ -42,7 +42,7 @@ tags:
 - [[pipeline.py_1]] - `imports_from` [EXTRACTED]
 - [[prompt_guard()_1]] - `contains` [EXTRACTED]
 - [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_5]] - `contains` [EXTRACTED]
+- [[sanitizer()_4]] - `contains` [EXTRACTED]
 - [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
 - [[sidecar.py_2]] - `imports_from` [EXTRACTED]
 - [[test_approval_queue_enforced()]] - `contains` [EXTRACTED]
@@ -76,4 +76,4 @@ tags:
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[webhook_receiver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_17

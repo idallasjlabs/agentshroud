@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "_get_gmail_app_password"
+community: "Community 429"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_gmail_app_password
+  - community/Community_429
 ---
 
 # test_gmail_credential_retrieval.py
@@ -19,4 +19,4 @@ tags:
 - [[_get_gmail_app_password()]] - `imports` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_gmail_app_password
+#graphify/code #graphify/EXTRACTED #community/Community_429

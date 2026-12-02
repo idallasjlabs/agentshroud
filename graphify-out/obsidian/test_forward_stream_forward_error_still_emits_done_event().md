@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "test_forward_stream.py"
+community: "Community 93"
 location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/Community_93
 ---
 
 # test_forward_stream_forward_error_still_emits_done_event()
@@ -19,4 +19,4 @@ tags:
 - [[_raise_forward_error()]] - `indirect_call` [INFERRED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/Community_93

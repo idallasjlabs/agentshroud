@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 430"
 location: "L101"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/A2AProxy
+  - graphify/INFERRED
+  - community/Community_430
 ---
 
 # test_full_round_trip_allowed_request_reaches_the_peer()
 
 ## Connections
-- [[dot-from_dict()_11]] - `calls` [EXTRACTED]
+- [[.from_dict()_11]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[A2AProxy]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[asyncio_87]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/INFERRED #community/Community_430

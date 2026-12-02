@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 2"
 location: "L129"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PromptGuard
+  - graphify/INFERRED
+  - community/Community_2
 ---
 
 # test_ledger()
@@ -19,4 +19,4 @@ tags:
 - [[conftest.py]] - `contains` [EXTRACTED]
 - [[fixture_72]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/INFERRED #community/Community_2

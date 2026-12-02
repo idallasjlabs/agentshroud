@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_modes.py"
 type: "code"
-community: "TestKillSwitchScript"
+community: "Community 520"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKillSwitchScript
+  - community/Community_520
 ---
 
 # test_killswitch_modes.py
@@ -16,4 +16,4 @@ tags:
 - [[TestKillSwitchConfig]] - `contains` [EXTRACTED]
 - [[TestKillSwitchScript]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript
+#graphify/code #graphify/EXTRACTED #community/Community_520

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "Community 1020"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_1020
 ---
 
 # test_egress_approval.py
@@ -23,4 +23,4 @@ tags:
 - [[egress_approval.py]] - `imports_from` [EXTRACTED]
 - [[httpx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/Community_1020

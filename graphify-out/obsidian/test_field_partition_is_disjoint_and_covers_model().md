@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 227"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_227
 ---
 
 # test_field_partition_is_disjoint_and_covers_model()
@@ -16,4 +16,4 @@ tags:
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[test_config_hot_reload.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_227
