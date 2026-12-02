@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-release/SKILL.md"
 type: "document"
-community: "Steps"
+community: "Community 1040"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Steps
+  - community/Community_1040
 ---
 
 # Skill: Release (i-release)
@@ -18,4 +18,4 @@ tags:
 - [[Steps_8]] - `contains` [EXTRACTED]
 - [[i-releaseSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Steps
+#graphify/document #graphify/EXTRACTED #community/Community_1040

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestFabricatedSecurityNotice"
+community: "Community 400"
 location: "L561"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFabricatedSecurityNotice
+  - community/Community_400
 ---
 
 # Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.
 
 ## Connections
-- [[dot-test_blocked_unauthorized_command()]] - `rationale_for` [EXTRACTED]
+- [[.test_blocked_unauthorized_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFabricatedSecurityNotice
+#graphify/rationale #graphify/EXTRACTED #community/Community_400

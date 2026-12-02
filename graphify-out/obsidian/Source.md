@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/UPGRADE_LOG.md"
+source_file: "docs/planning/redteam/v0.7.0-remediation-plan.md"
 type: "document"
-community: "2026-03-08 — AI Engineering OS v1.0 Integration"
-location: "L130"
+community: "Community 698"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2026-03-08__AI_Engineering_OS_v10_Integration
+  - community/Community_698
 ---
 
 # Source
 
 ## Connections
-- [[2026-03-08 — AI Engineering OS v1.0 Integration]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.7.0 — Red Team Remediation Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2026-03-08__AI_Engineering_OS_v10_Integration
+#graphify/document #graphify/EXTRACTED #community/Community_698

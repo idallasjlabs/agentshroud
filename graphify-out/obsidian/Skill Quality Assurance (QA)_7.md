@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
+source_file: ".opencode/agents/i-qa.md"
 type: "document"
-community: "Community 468"
-location: "L5"
+community: "Community 628"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_468
+  - community/Community_628
 ---
 
 # Skill: Quality Assurance (QA)
 
 ## Connections
-- [[Objective_15]] - `contains` [EXTRACTED]
-- [[Output Format_106]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-qa]] - `contains` [EXTRACTED]
+- [[Objective_13]] - `contains` [EXTRACTED]
+- [[Output Format_96]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_7]] - `contains` [EXTRACTED]
-- [[Role_282]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_182]] - `contains` [EXTRACTED]
+- [[Role_249]] - `contains` [EXTRACTED]
 - [[Testing Hierarchy_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_468
+#graphify/document #graphify/EXTRACTED #community/Community_628

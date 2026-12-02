@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-incident-response/SKILL.md"
+source_file: ".omp/agents/i-incident-response.md"
 type: "document"
-community: "Community 1462"
-location: "L5"
+community: "Community 2288"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1462
+  - community/Community_2288
 ---
 
 # Skill: incident-response
 
 ## Connections
-- [[SKILL_100]] - `contains` [EXTRACTED]
+- [[.ompagentsi-incident-response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1462
+#graphify/document #graphify/EXTRACTED #community/Community_2288

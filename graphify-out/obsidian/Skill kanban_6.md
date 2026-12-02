@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-kanban/SKILL.md"
+source_file: ".opencode/agents/i-kanban.md"
 type: "document"
-community: "Community 1464"
-location: "L5"
+community: "Community 2311"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1464
+  - community/Community_2311
 ---
 
 # Skill: kanban
 
 ## Connections
-- [[SKILL_102]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-kanban]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1464
+#graphify/document #graphify/EXTRACTED #community/Community_2311

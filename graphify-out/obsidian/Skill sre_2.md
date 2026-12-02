@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-sre.md"
 type: "document"
-community: ".agents/agents/i-sre.md"
+community: "Community 2072"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-sremd
+  - community/Community_2072
 ---
 
 # Skill: sre
 
 ## Connections
-- [[dot-agentsagentsi-sre]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-sre]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-sremd
+#graphify/document #graphify/EXTRACTED #community/Community_2072

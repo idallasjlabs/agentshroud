@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-socrates/README.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 1682"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_1682
 ---
 
 # Socrates — Dialogue Architect
@@ -17,4 +17,4 @@ tags:
 - [[Usage_12]] - `contains` [EXTRACTED]
 - [[hermesskillsi-socratesREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_1682

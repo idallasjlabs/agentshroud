@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-architecture-review/SKILL.md"
+source_file: ".omp/agents/i-architecture-review.md"
 type: "document"
-community: "Community 1456"
-location: "L5"
+community: "Community 2281"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1456
+  - community/Community_2281
 ---
 
 # Skill: architecture-review
 
 ## Connections
-- [[SKILL_78]] - `contains` [EXTRACTED]
+- [[.ompagentsi-architecture-review]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1456
+#graphify/document #graphify/EXTRACTED #community/Community_2281

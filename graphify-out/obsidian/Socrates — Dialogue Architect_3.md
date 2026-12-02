@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 695"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_695
 ---
 
 # Socrates — Dialogue Architect
@@ -16,7 +16,7 @@ tags:
 - [[ElevenLabs v3 Audio Tags]] - `contains` [EXTRACTED]
 - [[Input Requirements_53]] - `contains` [EXTRACTED]
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - `contains` [EXTRACTED]
-- [[Output Format_87]] - `contains` [EXTRACTED]
+- [[Output Format_79]] - `contains` [EXTRACTED]
 - [[Persona_45]] - `contains` [EXTRACTED]
 - [[Quality Checklist_51]] - `contains` [EXTRACTED]
 - [[Role_172]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[User Prompt Template_17]] - `contains` [EXTRACTED]
 - [[hermesskillsi-socratesSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_695

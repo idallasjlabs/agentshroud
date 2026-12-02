@@ -1,16 +1,13 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "rationale"
-community: "Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)"
+community: "Community 2467"
 tags:
   - graphify/rationale
-  - graphify/AMBIGUOUS
-  - community/Applies_to_Claude_Code_primary__Gemini_CLI_secondary__Codex_CLI_tertiary
+  - graphify/EXTRACTED
+  - community/Community_2467
 ---
 
 # Stale Repository-Context Description in COPILOT_CLI_SETUP.md
 
-## Connections
-- [[CLAUDE_1]] - `conceptually_related_to` [AMBIGUOUS]
-
-#graphify/rationale #graphify/AMBIGUOUS #community/Applies_to_Claude_Code_primary__Gemini_CLI_secondary__Codex_CLI_tertiary
+#graphify/rationale #graphify/EXTRACTED #community/Community_2467

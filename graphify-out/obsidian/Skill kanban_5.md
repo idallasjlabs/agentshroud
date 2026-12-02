@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-kanban.md"
+source_file: ".omp/agents/i-kanban.md"
 type: "document"
-community: "Community 2297"
+community: "Community 2290"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2297
+  - community/Community_2290
 ---
 
 # Skill: kanban
 
 ## Connections
-- [[i-kanban_3]] - `contains` [EXTRACTED]
+- [[.ompagentsi-kanban]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2297
+#graphify/document #graphify/EXTRACTED #community/Community_2290

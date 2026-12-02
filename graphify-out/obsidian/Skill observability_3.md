@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-observability.agent.md"
+source_file: "docker/config/hermes/skills/i-observability/SKILL.md"
 type: "document"
-community: "Community 2239"
-location: "L11"
+community: "Community 2134"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2239
+  - community/Community_2134
 ---
 
 # Skill: observability
 
 ## Connections
-- [[i-observability.agent]] - `contains` [EXTRACTED]
+- [[hermesskillsi-observabilitySKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2239
+#graphify/document #graphify/EXTRACTED #community/Community_2134

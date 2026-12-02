@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-chaos-engineering/SKILL.md"
+source_file: ".opencode/agents/i-chaos-engineering.md"
 type: "document"
-community: "Community 1475"
-location: "L5"
+community: "Community 2305"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1475
+  - community/Community_2305
 ---
 
 # Skill: chaos-engineering
 
 ## Connections
-- [[SKILL_149]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-chaos-engineering]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1475
+#graphify/document #graphify/EXTRACTED #community/Community_2305

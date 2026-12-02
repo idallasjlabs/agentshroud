@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-agile.md"
 type: "document"
-community: ".agents/agents/i-agile.md"
+community: "Community 2056"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-agilemd
+  - community/Community_2056
 ---
 
 # Skill: agile
 
 ## Connections
-- [[dot-agentsagentsi-agile]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-agile]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-agilemd
+#graphify/document #graphify/EXTRACTED #community/Community_2056

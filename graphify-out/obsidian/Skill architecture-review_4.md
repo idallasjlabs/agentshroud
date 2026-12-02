@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-architecture-review.md"
+source_file: "docker/config/openclaw/skills/i-architecture-review/SKILL.md"
 type: "document"
-community: "Community 2270"
-location: "L7"
+community: "Community 2144"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2270
+  - community/Community_2144
 ---
 
 # Skill: architecture-review
 
 ## Connections
-- [[i-architecture-review_2]] - `contains` [EXTRACTED]
+- [[openclawskillsi-architecture-reviewSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2270
+#graphify/document #graphify/EXTRACTED #community/Community_2144

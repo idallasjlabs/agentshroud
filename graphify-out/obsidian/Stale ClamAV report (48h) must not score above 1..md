@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_integrity.py"
 type: "rationale"
-community: "test_scorecard_integrity.py"
+community: "Community 154"
 location: "L123"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_scorecard_integritypy
+  - community/Community_154
 ---
 
 # Stale ClamAV report (>48h) must not score above 1.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_malware_stale_report_scores_1()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_scorecard_integritypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_154

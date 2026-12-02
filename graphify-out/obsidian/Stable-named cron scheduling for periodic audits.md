@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/healthcheck/SKILL.md"
 type: "concept"
-community: "gh-issues/SKILL.md"
+community: "Community 1179"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gh-issues/SKILLmd
+  - community/Community_1179
 ---
 
 # Stable-named cron scheduling for periodic audits
@@ -15,4 +15,4 @@ tags:
 - [[healthcheckSKILL]] - `implements` [EXTRACTED]
 - [[openclaw security audit command family]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gh-issues/SKILLmd
+#graphify/concept #graphify/EXTRACTED #community/Community_1179

@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/cron/JOBS-REFERENCE.md"
 type: "rationale"
-community: "Stale Cron Session Claim Cleanup"
+community: "Community 2543"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Stale_Cron_Session_Claim_Cleanup
+  - community/Community_2543
 ---
 
 # Stale Cron Session Claim Cleanup
 
-#graphify/rationale #graphify/EXTRACTED #community/Stale_Cron_Session_Claim_Cleanup
+#graphify/rationale #graphify/EXTRACTED #community/Community_2543

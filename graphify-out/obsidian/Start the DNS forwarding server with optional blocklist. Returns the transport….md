@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "rationale"
-community: "test_dns_canvas_coverage.py"
+community: "Community 336"
 location: "L284"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/Community_336
 ---
 
 # Start the DNS forwarding server with optional blocklist. Returns the transport…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[start_dns_forwarder()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_336

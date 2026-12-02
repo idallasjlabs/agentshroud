@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/agents/i-ux.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
+community: "Community 288"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_288
 ---
 
 # Skill: UX Expert (UX)
 
 ## Connections
-- [[dot-agentsagentsi-ux]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-ux]] - `contains` [EXTRACTED]
 - [[Anti-Patterns to Flag_22]] - `contains` [EXTRACTED]
 - [[CLI  TUI UX_2]] - `contains` [EXTRACTED]
 - [[Core Discipline Discover → Define → Design → Validate_2]] - `contains` [EXTRACTED]
 - [[Dashboard UX_2]] - `contains` [EXTRACTED]
-- [[Dependencies_14]] - `contains` [EXTRACTED]
+- [[Dependencies_13]] - `contains` [EXTRACTED]
 - [[Form UX_2]] - `contains` [EXTRACTED]
 - [[Information Architecture_2]] - `contains` [EXTRACTED]
 - [[Interaction Design Patterns_2]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[Usability Audit Checklist_2]] - `contains` [EXTRACTED]
 - [[User Flow Diagrams_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_288

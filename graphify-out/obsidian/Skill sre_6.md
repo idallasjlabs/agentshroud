@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-sre/SKILL.md"
+source_file: ".omp/agents/i-sre.md"
 type: "document"
-community: "Community 174"
-location: "L5"
+community: "Community 2296"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_2296
 ---
 
 # Skill: sre
 
 ## Connections
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_129]] - `contains` [EXTRACTED]
+- [[.ompagentsi-sre]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_2296

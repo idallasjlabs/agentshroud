@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-kaizen/SKILL.md"
+source_file: ".opencode/agents/i-kaizen.md"
 type: "document"
-community: "Community 1463"
-location: "L5"
+community: "Community 2310"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1463
+  - community/Community_2310
 ---
 
 # Skill: kaizen
 
 ## Connections
-- [[SKILL_101]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-kaizen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1463
+#graphify/document #graphify/EXTRACTED #community/Community_2310

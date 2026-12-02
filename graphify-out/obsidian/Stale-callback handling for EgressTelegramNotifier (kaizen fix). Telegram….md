@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_callback_stale.py"
 type: "rationale"
-community: "test_egress_callback_stale.py"
+community: "Community 1165"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_egress_callback_stalepy
+  - community/Community_1165
 ---
 
 # Stale-callback handling for EgressTelegramNotifier (kaizen fix). Telegram…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_callback_stale.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_egress_callback_stalepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1165
