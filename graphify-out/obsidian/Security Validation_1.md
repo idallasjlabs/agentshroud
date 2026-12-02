@@ -1,12 +1,12 @@
 ---
 source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "Community 923"
 location: "L326"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/Community_923
 ---
 
 # Security Validation
@@ -16,4 +16,4 @@ tags:
 - [[Check File Permissions]] - `contains` [EXTRACTED]
 - [[Verify Isolation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_923

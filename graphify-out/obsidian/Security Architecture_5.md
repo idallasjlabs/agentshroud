@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: ".agents/agents/browser.md"
 type: "document"
-community: "Community 504"
-location: "L24"
+community: "Community 306"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Community_306
 ---
 
 # Security Architecture
 
 ## Connections
-- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Community_306

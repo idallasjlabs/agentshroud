@@ -1,25 +1,25 @@
 ---
-source_file: ".omp/agents/sf.md"
+source_file: ".opencode/agents/sf.md"
 type: "document"
-community: "Community 1538"
+community: "Community 1048"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1538
+  - community/Community_1048
 ---
 
 # Salesforce CLI (`sf`) Agent
 
 ## Connections
-- [[Auth Preflight (run FIRST, before any other `sf` command)_4]] - `contains` [EXTRACTED]
+- [[.opencodeagentssf]] - `contains` [EXTRACTED]
+- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - `contains` [EXTRACTED]
 - [[Command Map_5]] - `contains` [EXTRACTED]
-- [[Identity_10]] - `contains` [EXTRACTED]
+- [[Identity_5]] - `contains` [EXTRACTED]
 - [[Operating Rules (non-negotiable)_5]] - `contains` [EXTRACTED]
-- [[Output Format_68]] - `contains` [EXTRACTED]
+- [[Output Format_22]] - `contains` [EXTRACTED]
 - [[Risks_5]] - `contains` [EXTRACTED]
 - [[Verify the Environment_5]] - `contains` [EXTRACTED]
 - [[Workflows_5]] - `contains` [EXTRACTED]
-- [[sf_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1538
+#graphify/document #graphify/EXTRACTED #community/Community_1048

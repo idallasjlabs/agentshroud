@@ -1,32 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
 type: "document"
-community: "Security Architecture"
-location: "L1"
+community: "Community 314"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_314
 ---
 
 # Security Architecture
 
 ## Connections
-- [[Application Security]] - `contains` [EXTRACTED]
-- [[Build Process Security]] - `contains` [EXTRACTED]
-- [[Container Security Layers]] - `contains` [EXTRACTED]
-- [[Core Security Principle]] - `contains` [EXTRACTED]
-- [[Incident Response]] - `contains` [EXTRACTED]
-- [[Logging and Monitoring]] - `contains` [EXTRACTED]
-- [[Network Security Layers]] - `contains` [EXTRACTED]
-- [[One Shroud Over Every Wire]] - `contains` [EXTRACTED]
-- [[Questions_1]] - `contains` [EXTRACTED]
-- [[Resource Limits_2]] - `contains` [EXTRACTED]
-- [[Secrets Management]] - `contains` [EXTRACTED]
-- [[Security Checklist_1]] - `contains` [EXTRACTED]
-- [[Threat Model_16]] - `contains` [EXTRACTED]
-- [[Update Strategy]] - `contains` [EXTRACTED]
-- [[archiveSECURITY]] - `contains` [EXTRACTED]
-- [[macOS Bridge Security]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_314

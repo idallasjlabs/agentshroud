@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-sec/SKILL.md"
 type: "document"
-community: "Security Review (SEC) README"
+community: "Community 2090"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Review_SEC_README
+  - community/Community_2090
 ---
 
 # SecureClaw Security Review (SEC)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Security Review (SEC) README]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Review_SEC_README
+#graphify/document #graphify/EXTRACTED #community/Community_2090

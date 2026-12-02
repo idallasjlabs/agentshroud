@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestSecurityViolationLogging"
+community: "Community 41"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestSecurityViolationLogging
+  - community/Community_41
 ---
 
 # Security violations should be recorded in audit log.
 
 ## Connections
-- [[dot-test_violation_recorded_in_audit()]] - `rationale_for` [EXTRACTED]
+- [[.test_violation_recorded_in_audit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestSecurityViolationLogging
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

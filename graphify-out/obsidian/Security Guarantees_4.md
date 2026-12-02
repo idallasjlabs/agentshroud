@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/browser.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 306"
 location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_306
 ---
 
 # Security Guarantees
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_306

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "Community 846"
 location: "browse.py:194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/Community_846
 ---
 
 # SecureBrowser._log_security_event()
@@ -17,4 +17,4 @@ tags:
 - [[SecureBrowser.extract()]] - `calls` [EXTRACTED]
 - [[SecureBrowser.fill_field()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/code #graphify/EXTRACTED #community/Community_846

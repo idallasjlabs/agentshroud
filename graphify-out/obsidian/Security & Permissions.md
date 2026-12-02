@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 2080"
+community: "Community 1765"
 location: "L224"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2080
+  - community/Community_1765
 ---
 
 # Security & Permissions
@@ -18,4 +18,4 @@ tags:
 - [[Trusted Folders]] - `contains` [EXTRACTED]
 - [[URL Access Control]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2080
+#graphify/document #graphify/EXTRACTED #community/Community_1765

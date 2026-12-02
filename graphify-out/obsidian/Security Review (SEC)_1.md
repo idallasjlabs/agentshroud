@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-sec/README.md"
 type: "document"
-community: "Security Review (SEC)"
+community: "Community 1711"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Review_SEC
+  - community/Community_1711
 ---
 
 # Security Review (SEC)
@@ -17,4 +17,4 @@ tags:
 - [[Usage_91]] - `contains` [EXTRACTED]
 - [[openclawskillsi-secREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_1711

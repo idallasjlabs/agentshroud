@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "GitGuard"
+community: "Community 111"
 location: "L165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/Community_111
 ---
 
 # Scan arbitrary text content for malicious git/supply-chain patterns. This is…
 
 ## Connections
-- [[dot-scan_content()]] - `rationale_for` [EXTRACTED]
+- [[.scan_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GitGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_111

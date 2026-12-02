@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "PassthroughPipeline"
+community: "Community 11"
 location: "L5245"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/Community_11
 ---
 
 # Same Telegram update_id should not trigger repeated local notices.
 
 ## Connections
-- [[dot-test_healthcheck_local_notice_is_deduped_per_update()]] - `rationale_for` [EXTRACTED]
+- [[.test_healthcheck_local_notice_is_deduped_per_update()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

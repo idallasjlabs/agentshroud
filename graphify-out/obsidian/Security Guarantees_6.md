@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Community 276"
-location: "L298"
+community: "Community 312"
+location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_312
 ---
 
 # Security Guarantees
 
 ## Connections
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Community_312

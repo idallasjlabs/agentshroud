@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "Community 231"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_231
 ---
 
 # SchemaValidationResult
 
 ## Connections
-- [[dot-validate()_3]] - `calls` [EXTRACTED]
+- [[.validate()_2]] - `calls` [EXTRACTED]
 - [[Result of validating output against a schema.]] - `rationale_for` [EXTRACTED]
 - [[output_schema.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_231

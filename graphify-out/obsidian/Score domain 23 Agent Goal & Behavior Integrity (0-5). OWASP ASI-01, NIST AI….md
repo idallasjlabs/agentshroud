@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "Community 66"
 location: "L1800"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/Community_66
 ---
 
 # Score domain 23: Agent Goal & Behavior Integrity (0-5). OWASP ASI-01, NIST AI…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_score_agent_behavior_integrity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_66

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-supply-chain.md"
 type: "document"
-community: "Features"
+community: "Community 773"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/Community_773
 ---
 
 # Security Supply Chain Analysis
@@ -18,4 +18,4 @@ tags:
 - [[Verdict Summary]] - `contains` [EXTRACTED]
 - [[security-supply-chain]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/Community_773

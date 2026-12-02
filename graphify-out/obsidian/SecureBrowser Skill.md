@@ -1,31 +1,13 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "SecureBrowser Skill"
-location: "L1"
+community: "Community 2867"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecureBrowser_Skill
+  - community/Community_2867
 ---
 
-# SecureBrowser Skill
+# SecureBrowser SKILL
 
-## Connections
-- [[CLI Reference]] - `contains` [EXTRACTED]
-- [[Configuration_9]] - `contains` [EXTRACTED]
-- [[Integration_2]] - `contains` [EXTRACTED]
-- [[Key Features_2]] - `contains` [EXTRACTED]
-- [[License_6]] - `contains` [EXTRACTED]
-- [[Limitations_1]] - `contains` [EXTRACTED]
-- [[Overview_7]] - `contains` [EXTRACTED]
-- [[Publishing to ClawHub]] - `contains` [EXTRACTED]
-- [[Quick Start_5]] - `contains` [EXTRACTED]
-- [[Security Guarantees_1]] - `contains` [EXTRACTED]
-- [[Security Model]] - `contains` [EXTRACTED]
-- [[Support_1]] - `contains` [EXTRACTED]
-- [[Troubleshooting_12]] - `contains` [EXTRACTED]
-- [[Usage Examples_1]] - `contains` [EXTRACTED]
-- [[securebrowserREADME]] - `contains` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_2867

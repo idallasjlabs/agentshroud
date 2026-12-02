@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2142"
+community: "Community 1907"
 location: "L201"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2142
+  - community/Community_1907
 ---
 
 # Security Posture
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[5. Governance & Risk Doctrine]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2142
+#graphify/document #graphify/EXTRACTED #community/Community_1907

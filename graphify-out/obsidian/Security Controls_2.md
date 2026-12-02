@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Security Controls"
+community: "Community 726"
 location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Controls
+  - community/Community_726
 ---
 
 # Security Controls
@@ -23,4 +23,4 @@ tags:
 - [[8. Bot Identity Separation]] - `contains` [EXTRACTED]
 - [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Controls
+#graphify/document #graphify/EXTRACTED #community/Community_726

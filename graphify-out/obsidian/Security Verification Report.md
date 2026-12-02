@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Security Verification Report"
+community: "Community 821"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Verification_Report
+  - community/Community_821
 ---
 
 # Security Verification Report
@@ -23,4 +23,4 @@ tags:
 - [[What Users Need to Do]] - `contains` [EXTRACTED]
 - [[What Was Committed]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Verification_Report
+#graphify/document #graphify/EXTRACTED #community/Community_821

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "Community 203"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/Community_203
 ---
 
 # SecurityModuleConfig
 
 ## Connections
-- [[dot-test_security_module_config_default_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_security_module_config_defaults()]] - `calls` [EXTRACTED]
+- [[.test_security_module_config_default_mode()]] - `calls` [EXTRACTED]
+- [[.test_security_module_config_defaults()]] - `calls` [EXTRACTED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[Security module configuration]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `uses` [INFERRED]
@@ -22,4 +22,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/Community_203

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Security Verification"
+community: "Community 1561"
 location: "L986"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Verification
+  - community/Community_1561
 ---
 
 # Security Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Security Verification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Verification
+#graphify/document #graphify/EXTRACTED #community/Community_1561
