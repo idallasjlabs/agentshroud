@@ -1,19 +1,19 @@
 ---
 source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
 type: "document"
-community: "ADR-009: Enforce-by-Default Security Philosophy"
+community: "Community 1079"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-009_Enforce-by-Default_Security_Philosophy
+  - community/Community_1079
 ---
 
 # Decision
 
 ## Connections
 - [[ADR-009 Enforce-by-Default Security Philosophy]] - `contains` [EXTRACTED]
-- [[Configuration_7]] - `contains` [EXTRACTED]
+- [[Configuration_6]] - `contains` [EXTRACTED]
 - [[Policy Table]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-009_Enforce-by-Default_Security_Philosophy
+#graphify/document #graphify/EXTRACTED #community/Community_1079

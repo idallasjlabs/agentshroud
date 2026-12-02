@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "Community 56"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/Community_56
 ---
 
 # DNSFilter
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_57]] - `calls` [EXTRACTED]
-- [[dot-__init__()_46]] - `method` [EXTRACTED]
-- [[dot-_cleanup_rate_window()]] - `method` [EXTRACTED]
-- [[dot-_detect_tunneling()]] - `method` [EXTRACTED]
-- [[dot-_domain_in_allowlist()]] - `method` [EXTRACTED]
-- [[dot-_is_private_ip()_1]] - `method` [EXTRACTED]
-- [[dot-check()_1]] - `method` [EXTRACTED]
-- [[dot-dns_filter()]] - `calls` [EXTRACTED]
-- [[dot-get_audit_log()_1]] - `method` [EXTRACTED]
-- [[dot-get_flagged_queries()]] - `method` [EXTRACTED]
-- [[dot-resolve_and_cache()]] - `method` [EXTRACTED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_56]] - `calls` [EXTRACTED]
+- [[.__init__()_46]] - `method` [EXTRACTED]
+- [[._cleanup_rate_window()]] - `method` [EXTRACTED]
+- [[._detect_tunneling()]] - `method` [EXTRACTED]
+- [[._domain_in_allowlist()]] - `method` [EXTRACTED]
+- [[._is_private_ip()_1]] - `method` [EXTRACTED]
+- [[.check()_1]] - `method` [EXTRACTED]
+- [[.dns_filter()]] - `calls` [EXTRACTED]
+- [[.get_audit_log()_1]] - `method` [EXTRACTED]
+- [[.get_flagged_queries()]] - `method` [EXTRACTED]
+- [[.resolve_and_cache()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestDNSRebinding]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[test_dns_filter.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/Community_56

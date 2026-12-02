@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/README.md"
 type: "document"
-community: "Features"
+community: "Community 504"
 location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/Community_504
 ---
 
 # Data Ledger
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Features_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/Community_504

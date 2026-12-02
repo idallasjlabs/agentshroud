@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "rationale"
-community: "SubagentMonitor"
+community: "Community 74"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/Community_74
 ---
 
 # Default mode is enforce after v0.8.0 enforcement hardening.
 
 ## Connections
-- [[dot-test_default_mode_is_enforce()_5]] - `rationale_for` [EXTRACTED]
+- [[.test_default_mode_is_enforce()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/rationale #graphify/EXTRACTED #community/Community_74

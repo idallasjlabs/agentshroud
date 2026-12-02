@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 1158"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_1158
 ---
 
 # DelegationPrivilege
 
 ## Connections
-- [[dot-_filter_inbound_updates()]] - `calls` [EXTRACTED]
-- [[dot-_revoke_by_user_privilege()]] - `references` [EXTRACTED]
-- [[dot-delegate()]] - `references` [EXTRACTED]
-- [[dot-is_delegated()]] - `references` [EXTRACTED]
-- [[dot-revoke()]] - `references` [EXTRACTED]
-- [[Enum_5]] - `inherits` [EXTRACTED]
+- [[._filter_inbound_updates()]] - `calls` [EXTRACTED]
+- [[._revoke_by_user_privilege()]] - `references` [EXTRACTED]
+- [[.delegate()]] - `references` [EXTRACTED]
+- [[.is_delegated()]] - `references` [EXTRACTED]
+- [[.revoke()]] - `references` [EXTRACTED]
+- [[Enum_3]] - `inherits` [EXTRACTED]
 - [[Subset of privileges that can be delegated by the owner.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestAccessControl]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_1158

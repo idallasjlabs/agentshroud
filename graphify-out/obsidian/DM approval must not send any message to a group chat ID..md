@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 75"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # DM approval must not send any message to a group chat ID.
 
 ## Connections
-- [[dot-test_dm_approval_no_group_side_effect()]] - `rationale_for` [EXTRACTED]
+- [[.test_dm_approval_no_group_side_effect()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

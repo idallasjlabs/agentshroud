@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "test_dashboard.py"
+community: "Community 1"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/Community_1
 ---
 
 # Dashboard and collaborator routes. Dashboard and activity monitoring endpoints:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dashboard.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

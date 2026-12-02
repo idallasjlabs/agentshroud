@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestWebSecurity"
+community: "Community 1107"
 location: "L710"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestWebSecurity
+  - community/Community_1107
 ---
 
 # Dashboard should have an HTML file.
 
 ## Connections
-- [[dot-test_dashboard_html_exists()]] - `rationale_for` [EXTRACTED]
+- [[.test_dashboard_html_exists()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestWebSecurity
+#graphify/rationale #graphify/EXTRACTED #community/Community_1107

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ui.md"
+source_file: ".github/agents/i-ui.agent.md"
 type: "document"
-community: "Community 701"
-location: "L233"
+community: "Community 406"
+location: "L237"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_701
+  - community/Community_406
 ---
 
 # Dashboard Grid
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Responsive Layout System_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_701
+#graphify/document #graphify/EXTRACTED #community/Community_406

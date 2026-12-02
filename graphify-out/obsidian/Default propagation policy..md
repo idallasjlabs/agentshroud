@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "rationale"
-community: "test_cross_bot_trust_ledger.py"
+community: "Community 10"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_cross_bot_trust_ledgerpy
+  - community/Community_10
 ---
 
 # Default propagation policy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[policy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

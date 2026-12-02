@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_proxy_dashboard.py"
 type: "rationale"
-community: "ProxyDashboard"
+community: "Community 134"
 location: "L97"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/Community_134
 ---
 
 # Dashboard should show failed canary.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_canary_failed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/rationale #graphify/EXTRACTED #community/Community_134
