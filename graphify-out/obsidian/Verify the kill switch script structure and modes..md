@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_modes.py"
 type: "rationale"
-community: "TestKillSwitchScript"
+community: "Community 520"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestKillSwitchScript
+  - community/Community_520
 ---
 
 # Verify the kill switch script structure and modes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestKillSwitchScript]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestKillSwitchScript
+#graphify/rationale #graphify/EXTRACTED #community/Community_520

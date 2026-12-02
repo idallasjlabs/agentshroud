@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
+source_file: ".cursor/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 172"
-location: "L37"
+community: "Community 202"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_202
 ---
 
 # View Configured Profiles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[List Available Profiles_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_172
+#graphify/document #graphify/EXTRACTED #community/Community_202

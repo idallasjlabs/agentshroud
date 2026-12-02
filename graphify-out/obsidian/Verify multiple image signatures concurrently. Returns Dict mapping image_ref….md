@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/image_verifier.py"
 type: "rationale"
-community: "test_image_verifier.py"
+community: "Community 542"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_image_verifierpy
+  - community/Community_542
 ---
 
 # Verify multiple image signatures concurrently. Returns: Dict mapping image_ref…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[verify_images()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_image_verifierpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_542

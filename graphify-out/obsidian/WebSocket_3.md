@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_coerce_to_ws_event"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/Community_2
 ---
 
 # WebSocket
 
 ## Connections
-- [[dot-__init__()_101]] - `references` [EXTRACTED]
-- [[ws_soc_endpoint()]] - `references` [EXTRACTED]
+- [[.connect()_2]] - `references` [EXTRACTED]
+- [[.disconnect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/Community_2

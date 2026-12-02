@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Brand Identity"
+community: "Community 1814"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brand_Identity
+  - community/Community_1814
 ---
 
 # Vision
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Brand Identity_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brand_Identity
+#graphify/document #graphify/EXTRACTED #community/Community_1814

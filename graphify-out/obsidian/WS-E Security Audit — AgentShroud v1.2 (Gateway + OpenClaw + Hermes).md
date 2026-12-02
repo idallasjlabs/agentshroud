@@ -1,18 +1,18 @@
 ---
 source_file: "docs/security/ws-e-audit-v1.2.md"
 type: "document"
-community: "WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)"
+community: "Community 787"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/WS-E_Security_Audit__AgentShroud_v12_Gateway__OpenClaw__Hermes
+  - community/Community_787
 ---
 
 # WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)
 
 ## Connections
-- [[Executive Summary_12]] - `contains` [EXTRACTED]
+- [[Executive Summary_11]] - `contains` [EXTRACTED]
 - [[Part 1 — Blue-Team Posture Review (SCRUM-72)]] - `contains` [EXTRACTED]
 - [[Part 2 — Red-Team Attack Run (SCRUM-73)]] - `contains` [EXTRACTED]
 - [[Part 3 — Fix-or-Accept Closure (SCRUM-74)]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[rbac.py (5-level RBAC hierarchy)]] - `references` [EXTRACTED]
 - [[ws-e-audit-v1.2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/WS-E_Security_Audit__AgentShroud_v12_Gateway__OpenClaw__Hermes
+#graphify/document #graphify/EXTRACTED #community/Community_787

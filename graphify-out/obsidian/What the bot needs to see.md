@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/VAULT-SHARING-INSTRUCTIONS.md"
 type: "document"
-community: "1Password Vault Sharing Instructions"
+community: "Community 857"
 location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_Vault_Sharing_Instructions
+  - community/Community_857
 ---
 
 # What the bot needs to see:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Current Situation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_Vault_Sharing_Instructions
+#graphify/document #graphify/EXTRACTED #community/Community_857

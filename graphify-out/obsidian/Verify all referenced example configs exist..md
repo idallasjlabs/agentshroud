@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "test_config_validation.py"
+community: "Community 14"
 location: "L791"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_config_validationpy
+  - community/Community_14
 ---
 
 # Verify all referenced example configs exist.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAllExampleConfigsExist]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_config_validationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "make_event"
+community: "Community 1"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_1
 ---
 
 # WebSocket endpoint for real-time approval notifications Protocol: 1. Client…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[approval_websocket()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/make_event
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

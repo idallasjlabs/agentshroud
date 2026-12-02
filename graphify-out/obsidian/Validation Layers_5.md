@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-data.md"
+source_file: ".agents/skills/i-data/SKILL.md"
 type: "document"
-community: "Community 1940"
-location: "L35"
+community: "Community 1196"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1940
+  - community/Community_1196
 ---
 
 # Validation Layers
@@ -18,4 +18,4 @@ tags:
 - [[4. Cross-Site Comparison_5]] - `contains` [EXTRACTED]
 - [[Skill Data Validation (DATA-VAL)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1940
+#graphify/document #graphify/EXTRACTED #community/Community_1196

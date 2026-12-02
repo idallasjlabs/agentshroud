@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "pick_latest_stable"
+community: "Community 435"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/pick_latest_stable
+  - community/Community_435
 ---
 
 # Version -> comparable int tuple, or None if not numeric. A trailing ``-N``…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_sortable()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/pick_latest_stable
+#graphify/rationale #graphify/EXTRACTED #community/Community_435

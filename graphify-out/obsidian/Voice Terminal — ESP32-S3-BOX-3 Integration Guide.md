@@ -1,20 +1,19 @@
 ---
 source_file: "docs/integrations/voice-terminal-esp32-s3.md"
 type: "document"
-community: "AgentShroud v0.7.0 Enforcement Audit Results"
+community: "Community 225"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v070_Enforcement_Audit_Results
+  - community/Community_225
 ---
 
 # Voice Terminal — ESP32-S3-BOX-3 Integration Guide
 
 ## Connections
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
 - [[Egress Filter  SSRF Protection]] - `references` [EXTRACTED]
 - [[PII Sanitizer (Presidio + regex hybrid)]] - `references` [EXTRACTED]
 - [[docsREADME]] - `references` [EXTRACTED]
 - [[voice-gateway service (ESP32 voice terminal backend)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070_Enforcement_Audit_Results
+#graphify/document #graphify/EXTRACTED #community/Community_225

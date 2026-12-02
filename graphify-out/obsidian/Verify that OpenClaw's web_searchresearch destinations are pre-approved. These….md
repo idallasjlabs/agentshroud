@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "EgressAction"
+community: "Community 137"
 location: "L657"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/Community_137
 ---
 
 # Verify that OpenClaw's web_search/research destinations are pre-approved. These…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestOpenClawResearchDomainsAllowlisted]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressAction
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md"
 type: "document"
-community: "SOUL"
+community: "Community 1285"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SOUL
+  - community/Community_1285
 ---
 
 # Values
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SOUL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SOUL
+#graphify/document #graphify/EXTRACTED #community/Community_1285

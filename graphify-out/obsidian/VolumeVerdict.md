@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "DataExfilVolumeGuard"
+community: "Community 176"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - community/Community_176
 ---
 
 # VolumeVerdict
 
 ## Connections
-- [[dot-observe()]] - `calls` [EXTRACTED]
+- [[.observe()]] - `calls` [EXTRACTED]
 - [[Structured verdict returned by meth`DataExfilVolumeGuard.observe`.]] - `rationale_for` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/EXTRACTED #community/Community_176

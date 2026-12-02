@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-data.agent.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
+community: "Community 1251"
 location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Community_1251
 ---
 
 # Validation Layers
@@ -18,4 +18,4 @@ tags:
 - [[4. Cross-Site Comparison_2]] - `contains` [EXTRACTED]
 - [[Skill Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Community_1251
