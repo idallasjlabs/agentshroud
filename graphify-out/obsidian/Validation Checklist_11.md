@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".omp/agents/i-mm.md"
 type: "document"
-community: "Community 724"
-location: "L237"
+community: "Community 407"
+location: "L322"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_407
 ---
 
 # Validation Checklist
 
 ## Connections
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_407

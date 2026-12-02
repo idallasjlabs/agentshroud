@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sav/README.md"
+source_file: ".cursor/agents/graphify.md"
 type: "document"
-community: "Community 58"
-location: "L9"
+community: "Community 564"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_564
 ---
 
 # Usage
 
 ## Connections
-- [[System Audit Vault_2]] - `contains` [EXTRACTED]
+- [[graphify_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_564

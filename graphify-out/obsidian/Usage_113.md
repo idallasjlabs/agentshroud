@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 327"
 location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_327
 ---
 
 # Usage
@@ -20,4 +20,4 @@ tags:
 - [[Navigate to URL_7]] - `contains` [EXTRACTED]
 - [[Take Screenshot_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_327

@@ -1,21 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/SKILL.md"
+source_file: "docker/config/hermes/skills/i-sec/README.md"
 type: "document"
-community: "Community 193"
-location: "L54"
+community: "Community 83"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_83
 ---
 
 # Usage
 
 ## Connections
-- [[Click Element_8]] - `contains` [EXTRACTED]
-- [[Extract Data_8]] - `contains` [EXTRACTED]
-- [[Navigate to URL_8]] - `contains` [EXTRACTED]
-- [[SecureBrowser - Enterprise Secure Browser Automation]] - `contains` [EXTRACTED]
-- [[Take Screenshot_8]] - `contains` [EXTRACTED]
+- [[Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_193
+#graphify/document #graphify/EXTRACTED #community/Community_83

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 309"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_309
 ---
 
 # Usage
@@ -20,4 +20,4 @@ tags:
 - [[Navigate to URL_4]] - `contains` [EXTRACTED]
 - [[Take Screenshot_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_309

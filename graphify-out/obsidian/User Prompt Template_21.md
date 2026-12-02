@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/atlas.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Community 1186"
-location: "L155"
+community: "Community 684"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1186
+  - community/Community_684
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1186
+#graphify/document #graphify/EXTRACTED #community/Community_684

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/updating.md"
 type: "document"
-community: "Updating AgentShroud"
+community: "Community 656"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Updating_AgentShroud
+  - community/Community_656
 ---
 
 # Update from Git
@@ -16,4 +16,4 @@ tags:
 - [[Tracking a Tagged Release]] - `contains` [EXTRACTED]
 - [[Updating AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Updating_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_656

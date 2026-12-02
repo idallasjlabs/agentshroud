@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
+source_file: "docker/config/hermes/skills/i-vulcan/SKILL.md"
 type: "document"
-community: "Community 340"
-location: "L154"
+community: "Community 1297"
+location: "L108"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/Community_1297
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Atlas — Curriculum Architect_8]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_340
+#graphify/document #graphify/EXTRACTED #community/Community_1297

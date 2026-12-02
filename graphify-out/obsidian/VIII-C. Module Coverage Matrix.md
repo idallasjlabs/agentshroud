@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "VIII. Evaluation"
+community: "Community 222"
 location: "L271"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/VIII_Evaluation
+  - community/Community_222
 ---
 
 # VIII-C. Module Coverage Matrix
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VIII. Evaluation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/VIII_Evaluation
+#graphify/document #graphify/EXTRACTED #community/Community_222

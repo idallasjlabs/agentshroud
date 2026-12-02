@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 325"
 location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_325
 ---
 
 # Usage
@@ -20,4 +20,4 @@ tags:
 - [[Navigate to URL_6]] - `contains` [EXTRACTED]
 - [[Take Screenshot_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_325

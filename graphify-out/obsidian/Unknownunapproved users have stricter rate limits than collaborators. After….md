@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: ".test_stranger_within_limit_triggers_approval_workflow"
+community: "Community 670"
 location: "L7723"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_stranger_within_limit_triggers_approval_workflow
+  - community/Community_670
 ---
 
 # Unknown/unapproved users have stricter rate limits than collaborators. After…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestStrangerRateLimit]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow
+#graphify/rationale #graphify/EXTRACTED #community/Community_670

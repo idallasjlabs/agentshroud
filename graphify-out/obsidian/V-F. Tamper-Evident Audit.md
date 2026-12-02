@@ -1,18 +1,17 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "75 Security Modules"
+community: "Community 1435"
 location: "L147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/75_Security_Modules
+  - community/Community_1435
 ---
 
 # V-F. Tamper-Evident Audit
 
 ## Connections
-- [[75 Security Modules]] - `contains` [EXTRACTED]
 - [[V. Security Modules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/75_Security_Modules
+#graphify/document #graphify/EXTRACTED #community/Community_1435

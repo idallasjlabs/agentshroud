@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "TestEmailSend"
+community: "Community 582"
 location: "L259"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEmailSend
+  - community/Community_582
 ---
 
 # Unknown recipient triggers approval queue and returns 202.
 
 ## Connections
-- [[dot-test_unknown_recipient_queued_for_approval()]] - `rationale_for` [EXTRACTED]
+- [[.test_unknown_recipient_queued_for_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEmailSend
+#graphify/rationale #graphify/EXTRACTED #community/Community_582

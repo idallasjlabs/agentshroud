@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TrustManager"
+community: "Community 950"
 location: "L541"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_950
 ---
 
 # Unregistered agents should not be trusted.
 
 ## Connections
-- [[dot-test_unregistered_agent_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_unregistered_agent_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_950
