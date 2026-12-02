@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/03-threat-model.md"
 type: "document"
-community: "Community 2036"
+community: "Community 1471"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2036
+  - community/Community_1471
 ---
 
 # 03-threat-model.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Inbound MCP Edge — Threat Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2036
+#graphify/document #graphify/EXTRACTED #community/Community_1471
