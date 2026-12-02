@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "TestEmailSend"
+community: "Community 582"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEmailSend
+  - community/Community_582
 ---
 
 # Missing 'to' field returns 422.
 
 ## Connections
-- [[dot-test_missing_to_returns_422()]] - `rationale_for` [EXTRACTED]
+- [[.test_missing_to_returns_422()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEmailSend
+#graphify/rationale #graphify/EXTRACTED #community/Community_582

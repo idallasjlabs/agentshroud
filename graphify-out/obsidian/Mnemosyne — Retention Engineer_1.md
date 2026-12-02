@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/mnemosyne/SKILL.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
+community: "Community 1361"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_1361
 ---
 
 # Mnemosyne — Retention Engineer
@@ -20,4 +20,4 @@ tags:
 - [[System Prompt_27]] - `contains` [EXTRACTED]
 - [[mnemosyneSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_1361

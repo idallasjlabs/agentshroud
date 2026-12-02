@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L8631"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # Minimal async callable for monkeypatching.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AsyncMock]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

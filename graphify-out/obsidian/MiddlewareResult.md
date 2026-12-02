@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "MiddlewareManager"
+community: "Community 71"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_71
 ---
 
 # MiddlewareResult
 
 ## Connections
-- [[dot-_check_cross_session_access()]] - `calls` [EXTRACTED]
-- [[dot-_check_rbac_permissions()]] - `calls` [EXTRACTED]
-- [[dot-_enforce_session_isolation()]] - `calls` [EXTRACTED]
-- [[dot-process_request()]] - `calls` [EXTRACTED]
-- [[dot-test_defaults()]] - `calls` [EXTRACTED]
-- [[dot-test_denied_with_reason()]] - `calls` [EXTRACTED]
-- [[dot-test_forward_middleware_blocking()]] - `calls` [EXTRACTED]
+- [[._check_cross_session_access()]] - `calls` [EXTRACTED]
+- [[._check_rbac_permissions()]] - `calls` [EXTRACTED]
+- [[._enforce_session_isolation()]] - `calls` [EXTRACTED]
+- [[.process_request()]] - `calls` [EXTRACTED]
+- [[.test_defaults()]] - `calls` [EXTRACTED]
+- [[.test_denied_with_reason()]] - `calls` [EXTRACTED]
+- [[.test_forward_middleware_blocking()]] - `calls` [EXTRACTED]
 - [[Result from middleware processing.]] - `rationale_for` [EXTRACTED]
 - [[TestFileSandboxSkippedForPlainMessages]] - `uses` [INFERRED]
 - [[TestForwardEndpoint]] - `uses` [INFERRED]
@@ -33,4 +33,4 @@ tags:
 - [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/Community_71

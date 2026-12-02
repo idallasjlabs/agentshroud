@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Logo Usage"
+community: "Community 1660"
 location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Logo_Usage
+  - community/Community_1660
 ---
 
 # Minimum Size
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Logo Usage_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Logo_Usage
+#graphify/document #graphify/EXTRACTED #community/Community_1660

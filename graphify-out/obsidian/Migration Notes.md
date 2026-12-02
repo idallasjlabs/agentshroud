@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Changelog — AgentShroud™"
+community: "Community 838"
 location: "L1204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog__AgentShroud
+  - community/Community_838
 ---
 
 # Migration Notes
@@ -17,4 +17,4 @@ tags:
 - [[v0.3.0 → v0.4.0]] - `contains` [EXTRACTED]
 - [[v0.4.0 → v0.5.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_838

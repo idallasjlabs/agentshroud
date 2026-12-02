@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-odev/references/mode-b-sweep.md"
 type: "document"
-community: "Mode B — Comprehensive review sweep"
+community: "Community 1641"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_B__Comprehensive_review_sweep
+  - community/Community_1641
 ---
 
 # Mode B — Comprehensive review sweep
@@ -17,4 +17,4 @@ tags:
 - [[Step 3 — After the last directory (or a natural stopping point)_1]] - `contains` [EXTRACTED]
 - [[i-odevreferencesmode-b-sweep]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_B__Comprehensive_review_sweep
+#graphify/document #graphify/EXTRACTED #community/Community_1641

@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-hdev.md"
+source_file: ".cursor/agents/i-hdev.md"
 type: "document"
-community: "Community 871"
-location: "L355"
+community: "Community 477"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_871
+  - community/Community_477
 ---
 
 # Mode B — Comprehensive review sweep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Hermes Dev Workflow (HDEV)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_871
+#graphify/document #graphify/EXTRACTED #community/Community_477

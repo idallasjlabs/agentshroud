@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "rationale"
-community: "make_event"
+community: "Community 1"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_1
 ---
 
 # Multiple subscribers all receive the same event
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_emit_to_multiple_subscribers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/make_event
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

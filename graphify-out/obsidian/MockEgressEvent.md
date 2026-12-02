@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "Community 136"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/Community_136
 ---
 
 # MockEgressEvent
 
 ## Connections
-- [[dot-__init__()_103]] - `method` [EXTRACTED]
+- [[.__init__()_102]] - `method` [EXTRACTED]
 - [[test_web_proxy_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/Community_136

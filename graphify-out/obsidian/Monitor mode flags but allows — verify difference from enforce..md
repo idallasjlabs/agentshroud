@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestFileSandbox"
+community: "Community 279"
 location: "L584"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/Community_279
 ---
 
 # Monitor mode flags but allows — verify difference from enforce.
 
 ## Connections
-- [[dot-test_monitor_mode_allows_everything()_1]] - `rationale_for` [EXTRACTED]
+- [[.test_monitor_mode_allows_everything()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/Community_279

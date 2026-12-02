@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "Community 189"
 location: "L956"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/Community_189
 ---
 
 # NIST CSF domain map references only valid domain IDs.
 
 ## Connections
-- [[dot-test_nist_csf_domain_map_valid()]] - `rationale_for` [EXTRACTED]
+- [[.test_nist_csf_domain_map_valid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_189

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "rationale"
-community: "test_voice_latency_guard.py"
+community: "Community 125"
 location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_voice_latency_guardpy
+  - community/Community_125
 ---
 
 # Mock httpx.Response usable as the yield value of a mocked AsyncClient.stream()…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_mock_stream_resp()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_voice_latency_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_125

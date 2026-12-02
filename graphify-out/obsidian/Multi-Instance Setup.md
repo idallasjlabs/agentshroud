@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "AgentShroud Setup Guide"
+community: "Community 1305"
 location: "L667"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Setup_Guide
+  - community/Community_1305
 ---
 
 # Multi-Instance Setup
@@ -17,4 +17,4 @@ tags:
 - [[Mac Studio Example]] - `contains` [EXTRACTED]
 - [[Port Auto-Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Setup_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_1305

@@ -1,17 +1,17 @@
 ---
-source_file: "prompts/sunday-upgrade.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Procedure"
+community: "Community 1814"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Procedure
+  - community/Community_1814
 ---
 
 # Mission
 
 ## Connections
-- [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - `contains` [EXTRACTED]
+- [[Brand Identity_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Procedure
+#graphify/document #graphify/EXTRACTED #community/Community_1814
