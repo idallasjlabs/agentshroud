@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 0"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # Tool result PII configuration for tests
 
 ## Connections
-- [[dot-tool_config()]] - `rationale_for` [EXTRACTED]
+- [[.tool_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

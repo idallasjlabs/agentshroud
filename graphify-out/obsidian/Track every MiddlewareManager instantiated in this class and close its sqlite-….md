@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 0"
 location: "L269"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # Track every MiddlewareManager instantiated in this class and close its sqlite-…
 
 ## Connections
-- [[dot-_close_middleware_after()]] - `rationale_for` [EXTRACTED]
+- [[._close_middleware_after()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

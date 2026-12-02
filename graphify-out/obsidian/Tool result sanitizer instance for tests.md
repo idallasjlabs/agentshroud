@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 0"
 location: "L89"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # Tool result sanitizer instance for tests
 
 ## Connections
-- [[dot-sanitizer()_3]] - `rationale_for` [EXTRACTED]
+- [[.sanitizer()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

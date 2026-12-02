@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "document"
-community: "AgentShroud Security Value Proposition - Revised"
+community: "Community 319"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Value_Proposition_-_Revised
+  - community/Community_319
 ---
 
 # Ultra-Conservative Credential Policy - CRITICAL ✅
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Revised Assessment Nothing is Over-Engineered]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition_-_Revised
+#graphify/document #graphify/EXTRACTED #community/Community_319

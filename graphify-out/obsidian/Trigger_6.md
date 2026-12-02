@@ -1,17 +1,17 @@
 ---
-source_file: "INCIDENT_2026-10-16_conduit-outage.md"
+source_file: ".opencode/agents/i-session-prompt.md"
 type: "document"
-community: "Community 849"
-location: "L10"
+community: "Community 1046"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_849
+  - community/Community_1046
 ---
 
 # Trigger
 
 ## Connections
-- [[Incident ConduitHermes instability, 2026-10-16 (overnight)]] - `contains` [EXTRACTED]
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_849
+#graphify/document #graphify/EXTRACTED #community/Community_1046

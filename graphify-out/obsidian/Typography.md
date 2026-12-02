@@ -1,17 +1,20 @@
 ---
-source_file: "branding/README.md"
+source_file: "branding/typography/typography.md"
 type: "document"
-community: "AgentShroud Brand Guidelines"
-location: "L50"
+community: "Community 985"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Community_985
 ---
 
-# Typography
+# typography.md
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud Typography Guidelines]] - `contains` [EXTRACTED]
+- [[INDEX]] - `references` [EXTRACTED]
+- [[Inter Typeface (Primary)]] - `references` [EXTRACTED]
+- [[JetBrains Mono Typeface (Monospace)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_985

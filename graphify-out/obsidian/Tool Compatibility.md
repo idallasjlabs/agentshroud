@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2145"
+community: "Community 1910"
 location: "L288"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2145
+  - community/Community_1910
 ---
 
 # Tool Compatibility
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Automation Doctrine]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2145
+#graphify/document #graphify/EXTRACTED #community/Community_1910

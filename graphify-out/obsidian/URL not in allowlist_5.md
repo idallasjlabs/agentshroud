@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Community 504"
-location: "L284"
+community: "Community 309"
+location: "L283"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Community_309
 ---
 
 # "URL not in allowlist"
 
 ## Connections
-- [[Troubleshooting_21]] - `contains` [EXTRACTED]
+- [[Troubleshooting_39]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Community_309

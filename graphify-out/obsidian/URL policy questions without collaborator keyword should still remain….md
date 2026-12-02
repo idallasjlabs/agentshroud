@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: ".test_collaborator_web_access_imperative_with_url_queues_owner_approval"
+community: "Community 158"
 location: "L2135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_collaborator_web_access_imperative_with_url_queues_owner_approval
+  - community/Community_158
 ---
 
 # URL policy questions without collaborator keyword should still remain…
 
 ## Connections
-- [[dot-test_collaborator_web_access_policy_question_with_url_no_collaborator_keyword_is_safe()]] - `rationale_for` [EXTRACTED]
+- [[.test_collaborator_web_access_policy_question_with_url_no_collaborator_keyword_is_safe()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval
+#graphify/rationale #graphify/EXTRACTED #community/Community_158

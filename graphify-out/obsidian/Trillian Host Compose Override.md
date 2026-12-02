@@ -1,11 +1,11 @@
 ---
 source_file: "docker/docker-compose.agentshroud-bot.trillian.yml"
 type: "document"
-community: "upgrade.sh"
+community: "Community 1974"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/upgradesh
+  - community/Community_1974
 ---
 
 # Trillian Host Compose Override
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[upgrade.sh]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/upgradesh
+#graphify/document #graphify/EXTRACTED #community/Community_1974

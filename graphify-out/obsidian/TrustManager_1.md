@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "TrustManager"
+community: "Community 731"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_731
 ---
 
 # TrustManager
@@ -18,4 +18,4 @@ tags:
 - [[hermesSOUL]] - `references` [EXTRACTED]
 - [[trust_manager (trust levels)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/TrustManager
+#graphify/concept #graphify/EXTRACTED #community/Community_731

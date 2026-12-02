@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "PermissionCheck"
+community: "Community 21"
 location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/Community_21
 ---
 
 # Track rate limit state for a tool+agent combo.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RateLimitEntry]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PermissionCheck
+#graphify/rationale #graphify/EXTRACTED #community/Community_21

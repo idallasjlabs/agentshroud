@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "Community 180"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/Community_180
 ---
 
 # TrustLevel
 
 ## Connections
-- [[dot-get_next_trust_level()]] - `references` [EXTRACTED]
-- [[dot-get_previous_trust_level()]] - `references` [EXTRACTED]
-- [[dot-get_trust_level_order()]] - `references` [EXTRACTED]
-- [[dot-is_tool_allowed()]] - `references` [EXTRACTED]
-- [[Enum_26]] - `inherits` [EXTRACTED]
+- [[.get_next_trust_level()]] - `references` [EXTRACTED]
+- [[.get_previous_trust_level()]] - `references` [EXTRACTED]
+- [[.get_trust_level_order()]] - `references` [EXTRACTED]
+- [[.is_tool_allowed()]] - `references` [EXTRACTED]
+- [[Enum_22]] - `inherits` [EXTRACTED]
 - [[TestEnumMapping]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
 - [[Trust levels from untrusted to verified.]] - `rationale_for` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/Community_180

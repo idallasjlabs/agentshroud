@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "SessionContext"
+community: "Community 543"
 location: "L356"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SessionContext
+  - community/Community_543
 ---
 
 # Trigger alert callbacks.
 
 ## Connections
-- [[dot-_trigger_alert()]] - `rationale_for` [EXTRACTED]
+- [[._trigger_alert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SessionContext
+#graphify/rationale #graphify/EXTRACTED #community/Community_543

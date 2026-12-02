@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # ToolRiskPolicy
 
 ## Connections
-- [[dot-_schedule_timeout()]] - `references` [EXTRACTED]
-- [[dot-get_policy_for_tier()]] - `references` [EXTRACTED]
-- [[dot-request()_1]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `references` [EXTRACTED]
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
+- [[._schedule_timeout()]] - `references` [EXTRACTED]
+- [[.get_policy_for_tier()]] - `references` [EXTRACTED]
+- [[.request()_1]] - `calls` [EXTRACTED]
+- [[.submit()]] - `references` [EXTRACTED]
+- [[.test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[EdgeApprovals]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
@@ -28,4 +28,4 @@ tags:
 - [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[tool_risk_config()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_0

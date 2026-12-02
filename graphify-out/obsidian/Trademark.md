@@ -1,17 +1,19 @@
 ---
-source_file: "docker/config/openclaw/workspace/BRAND.md"
+source_file: "docs/project/legal/TRADEMARK.md"
 type: "document"
-community: "AgentShroud™ Brand Guidelines"
-location: "L21"
+community: "Community 1283"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Community_1283
 ---
 
-# Trademark
+# TRADEMARK.md
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
+- [[BRAND]] - `references` [EXTRACTED]
+- [[CONTRIBUTING]] - `references` [EXTRACTED]
+- [[Trademark Notice_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_1283
