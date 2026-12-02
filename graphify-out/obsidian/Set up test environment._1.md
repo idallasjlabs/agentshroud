@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Community 5"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_5
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_10]] - `rationale_for` [EXTRACTED]
+- [[.setup_method()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

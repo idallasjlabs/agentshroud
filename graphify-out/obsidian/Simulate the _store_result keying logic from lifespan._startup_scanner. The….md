@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "rationale"
-community: "TestStartupScannerKeying"
+community: "Community 758"
 location: "L301"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestStartupScannerKeying
+  - community/Community_758
 ---
 
 # Simulate the _store_result keying logic from lifespan._startup_scanner. The…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestStartupScannerKeying]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestStartupScannerKeying
+#graphify/rationale #graphify/EXTRACTED #community/Community_758

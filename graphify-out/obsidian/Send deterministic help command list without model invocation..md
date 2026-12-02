@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "Community 16"
 location: "L7368"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/Community_16
 ---
 
 # Send deterministic /help command list without model invocation.
 
 ## Connections
-- [[dot-_send_local_help_notice()]] - `rationale_for` [EXTRACTED]
+- [[._send_local_help_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "rationale"
-community: "TestMultilingualInjection"
+community: "Community 210"
 location: "L11"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultilingualInjection
+  - community/Community_210
 ---
 
 # Set up PromptGuard with standard thresholds.
 
 ## Connections
-- [[dot-setup_method()_24]] - `rationale_for` [EXTRACTED]
+- [[.setup_method()_24]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultilingualInjection
+#graphify/rationale #graphify/EXTRACTED #community/Community_210

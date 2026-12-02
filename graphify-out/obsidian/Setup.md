@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/trello/SKILL.md"
+source_file: "firmware/voice-terminal/SETUP.md"
 type: "document"
-community: "Usage"
-location: "L16"
+community: "Community 633"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Usage
+  - community/Community_633
 ---
 
-# Setup
+# SETUP.md
 
 ## Connections
-- [[Trello Skill]] - `contains` [EXTRACTED]
+- [[ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Usage
+#graphify/document #graphify/EXTRACTED #community/Community_633

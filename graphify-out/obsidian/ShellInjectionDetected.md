@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "ServerConfig"
+community: "Community 575"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/Community_575
 ---
 
 # ShellInjectionDetected
 
 ## Connections
-- [[dot-validate_config()]] - `calls` [EXTRACTED]
+- [[.validate_config()]] - `calls` [EXTRACTED]
 - [[ConfigValidationError]] - `inherits` [EXTRACTED]
 - [[TestEnvironmentValidation]] - `uses` [INFERRED]
 - [[TestServerConfigValidation]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_575

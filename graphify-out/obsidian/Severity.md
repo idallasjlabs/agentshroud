@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Severity"
+community: "Community 101"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Severity
+  - community/Community_101
 ---
 
 # Severity
 
 ## Connections
-- [[Enum_37]] - `inherits` [EXTRACTED]
+- [[Enum_33]] - `inherits` [EXTRACTED]
 - [[TestCoerceToWSEvent]] - `uses` [INFERRED]
 - [[TestCoerceToWSEventExtra]] - `uses` [INFERRED]
 - [[TestCollectRecentEvents]] - `uses` [INFERRED]
@@ -38,4 +38,4 @@ tags:
 - [[test_soc_websocket.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Severity
+#graphify/code #graphify/INFERRED #community/Community_101

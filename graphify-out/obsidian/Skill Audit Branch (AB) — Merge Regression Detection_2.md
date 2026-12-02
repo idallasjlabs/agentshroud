@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-ab.agent.md"
 type: "document"
-community: "Skill: Audit Branch (AB) — Merge Regression Detection"
+community: "Community 884"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+  - community/Community_884
 ---
 
 # Skill: Audit Branch (AB) — Merge Regression Detection
@@ -24,4 +24,4 @@ tags:
 - [[Step 6 — Output the report_2]] - `contains` [EXTRACTED]
 - [[i-ab.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+#graphify/document #graphify/EXTRACTED #community/Community_884

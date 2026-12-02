@@ -1,35 +1,35 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "SessionManager"
+community: "Community 517"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_517
 ---
 
 # SessionManager
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_196]] - `method` [EXTRACTED]
-- [[dot-_fingerprint()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_3]] - `method` [EXTRACTED]
-- [[dot-create_session()]] - `method` [EXTRACTED]
-- [[dot-destroy_session()]] - `method` [EXTRACTED]
-- [[dot-generate_instruction_nonce()]] - `method` [EXTRACTED]
-- [[dot-manager()_1]] - `calls` [INFERRED]
-- [[dot-register_event_source()]] - `method` [EXTRACTED]
-- [[dot-rotate_session()]] - `method` [EXTRACTED]
-- [[dot-test_cleanup_expired()]] - `calls` [INFERRED]
-- [[dot-test_different_ips_not_rate_limited()]] - `calls` [INFERRED]
-- [[dot-test_expired_session_rejected()]] - `calls` [INFERRED]
-- [[dot-test_rate_limit_exceeded()]] - `calls` [INFERRED]
-- [[dot-test_rate_limit_resets_after_window()]] - `calls` [INFERRED]
-- [[dot-validate_event()]] - `method` [EXTRACTED]
-- [[dot-validate_nonce()]] - `method` [EXTRACTED]
-- [[dot-validate_session()]] - `method` [EXTRACTED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_195]] - `method` [EXTRACTED]
+- [[._fingerprint()]] - `method` [EXTRACTED]
+- [[.cleanup_expired()_3]] - `method` [EXTRACTED]
+- [[.create_session()]] - `method` [EXTRACTED]
+- [[.destroy_session()]] - `method` [EXTRACTED]
+- [[.generate_instruction_nonce()]] - `method` [EXTRACTED]
+- [[.manager()_1]] - `calls` [INFERRED]
+- [[.register_event_source()]] - `method` [EXTRACTED]
+- [[.rotate_session()]] - `method` [EXTRACTED]
+- [[.test_cleanup_expired()]] - `calls` [INFERRED]
+- [[.test_different_ips_not_rate_limited()]] - `calls` [INFERRED]
+- [[.test_expired_session_rejected()]] - `calls` [INFERRED]
+- [[.test_rate_limit_exceeded()]] - `calls` [INFERRED]
+- [[.test_rate_limit_resets_after_window()]] - `calls` [INFERRED]
+- [[.validate_event()]] - `method` [EXTRACTED]
+- [[.validate_nonce()]] - `method` [EXTRACTED]
+- [[.validate_session()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestInstructionNonce]] - `uses` [INFERRED]
 - [[TestRateLimiting_3]] - `uses` [INFERRED]
@@ -39,4 +39,4 @@ tags:
 - [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[session_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_517

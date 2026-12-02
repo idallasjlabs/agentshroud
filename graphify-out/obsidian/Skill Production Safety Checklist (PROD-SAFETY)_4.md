@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ps.md"
+source_file: "docker/config/openclaw/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 953"
-location: "L7"
+community: "Community 567"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_953
+  - community/Community_567
 ---
 
 # Skill: Production Safety Checklist (PROD-SAFETY)
@@ -16,7 +16,7 @@ tags:
 - [[Invoke Before_4]] - `contains` [EXTRACTED]
 - [[Post-Deployment Verification_4]] - `contains` [EXTRACTED]
 - [[Pre-Deployment Checklist_4]] - `contains` [EXTRACTED]
-- [[Role_171]] - `contains` [EXTRACTED]
-- [[i-ps_2]] - `contains` [EXTRACTED]
+- [[Role_237]] - `contains` [EXTRACTED]
+- [[openclawskillsi-psSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_953
+#graphify/document #graphify/EXTRACTED #community/Community_567

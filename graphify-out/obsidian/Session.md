@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "SessionManager"
+community: "Community 485"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_485
 ---
 
 # Session
 
 ## Connections
-- [[dot-create_session()]] - `calls` [EXTRACTED]
-- [[dot-rotate_session()]] - `calls` [EXTRACTED]
-- [[dot-test_session_binding()]] - `calls` [EXTRACTED]
-- [[dot-test_session_cannot_impersonate()]] - `calls` [INFERRED]
-- [[dot-test_session_different_fingerprints()]] - `calls` [EXTRACTED]
-- [[dot-test_session_rate_limit()]] - `calls` [EXTRACTED]
+- [[.create_session()]] - `calls` [EXTRACTED]
+- [[.rotate_session()]] - `calls` [EXTRACTED]
+- [[.test_session_binding()]] - `calls` [EXTRACTED]
+- [[.test_session_cannot_impersonate()]] - `calls` [INFERRED]
+- [[.test_session_different_fingerprints()]] - `calls` [EXTRACTED]
+- [[.test_session_rate_limit()]] - `calls` [EXTRACTED]
 - [[TestAuth_1]] - `uses` [INFERRED]
 - [[TestPrivilegeEscalation]] - `uses` [INFERRED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[t_session()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_485

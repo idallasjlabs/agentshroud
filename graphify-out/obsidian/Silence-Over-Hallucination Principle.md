@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt"
 type: "rationale"
-community: "Prompt: Daily Component Health Digest"
+community: "Community 739"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Prompt_Daily_Component_Health_Digest
+  - community/Community_739
 ---
 
 # Silence-Over-Hallucination Principle
@@ -15,4 +15,4 @@ tags:
 - [[Prompt Hermes Competitive Landscape Update (AMPM)]] - `rationale_for` [EXTRACTED]
 - [[Zero-Hallucination Primary-Source Rule (30-day recency)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Prompt_Daily_Component_Health_Digest
+#graphify/rationale #graphify/INFERRED #community/Community_739

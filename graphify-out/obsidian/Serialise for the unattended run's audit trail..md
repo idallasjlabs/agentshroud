@@ -1,17 +1,17 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "rationale"
-community: "plan_remediation"
+community: "Community 86"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # Serialise for the unattended run's audit trail.
 
 ## Connections
-- [[dot-to_dict()_9]] - `rationale_for` [EXTRACTED]
+- [[.to_dict()_9]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/plan_remediation
+#graphify/rationale #graphify/EXTRACTED #community/Community_86

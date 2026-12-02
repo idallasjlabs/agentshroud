@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Severity"
+community: "Community 101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/Community_101
 ---
 
 # SimpleNamespace
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_audit_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/Community_101

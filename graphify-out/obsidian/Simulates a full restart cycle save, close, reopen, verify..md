@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "rationale"
-community: "test_approval_store.py"
+community: "Community 664"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_approval_storepy
+  - community/Community_664
 ---
 
 # Simulates a full restart cycle: save, close, reopen, verify.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_store_survives_restart()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_approval_storepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_664

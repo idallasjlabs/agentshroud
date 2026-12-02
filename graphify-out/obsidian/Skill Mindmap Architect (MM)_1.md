@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
 type: "document"
-community: "Skill: Mindmap Architect (MM)"
+community: "Community 377"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/Community_377
 ---
 
 # Skill: Mindmap Architect (MM)
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Anti-Patterns to Flag_16]] - `contains` [EXTRACTED]
 - [[Core Discipline Frame → Structure → Generate → Validate_1]] - `contains` [EXTRACTED]
-- [[Dependencies_7]] - `contains` [EXTRACTED]
+- [[Dependencies_6]] - `contains` [EXTRACTED]
 - [[Export and Sharing Conventions_1]] - `contains` [EXTRACTED]
 - [[Hierarchy Design — Outline First_1]] - `contains` [EXTRACTED]
 - [[Markdown-to-Mindmap Conversion_1]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mmSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/document #graphify/EXTRACTED #community/Community_377

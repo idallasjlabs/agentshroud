@@ -1,23 +1,23 @@
 ---
-source_file: ".github/agents/i-bs.agent.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Community 1013"
-location: "L11"
+community: "Community 634"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1013
+  - community/Community_634
 ---
 
 # Skill: Branding Specialist (BS)
 
 ## Connections
-- [[Anti-Patterns to Flag_24]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-bs]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_59]] - `contains` [EXTRACTED]
 - [[Brand System Components_3]] - `contains` [EXTRACTED]
 - [[Core Discipline Audit → Define → Apply → Enforce_3]] - `contains` [EXTRACTED]
 - [[Patterns by Output Type_3]] - `contains` [EXTRACTED]
-- [[Role_116]] - `contains` [EXTRACTED]
-- [[Rules_24]] - `contains` [EXTRACTED]
-- [[i-bs.agent]] - `contains` [EXTRACTED]
+- [[Role_250]] - `contains` [EXTRACTED]
+- [[Rules_62]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1013
+#graphify/document #graphify/EXTRACTED #community/Community_634

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "Community 110"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/Community_110
 ---
 
 # Set a per-agent egress policy.
 
 ## Connections
-- [[dot-set_agent_policy()]] - `rationale_for` [EXTRACTED]
+- [[.set_agent_policy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/Community_110
