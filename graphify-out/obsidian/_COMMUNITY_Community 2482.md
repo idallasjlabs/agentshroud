@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[patch_telegram_edit_message_date.py]] - code - docker/bots/hermes/patch_telegram_edit_message_date.py
+- [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM opt-in]] - rationale - docker/bots/hermes/run-standalone.sh
 
 ## Live Query (requires Dataview plugin)
 

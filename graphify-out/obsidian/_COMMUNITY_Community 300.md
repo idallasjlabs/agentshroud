@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[.__init__()_112]] - code - gateway/security/module_stats.py
-- [[.record()_2]] - code - gateway/security/module_stats.py
-- [[.reset()_1]] - code - gateway/security/module_stats.py
-- [[.setup_method()_13]] - code - gateway/tests/test_module_stats.py
-- [[.setup_method()_14]] - code - gateway/tests/test_module_stats.py
-- [[.snapshot()]] - code - gateway/security/module_stats.py
-- [[.test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
-- [[.test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
-- [[.test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
-- [[.test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
-- [[.test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
-- [[Decision]] - code - gateway/security/module_stats.py
-- [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
-- [[Record one enforcement decision for ``module``.          Never raises an unknow]] - rationale - gateway/security/module_stats.py
-- [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
-- [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked.      The]] - rationale - gateway/tests/test_module_stats.py
-- [[SCRUM-80 — the record helper + wrapped enforcement points feed real data.]] - rationale - gateway/tests/test_module_stats.py
-- [[TestEgressWiringEndToEnd]] - code - gateway/tests/test_module_stats.py
-- [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
-- [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
-- [[get_collector()]] - code - gateway/security/module_stats.py
-- [[module_stats.py]] - code - gateway/security/module_stats.py
-- [[test_block_rate_computed()]] - code - gateway/tests/test_module_stats.py
-- [[test_empty_module_zero_rate_not_division_error()]] - code - gateway/tests/test_module_stats.py
-- [[test_module_stats.py]] - code - gateway/tests/test_module_stats.py
-- [[test_record_and_snapshot()]] - code - gateway/tests/test_module_stats.py
-- [[test_record_ignores_invalid_decision_safely()]] - code - gateway/tests/test_module_stats.py
-- [[test_reset()]] - code - gateway/tests/test_module_stats.py
-- [[test_sanitize_decision()]] - code - gateway/tests/test_module_stats.py
-- [[test_thread_safe_under_concurrency()]] - code - gateway/tests/test_module_stats.py
-- [[test_unknown_module_created_on_demand()]] - code - gateway/tests/test_module_stats.py
+- [[.__init__()_99]] - code - gateway/security/skill_guard.py
+- [[._scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
+- [[.extend()]] - code - gateway/security/skill_guard.py
+- [[.recommendation()]] - code - gateway/security/skill_guard.py
+- [[.scan_file()_1]] - code - gateway/security/skill_guard.py
+- [[.scan_skill_tree()]] - code - gateway/security/skill_guard.py
+- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
+- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
+- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
+- [[Finding]] - code - gateway/security/skill_guard.py
+- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
+- [[IntEnum_4]] - code
+- [[Path_28]] - code
+- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
+- [[Read every manifest entry under source, failing CLOSED on unreadable files.…]] - rationale - gateway/skills/scan.py
+- [[Recommendation]] - code - gateway/security/skill_guard.py
+- [[Scan every file in a skillMCPagent tree and aggregate findings. ``files``…]] - rationale - gateway/security/skill_guard.py
+- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
+- [[ScanResult]] - code - gateway/security/skill_guard.py
+- [[SkillGuard preflight CLI — ``python -m gateway.skills.scan source``…]] - rationale - gateway/skills/scan.py
+- [[SkillGuard — skill supply-chain scanning (SCRUM-97). Agents in AgentShroud can…]] - rationale - gateway/security/skill_guard.py
+- [[SkillScanError]] - code - gateway/security/skill_guard.py
+- [[ValueError_1]] - code
+- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
+- [[_Rule]] - code - gateway/security/skill_guard.py
+- [[_build_tree()]] - code - gateway/skills/scan.py
+- [[_c()]] - code - gateway/security/skill_guard.py
+- [[_print_findings()]] - code - gateway/skills/scan.py
+- [[main()_17]] - code - gateway/skills/scan.py
+- [[scan.py]] - code - gateway/skills/scan.py
+- [[skill_guard.py]] - code - gateway/security/skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,17 +48,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 17]]
+- 15 edges to [[_COMMUNITY_Community 116]]
 - 5 edges to [[_COMMUNITY_Community 221]]
-- 4 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[test_module_stats.py]] - degree 18, connects to 4 communities
-- [[TestEnforcementWiring]] - degree 11, connects to 3 communities
-- [[TestEgressWiringEndToEnd]] - degree 10, connects to 3 communities
-- [[Decision]] - degree 7, connects to 2 communities
-- [[module_stats.py]] - degree 6, connects to 2 communities
+- [[ScanResult]] - degree 14, connects to 3 communities
+- [[scan.py]] - degree 10, connects to 3 communities
+- [[skill_guard.py]] - degree 11, connects to 2 communities
+- [[Recommendation]] - degree 9, connects to 2 communities
+- [[SkillScanError]] - degree 6, connects to 2 communities

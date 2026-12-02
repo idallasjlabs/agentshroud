@@ -1,30 +1,45 @@
 ---
 type: community
-members: 17
+members: 32
 ---
 
 # Community 262
 
-**Members:** 17 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.__init__()_118]] - code - gateway/security/output_schema.py
-- [[._register_default_schema()]] - code - gateway/security/output_schema.py
-- [[.register_schema()]] - code - gateway/security/output_schema.py
-- [[.validate()_1]] - code - gateway/security/output_schema.py
-- [[Definition for a named output schema.]] - rationale - gateway/security/output_schema.py
-- [[Output Schema Enforcer Tests (C25)]] - code - gateway/tests/test_output_schema.py
-- [[OutputSchemaEnforcer]] - code - gateway/security/output_schema.py
-- [[Register or replace a named schema.]] - rationale - gateway/security/output_schema.py
-- [[Register the built-in default schema.]] - rationale - gateway/security/output_schema.py
-- [[Result of validating output against a schema.]] - rationale - gateway/security/output_schema.py
-- [[SchemaRule]] - code - gateway/security/output_schema.py
-- [[SchemaValidationResult]] - code - gateway/security/output_schema.py
-- [[Validate output against the named schema.          Args             output The]] - rationale - gateway/security/output_schema.py
-- [[Validates outbound responses against structural schemas.      Usage          e]] - rationale - gateway/security/output_schema.py
-- [[enforcer()_1]] - code - gateway/tests/test_output_schema.py
-- [[output_schema.py]] - code - gateway/security/output_schema.py
-- [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Agent Interaction Protocol]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Architecture Context]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Confidence Scoring_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Critical Rules_6]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D0 — Planning & Scoping]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D1 — Team & Expertise Identification]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D2 — Problem Description (Data Collection & Characterization)]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D3 — Interim Containment Assessment]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D5 — Permanent Corrective Action Definition]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D6 — Implementation Verification]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D7 — Systemic Prevention]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[D8 — Documentation & Recognition]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Device Hierarchy_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[How to Collaborate with the AWS Agent]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[How to Interact with the Human Investigator]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Input Requirements_50]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Knowledge Base Schema_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Learning System (Continuous Improvement)_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Overview_8]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Pattern Matching for New Incidents_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Step 1 Collect the Error Event Data]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Step 2 Collect ALL Data in the Time Window]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Step 3 Collect Alarms and Events]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Step 4 Build the IS  IS NOT Matrix]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Step 5 Establish Baseline]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[The 8D Investigation Process]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[What to Extract_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Why This Matters_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[XML Configuration File Parsing_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[hermesskillsi-eightdSKILL]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +47,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_262
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 791]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-
-## Top bridge nodes
-- [[OutputSchemaEnforcer]] - degree 14, connects to 2 communities
-- [[SchemaRule]] - degree 8, connects to 1 community
-- [[test_output_schema.py]] - degree 4, connects to 1 community

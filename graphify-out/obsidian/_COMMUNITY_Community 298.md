@@ -1,40 +1,44 @@
 ---
 type: community
-members: 27
+members: 31
 ---
 
 # Community 298
 
-**Members:** 27 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.test_all_daemons_dead_is_restarted_after_grace()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_colima_started_is_initialised_for_set_u()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_daemons_it_does_not_require_are_ignored()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_dead_manager_is_restarted_and_agent_is_not()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_failed_restart_is_reported_not_claimed()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_healthy_manager_is_left_alone()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_healthy_wazuh_is_checked_and_left_alone()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_independently_broken_agent_is_restarted()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_keeps_retrying_while_still_down()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_missing_container_is_a_failure_not_silence()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_mounted_into_manager_services_d()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_no_restart_on_a_run_that_just_booted_colima()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_no_restart_while_an_upgrade_holds_the_lock()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_one_missing_daemon_is_enough()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_required_daemons_match_the_healthcheck()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_restart_that_does_not_recover_is_a_failure()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_script_is_executable_in_git()_1]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[.test_single_miss_within_grace_does_not_restart()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[Path_46]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[TestHealthCheckWazuhStep]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[TestWatchdogBehaviour]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[TestWatchdogWiring]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[_all()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[_run()_4]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[_run_4b()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[_step_4b()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[test_wazuh_watchdog.py]] - code - gateway/tests/test_wazuh_watchdog.py
+- [[401 Unauthorized_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[403 Forbidden]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Connection timeout_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Notes folder not found]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Access Notes via IMAP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Challenge]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Discovery Process]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Discovery Process_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Generate App-Specific Password]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[ICLOUD-SERVICES-SETUP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Server Settings_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Server Settings_3]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Server Settings_4]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 1 Generate App-Specific Password]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 2 Install Dependencies]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 3 Test Services]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 4 Verify All Working]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Test CalDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Test CardDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Test IMAP Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[iCloud Services Setup - Complete Guide]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[✅ Setup Checklist_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🎯 Next Steps After Setup]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📅 iCloud Calendar (CalDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📝 iCloud Notes]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📞 iCloud Contacts (CardDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📦 Required Node.js Packages]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📧 iCloud Mail (IMAPSMTP)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🔍 Troubleshooting]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🔐 Important App-Specific Passwords]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🚀 Complete Setup Script]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +46,9 @@ members: 27
 TABLE source_file, type FROM #community/Community_298
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 508]]
+
+## Top bridge nodes
+- [[ICLOUD-SERVICES-SETUP]] - degree 2, connects to 1 community

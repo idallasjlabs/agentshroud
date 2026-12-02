@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 284
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[1. Regular Audits]] - document - docs/setup/DEVICE_PAIRING.md
-- [[2. Principle of Least Privilege]] - document - docs/setup/DEVICE_PAIRING.md
-- [[3. Monitor Remote IPs]] - document - docs/setup/DEVICE_PAIRING.md
-- [[4. Document Your Devices]] - document - docs/setup/DEVICE_PAIRING.md
-- [[5. Rotate on Compromise]] - document - docs/setup/DEVICE_PAIRING.md
-- [[AgentShroud Device Pairing Management]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Approve All Pending Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Approving Device Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Common Scenarios]] - document - docs/setup/DEVICE_PAIRING.md
-- [[File Locations_2]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Finding Pending Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[How Device Pairing Works]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Integration with AgentShroud Workflow_1]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Listing Paired Devices]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Method 1 Via CLI (Recommended)]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Method 2 View Raw Pending File]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Method 3 Check Container Logs]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Overview_20]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Problem pairing required but no pending requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Problem Approved device still can't connect]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Problem Too many pending requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Quick Approval (Single Device)]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Rejecting Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Revoking Device Access]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 1 New BrowserComputer]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 2 Safari Private Window]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 3 Multiple Computers]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 4 LostStolen Device]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 5 Clear All Devices (Nuclear Option)]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Security Best Practices_8]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Security Notes_1]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Troubleshooting_47]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Verify Approval]] - document - docs/setup/DEVICE_PAIRING.md
-- [[View All Paired Devices]] - document - docs/setup/DEVICE_PAIRING.md
-- [[View Detailed Device Information]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Why Device Pairing Matters]] - document - docs/setup/DEVICE_PAIRING.md
+- [[.opencodeagentsaws]] - document - .opencode/agents/aws.md
+- [[AWS Cloud Management & FinOps Agent_6]] - document - .opencode/agents/aws.md
+- [[Cost Optimization Priority_6]] - document - .opencode/agents/aws.md
+- [[Cross-Account & Future Proofing_6]] - document - .opencode/agents/aws.md
+- [[Decision Framework_6]] - document - .opencode/agents/aws.md
+- [[Deliverables_7]] - document - .opencode/agents/aws.md
+- [[EBS Performance Analysis (Critical Pattern)_6]] - document - .opencode/agents/aws.md
+- [[Expertise_6]] - document - .opencode/agents/aws.md
+- [[FY26 Cost Reduction Context_6]] - document - .opencode/agents/aws.md
+- [[Guardrails_17]] - document - .opencode/agents/aws.md
+- [[Identity_14]] - document - .opencode/agents/aws.md
+- [[In-Scope Departments (Cost Reduction)_6]] - document - .opencode/agents/aws.md
+- [[Infrastructure You Must Know_6]] - document - .opencode/agents/aws.md
+- [[Operating Rules (Non-Negotiable)_6]] - document - .opencode/agents/aws.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)_6]] - document - .opencode/agents/aws.md
+- [[Reports (`.reports`)_6]] - document - .opencode/agents/aws.md
+- [[Required Tags (All Resources)_6]] - document - .opencode/agents/aws.md
+- [[Resource Inventory CSV Schema_6]] - document - .opencode/agents/aws.md
+- [[Rightsizing Logic_6]] - document - .opencode/agents/aws.md
+- [[Rule 1 All Regions, Every Time_6]] - document - .opencode/agents/aws.md
+- [[Rule 2 Default Read-Only_6]] - document - .opencode/agents/aws.md
+- [[Rule 3 Script Everything_6]] - document - .opencode/agents/aws.md
+- [[Rule 4 Evidence-First Recommendations_6]] - document - .opencode/agents/aws.md
+- [[Rule 5 Safe Tagging_6]] - document - .opencode/agents/aws.md
+- [[Rule 6 Never Delete Automatically_6]] - document - .opencode/agents/aws.md
+- [[Savings Levers (Ranked by Impact)_6]] - document - .opencode/agents/aws.md
+- [[Script Templates_6]] - document - .opencode/agents/aws.md
+- [[Scripts (`.scripts`)_6]] - document - .opencode/agents/aws.md
+- [[Tag Audit Process_6]] - document - .opencode/agents/aws.md
+- [[Tagging Standard_6]] - document - .opencode/agents/aws.md
+- [[Target 40% Full-Year Reduction on Global Services Resources_6]] - document - .opencode/agents/aws.md
+- [[Workflow_9]] - document - .opencode/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,10 +47,3 @@ members: 36
 TABLE source_file, type FROM #community/Community_284
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 764]]
-
-## Top bridge nodes
-- [[AgentShroud Device Pairing Management]] - degree 16, connects to 2 communities

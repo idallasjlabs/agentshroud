@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[colima-vm-flags behavioral check (2026-10-16)]] - rationale - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[AgentShroud Daily Check-in (Hermes Prompt)]] - document - docker/config/hermes/cron/prompts/agentshroud-daily-check-in.txt
 
 ## Live Query (requires Dataview plugin)
 

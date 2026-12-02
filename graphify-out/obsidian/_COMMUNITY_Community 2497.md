@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Strip comments before grepping for regressions]] - rationale - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[Daily Memory Journal (Hermes Prompt)]] - document - docker/config/hermes/cron/prompts/daily-memory-journal.txt
 
 ## Live Query (requires Dataview plugin)
 

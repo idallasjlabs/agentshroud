@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[asb build]] - code - scripts/asb
+- [[OpenClaw cron AI Security Standards Watch (OWASPNISTISOMAESTROATLAS)]] - code - docker/bots/openclaw/config/cron/jobs.json
 
 ## Live Query (requires Dataview plugin)
 

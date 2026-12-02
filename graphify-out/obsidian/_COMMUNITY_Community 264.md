@@ -1,44 +1,45 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 264
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Alert Prioritization Display_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Anti-Patterns to Flag_15]] - document - .agents/skills/i-ux/SKILL.md
-- [[CLI  TUI UX_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[CLI UX Rules_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Confirmation Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Content Organization Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Contextual Actions_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Core Discipline Discover → Define → Design → Validate_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Dashboard UX_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Data Density Rules_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Dependencies_11]] - document - .agents/skills/i-ux/SKILL.md
-- [[Drill-Down Pattern_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Error Message Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Feedback Loops (response time standards)_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Field Design Rules_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Form UX_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Generic Task Flow Template_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Information Architecture_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Interaction Design Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Navigation Hierarchy Rules_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Progressive Disclosure_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Progressive Form Pattern (for multi-step workflows)_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Role_71]] - document - .agents/skills/i-ux/SKILL.md
-- [[Rules_15]] - document - .agents/skills/i-ux/SKILL.md
-- [[SKILL_61]] - document - .agents/skills/i-ux/SKILL.md
-- [[Site Alarm Acknowledgment Flow_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Skill UX Expert (UX)_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Usability Audit Checklist_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[User Flow Diagrams_1]] - document - .agents/skills/i-ux/SKILL.md
-- [[Wayfinding_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[AWS Cloud Management & FinOps Agent]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Cost Optimization Priority]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Cross-Account & Future Proofing]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Decision Framework]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Deliverables_1]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[EBS Performance Analysis (Critical Pattern)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Expertise]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[FY26 Cost Reduction Context]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Guardrails_10]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Identity_8]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[In-Scope Departments (Cost Reduction)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Infrastructure You Must Know]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Operating Rules (Non-Negotiable)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Reports (`.reports`)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Required Tags (All Resources)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Resource Inventory CSV Schema]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rightsizing Logic]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rule 1 All Regions, Every Time]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rule 2 Default Read-Only]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rule 3 Script Everything]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rule 4 Evidence-First Recommendations]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rule 5 Safe Tagging]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Rule 6 Never Delete Automatically]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Savings Levers (Ranked by Impact)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Script Templates]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Scripts (`.scripts`)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Tag Audit Process]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Tagging Standard]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Target 40% Full-Year Reduction on Global Services Resources]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Workflow]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[openclawskillsi-awsSKILL]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +49,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Skill UX Expert (UX)_1]] - degree 15, connects to 1 community
+- [[AWS Cloud Management & FinOps Agent]] - degree 13, connects to 1 community

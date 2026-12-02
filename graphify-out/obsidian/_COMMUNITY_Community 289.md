@@ -1,42 +1,44 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 289
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Compose Overlay Discrepancy Flagged For Review]] - rationale - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Docker Storage Exhaustion (silent Hermes failure)]] - rationale - reports/upgrade-2026-09-06-prod.md
-- [[Env-split note (prod FYI, for init-config.sh work)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[Exit-50 Rollback Failure Incident]] - rationale - reports/upgrade-2026-09-14.md
-- [[Failure Class Local Model Call Hangs]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Failure Class Memory-Pressure Garbling]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Failure Class Search Backend Unreachable]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Failure classes (prod investigation handover, 2026-08-31)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[First-Pass Abort on Dirty Tree  Branch Churn]] - rationale - reports/upgrade-2026-08-30.md
-- [[Five Previously-Unexercised Apply-Script Bugs]] - rationale - reports/upgrade-2026-09-14.md
-- [[Hard-Fail Rather Than Deliver an Empty Shell]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Healthcheck Blind Spot (no disk-write probe)]] - rationale - reports/upgrade-2026-09-06-prod.md
-- [[Hermes Is Not Compose-Managed (asb owns it)]] - rationale - reports/upgrade-2026-09-14.md
-- [[Hermes Standalone Lifecycle (outside compose)]] - rationale - reports/upgrade-2026-08-30.md
-- [[Job Quality Matrix — local-model reportnewsletter jobs (Mission 1)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[LibreChatsearxng Sibling-Repo Boundary]] - rationale - reports/upgrade-2026-08-30.md
-- [[Local-Model Job Quality Matrix]] - document - docs/dev-notes/job-quality-matrix.md
-- [[OWASP Agentic AI (ASI) Coverage Map]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Owner Policy — Fix Prompts, Never Switch to Cloud Models]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Per-job verdicts]] - document - docs/dev-notes/job-quality-matrix.md
-- [[Phantom latest Scan Tag (false 0-CRITICAL pass)]] - rationale - reports/upgrade-2026-09-14.md
-- [[Prod BLOCKED Snapshot 20260906-0808]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Prod-Side 2026-09-06 Upgrade Report]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Related delivery-layer defects (separate from model quality)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[Sidecar Gap Finding (declared vs running)]] - rationale - reports/upgrade-2026-08-30.md
-- [[ToolResultSanitizer Link Stripping (delivery defect)]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Upgrade Report Snapshot 20260830-2009]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[Weekly Upgrade Report 2026-08-30]] - document - reports/upgrade-2026-08-30.md
-- [[job-quality-matrix]] - document - docs/dev-notes/job-quality-matrix.md
+- [[.scripts Numbered Script Library Convention]] - concept - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[AWS Cloud Management & FinOps (README)]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[AWS Cloud Management & FinOps Agent (SKILL)]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Brand System Components (IdentityColorTypographyVoiceLayoutComponents)]] - concept - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Branding Specialist (BS) (README)]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Branding Specialist (BS) (SKILL)]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[CD Skill (Continuous Delivery pipeline design)]] - document - docker/config/hermes/skills/i-cd/SKILL.md
+- [[CDAS — Central Data Acquisition Systems]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
+- [[CI Skill (Continuous Integration pipeline)]] - document - docker/config/hermes/skills/i-ci/SKILL.md
+- [[CICD Pipeline Advisor (SKILL)]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[CICD Quality Gates (execution order)]] - concept - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Code Review (CR) (README)]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Code Review (CR) (SKILL)]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Data Validation (DATA-VAL) Skill]] - document - .agents/skills/i-data/SKILL.md
+- [[Data Validation README]] - document - .agents/skills/i-data/README.md
+- [[Deployment Matrix  (Direct to Prod)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Deployment Matrix (Direct to Prod)]] - concept - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[EBS Performance Analysis Pattern]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
+- [[FODL — Fluence Operational Data Lakehouse]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
+- [[FY26 Cost Reduction Plan (40% target)]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
+- [[GSDE&G Team (Global Services Digital Enablement & Governance)]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
+- [[GitHub Actions Best Practices_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Production-Specific Review Checklist (blast radius, rollback, Athena cost guard)]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Quality Gates  (execution order)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Review Flags  (block the merge)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Role_121]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[Skill CICD Pipeline Advisor (CICD)_4]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
+- [[The 400-Line Rule]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
+- [[WCAG AA Contrast Standard]] - concept - docker/config/hermes/skills/i-bs/SKILL.md
+- [[fluenceenergy-ops-data-lakehouse (275TB S3 Data Lake)]] - concept - .agents/skills/i-data/SKILL.md
+- [[hermesskillsi-cicdSKILL]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,12 +48,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 700]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 215]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 1546]]
 
 ## Top bridge nodes
-- [[Local-Model Job Quality Matrix]] - degree 6, connects to 1 community
-- [[job-quality-matrix]] - degree 5, connects to 1 community
-- [[Five Previously-Unexercised Apply-Script Bugs]] - degree 4, connects to 1 community
-- [[OWASP Agentic AI (ASI) Coverage Map]] - degree 2, connects to 1 community
+- [[Skill CICD Pipeline Advisor (CICD)_4]] - degree 8, connects to 1 community
+- [[CICD Pipeline Advisor (SKILL)]] - degree 8, connects to 1 community

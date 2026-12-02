@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 270
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Console Access Only (Layer 2)]] - rationale - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Credential Access Audit Logging (Layer 3)]] - rationale - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Credential Protection - Implementation Complete ✅]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Gateway Credential Filter (Layer 1)]] - rationale - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Layer 1 Gateway Credential Filter (ACTIVE)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Layer 2 Console Access Only (ACTIVE)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Layer 3 Audit Logging (ACTIVE)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Method 1 Console (Direct Access)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Method 2 Control UI (With Approval)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Method 3 Ask Bot to Configure (No Display)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Scenario 1 Friend Asks Your Bot for Password]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Scenario 2 You Need to See Password]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Scenario 3 You Want Bot to Configure Something]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Scenario 4 Telegram Account Compromised]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Test 1 Console Access (Should Work)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Test 2 Via Telegram (Should Be Blocked)]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[Test 3 Check Audit Log]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[✅ What the Bot CAN Do via Telegram]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[✅ Your Requirements Met]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[❌ What the Bot CANNOT Do via Telegram]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🎉 Result]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🎉 What We Implemented]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🎓 Configuration]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🎯 Real-World Scenarios]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[📊 Summary]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[📋 Security Guarantees]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[📚 Created Documentation]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🔍 How It Works Internally]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🔐 How to Access Credentials Securely]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🚀 Next Steps]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🛡️ Protection Layers]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
-- [[🧪 Testing the Protection]] - document - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
+- [[.__init__()_45]] - code - gateway/cli/client.py
+- [[._request()]] - code - gateway/cli/client.py
+- [[.add_collaborator()]] - code - gateway/cli/client.py
+- [[.add_group_member()]] - code - gateway/cli/client.py
+- [[.approve_egress()]] - code - gateway/cli/client.py
+- [[.block_egress()]] - code - gateway/cli/client.py
+- [[.delete()_1]] - code - gateway/cli/client.py
+- [[.deny_egress()]] - code - gateway/cli/client.py
+- [[.edge_enroll()]] - code - gateway/cli/client.py
+- [[.edge_kill()]] - code - gateway/cli/client.py
+- [[.edge_status()]] - code - gateway/cli/client.py
+- [[.edge_unkill()]] - code - gateway/cli/client.py
+- [[.freeze()]] - code - gateway/cli/client.py
+- [[.get()]] - code - gateway/cli/client.py
+- [[.get_correlation()]] - code - gateway/cli/client.py
+- [[.get_egress_pending()]] - code - gateway/cli/client.py
+- [[.get_events()]] - code - gateway/cli/client.py
+- [[.get_groups()]] - code - gateway/cli/client.py
+- [[.get_health()]] - code - gateway/cli/client.py
+- [[.get_logs()]] - code - gateway/cli/client.py
+- [[.get_risk()]] - code - gateway/cli/client.py
+- [[.get_services()]] - code - gateway/cli/client.py
+- [[.get_users()]] - code - gateway/cli/client.py
+- [[.post()]] - code - gateway/cli/client.py
+- [[.put()]] - code - gateway/cli/client.py
+- [[.restart_service()]] - code - gateway/cli/client.py
+- [[.run_scan()]] - code - gateway/cli/client.py
+- [[.set_group_mode()]] - code - gateway/cli/client.py
+- [[.stop_service()]] - code - gateway/cli/client.py
+- [[Any_22]] - code
+- [[Minimal synchronous httpx-free client for the SCL API.]] - rationale - gateway/cli/client.py
+- [[SCLClient]] - code - gateway/cli/client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,11 +49,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 396]]
-- 1 edge to [[_COMMUNITY_Community 1315]]
+- 24 edges to [[_COMMUNITY_Community 72]]
+- 10 edges to [[_COMMUNITY_Community 622]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 206]]
 
 ## Top bridge nodes
-- [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - degree 21, connects to 2 communities
-- [[📚 Created Documentation]] - degree 4, connects to 2 communities
+- [[SCLClient]] - degree 70, connects to 4 communities

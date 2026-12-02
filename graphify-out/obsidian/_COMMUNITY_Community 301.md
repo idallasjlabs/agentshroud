@@ -1,42 +1,44 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 301
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[1. Ingress Controller]] - document - docs/security/security-architecture.md
-- [[10. AppArmorSELinux Policies]] - document - docs/security/security-architecture.md
-- [[11. Linux Capability Dropping]] - document - docs/security/security-architecture.md
-- [[12. User Namespace Isolation]] - document - docs/security/security-architecture.md
-- [[13. Container Runtime Security]] - document - docs/security/security-architecture.md
-- [[14. Process Monitor]] - document - docs/security/security-architecture.md
-- [[15. File System Guard]] - document - docs/security/security-architecture.md
-- [[16. Resource Guard]] - document - docs/security/security-architecture.md
-- [[17. API Key Manager]] - document - docs/security/security-architecture.md
-- [[18. Certificate Authority]] - document - docs/security/security-architecture.md
-- [[19. Session Manager]] - document - docs/security/security-architecture.md
-- [[2. DDoS Protection]] - document - docs/security/security-architecture.md
-- [[20. Role-Based Access Control (RBAC)]] - document - docs/security/security-architecture.md
-- [[21. Encryption Manager]] - document - docs/security/security-architecture.md
-- [[22. Data Loss Prevention (DLP)]] - document - docs/security/security-architecture.md
-- [[23. Backup Integrity]] - document - docs/security/security-architecture.md
-- [[24. Audit Trail Manager]] - document - docs/security/security-architecture.md
-- [[25. Prompt Guard System]] - document - docs/security/security-architecture.md
-- [[26. MCP Inspector]] - document - docs/security/security-architecture.md
-- [[3. Web Application Firewall (WAF)]] - document - docs/security/security-architecture.md
-- [[4. Geo-Blocking]] - document - docs/security/security-architecture.md
-- [[9. seccomp Profiles]] - document - docs/security/security-architecture.md
-- [[Layer 1 Perimeter Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 3 Operating System Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 4 Platform Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 5 Identity & Access Management (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 6 Data Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 7 Application Security (2 Modules)]] - document - docs/security/security-architecture.md
-- [[Security Module Inventory]] - document - docs/security/security-architecture.md
+- [[.__init__()_143]] - code - gateway/soc/contributors.py
+- [[.__init__()_144]] - code - gateway/tests/test_soc_contributors.py
+- [[._build_record()]] - code - gateway/soc/contributors.py
+- [[._ensure_rbac()]] - code - gateway/soc/contributors.py
+- [[._ensure_teams()]] - code - gateway/soc/contributors.py
+- [[._load_paused_ids()]] - code - gateway/soc/contributors.py
+- [[.get_contributor()]] - code - gateway/soc/contributors.py
+- [[.get_user_role()_3]] - code - gateway/tests/test_soc_contributors.py
+- [[.list_contributors()]] - code - gateway/soc/contributors.py
+- [[.test_build_record_defaults_to_normal_when_no_lockdown_state()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_does_not_crash_if_lockdown_missing()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_real_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_suspended_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_list_contributors_populates_paused_per_user()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_load_paused_ids_defaults_to_empty_set_on_error()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_non_paused_user_reports_paused_false()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_is_independent_of_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_user_reports_paused_true()]] - code - gateway/tests/test_soc_contributors.py
+- [[Bug 2 contributors.py must call get_status(), not the nonexistent get_level().]] - rationale - gateway/tests/test_soc_contributors.py
+- [[Builds ContributorRecord instances from RBACConfig + TeamsConfig.]] - rationale - gateway/soc/contributors.py
+- [[Constraint check paused (owner-initiated) and lockdown_level (auto-escalation)…]] - rationale - gateway/tests/test_soc_contributors.py
+- [[ContributorManager]] - code - gateway/soc/contributors.py
+- [[SCRUM-203 the app-wide instance on app_state.progressive_lockdown wins.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[TestLockdownLevelWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[TestPausedFieldWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[Tests for gatewaysoccontributors.py — ContributorManager record building. No…]] - rationale - gateway/tests/test_soc_contributors.py
+- [[_FakeRBAC_1]] - code - gateway/tests/test_soc_contributors.py
+- [[_load_paused_ids must never crash record-building if the persisted store is…]] - rationale - gateway/tests/test_soc_contributors.py
+- [[paused feature ContributorRecord.paused reflects the persisted paused set.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[test_soc_contributors.py]] - code - gateway/tests/test_soc_contributors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,8 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Community 454]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 130]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 459]]
 
 ## Top bridge nodes
-- [[Security Module Inventory]] - degree 8, connects to 2 communities
+- [[test_soc_contributors.py]] - degree 10, connects to 4 communities
+- [[ContributorManager]] - degree 27, connects to 3 communities
+- [[TestLockdownLevelWiring]] - degree 10, connects to 2 communities
+- [[TestPausedFieldWiring]] - degree 10, connects to 2 communities
+- [[_FakeRBAC_1]] - degree 13, connects to 1 community

@@ -1,59 +1,46 @@
 ---
 type: community
-members: 46
+members: 33
 ---
 
 # Community 252
 
-**Members:** 46 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.test_add_collaborator()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_add_group_member()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_approve()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_default_format_is_json_when_not_tty()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_deny()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_enroll()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_enroll_ttl_bounded()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_freeze_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_freeze_success()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_events_passes_severity_and_limit()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_logs_echoes_lines()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_logs_non_dict_result_prints_nothing()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_services()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_kill_each_scope()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_kill_needs_exactly_one_target()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_kill_without_confirm_is_not_success()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_restart_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_restart_service_success()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_scan()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_scan_invalid_scanner_rejected()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_server_error_exits_nonzero()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_set_mode_invalid_choice_rejected()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_set_mode_valid_choice()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_simple_get_subcommands()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_status_disabled_table()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_status_json()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_status_table_lists_vendors_and_recent()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_stop_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_stop_service_success()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_import_error_prints_message()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_keyboard_interrupt_prints_disconnected()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_runs_stream_and_uses_client_token()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_token_falls_back_to_gateway_password_env()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_token_read_from_token_file()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_unkill()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_unreadable_token_file_is_an_error()]] - code - gateway/tests/test_cli_coverage.py
-- [[Replace SCLClient in main with a MagicMock factory; return the instance.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[TestEdgeCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestEgressAndAdminCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestGetCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestLifecycleCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestTailCommand]] - code - gateway/tests/test_cli_coverage.py
-- [[_all_output()]] - code - gateway/tests/test_cli_coverage.py
-- [[_invoke()]] - code - gateway/tests/test_cli_coverage.py
-- [[_stub_client()]] - code - gateway/tests/test_cli_coverage.py
-- [[stdout + stderr regardless of click version (mix_stderr removed in 8.2).]] - rationale - gateway/tests/test_cli_coverage.py
+- [[Check your activity]] - document - skills/openclaw/xurl/SKILL.md
+- [[Command Details]] - document - skills/openclaw/xurl/SKILL.md
+- [[Common Workflows_2]] - document - skills/openclaw/xurl/SKILL.md
+- [[Direct Messages]] - document - skills/openclaw/xurl/SKILL.md
+- [[Engagement]] - document - skills/openclaw/xurl/SKILL.md
+- [[Error Handling_9]] - document - skills/openclaw/xurl/SKILL.md
+- [[Global Flags]] - document - skills/openclaw/xurl/SKILL.md
+- [[Go]] - document - skills/openclaw/xurl/SKILL.md
+- [[Homebrew (macOS)]] - document - skills/openclaw/xurl/SKILL.md
+- [[Installation_2]] - document - skills/openclaw/xurl/SKILL.md
+- [[Media Upload]] - document - skills/openclaw/xurl/SKILL.md
+- [[Notes_7]] - document - skills/openclaw/xurl/SKILL.md
+- [[Other auth methods]] - document - skills/openclaw/xurl/SKILL.md
+- [[Output Format_71]] - document - skills/openclaw/xurl/SKILL.md
+- [[Post with an image]] - document - skills/openclaw/xurl/SKILL.md
+- [[Posting]] - document - skills/openclaw/xurl/SKILL.md
+- [[Prerequisites_7]] - document - skills/openclaw/xurl/SKILL.md
+- [[Quick Reference_12]] - document - skills/openclaw/xurl/SKILL.md
+- [[Raw API Access]] - document - skills/openclaw/xurl/SKILL.md
+- [[Reading]] - document - skills/openclaw/xurl/SKILL.md
+- [[Register an app (recommended)]] - document - skills/openclaw/xurl/SKILL.md
+- [[Reply to a conversation]] - document - skills/openclaw/xurl/SKILL.md
+- [[Search and engage]] - document - skills/openclaw/xurl/SKILL.md
+- [[Secret Safety (Mandatory)]] - document - skills/openclaw/xurl/SKILL.md
+- [[Set up multiple apps]] - document - skills/openclaw/xurl/SKILL.md
+- [[Shell script]] - document - skills/openclaw/xurl/SKILL.md
+- [[Social Graph]] - document - skills/openclaw/xurl/SKILL.md
+- [[Streaming]] - document - skills/openclaw/xurl/SKILL.md
+- [[Timelines & Mentions]] - document - skills/openclaw/xurl/SKILL.md
+- [[User Info]] - document - skills/openclaw/xurl/SKILL.md
+- [[npm]] - document - skills/openclaw/xurl/SKILL.md
+- [[xurl — Agent Skill Reference]] - document - skills/openclaw/xurl/SKILL.md
+- [[xurlSKILL]] - document - skills/openclaw/xurl/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,14 +48,3 @@ members: 46
 TABLE source_file, type FROM #community/Community_252
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 488]]
-- 5 edges to [[_COMMUNITY_Community 170]]
-
-## Top bridge nodes
-- [[TestEdgeCommands]] - degree 12, connects to 2 communities
-- [[TestGetCommands]] - degree 11, connects to 2 communities
-- [[TestEgressAndAdminCommands]] - degree 10, connects to 2 communities
-- [[TestLifecycleCommands]] - degree 8, connects to 2 communities
-- [[TestTailCommand]] - degree 5, connects to 2 communities

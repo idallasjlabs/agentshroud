@@ -1,39 +1,45 @@
 ---
 type: community
-members: 26
+members: 32
 ---
 
 # Community 260
 
-**Members:** 26 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.test_allowed_path_different_item()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_allowed_path_passes()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_atlassian_token_allowed()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_brave_api_key_reference_allowed()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_disallowed_vault_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_disallowed_vault_returns_403()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_empty_reference_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_every_dedicated_op_ref_is_allowlisted()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_malformed_reference_returns_422()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_missing_op_prefix_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_op_subprocess_failure_returns_502()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_path_traversal_blocked()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_path_traversal_returns_403()]] - code - gateway/tests/test_op_proxy.py
-- [[.test_requires_auth()_4]] - code - gateway/tests/test_op_proxy.py
-- [[.test_valid_reference_returns_value()]] - code - gateway/tests/test_op_proxy.py
-- [[Endpoint returns 401 without auth override._2]] - rationale - gateway/tests/test_op_proxy.py
-- [[Real functional check, not a boot-time smoke test every op reference     doc]] - rationale - gateway/tests/test_op_proxy.py
-- [[Return True if the op reference matches an allowed path pattern.]] - rationale - gateway/ingest_api/main.py
-- [[SCRUM-81 Hermes weekly Jira review needs tokenemaildomain fields.]] - rationale - gateway/tests/test_op_proxy.py
-- [[TestIsOpReferenceAllowed]] - code - gateway/tests/test_op_proxy.py
-- [[TestOpProxyEndpoint]] - code - gateway/tests/test_op_proxy.py
-- [[TestOpRefAllowlistCoverage]] - code - gateway/tests/test_op_proxy.py
-- [[The vault has no item literally titled Brave Search API Key —         the real]] - rationale - gateway/tests/test_op_proxy.py
-- [[_is_op_reference_allowed()]] - code - gateway/ingest_api/main.py
-- [[client()_12]] - code - gateway/tests/test_op_proxy.py
-- [[test_op_proxy.py]] - code - gateway/tests/test_op_proxy.py
+- [[.cursoragentsi-mcpm-auth-reset]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[1. GitHub MCP Authentication Reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[2. Atlassian MCP Authentication Reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[3. AWS API MCP Authentication Reset_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Credentials_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Token expired (SSO)_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[AWS Unable to locate credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth flow failed_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Authentication Reset Procedures_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub PAT_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub Bad credentials_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[GitHub Docker image not found_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[If Using SSO_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Manual Re-authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Option A Default AWS Profile_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Option B Named Profile_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Related Skills_95]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Role_145]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Security Best Practices_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 1 Generate New Personal Access Token_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 2 Update .env File_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 3 Verify Authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Step 4 Restart Claude Code_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_29]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Usage_102]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verification Checklist_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_3]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[When Authentication Expires_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[When to Invoke_9]] - document - .cursor/agents/i-mcpm-auth-reset.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,11 +47,3 @@ members: 26
 TABLE source_file, type FROM #community/Community_260
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 2154]]
-
-## Top bridge nodes
-- [[_is_op_reference_allowed()]] - degree 13, connects to 1 community
-- [[test_op_proxy.py]] - degree 6, connects to 1 community

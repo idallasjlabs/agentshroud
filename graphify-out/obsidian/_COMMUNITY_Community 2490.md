@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[pick_latest_hermes_tag]] - code - scripts/discover_upstream_versions.py
+- [[OpenClaw cron Daily CVE Triage & Remediation Scan (cites agent_cve_registry.py)]] - code - docker/bots/openclaw/config/cron/jobs.json
 
 ## Live Query (requires Dataview plugin)
 

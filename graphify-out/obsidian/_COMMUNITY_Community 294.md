@@ -1,30 +1,44 @@
 ---
 type: community
-members: 17
+members: 31
 ---
 
 # Community 294
 
-**Members:** 17 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[1. Branch Creation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[2. Development (TDD)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[3. Production Testing (if needed)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[4. Pull Request_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[5. Pre-Merge_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Common Commands Quick Reference_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Emergency Contacts_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Emergency Procedures_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[GSDE&G Skills Reference_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[GitHub Workflow Integration_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[P1 Incident Response_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Testing Guidelines_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Quick Reference When to Use Each Skill_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Related Documentation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[SKILLS_GUIDE_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Skill Directory Structure_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Skill Invocation Examples_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Folder Structure]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[Linking]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[OBSIDIAN VAULT RULES (Follow These Exactly)]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[OUTPUT FORMAT]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[System Audit Vault (Obsidian)]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[Tags]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[YAML Frontmatter]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`00 - START HEREHome.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`00 - START HEREQuick Reference.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`00 - START HERESystem Overview.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureArchitecture Overview.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureData Flow.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureShutdown & Recovery.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`01 - ArchitectureStartup Sequence.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`05 - DependenciesAll Dependencies.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`07 - Errors & TroubleshootingError Index.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`08 - RunbooksCrash Recovery.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`08 - RunbooksFirst Time Setup.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`08 - RunbooksRestart Procedure.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`09 - DiagramsFull System Flowchart.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[`09 - DiagramsStartup Flow Diagram.md`]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[hermesskillsi-savSKILL]] - document - docker/config/hermes/skills/i-sav/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,8 +48,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1283]]
-- 1 edge to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[GSDE&G Skills Reference_1]] - degree 11, connects to 2 communities
+- [[System Audit Vault (Obsidian)]] - degree 6, connects to 1 community
