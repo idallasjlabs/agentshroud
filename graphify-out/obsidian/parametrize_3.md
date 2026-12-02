@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_config_validation.py"
+community: "Community 14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_validationpy
+  - community/Community_14
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_file_exists()]] - `references` [EXTRACTED]
+- [[.test_file_exists()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_validationpy
+#graphify/code #graphify/EXTRACTED #community/Community_14

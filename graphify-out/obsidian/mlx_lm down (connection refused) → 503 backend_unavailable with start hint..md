@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
-community: "test_llm_proxy.py"
+community: "Community 36"
 location: "L652"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/Community_36
 ---
 
 # mlx_lm down (connection refused) → 503 backend_unavailable with start hint.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_mlxlm_connect_failure_returns_structured_503()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

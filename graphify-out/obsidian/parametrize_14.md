@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_t"
+community: "Community 186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_t
+  - community/Community_186
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_representative_titles()]] - `references` [EXTRACTED]
+- [[.test_representative_titles()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_t
+#graphify/code #graphify/EXTRACTED #community/Community_186

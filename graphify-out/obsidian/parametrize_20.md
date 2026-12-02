@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_write"
+community: "Community 190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_write
+  - community/Community_190
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_invalid_profile_refuses_to_load()]] - `references` [EXTRACTED]
+- [[.test_invalid_profile_refuses_to_load()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_write
+#graphify/code #graphify/EXTRACTED #community/Community_190

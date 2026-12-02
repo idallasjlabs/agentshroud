@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
 type: "document"
-community: "openclaw/skills/i-tw/SKILL.md"
+community: "Community 425"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-tw/SKILLmd
+  - community/Community_425
 ---
 
 # openclaw/skills/i-tw/SKILL.md
@@ -21,4 +21,4 @@ tags:
 - [[INFO Extracted 1,204 records → s3my-bucketlanding..._4]] - `contains` [EXTRACTED]
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-tw/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_425

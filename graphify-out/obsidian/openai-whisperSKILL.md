@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/openai-whisper/SKILL.md"
 type: "document"
-community: "openai-whisper/SKILL.md"
+community: "Community 2357"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openai-whisper/SKILLmd
+  - community/Community_2357
 ---
 
 # openai-whisper/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Whisper (CLI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openai-whisper/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2357

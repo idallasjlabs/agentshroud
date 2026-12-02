@@ -1,14 +1,14 @@
 ---
 source_file: "docker/bots/hermes/patch_edge_tts_proxy.py"
 type: "code"
-community: "patch_edge_tts_proxy.py"
+community: "Community 2476"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch_edge_tts_proxypy
+  - community/Community_2476
 ---
 
 # patch_edge_tts_proxy.py
 
-#graphify/code #graphify/EXTRACTED #community/patch_edge_tts_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_2476

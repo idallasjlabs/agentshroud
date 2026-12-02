@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router_openai_translation.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # mock_post()
@@ -21,4 +21,4 @@ tags:
 - [[test_openai_target_returns_content_string()]] - `indirect_call` [INFERRED]
 - [[test_openai_target_sends_messages_body()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/AgentTarget
+#graphify/code #graphify/INFERRED #community/Community_2

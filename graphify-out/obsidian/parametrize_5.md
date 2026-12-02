@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # parametrize
@@ -14,4 +14,4 @@ tags:
 - [[test_approvals_missing_queue_is_503()]] - `references` [EXTRACTED]
 - [[test_approvals_unknown_id_is_404()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_9

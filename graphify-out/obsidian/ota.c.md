@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ota.c"
 type: "code"
-community: "ota.c"
+community: "Community 1316"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/otac
+  - community/Community_1316
 ---
 
 # ota.c
@@ -20,4 +20,4 @@ tags:
 - [[ota.h]] - `imports` [EXTRACTED]
 - [[ota_check()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/otac
+#graphify/code #graphify/EXTRACTED #community/Community_1316

@@ -1,13 +1,13 @@
 ---
 source_file: "CHANGELOG.md"
 type: "rationale"
-community: "nemotron-named models misclassified as needing cloud provider in local mode"
+community: "Community 2384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/nemotron-named_models_misclassified_as_needing_cloud_provider_in_local_mode
+  - community/Community_2384
 ---
 
 # nemotron-named models misclassified as needing cloud provider in local mode
 
-#graphify/rationale #graphify/EXTRACTED #community/nemotron-named_models_misclassified_as_needing_cloud_provider_in_local_mode
+#graphify/rationale #graphify/EXTRACTED #community/Community_2384

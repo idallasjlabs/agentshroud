@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/ordercli/SKILL.md"
 type: "document"
-community: "ordercli/SKILL.md"
+community: "Community 2358"
 location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ordercli/SKILLmd
+  - community/Community_2358
 ---
 
 # ordercli
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ordercliSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ordercli/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2358

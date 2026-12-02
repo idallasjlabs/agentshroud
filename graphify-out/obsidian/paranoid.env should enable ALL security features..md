@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "TestParanoidConfig"
+community: "Community 181"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/Community_181
 ---
 
 # paranoid.env should enable ALL security features.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestParanoidConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_181

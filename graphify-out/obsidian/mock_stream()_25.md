@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "test_voice_latency_guard.py"
+community: "Community 125"
 location: "L130"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_latency_guardpy
+  - community/Community_125
 ---
 
 # mock_stream()
@@ -19,4 +19,4 @@ tags:
 - [[test_call_agent_records_latency_on_read_timeout()]] - `indirect_call` [INFERRED]
 - [[test_call_agent_records_latency_on_success()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_latency_guardpy
+#graphify/code #graphify/INFERRED #community/Community_125

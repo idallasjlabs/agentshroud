@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
+community: "Community 82"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_llm_proxy_failoverpy
+  - community/Community_82
 ---
 
 # mock_forward()
@@ -28,4 +28,4 @@ tags:
 - [[test_proxy_normal_200_passthrough_untouched()]] - `indirect_call` [INFERRED]
 - [[test_proxy_post_retry_429_now_failovers()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/INFERRED #community/Community_82

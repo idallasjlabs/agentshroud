@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: ".test_openclaw_patch_script_removes_legacy_gateway_model_key"
+community: "Community 14"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_openclaw_patch_script_removes_legacy_gateway_model_key
+  - community/Community_14
 ---
 
 # openclaw init patch script must remove unsupported gateway.model key.
 
 ## Connections
-- [[dot-test_openclaw_patch_script_removes_legacy_gateway_model_key()]] - `rationale_for` [EXTRACTED]
+- [[.test_openclaw_patch_script_removes_legacy_gateway_model_key()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_openclaw_patch_script_removes_legacy_gateway_model_key
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/oauth_security.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 771"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_771
 ---
 
 # oauth_security.py
@@ -18,7 +18,7 @@ tags:
 - [[Purpose_162]] - `contains` [EXTRACTED]
 - [[Related_44]] - `contains` [EXTRACTED]
 - [[Responsibilities_47]] - `contains` [EXTRACTED]
-- [[Threat Model_18]] - `contains` [EXTRACTED]
+- [[Threat Model_17]] - `contains` [EXTRACTED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_771
