@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2196"
+community: "Community 2032"
 location: "L598"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2196
+  - community/Community_2032
 ---
 
 # 2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)
@@ -16,4 +16,4 @@ tags:
 - [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 - [[Preferred Workflow]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2196
+#graphify/document #graphify/EXTRACTED #community/Community_2032

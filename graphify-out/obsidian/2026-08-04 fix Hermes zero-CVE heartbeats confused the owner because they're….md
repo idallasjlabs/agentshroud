@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 50"
 location: "L920"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_50
 ---
 
 # 2026-08-04 fix: Hermes zero-CVE heartbeats confused the owner because they're…
 
 ## Connections
-- [[dot-test_hermes_zero_stays_silent_via_all_agents()]] - `rationale_for` [EXTRACTED]
+- [[.test_hermes_zero_stays_silent_via_all_agents()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_50
