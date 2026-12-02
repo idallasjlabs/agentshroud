@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "KillSwitchError"
+community: "Community 1250"
 location: "L962"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/Community_1250
 ---
 
 # Raised when SkillGuard blocks a dangerous skill tree before deploy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SkillGuardBlocked]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KillSwitchError
+#graphify/rationale #graphify/EXTRACTED #community/Community_1250

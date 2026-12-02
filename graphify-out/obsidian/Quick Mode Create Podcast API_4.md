@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Community 1405"
+community: "Community 956"
 location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1405
+  - community/Community_956
 ---
 
 # Quick Mode: Create Podcast API
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Specification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1405
+#graphify/document #graphify/EXTRACTED #community/Community_956

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/vulcan.md"
+source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1964"
-location: "L128"
+community: "Community 151"
+location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1964
+  - community/Community_151
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1964
+#graphify/document #graphify/EXTRACTED #community/Community_151

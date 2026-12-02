@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Community 476"
-location: "L290"
+community: "Community 309"
+location: "L289"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_476
+  - community/Community_309
 ---
 
 # "Rate limit exceeded"
 
 ## Connections
-- [[Troubleshooting_17]] - `contains` [EXTRACTED]
+- [[Troubleshooting_39]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_476
+#graphify/document #graphify/EXTRACTED #community/Community_309

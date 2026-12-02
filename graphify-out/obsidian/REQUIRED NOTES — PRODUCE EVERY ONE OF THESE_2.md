@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/sav.md"
+source_file: ".agents/skills/sav/SKILL.md"
 type: "document"
-community: "Community 343"
-location: "L105"
+community: "Community 310"
+location: "L103"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/Community_310
 ---
 
 # REQUIRED NOTES — PRODUCE EVERY ONE OF THESE
@@ -35,4 +35,4 @@ tags:
 - [[`09 - DiagramsFull System Flowchart.md`_2]] - `contains` [EXTRACTED]
 - [[`09 - DiagramsStartup Flow Diagram.md`_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_343
+#graphify/document #graphify/EXTRACTED #community/Community_310

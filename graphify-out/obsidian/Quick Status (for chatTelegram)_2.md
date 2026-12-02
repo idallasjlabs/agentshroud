@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-pm.md"
 type: "document"
-community: "Skill: Project Management (PM)"
+community: "Community 636"
 location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Project_Management_PM
+  - community/Community_636
 ---
 
 # Quick Status (for chat/Telegram)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM
+#graphify/document #graphify/EXTRACTED #community/Community_636

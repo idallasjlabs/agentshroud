@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Community 527"
-location: "L158"
+community: "Community 684"
+location: "L160"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_527
+  - community/Community_684
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_527
+#graphify/document #graphify/EXTRACTED #community/Community_684

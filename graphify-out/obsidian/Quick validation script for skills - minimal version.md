@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/quick_validate.py"
 type: "rationale"
-community: "package_skill"
+community: "Community 632"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/package_skill
+  - community/Community_632
 ---
 
 # Quick validation script for skills - minimal version
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[quick_validate.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/package_skill
+#graphify/rationale #graphify/EXTRACTED #community/Community_632

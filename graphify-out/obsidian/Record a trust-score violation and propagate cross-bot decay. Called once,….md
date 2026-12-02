@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "AuditChain"
+community: "Community 512"
 location: "L1637"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/Community_512
 ---
 
 # Record a trust-score violation and propagate cross-bot decay. Called once,…
 
 ## Connections
-- [[dot-_maybe_record_trust_violation()]] - `rationale_for` [EXTRACTED]
+- [[._maybe_record_trust_violation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditChain
+#graphify/rationale #graphify/EXTRACTED #community/Community_512

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
 type: "document"
-community: "web_proxy.py"
+community: "Community 1004"
 location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/Community_1004
 ---
 
 # RateLimiter.check(domain, rpm_limit)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_33]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_1004

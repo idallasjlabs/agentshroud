@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: "docker/config/openclaw/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1920"
-location: "L79"
+community: "Community 1378"
+location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1920
+  - community/Community_1378
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1920
+#graphify/document #graphify/EXTRACTED #community/Community_1378

@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "rationale"
-community: "_check_rate_limit"
+community: "Community 63"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_check_rate_limit
+  - community/Community_63
 ---
 
 # Raise 429 if the client has exceeded the rate limit.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_check_rate_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_check_rate_limit
+#graphify/rationale #graphify/EXTRACTED #community/Community_63

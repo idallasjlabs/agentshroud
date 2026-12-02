@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/rate_limit_guard.py"
 type: "code"
-community: "RateLimitGuard"
+community: "Community 153"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/Community_153
 ---
 
 # RateLimitConfig
 
 ## Connections
-- [[dot-__init__()_90]] - `calls` [EXTRACTED]
+- [[.__init__()_89]] - `calls` [EXTRACTED]
 - [[Configuration for class`RateLimitGuard`. All windows are per (agent_id, tool)…]] - `rationale_for` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[test_under_limit_allows()]] - `calls` [EXTRACTED]
 - [[test_window_slides_and_allows_again()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_153

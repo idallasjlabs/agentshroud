@@ -1,17 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: "skills/openclaw/video-frames/SKILL.md"
 type: "document"
-community: "AgentShroud Docker Configuration"
-location: "L9"
+community: "Community 1941"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Docker_Configuration
+  - community/Community_1941
 ---
 
-# Quick Start
+# Quick start
 
 ## Connections
-- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
+- [[Video Frames (ffmpeg)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration
+#graphify/document #graphify/EXTRACTED #community/Community_1941

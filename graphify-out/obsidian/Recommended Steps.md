@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Changelog — AgentShroud™"
+community: "Community 838"
 location: "L1216"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog__AgentShroud
+  - community/Community_838
 ---
 
 # Recommended Steps
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Migration Notes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_838

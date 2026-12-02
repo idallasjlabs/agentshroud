@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "A2A (Agent-to-Agent) Protocol Threat Analysis"
+community: "Community 1441"
 location: "L290"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/A2A_Agent-to-Agent_Protocol_Threat_Analysis
+  - community/Community_1441
 ---
 
 # R — Repudiation: Rejected Auth Attempts Not Audited
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/A2A_Agent-to-Agent_Protocol_Threat_Analysis
+#graphify/document #graphify/EXTRACTED #community/Community_1441

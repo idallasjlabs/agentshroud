@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "services.py"
+community: "Community 49"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/servicespy
+  - community/Community_49
 ---
 
 # Query Docker daemon directly via Unix socket — no CLI needed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_inspect_via_socket()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/servicespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_49

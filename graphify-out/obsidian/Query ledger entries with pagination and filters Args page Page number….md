@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 2"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_2
 ---
 
 # Query ledger entries with pagination and filters Args: page: Page number…
 
 ## Connections
-- [[dot-query()]] - `rationale_for` [EXTRACTED]
+- [[.query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

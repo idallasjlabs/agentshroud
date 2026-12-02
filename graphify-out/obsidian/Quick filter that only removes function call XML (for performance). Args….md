@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "run"
+community: "Community 54"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_54
 ---
 
 # Quick filter that only removes function call XML (for performance). Args:…
 
 ## Connections
-- [[dot-filter_function_calls_only()]] - `rationale_for` [EXTRACTED]
+- [[.filter_function_calls_only()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_54
