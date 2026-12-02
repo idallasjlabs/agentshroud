@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1154
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AgentShroud Sequence Diagrams (doc)]] - document - docs/flows/sequence-diagrams.md
-- [[Diagram 15 Sequence — Telegram]] - image - docs/diagrams/images/diagram-15-sequence-telegram.svg
-- [[Kill Switch Activation Flow (SOFT_KILL, HARD_KILL, PANIC)]] - concept - docs/flows/sequence-diagrams.md
-- [[Normal Message Flow (User - Gateway - Sanitizer - Audit - OpenClaw - Audit - User)]] - concept - docs/flows/sequence-diagrams.md
-- [[SSH Command Flow (injection check, approval queue, executor, audit)]] - concept - docs/flows/sequence-diagrams.md
-- [[Web Fetch Flow (URL analysis, SSRF protection, content scanning)]] - concept - docs/flows/sequence-diagrams.md
+- [[EnhancedApprovalQueue (`enhanced_queue.py`)]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Environment Variables Used_9]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Key Class `EnhancedApprovalQueue`]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Persistence]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Purpose_62]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Related Notes_21]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Responsibilities_41]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Timeout Behavior]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Tool Risk Tiers]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[WebSocket Notifications]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[approval_queue.py]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 
 ## Live Query (requires Dataview plugin)
 

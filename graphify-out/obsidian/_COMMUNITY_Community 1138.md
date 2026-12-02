@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1138
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect]] - document - .agents/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition]] - document - .agents/agents/atlas.md
-- [[Coverage Types]] - document - .agents/agents/atlas.md
-- [[Episode Closing]] - document - .agents/agents/atlas.md
-- [[Exam Weight Integration]] - document - .agents/agents/atlas.md
-- [[Gleim Unit Mapping]] - document - .agents/agents/atlas.md
-- [[Input Requirements_2]] - document - .agents/agents/atlas.md
-- [[Mandatory Acronym Expansion]] - document - .agents/agents/atlas.md
-- [[OKE Channel — CPA Exam Context]] - document - .agents/agents/atlas.md
-- [[Output Format_1]] - document - .agents/agents/atlas.md
-- [[Persona_1]] - document - .agents/agents/atlas.md
-- [[Quality Checklist_2]] - document - .agents/agents/atlas.md
-- [[Role_5]] - document - .agents/agents/atlas.md
-- [[System Prompt_1]] - document - .agents/agents/atlas.md
-- [[User Prompt Template_1]] - document - .agents/agents/atlas.md
-- [[User Prompt Template — OKE Channel]] - document - .agents/agents/atlas.md
-- [[atlas]] - document - .agents/agents/atlas.md
+- [[A2A Governance (A2APolicyEngine  A2AProxy)]] - concept - CHANGELOG.md
+- [[AgentShroud Changelog]] - document - CHANGELOG.md
+- [[ESP-IDF v5.4 Toolchain Setup]] - concept - firmware/voice-terminal/SETUP.md
+- [[ESP32-S3-BOX-3 Voice Terminal]] - concept - CHANGELOG.md
+- [[Gitignored wifi_credentials.h Pattern]] - rationale - firmware/voice-terminal/SETUP.md
+- [[Hermes Bot]] - concept - CHANGELOG.md
+- [[LVGL Animated Face State Machine]] - concept - firmware/voice-terminal/SETUP.md
+- [[OTA Wireless Firmware Updates]] - concept - firmware/voice-terminal/SETUP.md
+- [[OpenClaw Bot]] - concept - CHANGELOG.md
+- [[TrustManager Progressive-Trust Ladder]] - concept - CHANGELOG.md
+- [[Voice Gateway]] - concept - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,13 @@ members: 17
 TABLE source_file, type FROM #community/Community_1138
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 1144]]
+- 1 edge to [[_COMMUNITY_Community 616]]
+
+## Top bridge nodes
+- [[AgentShroud Changelog]] - degree 8, connects to 2 communities
+- [[ESP32-S3-BOX-3 Voice Terminal]] - degree 7, connects to 1 community
+- [[Hermes Bot]] - degree 3, connects to 1 community

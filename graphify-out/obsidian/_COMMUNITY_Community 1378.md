@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1378
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[browser-fetch skill.json (tool manifest)]] - code - skills/custom/browser-fetch/skill.json
-- [[run-as-root.sh]] - code - skills/custom/browser-fetch/run-as-root.sh
-- [[run-as-root.sh script]] - code - skills/custom/browser-fetch/run-as-root.sh
+- [[Input Requirements_39]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_3]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Output Format_54]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Persona_33]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Quality Checklist_39]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Role_104]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[System Prompt_33]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[openclawskillsi-mnemosyneSKILL]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

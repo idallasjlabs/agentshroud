@@ -1,69 +1,62 @@
 ---
 type: community
-members: 56
+members: 49
 ---
 
 # Community 113
 
-**Members:** 56 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[.__call__()_5]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.__call__()_6]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.__init__()_80]] - code - gateway/security/cron_state_monitor.py
-- [[.__init__()_158]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.__init__()_159]] - code - gateway/tests/test_cron_state_monitor.py
-- [[._dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
-- [[._episode_id()]] - code - gateway/security/cron_state_monitor.py
-- [[._evaluate()]] - code - gateway/security/cron_state_monitor.py
-- [[._run()_1]] - code - gateway/security/cron_state_monitor.py
-- [[._safe_dispatch()]] - code - gateway/security/cron_state_monitor.py
-- [[.check()_3]] - code - gateway/security/cron_state_monitor.py
-- [[.parse_store()]] - code - gateway/security/cron_state_monitor.py
-- [[.start()_2]] - code - gateway/security/cron_state_monitor.py
-- [[.stop()_9]] - code - gateway/security/cron_state_monitor.py
-- [[.test_alert_ids_stable_per_job_episode()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_corrupt_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_disabled_jobs_ignored()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_dispatch_failure_does_not_raise()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_first_sight_failing_alerts_once()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_flood_capped_with_aggregate_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_hermes_jobs_reach_critical_via_observed_runs()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_job_name_capped_in_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_malformed_consecutive_errors_does_not_blind_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_missing_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_multiple_stores_checked()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_ok_jobs_not_failing()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_ok_to_fail_dispatches_high_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_oversized_store_skipped()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_parses_hermes_schema()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_parses_openclaw_schema()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_recovery_refail_realerts_through_real_dedup()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_recovery_resets_alerting()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_repeated_failure_escalates_to_critical()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.test_start_is_idempotent()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[CronStateMonitor]] - code - gateway/security/cron_state_monitor.py
-- [[Evaluate one job.  Returns 1 if a NEW episode was alerted.          Flood guard]] - rationale - gateway/security/cron_state_monitor.py
-- [[JobState]] - code - gateway/security/cron_state_monitor.py
-- [[Mimics AlertDispatcher's id-based 24h dedup — the real downstream.]] - rationale - gateway/tests/test_cron_state_monitor.py
-- [[Normalized view of one bot cron job.]] - rationale - gateway/security/cron_state_monitor.py
-- [[One poll pass over all stores.  Never raises.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Poll bot cron stores; dispatch AlertDispatcher alerts on failures.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Read one bot's cron store; tolerate absencecorruption.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Start the poll loop as an asyncio task (idempotent).]] - rationale - gateway/security/cron_state_monitor.py
-- [[Task]] - code - gateway/security/cron_state_monitor.py
-- [[TestAdversarial]] - code - gateway/tests/test_cron_state_monitor.py
-- [[TestParsing]] - code - gateway/tests/test_cron_state_monitor.py
-- [[TestTransitions]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_DedupDispatchFake]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_DispatchSpy]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_hermes_job()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
-- [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
-- [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[1. Summary line_4]] - document - reports/upgrade-2026-10-18.md
+- [[2. Environment mapping_3]] - document - reports/upgrade-2026-10-18.md
+- [[3. Upgrade table_2]] - document - reports/upgrade-2026-10-18.md
+- [[3a. Per-component change report_1]] - document - reports/upgrade-2026-10-18.md
+- [[3b. Not updated this run — plan for the week_2]] - document - reports/upgrade-2026-10-18.md
+- [[4. Security findings_2]] - document - reports/upgrade-2026-10-18.md
+- [[5. Verification evidence_2]] - document - reports/upgrade-2026-10-18.md
+- [[6. Breaking changes  needs human_2]] - document - reports/upgrade-2026-10-18.md
+- [[7. Rollback instructions_2]] - document - reports/upgrade-2026-10-18.md
+- [[8. Time spent_2]] - document - reports/upgrade-2026-10-18.md
+- [[Compose network version-label mismatch forces network recreate]] - concept - reports/upgrade-2026-10-12.md
+- [[GitHub Actions version inventory (first time in scope)]] - concept - reports/upgrade-2026-10-12.md
+- [[Hermes 0.21.5 candidate fails A2A JSON-RPC compat check]] - concept - reports/upgrade-2026-09-24.md
+- [[Hermes v0.22.2 held back (A2A 9900 unreachable)]] - concept - reports/upgrade-2026-10-18.md
+- [[Hermes — stays on 0.21.5, wanted v0.22.2]] - document - reports/upgrade-2026-10-18.md
+- [[Host trivy cannot reach registries]] - document - reports/upgrade-2026-10-18.md
+- [[Host trivy cannot reach registries (scans_failed=3 root cause)]] - concept - reports/upgrade-2026-10-18.md
+- [[Non-agent components not inventoried]] - concept - reports/upgrade-2026-10-18.md
+- [[OpenClaw 2026.10.2 - 2026.10.4 upgrade (dev)]] - concept - reports/upgrade-2026-10-18.md
+- [[OpenClaw 2026.10.2 agents.list - agents.entries migration]] - concept - reports/upgrade-2026-10-12.md
+- [[OpenClaw — 2026.10.2 → 2026.10.4 (dev)]] - document - reports/upgrade-2026-10-18.md
+- [[Prod promotion BLOCKED (0800 window)]] - concept - reports/upgrade-2026-10-18.md
+- [[Progress log (dev run, whoami=agentshroud-bot)]] - document - reports/upgrade-2026-10-18.md
+- [[Rest of the inventory — not checked against upstream]] - document - reports/upgrade-2026-10-18.md
+- [[Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]] - document - reports/upgrade-2026-10-18.md
+- [[Sunday Upgrade Report 2026-09-06 (dev-only scoped run)]] - document - reports/upgrade-2026-09-06-dev.md
+- [[Sunday Upgrade Report 2026-09-06 (dev-only, duplicate)]] - document - reports/upgrade-2026-09-06.md
+- [[Sunday Upgrade Report 2026-09-14 (dev account)]] - document - reports/upgrade-2026-09-14.md
+- [[Tap-approval pipeline (PR 502)]] - concept - reports/upgrade-2026-10-12.md
+- [[Two-pass pip-audit (bump, re-audit, bump again)]] - rationale - reports/upgrade-2026-10-12.md
+- [[_rollback()]] - code - scripts/update-agentshroud.sh
+- [[_run_cleanup()]] - code - scripts/check-vendor-compat.sh
+- [[check-vendor-compat.sh]] - code - scripts/check-vendor-compat.sh
+- [[check-vendor-compat.sh script]] - code - scripts/check-vendor-compat.sh
+- [[check_hermes()]] - code - scripts/check-vendor-compat.sh
+- [[check_openclaw()]] - code - scripts/check-vendor-compat.sh
+- [[fail()_2]] - code - scripts/check-vendor-compat.sh
+- [[pass()_1]] - code - scripts/check-vendor-compat.sh
+- [[restore-backup.sh]] - code - scripts/restore-backup.sh
+- [[restore-backup.sh script]] - code - scripts/restore-backup.sh
+- [[restore_tar_to_volume()]] - code - scripts/restore-backup.sh
+- [[sunday-rollback.sh]] - code - scripts/sunday-rollback.sh
+- [[sunday-rollback.sh script]] - code - scripts/sunday-rollback.sh
+- [[update-agentshroud.sh]] - code - scripts/update-agentshroud.sh
+- [[update-agentshroud.sh script]] - code - scripts/update-agentshroud.sh
+- [[upgrade-2026-09-24]] - document - reports/upgrade-2026-09-24.md
+- [[upgrade-2026-10-12]] - document - reports/upgrade-2026-10-12.md
+- [[upgrade-2026-10-18]] - document - reports/upgrade-2026-10-18.md
+- [[warn()_4]] - code - scripts/check-vendor-compat.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,11 +66,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 378]]
-- 1 edge to [[_COMMUNITY_Community 341]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1262]]
+- 1 edge to [[_COMMUNITY_Community 1049]]
+- 1 edge to [[_COMMUNITY_Community 1286]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 902]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[CronStateMonitor]] - degree 36, connects to 2 communities
-- [[Task]] - degree 3, connects to 2 communities
+- [[upgrade-2026-09-24]] - degree 9, connects to 3 communities
+- [[check-vendor-compat.sh]] - degree 14, connects to 2 communities
+- [[upgrade-2026-10-18]] - degree 9, connects to 2 communities
+- [[upgrade-2026-10-12]] - degree 8, connects to 1 community
+- [[check_openclaw()]] - degree 8, connects to 1 community

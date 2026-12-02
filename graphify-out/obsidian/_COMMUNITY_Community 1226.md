@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1226
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_9]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Purpose_76]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[README_81]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Related Skills_97]] - document - docker/config/openclaw/skills/i-atlas/README.md
-- [[Usage_100]] - document - docker/config/openclaw/skills/i-atlas/README.md
+- [[1Password Auth Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Auth Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Auth Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Common Causes]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Diagnosis]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[HTTP 401 — Unauthorized]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Related Notes_27]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Token Reset]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[Token Verification]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[`op read` Failing]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1226
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Atlas — Curriculum Architect_9]] - degree 5, connects to 1 community

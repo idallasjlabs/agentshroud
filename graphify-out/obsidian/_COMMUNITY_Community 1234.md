@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1234
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[GSDE&G Development Master Checklist (MC)_2]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Purpose_89]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[README_94]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Related Skills_110]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Usage_114]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[._enforce_count_cap()]] - code - gateway/security/report_store.py
+- [[._path()]] - code - gateway/security/report_store.py
+- [[._persist()]] - code - gateway/security/report_store.py
+- [[._valid_id()]] - code - gateway/security/report_store.py
+- [[.delete()]] - code - gateway/security/report_store.py
+- [[.get()_2]] - code - gateway/security/report_store.py
+- [[.list()]] - code - gateway/security/report_store.py
+- [[Any_89]] - code
+- [[Metadata (no content) for all reports, newest first. O(n) file reads per call;…]] - rationale - gateway/security/report_store.py
+- [[Prune oldest reports so the shared volume can't be filled.]] - rationale - gateway/security/report_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 7 edges to [[_COMMUNITY_Community 1162]]
+- 2 edges to [[_COMMUNITY_Community 1578]]
 
 ## Top bridge nodes
-- [[GSDE&G Development Master Checklist (MC)_2]] - degree 5, connects to 1 community
+- [[._persist()]] - degree 5, connects to 2 communities
+- [[.get()_2]] - degree 5, connects to 1 community
+- [[.list()]] - degree 5, connects to 1 community
+- [[.delete()]] - degree 4, connects to 1 community
+- [[._enforce_count_cap()]] - degree 4, connects to 1 community

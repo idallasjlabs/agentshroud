@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1374
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[agentshroud-gateway service (sidecar mode, optional scan)]] - code - docker-compose.sidecar.yml
-- [[openclaw service (sidecar mode, exposed normally)]] - code - docker-compose.sidecar.yml
-- [[shared network (sidecar mode bridge)]] - code - docker-compose.sidecar.yml
+- [[Input Requirements_64]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_10]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Output Format_86]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Persona_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Quality Checklist_56]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Role_224]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[System Prompt_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[hermesskillsi-mnemosyneSKILL]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

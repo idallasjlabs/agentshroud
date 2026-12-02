@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 1542
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - document - .opencode/agents/sf.md
-- [[Command Map_6]] - document - .opencode/agents/sf.md
-- [[Data investigation_6]] - document - .opencode/agents/sf.md
-- [[Failed deploy triage_6]] - document - .opencode/agents/sf.md
-- [[Identity_12]] - document - .opencode/agents/sf.md
-- [[Operating Rules (non-negotiable)_6]] - document - .opencode/agents/sf.md
-- [[Output Format_82]] - document - .opencode/agents/sf.md
-- [[Risks_6]] - document - .opencode/agents/sf.md
-- [[Safe deploy_6]] - document - .opencode/agents/sf.md
-- [[Salesforce CLI (`sf`) Agent_6]] - document - .opencode/agents/sf.md
-- [[Verify the Environment_6]] - document - .opencode/agents/sf.md
-- [[Workflows_6]] - document - .opencode/agents/sf.md
-- [[sf_3]] - document - .opencode/agents/sf.md
+- [[Brand Applications]] - document - branding/guidelines/brand-guidelines.md
+- [[Documentation_2]] - document - branding/guidelines/brand-guidelines.md
+- [[Presentations]] - document - branding/guidelines/brand-guidelines.md
+- [[Print Materials]] - document - branding/guidelines/brand-guidelines.md
+- [[Social Media]] - document - branding/guidelines/brand-guidelines.md
+- [[Website]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +21,9 @@ members: 13
 TABLE source_file, type FROM #community/Community_1542
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1284]]
+
+## Top bridge nodes
+- [[Brand Applications]] - degree 6, connects to 1 community

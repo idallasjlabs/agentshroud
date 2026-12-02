@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1118
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Call Gemini API and return the review text and exit code.      Returns]] - rationale - scripts/gemini-review.py
-- [[PATH_9]] - code - scripts/peer-review.sh
-- [[call_gemini()]] - code - scripts/gemini-review.py
-- [[gemini-review.py]] - code - scripts/gemini-review.py
-- [[main()_23]] - code - scripts/gemini-review.py
-- [[peer-review.sh]] - code - scripts/peer-review.sh
-- [[peer-review.sh script]] - code - scripts/peer-review.sh
+- [[.ompagentsathena]] - document - .omp/agents/athena.md
+- [[description of what this does_4]] - document - .omp/agents/athena.md
+- [[Athena — Knowledge Distiller_4]] - document - .omp/agents/athena.md
+- [[Input Requirements_14]] - document - .omp/agents/athena.md
+- [[Output Format_28]] - document - .omp/agents/athena.md
+- [[Persona_8]] - document - .omp/agents/athena.md
+- [[Quality Checklist_14]] - document - .omp/agents/athena.md
+- [[Role_55]] - document - .omp/agents/athena.md
+- [[System Prompt_8]] - document - .omp/agents/athena.md
+- [[User Prompt Template_7]] - document - .omp/agents/athena.md
+- [[cheatsheet_4]] - document - .omp/agents/athena.md
+- [[show_notes_4]] - document - .omp/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 

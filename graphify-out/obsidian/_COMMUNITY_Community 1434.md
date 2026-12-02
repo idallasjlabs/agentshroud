@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1434
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_15]] - document - .agents/skills/i-chaos-engineering/SKILL.md
-- [[Skill chaos-engineering_1]] - document - .agents/skills/i-chaos-engineering/SKILL.md
+- [[.opencodeagentsoracle]] - document - .opencode/agents/oracle.md
+- [[Input Requirements_49]] - document - .opencode/agents/oracle.md
+- [[Oracle — Feedback Analyst_7]] - document - .opencode/agents/oracle.md
+- [[Output Format_64]] - document - .opencode/agents/oracle.md
+- [[Persona_43]] - document - .opencode/agents/oracle.md
+- [[Quality Checklist_49]] - document - .opencode/agents/oracle.md
+- [[Role_115]] - document - .opencode/agents/oracle.md
+- [[System Prompt_43]] - document - .opencode/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

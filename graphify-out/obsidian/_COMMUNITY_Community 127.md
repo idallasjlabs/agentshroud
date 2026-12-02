@@ -1,65 +1,58 @@
 ---
 type: community
-members: 52
+members: 45
 ---
 
 # Community 127
 
-**Members:** 52 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[.test_affected_packages_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_cve_ids()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_header()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_package_names()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_severity_counts()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_error_report_shows_error_message()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_fixed_version_shown()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_no_alert_when_registry_current()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_no_telegram_send_when_no_token()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_error_on_github_api_failure()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_false_when_checked_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_false_when_file_missing()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_false_when_file_missing()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_false_when_file_missing()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_false_when_ingested_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_false_when_sent_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_summary_without_token()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_true_when_checked_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_true_when_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_true_when_sent_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_sends_alert_when_new_cves_found()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_sends_telegram_on_success()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_short_text_passes_through_unchanged()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_status_clean_when_no_critical_high()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_status_critical_when_critical_present()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_total_vulnerability_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_trivy_error_still_sends_error_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_truncates_over_length_text()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_zero_count_severity_omitted()]] - code - gateway/tests/test_daily_cve_report.py
-- [[Background loop sends one CVE report per day at ``report_hour`` UTC.      Runs]] - rationale - gateway/security/daily_cve_report.py
-- [[Build a minimal parsed Trivy report.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Check if a Trivy report was already sent today (disk-based, secondary to _sent_d]] - rationale - gateway/security/daily_cve_report.py
-- [[Format a Trivy scan result into a Telegram-ready Markdown message.      Args]] - rationale - gateway/security/daily_cve_report.py
-- [[Keep the alerted-advisory state file out of varlog in every test.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Run a Trivy scan, format the report, and send via Telegram.      Args         b]] - rationale - gateway/security/daily_cve_report.py
-- [[TestAlreadyCheckedUpstreamToday]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestAlreadyIngestedGhsaToday]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestAlreadySentToday]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestFormatCveReport]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunAndSendCveReport]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunAndSendCveReportFailedDeliveryNotMarkedSent]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunUpstreamCveCheck]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestSendTelegramTruncation]] - code - gateway/tests/test_daily_cve_report.py
-- [[_already_sent_today()]] - code - gateway/security/daily_cve_report.py
-- [[_isolated_alert_state()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_make_error_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_make_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[cve_report_scheduler()]] - code - gateway/security/daily_cve_report.py
-- [[format_cve_report()]] - code - gateway/security/daily_cve_report.py
-- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
-- [[test_daily_cve_report.py]] - code - gateway/tests/test_daily_cve_report.py
+- [[API  Function Reference]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Anti-Patterns to Flag_11]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Architecture Decision Record (ADR)]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Changelog Entry]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Core Discipline Understand → Structure → Write → Validate]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Dependencies_1]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Document Structure]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Document-Type Patterns]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Expected output]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Expected ok]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Expected INFO Re-queued 3 jobs]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Feedback Guidelines_1]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Formatting]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[If not → escalate to field team via ops-alerts]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Output Format_36]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Production-Specific Review Checks_1]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Query the control DB]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[README — Entry Point for a Repo or Service]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Review Principles_1]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Role_67]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Role_68]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Rules_11]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Runbook — Operational Decision Tree]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Skill Code Review (CR)_1]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[Skill Technical Writer (TW)]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Skill bdd_1]] - document - docker/config/hermes/skills/i-bdd/SKILL.md
+- [[Skill cd]] - document - docker/config/hermes/skills/i-cd/SKILL.md
+- [[Skill ci]] - document - docker/config/hermes/skills/i-ci/SKILL.md
+- [[Skill gitops_1]] - document - docker/config/hermes/skills/i-gitops/SKILL.md
+- [[Skill sdlc_1]] - document - docker/config/hermes/skills/i-sdlc/SKILL.md
+- [[Skill sre_1]] - document - docker/config/hermes/skills/i-sre/SKILL.md
+- [[Validation Checklist]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Voice & Tone_1]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[What Belongs Where]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[Writing Style Rules]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding...]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[hermesskillsi-bddSKILL]] - document - docker/config/hermes/skills/i-bdd/SKILL.md
+- [[hermesskillsi-cdSKILL]] - document - docker/config/hermes/skills/i-cd/SKILL.md
+- [[hermesskillsi-ciSKILL]] - document - docker/config/hermes/skills/i-ci/SKILL.md
+- [[hermesskillsi-crSKILL]] - document - docker/config/hermes/skills/i-cr/SKILL.md
+- [[hermesskillsi-gitopsSKILL]] - document - docker/config/hermes/skills/i-gitops/SKILL.md
+- [[hermesskillsi-sdlcSKILL]] - document - docker/config/hermes/skills/i-sdlc/SKILL.md
+- [[hermesskillsi-sreSKILL]] - document - docker/config/hermes/skills/i-sre/SKILL.md
+- [[hermesskillsi-twSKILL]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}]] - document - docker/config/hermes/skills/i-tw/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,24 +62,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 368]]
-- 5 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 736]]
-- 3 edges to [[_COMMUNITY_Community 1200]]
-- 2 edges to [[_COMMUNITY_Community 1202]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 399]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 1001]]
-- 1 edge to [[_COMMUNITY_Community 1554]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
-- 1 edge to [[_COMMUNITY_Community 2208]]
-- 1 edge to [[_COMMUNITY_Community 2004]]
+- 3 edges to [[_COMMUNITY_Community 648]]
+- 1 edge to [[_COMMUNITY_Community 845]]
+- 1 edge to [[_COMMUNITY_Community 918]]
+- 1 edge to [[_COMMUNITY_Community 424]]
+- 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 847]]
+- 1 edge to [[_COMMUNITY_Community 1207]]
+- 1 edge to [[_COMMUNITY_Community 1295]]
+- 1 edge to [[_COMMUNITY_Community 1373]]
+- 1 edge to [[_COMMUNITY_Community 376]]
+- 1 edge to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 1071]]
+- 1 edge to [[_COMMUNITY_Community 333]]
+- 1 edge to [[_COMMUNITY_Community 377]]
+- 1 edge to [[_COMMUNITY_Community 650]]
+- 1 edge to [[_COMMUNITY_Community 566]]
+- 1 edge to [[_COMMUNITY_Community 609]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 992]]
+- 1 edge to [[_COMMUNITY_Community 994]]
+- 1 edge to [[_COMMUNITY_Community 537]]
+- 1 edge to [[_COMMUNITY_Community 379]]
+- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 1297]]
 
 ## Top bridge nodes
-- [[test_daily_cve_report.py]] - degree 34, connects to 12 communities
-- [[run_and_send_cve_report()]] - degree 16, connects to 4 communities
-- [[format_cve_report()]] - degree 17, connects to 2 communities
-- [[_already_sent_today()]] - degree 6, connects to 2 communities
-- [[cve_report_scheduler()]] - degree 5, connects to 2 communities
+- [[hermesskillsi-crSKILL]] - degree 42, connects to 25 communities

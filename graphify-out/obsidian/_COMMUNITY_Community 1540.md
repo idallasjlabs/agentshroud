@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 1540
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Role_210]] - document - .opencode/agents/i-session-prompt.md
-- [[Rules_42]] - document - .opencode/agents/i-session-prompt.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 1 — Survey the Repo_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 2 — Answer Six Questions_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 3 — Write SESSION_PROMPT_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 4 — Write the File_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 5 — Inject into All Three LLMs_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 6 — Confirm_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Trigger_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Workflow Survey → Draft → Inject → Confirm_5]] - document - .opencode/agents/i-session-prompt.md
-- [[i-session-prompt_3]] - document - .opencode/agents/i-session-prompt.md
+- [[AWS Agent (Athena data retrieval layer)]] - concept - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[AWS Athena  Data Lake]] - concept - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[i-data README — Data Validation (DATA-VAL)]] - document - docker/config/hermes/skills/i-data/README.md
+- [[i-data SKILL — Data Validation (DATA-VAL)]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[i-eightd README — 8D Root Cause Analysis]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[i-eightd SKILL — 8D Root Cause Analysis]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

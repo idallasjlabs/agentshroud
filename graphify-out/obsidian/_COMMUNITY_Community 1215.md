@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1215
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[MCP Tools Usage (MCPM)_1]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Purpose_56]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[README_61]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Related Skills_77]] - document - docker/config/hermes/skills/i-mcpm/README.md
-- [[Usage_79]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[container-net-diag.sh]] - code - docker/scripts/container-net-diag.sh
+- [[container-net-diag.sh script]] - code - docker/scripts/container-net-diag.sh
+- [[fail()_1]] - code - docker/scripts/container-net-diag.sh
+- [[has()]] - code - docker/scripts/container-net-diag.sh
+- [[header()]] - code - docker/scripts/container-net-diag.sh
+- [[http_test()]] - code - docker/scripts/container-net-diag.sh
+- [[info()_1]] - code - docker/scripts/container-net-diag.sh
+- [[pass()]] - code - docker/scripts/container-net-diag.sh
+- [[tcp_test()]] - code - docker/scripts/container-net-diag.sh
+- [[warn()_3]] - code - docker/scripts/container-net-diag.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1215
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-
-## Top bridge nodes
-- [[MCP Tools Usage (MCPM)_1]] - degree 5, connects to 1 community

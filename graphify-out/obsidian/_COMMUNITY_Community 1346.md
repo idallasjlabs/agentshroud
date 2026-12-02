@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 1346
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[CVE Registry — Manual Review List]] - document - scripts/cve-registry-manual-review.md
-- [[Hermes — 7 entries]] - document - scripts/cve-registry-manual-review.md
-- [[Openclaw — 168 entries]] - document - scripts/cve-registry-manual-review.md
-- [[Summary_50]] - document - scripts/cve-registry-manual-review.md
-- [[cve-registry-manual-review]] - document - scripts/cve-registry-manual-review.md
+- [[Gateway Pipeline]] - document - docs/planning/RELEASE-PLAN.md
+- [[Module Enforcement]] - document - docs/planning/RELEASE-PLAN.md
+- [[Prompt Injection Hardening]] - document - docs/planning/RELEASE-PLAN.md
+- [[v0.8.0 Watchtower — Security Fixes + Module Wiring (104 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[📊 Exit Criteria (5 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[🔧 Code Quality (2 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[🔴 P0 — Security Fixes (17 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[🟡 P1 — High Priority (8 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[🟢 P2 — Quick Wins (11 items)]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +24,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1346
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 350]]
+
+## Top bridge nodes
+- [[v0.8.0 Watchtower — Security Fixes + Module Wiring (104 items)]] - degree 6, connects to 1 community

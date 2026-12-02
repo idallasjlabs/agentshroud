@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1442
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Prove the Outcome, Never the Steps — assert on state deltas not exit codes]] - rationale - CLAUDE.md
-- [[Weekly Sunday Upgrade directive — every versioned component to latest]] - rationale - CLAUDE.md
+- [[Current model logic]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Inputs]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Model usage]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Output_6]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Overview_6]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Quick start]] - document - skills/openclaw/model-usage/SKILL.md
+- [[References_2]] - document - skills/openclaw/model-usage/SKILL.md
+- [[model-usageSKILL]] - document - skills/openclaw/model-usage/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

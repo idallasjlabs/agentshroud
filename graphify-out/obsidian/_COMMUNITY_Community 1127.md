@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1127
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_forward_middleware_allowed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_forward_middleware_blocking()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_forward_middleware_error_handling()]] - code - gateway/tests/test_main_endpoints.py
-- [[Test forward endpoint with middleware integration.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test that middleware allows requests when they pass checks.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test that middleware can block requests with HTTP 403.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[Test that middleware errors cause requests to be blocked.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[TestForwardEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[TODO Add actual script logic here]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[Convert hyphenated skill name to Title Case for display.]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[Initialize a new skill directory with template SKILL.md. Args skill_name Name…]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[Normalize a skill name to lowercase hyphen-case.]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[Skill Initializer - Creates a new skill from template Usage init_skill.py…]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[create_resource_dirs()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[init_skill()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[init_skill.py]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[main()_3]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[normalize_skill_name()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[parse_resources()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[title_case_skill_name()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1127
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 1658]]
-
-## Top bridge nodes
-- [[TestForwardEndpoint]] - degree 7, connects to 3 communities
-- [[.test_forward_middleware_blocking()]] - degree 4, connects to 2 communities
-- [[.test_forward_middleware_error_handling()]] - degree 4, connects to 2 communities

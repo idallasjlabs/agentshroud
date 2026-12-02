@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1390
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[competitive-analysis.md (bot workspace competitive-intel source of truth)]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[hermes-soul.md (Hermes system identity)]] - document - docker/config/openclaw/agents/hermes-soul.md
-- [[openclaw-identity.md (OpenClaw bot identity)]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[Config Location]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[Key Intercepted Paths]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[OpenClaw]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[Purpose_78]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[Related Notes_46]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[Role in AgentShroud]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[Version Note]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[openclaw]] - document - docs/vault/05 - Dependencies/openclaw.md
 
 ## Live Query (requires Dataview plugin)
 

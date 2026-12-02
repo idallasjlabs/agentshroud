@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1291
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
-- [[.test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
-- [[.test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
-- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
+- [[.cursoragentsi-pr]] - document - .cursor/agents/i-pr.md
+- [[Constraints_1]] - document - .cursor/agents/i-pr.md
+- [[Content Requirements_1]] - document - .cursor/agents/i-pr.md
+- [[Header_1]] - document - .cursor/agents/i-pr.md
+- [[Objective_1]] - document - .cursor/agents/i-pr.md
+- [[Role_81]] - document - .cursor/agents/i-pr.md
+- [[Safety_2]] - document - .cursor/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator_1]] - document - .cursor/agents/i-pr.md
+- [[Technical Detail_1]] - document - .cursor/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +24,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1291
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 11]]
-
-## Top bridge nodes
-- [[TestTrustProgression]] - degree 11, connects to 1 community

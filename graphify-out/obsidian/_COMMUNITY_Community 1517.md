@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1517
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[ContextGuard Bug — should_block_message() Always Returns False (monitor-only in enforce mode)]] - concept - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
-- [[Prompt Injection Threat Assessment v0.7.0 — 4-Layer Defense Analysis]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[i-bs SKILL.md (Brand Systems, referenced dependency)]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[i-ti README]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[i-ti SKILL.md (Technical Illustrator, Mermaid diagrams)]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[i-tw README]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[i-tw SKILL.md (Technical Writer)]] - document - docker/config/hermes/skills/i-tw/SKILL.md
+- [[i-ui SKILL.md (UI Engineer, CSS architecture, WCAG AA)]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[i-ux SKILL.md (UX Designer, IA, Nielsen heuristics)]] - document - docker/config/hermes/skills/i-ux/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

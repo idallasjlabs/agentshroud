@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 1379
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[API Call Structure_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Apollo — Audio Systems Producer_2]] - document - .agents/skills/apollo/SKILL.md
-- [[Audio Quality Settings_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Error Handling_2]] - document - .agents/skills/apollo/SKILL.md
-- [[Input Requirements_10]] - document - .agents/skills/apollo/SKILL.md
-- [[Output_2]] - document - .agents/skills/apollo/SKILL.md
-- [[Primary API Text-to-Dialogue_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Quality Checklist_9]] - document - .agents/skills/apollo/SKILL.md
-- [[Quick Mode Create Podcast API_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Role_39]] - document - .agents/skills/apollo/SKILL.md
-- [[SKILL]] - document - .agents/skills/apollo/SKILL.md
-- [[Script Parsing_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Technical Specification_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Voice Configuration_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Input Requirements_40]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[Oracle — Feedback Analyst_4]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[Output Format_55]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[Persona_34]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[Quality Checklist_40]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[Role_105]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[System Prompt_34]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
+- [[openclawskillsi-oracleSKILL]] - document - docker/config/openclaw/skills/i-oracle/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1419
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[OTA Promotion Gate Rationale (2026-07-27 incident)]] - rationale - scripts/promote-firmware.sh
-- [[promote-firmware.sh]] - code - scripts/promote-firmware.sh
-- [[promote-firmware.sh script]] - code - scripts/promote-firmware.sh
+- [[.test_confirm_required()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_disabled_edge_is_503()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_killed_vendor_cannot_enroll()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_owner_only()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_returns_working_code_once_and_never_logs_it()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_ttl_capped_at_900()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_vendor_must_exist_and_be_enabled()]] - code - gateway/tests/test_soc_edge.py
+- [[TestEdgeEnroll]] - code - gateway/tests/test_soc_edge.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +23,11 @@ members: 3
 TABLE source_file, type FROM #community/Community_1419
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1418]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+
+## Top bridge nodes
+- [[TestEdgeEnroll]] - degree 8, connects to 1 community
+- [[.test_owner_only()]] - degree 2, connects to 1 community

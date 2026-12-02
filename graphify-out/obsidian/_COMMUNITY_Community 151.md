@@ -1,117 +1,55 @@
 ---
 type: community
-members: 104
+members: 42
 ---
 
 # Community 151
 
-**Members:** 104 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
-- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
-- [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - rationale - gateway/ingest_api/config.py
-- [[.model_post_init()]] - code - gateway/ingest_api/config.py
-- [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_pii_sanitizer_default_enforcement()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_pii_sanitizer_mode_param()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
-- [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[AgentShroud Security Dashboard (index.html)]] - code - gateway/dashboard/index.html
-- [[Approval Queue Module Badge Icon]] - image - branding/icons/modules/approval-queue-256x256.png
-- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[AuditExportConfig]] - code - gateway/ingest_api/config.py
-- [[Background mtime-poll watcher reload the config when the file changes.      Pol]] - rationale - gateway/ingest_api/config.py
-- [[CI has no real agentshroud.yaml (gitignored, per-deployment secret     config) —]] - rationale - gateway/tests/conftest.py
-- [[Configuration for compliance audit export functionality.]] - rationale - gateway/ingest_api/config.py
-- [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.]] - rationale - gateway/ingest_api/config.py
-- [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[FastAPI_1]] - code - gateway/ingest_api/lifespan.py
-- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
-- [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[GatewayConfig_3]] - code - gateway/tests/test_config_hot_reload.py
-- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Log warnings for any core modules running in monitor mode.]] - rationale - gateway/ingest_api/config.py
-- [[MFAGuard.verify()]] - code - gateway/security/mfa_guard.py
-- [[Path_3]] - code - gateway/ingest_api/config.py
-- [[Path_27]] - code - gateway/tests/test_config_hot_reload.py
-- [[README_127]] - document - gateway/README.md
-- [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.]] - rationale - gateway/ingest_api/config.py
-- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Resolve the config file path using the same search order as load_config().]] - rationale - gateway/ingest_api/config.py
-- [[Return module mode, respecting the global permissive override.]] - rationale - gateway/ingest_api/config.py
-- [[Return the file mtime, or -1.0 if the file is missing (treated as no-op).]] - rationale - gateway/ingest_api/config.py
-- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
-- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that PII sanitizer defaults to redact action.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
-- [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
-- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
-- [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[_default_mtime()]] - code - gateway/ingest_api/config.py
-- [[_ensure_agentshroud_config_resolvable()]] - code - gateway/tests/conftest.py
-- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
-- [[_load()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_write()]] - code - gateway/tests/test_config_hot_reload.py
-- [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
-- [[check_monitor_mode_warnings()]] - code - gateway/ingest_api/config.py
-- [[config.py]] - code - gateway/ingest_api/config.py
-- [[config_watcher()]] - code - gateway/ingest_api/config.py
-- [[get_module_mode()]] - code - gateway/ingest_api/config.py
-- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
-- [[ledger.py]] - code - gateway/ingest_api/ledger.py
-- [[lifespan()_1]] - code - gateway/ingest_api/lifespan.py
-- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
-- [[queue.py]] - code - gateway/approval_queue/queue.py
-- [[reload_config()]] - code - gateway/ingest_api/config.py
-- [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[resolve_config_path()]] - code - gateway/ingest_api/config.py
-- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
-- [[state.py]] - code - gateway/ingest_api/state.py
-- [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_enforce_defaults.py]] - code - gateway/tests/test_enforce_defaults.py
-- [[test_field_partition_is_disjoint_and_covers_model()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_applies_valid_change()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_missing_file_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_no_reloadable_field_changed()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_rejects_invalid_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_resolve_config_path_explicit_and_env()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_ignores_missing_file()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_reloads_on_mtime_change()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_stops_on_event()]] - code - gateway/tests/test_config_hot_reload.py
-- [[verify.sh]] - code - gateway/verify.sh
-- [[verify.sh script]] - code - gateway/verify.sh
+- [[Feedback Guidelines_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[GSDE&G Development Master Checklist (MC)_2]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Hermes — Reference Verifier_7]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Input Requirements_55]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[MCP Tools Usage (MCPM)_2]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Output Format_81]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[Output Format_82]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Persona_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Production-Specific Review Checks_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[Purpose_164]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Purpose_165]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Purpose_166]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Quality Checklist_53]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Related Skills_107]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Related Skills_108]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Related Skills_109]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Review Principles_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[Role_186]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[Role_187]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Skill Code Review (CR)_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[Skill cd_7]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
+- [[Skill ci_7]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
+- [[Skill devsecops_7]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
+- [[Skill gitops_7]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
+- [[Skill kaizen_7]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
+- [[Skill kanban_7]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
+- [[System Prompt_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Usage_120]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Usage_121]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Usage_122]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[macOS System Administrator (MAC)_1]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[openclawskillsi-cdSKILL]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
+- [[openclawskillsi-ciSKILL]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
+- [[openclawskillsi-crSKILL]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[openclawskillsi-devsecopsSKILL]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
+- [[openclawskillsi-gitopsSKILL]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
+- [[openclawskillsi-hermesSKILL]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[openclawskillsi-kaizenSKILL]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
+- [[openclawskillsi-kanbanSKILL]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
+- [[openclawskillsi-macREADME]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[openclawskillsi-mcREADME]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[openclawskillsi-mcpmREADME]] - document - docker/config/openclaw/skills/i-mcpm/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -121,104 +59,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_Community 7]]
-- 21 edges to [[_COMMUNITY_Community 26]]
-- 21 edges to [[_COMMUNITY_Community 84]]
-- 11 edges to [[_COMMUNITY_Community 30]]
-- 10 edges to [[_COMMUNITY_Community 229]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 254]]
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 181]]
-- 7 edges to [[_COMMUNITY_Community 120]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 684]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 590]]
-- 4 edges to [[_COMMUNITY_Community 436]]
-- 4 edges to [[_COMMUNITY_Community 205]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 206]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 707]]
-- 3 edges to [[_COMMUNITY_Community 431]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 220]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 575]]
-- 3 edges to [[_COMMUNITY_Community 978]]
-- 2 edges to [[_COMMUNITY_Community 890]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_Community 1278]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 383]]
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 2 edges to [[_COMMUNITY_Community 216]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 368]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 379]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 262]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1016]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 595]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 507]]
-- 1 edge to [[_COMMUNITY_Community 842]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 1352]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 943]]
-- 1 edge to [[_COMMUNITY_Community 2154]]
-- 1 edge to [[_COMMUNITY_Community 396]]
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 1002]]
-- 1 edge to [[_COMMUNITY_Community 2030]]
-- 1 edge to [[_COMMUNITY_Community 390]]
-- 1 edge to [[_COMMUNITY_Community 659]]
-- 1 edge to [[_COMMUNITY_Community 626]]
+- 3 edges to [[_COMMUNITY_Community 651]]
+- 2 edges to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 1464]]
+- 1 edge to [[_COMMUNITY_Community 1692]]
+- 1 edge to [[_COMMUNITY_Community 1693]]
+- 1 edge to [[_COMMUNITY_Community 1696]]
+- 1 edge to [[_COMMUNITY_Community 1697]]
+- 1 edge to [[_COMMUNITY_Community 1688]]
+- 1 edge to [[_COMMUNITY_Community 1689]]
+- 1 edge to [[_COMMUNITY_Community 1691]]
+- 1 edge to [[_COMMUNITY_Community 1695]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 315]]
+- 1 edge to [[_COMMUNITY_Community 381]]
+- 1 edge to [[_COMMUNITY_Community 538]]
+- 1 edge to [[_COMMUNITY_Community 610]]
+- 1 edge to [[_COMMUNITY_Community 652]]
+- 1 edge to [[_COMMUNITY_Community 696]]
+- 1 edge to [[_COMMUNITY_Community 741]]
+- 1 edge to [[_COMMUNITY_Community 850]]
+- 1 edge to [[_COMMUNITY_Community 920]]
+- 1 edge to [[_COMMUNITY_Community 851]]
+- 1 edge to [[_COMMUNITY_Community 1146]]
+- 1 edge to [[_COMMUNITY_Community 1211]]
+- 1 edge to [[_COMMUNITY_Community 1298]]
+- 1 edge to [[_COMMUNITY_Community 1213]]
+- 1 edge to [[_COMMUNITY_Community 1299]]
+- 1 edge to [[_COMMUNITY_Community 853]]
+- 1 edge to [[_COMMUNITY_Community 997]]
 
 ## Top bridge nodes
-- [[lifespan.py]] - degree 133, connects to 73 communities
-- [[lifespan()_1]] - degree 84, connects to 51 communities
-- [[state.py]] - degree 37, connects to 23 communities
-- [[config.py]] - degree 42, connects to 13 communities
-- [[_DropInvalidHTTPRequestFilter]] - degree 15, connects to 8 communities
+- [[openclawskillsi-crSKILL]] - degree 43, connects to 29 communities

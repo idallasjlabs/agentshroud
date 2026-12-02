@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1525
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[emergency-rollback.sh]] - code - scripts/emergency-rollback.sh
-- [[emergency-rollback.sh script]] - code - scripts/emergency-rollback.sh
+- [[Active]] - document - docs/planning/README.md
+- [[Historic  archive]] - document - docs/planning/README.md
+- [[How to add a plan]] - document - docs/planning/README.md
+- [[Layout]] - document - docs/planning/README.md
+- [[What does NOT live here]] - document - docs/planning/README.md
+- [[`docsplanning` — Index]] - document - docs/planning/README.md
+- [[planningREADME]] - document - docs/planning/README.md
 
 ## Live Query (requires Dataview plugin)
 

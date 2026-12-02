@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1513
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[bspesp-bsp.h stub (playback state test)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
-- [[iot_button.h stub (playback state test)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
+- [[Feedback Guidelines_4]] - document - .github/agents/i-cr.agent.md
+- [[Output Format_67]] - document - .github/agents/i-cr.agent.md
+- [[Production-Specific Review Checks_4]] - document - .github/agents/i-cr.agent.md
+- [[Review Principles_4]] - document - .github/agents/i-cr.agent.md
+- [[Role_123]] - document - .github/agents/i-cr.agent.md
+- [[Skill Code Review (CR)_4]] - document - .github/agents/i-cr.agent.md
+- [[i-cr.agent]] - document - .github/agents/i-cr.agent.md
 
 ## Live Query (requires Dataview plugin)
 

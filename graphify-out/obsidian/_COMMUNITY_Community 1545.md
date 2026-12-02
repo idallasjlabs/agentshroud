@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 1545
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[verify-greeter-state.sh]] - code - scripts/verify-greeter-state.sh
-- [[verify-greeter-state.sh script]] - code - scripts/verify-greeter-state.sh
+- [[appendLog()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[browserFetch()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[fs_3]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[hermesskillsi-browserbrowse.js]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[path_3]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[{ chromium }_1]] - code - docker/config/hermes/skills/i-browser/browse.js
 
 ## Live Query (requires Dataview plugin)
 

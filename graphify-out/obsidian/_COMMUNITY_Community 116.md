@@ -1,68 +1,61 @@
 ---
 type: community
-members: 55
+members: 48
 ---
 
 # Community 116
 
-**Members:** 55 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[.__init__()_149]] - code - gateway/tests/test_a2a_proxy.py
-- [[.__init__()_151]] - code - gateway/tests/test_a2a_proxy.py
-- [[.forward()_2]] - code - gateway/tests/test_a2a_proxy.py
-- [[A SendMessage containing PII must have it redacted in what's forwarded     to He]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A filedata Part must not be silently dropped or mis-scanned as text —     it's]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A freshly-constructed, un-set result must default to blocked, not     allowed —]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A message with MULTIPLE text parts must not leave a second, unredacted     text]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A2APolicyEngine_3]] - code - gateway/tests/test_a2a_proxy.py
-- [[A2AProxy_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[An unparseable request must be rejected through the same     process_inbound_req]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[GET .well-knownagent-card.json must pass through with NO authpeer     require]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts     both f]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Token comparison must not leak timing information — same guarantee as     Hermes]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
-- [[_StubForwarder]] - code - gateway/tests/test_a2a_proxy.py
-- [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
-- [[_jsonrpc()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[forwarder()]] - code - gateway/tests/test_a2a_proxy.py
-- [[proxy()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_agent_card_discovery_is_never_policy_gated()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_agent_card_discovery_is_still_audited()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_concatenates_text_parts()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_empty_message_returns_empty_string()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_flags_binary_parts_without_scanning_them()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_handles_missing_parts_key()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_skips_non_dict_entries_in_parts()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_accepts_legacy_path_style_method_alias()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_extracts_callback_url_from_set_push_config()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_extracts_method_and_task_id_from_send_message()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_extracts_task_id_from_get_task()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_missing_method_field_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_non_dict_body_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_tolerates_non_dict_params()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_unknown_method_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_malformed_body_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_task_ownership_violation_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_unknown_token_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_proxy_result_defaults_are_safe()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_redact_message_text_clears_all_text_parts_not_just_the_first()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_from_known_bearer_token()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_malformed_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_missing_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_unknown_token_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_uses_constant_time_comparison()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_whitespace_only_token_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
+- [[._line_at()]] - code - gateway/security/skill_guard.py
+- [[.test_1password_env_dump_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_absolute_system_path_write_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_at_limit_file_scans_normally()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_base64_exec_payload_blocks()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_binary_content_is_scanned_not_crash()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_clean_skill_allows()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_clean_skill_tree_allows()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_crypto_miner_indicator_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_curl_pipe_to_shell_blocks()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_empty_content_allows()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_eval_of_decoded_blocks()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_large_opaque_base64_blob_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_line_at_out_of_range_returns_empty()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_manifest_all_tools_wildcard_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_manifest_disable_approval_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_manifest_sudo_command_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_normal_relative_import_no_false_positive()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_oversized_file_blocks()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_reads_aws_credentials_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_reads_env_secrets_file_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_reads_ssh_private_key_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_requests_post_to_external_host_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_reverse_shell_indicator_blocks()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_scan_rejects_non_string_content()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_severity_ordering()_1]] - code - gateway/tests/test_skill_guard.py
+- [[.test_single_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_subprocess_shell_true_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_tree_blocks_on_any_critical()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_tree_flags_on_medium()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_urllib_urlopen_flags()]] - code - gateway/tests/test_skill_guard.py
+- [[.test_wget_pipe_sh_blocks()]] - code - gateway/tests/test_skill_guard.py
+- [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - rationale - gateway/security/skill_guard.py
+- [[Scan skill  MCP  agent-definition payloads for supply-chain risk. Usage…]] - rationale - gateway/security/skill_guard.py
+- [[Severity_1]] - code - gateway/security/skill_guard.py
+- [[SkillGuard]] - code - gateway/security/skill_guard.py
+- [[TestAggregation]] - code - gateway/tests/test_skill_guard.py
+- [[TestCleanSkill]] - code - gateway/tests/test_skill_guard.py
+- [[TestExecOfDownload]] - code - gateway/tests/test_skill_guard.py
+- [[TestExfiltration]] - code - gateway/tests/test_skill_guard.py
+- [[TestKnownMalicious]] - code - gateway/tests/test_skill_guard.py
+- [[TestObfuscation]] - code - gateway/tests/test_skill_guard.py
+- [[TestOversizedUnscannable]] - code - gateway/tests/test_skill_guard.py
+- [[TestPathTraversal]] - code - gateway/tests/test_skill_guard.py
+- [[TestPrivilegeEscalation_1]] - code - gateway/tests/test_skill_guard.py
+- [[TestSecretAccess]] - code - gateway/tests/test_skill_guard.py
+- [[_finding_categories()]] - code - gateway/tests/test_skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,13 +65,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 307]]
-- 14 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 947]]
+- 15 edges to [[_COMMUNITY_Community 300]]
+- 14 edges to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1250]]
 
 ## Top bridge nodes
-- [[test_a2a_proxy.py]] - degree 50, connects to 3 communities
-- [[A2AProxy_1]] - degree 27, connects to 3 communities
-- [[_StubForwarder]] - degree 26, connects to 3 communities
-- [[_StubAuditStore]] - degree 12, connects to 3 communities
-- [[A2APolicyEngine_3]] - degree 10, connects to 3 communities
+- [[SkillGuard]] - degree 51, connects to 4 communities
+- [[Severity_1]] - degree 12, connects to 3 communities
+- [[_finding_categories()]] - degree 25, connects to 2 communities
+- [[TestAggregation]] - degree 12, connects to 2 communities
+- [[TestCleanSkill]] - degree 7, connects to 2 communities

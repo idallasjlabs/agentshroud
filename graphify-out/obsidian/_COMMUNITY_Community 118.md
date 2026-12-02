@@ -1,68 +1,60 @@
 ---
 type: community
-members: 55
+members: 47
 ---
 
 # Community 118
 
-**Members:** 55 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[1. Summary line_4]] - document - reports/upgrade-2026-10-04.md
-- [[2. Environment mapping_4]] - document - reports/upgrade-2026-10-04.md
-- [[3. Upgrade table (discovery 2026-10-04 030x EDT, `scriptsdiscover_upstream_versions.py --json`)]] - document - reports/upgrade-2026-10-04.md
-- [[4. Security findings (in progress)]] - document - reports/upgrade-2026-10-04.md
-- [[5. Verification evidence_5]] - document - reports/upgrade-2026-10-04.md
-- [[6. Breaking changes  manual follow-ups_5]] - document - reports/upgrade-2026-10-04.md
-- [[7. Rollback]] - document - reports/upgrade-2026-10-04.md
-- [[8. Time]] - document - reports/upgrade-2026-10-04.md
-- [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
-- [[Baseline phase logs PASS with 0 images captured]] - concept - reports/upgrade-2026-09-22.md
-- [[CVE triage running-version gap (98 advisories, 9 registries untriageable)]] - concept - reports/upgrade-2026-09-22.md
-- [[CVE-2026-102268 PyJWT HMAC forgery (Hermes image)]] - concept - reports/upgrade-2026-10-04.md
-- [[Colima data disk mntlima-colima 100% full (ENOSPC crash loops)]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
-- [[Colima docker-socket forward death under load]] - concept - reports/upgrade-2026-09-20-dev.md
-- [[Dev Colima VM loses all HTTPS egress]] - concept - reports/upgrade-2026-10-11.md
-- [[Devprod account split (agentshroud-bot vs ijefferson.admin)]] - concept - reports/upgrade-2026-09-20-dev.md
-- [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - rationale - reports/upgrade-2026-09-24.md
-- [[Exit 50 build failed and rollback failed (stack may be degraded)]] - concept - reports/upgrade-2026-09-22.md
-- [[Host memory pressure on marvin (near-OOM, 90%+ swap)]] - concept - reports/upgrade-2026-09-21.md
-- [[Host network filter blocking Homebrew PythonNode outbound]] - concept - reports/upgrade-2026-09-20-dev.md
-- [[Lima ssh.config lacks keepalive directives]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
-- [[Local Trivy scan failures (DB mirror timeouts, local-image 401 fallback)]] - concept - reports/upgrade-2026-09-22.md
-- [[No-op gate false negative baseline captured after pin commits]] - concept - reports/upgrade-2026-09-25.md
-- [[Prod promotion blocked dev tested an unmerged branch]] - concept - reports/upgrade-2026-10-11.md
-- [[Refuse to build with uncommitted changes in build context]] - rationale - reports/upgrade-2026-09-22.md
-- [[Running dev images predate committed Dockerfile bumps]] - concept - reports/upgrade-2026-09-23.md
-- [[S14 Hermes run-standalone.sh image tag falls back to dockerversions.env, not 'latest']] - concept - tests/startup_smoke/test_bot_boot_static.sh
-- [[SCRUM-185 (9-registry triage gap ticket)]] - concept - reports/upgrade-2026-10-04.md
-- [[SUNDAY_BUILD_VIA_VM=1 detached in-VM build]] - rationale - reports/upgrade-2026-09-23-20260923-1400.md
-- [[Scan gate crashed on 0-CRITICAL images (grep -o under pipefail)]] - concept - reports/upgrade-2026-09-25.md
-- [[Shared working-tree collision between concurrent sessions]] - rationale - reports/upgrade-2026-09-21.md
-- [[Sunday Upgrade 2026-10-04 — DEV run (agentshroud-bot, 0300 ET)]] - document - reports/upgrade-2026-10-04.md
-- [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - rationale - scripts/discover_upstream_versions.py
-- [[Vendor supply-chain freshness gate (npm min-release-age  uv exclude-newer)]] - rationale - reports/upgrade-2026-09-21.md
-- [[Verify the executable line, not the commit message]] - rationale - reports/upgrade-2026-09-21.md
-- [[_read_running_version_str]] - code - scripts/triage-cve-mitigations.py
-- [[check-version-pins-parity.sh]] - code - scripts/check-version-pins-parity.sh
-- [[check-version-pins-parity.sh script]] - code - scripts/check-version-pins-parity.sh
-- [[dev-result-date.json dev-prod handoff contract]] - concept - reports/upgrade-2026-09-21.md
-- [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
-- [[dockerversions.env version pins_1]] - code - prompts/sunday-upgrade.md
-- [[dockerd self-DoS on unpruned dangling image backlog (782-1240 images)]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
-- [[falcoctl 0.14.2 requires Go = 1.27 (GOTOOLCHAIN=local)]] - concept - reports/upgrade-2026-09-22.md
-- [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
-- [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
-- [[scriptsupdate-conduit-push.sh (Conduit plugin conduit_push)]] - code - prompts/sunday-upgrade.md
-- [[upgrade-2026-09-20-dev]] - document - reports/upgrade-2026-09-20-dev.md
-- [[upgrade-2026-09-21]] - document - reports/upgrade-2026-09-21.md
-- [[upgrade-2026-09-22]] - document - reports/upgrade-2026-09-22.md
-- [[upgrade-2026-09-23-20260923-1400]] - document - reports/upgrade-2026-09-23-20260923-1400.md
-- [[upgrade-2026-09-23]] - document - reports/upgrade-2026-09-23.md
-- [[upgrade-2026-09-25]] - document - reports/upgrade-2026-09-25.md
-- [[upgrade-2026-10-04]] - document - reports/upgrade-2026-10-04.md
-- [[upgrade-2026-10-11]] - document - reports/upgrade-2026-10-11.md
-- [[versions.env]] - document - docker/versions.env
+- [[Additional Dev Tools]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Bot Account (Manual Setup Required)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Bot Account (You Do This Manually)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Clone Repo on Pi]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Clone Repo on Pi_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Cost Estimate]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Cost Estimate_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Current System Profile]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Current System Profile_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Docker & Docker Compose]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Docker Test]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Git Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[GitHub Integration Test]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Important Notes_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Next Steps After Setup]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Node.js (for OpenClaw & AgentShroud)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Performance Test]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 10 Validation Checklist]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 10 Validation Checklist_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 1 OS Hardening & Cleanup]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 1 OS Hardening & Cleanup_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 2 Development Tools]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 3 GitHub Setup]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 3 GitHub Setup_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 4 Project Structure]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 4 Project Structure_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 5 CICD Pipeline (GitHub Actions)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 5 CICD Pipeline (GitHub Actions)_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 6 Docker Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 6 Docker Configuration_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 7 Secret Management]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 7 Secret Management_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 8 Monitoring & Observability]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 8 Monitoring & Observability_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 9 OpenClaw Agent Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 9 OpenClaw Agent Configuration_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Python (for testing tools)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Repo Access]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Repo Access_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[SSH Hardening]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[SSH Hardening_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Snap Cleanup (Free Resources)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Snap Cleanup (Free Resources)_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[System Updates]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[System Updates_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[System Verification]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,29 +64,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 1924]]
-- 13 edges to [[_COMMUNITY_Community 126]]
-- 9 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 1196]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 506]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 420]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 227]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 1407]]
-- 1 edge to [[_COMMUNITY_Community 1261]]
-- 1 edge to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 902]]
-- 1 edge to [[_COMMUNITY_Community 984]]
-- 1 edge to [[_COMMUNITY_Community 1922]]
-- 1 edge to [[_COMMUNITY_Community 1923]]
-- 1 edge to [[_COMMUNITY_Community 1781]]
+- 1 edge to [[_COMMUNITY_Community 508]]
+- 1 edge to [[_COMMUNITY_Community 1475]]
+- 1 edge to [[_COMMUNITY_Community 1559]]
+- 1 edge to [[_COMMUNITY_Community 1558]]
+- 1 edge to [[_COMMUNITY_Community 1560]]
 
 ## Top bridge nodes
-- [[discover_upstream_versions.py]] - degree 21, connects to 6 communities
-- [[upgrade-2026-09-21]] - degree 16, connects to 4 communities
-- [[upgrade-2026-09-25]] - degree 11, connects to 4 communities
-- [[upgrade-2026-09-22]] - degree 13, connects to 3 communities
-- [[upgrade-2026-09-23-20260923-1400]] - degree 10, connects to 3 communities
+- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]] - degree 30, connects to 5 communities

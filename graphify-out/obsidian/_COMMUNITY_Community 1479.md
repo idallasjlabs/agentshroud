@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1479
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[APPROVAL_ITEMS entity]] - concept - docs/diagrams/images/diagram-08-erd.svg
-- [[LEDGER entity (id, timestamp, source, content_hash, original_content_hash, sanitized, size, redaction_count, redaction_types, forwarded_to, content_type, metadata, created_at, expires_at)]] - concept - docs/diagrams/images/diagram-08-erd.svg
+- [[Integration_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Purpose_83]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Related Notes_54]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Usage_28]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[What It Checks]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[gitleaks.toml_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[gitleaks.toml]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
 
 ## Live Query (requires Dataview plugin)
 

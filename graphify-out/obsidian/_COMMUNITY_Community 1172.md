@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1172
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_ssh_runner_none_streams()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_ssh_runner_uses_subprocess()]] - code - gateway/tests/test_multi_host_test.py
-- [[HostRunner]] - code - gateway/tools/multi_host_test.py
-- [[Return a HostRunner that executes the command on the host over SSH.      SSH con]] - rationale - gateway/tools/multi_host_test.py
-- [[TestSshRunner]] - code - gateway/tests/test_multi_host_test.py
-- [[ssh_runner()]] - code - gateway/tools/multi_host_test.py
+- [[._setup_proxy_with_capture()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_alert_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_escalated_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_at_suspended_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_collab_notified_only_once_per_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_no_collab_notice_below_alert()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_owner_also_notified_on_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Owner should receive an escalation notice on the 3rd block.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[TestCollabLockdownNotifications]] - code - gateway/tests/test_progressive_lockdown.py
+- [[The 4th block stays at ALERT but must NOT fire a second notification.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Verify _quarantine_blocked_message sends threshold warnings to the collaborator.]] - rationale - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 973]]
-- 2 edges to [[_COMMUNITY_Community 514]]
-- 2 edges to [[_COMMUNITY_Community 785]]
-- 1 edge to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 886]]
+- 2 edges to [[_COMMUNITY_Community 361]]
+- 1 edge to [[_COMMUNITY_Community 715]]
 
 ## Top bridge nodes
-- [[ssh_runner()]] - degree 7, connects to 3 communities
-- [[TestSshRunner]] - degree 6, connects to 3 communities
-- [[HostRunner]] - degree 3, connects to 2 communities
+- [[TestCollabLockdownNotifications]] - degree 9, connects to 1 community
+- [[._setup_proxy_with_capture()]] - degree 9, connects to 1 community

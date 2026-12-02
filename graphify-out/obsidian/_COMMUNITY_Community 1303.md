@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1303
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Guardrails_13]] - document - .cursor/agents/i-crpr.md
-- [[Invocation_7]] - document - .cursor/agents/i-crpr.md
-- [[Role_85]] - document - .cursor/agents/i-crpr.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 0 — Pre-flight checks_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 1 — Check for an in-progress merge_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 2 — Merge without committing_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 3 — Audit the pending merge_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 3a — Present and resolve confirmed regressions_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 3b — Re-audit to confirm clean_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 3c — Commit the merge_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 4 — Push the branch_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 5 — Generate the PR description_2]] - document - .cursor/agents/i-crpr.md
-- [[Step 6 — Create the PR_2]] - document - .cursor/agents/i-crpr.md
-- [[i-crpr_1]] - document - .cursor/agents/i-crpr.md
+- [[AgentShroud Bot (@agentshroud_bot) — Autonomous Agent (Prod)]] - concept - docs/diagrams/images/diagram-21-team-structure.svg
+- [[ChatGPT Codex — QA  Support Engineer  Tertiary Developer]] - concept - docs/diagrams/images/diagram-21-team-structure.svg
+- [[ChatGPTCodex — TertiaryQA Support Engineer (cannot direct Claude)]] - image - docs/diagrams/images/diagram-21-team-structure.png
+- [[Claude Code (claude-sonnet-4-6) — Lead Engineer  Primary Developer]] - concept - docs/diagrams/images/diagram-21-team-structure.svg
+- [[Gemini CLI — SecondaryTest Engineer (cannot direct Claude)]] - image - docs/diagrams/images/diagram-21-team-structure.png
+- [[Gemini CLI — Test Engineer  Secondary Developer]] - concept - docs/diagrams/images/diagram-21-team-structure.svg
+- [[Isaiah Jefferson (Product Owner  Architect  PM  Operator)]] - concept - docs/diagrams/images/diagram-21-team-structure.svg
+- [[Isaiah Jefferson — Product OwnerArchitectPMOperator]] - image - docs/diagrams/images/diagram-21-team-structure.png
+- [[TeamAgent Role Structure Diagram]] - image - docs/diagrams/images/diagram-21-team-structure.png
 
 ## Live Query (requires Dataview plugin)
 

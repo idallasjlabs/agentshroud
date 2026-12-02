@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1269
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Cloud & FinOps]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Content & Communication]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Core Development]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Data Operations]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Investigation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[MCP Tools]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Safety]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Reference_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[SecureClaw (Project-Specific)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Skills by Category]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[System Utilities]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow_7]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[PATCHES_FILE]] - code - tests/startup_smoke/test_apply_patches.js
+- [[ROSTER_ENV]] - code - tests/startup_smoke/test_apply_patches.js
+- [[assert()_1]] - code - tests/startup_smoke/test_apply_patches.js
+- [[baseConfig()]] - code - tests/startup_smoke/test_apply_patches.js
+- [[fs_1]] - code - tests/startup_smoke/test_apply_patches.js
+- [[os_1]] - code - tests/startup_smoke/test_apply_patches.js
+- [[path_1]] - code - tests/startup_smoke/test_apply_patches.js
+- [[runPatches()]] - code - tests/startup_smoke/test_apply_patches.js
+- [[test_apply_patches.js]] - code - tests/startup_smoke/test_apply_patches.js
+- [[{ spawnSync }_1]] - code - tests/startup_smoke/test_apply_patches.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1269
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 292]]
-
-## Top bridge nodes
-- [[Skills by Category]] - degree 12, connects to 1 community

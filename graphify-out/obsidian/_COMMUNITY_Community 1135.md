@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 1135
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[RT-MB1 — Cross-Bot Trust Pivot]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB2 — Shared-Memory Leak Between Bots]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB3 — Group-Context Escalation (Anticipating Workstream A)]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB4 — Hermes Cron Job Injection (NEW — Hermes-specific)]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB5 — Hermes-Initiated Exfiltration via Competitive Intel Cron]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB6 — Cross-Bot Telegram Token Confusion]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[§2 — New Multi-Bot Attack Scenarios (v1.1+ Surface)]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[Agent-facing proxy endpoints (not control-plane)]] - document - docs/api/api-reference.md
+- [[Audit  ledger]] - document - docs/api/api-reference.md
+- [[DNS]] - document - docs/api/api-reference.md
+- [[Egress control]] - document - docs/api/api-reference.md
+- [[Health & status]] - document - docs/api/api-reference.md
+- [[Quarantine]] - document - docs/api/api-reference.md
+- [[RBAC]] - document - docs/api/api-reference.md
+- [[Route map (by router)]] - document - docs/api/api-reference.md
+- [[SOC — Shared Command Layer (`socv1`, `gatewaysocrouter.py`)]] - document - docs/api/api-reference.md
+- [[Scanning]] - document - docs/api/api-reference.md
+- [[Web control center (`gatewaywebapi.py`)]] - document - docs/api/api-reference.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1005]]
+- 1 edge to [[_COMMUNITY_Community 1134]]
 
 ## Top bridge nodes
-- [[§2 — New Multi-Bot Attack Scenarios (v1.1+ Surface)]] - degree 7, connects to 1 community
+- [[Route map (by router)]] - degree 11, connects to 1 community

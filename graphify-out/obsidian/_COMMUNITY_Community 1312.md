@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1312
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_2]] - document - .cursor/agents/sec-defense.md
-- [[Audit Procedure_2]] - document - .cursor/agents/sec-defense.md
-- [[Critical Rules_7]] - document - .cursor/agents/sec-defense.md
-- [[Heat Map Legend_2]] - document - .cursor/agents/sec-defense.md
-- [[Infrastructure_4]] - document - .cursor/agents/sec-defense.md
-- [[Loss Categories_2]] - document - .cursor/agents/sec-defense.md
-- [[Methodology_2]] - document - .cursor/agents/sec-defense.md
-- [[Output Format_39]] - document - .cursor/agents/sec-defense.md
-- [[Phase 1 Code-Level Module Audit_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 2 Heat Map Reconstruction_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 3 Integration Gap Analysis_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 4 Configuration Audit_2]] - document - .cursor/agents/sec-defense.md
-- [[Phase 5 Steve Hay's Specific Probes_2]] - document - .cursor/agents/sec-defense.md
-- [[Unsafe Control Actions (UCAs)_2]] - document - .cursor/agents/sec-defense.md
-- [[sec-defense_1]] - document - .cursor/agents/sec-defense.md
+- [[AGENTSHROUD_MODE_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[AGENTSHROUD_MODE]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Affected Modules]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Behavior_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Description_4]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Related Notes_38]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Startup Warnings]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Usage_25]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
+- [[Values_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
 
 ## Live Query (requires Dataview plugin)
 

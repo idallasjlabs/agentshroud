@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1338
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_5]] - document - .opencode/agents/sad.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_5]] - document - .opencode/agents/sad.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_5]] - document - .opencode/agents/sad.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_5]] - document - .opencode/agents/sad.md
-- [[SECTION 13 — QUICK REFERENCE CARD_5]] - document - .opencode/agents/sad.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_5]] - document - .opencode/agents/sad.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_5]] - document - .opencode/agents/sad.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_5]] - document - .opencode/agents/sad.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_5]] - document - .opencode/agents/sad.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_5]] - document - .opencode/agents/sad.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_5]] - document - .opencode/agents/sad.md
-- [[SECTION 8 — DATA FLOW_5]] - document - .opencode/agents/sad.md
-- [[SECTION 9 — ERROR CATALOG_5]] - document - .opencode/agents/sad.md
-- [[System Audit & Documentation_5]] - document - .opencode/agents/sad.md
-- [[sad_3]] - document - .opencode/agents/sad.md
+- [[.ompagentsi-gg]] - document - .omp/agents/i-gg.md
+- [[Branch Naming_3]] - document - .omp/agents/i-gg.md
+- [[Commit Messages  (Conventional Commits)_3]] - document - .omp/agents/i-gg.md
+- [[Emergency Hotfix_10]] - document - .omp/agents/i-gg.md
+- [[Mandatory Workflow  (10 steps)_3]] - document - .omp/agents/i-gg.md
+- [[Protected Branch_3]] - document - .omp/agents/i-gg.md
+- [[REFUSE These_3]] - document - .omp/agents/i-gg.md
+- [[Role_88]] - document - .omp/agents/i-gg.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)_3]] - document - .omp/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)
 

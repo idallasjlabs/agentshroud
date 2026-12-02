@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1534
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[test-system.sh]] - code - docker/scripts/test-system.sh
-- [[test-system.sh script]] - code - docker/scripts/test-system.sh
+- [[Acceptance]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[B.1 — Lock the lead 26+ modules]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[B.2 — Strengthen the report pipeline itself]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Source of truth_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Tests to add]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Workstream B — Security features from competitive intel]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Workstream B Security Features from Competitive Intel]] - concept - docs/planning/v1.2/v1.2.0-master-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,13 @@ members: 2
 TABLE source_file, type FROM #community/Community_1534
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 826]]
+- 2 edges to [[_COMMUNITY_Community 1353]]
+- 1 edge to [[_COMMUNITY_Community 1084]]
+
+## Top bridge nodes
+- [[Workstream B Security Features from Competitive Intel]] - degree 7, connects to 3 communities
+- [[Workstream B — Security features from competitive intel]] - degree 6, connects to 1 community
+- [[Source of truth_1]] - degree 4, connects to 1 community

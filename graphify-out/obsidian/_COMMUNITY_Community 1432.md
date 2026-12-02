@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1432
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_10]] - document - .agents/skills/i-agile/SKILL.md
-- [[Skill agile_1]] - document - .agents/skills/i-agile/SKILL.md
+- [[.opencodeagentshermes]] - document - .opencode/agents/hermes.md
+- [[Hermes — Reference Verifier_6]] - document - .opencode/agents/hermes.md
+- [[Input Requirements_47]] - document - .opencode/agents/hermes.md
+- [[Output Format_62]] - document - .opencode/agents/hermes.md
+- [[Persona_41]] - document - .opencode/agents/hermes.md
+- [[Quality Checklist_47]] - document - .opencode/agents/hermes.md
+- [[Role_113]] - document - .opencode/agents/hermes.md
+- [[System Prompt_41]] - document - .opencode/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

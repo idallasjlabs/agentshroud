@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1533
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[set-model.sh]] - code - docker/scripts/set-model.sh
-- [[set-model.sh script]] - code - docker/scripts/set-model.sh
+- [[7. Pi-hole DNS Security Layer (Built-In)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[AgentShroud Web Console Integration]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Architecture]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Configuration_1]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Default Blocklists (Auto-Updated)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Deliverables]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Design Philosophy]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1533
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 350]]
+
+## Top bridge nodes
+- [[7. Pi-hole DNS Security Layer (Built-In)]] - degree 7, connects to 1 community

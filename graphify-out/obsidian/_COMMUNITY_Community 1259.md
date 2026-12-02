@@ -1,29 +1,23 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # Community 1259
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[1. Scope of Change_5]] - document - .opencode/agents/i-pca.md
-- [[2. What Changes and Why_5]] - document - .opencode/agents/i-pca.md
-- [[3. Scalability Gate_5]] - document - .opencode/agents/i-pca.md
-- [[4. Blast Radius_10]] - document - .opencode/agents/i-pca.md
-- [[5. Known Limits and Assumptions_5]] - document - .opencode/agents/i-pca.md
-- [[6. Alternatives Considered_5]] - document - .opencode/agents/i-pca.md
-- [[7. Open Questions_5]] - document - .opencode/agents/i-pca.md
-- [[8. Verification Plan_5]] - document - .opencode/agents/i-pca.md
-- [[9. Current Production Status Reviewed_5]] - document - .opencode/agents/i-pca.md
-- [[Closing Gate_5]] - document - .opencode/agents/i-pca.md
-- [[Output Format Rules_5]] - document - .opencode/agents/i-pca.md
-- [[Output Sections (ALL required)_5]] - document - .opencode/agents/i-pca.md
-- [[Persisted Artifact Mode (opt-in repos only)_5]] - document - .opencode/agents/i-pca.md
-- [[Role_203]] - document - .opencode/agents/i-pca.md
-- [[Skill Pre-Change Analysis (PCA)_5]] - document - .opencode/agents/i-pca.md
-- [[i-pca_3]] - document - .opencode/agents/i-pca.md
+- [[A. Private Service Data Isolation]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[B. Security Operations Center (SOC)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[C. Steve Hay Remediation]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[D. Apple Messages Integration]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[E. Security Tools (Full Integration, Not Stubs)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[F. Infrastructure]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[G. Multi-Agent Architecture]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[H. Development Infrastructure]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[L. Multi-Agent Architecture]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +25,11 @@ members: 16
 TABLE source_file, type FROM #community/Community_1259
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 468]]
+- 1 edge to [[_COMMUNITY_Community 767]]
+
+## Top bridge nodes
+- [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - degree 10, connects to 1 community
+- [[L. Multi-Agent Architecture]] - degree 2, connects to 1 community

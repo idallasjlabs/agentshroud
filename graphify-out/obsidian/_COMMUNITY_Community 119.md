@@ -1,41 +1,60 @@
 ---
 type: community
-members: 28
+members: 47
 ---
 
 # Community 119
 
-**Members:** 28 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
-- [[.setup_method()_18]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_case_insensitive()_1]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_redaction_applied()]] - code - gateway/tests/test_outbound_filter.py
-- [[Matched text is replaced with RESPONSE_FILTERED.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Pattern is in the OPERATIONAL category.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
-- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.__init__()_42]] - code - gateway/tests/test_sanitizer.py
+- [[.__init__()_43]] - code - gateway/tests/test_sanitizer.py
+- [[.analyze()_1]] - code - gateway/tests/test_sanitizer.py
+- [[.anonymize()]] - code - gateway/tests/test_sanitizer.py
+- [[Bare 10-digit Telegram UID must pass through unchanged — no PHONE_NUMBER.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Phone number with separator must still be redacted.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Regex-only path must not match bare 10-digit digit string as phone number.]] - rationale - gateway/tests/test_sanitizer.py
+- [[Returns a single PERSON hit at a fixed score (0.92, just above the floor).]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test content with multiple PII types]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test content with no PII]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test credit card redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test email address redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test empty content handling]] - rationale - gateway/tests/test_sanitizer.py
+- [[Test phone number redaction]] - rationale - gateway/tests/test_sanitizer.py
+- [[Tests for PII sanitizer]] - rationale - gateway/tests/test_sanitizer.py
+- [[UID in parens — as written in contributor logs — must not be redacted.]] - rationale - gateway/tests/test_sanitizer.py
+- [[_FakeAnalyzer]] - code - gateway/tests/test_sanitizer.py
+- [[_FakeAnonymizer]] - code - gateway/tests/test_sanitizer.py
+- [[_FakeRecognizerResult]] - code - gateway/tests/test_sanitizer.py
+- [[_presidio_sanitizer()]] - code - gateway/tests/test_sanitizer.py
+- [[_regex_sanitizer()]] - code - gateway/tests/test_sanitizer.py
+- [[asyncio_24]] - code
+- [[parametrize_7]] - code
+- [[test_block_action_blocks_and_withholds_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_block_action_clean_content_passes_unchanged()]] - code - gateway/tests/test_sanitizer.py
+- [[test_credit_card_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_disabled_config_not_blocked()]] - code - gateway/tests/test_sanitizer.py
+- [[test_email_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_empty_content()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_above_one_rejected()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_at_floor_is_identical_to_default()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_can_be_raised()]] - code - gateway/tests/test_sanitizer.py
+- [[test_min_confidence_cannot_be_lowered_below_floor()]] - code - gateway/tests/test_sanitizer.py
+- [[test_mixed_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_monitor_mode_reports_but_never_mutates()]] - code - gateway/tests/test_sanitizer.py
+- [[test_no_pii()]] - code - gateway/tests/test_sanitizer.py
+- [[test_per_call_action_override()]] - code - gateway/tests/test_sanitizer.py
+- [[test_per_call_invalid_action_rejected()]] - code - gateway/tests/test_sanitizer.py
+- [[test_phone_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_raised_threshold_with_block_only_blocks_above_threshold()]] - code - gateway/tests/test_sanitizer.py
+- [[test_real_phone_still_redacted()]] - code - gateway/tests/test_sanitizer.py
+- [[test_redact_action_unchanged_and_not_blocked()]] - code - gateway/tests/test_sanitizer.py
+- [[test_regex_fallback_requires_separator()]] - code - gateway/tests/test_sanitizer.py
+- [[test_sanitizer.py]] - code - gateway/tests/test_sanitizer.py
+- [[test_ssn_detection()]] - code - gateway/tests/test_sanitizer.py
+- [[test_telegram_uid_not_redacted_as_phone()]] - code - gateway/tests/test_sanitizer.py
+- [[test_uid_inside_parens_preserved()]] - code - gateway/tests/test_sanitizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,9 +64,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1105]]
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[TestFabricatedSecurityNotice]] - degree 19, connects to 2 communities
-- [[.setup_method()_18]] - degree 2, connects to 1 community
+- [[test_sanitizer.py]] - degree 31, connects to 1 community
+- [[_regex_sanitizer()]] - degree 11, connects to 1 community
+- [[_presidio_sanitizer()]] - degree 8, connects to 1 community
+- [[test_disabled_config_not_blocked()]] - degree 4, connects to 1 community

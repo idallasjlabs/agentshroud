@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1516
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[plan_1]] - document - docs/planning/redteam/plan.md
-- [[plan]] - document - docs/planning/redteam/plan.md
+- [[Decision_1]] - document - docs/governance/SPRINT_CADENCE.md
+- [[GSD Issue Requirements]] - document - docs/governance/SPRINT_CADENCE.md
+- [[SPRINT_CADENCE]] - document - docs/governance/SPRINT_CADENCE.md
+- [[Skills Available (if needed)]] - document - docs/governance/SPRINT_CADENCE.md
+- [[Sprint Cadence Decision]] - document - docs/governance/SPRINT_CADENCE.md
+- [[What We Do Instead]] - document - docs/governance/SPRINT_CADENCE.md
+- [[When to Revisit]] - document - docs/governance/SPRINT_CADENCE.md
 
 ## Live Query (requires Dataview plugin)
 

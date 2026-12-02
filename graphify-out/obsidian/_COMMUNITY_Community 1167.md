@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1167
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_4]] - document - .github/agents/i-atlas.agent.md
-- [[CPA Curriculum Frontmatter Addition_3]] - document - .github/agents/i-atlas.agent.md
-- [[Coverage Types_3]] - document - .github/agents/i-atlas.agent.md
-- [[Episode Closing_3]] - document - .github/agents/i-atlas.agent.md
-- [[Exam Weight Integration_3]] - document - .github/agents/i-atlas.agent.md
-- [[Gleim Unit Mapping_3]] - document - .github/agents/i-atlas.agent.md
-- [[Input Requirements_32]] - document - .github/agents/i-atlas.agent.md
-- [[Mandatory Acronym Expansion_3]] - document - .github/agents/i-atlas.agent.md
-- [[OKE Channel — CPA Exam Context_3]] - document - .github/agents/i-atlas.agent.md
-- [[Output Format_44]] - document - .github/agents/i-atlas.agent.md
-- [[Persona_25]] - document - .github/agents/i-atlas.agent.md
-- [[Quality Checklist_29]] - document - .github/agents/i-atlas.agent.md
-- [[Role_115]] - document - .github/agents/i-atlas.agent.md
-- [[System Prompt_25]] - document - .github/agents/i-atlas.agent.md
-- [[User Prompt Template_13]] - document - .github/agents/i-atlas.agent.md
-- [[User Prompt Template — OKE Channel_3]] - document - .github/agents/i-atlas.agent.md
-- [[i-atlas.agent]] - document - .github/agents/i-atlas.agent.md
+- [[.proxy()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,11 @@ members: 17
 TABLE source_file, type FROM #community/Community_1167
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+
+## Top bridge nodes
+- [[TestInboundChokepointWiring]] - degree 11, connects to 2 communities
+- [[.proxy()]] - degree 3, connects to 2 communities

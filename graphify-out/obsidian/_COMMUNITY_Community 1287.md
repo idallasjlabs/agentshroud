@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1287
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.export_leakage_report()]] - code - gateway/security/env_guard.py
-- [[.get_leakage_summary()]] - code - gateway/security/env_guard.py
-- [[.monitor_environment_access()]] - code - gateway/security/env_guard.py
-- [[Any_47]] - code - gateway/security/env_guard.py
-- [[Export leakage findings to a report file.]] - rationale - gateway/security/env_guard.py
-- [[Get summary of all detected leakages.]] - rationale - gateway/security/env_guard.py
-- [[Monitor an agent's environment access attempts.          Args             agent]] - rationale - gateway/security/env_guard.py
+- [[MoE (Mixture-of-Experts) Streaming Inference]] - concept - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
+- [[Newsletter Local Inference Engines_1]] - document - docker/config/hermes/cron/prompts/newsletter-local-inference-engines.txt
+- [[Newsletter MoE Streaming  SSD Offload]] - document - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
+- [[Today in AI (Daily Newsletter)]] - document - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Turbo Fieldfare (MLX inference backend)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[Turbo Fieldfare Fix Watch_1]] - document - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[Turbo Fieldfare GitHub Issue 84 (decoder_consume bug)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[oMLX (local model backend)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[oMLX MoE Streaming Health Check]] - document - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,11 +24,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1287
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[.get_leakage_summary()]] - degree 4, connects to 1 community
-- [[.monitor_environment_access()]] - degree 3, connects to 1 community
-- [[.export_leakage_report()]] - degree 3, connects to 1 community

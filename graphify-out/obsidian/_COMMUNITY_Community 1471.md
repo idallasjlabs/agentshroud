@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1471
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[graphify clone command]] - concept - docker/config/openclaw/skills/graphify/references/github-and-merge.md
-- [[graphify merge-graphs command]] - concept - docker/config/openclaw/skills/graphify/references/github-and-merge.md
+- [[03-threat-model]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[1. Trust boundaries]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[2. Threats, controls, tests and residual risk]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[3. Taxonomy corrections versus the brief]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[4. Mutation evidence (2026-11-09)]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[5. Defects found while building]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[Inbound MCP Edge — Threat Model]] - document - docs/inbound-mcp-edge/03-threat-model.md
 
 ## Live Query (requires Dataview plugin)
 

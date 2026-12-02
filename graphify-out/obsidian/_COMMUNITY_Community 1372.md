@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1372
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[75 Active Security Modules — no stubs, fully wired]] - rationale - CLAUDE.md
-- [[OpenClaw cron AI Security Standards Watch (OWASPNISTISOMAESTROATLAS)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Daily CVE Triage & Remediation Scan (cites agent_cve_registry.py)]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[AgentShroud Hermes — System Identity]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Capabilities]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Core Behaviors]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Owner]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Remote Hosts (SSH via gateway)]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Trademark Notice]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Your Role]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[hermesagentshermes-soul]] - document - docker/config/hermes/agents/hermes-soul.md
 
 ## Live Query (requires Dataview plugin)
 

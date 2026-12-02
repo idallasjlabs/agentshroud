@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1306
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Mode B — Comprehensive review sweep_16]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 1 — One branch + worktree for the whole sweep_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 2 — Work through directories one at a time_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 3 — After the last directory (or a natural stopping point)_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
+- [[Architecture Overview_1]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Bot Container (`agentshroud-bot`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Container Architecture_1]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Full System Diagram]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Gateway Container (`agentshroud-gateway`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Gateway Internal Layer Order]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Network Topology]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Related Notes_32]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Summary_20]] - document - docs/vault/01 - Architecture/Architecture Overview.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1030]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Mode B — Comprehensive review sweep_16]] - degree 4, connects to 1 community
+- [[Architecture Overview_1]] - degree 7, connects to 1 community

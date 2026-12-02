@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 1446
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_26]] - document - .github/agents/i-sec.agent.md
-- [[Core Principle_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 1 Application Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 2 Container Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 3 Network Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Layer 4 Data Flow Security_3]] - document - .github/agents/i-sec.agent.md
-- [[Output Format_53]] - document - .github/agents/i-sec.agent.md
-- [[Review Layers_3]] - document - .github/agents/i-sec.agent.md
-- [[Role_139]] - document - .github/agents/i-sec.agent.md
-- [[SecureClaw-Specific Threat Model_3]] - document - .github/agents/i-sec.agent.md
-- [[Skill Security Review (SEC)_3]] - document - .github/agents/i-sec.agent.md
-- [[Verification Commands_3]] - document - .github/agents/i-sec.agent.md
-- [[i-sec.agent]] - document - .github/agents/i-sec.agent.md
+- [[3.1 PII Sanitizer — confidence floor]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[3.2 Egress filter — enforce mode]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[3.3 form-urlencoded outbound bypass (PR158 regression check)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[3.4 KeyVault seeding includes Hermes secrets]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[3.5 Telegram proxy multi-bot token validation]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[3.6 CONNECT proxy force-blocks api.telegram.org]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[3.7 agentshroud-isolated network isolation]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§3 — Bot Pipeline Integrity Checks]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +23,9 @@ members: 13
 TABLE source_file, type FROM #community/Community_1446
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1270]]
+
+## Top bridge nodes
+- [[§3 — Bot Pipeline Integrity Checks]] - degree 8, connects to 1 community

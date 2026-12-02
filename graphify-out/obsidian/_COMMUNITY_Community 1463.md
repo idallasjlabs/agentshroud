@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1463
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_101]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
-- [[Skill kaizen_6]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
+- [[i-ab merge regression audit skill]] - concept - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[i-pr PR description skill]] - concept - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[crSKILL.md code review skill]] - concept - docker/config/hermes/skills/i-gg/SKILL.md
+- [[i-crpr Create PR with Pre-Flight Audit (CRPR)]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[i-gg README — Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[i-gg SKILL — Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/hermes/skills/i-gg/SKILL.md
+- [[tddSKILL.md test-driven development skill]] - concept - docker/config/hermes/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

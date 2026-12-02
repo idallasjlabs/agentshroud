@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1227
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps_2]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Purpose_77]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[README_82]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Related Skills_98]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Usage_101]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Common Missing Domains]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Diagnosis_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Egress Filter Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Egress Filter Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Egress Filter Not Initialized]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Fix Add Domain to Allowlist]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[HTTP 403 — Egress Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Monitor Mode — Egress Not Enforced]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[RFC1918 Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[Related Notes_28]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1227
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[AWS Cloud Management & FinOps_2]] - degree 5, connects to 1 community

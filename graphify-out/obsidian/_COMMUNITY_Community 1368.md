@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1368
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Step 0 - Clone GitHub repo(s) (only if a GitHub URL was given)]] - document - .agents/skills/graphify/references/github-and-merge.md
-- [[github-and-merge]] - document - .agents/skills/graphify/references/github-and-merge.md
-- [[graphify reference GitHub clone and cross-repo merge]] - document - .agents/skills/graphify/references/github-and-merge.md
+- [[.cursoragentsmnemosyne]] - document - .cursor/agents/mnemosyne.md
+- [[Input Requirements_36]] - document - .cursor/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_2]] - document - .cursor/agents/mnemosyne.md
+- [[Output Format_51]] - document - .cursor/agents/mnemosyne.md
+- [[Persona_30]] - document - .cursor/agents/mnemosyne.md
+- [[Quality Checklist_36]] - document - .cursor/agents/mnemosyne.md
+- [[Role_101]] - document - .cursor/agents/mnemosyne.md
+- [[System Prompt_30]] - document - .cursor/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

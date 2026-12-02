@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1318
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Check A — Substantive change on the losing side_4]] - document - .omp/agents/i-ab.md
-- [[Check B — Tied to a real ticket_4]] - document - .omp/agents/i-ab.md
-- [[Check C — Still broken at HEAD (not self-healed)_4]] - document - .omp/agents/i-ab.md
-- [[Guardrails_22]] - document - .omp/agents/i-ab.md
-- [[Invocation Forms_4]] - document - .omp/agents/i-ab.md
-- [[Jira  PR Comment Format_4]] - document - .omp/agents/i-ab.md
-- [[Role_153]] - document - .omp/agents/i-ab.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_4]] - document - .omp/agents/i-ab.md
-- [[Step 1 — Verify the script exists_4]] - document - .omp/agents/i-ab.md
-- [[Step 2 — Determine the target_4]] - document - .omp/agents/i-ab.md
-- [[Step 3 — Run the audit script_4]] - document - .omp/agents/i-ab.md
-- [[Step 4 — Triage each finding_4]] - document - .omp/agents/i-ab.md
-- [[Step 5 — Classify findings_4]] - document - .omp/agents/i-ab.md
-- [[Step 6 — Output the report_4]] - document - .omp/agents/i-ab.md
-- [[i-ab_2]] - document - .omp/agents/i-ab.md
+- [[._is_group_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_channel_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_group_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_missing_chat_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_private_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_supergroup_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Return True if message originates from a group or supergroup chat.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestIsGroupMessage]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for TelegramAPIProxy._is_group_message().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,11 @@ members: 15
 TABLE source_file, type FROM #community/Community_1318
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+
+## Top bridge nodes
+- [[TestIsGroupMessage]] - degree 8, connects to 2 communities
+- [[._is_group_message()]] - degree 8, connects to 1 community

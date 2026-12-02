@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1282
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Guardrails_18]] - document - .github/agents/i-crpr.agent.md
-- [[Invocation_10]] - document - .github/agents/i-crpr.agent.md
-- [[Role_119]] - document - .github/agents/i-crpr.agent.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 0 — Pre-flight checks_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 1 — Check for an in-progress merge_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 2 — Merge without committing_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3 — Audit the pending merge_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3a — Present and resolve confirmed regressions_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3b — Re-audit to confirm clean_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 3c — Commit the merge_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 4 — Push the branch_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 5 — Generate the PR description_3]] - document - .github/agents/i-crpr.agent.md
-- [[Step 6 — Create the PR_3]] - document - .github/agents/i-crpr.agent.md
-- [[i-crpr.agent]] - document - .github/agents/i-crpr.agent.md
+- [[Apollo — Audio Systems Producer_11]] - concept - docs/architecture/agentic-os.md
+- [[Athena — Knowledge Distiller_11]] - concept - docs/architecture/agentic-os.md
+- [[Atlas — Curriculum Architect_11]] - concept - docs/architecture/agentic-os.md
+- [[Daedalus — Concept Illustrator_11]] - concept - docs/architecture/agentic-os.md
+- [[Hermes — Reference Verifier (podcast agent)]] - concept - docs/architecture/agentic-os.md
+- [[Mnemosyne — Retention Engineer_11]] - concept - docs/architecture/agentic-os.md
+- [[Oracle — Feedback Analyst_11]] - concept - docs/architecture/agentic-os.md
+- [[Socrates — Dialogue Architect_11]] - concept - docs/architecture/agentic-os.md
+- [[Vulcan — Subject Matter Auditor_11]] - concept - docs/architecture/agentic-os.md
 
 ## Live Query (requires Dataview plugin)
 

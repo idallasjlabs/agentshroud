@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1193
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Approval Queue Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Basic Status (No Auth)]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Bot Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Container Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Full Health Report (Auth Required)]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Gateway Health Endpoints]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Health Check Intervals (Docker)]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Health Checks_2]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Ledger Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Monitoring Script]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Related Notes_67]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Security Health Report]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[.agentsagentsi-data]] - document - .agents/agents/i-data.md
+- [[1. Schema Validation]] - document - .agents/agents/i-data.md
+- [[2. Partition Coverage]] - document - .agents/agents/i-data.md
+- [[3. Data Quality Checks]] - document - .agents/agents/i-data.md
+- [[4. Cross-Site Comparison]] - document - .agents/agents/i-data.md
+- [[Critical Cost Control]] - document - .agents/agents/i-data.md
+- [[Role_63]] - document - .agents/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)]] - document - .agents/agents/i-data.md
+- [[Test Data Validation Pattern]] - document - .agents/agents/i-data.md
+- [[Validation Layers]] - document - .agents/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1193
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 334]]
-
-## Top bridge nodes
-- [[Health Checks_2]] - degree 10, connects to 1 community

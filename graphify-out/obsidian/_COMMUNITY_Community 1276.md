@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1276
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Guardrails_2]] - document - .agents/agents/i-crpr.md
-- [[Invocation]] - document - .agents/agents/i-crpr.md
-- [[Role_12]] - document - .agents/agents/i-crpr.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)]] - document - .agents/agents/i-crpr.md
-- [[Step 0 — Pre-flight checks]] - document - .agents/agents/i-crpr.md
-- [[Step 1 — Check for an in-progress merge]] - document - .agents/agents/i-crpr.md
-- [[Step 2 — Merge without committing]] - document - .agents/agents/i-crpr.md
-- [[Step 3 — Audit the pending merge]] - document - .agents/agents/i-crpr.md
-- [[Step 3a — Present and resolve confirmed regressions]] - document - .agents/agents/i-crpr.md
-- [[Step 3b — Re-audit to confirm clean]] - document - .agents/agents/i-crpr.md
-- [[Step 3c — Commit the merge]] - document - .agents/agents/i-crpr.md
-- [[Step 4 — Push the branch]] - document - .agents/agents/i-crpr.md
-- [[Step 5 — Generate the PR description]] - document - .agents/agents/i-crpr.md
-- [[Step 6 — Create the PR]] - document - .agents/agents/i-crpr.md
-- [[i-crpr]] - document - .agents/agents/i-crpr.md
+- [[.agentsskillsi-ggSKILL]] - document - .agents/skills/i-gg/SKILL.md
+- [[Branch Naming_5]] - document - .agents/skills/i-gg/SKILL.md
+- [[Commit Messages  (Conventional Commits)_5]] - document - .agents/skills/i-gg/SKILL.md
+- [[Emergency Hotfix_13]] - document - .agents/skills/i-gg/SKILL.md
+- [[Mandatory Workflow  (10 steps)_5]] - document - .agents/skills/i-gg/SKILL.md
+- [[Protected Branch_5]] - document - .agents/skills/i-gg/SKILL.md
+- [[REFUSE These_5]] - document - .agents/skills/i-gg/SKILL.md
+- [[Role_275]] - document - .agents/skills/i-gg/SKILL.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - document - .agents/skills/i-gg/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,9 @@ members: 15
 TABLE source_file, type FROM #community/Community_1276
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 98]]
+
+## Top bridge nodes
+- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - degree 9, connects to 1 community

@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 1386
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Added_9]] - document - CHANGELOG.md
-- [[Changed]] - document - CHANGELOG.md
-- [[Changed_3]] - document - CHANGELOG.md
-- [[Changed_5]] - document - CHANGELOG.md
-- [[Fixed_8]] - document - CHANGELOG.md
-- [[Security_13]] - document - CHANGELOG.md
-- [[Security_15]] - document - CHANGELOG.md
-- [[Summary_8]] - document - CHANGELOG.md
-- [[Summary_13]] - document - CHANGELOG.md
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - document - CHANGELOG.md
-- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - document - CHANGELOG.md
-- [[Unreleased]] - document - CHANGELOG.md
+- [[Default Ports]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Key Class `PortManager`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Purpose_77]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[Related Notes_42]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[`resolve_ports(desired dictstr, int) → dictstr, int`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[port_manager.py_1]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[port_manager.py]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 773]]
-- 4 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 1255]]
-- 3 edges to [[_COMMUNITY_Community 1380]]
-- 1 edge to [[_COMMUNITY_Community 1916]]
-- 1 edge to [[_COMMUNITY_Community 2016]]
-- 1 edge to [[_COMMUNITY_Community 1984]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Changed]] - degree 10, connects to 6 communities
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - degree 9, connects to 4 communities
-- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - degree 9, connects to 3 communities
-- [[Unreleased]] - degree 4, connects to 3 communities
+- [[port_manager.py]] - degree 2, connects to 1 community

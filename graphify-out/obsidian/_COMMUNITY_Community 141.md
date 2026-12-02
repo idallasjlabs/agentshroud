@@ -1,33 +1,57 @@
 ---
 type: community
-members: 20
+members: 44
 ---
 
 # Community 141
 
-**Members:** 20 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[.__init__()_123]] - code - gateway/security/prompt_protection.py
-- [[._compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
-- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
-- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
-- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
-- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
-- [[.test_disabled_protection()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_protected_content_loading()]] - code - gateway/tests/test_prompt_protection.py
-- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
-- [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
-- [[Any_60]] - code - gateway/security/prompt_protection.py
-- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
-- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
-- [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
-- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
-- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
-- [[PromptProtection]] - code - gateway/security/prompt_protection.py
-- [[System Prompt Protection Tests]] - code - gateway/tests/test_prompt_protection.py
-- [[Test loading protected content from files.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test that disabled protection passes through content unchanged.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[._n()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_agent_reply_from_log()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_angle_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_blockquote_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_bold_double_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_bold_double_underscore_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_bullet_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_code_fence_delimiter_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_credential_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_credential_var_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_email_address_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_heading_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_horizontal_rule_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_image_link_reduced_to_alt()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_inline_code_backtick_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_internal_host_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_internal_url_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_italic_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_lock_emoji_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_lowercase_bracket_not_matched()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_markdown_link_reduced_to_text()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_model_info_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_numbered_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_person_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_phone_number_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_plain_prose_unchanged()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_port_inline_colon()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_port_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_raw_secret_value_not_present_after_normalise()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_secret_path_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_security_module_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_tool_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_unknown_angle_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_unknown_bracket_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_us_ssn_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_user_id_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_user_id_spoken()]] - code - gateway/tests/test_voice_gateway.py
+- [[If a secret somehow reaches normalise (shouldn't — pipeline redacted it), the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Reproduces the 2026-06-27 1238 agent reply that triggered SCRUM-46.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Reproduces the exact log pattern httpgatewayPORT]] - rationale - gateway/tests/test_voice_gateway.py
+- [[TestNormalizeForSpeech]] - code - gateway/tests/test_voice_gateway.py
+- [[Unit tests for voice_gateway.tts.normalize_for_speech.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[1, possible, note — not uppercase-only, must not be touched.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[🔒 REDACTED Credentials cannot be displayed via Telegram]] - rationale - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +61,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 928]]
-- 3 edges to [[_COMMUNITY_Community 351]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 2031]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 233]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 760]]
 
 ## Top bridge nodes
-- [[PromptProtection]] - degree 22, connects to 6 communities
-- [[.add_protected_content()]] - degree 4, connects to 1 community
-- [[.test_disabled_protection()]] - degree 3, connects to 1 community
-- [[.test_protected_content_loading()]] - degree 3, connects to 1 community
-- [[System Prompt Protection Tests]] - degree 2, connects to 1 community
+- [[TestNormalizeForSpeech]] - degree 39, connects to 1 community
+- [[._n()]] - degree 38, connects to 1 community

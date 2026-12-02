@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 1426
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_rewrite_known_runtime_errors_accepts_hyphen_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_accepts_underscore_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_handles_non_string_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_cannot_to_access_variant()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_healthcheck_skill_sandbox_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_http_status_without_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_memory_embedding_provider_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_matches_no_response_generated_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_requires_skill_marker_for_healthcheck_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_rewrite_known_runtime_errors_returns_none_for_unrelated_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestRuntimeRewriteHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unit tests for deterministic runtime error rewrite helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Input Requirements_43]] - document - .github/agents/i-oracle.agent.md
+- [[Oracle — Feedback Analyst_5]] - document - .github/agents/i-oracle.agent.md
+- [[Output Format_58]] - document - .github/agents/i-oracle.agent.md
+- [[Persona_37]] - document - .github/agents/i-oracle.agent.md
+- [[Quality Checklist_43]] - document - .github/agents/i-oracle.agent.md
+- [[Role_109]] - document - .github/agents/i-oracle.agent.md
+- [[System Prompt_37]] - document - .github/agents/i-oracle.agent.md
+- [[i-oracle.agent]] - document - .github/agents/i-oracle.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +23,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1426
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-
-## Top bridge nodes
-- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 4 communities

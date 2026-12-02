@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1439
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SDLC Governance]] - document - .agents/skills/i-sdlc/SKILL.md
-- [[Scrum Ceremony Facilitation]] - document - .agents/skills/i-scrum/SKILL.md
+- [[_mode()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[check()_3]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[ensure_keychain()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[get_secret()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[keychain_get()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[run_sourced()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[test-edge-keygen.sh]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[test-edge-keygen.sh script]] - code - scripts/smoke.d/test-edge-keygen.sh
 
 ## Live Query (requires Dataview plugin)
 

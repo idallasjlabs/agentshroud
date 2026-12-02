@@ -1,15 +1,23 @@
 ---
 type: community
-members: 2
+members: 10
 ---
 
 # Community 1263
 
-**Members:** 2 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Fleet-wide pre-commit secret-blocking hook]] - concept - .llm_settings/git-hooks/README.md
-- [[Pre-commit hook strategy (framework vs manual)]] - concept - .llm_settings/docs/SECURITY_GUIDE.md
+- [[Best-effort plain-language gloss of a 5-field cron expression.]] - rationale - scripts/generate-job-schedule.py
+- [[Generate docsjob-schedule.html from Hermes + OpenClaw's live cron state. Reads…]] - rationale - scripts/generate-job-schedule.py
+- [[describe_cron()]] - code - scripts/generate-job-schedule.py
+- [[docker_exec()]] - code - scripts/generate-job-schedule.py
+- [[fmt_ts()]] - code - scripts/generate-job-schedule.py
+- [[generate-job-schedule.py]] - code - scripts/generate-job-schedule.py
+- [[load_hermes_jobs()]] - code - scripts/generate-job-schedule.py
+- [[load_openclaw_jobs()]] - code - scripts/generate-job-schedule.py
+- [[main()_37]] - code - scripts/generate-job-schedule.py
+- [[render_html()]] - code - scripts/generate-job-schedule.py
 
 ## Live Query (requires Dataview plugin)
 

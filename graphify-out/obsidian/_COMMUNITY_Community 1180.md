@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1180
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Follow-up (within 48 hours)_2]] - document - .cursor/agents/i-production.md
-- [[Glue Job Rollback_2]] - document - .cursor/agents/i-production.md
-- [[Immediate (within 2 hours)_2]] - document - .cursor/agents/i-production.md
-- [[Incident Response Workflow_2]] - document - .cursor/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_2]] - document - .cursor/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_2]] - document - .cursor/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_2]] - document - .cursor/agents/i-production.md
-- [[Post-Incident_2]] - document - .cursor/agents/i-production.md
-- [[Post-Mortem Template_2]] - document - .cursor/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_2]] - document - .cursor/agents/i-production.md
-- [[Role_98]] - document - .cursor/agents/i-production.md
-- [[S3 Data Rollback_2]] - document - .cursor/agents/i-production.md
-- [[Severity Matrix_2]] - document - .cursor/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_2]] - document - .cursor/agents/i-production.md
-- [[Step Function Rollback_2]] - document - .cursor/agents/i-production.md
-- [[Zabbix Rollback_2]] - document - .cursor/agents/i-production.md
-- [[i-production_1]] - document - .cursor/agents/i-production.md
+- [[Daedalus — Concept Illustrator_5]] - document - .github/agents/i-daedalus.agent.md
+- [[Input Requirements_19]] - document - .github/agents/i-daedalus.agent.md
+- [[Output Format_33]] - document - .github/agents/i-daedalus.agent.md
+- [[Persona_13]] - document - .github/agents/i-daedalus.agent.md
+- [[Quality Checklist_19]] - document - .github/agents/i-daedalus.agent.md
+- [[Role_60]] - document - .github/agents/i-daedalus.agent.md
+- [[System Prompt_13]] - document - .github/agents/i-daedalus.agent.md
+- [[architecture.puml (PlantUML)_3]] - document - .github/agents/i-daedalus.agent.md
+- [[diagramsREADME_3]] - document - .github/agents/i-daedalus.agent.md
+- [[flow.mmd (Mermaid)_3]] - document - .github/agents/i-daedalus.agent.md
+- [[i-daedalus.agent]] - document - .github/agents/i-daedalus.agent.md
 
 ## Live Query (requires Dataview plugin)
 
