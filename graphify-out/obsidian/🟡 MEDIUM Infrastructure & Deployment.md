@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "document"
-community: "🟠 HIGH: Security & Logic Issues"
+community: "Community 960"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_HIGH_Security__Logic_Issues
+  - community/Community_960
 ---
 
 # 🟡 MEDIUM: Infrastructure & Deployment
@@ -17,4 +17,4 @@ tags:
 - [[9. Glibc TLS Incompatibility (Trillian)]] - `contains` [EXTRACTED]
 - [[AgentShroud™ Telegram-Reported Issues]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_HIGH_Security__Logic_Issues
+#graphify/document #graphify/EXTRACTED #community/Community_960

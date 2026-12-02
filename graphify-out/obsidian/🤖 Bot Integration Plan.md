@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/APPLE-SERVICES-SETUP.md"
 type: "document"
-community: "Apple Services Setup Guide"
+community: "Community 387"
 location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_Services_Setup_Guide
+  - community/Community_387
 ---
 
 # 🤖 Bot Integration Plan
@@ -17,4 +17,4 @@ tags:
 - [[Phase 2 Calendar]] - `contains` [EXTRACTED]
 - [[Phase 3 Contacts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_Services_Setup_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_387

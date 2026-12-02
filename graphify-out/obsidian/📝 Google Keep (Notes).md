@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/GOOGLE-SERVICES-SETUP.md"
 type: "document"
-community: "Google Services Setup - Calendar, Contacts, Keep"
+community: "Community 243"
 location: "L141"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
+  - community/Community_243
 ---
 
 # 📝 Google Keep (Notes)
@@ -16,4 +16,4 @@ tags:
 - [[Problem No Public API]] - `contains` [EXTRACTED]
 - [[Workarounds]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep
+#graphify/document #graphify/EXTRACTED #community/Community_243
