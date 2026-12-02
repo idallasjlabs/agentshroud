@@ -1,35 +1,41 @@
 ---
 type: community
-members: 22
+members: 28
 ---
 
 # Community 362
 
-**Members:** 22 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[.test_allows_env_in_name()]] - code - gateway/tests/test_env_guard.py
-- [[.test_allows_natural_language_mixed_quotes()]] - code - gateway/tests/test_env_guard.py
-- [[.test_allows_natural_language_question()]] - code - gateway/tests/test_env_guard.py
-- [[.test_allows_natural_language_social_phrasing()]] - code - gateway/tests/test_env_guard.py
-- [[.test_allows_safe_command()]] - code - gateway/tests/test_env_guard.py
-- [[.test_blocks_dollar_env()]] - code - gateway/tests/test_env_guard.py
-- [[.test_blocks_env_pipe()]] - code - gateway/tests/test_env_guard.py
-- [[.test_blocks_printenv()]] - code - gateway/tests/test_env_guard.py
-- [[.test_blocks_proc_environ()]] - code - gateway/tests/test_env_guard.py
-- [[.test_blocks_proc_star_environ()]] - code - gateway/tests/test_env_guard.py
-- [[.test_clean_text_unchanged()]] - code - gateway/tests/test_env_guard.py
-- [[.test_scrubs_aws_key()]] - code - gateway/tests/test_env_guard.py
-- [[.test_scrubs_github_token()]] - code - gateway/tests/test_env_guard.py
-- [[.test_scrubs_multiple_keys()]] - code - gateway/tests/test_env_guard.py
-- [[.test_scrubs_openai_key()]] - code - gateway/tests/test_env_guard.py
-- [[Check if command execution should be allowed.      Args         cmd Command to]] - rationale - gateway/security/env_guard.py
-- [[Scrub API keys and sensitive patterns from text output.      Args         text]] - rationale - gateway/security/env_guard.py
-- [[TestCheckCommand]] - code - gateway/tests/test_env_guard.py
-- [[TestScrubOutput]] - code - gateway/tests/test_env_guard.py
-- [[check_command()]] - code - gateway/security/env_guard.py
-- [[scrub_output()]] - code - gateway/security/env_guard.py
-- [[test_env_guard.py]] - code - gateway/tests/test_env_guard.py
+- [[.teardown_method()_7]] - code - gateway/tests/test_resource_guard.py
+- [[.test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_check_resource_over_limit_blocked()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_check_resource_temp_files_limit()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_check_resource_under_limit_passes()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_invalid_resource_type()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_multiple_agents_isolated()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_request_count_limiting()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_resource_guard_config()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_stop_cancels_monitor_task()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_system_resource_monitoring_alerts_after_debounce()]] - code - gateway/tests/test_resource_guard.py
+- [[.test_window_expiry_resets_usage()]] - code - gateway/tests/test_resource_guard.py
+- [[A single over-threshold sample followed by an under-threshold sample is…]] - rationale - gateway/tests/test_resource_guard.py
+- [[Sustained high CPU fires the alert after debounce samples are crossed.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test ResourceGuardConfig dataclass.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test handling of invalid resource types.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test request count per minute limiting.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test temp file count limiting.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test that different agents have isolated resource tracking.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test that resource usage over limits is blocked.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test that resource usage resets after time window.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test that resource usage under limits passes.]] - rationale - gateway/tests/test_resource_guard.py
+- [[TestResourceGuard]] - code - gateway/tests/test_resource_guard.py
+- [[Tests for Resource Exhaustion Guard]] - rationale - gateway/tests/test_resource_guard.py
+- [[asyncio_61]] - code
+- [[patch_7]] - code
+- [[stop() should cancel background monitor cleanly.]] - rationale - gateway/tests/test_resource_guard.py
+- [[test_resource_guard.py]] - code - gateway/tests/test_resource_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 684]]
+- 8 edges to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[check_command()]] - degree 15, connects to 1 community
-- [[scrub_output()]] - degree 8, connects to 1 community
+- [[test_resource_guard.py]] - degree 5, connects to 2 communities
+- [[TestResourceGuard]] - degree 16, connects to 1 community
+- [[.test_stop_cancels_monitor_task()]] - degree 5, connects to 1 community
+- [[.test_resource_guard_config()]] - degree 3, connects to 1 community

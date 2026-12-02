@@ -1,133 +1,94 @@
 ---
 type: community
-members: 120
+members: 81
 ---
 
 # Community 44
 
-**Members:** 120 nodes
+**Members:** 81 nodes
 
 ## Members
-- [[..' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.__init__()_145]] - code - gateway/ssh_proxy/proxy.py
-- [[.is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
-- [[.test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_absolute_path_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_backtick_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_content_at_exact_cap_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_dotdot_traversal_from_absolute_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_dotdot_traversal_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_home_tilde_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_null_byte_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_pipe_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_prefix_collision_sibling_dir_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_relative_path_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_status_has_security_headers()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_status_returns_current_version()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_unknown_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_whitespace_only_path_rejected_at_proxy_layer()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_absolute_path_prefix_collision_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_denial_is_audited()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_disallowed_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_empty_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_no_auth()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_oserror_from_subprocess()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_path_traversal_dotdot_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_remote_command_is_identical_across_calls()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_remote_failure_returns_200_with_success_false()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_sends_path_and_content_via_stdin()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_ssh_disabled_returns_503()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_timeout()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_unknown_host_raises()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_write_file_valid_round_trip()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.validate_command()]] - code - gateway/ssh_proxy/proxy.py
-- [[.validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
-- [[.validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
-- [[.write_file()]] - code - gateway/ssh_proxy/proxy.py
-- [[A directory that shares the root as a raw string prefix but is not         actua]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[A host not present in the SSH allowlist is rejected with 404.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[A sibling directory that merely shares the root as a string prefix         (no ']] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Absolute path outside the approved root is rejected.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
-- [[Check if a command is auto-approved (no human approval needed).          Auto-ap]] - rationale - gateway/ssh_proxy/proxy.py
-- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Cookie secure=False on HTTP requests]] - rationale - gateway/tests/test_security_fixes.py
-- [[Dashboard cookie secure flag is dynamic based on request scheme]] - rationale - gateway/tests/test_security_fixes.py
-- [[Decoded content exceeding the ~500KB cap is rejected with 413, and         proxy]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Denied write attempts are logged to the ledger for audit (no raw         content]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Direct unit coverage of validate_write_file()'s own empty-path guard         (th]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[GET status should include security headers]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET status should return current version]] - rationale - gateway/tests/test_security_fixes.py
-- [[If the remote script exits 0 but its stdout isn't a parseable         integer, b]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
-- [[Malformed base64 is rejected at the Pydantic model layer (422),         never si]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Mirrors sshexec a nonzero remote exit code is surfaced in the 200         res]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
-- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
-- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
-- [[SSHConfig_1]] - code - gateway/ssh_proxy/proxy.py
-- [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
-- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
-- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
-- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
-- [[TestDashboardSecureCookie]] - code - gateway/tests/test_security_fixes.py
-- [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
-- [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
-- [[TestSSHProxyValidateWriteFile]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
-- [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHWriteFileEndpoint]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
-- [[TestVersionConsistency]] - code - gateway/tests/test_security_fixes.py
-- [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
-- [[The remote command string must not vary with request content —         proving i]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Unit tests for SSHProxy.validate_write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Valid request SSHProxy.write_file() is invoked with decoded pathcontent]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Validate a command against allowdeny lists and injection patterns.          Ret]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Validate a remote working-directory path.  Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Validate a structured sshwrite_file request (host, path, content).          Re]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
-- [[Version strings should be consistent across the codebase.]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals rejects the master auth token -- R3-L4 removed the         mast]] - rationale - gateway/tests/test_security_fixes.py
-- [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
-- [[Write file content to a remote host via structured (non-shell-string) transport.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[gatewayingest_apiroutesdashboard.py (_create_ws_token)]] - code - gateway/ingest_api/routes/dashboard.py
-- [[ssh binary missing  spawn failure surfaces as exit_code=-1 with         the OSE]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
-- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
+- [[.test_attachments_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_blocks_scanned_even_when_text_present()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_chat_postmessage_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_chat_update_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_missing_url_passthrough()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_rewrites_url()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_skips_content_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_slack_error_passthrough()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_consume_relay_token_one_time()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_consume_relay_token_unknown()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_each_reconnect_issues_unique_token()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_event_without_user_ignored()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_file_upload_initial_comment_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_get_stats_returns_counters()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_is_owner_channel_empty_owner_uid_always_false()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_is_owner_channel_matches_owner_uid()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_is_owner_channel_no_match_for_other()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_message_event_records_activity()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_message_preview_truncated_to_80_chars()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_no_bot_token_returns_error()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_no_tracker_does_not_raise()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_message_event_ignored()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_message_method_not_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_clean_message_passes()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_high_risk_leakage_blocked_before_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_info_filter_redaction_blocks()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_pipeline_exception_fail_closed()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_tailscale_hostname_blocked()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_outbound_blocked_returns_error()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_owner_channel_uses_full_trust()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_owner_pipeline_exception_fail_open()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_post_ephemeral_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_sanitized_text_replaces_original()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_structured_field_sanitization_blocks_delivery()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_system_notification_skips_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_text_sanitization_still_applied()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_tracker_error_does_not_propagate()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_urlencoded_body_parsed()]] - code - gateway/tests/test_slack_proxy.py
+- [[A secret hidden in blocks must be caught even if `text` is benign.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Create a SlackAPIProxy with test credentials and no real IO.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Each call to apps.connections.open issues a distinct relay token.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[If the pipeline wants to redact inside blocks JSON, delivery is blocked…]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Legacy attachments are scanned for leaked content.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel Tailscale hostname triggers leakage pre-check → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel clean message with no leakage passes through.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel high-risk leakage detected before pipeline → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel pipeline exception → blocked (fail-closed).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel pipeline passes but info_filter_redaction_count  0 →…]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Owner channel pipeline called with user_trust_level=FULL, message forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Owner channel pipeline exception → logged but message still forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[P0 security Slack outbound must differentiate owner vs collaborator channels.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Plain-text sanitization keeps working (redacted text forwarded).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[TestHandleEvent]] - code - gateway/tests/test_slack_proxy.py
+- [[TestMultiFieldOutboundScanning]] - code - gateway/tests/test_slack_proxy.py
+- [[TestOwnerChannelFiltering]] - code - gateway/tests/test_slack_proxy.py
+- [[TestProxyOutbound]] - code - gateway/tests/test_slack_proxy.py
+- [[TestSocketModeRelay]] - code - gateway/tests/test_slack_proxy.py
+- [[Tests for SlackAPIProxy — outbound Slack API proxying through SecurityPipeline.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Tests for SlackAPIProxy.handle_event() — inbound Socket Mode event processing.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[_make_proxy()_1]] - code - gateway/tests/test_slack_proxy.py
+- [[_pass_result()]] - code - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open Slack error response returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open pipeline is NOT invoked (not a message method).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open real WSS URL is stored and relay URL returned.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open response without url field returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[asyncio_38]] - code
+- [[blocksattachments and upload text must be scanned, not just `text`. Regression…]] - rationale - gateway/tests/test_slack_proxy.py
+- [[chat.postEphemeral text goes through the pipeline like postMessage.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[consume_relay_token returns None for unknown tokens.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[consume_relay_token returns the URL once then None.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[files.upload initial_commenttitle text is scanned.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event ignores message events with no user field.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event ignores non-message event types.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event is a no-op and does not raise when tracker is None.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event records inbound activity for message events.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event swallows tracker exceptions (non-fatal).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event truncates message_preview to 80 characters.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[scan()]] - code - gateway/tests/test_slack_proxy.py
+- [[scan()_1]] - code - gateway/tests/test_slack_proxy.py
+- [[scan()_2]] - code - gateway/tests/test_slack_proxy.py
+- [[test_slack_proxy.py]] - code - gateway/tests/test_slack_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -137,21 +98,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_Community 7]]
-- 28 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 2324]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 26 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 431]]
+- 2 edges to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[test_security_fixes.py]] - degree 18, connects to 7 communities
-- [[SSHProxy]] - degree 79, connects to 6 communities
-- [[TestSSHProxyValidateWriteFile]] - degree 29, connects to 3 communities
-- [[TestSSHWriteFileEndpoint]] - degree 26, connects to 3 communities
-- [[TestSSHValidateCwd]] - degree 21, connects to 3 communities
+- [[test_slack_proxy.py]] - degree 12, connects to 3 communities
+- [[_make_proxy()_1]] - degree 35, connects to 1 community
+- [[TestHandleEvent]] - degree 9, connects to 1 community
+- [[.test_attachments_scanned()]] - degree 7, connects to 1 community
+- [[.test_structured_field_sanitization_blocks_delivery()]] - degree 7, connects to 1 community

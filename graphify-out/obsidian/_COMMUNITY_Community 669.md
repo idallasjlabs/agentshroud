@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 669
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Configuration  Environment Variables_11]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Function Details_17]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Injection Pattern Weights]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Key Classes  Functions_20]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Purpose_138]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Related_24]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Responsibilities_22]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_encoded_payloads(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_hidden_content(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_pii(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_prompt_injection(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_zero_width(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner.scan(content, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[web_content_scanner.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[web_content_scanner.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Hermes API forwarder must include an HTTP-method peek to drop non-HTTP…]] - rationale - gateway/tests/test_telegram_executor.py
+- [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - rationale - gateway/tests/test_telegram_executor.py
+- [[Regression guards for gateway lifespan startup fixes. Covers -…]] - rationale - gateway/tests/test_telegram_executor.py
+- [[__init__()_22]] - code - gateway/tests/test_telegram_executor.py
+- [[_fake_open_connection()]] - code - gateway/tests/test_telegram_executor.py
+- [[_fake_reader_factory()]] - code - gateway/tests/test_telegram_executor.py
+- [[asyncio_85]] - code
+- [[close()_3]] - code - gateway/tests/test_telegram_executor.py
+- [[close()_4]] - code - gateway/tests/test_telegram_executor.py
+- [[drain()]] - code - gateway/tests/test_telegram_executor.py
+- [[drain()_1]] - code - gateway/tests/test_telegram_executor.py
+- [[get_extra_info()]] - code - gateway/tests/test_telegram_executor.py
+- [[lifespan startup must install ThreadPoolExecutor(max_workers=64).]] - rationale - gateway/tests/test_telegram_executor.py
+- [[test_hermes_forwarder_drops_non_http()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_lifespan_hermes_forwarder_has_http_peek()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_lifespan_installs_64_worker_executor()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_telegram_executor.py]] - code - gateway/tests/test_telegram_executor.py
+- [[write()_1]] - code - gateway/tests/test_telegram_executor.py
+- [[write()_2]] - code - gateway/tests/test_telegram_executor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +34,9 @@ members: 15
 TABLE source_file, type FROM #community/Community_669
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[test_telegram_executor.py]] - degree 6, connects to 1 community

@@ -1,39 +1,35 @@
 ---
 type: community
-members: 26
+members: 22
 ---
 
 # Community 541
 
-**Members:** 26 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.test_claude_duet_allows_both_claude_callbacks()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_claude_profile_covers_every_claude_surface()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_connection_support_and_docs_are_exposed()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_connection_types_of_shipped_vendors()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_delegate_is_write_everywhere()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_duplicate_vendor_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_every_shipped_vendor_is_disabled_and_enforcing()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_file_name_must_match_vendor()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_floor_follows_global_pii_config()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_invalid_profile_refuses_to_load()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_loads()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_missing_directory_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_monitor_needs_ack_and_warns_loudly()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_threshold_may_be_raised()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_unconfirmed_vendors_cannot_register_or_write()]] - code - gateway/tests/test_edge_profiles.py
-- [[.test_unparseable_yaml_refuses()]] - code - gateway/tests/test_edge_profiles.py
-- [[A vendor whose custom-MCP support is not confirmed ships with no redirect]] - rationale - gateway/tests/test_edge_profiles.py
-- [[Duet, chat and Cowork share one Claude account and client identity, so the]] - rationale - gateway/tests/test_edge_profiles.py
-- [[TestDlpFloor]] - code - gateway/tests/test_edge_profiles.py
-- [[TestFailClosed]] - code - gateway/tests/test_edge_profiles.py
-- [[TestMonitorMode_1]] - code - gateway/tests/test_edge_profiles.py
-- [[TestShippedProfiles]] - code - gateway/tests/test_edge_profiles.py
-- [[TestValidProfile]] - code - gateway/tests/test_edge_profiles.py
-- [[_variant()]] - code - gateway/tests/test_edge_profiles.py
-- [[_write()_1]] - code - gateway/tests/test_edge_profiles.py
-- [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
+- [[.__init__()_198]] - code - gateway/security/audit_store.py
+- [[._generate_event_id()]] - code - gateway/security/audit_store.py
+- [[.compute_content_hash()]] - code - gateway/security/audit_store.py
+- [[.compute_entry_hash()]] - code - gateway/security/audit_store.py
+- [[.test_content_hash()]] - code - gateway/tests/test_audit_export.py
+- [[.test_entry_hash_chain()]] - code - gateway/tests/test_audit_export.py
+- [[.test_event_creation()]] - code - gateway/tests/test_audit_export.py
+- [[.to_dict()_12]] - code - gateway/security/audit_store.py
+- [[AuditEvent]] - code - gateway/security/audit_store.py
+- [[Compute SHA-256 hash of event content (excluding hashes).]] - rationale - gateway/security/audit_store.py
+- [[Compute entry hash including previous hash (chain).]] - rationale - gateway/security/audit_store.py
+- [[Convert to dictionary representation.]] - rationale - gateway/security/audit_store.py
+- [[Generate a unique event ID based on timestamp + random.]] - rationale - gateway/security/audit_store.py
+- [[Represents a single audit event. The ``bot_id`` field identifies which bot…]] - rationale - gateway/security/audit_store.py
+- [[Test AuditEvent functionality.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test basic audit event creation.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test content hash computation.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test hash chain computation.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditEvent]] - code - gateway/tests/test_audit_export.py
+- [[audit_export.py]] - code - gateway/security/audit_export.py
+- [[audit_store.py]] - code - gateway/security/audit_store.py
+- [[test_audit_export.py]] - code - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,12 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 433]]
+- 6 edges to [[_COMMUNITY_Community 392]]
+- 3 edges to [[_COMMUNITY_Community 1493]]
+- 2 edges to [[_COMMUNITY_Community 1397]]
+- 2 edges to [[_COMMUNITY_Community 581]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 1236]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[test_edge_profiles.py]] - degree 9, connects to 2 communities
-- [[TestShippedProfiles]] - degree 8, connects to 1 community
-- [[TestFailClosed]] - degree 6, connects to 1 community
-- [[TestValidProfile]] - degree 5, connects to 1 community
-- [[TestDlpFloor]] - degree 4, connects to 1 community
+- [[test_audit_export.py]] - degree 14, connects to 6 communities
+- [[audit_store.py]] - degree 7, connects to 3 communities
+- [[audit_export.py]] - degree 6, connects to 3 communities
+- [[AuditEvent]] - degree 20, connects to 2 communities

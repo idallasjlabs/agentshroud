@@ -1,34 +1,39 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # Community 442
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[GSDE&G Skills Reference Guide_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[STPA-Sec Methodology_1]] - concept - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Steve Hay's Phase 1 Probes (RedBlue Team Assessment)]] - concept - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[i-production README (Incident Response)]] - document - docker/config/hermes/skills/i-production/README.md
-- [[i-production SKILL (Incident Response  INCIDENT)]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[i-ps README (Production Safety Checklist)]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[i-ps SKILL (Production Safety Checklist  PROD-SAFETY)]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[i-qa README (Quality Assurance)]] - document - docker/config/hermes/skills/i-qa/README.md
-- [[i-qa SKILL (Quality Assurance  QA)]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[i-sad README (System Audit Documentation)]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[i-sav README (System Audit Vault)]] - document - docker/config/hermes/skills/i-sav/README.md
-- [[i-sav SKILL (System Audit Vault, Obsidian)]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[i-sec README (Security Review, SecureClaw)]] - document - docker/config/hermes/skills/i-sec/README.md
-- [[i-sec SKILL (Security Review  SEC, SecureClaw)]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[i-sec-defense README (Blue Team Security Auditor)]] - document - docker/config/hermes/skills/i-sec-defense/README.md
-- [[i-sec-defense SKILL (Blue Team Security Auditor, AgentShroud)]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[i-sec-offense README (Red Team Adversarial Tester)]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[i-sec-offense SKILL (Red Team Adversarial Tester, AgentShroud)]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[i-session-prompt SKILL (Session Prompt Generator)]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[i-socrates README (Dialogue Architect)]] - document - docker/config/hermes/skills/i-socrates/README.md
-- [[i-socrates SKILL (Dialogue Architect, podcast pipeline)]] - document - docker/config/hermes/skills/i-socrates/SKILL.md
+- [[Accounts]] - document - docs/reference/PREREQUISITES.md
+- [[Additional Tools in Containers]] - document - docs/reference/PREREQUISITES.md
+- [[AgentShroud Prerequisites]] - document - docs/reference/PREREQUISITES.md
+- [[Annually]] - document - docs/reference/PREREQUISITES.md
+- [[Base Images]] - document - docs/reference/PREREQUISITES.md
+- [[Common Issues_1]] - document - docs/reference/PREREQUISITES.md
+- [[Configuration_12]] - document - docs/reference/PREREQUISITES.md
+- [[Monthly]] - document - docs/reference/PREREQUISITES.md
+- [[Network Security]] - document - docs/reference/PREREQUISITES.md
+- [[Overview_13]] - document - docs/reference/PREREQUISITES.md
+- [[Quarterly]] - document - docs/reference/PREREQUISITES.md
+- [[Secrets Management]] - document - docs/reference/PREREQUISITES.md
+- [[Software]] - document - docs/reference/PREREQUISITES.md
+- [[Verification_4]] - document - docs/reference/PREREQUISITES.md
+- [[✅ Setup Checklist]] - document - docs/reference/PREREQUISITES.md
+- [[✅ Your Current Setup Status]] - document - docs/reference/PREREQUISITES.md
+- [[🆘 Troubleshooting_1]] - document - docs/reference/PREREQUISITES.md
+- [[🎯 Philosophy Separation of Concerns]] - document - docs/reference/PREREQUISITES.md
+- [[🎯 You're Not Missing Anything!]] - document - docs/reference/PREREQUISITES.md
+- [[📊 Cost Breakdown]] - document - docs/reference/PREREQUISITES.md
+- [[📚 Additional Resources]] - document - docs/reference/PREREQUISITES.md
+- [[📦 Docker Images & Dependencies]] - document - docs/reference/PREREQUISITES.md
+- [[🔄 Maintenance Requirements]] - document - docs/reference/PREREQUISITES.md
+- [[🔐 Security Requirements]] - document - docs/reference/PREREQUISITES.md
+- [[🗂️ File Structure]] - document - docs/reference/PREREQUISITES.md
+- [[🚀 Quick Start Command]] - document - docs/reference/PREREQUISITES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +41,11 @@ members: 21
 TABLE source_file, type FROM #community/Community_442
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1347]]
+- 1 edge to [[_COMMUNITY_Community 657]]
+- 1 edge to [[_COMMUNITY_Community 1261]]
+
+## Top bridge nodes
+- [[AgentShroud Prerequisites]] - degree 16, connects to 3 communities

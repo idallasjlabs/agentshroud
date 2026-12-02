@@ -1,40 +1,36 @@
 ---
 type: community
-members: 27
+members: 23
 ---
 
 # Community 510
 
-**Members:** 27 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Missing auth for API providers]] - document - docker/scripts/README.md
-- [[Missing auth for a provider]] - document - docs/setup/SETUP_API_KEYS.md
-- [[API Keys Setup Guide]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Bot not responding on Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Container unhealthy]] - document - docker/scripts/README.md
-- [[Container won't start after adding Anthropic secret]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Create the Anthropic OAuth Token File]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option 1 Use Anthropic Claude (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option 2 Use OpenAI GPT-4]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option A Via Control UI (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option B Via Command Line]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Overview_22]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Security Notes_3]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 1 Save API Keys to Secret Files]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 2 Restart OpenClaw Container]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 3 Configure API Keys in OpenClaw]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 4 Set Default Model]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 5 Verify Configuration]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 6 Add Telegram Bot]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 7 Test the Bot]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Summary Checklist]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Telegram bot not responding]] - document - docker/scripts/README.md
-- [[Test via Control UI]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Test via Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Troubleshooting_36]] - document - docker/scripts/README.md
-- [[Troubleshooting_52]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Verify OpenAI Key Exists]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Buffered streaming filter (`_filter_outbound_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Claude Opus intercept]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Configuration_22]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Constructor dependencies (dependency injection)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Environment variables]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover chain]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover controls]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover notifications]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Header pass-through policy]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Key Classes  Functions_47]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[LLM Providers]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Model prefix routing (`LOCAL_MODEL_ROUTES`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Overview_29]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Provider prefix normalization]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Quota Failover]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Related_50]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Retry policy (`_forward_request`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Stats tracked]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Streaming_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[True-streaming path (`proxy_messages_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[`think` tag stripping]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[llm_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[llm_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,12 +38,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_510
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 469]]
-- 1 edge to [[_COMMUNITY_Community 696]]
-- 1 edge to [[_COMMUNITY_Community 897]]
-
-## Top bridge nodes
-- [[API Keys Setup Guide]] - degree 13, connects to 2 communities
-- [[Troubleshooting_36]] - degree 4, connects to 1 community

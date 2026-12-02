@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 584
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Cron Telegram delivery bypassed v1.5.2 base_url patch — fixed via third patch anchor on _send_to_platform]] - rationale - CHANGELOG.md
-- [[Daily Check-in dumped raw ssh-exec JSON verbatim — rewritten to parse stdoutstderr]] - rationale - CHANGELOG.md
-- [[OpenClaw cron AgentShroud Daily Check-in (disabled, calls agentshroud-ssh-exec.sh)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[Patch 1 — _send_telegram signature + Bot() construction (version-tolerant anchors)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[Patch 1b — _send_to_platform Telegram call site (fixes cron Delivertelegram bypass)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[Patch 2 — adapter.py _standalone_send passthrough]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[Vendor target _send_telegram (toolssend_message_tool.py or send_message_senders.py)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[Vendor target _send_to_platform (toolssend_message_tool.py, cron delivery call site)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[Vendor target _standalone_send (pluginsplatformstelegramadapter.py)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[_read()]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[daily-checkin.sh (marvinpi status check)]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
-- [[dash echo XSI backslash-escape bug — fixed with printf '%sn']] - rationale - CHANGELOG.md
-- [[patch_telegram_send_base_url.py]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[patch_telegram_send_base_url.py patch driver]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
-- [[ssh-exec.sh  ssh-write-file.sh fixed-filename race — moved to PID-suffixed files]] - rationale - CHANGELOG.md
-- [[v1.5.3 Release — Telegramcron delivery fixes]] - rationale - CHANGELOG.md
+- [[.test_gives_up_and_marks_sent_after_max_retries()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_skip_dirs_flag_when_omitted()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_retries_on_failed_send_before_giving_up()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_skip_dirs_added_to_command()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_successful_send_marks_sent_immediately_no_retry()]] - code - gateway/tests/test_daily_cve_report.py
+- [[A failed send retries (bounded) within the same day, not next-day.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[After the retry cap, the day IS marked done so the loop moves on.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[TestCveReportSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestTrivySkipDirs]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_run()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_run()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_run()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_run()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_run()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_run()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_7]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_8]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_9]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_8]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_9]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_10]] - code - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +36,15 @@ members: 16
 TABLE source_file, type FROM #community/Community_584
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 434]]
+
+## Top bridge nodes
+- [[.test_gives_up_and_marks_sent_after_max_retries()]] - degree 8, connects to 2 communities
+- [[.test_retries_on_failed_send_before_giving_up()]] - degree 8, connects to 2 communities
+- [[.test_successful_send_marks_sent_immediately_no_retry()]] - degree 7, connects to 2 communities
+- [[TestTrivySkipDirs]] - degree 4, connects to 2 communities
+- [[_fake_run()_3]] - degree 6, connects to 1 community

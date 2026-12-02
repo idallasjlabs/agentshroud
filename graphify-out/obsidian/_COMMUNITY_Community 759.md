@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 759
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_58]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Core Principle_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Layer 1 Application Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Layer 2 Container Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Layer 3 Network Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Layer 4 Data Flow Security_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Output Format_108]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Review Layers_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Role_283]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[SKILL_189]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[SecureClaw-Specific Threat Model_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Skill Security Review (SEC)_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
-- [[Verification Commands_7]] - document - docker/config/openclaw/skills/i-sec/SKILL.md
+- [[.test_atomic_save_never_leaves_partial_registry_on_crash()]] - code - gateway/tests/test_session_manager.py
+- [[.test_concurrent_saves_do_not_lose_entries()]] - code - gateway/tests/test_session_manager.py
+- [[.test_load_tolerates_corrupt_registry()]] - code - gateway/tests/test_session_manager.py
+- [[.test_load_tolerates_empty_registry()]] - code - gateway/tests/test_session_manager.py
+- [[.test_no_temp_files_left_behind()]] - code - gateway/tests/test_session_manager.py
+- [[.test_save_uses_atomic_replace()]] - code - gateway/tests/test_session_manager.py
+- [[A corruptpartial registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
+- [[A successful save leaves only the final registry file, no .tmp.]] - rationale - gateway/tests/test_session_manager.py
+- [[An empty registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
+- [[Concurrent add_conversation_message calls (each of which saves) must not drop…]] - rationale - gateway/tests/test_session_manager.py
+- [[If the write to the temp file fails mid-flight, the existing registry on disk…]] - rationale - gateway/tests/test_session_manager.py
+- [[Registry writes must be atomic (os.replace) and serialized (lock). The session…]] - rationale - gateway/tests/test_session_manager.py
+- [[TestAtomicRegistryWrites]] - code - gateway/tests/test_session_manager.py
+- [[_save_sessions must go through os.replace(tmp, final), never a partial in-place…]] - rationale - gateway/tests/test_session_manager.py
+- [[boom()_2]] - code - gateway/tests/test_session_manager.py
+- [[spy_replace()]] - code - gateway/tests/test_session_manager.py
+- [[worker()]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[Skill Security Review (SEC)_7]] - degree 9, connects to 1 community
+- [[TestAtomicRegistryWrites]] - degree 9, connects to 2 communities
+- [[.test_load_tolerates_corrupt_registry()]] - degree 3, connects to 1 community
+- [[.test_load_tolerates_empty_registry()]] - degree 3, connects to 1 community

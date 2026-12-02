@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 478
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[9. Remaining work]] - document - reports/upgrade-2026-09-14.md
-- [[After Phase 3A3B]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Before Phase 3A]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Container Status]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Created (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Deployment Readiness]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Development Environment_1]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Disconnect Mode]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Files ModifiedCreated]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Freeze Mode]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Kill Switch Testing]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Manual Testing (Next Session)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Modified (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Next Steps (Not in Phase 3A3B)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[OpenClaw Bot Logs (Recent)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3A Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3A.8 Note DM Policy]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3A3B Implementation Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3B.1 Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Production Environment]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Remaining Work]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Security Improvements Delivered]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Security Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Shutdown Mode]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Testing Recommendations]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[.cursoragentsi-odev]] - document - .cursor/agents/i-odev.md
+- [[Guardrails_33]] - document - .cursor/agents/i-odev.md
+- [[Invocation_17]] - document - .cursor/agents/i-odev.md
+- [[Jira ticket — every development batch gets one_9]] - document - .cursor/agents/i-odev.md
+- [[Mode A — Single task_9]] - document - .cursor/agents/i-odev.md
+- [[Mode B — Comprehensive review sweep_11]] - document - .cursor/agents/i-odev.md
+- [[Reviewers and fixer available to you_9]] - document - .cursor/agents/i-odev.md
+- [[Role_214]] - document - .cursor/agents/i-odev.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_4]] - document - .cursor/agents/i-odev.md
+- [[Step 1 — Sync and confirm clean state_9]] - document - .cursor/agents/i-odev.md
+- [[Step 10 — Notify the owner_9]] - document - .cursor/agents/i-odev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_9]] - document - .cursor/agents/i-odev.md
+- [[Step 12 — Clean up_9]] - document - .cursor/agents/i-odev.md
+- [[Step 2 — Create a branch + worktree_9]] - document - .cursor/agents/i-odev.md
+- [[Step 2b — Create the Jira ticket_9]] - document - .cursor/agents/i-odev.md
+- [[Step 3 — Write and edit code_9]] - document - .cursor/agents/i-odev.md
+- [[Step 4 — Test and lint_9]] - document - .cursor/agents/i-odev.md
+- [[Step 5 — Multi-LLM review_9]] - document - .cursor/agents/i-odev.md
+- [[Step 6 — Build and validate containers_9]] - document - .cursor/agents/i-odev.md
+- [[Step 7 — Update documentation and website_9]] - document - .cursor/agents/i-odev.md
+- [[Step 8 — Update the knowledge graph_9]] - document - .cursor/agents/i-odev.md
+- [[Step 9 — Push and open the PR_9]] - document - .cursor/agents/i-odev.md
+- [[Step 9b — Update the Jira ticket with the PR link_9]] - document - .cursor/agents/i-odev.md
+- [[Tools you have for this workflow_9]] - document - .cursor/agents/i-odev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,11 +39,3 @@ members: 25
 TABLE source_file, type FROM #community/Community_478
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 611]]
-
-## Top bridge nodes
-- [[Phase 3A3B Implementation Verification Results]] - degree 12, connects to 1 community
-- [[9. Remaining work]] - degree 4, connects to 1 community

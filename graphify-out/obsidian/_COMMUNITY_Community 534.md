@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 534
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[11. Verification evidence]] - document - reports/upgrade-2026-09-17.md
-- [[AgentShroud Weekly Upgrade — 2026-09-06_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Application CVE registry (OpenClaw  Hermes agents, per `docssecuritycve-mitigation-matrix.md`)_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Breaking changes  manual follow-ups_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[CRITICAL Docker storage exhausted (live fault, found this run)]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Environment Mapping_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Fresh Trivy scans (run today, CRITICAL+HIGH only, `--scanners vuln`)_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[GitHub-hosted findings_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Language dependencies_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[PROD OUTAGE 2026-09-06 2020 → 2026-09-07 0727 (~11 hours)]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Pipeline remediation (the actual work of this run)]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Preflight  Baseline_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Rollback Instructions_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Security Findings_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Summary_49]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Time spent_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Upgrade Table_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Verification evidence]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Wazuh  SOC_1]] - document - reports/upgrade-2026-09-06-prod.md
-- [[upgrade-2026-09-06-prod]] - document - reports/upgrade-2026-09-06-prod.md
+- [[.cursoragentsi-ti]] - document - .cursor/agents/i-ti.md
+- [[ASCII Art (fallback — no renderer available)_4]] - document - .cursor/agents/i-ti.md
+- [[Anti-Patterns to Flag_55]] - document - .cursor/agents/i-ti.md
+- [[Architecture (C4  block) — System boundaries and components_4]] - document - .cursor/agents/i-ti.md
+- [[Brand Theme Block (Mermaid)_4]] - document - .cursor/agents/i-ti.md
+- [[Core Discipline Understand → Diagram → Validate → Export_4]] - document - .cursor/agents/i-ti.md
+- [[Data Flow — How data moves and transforms_4]] - document - .cursor/agents/i-ti.md
+- [[Dependencies_41]] - document - .cursor/agents/i-ti.md
+- [[Diagram Types and Data Lakehouse Examples_4]] - document - .cursor/agents/i-ti.md
+- [[ER Diagram — Table relationships and control schema_4]] - document - .cursor/agents/i-ti.md
+- [[File and Directory Conventions_4]] - document - .cursor/agents/i-ti.md
+- [[Gantt — Daily pipeline schedule_4]] - document - .cursor/agents/i-ti.md
+- [[Online renderer_4]] - document - .cursor/agents/i-ti.md
+- [[Render locally with mmdc_4]] - document - .cursor/agents/i-ti.md
+- [[Rendering and Export_4]] - document - .cursor/agents/i-ti.md
+- [[Role_230]] - document - .cursor/agents/i-ti.md
+- [[Rules_57]] - document - .cursor/agents/i-ti.md
+- [[Sequence — Order of operations between systems_4]] - document - .cursor/agents/i-ti.md
+- [[Skill Technical Illustrator (TI)_4]] - document - .cursor/agents/i-ti.md
+- [[State Diagram — Job or process lifecycle_4]] - document - .cursor/agents/i-ti.md
+- [[Validate syntax without exporting_4]] - document - .cursor/agents/i-ti.md
+- [[Validation Checklist_20]] - document - .cursor/agents/i-ti.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +37,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_534
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 347]]
-- 1 edge to [[_COMMUNITY_Community 1758]]
-- 1 edge to [[_COMMUNITY_Community 1780]]
-
-## Top bridge nodes
-- [[11. Verification evidence]] - degree 5, connects to 3 communities

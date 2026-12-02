@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 604
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AgentShroud System Status Report]] - document - docs/project/SYSTEM_STATUS.md
-- [[Critical Issues]] - document - docs/project/SYSTEM_STATUS.md
-- [[Features Confirmed Working]] - document - docs/project/SYSTEM_STATUS.md
-- [[Immediate (Required for Bot to Work)]] - document - docs/project/SYSTEM_STATUS.md
-- [[Infrastructure_18]] - document - docs/project/SYSTEM_STATUS.md
-- [[Local]] - document - docs/project/SYSTEM_STATUS.md
-- [[Remote (Tailscale)]] - document - docs/project/SYSTEM_STATUS.md
-- [[When Ready to Continue]] - document - docs/project/SYSTEM_STATUS.md
-- [[iMessage Fix Required]] - document - docs/project/SYSTEM_STATUS.md
-- [[⚠️ What's NOT Working]] - document - docs/project/SYSTEM_STATUS.md
-- [[✅ What's WORKING]] - document - docs/project/SYSTEM_STATUS.md
-- [[🎯 Current Focus]] - document - docs/project/SYSTEM_STATUS.md
-- [[📁 Documentation]] - document - docs/project/SYSTEM_STATUS.md
-- [[📊 Container Status]] - document - docs/project/SYSTEM_STATUS.md
-- [[📋 Next Steps for User]] - document - docs/project/SYSTEM_STATUS.md
-- [[🔧 System Access]] - document - docs/project/SYSTEM_STATUS.md
+- [[Additional Costs (Option 2 vs Option 1)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Architecture Comparison]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Benefits Gained]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Best Use Cases for Distributed Node Approach]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Comparison Matrix]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Concept Overview]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Conclusion_1]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Cost-Benefit Analysis]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Current Approach (Option 1 Direct SSH)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Decision Points]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Defense in Depth]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Future Approach (Option 2 Distributed Node)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Implementation Timeline]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Next Steps_9]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Not Ideal For]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Prerequisites (Before Implementation)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Security Architecture_4]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Use Cases_2]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 702]]
+- 2 edges to [[_COMMUNITY_Community 1199]]
+- 2 edges to [[_COMMUNITY_Community 909]]
+- 1 edge to [[_COMMUNITY_Community 1455]]
+- 1 edge to [[_COMMUNITY_Community 1657]]
+- 1 edge to [[_COMMUNITY_Community 1812]]
 
 ## Top bridge nodes
-- [[AgentShroud System Status Report]] - degree 8, connects to 1 community
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - degree 16, connects to 5 communities

@@ -1,33 +1,41 @@
 ---
 type: community
-members: 20
+members: 28
 ---
 
 # Community 358
 
-**Members:** 20 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[_deliver_utterance()]] - code - firmware/voice-terminal/main/app_main.c
-- [[_on_event()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[esp_err_t_3]] - code - firmware/voice-terminal/main/ws_client.c
-- [[esp_event_base_t_1]] - code - firmware/voice-terminal/main/ws_client.c
-- [[rlog_task()]] - code - firmware/voice-terminal/main/app_main.c
-- [[ws_client.c]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_connected()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_create()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_destroy()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_handle_t_1]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_end()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_keepalive()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_listen()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_listen_resume()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_log()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_pcm()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_client_send_stop()]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_ctrl_cb_t]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_pcm_cb_t]] - code - firmware/voice-terminal/main/ws_client.c
-- [[ws_state_cb_t]] - code - firmware/voice-terminal/main/ws_client.c
+- [[.test_allowed_path_different_item()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_allowed_path_passes()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_atlassian_token_allowed()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_brave_api_key_reference_allowed()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_disallowed_vault_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_disallowed_vault_returns_403()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_empty_reference_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_every_dedicated_op_ref_is_allowlisted()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_malformed_reference_returns_422()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_missing_op_prefix_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_op_subprocess_failure_returns_502()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_path_traversal_blocked()_1]] - code - gateway/tests/test_op_proxy.py
+- [[.test_path_traversal_returns_403()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_requires_auth()_2]] - code - gateway/tests/test_op_proxy.py
+- [[.test_valid_reference_returns_value()]] - code - gateway/tests/test_op_proxy.py
+- [[Endpoint returns 401 without auth override._1]] - rationale - gateway/tests/test_op_proxy.py
+- [[Real functional check, not a boot-time smoke test every op reference…]] - rationale - gateway/tests/test_op_proxy.py
+- [[Return True if the op reference matches an allowed path pattern.]] - rationale - gateway/ingest_api/main.py
+- [[SCRUM-81 Hermes weekly Jira review needs tokenemaildomain fields.]] - rationale - gateway/tests/test_op_proxy.py
+- [[TestIsOpReferenceAllowed]] - code - gateway/tests/test_op_proxy.py
+- [[TestOpProxyEndpoint]] - code - gateway/tests/test_op_proxy.py
+- [[TestOpRefAllowlistCoverage]] - code - gateway/tests/test_op_proxy.py
+- [[Tests for POST credentialsop-proxy endpoint (P2 credential isolation).]] - rationale - gateway/tests/test_op_proxy.py
+- [[The vault has no item literally titled Brave Search API Key — the real item…]] - rationale - gateway/tests/test_op_proxy.py
+- [[_is_op_reference_allowed()]] - code - gateway/ingest_api/main.py
+- [[client()_16]] - code - gateway/tests/test_op_proxy.py
+- [[fixture_112]] - code
+- [[test_op_proxy.py]] - code - gateway/tests/test_op_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 341]]
-- 5 edges to [[_COMMUNITY_Community 378]]
-- 3 edges to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[_deliver_utterance()]] - degree 10, connects to 3 communities
-- [[ws_client.c]] - degree 15, connects to 2 communities
-- [[ws_client_create()]] - degree 7, connects to 2 communities
-- [[rlog_task()]] - degree 4, connects to 2 communities
-- [[ws_client_send_log()]] - degree 5, connects to 1 community
+- [[test_op_proxy.py]] - degree 8, connects to 2 communities
+- [[_is_op_reference_allowed()]] - degree 13, connects to 1 community
+- [[client()_16]] - degree 3, connects to 1 community
+- [[.test_requires_auth()_2]] - degree 3, connects to 1 community

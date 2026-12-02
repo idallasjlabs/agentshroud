@@ -1,40 +1,31 @@
 ---
 type: community
-members: 27
+members: 18
 ---
 
 # Community 685
 
-**Members:** 27 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_41]] - document - .opencode/agents/i-mm.md
-- [[Brainstorming Session Map_5]] - document - .opencode/agents/i-mm.md
-- [[Core Discipline Frame → Structure → Generate → Validate_5]] - document - .opencode/agents/i-mm.md
-- [[Curriculum Design (with `i-atlas`)_5]] - document - .opencode/agents/i-mm.md
-- [[Decision Tree Map_5]] - document - .opencode/agents/i-mm.md
-- [[Dependencies_31]] - document - .opencode/agents/i-mm.md
-- [[Example FODL Pipeline Overview_5]] - document - .opencode/agents/i-mm.md
-- [[Export and Sharing Conventions_5]] - document - .opencode/agents/i-mm.md
-- [[Hierarchy Design — Outline First_5]] - document - .opencode/agents/i-mm.md
-- [[Invocation Pattern_5]] - document - .opencode/agents/i-mm.md
-- [[Knowledge Map (PKE  OKE integration)_5]] - document - .opencode/agents/i-mm.md
-- [[MCP Tool markmap-mcp-server_5]] - document - .opencode/agents/i-mm.md
-- [[MCP Tool xmind-generator-mcp_5]] - document - .opencode/agents/i-mm.md
-- [[Markdown-to-Mindmap Conversion_5]] - document - .opencode/agents/i-mm.md
-- [[Markmap Generation via MCP_5]] - document - .opencode/agents/i-mm.md
-- [[Markmap Invocation Pattern_5]] - document - .opencode/agents/i-mm.md
-- [[Markmap Source Format_5]] - document - .opencode/agents/i-mm.md
-- [[Outline Template_5]] - document - .opencode/agents/i-mm.md
-- [[Project Planning Map_5]] - document - .opencode/agents/i-mm.md
-- [[Role_201]] - document - .opencode/agents/i-mm.md
-- [[Rules_41]] - document - .opencode/agents/i-mm.md
-- [[Skill Mindmap Architect (MM)_5]] - document - .opencode/agents/i-mm.md
-- [[Use Case Patterns_5]] - document - .opencode/agents/i-mm.md
-- [[Validation Checklist_15]] - document - .opencode/agents/i-mm.md
-- [[When to Use Mindmaps vs Other Formats_5]] - document - .opencode/agents/i-mm.md
-- [[XMind Generation via MCP_5]] - document - .opencode/agents/i-mm.md
-- [[i-mm_3]] - document - .opencode/agents/i-mm.md
+- [[.agentsskillsi-pmREADME]] - document - .agents/skills/i-pm/README.md
+- [[Code Review (CR)_2]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Code Review (i-cr)]] - document - .agents/skills/i-cr/SKILL.md
+- [[GitHub Workflow Standards (i-gg)]] - document - .agents/skills/i-gg/SKILL.md
+- [[Production-Ready PR (i-crpr)]] - document - .agents/skills/i-crpr/SKILL.md
+- [[Project Management (PM)_2]] - document - .agents/skills/i-pm/README.md
+- [[Project Management (README)]] - document - .agents/skills/i-pm/README.md
+- [[Project Management (SKILL)]] - document - .agents/skills/i-pm/SKILL.md
+- [[Pull Request Generator (README)]] - document - .agents/skills/i-pr/README.md
+- [[Pull Request Generator (SKILL)]] - document - .agents/skills/i-pr/SKILL.md
+- [[Purpose_160]] - document - .agents/skills/i-pm/README.md
+- [[Purpose_161]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Related Skills_104]] - document - .agents/skills/i-pm/README.md
+- [[Related Skills_105]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Security Audit (i-sec)]] - document - .agents/skills/i-sec/SKILL.md
+- [[Usage_117]] - document - .agents/skills/i-pm/README.md
+- [[Usage_118]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[hermesskillsi-crREADME]] - document - docker/config/hermes/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +33,14 @@ members: 27
 TABLE source_file, type FROM #community/Community_685
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 641]]
+- 1 edge to [[_COMMUNITY_Community 637]]
+
+## Top bridge nodes
+- [[Project Management (SKILL)]] - degree 7, connects to 2 communities
+- [[Project Management (README)]] - degree 6, connects to 1 community
+- [[Code Review (i-cr)]] - degree 5, connects to 1 community

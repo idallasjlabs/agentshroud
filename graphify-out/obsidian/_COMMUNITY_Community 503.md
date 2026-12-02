@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 503
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AgentShroud Development Team — Agile Structure]] - document - docs/TEAM.md
-- [[Collaborators (Advisory — Read-Only)]] - document - docs/TEAM.md
-- [[Communication & Tooling]] - document - docs/TEAM.md
-- [[Container Architecture]] - document - docs/TEAM.md
-- [[Data Engineers  Analysts]] - document - docs/TEAM.md
-- [[DevOps  Platform Engineer — CICD, Infrastructure, Reliability]] - document - docs/TEAM.md
-- [[Development Environment]] - document - docs/TEAM.md
-- [[Development Team]] - document - docs/TEAM.md
-- [[Development Workflow]] - document - docs/TEAM.md
-- [[Engineers (Backend, Frontend, Full-Stack)]] - document - docs/TEAM.md
-- [[Hardware]] - document - docs/TEAM.md
-- [[How It Works]] - document - docs/TEAM.md
-- [[Key Principles]] - document - docs/TEAM.md
-- [[Product Owner]] - document - docs/TEAM.md
-- [[QA  Test Engineers — Embedded, Not a Separate Gate]] - document - docs/TEAM.md
-- [[Scrum Master  Agile Coach]] - document - docs/TEAM.md
-- [[Sprint Cadence]] - document - docs/TEAM.md
-- [[TEAM]] - document - docs/TEAM.md
-- [[UX  Design — One Sprint Ahead]] - document - docs/TEAM.md
+- [[1. Summary_1]] - document - reports/upgrade-2026-08-30.md
+- [[1. Summary_2]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[2. Environment mapping_11]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[2. Environment mapping_12]] - document - reports/upgrade-2026-08-30.md
+- [[3. Upgrade table_6]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[3. Upgrade table_7]] - document - reports/upgrade-2026-08-30.md
+- [[4. Security findings_10]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[4. Security findings_11]] - document - reports/upgrade-2026-08-30.md
+- [[5. Verification evidence_10]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[5. Verification evidence_11]] - document - reports/upgrade-2026-08-30.md
+- [[6. Breaking changes  manual follow-ups_5]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[6. Breaking changes  manual follow-ups_6]] - document - reports/upgrade-2026-08-30.md
+- [[7. Rollback instructions_7]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[7. Rollback instructions_8]] - document - reports/upgrade-2026-08-30.md
+- [[8. Time spent_7]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[8. Time spent_8]] - document - reports/upgrade-2026-08-30.md
+- [[AgentShroud Weekly Upgrade Report — 2026-08-30_1]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[AgentShroud Weekly Upgrade Report — 2026-08-30_2]] - document - reports/upgrade-2026-08-30.md
+- [[Appendix first-pass abort evidence (0734–0826 ET, superseded)_1]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[Appendix first-pass abort evidence (0734–0826 ET, superseded)_2]] - document - reports/upgrade-2026-08-30.md
+- [[Run history_1]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[Run history_2]] - document - reports/upgrade-2026-08-30.md
+- [[upgrade-2026-08-30-20260830-2010]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[upgrade-2026-08-30]] - document - reports/upgrade-2026-08-30.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +39,9 @@ members: 19
 TABLE source_file, type FROM #community/Community_503
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 413]]
+
+## Top bridge nodes
+- [[upgrade-2026-08-30]] - degree 3, connects to 1 community

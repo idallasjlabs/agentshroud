@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 532
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Alert Levels]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Integration]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Integration with Gateway]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Key OSSEC Config Sections (Inferred)]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Network Enforcement]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Priority Levels_1]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Purpose_178]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Purpose_183]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Related Notes_22]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Related Notes_27]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Relationship to Other Security Modules]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[Rules Defined]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Shell Spawning Exceptions]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[What Wazuh Monitors in AgentShroud]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[falco-rules]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[falco-rules.yaml]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[wazuh-ossec.conf]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
-- [[wazuh-ossec]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Added]] - document - CHANGELOG.md
+- [[Added_1]] - document - CHANGELOG.md
+- [[Added_2]] - document - CHANGELOG.md
+- [[Added_3]] - document - CHANGELOG.md
+- [[Added_4]] - document - CHANGELOG.md
+- [[Changed]] - document - CHANGELOG.md
+- [[Changed_1]] - document - CHANGELOG.md
+- [[P1 HTTP CONNECT Proxy (PR 24)]] - document - CHANGELOG.md
+- [[P2 Credential Isolation (PR 25)]] - document - CHANGELOG.md
+- [[Phase 1 Foundation]] - document - CHANGELOG.md
+- [[Phase 2 Gateway Layer]] - document - CHANGELOG.md
+- [[Phase 3A3B Security Hardening]] - document - CHANGELOG.md
+- [[Phase 4 SSH Capability]] - document - CHANGELOG.md
+- [[Phase 5 Dashboard]] - document - CHANGELOG.md
+- [[Phase 6 Tailscale & Documentation]] - document - CHANGELOG.md
+- [[Phase 7 Security Hardening]] - document - CHANGELOG.md
+- [[Phase 8 Polish & Publish]] - document - CHANGELOG.md
+- [[Security]] - document - CHANGELOG.md
+- [[Summary_3]] - document - CHANGELOG.md
+- [[Summary_4]] - document - CHANGELOG.md
+- [[0.2.0 - 2026-02-17]] - document - CHANGELOG.md
+- [[0.4.0 - 2026-02-19]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +39,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 5 edges to [[_COMMUNITY_Community 912]]
+- 4 edges to [[_COMMUNITY_Community 986]]
+- 3 edges to [[_COMMUNITY_Community 1137]]
+- 3 edges to [[_COMMUNITY_Community 839]]
+- 2 edges to [[_COMMUNITY_Community 838]]
+- 2 edges to [[_COMMUNITY_Community 688]]
+- 2 edges to [[_COMMUNITY_Community 1457]]
+- 1 edge to [[_COMMUNITY_Community 1543]]
+- 1 edge to [[_COMMUNITY_Community 1817]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
+- 1 edge to [[_COMMUNITY_Community 1063]]
 
 ## Top bridge nodes
-- [[wazuh-ossec]] - degree 6, connects to 3 communities
-- [[falco-rules]] - degree 4, connects to 2 communities
+- [[Added]] - degree 28, connects to 10 communities
+- [[0.4.0 - 2026-02-19]] - degree 9, connects to 4 communities
+- [[0.2.0 - 2026-02-17]] - degree 7, connects to 3 communities
+- [[Added_3]] - degree 4, connects to 1 community
+- [[Added_4]] - degree 3, connects to 1 community

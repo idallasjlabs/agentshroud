@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 557
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_rate_limited()]] - code - gateway/security/alert_dispatcher.py
-- [[._log_alert()]] - code - gateway/security/alert_dispatcher.py
-- [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
-- [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
-- [[Any_41]] - code - gateway/security/alert_dispatcher.py
-- [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if we've exceeded the rate limit.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Dispatch an alert based on severity.          Args             alert Alert dic]] - rationale - gateway/security/alert_dispatcher.py
-- [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get buffered alerts for daily digest.          Args             clear Clear bu]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get dispatcher statistics.]] - rationale - gateway/security/alert_dispatcher.py
-- [[POST alert to apialerts with bounded retry + backoff.          Returns True on]] - rationale - gateway/security/alert_dispatcher.py
+- [[.agentsagentsi-ps]] - document - .agents/agents/i-ps.md
+- [[1. Change Documentation_2]] - document - .agents/agents/i-ps.md
+- [[2. Testing Evidence_2]] - document - .agents/agents/i-ps.md
+- [[3. Backups & Rollback_2]] - document - .agents/agents/i-ps.md
+- [[4. Blast Radius_9]] - document - .agents/agents/i-ps.md
+- [[5. Observability_2]] - document - .agents/agents/i-ps.md
+- [[6. Security_2]] - document - .agents/agents/i-ps.md
+- [[7. Communication_2]] - document - .agents/agents/i-ps.md
+- [[8. Service Control Commands_2]] - document - .agents/agents/i-ps.md
+- [[Emergency Stop (P1 Incidents Only)_2]] - document - .agents/agents/i-ps.md
+- [[If Something Goes Wrong_2]] - document - .agents/agents/i-ps.md
+- [[Immediate (0–15 min)_2]] - document - .agents/agents/i-ps.md
+- [[Invoke Before_2]] - document - .agents/agents/i-ps.md
+- [[Pause Before Testing (Copy-Paste Ready)_2]] - document - .agents/agents/i-ps.md
+- [[Post-Deployment Verification_2]] - document - .agents/agents/i-ps.md
+- [[Pre-Deployment Checklist_2]] - document - .agents/agents/i-ps.md
+- [[Resume After Testing (MANDATORY)_2]] - document - .agents/agents/i-ps.md
+- [[Role_235]] - document - .agents/agents/i-ps.md
+- [[Short-Term (15 min – 24 hr)_2]] - document - .agents/agents/i-ps.md
+- [[Sign-Off_2]] - document - .agents/agents/i-ps.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_2]] - document - .agents/agents/i-ps.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +36,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_557
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[.dispatch()]] - degree 7, connects to 1 community
-- [[._send_notification()]] - degree 5, connects to 1 community
-- [[._log_alert()]] - degree 4, connects to 1 community
-- [[._format_alert_message()]] - degree 4, connects to 1 community
-- [[._is_duplicate()]] - degree 3, connects to 1 community

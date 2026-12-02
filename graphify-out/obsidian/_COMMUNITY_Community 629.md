@@ -1,40 +1,33 @@
 ---
 type: community
-members: 27
+members: 20
 ---
 
 # Community 629
 
-**Members:** 27 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Accessibility Requirements_2]] - document - .cursor/agents/i-ui.md
-- [[Anti-Patterns to Flag_22]] - document - .cursor/agents/i-ui.md
-- [[BEM (Block Element Modifier)_2]] - document - .cursor/agents/i-ui.md
-- [[Breakpoints (mobile-first)_2]] - document - .cursor/agents/i-ui.md
-- [[Button_2]] - document - .cursor/agents/i-ui.md
-- [[CSS Architecture Recommendations_2]] - document - .cursor/agents/i-ui.md
-- [[CSS Modules (React  Next.js)_2]] - document - .cursor/agents/i-ui.md
-- [[Component Patterns_2]] - document - .cursor/agents/i-ui.md
-- [[Component contract rules_2]] - document - .cursor/agents/i-ui.md
-- [[Component file structure_2]] - document - .cursor/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)_2]] - document - .cursor/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate_2]] - document - .cursor/agents/i-ui.md
-- [[Dark  Light Theme Implementation_2]] - document - .cursor/agents/i-ui.md
-- [[Dashboard Grid_2]] - document - .cursor/agents/i-ui.md
-- [[Data Table_2]] - document - .cursor/agents/i-ui.md
-- [[Dependencies_16]] - document - .cursor/agents/i-ui.md
-- [[Form Field_2]] - document - .cursor/agents/i-ui.md
-- [[Modal  Dialog_2]] - document - .cursor/agents/i-ui.md
-- [[Navigation_2]] - document - .cursor/agents/i-ui.md
-- [[React  Next.js Component Architecture_2]] - document - .cursor/agents/i-ui.md
-- [[Responsive Layout System_2]] - document - .cursor/agents/i-ui.md
-- [[Role_106]] - document - .cursor/agents/i-ui.md
-- [[Rules_22]] - document - .cursor/agents/i-ui.md
-- [[Skill UI Expert (UI)_2]] - document - .cursor/agents/i-ui.md
-- [[UI Validation Checklist_2]] - document - .cursor/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)_2]] - document - .cursor/agents/i-ui.md
-- [[i-ui_1]] - document - .cursor/agents/i-ui.md
+- [[Address Formats]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Attachments_1]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Basic Message Structure]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Composing from CLI]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Forward]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Headers]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Inline Images]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Interactive compose]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[MML Tag Reference]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[MML for Rich Emails]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Message Composition with MML (MIME Meta Language)]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Mixed Content (Text + Attachments)]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Multipart Messages]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Plain Text Body]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Prefill headers from CLI]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Reply (opens editor with quoted message)]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Send from stdin]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Tips_4]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[`multipart`]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[`part`]] - document - skills/openclaw/himalaya/references/message-composition.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +35,9 @@ members: 27
 TABLE source_file, type FROM #community/Community_629
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 786]]
+
+## Top bridge nodes
+- [[Message Composition with MML (MIME Meta Language)]] - degree 8, connects to 1 community

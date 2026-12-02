@@ -1,97 +1,108 @@
 ---
 type: community
-members: 84
+members: 95
 ---
 
 # Community 34
 
-**Members:** 84 nodes
+**Members:** 95 nodes
 
 ## Members
-- [[.__init__()_198]] - code - gateway/tests/test_middleware_coverage.py
-- [[.check_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[.check_tool_permission()_2]] - code - gateway/tests/test_middleware_coverage.py
-- [[.get_user_role()_2]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_absolute_and_relative_paths()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_blocked_non_owner_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_blocked_owner_exempted()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_browser_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_clean_message_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_command_indicator_allowed_when_check_passes()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_command_indicator_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_critical_attack_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_critical_finding_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_dict_message_handled()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_direct_field()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_direct_no_session_manager_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_editor_command_and_quotes()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_env_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_existing_session_context_not_reinjected()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_expected_write_registered()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_fallback_without_rbac_manager()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_git_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_headers_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_high_threat_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_invisible_chars_normalized()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_isolation_error_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_isolation_fail_closed_without_session_manager()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_low_finding_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_low_severity_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_low_threat_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_message_dict_is_stringified_and_normalized()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_metadata_exception_non_blocking()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_metadata_fallback()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_missing_returns_none()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_path_match_no_registration()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_paths()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_user_id_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_critical_guard_failure_not_recorded()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_owner_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_owner_blocked_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_not_configured_guard_does_not_fail_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_outer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_bypass()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_bypass()_2]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_exempt_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_plain_message_skips_check()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_pass_logs_role_and_allows()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_repetition_attack_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_session_context_injected()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_session_context_priority()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_tool_permission_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_tool_permission_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_tracker_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_with_rbac_manager()]] - code - gateway/tests/test_middleware_coverage.py
-- [[A security-critical guard whose constructor RAISES during __init__ must     NOT]] - rationale - gateway/tests/test_middleware_coverage.py
-- [[Deterministic stand-in for RBACManager.]] - rationale - gateway/tests/test_middleware_coverage.py
-- [[MiddlewareManager built via __new__ — every module attr explicitly None     so e]] - rationale - gateway/tests/test_middleware_coverage.py
-- [[TestBrowserSecurity]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestContextGuard]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestCrossSessionAccess]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestEnvGuard]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestExtractFilePaths]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestExtractUserId]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestGitGuard_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestIsOwner]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestMemoryIntegrityRegistration]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestMetadataGuard_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestMultiTurnTracker]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestProcessRequestIdentity]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestProcessRequestRBAC]] - code - gateway/tests/test_middleware_coverage.py
-- [[_FakeRBAC]] - code - gateway/tests/test_middleware_coverage.py
-- [[_req()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[mm()]] - code - gateway/tests/test_middleware_coverage.py
-- [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
-- [[usm()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.__init__()_173]] - code - gateway/security/path_isolation.py
+- [[._apply_path_rewriting()]] - code - gateway/security/path_isolation.py
+- [[._check_cross_user_access()]] - code - gateway/security/path_isolation.py
+- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
+- [[._ensure_base_directory()]] - code - gateway/security/path_isolation.py
+- [[._ensure_user_directory()]] - code - gateway/security/path_isolation.py
+- [[._get_user_temp_dir()]] - code - gateway/security/path_isolation.py
+- [[._is_base_directory_access()]] - code - gateway/security/path_isolation.py
+- [[._sanitize_user_id()]] - code - gateway/security/path_isolation.py
+- [[.cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
+- [[.config()_3]] - code - gateway/tests/test_path_isolation.py
+- [[.end_user_session()]] - code - gateway/security/path_isolation.py
+- [[.get_active_users()]] - code - gateway/security/path_isolation.py
+- [[.get_stats()_13]] - code - gateway/security/path_isolation.py
+- [[.get_user_temp_path()]] - code - gateway/security/path_isolation.py
+- [[.manager()]] - code - gateway/tests/test_path_isolation.py
+- [[.register_user_session()]] - code - gateway/security/path_isolation.py
+- [[.rewrite_path()]] - code - gateway/security/path_isolation.py
+- [[.temp_dir()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_basic_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_block_cross_user_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_custom_config()_1]] - code - gateway/tests/test_path_isolation.py
+- [[.test_default_config()_3]] - code - gateway/tests/test_path_isolation.py
+- [[.test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_stats()_1]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_initialization()_2]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_isolation_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
+- [[Apply path rewriting rules to isolate paths per user.]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access another user's isolated namespace. Returns…]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access the base AgentShroud directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
+- [[Configuration for path isolation system.]] - rationale - gateway/security/path_isolation.py
+- [[Create base agentshroud temp directory if it doesn't exist.]] - rationale - gateway/security/path_isolation.py
+- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create test configuration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Ensure user's isolated directory exists.]] - rationale - gateway/security/path_isolation.py
+- [[Get a path within the user's isolated temp directory.]] - rationale - gateway/security/path_isolation.py
+- [[Get set of currently active users.]] - rationale - gateway/security/path_isolation.py
+- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
+- [[Get the isolated temp directory path for a user.]] - rationale - gateway/security/path_isolation.py
+- [[Manages per-user path isolation for temporary files and directories.]] - rationale - gateway/security/path_isolation.py
+- [[PathIsolationConfig]] - code - gateway/security/path_isolation.py
+- [[PathIsolationManager]] - code - gateway/security/path_isolation.py
+- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
+- [[Register a new user session and create their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
+- [[Rewrite a path to isolate it to the user's namespace. Args path Original file…]] - rationale - gateway/security/path_isolation.py
+- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
+- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test default configuration values._2]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test ending user session.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting active users.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting statistics.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting user temp path.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test manager initialization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation manager.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for tmp files.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for nested tmp paths.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test paths that don't need rewriting.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that active user directories are not cleaned up.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that already isolated paths are not double-rewritten.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
+- [[any]] - code
+- [[fixture_51]] - code
+- [[patch_5]] - code
+- [[path_isolation.py]] - code - gateway/security/path_isolation.py
+- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,20 +112,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 31]]
-- 18 edges to [[_COMMUNITY_Community 60]]
-- 17 edges to [[_COMMUNITY_Community 68]]
-- 16 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 1343]]
-- 2 edges to [[_COMMUNITY_Community 1209]]
-- 2 edges to [[_COMMUNITY_Community 605]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 229]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[test_middleware_coverage.py]] - degree 40, connects to 9 communities
-- [[_FakeRBAC]] - degree 21, connects to 4 communities
-- [[TestProcessRequestIdentity]] - degree 13, connects to 3 communities
-- [[TestCriticalGuardInitFailClosed]] - degree 12, connects to 3 communities
-- [[TestProcessRequestRBAC]] - degree 11, connects to 3 communities
+- [[PathIsolationManager]] - degree 29, connects to 5 communities
+- [[PathIsolationConfig]] - degree 17, connects to 5 communities
+- [[path_isolation.py]] - degree 6, connects to 2 communities
+- [[.test_path_isolation_instantiates()]] - degree 3, connects to 1 community

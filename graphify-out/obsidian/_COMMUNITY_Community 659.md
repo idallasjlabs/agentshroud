@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 659
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[1. Install Dependencies]] - document - gateway/README.md
-- [[2. Configure]] - document - gateway/README.md
-- [[3. Run]] - document - gateway/README.md
-- [[4. Test]] - document - gateway/README.md
-- [[Approval Queue_1]] - document - gateway/README.md
-- [[Authentication_3]] - document - gateway/README.md
-- [[Data Ledger]] - document - gateway/README.md
-- [[Features_4]] - document - gateway/README.md
-- [[Gateway Layer]] - document - gateway/README.md
-- [[Implementation Status_2]] - document - gateway/README.md
-- [[Ingest API]] - document - gateway/README.md
-- [[PII Sanitizer]] - document - gateway/README.md
-- [[Setup_8]] - document - gateway/README.md
-- [[Structure_1]] - document - gateway/README.md
-- [[Tech Stack_1]] - document - gateway/README.md
+- [[AgentShroud Development Team — Agile Structure]] - document - docs/TEAM.md
+- [[Collaborators (Advisory — Read-Only)]] - document - docs/TEAM.md
+- [[Communication & Tooling]] - document - docs/TEAM.md
+- [[Container Architecture_2]] - document - docs/TEAM.md
+- [[Data Engineers  Analysts]] - document - docs/TEAM.md
+- [[DevOps  Platform Engineer — CICD, Infrastructure, Reliability]] - document - docs/TEAM.md
+- [[Development Environment]] - document - docs/TEAM.md
+- [[Development Team]] - document - docs/TEAM.md
+- [[Development Workflow_1]] - document - docs/TEAM.md
+- [[Engineers (Backend, Frontend, Full-Stack)]] - document - docs/TEAM.md
+- [[Hardware]] - document - docs/TEAM.md
+- [[How It Works_3]] - document - docs/TEAM.md
+- [[Key Principles]] - document - docs/TEAM.md
+- [[Product Owner]] - document - docs/TEAM.md
+- [[QA  Test Engineers — Embedded, Not a Separate Gate]] - document - docs/TEAM.md
+- [[Scrum Master  Agile Coach]] - document - docs/TEAM.md
+- [[Sprint Cadence]] - document - docs/TEAM.md
+- [[TEAM]] - document - docs/TEAM.md
+- [[UX  Design — One Sprint Ahead]] - document - docs/TEAM.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +34,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_659
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 151]]
-
-## Top bridge nodes
-- [[Gateway Layer]] - degree 6, connects to 1 community

@@ -1,34 +1,40 @@
 ---
 type: community
-members: 21
+members: 27
 ---
 
 # Community 369
 
-**Members:** 21 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[graphify_2]] - document - .agents/skills/graphify/SKILL.md
-- [[For --update and --cluster-only_1]] - document - .agents/skills/graphify/SKILL.md
-- [[For graphify add and --watch_1]] - document - .agents/skills/graphify/SKILL.md
-- [[For graphify query_1]] - document - .agents/skills/graphify/SKILL.md
-- [[For the commit hook and native CLAUDE.md integration_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Honesty Rules_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Interpreter guard for subcommands_1]] - document - .agents/skills/graphify/SKILL.md
-- [[SKILL_7]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 1 - Ensure graphify is installed_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 2 - Detect files_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 2.5 - Video and audio (only if video files detected)_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 3 - Extract entities and relationships_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 4 - Build graph, cluster, analyze, generate outputs_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 5 - Label communities_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Step 9 - Save manifest, update cost tracker, clean up, and report_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_1]] - document - .agents/skills/graphify/SKILL.md
-- [[Usage_11]] - document - .agents/skills/graphify/SKILL.md
-- [[What You Must Do When Invoked_1]] - document - .agents/skills/graphify/SKILL.md
-- [[What graphify is for_1]] - document - .agents/skills/graphify/SKILL.md
+- [[.agentsskillsi-uiSKILL]] - document - .agents/skills/i-ui/SKILL.md
+- [[Accessibility Requirements]] - document - .agents/skills/i-ui/SKILL.md
+- [[Anti-Patterns to Flag_15]] - document - .agents/skills/i-ui/SKILL.md
+- [[BEM (Block Element Modifier)]] - document - .agents/skills/i-ui/SKILL.md
+- [[Breakpoints (mobile-first)]] - document - .agents/skills/i-ui/SKILL.md
+- [[Button]] - document - .agents/skills/i-ui/SKILL.md
+- [[CSS Architecture Recommendations]] - document - .agents/skills/i-ui/SKILL.md
+- [[CSS Modules (React  Next.js)]] - document - .agents/skills/i-ui/SKILL.md
+- [[Component Patterns]] - document - .agents/skills/i-ui/SKILL.md
+- [[Component contract rules]] - document - .agents/skills/i-ui/SKILL.md
+- [[Component file structure]] - document - .agents/skills/i-ui/SKILL.md
+- [[Container Query Pattern (preferred over breakpoints for components)]] - document - .agents/skills/i-ui/SKILL.md
+- [[Core Discipline Structure → Component → Layout → Validate]] - document - .agents/skills/i-ui/SKILL.md
+- [[Dark  Light Theme Implementation]] - document - .agents/skills/i-ui/SKILL.md
+- [[Dashboard Grid]] - document - .agents/skills/i-ui/SKILL.md
+- [[Data Table]] - document - .agents/skills/i-ui/SKILL.md
+- [[Dependencies_5]] - document - .agents/skills/i-ui/SKILL.md
+- [[Form Field]] - document - .agents/skills/i-ui/SKILL.md
+- [[Modal  Dialog]] - document - .agents/skills/i-ui/SKILL.md
+- [[Navigation]] - document - .agents/skills/i-ui/SKILL.md
+- [[React  Next.js Component Architecture]] - document - .agents/skills/i-ui/SKILL.md
+- [[Responsive Layout System]] - document - .agents/skills/i-ui/SKILL.md
+- [[Role_132]] - document - .agents/skills/i-ui/SKILL.md
+- [[Rules_17]] - document - .agents/skills/i-ui/SKILL.md
+- [[Skill UI Expert (UI)]] - document - .agents/skills/i-ui/SKILL.md
+- [[UI Validation Checklist]] - document - .agents/skills/i-ui/SKILL.md
+- [[Utility-First (Tailwind  custom utilities)]] - document - .agents/skills/i-ui/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +42,9 @@ members: 21
 TABLE source_file, type FROM #community/Community_369
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 98]]
+
+## Top bridge nodes
+- [[Skill UI Expert (UI)]] - degree 14, connects to 1 community

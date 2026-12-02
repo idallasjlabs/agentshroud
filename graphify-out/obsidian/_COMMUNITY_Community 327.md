@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 327
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[1. Find the Bot]] - document - docs/user-guide.md
-- [[2. Verify You're Authorized]] - document - docs/user-guide.md
-- [[3. Start Chatting]] - document - docs/user-guide.md
-- [[AgentShroud User Guide]] - document - docs/user-guide.md
-- [[Commands_2]] - document - docs/user-guide.md
-- [[Dashboard Overview]] - document - docs/user-guide.md
-- [[FAQ_1]] - document - docs/user-guide.md
-- [[Getting Started]] - document - docs/user-guide.md
-- [[Interacting via Telegram]] - document - docs/user-guide.md
-- [[Need Help_1]] - document - docs/user-guide.md
-- [[Q Can I request the AI to do something on the server]] - document - docs/user-guide.md
-- [[Q Can I use the bot in group chats]] - document - docs/user-guide.md
-- [[Q Can the AI see my personal information]] - document - docs/user-guide.md
-- [[Q How do I know my data is being protected]] - document - docs/user-guide.md
-- [[Q The bot isn't responding. What do I do]] - document - docs/user-guide.md
-- [[Q What happens if I accidentally send a password]] - document - docs/user-guide.md
-- [[Q What's the kill switch]] - document - docs/user-guide.md
-- [[Reading the Audit Trail]] - document - docs/user-guide.md
-- [[Regular Messages]] - document - docs/user-guide.md
-- [[SSH Access]] - document - docs/user-guide.md
-- [[Tips]] - document - docs/user-guide.md
-- [[Understanding Approval Requests]] - document - docs/user-guide.md
-- [[What Requires Approval]] - document - docs/user-guide.md
-- [[What You'll See]] - document - docs/user-guide.md
-- [[What is AgentShroud_3]] - document - docs/user-guide.md
-- [[Why Approvals Exist]] - document - docs/user-guide.md
-- [[user-guide]] - document - docs/user-guide.md
+- [[Action requires approval but none granted_7]] - document - .omp/agents/browser.md
+- [[Browser timeout_8]] - document - .omp/agents/browser.md
+- [[CAPTCHA detected_8]] - document - .omp/agents/browser.md
+- [[Rate limit exceeded_7]] - document - .omp/agents/browser.md
+- [[URL not in allowlist_8]] - document - .omp/agents/browser.md
+- [[.ompagentsbrowser]] - document - .omp/agents/browser.md
+- [[1. Always Specify Risk Level_7]] - document - .omp/agents/browser.md
+- [[2. Use Allowlisting Liberally_7]] - document - .omp/agents/browser.md
+- [[3. Take Screenshots for Audit Trail_7]] - document - .omp/agents/browser.md
+- [[4. Handle CAPTCHAs Gracefully_7]] - document - .omp/agents/browser.md
+- [[5. Never Extract Credentials_7]] - document - .omp/agents/browser.md
+- [[Approval Integration_7]] - document - .omp/agents/browser.md
+- [[Audit Logging_8]] - document - .omp/agents/browser.md
+- [[Best Practices_15]] - document - .omp/agents/browser.md
+- [[Browser — Secure Browser Automation_9]] - document - .omp/agents/browser.md
+- [[Click Element_7]] - document - .omp/agents/browser.md
+- [[Core Security Principles_7]] - document - .omp/agents/browser.md
+- [[Example Apple ID Creation (Semi-Automated)_7]] - document - .omp/agents/browser.md
+- [[Extract Data_7]] - document - .omp/agents/browser.md
+- [[Fetch JavaScript-Heavy Page (Node.js)_6]] - document - .omp/agents/browser.md
+- [[Fill Form_6]] - document - .omp/agents/browser.md
+- [[Limitations_8]] - document - .omp/agents/browser.md
+- [[Navigate to URL_7]] - document - .omp/agents/browser.md
+- [[Risk Levels_7]] - document - .omp/agents/browser.md
+- [[Security Architecture_9]] - document - .omp/agents/browser.md
+- [[Security Configuration_7]] - document - .omp/agents/browser.md
+- [[Security Guarantees_8]] - document - .omp/agents/browser.md
+- [[Take Screenshot_7]] - document - .omp/agents/browser.md
+- [[Troubleshooting_42]] - document - .omp/agents/browser.md
+- [[Usage_113]] - document - .omp/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

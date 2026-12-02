@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 401
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Approval Router — `gatewayingest_apiroutesapproval.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Core  Root — main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Dashboard API Router — `gatewaywebdashboard_endpoints.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Dashboard Router — `gatewayingest_apiroutesdashboard.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Endpoints_1]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Environment Variables Used_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Forward Router — `gatewayingest_apiroutesforward.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Health Router — `gatewayingest_apirouteshealth.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Key Dependencies — Modules Wired at Init]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Known Issues  Notes_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Lifespan  Startup]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Management API Router — `gatewaywebapi.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Management Dashboard Router — `gatewaywebmanagement.py` (prefix `manage`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Middleware (applied to all requests, outermost first)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Overview_26]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[POST forward — 5-Step Security Pipeline]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Related_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[SOC Router — `gatewaysocrouter.py` (prefix `socv1`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Security Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Static Mounts]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Version Router — `gatewayingest_apiversion_routes.py` (prefix `apiv1versions`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[WebSocket Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[main.py_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[.middleware_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.mock_forwarder()]] - code - gateway/tests/test_session_isolation.py
+- [[.mock_pipeline()]] - code - gateway/tests/test_session_isolation.py
+- [[.session_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.session_manager()_1]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
+- [[.test_webhook_conversation_logging()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_webhook_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_webhook_user_id_extraction()]] - code - gateway/tests/test_session_isolation.py
+- [[Create a mock forwarder.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a mock security pipeline.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a session manager with temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a session manager.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test WebhookReceiver integration with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversations are logged per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is injected into forwarded requests.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user IDs are properly extracted from webhook payloads.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
+- [[fixture_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +44,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 6 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 668]]
+- 4 edges to [[_COMMUNITY_Community 432]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 624]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[main.py_4]] - degree 13, connects to 1 community
+- [[.middleware_manager()]] - degree 5, connects to 3 communities
+- [[TestWebhookReceiverIntegration]] - degree 11, connects to 2 communities
+- [[.session_manager()]] - degree 4, connects to 2 communities
+- [[.test_webhook_conversation_logging()]] - degree 4, connects to 2 communities
+- [[.test_webhook_session_context_injection()]] - degree 4, connects to 2 communities

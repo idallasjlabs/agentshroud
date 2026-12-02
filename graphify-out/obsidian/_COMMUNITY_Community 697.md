@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 697
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[API Call Structure_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Apollo — Audio Systems Producer_8]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Audio Quality Settings_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Error Handling_12]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Input Requirements_60]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Output_12]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Primary API Text-to-Dialogue_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Quality Checklist_54]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Quick Mode Create Podcast API_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Role_221]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[SKILL_77]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Script Parsing_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Technical Specification_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
-- [[Voice Configuration_6]] - document - docker/config/hermes/skills/i-apollo/SKILL.md
+- [[Dialogue Adaptations_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Dialogue Techniques_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[EXPERT_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[ElevenLabs v3 Audio Tags_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Episode Closing (Mandatory for OKE)_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Expert Persona_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[HOST_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Input Requirements_72]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Output Format_106]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Persona_56]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Quality Checklist_64]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Role_274]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Socrates — Dialogue Architect_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[Speaker Definitions_4]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[System Prompt_56]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[User Prompt Template_24]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[openclawskillsi-socratesSKILL]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +33,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_697
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Apollo — Audio Systems Producer_8]] - degree 7, connects to 1 community

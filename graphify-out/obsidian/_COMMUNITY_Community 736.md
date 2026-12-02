@@ -1,39 +1,30 @@
 ---
 type: community
-members: 26
+members: 17
 ---
 
 # Community 736
 
-**Members:** 26 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.test_already_ingested_helper_swallows_read_error()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_gives_up_and_marks_sent_after_max_retries()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_ingest_records_even_when_disk_write_fails()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_per_agent_check_error_is_isolated_not_fatal()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_retries_on_failed_send_before_giving_up()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_runs_ingest_records_then_skips_next_iteration()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skips_ingest_when_marked_done_after_wake()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skips_when_already_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_successful_send_marks_sent_immediately_no_retry()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_undelivered_new_advisory_retries_not_marked_ingested()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_undelivered_new_cves_retries_not_marked_checked()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_zero_new_cves_marks_checked_immediately()]] - code - gateway/tests/test_daily_cve_report.py
-- [[A disk-write failure on the sentinel is swallowed; in-memory guard set.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A failed send retries (bounded) within the same day, not next-day.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A raised per-agent check error is ISOLATED — the ingest still completes.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[After sleeping, if the day is now marked done, the loop skips ingest.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[After the retry cap, the day IS marked done so the loop moves on.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[First iteration ingests + records; second sees dedup and skips.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[If already ingested today, the loop bumps to tomorrow and never ingests.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Nothing to deliver is a legitimate 'done', not a failure to retry.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[TestCveReportSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestGhsaIngestScheduler]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestGhsaIngestSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestUpstreamCveCheckSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
-- [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[datetime_3]] - code - gateway/security/daily_cve_report.py
+- [[additionalProperties_5]] - code - config/inbound-edge/schema.json
+- [[daily_calls]] - code - config/inbound-edge/schema.json
+- [[daily_delegations]] - code - config/inbound-edge/schema.json
+- [[limits]] - code - config/inbound-edge/schema.json
+- [[maximum_4]] - code - config/inbound-edge/schema.json
+- [[maximum_5]] - code - config/inbound-edge/schema.json
+- [[maximum_6]] - code - config/inbound-edge/schema.json
+- [[minimum_3]] - code - config/inbound-edge/schema.json
+- [[minimum_4]] - code - config/inbound-edge/schema.json
+- [[minimum_5]] - code - config/inbound-edge/schema.json
+- [[per_client_per_minute]] - code - config/inbound-edge/schema.json
+- [[properties_4]] - code - config/inbound-edge/schema.json
+- [[required_4]] - code - config/inbound-edge/schema.json
+- [[type_32]] - code - config/inbound-edge/schema.json
+- [[type_33]] - code - config/inbound-edge/schema.json
+- [[type_34]] - code - config/inbound-edge/schema.json
+- [[type_35]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,13 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 368]]
-- 1 edge to [[_COMMUNITY_Community 399]]
+- 1 edge to [[_COMMUNITY_Community 784]]
+- 1 edge to [[_COMMUNITY_Community 1819]]
+- 1 edge to [[_COMMUNITY_Community 1821]]
 
 ## Top bridge nodes
-- [[datetime_3]] - degree 14, connects to 2 communities
-- [[TestGhsaIngestScheduler]] - degree 7, connects to 1 community
-- [[.test_runs_ingest_records_then_skips_next_iteration()]] - degree 4, connects to 1 community
-- [[TestCveReportSchedulerRetry]] - degree 4, connects to 1 community
-- [[TestUpstreamCveCheckSchedulerRetry]] - degree 3, connects to 1 community
+- [[properties_4]] - degree 6, connects to 2 communities
+- [[limits]] - degree 5, connects to 1 community

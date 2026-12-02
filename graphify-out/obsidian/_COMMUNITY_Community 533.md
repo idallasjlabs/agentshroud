@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 533
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Phase 1 — Parse Arguments]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Phase 2 — Fetch Issues]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Phase 3 — Present & Confirm]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Phase 4 — Pre-flight Checks]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Phase 5 — Spawn Sub-agents (Parallel)]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Phase 6 — PR Review Handler]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Results Collection]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Spawn configuration per sub-agent]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Step 6.1 — Discover PRs to Monitor]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Step 6.2 — Fetch All Review Sources]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Step 6.3 — Analyze Comments for Actionability]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Step 6.4 — Present Review Comments]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Step 6.5 — Spawn Review Fix Sub-agents (Parallel)]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Step 6.6 — Review Results]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Sub-agent Task Prompt]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Timeout Handling]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[Watch Mode (if --watch is active)]] - document - skills/openclaw/gh-issues/SKILL.md
-- [[gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Auto-Notify on Completion]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Bash Tool Parameters]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Batch PR Reviews (parallel army!)]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[BuildingCreating]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Claude Code]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Codex CLI]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Coding Agent (bash-first)]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Flags]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Learnings (Jan 2026)]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[OpenCode]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[PTY Mode Required for Interactive Coding Agents]] - rationale - skills/openclaw/coding-agent/SKILL.md
+- [[Parallel Issue Fixing with git worktrees]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Pi Coding Agent]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Pi Coding Agent CLI]] - concept - skills/openclaw/coding-agent/SKILL.md
+- [[Process Tool Actions (for background sessions)]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Progress Updates (Critical)]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Quick Start One-Shot Tasks]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Reviewing PRs]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[The Pattern workdir + background + pty]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[coding-agentSKILL]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[⚠️ PTY Mode Required!]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[⚠️ Rules]] - document - skills/openclaw/coding-agent/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +39,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1103]]
+- 2 edges to [[_COMMUNITY_Community 1179]]
+- 1 edge to [[_COMMUNITY_Community 976]]
 
 ## Top bridge nodes
-- [[gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents]] - degree 9, connects to 1 community
+- [[coding-agentSKILL]] - degree 8, connects to 1 community
+- [[Codex CLI]] - degree 7, connects to 1 community

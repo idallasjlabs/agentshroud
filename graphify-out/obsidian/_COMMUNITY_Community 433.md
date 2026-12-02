@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 433
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[API Key Setup]] - document - docs/setup/HERMES_SETUP.md
-- [[Authentication Flow]] - document - docs/setup/HERMES_SETUP.md
-- [[Chatbox]] - document - docs/setup/HERMES_SETUP.md
-- [[Frontend Client Setup]] - document - docs/setup/HERMES_SETUP.md
-- [[HCI (Hermes Control Interface)]] - document - docs/setup/HERMES_SETUP.md
-- [[HCI Network Access]] - document - docs/setup/HERMES_SETUP.md
-- [[HCI Tailscale Serve Configuration]] - document - docs/setup/HERMES_SETUP.md
-- [[Hermes Agent — Connection Setup]] - document - docs/setup/HERMES_SETUP.md
-- [[Hermes OpenAI-Compatible API]] - document - docs/setup/HERMES_SETUP.md
-- [[Inbound Path]] - document - docs/setup/HERMES_SETUP.md
-- [[LibreChat]] - document - docs/setup/HERMES_SETUP.md
-- [[Mitigations in Place]] - document - docs/setup/HERMES_SETUP.md
-- [[Network Access]] - document - docs/setup/HERMES_SETUP.md
-- [[Open WebUI]] - document - docs/setup/HERMES_SETUP.md
-- [[Outbound Path]] - document - docs/setup/HERMES_SETUP.md
-- [[Overview_21]] - document - docs/setup/HERMES_SETUP.md
-- [[Prerequisites_10]] - document - docs/setup/HERMES_SETUP.md
-- [[Security Model]] - document - docs/setup/HERMES_SETUP.md
-- [[Starting the HCI Container]] - document - docs/setup/HERMES_SETUP.md
-- [[Table of Contents_1]] - document - docs/setup/HERMES_SETUP.md
-- [[Tailscale Serve Configuration]] - document - docs/setup/HERMES_SETUP.md
-- [[Troubleshooting_48]] - document - docs/setup/HERMES_SETUP.md
+- [[._export_cef()]] - code - gateway/security/audit_export.py
+- [[._export_json()]] - code - gateway/security/audit_export.py
+- [[._export_jsonld()]] - code - gateway/security/audit_export.py
+- [[.export_events()]] - code - gateway/security/audit_export.py
+- [[.test_export_cef()]] - code - gateway/tests/test_audit_export.py
+- [[.test_export_filtering()]] - code - gateway/tests/test_audit_export.py
+- [[.test_export_json()]] - code - gateway/tests/test_audit_export.py
+- [[.test_export_json_ld()]] - code - gateway/tests/test_audit_export.py
+- [[.test_tamper_detection()]] - code - gateway/tests/test_audit_export.py
+- [[.test_verify_export_integrity()]] - code - gateway/tests/test_audit_export.py
+- [[AuditExporter]] - code - gateway/security/audit_export.py
+- [[Export audit events in the specified format. Args start_time ISO timestamp to…]] - rationale - gateway/security/audit_export.py
+- [[Export events in Common Event Format (CEF). CEF Format CEFVersionDevice…]] - rationale - gateway/security/audit_export.py
+- [[Export events in JSON-LD format with security ontology.]] - rationale - gateway/security/audit_export.py
+- [[Export events in standard JSON format.]] - rationale - gateway/security/audit_export.py
+- [[Exports audit events in various compliance formats.]] - rationale - gateway/security/audit_export.py
+- [[Test AuditExporter functionality.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test CEF export format.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test JSON export format.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test JSON-LD export format.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test export integrity verification.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test export with filters.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test tamper detection in exports.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditExporter]] - code - gateway/tests/test_audit_export.py
+- [[TextIO]] - code
+- [[escape_cef()]] - code - gateway/security/audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,7 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 7 edges to [[_COMMUNITY_Community 541]]
+- 6 edges to [[_COMMUNITY_Community 581]]
+- 3 edges to [[_COMMUNITY_Community 1397]]
+- 3 edges to [[_COMMUNITY_Community 392]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 1575]]
 
 ## Top bridge nodes
-- [[Hermes Agent — Connection Setup]] - degree 8, connects to 1 community
+- [[AuditExporter]] - degree 21, connects to 5 communities
+- [[TestAuditExporter]] - degree 13, connects to 3 communities
+- [[._export_cef()]] - degree 5, connects to 1 community
+- [[._export_json()]] - degree 4, connects to 1 community
+- [[._export_jsonld()]] - degree 4, connects to 1 community

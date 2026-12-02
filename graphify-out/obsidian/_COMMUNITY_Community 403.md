@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 403
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_2]] - code - .mcp.json
-- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_2]] - code - .mcp.json
-- [[.mcp.json]] - code - .mcp.json
-- [[opthomebrewbinnpx_2]] - code - .mcp.json
-- [[PATH_2]] - code - .mcp.json
-- [[atlassian-agentshroud_2]] - code - .mcp.json
-- [[atlassian-idallasj_2]] - code - .mcp.json
-- [[autoOpenFile_2]] - code - .mcp.json
-- [[devonthink_2]] - code - .mcp.json
-- [[github_2]] - code - .mcp.json
-- [[github-agentshroud_2]] - code - .mcp.json
-- [[github-idallasj_2]] - code - .mcp.json
-- [[home-assistant_2]] - code - .mcp.json
-- [[outputPath_2]] - code - .mcp.json
-- [[safari_2]] - code - .mcp.json
-- [[safari-mcp_2]] - code - .mcp.json
-- [[xmind_2]] - code - .mcp.json
-- [[xmind-generator-mcp_2]] - code - .mcp.json
+- [[A final delta with no terminal punctuation is flushed once the SSE stream ends,…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good sentence…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build OpenAI-shaped streaming SSE lines for a sequence of content deltas.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a mock httpx.Response usable as the yield value of a mocked…_1]] - rationale - gateway/tests/test_voice_gateway.py
+- [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Request body must carry the configured model, max_tokens=150, and streamtrue…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Stream conversation history through the gateway's OpenAI-compat endpoint,…]] - rationale - voice_gateway/server.py
+- [[The full messages history (system + prior turns) is sent in the request body.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_aiter_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[_call_llm_stream posts to v1chatcompletions with streamtrue and yields each…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_llm_stream()]] - code - voice_gateway/server.py
+- [[_drain()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
+- [[_openai_delta_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_9]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_10]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_11]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_13]] - code - gateway/tests/test_voice_gateway.py
+- [[omlx-keepwarm.sh]] - code - scripts/omlx-keepwarm.sh
+- [[omlx-keepwarm.sh script]] - code - scripts/omlx-keepwarm.sh
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_sends_full_history()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_skips_malformed_chunks()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_yields_sentences()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_owner_user_id_propagated_as_header()]] - code - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +42,16 @@ members: 23
 TABLE source_file, type FROM #community/Community_403
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 167]]
+
+## Top bridge nodes
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - degree 7, connects to 3 communities
+- [[test_call_llm_stream_skips_malformed_chunks()]] - degree 7, connects to 3 communities
+- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - degree 6, connects to 3 communities
+- [[test_call_llm_stream_sends_full_history()]] - degree 6, connects to 3 communities
+- [[test_call_llm_stream_yields_sentences()]] - degree 6, connects to 3 communities

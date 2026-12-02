@@ -1,33 +1,37 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Community 474
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[._make_proxy()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_active_bot_id_falls_back_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_active_bot_id_returns_contextvar_when_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_active_send_token_returns_contextvar_inside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_active_send_token_returns_default_outside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_proxy_request_contextvar_visible_inside_impl()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_proxy_request_resets_contextvar_after_return()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_send_telegram_text_falls_back_to_default_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_send_telegram_text_uses_inbound_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[After proxy_request returns, _inbound_bot_token is reset to its prior value.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Cross-bot reply misrouting fix via contextvar-scoped send token]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Outside a proxy_request call, _active_bot_id() returns 'openclaw'.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Outside a proxy_request call, _active_send_token() returns self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestMultiBotContextvarRouting]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[Tests for per-request bot token routing via contextvars.      Regression suite f]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[The contextvar set by proxy_request is visible throughout _proxy_request_impl.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When _inbound_bot_id is set, _active_bot_id() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When _inbound_bot_token is set, _active_send_token() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Without contextvar, _send_telegram_text uses self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[_send_telegram_text uses the inbound contextvar token, not self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[.agentsagentsmac-app-discovery]] - document - .agents/agents/mac-app-discovery.md
+- [[1. System Profiler (most comprehensive single source)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[10. Spotlight Catch-All_2]] - document - .agents/agents/mac-app-discovery.md
+- [[2. Applications Folders (catch drag-and-drop installs)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[3. Homebrew (formulae + casks)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[4. Mac App Store (via `mas` CLI)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[5. Setapp Detection_2]] - document - .agents/agents/mac-app-discovery.md
+- [[6. Package Receipts (direct .pkg installs)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[7. CLI Tools & Utilities (non-.app installs)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[8. Launch Agents & Daemons (background services)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[9. Browser Extensions (optional but useful)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_2]] - document - .agents/agents/mac-app-discovery.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Discovery Strategy_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Error Handling_10]] - document - .agents/agents/mac-app-discovery.md
+- [[Future Extensions (for collaborative sharing)_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Mac App Discovery Skill_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Performance Notes_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 1 — Raw Collection_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 2 — Deduplication & Normalization_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 3 — Categorization_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 4 — Enrichment_2]] - document - .agents/agents/mac-app-discovery.md
+- [[Phase 5 — Output Generation_2]] - document - .agents/agents/mac-app-discovery.md
+- [[When to Use This Skill_2]] - document - .agents/agents/mac-app-discovery.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +39,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_474
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 181]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-
-## Top bridge nodes
-- [[TestMultiBotContextvarRouting]] - degree 14, connects to 3 communities

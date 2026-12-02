@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 738
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Unexpected exception in maybe_greet must be caught and return False.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[_err_response()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[_make_greeter()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[_ok_response()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_bot_isolation()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_collaborator_greeter.py]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_exception_in_maybe_greet_returns_false()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_first_call_sends_greeting_and_persists_state()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_first_name_none_uses_there_fallback()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_missing_taglines_falls_back_to_default()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_random_tagline_pulled_from_file()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_repeat_after_24h_greets_again()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_repeat_within_24h_is_suppressed()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_send_failure_does_not_persist_state()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_state_file_corruption_recovers()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[.cursoragentsi-production]] - document - .cursor/agents/i-production.md
+- [[Follow-up (within 48 hours)_7]] - document - .cursor/agents/i-production.md
+- [[Glue Job Rollback_7]] - document - .cursor/agents/i-production.md
+- [[Immediate (within 2 hours)_7]] - document - .cursor/agents/i-production.md
+- [[Incident Response Workflow_7]] - document - .cursor/agents/i-production.md
+- [[Phase 1 ASSESS (Max 5 minutes)_7]] - document - .cursor/agents/i-production.md
+- [[Phase 2 COMMUNICATE (Concurrent with assess)_7]] - document - .cursor/agents/i-production.md
+- [[Phase 3 MITIGATE (Rollback First!)_7]] - document - .cursor/agents/i-production.md
+- [[Post-Incident_7]] - document - .cursor/agents/i-production.md
+- [[Post-Mortem Template_7]] - document - .cursor/agents/i-production.md
+- [[RDS Rollback (Point-in-Time or Snapshot)_7]] - document - .cursor/agents/i-production.md
+- [[Role_289]] - document - .cursor/agents/i-production.md
+- [[S3 Data Rollback_7]] - document - .cursor/agents/i-production.md
+- [[Severity Matrix_7]] - document - .cursor/agents/i-production.md
+- [[Skill Incident Response (INCIDENT)_7]] - document - .cursor/agents/i-production.md
+- [[Step Function Rollback_7]] - document - .cursor/agents/i-production.md
+- [[Zabbix Rollback_7]] - document - .cursor/agents/i-production.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +32,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_738
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-
-## Top bridge nodes
-- [[test_collaborator_greeter.py]] - degree 22, connects to 1 community
-- [[_make_greeter()]] - degree 10, connects to 1 community
-- [[test_exception_in_maybe_greet_returns_false()]] - degree 4, connects to 1 community
-- [[test_missing_taglines_falls_back_to_default()]] - degree 3, connects to 1 community
-- [[test_state_file_corruption_recovers()]] - degree 3, connects to 1 community

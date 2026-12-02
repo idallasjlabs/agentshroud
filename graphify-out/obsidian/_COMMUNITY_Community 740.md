@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 740
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Bot Container Startup Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Bot Exits Before Gateway Is Healthy]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Gateway Container Startup Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Gateway Health Check Never Passes]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[OpenClaw Not Starting]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Related Notes_63]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Startup Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`Could not load Claude OAuth token after retries`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`FileNotFoundError No agentshroud.yaml found`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`No auth_token found in secret file`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`ValueError Invalid YAML structure`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`startup Warning Gateway password file not found`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[spaCy Model Not Loading]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
+- [[Follow-up (within 48 hours)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Glue Job Rollback_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Immediate (within 2 hours)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Incident Response Workflow_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Phase 1 ASSESS (Max 5 minutes)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Phase 2 COMMUNICATE (Concurrent with assess)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Phase 3 MITIGATE (Rollback First!)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Post-Incident_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Post-Mortem Template_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[RDS Rollback (Point-in-Time or Snapshot)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Role_174]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[S3 Data Rollback_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Severity Matrix_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Skill Incident Response (INCIDENT)_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Step Function Rollback_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[Zabbix Rollback_5]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[hermesskillsi-productionSKILL]] - document - docker/config/hermes/skills/i-production/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +32,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_740
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 334]]
-
-## Top bridge nodes
-- [[Startup Errors_2]] - degree 4, connects to 1 community

@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 705
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Config Keys Read_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Environment Variables Used_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Function Details_3]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Imports From  Exports To_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Known Issues  Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Purpose_116]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Related_7]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Responsibilities_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[health_check(target)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[resolve_target(request)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[router.py_3]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[router.py_2]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Blob Wire Format]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Configuration_27]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.decrypt(blob)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.encrypt(data)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Environment Variables_16]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Function Details_48]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Key Classes  Functions_51]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Key Rotation Workflow]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Mode Enforce vs Monitor_10]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Purpose_192]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Related_55]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Responsibilities_55]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Threat Model_24]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[_secure_zero(buffer)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[encrypted_store.py_2]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[encrypted_store.py_1]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +33,9 @@ members: 14
 TABLE source_file, type FROM #community/Community_705
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[encrypted_store.py_1]] - degree 2, connects to 1 community

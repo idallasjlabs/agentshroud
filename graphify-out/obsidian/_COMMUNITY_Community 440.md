@@ -1,34 +1,39 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # Community 440
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[128]] - code - browser-extension/manifest.json
-- [[48]] - code - browser-extension/manifest.json
-- [[action]] - code - browser-extension/manifest.json
-- [[background]] - code - browser-extension/manifest.json
-- [[browser_specific_settings]] - code - browser-extension/manifest.json
-- [[default_popup]] - code - browser-extension/manifest.json
-- [[default_title]] - code - browser-extension/manifest.json
-- [[description_1]] - code - browser-extension/manifest.json
-- [[gecko]] - code - browser-extension/manifest.json
-- [[host_permissions]] - code - browser-extension/manifest.json
-- [[icons]] - code - browser-extension/manifest.json
-- [[id]] - code - browser-extension/manifest.json
-- [[manifest.json]] - code - browser-extension/manifest.json
-- [[manifest_version]] - code - browser-extension/manifest.json
-- [[name_1]] - code - browser-extension/manifest.json
-- [[open_in_tab]] - code - browser-extension/manifest.json
-- [[options_ui]] - code - browser-extension/manifest.json
-- [[page]] - code - browser-extension/manifest.json
-- [[permissions]] - code - browser-extension/manifest.json
-- [[service_worker]] - code - browser-extension/manifest.json
-- [[version_1]] - code - browser-extension/manifest.json
+- [[.opencodeagentsi-tw]] - document - .opencode/agents/i-tw.md
+- [[API  Function Reference_7]] - document - .opencode/agents/i-tw.md
+- [[Anti-Patterns to Flag_48]] - document - .opencode/agents/i-tw.md
+- [[Architecture Decision Record (ADR)_7]] - document - .opencode/agents/i-tw.md
+- [[Changelog Entry_7]] - document - .opencode/agents/i-tw.md
+- [[Core Discipline Understand → Structure → Write → Validate_7]] - document - .opencode/agents/i-tw.md
+- [[Dependencies_39]] - document - .opencode/agents/i-tw.md
+- [[Document Structure_7]] - document - .opencode/agents/i-tw.md
+- [[Document-Type Patterns_7]] - document - .opencode/agents/i-tw.md
+- [[Expected output_7]] - document - .opencode/agents/i-tw.md
+- [[Expected ok_7]] - document - .opencode/agents/i-tw.md
+- [[Expected INFO Re-queued 3 jobs_7]] - document - .opencode/agents/i-tw.md
+- [[Formatting_7]] - document - .opencode/agents/i-tw.md
+- [[If not → escalate to field team via ops-alerts_7]] - document - .opencode/agents/i-tw.md
+- [[Query the control DB_7]] - document - .opencode/agents/i-tw.md
+- [[README — Entry Point for a Repo or Service_7]] - document - .opencode/agents/i-tw.md
+- [[Role_208]] - document - .opencode/agents/i-tw.md
+- [[Rules_50]] - document - .opencode/agents/i-tw.md
+- [[Runbook — Operational Decision Tree_7]] - document - .opencode/agents/i-tw.md
+- [[Skill Technical Writer (TW)_7]] - document - .opencode/agents/i-tw.md
+- [[Validation Checklist_18]] - document - .opencode/agents/i-tw.md
+- [[Voice & Tone_10]] - document - .opencode/agents/i-tw.md
+- [[What Belongs Where_7]] - document - .opencode/agents/i-tw.md
+- [[Writing Style Rules_7]] - document - .opencode/agents/i-tw.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding..._7]] - document - .opencode/agents/i-tw.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_7]] - document - .opencode/agents/i-tw.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,9 +41,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_440
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 464]]
-
-## Top bridge nodes
-- [[manifest.json]] - degree 12, connects to 1 community

@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 582
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[MCP AWS Profile Configuration README]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[MCP AWS Profile Configuration Skill_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP Auth Reset README]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[MCP Auth Reset Skill_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[MCP Doctor README]] - document - .agents/skills/i-mcpm-doctor/README.md
-- [[MCP Doctor Skill]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Purpose_15]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[Purpose_54]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[README_15]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[README_59]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[Related Skills_19]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[Related Skills_73]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[Usage_21]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[Usage_77]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[.test_allowed_recipient_response_has_sanitized_body()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_allowed_recipient_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_missing_required_fields_returns_422()_1]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_missing_to_returns_422()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_owner_body_not_redacted()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_pii_redacted_for_unknown_recipient()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_requires_auth()_4]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_response_has_timestamp()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_unknown_recipient_no_queue_returns_403()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_unknown_recipient_queued_for_approval()]] - code - gateway/tests/test_channel_ownership.py
+- [[All responses include an ISO 8601 timestamp.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Allowed (owner) recipient receives the body verbatim — PII scan is skipped. The…]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Approved response includes sanitized_body field.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Email to an allowed recipient returns 200 with status=approved.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Endpoint returns 401 without auth override._2]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Missing 'subject' or 'body' returns 422.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Missing 'to' field returns 422.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[PII in email body IS redacted before queuing for unknown recipients.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[TestEmailSend]] - code - gateway/tests/test_channel_ownership.py
+- [[Unknown recipient triggers approval queue and returns 202.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Unknown recipient with no approval queue configured returns 403.]] - rationale - gateway/tests/test_channel_ownership.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,8 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 317]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[MCP AWS Profile Configuration README]] - degree 10, connects to 2 communities
+- [[TestEmailSend]] - degree 11, connects to 1 community
+- [[.test_owner_body_not_redacted()]] - degree 3, connects to 1 community
+- [[.test_pii_redacted_for_unknown_recipient()]] - degree 3, connects to 1 community
+- [[.test_requires_auth()_4]] - degree 3, connects to 1 community
+- [[.test_unknown_recipient_queued_for_approval()]] - degree 3, connects to 1 community

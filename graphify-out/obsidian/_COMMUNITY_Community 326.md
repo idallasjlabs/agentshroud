@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 326
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Bug ARM64 V8 stack overflow → S1 --stack-size=65536 in start-agentshroud.sh (v1.0.38)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Bug Dockerfile COPY path drift → S4 COPY from dockerconfigopenclaw (v1.0.39)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Bug Gateway binding on 0.0.0.0 → S5 no 0.0.0.08080 in compose (v1.0.39)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Bug Slack invalid_auth with empty tokens → A3-A5S3 xoxb-xapp- prefix guard (v1.0.39)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Bug Telegram photo download via wrong apiRoot → A1S2 channels.telegram.apiRoot set (v1.0.39)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Bug read_secret_masked stdout pollution → S6 routing to devtty (v1.0.39)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Bug stale Slack block on restart → A6S7 delete config.channels.slack when no tokens (v1.0.40)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Coverage Thresholds]] - document - docs/governance/TEST_STRATEGY.md
-- [[GSD (Get Shit Done) cadence — adopted in place of formal ScrumSAFe sprints]] - concept - docs/governance/SPRINT_CADENCE.md
-- [[GSD issue required before branching on gatewaysecurity, docker, secrets, hooks (production gating)]] - concept - docs/governance/SPRINT_CADENCE.md
-- [[GitHub Branch Protection — main (docsgovernanceBRANCH_PROTECTION.md)]] - document - docs/governance/BRANCH_PROTECTION.md
-- [[Incident → Test Backfill Rule (R3 extension)]] - document - docs/governance/TEST_STRATEGY.md
-- [[Incident → Test Backfill Rule (R3 extension) every postmortem must add a regression test in the same PR as the fix, not deferred]] - rationale - docs/governance/TEST_STRATEGY.md
-- [[Local PreToolUse hook block_main_commits.sh (blocks commitpushmerge on main before GitHub is reached)]] - concept - docs/governance/BRANCH_PROTECTION.md
-- [[Monthly Chaos Drill cron job (1st of month, 900 AM ET)]] - concept - docs/governance/SPRINT_CADENCE.md
-- [[Rationale formal sprint ceremonies add overhead without proportional value for a solo developer + AI agents team]] - rationale - docs/governance/SPRINT_CADENCE.md
-- [[Required status checks test, lint, smoke-static]] - concept - docs/governance/BRANCH_PROTECTION.md
-- [[Running Tests Locally]] - document - docs/governance/TEST_STRATEGY.md
-- [[Sprint Cadence Decision (docsgovernanceSPRINT_CADENCE.md)]] - document - docs/governance/SPRINT_CADENCE.md
-- [[TEST_STRATEGY]] - document - docs/governance/TEST_STRATEGY.md
-- [[Test Strategy]] - document - docs/governance/TEST_STRATEGY.md
-- [[Test Strategy (docsgovernanceTEST_STRATEGY.md)]] - document - docs/governance/TEST_STRATEGY.md
-- [[Test-Type Decision Matrix]] - document - docs/governance/TEST_STRATEGY.md
-- [[Test-Type Decision Matrix (pytest vs static smoke vs live smoke vs data validation vs browser automation vs chaos drill)]] - concept - docs/governance/TEST_STRATEGY.md
-- [[Weekly Kaizen retrospective cron job (Friday 500 PM ET)]] - concept - docs/governance/SPRINT_CADENCE.md
-- [[When to Add a Smoke Assertion]] - document - docs/governance/TEST_STRATEGY.md
-- [[testsstartup_smoke suite (static grep assertions for Dockerfile, entry scripts, JS patches, compose, secret scripts)]] - concept - docs/governance/TEST_STRATEGY.md
+- [[Folder Structure_5]] - document - .github/agents/i-sav.agent.md
+- [[Linking_5]] - document - .github/agents/i-sav.agent.md
+- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_5]] - document - .github/agents/i-sav.agent.md
+- [[OBSIDIAN VAULT RULES (Follow These Exactly)_5]] - document - .github/agents/i-sav.agent.md
+- [[OUTPUT FORMAT_5]] - document - .github/agents/i-sav.agent.md
+- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_5]] - document - .github/agents/i-sav.agent.md
+- [[System Audit Vault (Obsidian)_5]] - document - .github/agents/i-sav.agent.md
+- [[Tags_5]] - document - .github/agents/i-sav.agent.md
+- [[YAML Frontmatter_5]] - document - .github/agents/i-sav.agent.md
+- [[`00 - START HEREHome.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`00 - START HEREQuick Reference.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`00 - START HERESystem Overview.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureArchitecture Overview.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureData Flow.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureShutdown & Recovery.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`01 - ArchitectureStartup Sequence.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_5]] - document - .github/agents/i-sav.agent.md
+- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_5]] - document - .github/agents/i-sav.agent.md
+- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_5]] - document - .github/agents/i-sav.agent.md
+- [[`05 - DependenciesAll Dependencies.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_5]] - document - .github/agents/i-sav.agent.md
+- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_5]] - document - .github/agents/i-sav.agent.md
+- [[`07 - Errors & TroubleshootingError Index.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_5]] - document - .github/agents/i-sav.agent.md
+- [[`08 - RunbooksCrash Recovery.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`08 - RunbooksFirst Time Setup.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`08 - RunbooksRestart Procedure.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`09 - DiagramsFull System Flowchart.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[`09 - DiagramsStartup Flow Diagram.md`_5]] - document - .github/agents/i-sav.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +45,9 @@ members: 27
 TABLE source_file, type FROM #community/Community_326
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[System Audit Vault (Obsidian)_5]] - degree 5, connects to 1 community

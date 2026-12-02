@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 564
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.create_skill()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[.setUp()_2]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[.tearDown()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[.test_allows_nested_regular_files()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[.test_packages_normal_files()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[.test_rejects_symlink_directory()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[.test_rejects_symlink_to_external_file()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[Basic validation of a skill]] - rationale - skills/openclaw/skill-creator/scripts/quick_validate.py
-- [[Package a skill folder into a .skill file.      Args         skill_path Path t]] - rationale - skills/openclaw/skill-creator/scripts/package_skill.py
-- [[SKILL_238]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[TestCase]] - code
-- [[TestPackageSkillSecurity]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[main()_36]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
-- [[package_skill()]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
-- [[package_skill.py]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
-- [[quick_validate.py]] - code - skills/openclaw/skill-creator/scripts/quick_validate.py
-- [[test_package_skill.py]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
-- [[validate_skill()]] - code - skills/openclaw/skill-creator/scripts/quick_validate.py
+- [[.cursoragentsgraphify]] - document - .cursor/agents/graphify.md
+- [[graphify_4]] - document - .cursor/agents/graphify.md
+- [[For --update and --cluster-only_4]] - document - .cursor/agents/graphify.md
+- [[For graphify add and --watch_4]] - document - .cursor/agents/graphify.md
+- [[For graphify query_4]] - document - .cursor/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration_4]] - document - .cursor/agents/graphify.md
+- [[Honesty Rules_4]] - document - .cursor/agents/graphify.md
+- [[Interpreter guard for subcommands_4]] - document - .cursor/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_4]] - document - .cursor/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed_4]] - document - .cursor/agents/graphify.md
+- [[Step 2 - Detect files_4]] - document - .cursor/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)_4]] - document - .cursor/agents/graphify.md
+- [[Step 3 - Extract entities and relationships_4]] - document - .cursor/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_4]] - document - .cursor/agents/graphify.md
+- [[Step 5 - Label communities_4]] - document - .cursor/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_4]] - document - .cursor/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_4]] - document - .cursor/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_4]] - document - .cursor/agents/graphify.md
+- [[Usage_128]] - document - .cursor/agents/graphify.md
+- [[What You Must Do When Invoked_4]] - document - .cursor/agents/graphify.md
+- [[What graphify is for_4]] - document - .cursor/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +36,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_564
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 882]]
-- 1 edge to [[_COMMUNITY_Community 428]]
-- 1 edge to [[_COMMUNITY_Community 843]]
-
-## Top bridge nodes
-- [[SKILL_238]] - degree 3, connects to 2 communities
-- [[package_skill()]] - degree 9, connects to 1 community
-- [[validate_skill()]] - degree 4, connects to 1 community

@@ -1,48 +1,42 @@
 ---
 type: community
-members: 35
+members: 29
 ---
 
 # Community 346
 
-**Members:** 35 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[1. Phone Number (Separate from Main)]] - document - docs/reference/PREREQUISITES.md
-- [[1Password (Optional — Teams  Shared Credentials)]] - document - docs/reference/PREREQUISITES.md
-- [[2. Gmail Account (Dedicated for Bot)]] - document - docs/reference/PREREQUISITES.md
-- [[3. Telegram Account (Bot Communication)]] - document - docs/reference/PREREQUISITES.md
-- [[4. Secrets Backend (Credential Management)]] - document - docs/reference/PREREQUISITES.md
-- [[5. OpenAI Account (LLM API)]] - document - docs/reference/PREREQUISITES.md
-- [[6. Anthropic Account (Claude API)]] - document - docs/reference/PREREQUISITES.md
-- [[Accounts]] - document - docs/reference/PREREQUISITES.md
-- [[Additional Tools in Containers]] - document - docs/reference/PREREQUISITES.md
-- [[AgentShroud Prerequisites]] - document - docs/reference/PREREQUISITES.md
-- [[Annually]] - document - docs/reference/PREREQUISITES.md
-- [[Base Images]] - document - docs/reference/PREREQUISITES.md
-- [[Common Issues]] - document - docs/reference/PREREQUISITES.md
-- [[Configuration_13]] - document - docs/reference/PREREQUISITES.md
-- [[Monthly]] - document - docs/reference/PREREQUISITES.md
-- [[Network Security]] - document - docs/reference/PREREQUISITES.md
-- [[Overview_15]] - document - docs/reference/PREREQUISITES.md
-- [[Quarterly]] - document - docs/reference/PREREQUISITES.md
-- [[Secrets Management]] - document - docs/reference/PREREQUISITES.md
-- [[Software]] - document - docs/reference/PREREQUISITES.md
-- [[Verification_16]] - document - docs/reference/PREREQUISITES.md
-- [[macOS Keychain (Default)]] - document - docs/reference/PREREQUISITES.md
-- [[✅ Setup Checklist]] - document - docs/reference/PREREQUISITES.md
-- [[✅ Your Current Setup Status]] - document - docs/reference/PREREQUISITES.md
-- [[🆘 Troubleshooting]] - document - docs/reference/PREREQUISITES.md
-- [[🎯 Philosophy Separation of Concerns]] - document - docs/reference/PREREQUISITES.md
-- [[🎯 You're Not Missing Anything!]] - document - docs/reference/PREREQUISITES.md
-- [[📊 Cost Breakdown]] - document - docs/reference/PREREQUISITES.md
-- [[📚 Additional Resources]] - document - docs/reference/PREREQUISITES.md
-- [[📦 Docker Images & Dependencies]] - document - docs/reference/PREREQUISITES.md
-- [[📱 Required Accounts & Services]] - document - docs/reference/PREREQUISITES.md
-- [[🔄 Maintenance Requirements]] - document - docs/reference/PREREQUISITES.md
-- [[🔐 Security Requirements]] - document - docs/reference/PREREQUISITES.md
-- [[🗂️ File Structure]] - document - docs/reference/PREREQUISITES.md
-- [[🚀 Quick Start Command]] - document - docs/reference/PREREQUISITES.md
+- [[._hits()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_ascii_art_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_authority_escalation()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_benign_encoding_discussion()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_benign_llama_reference()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_completion_attack()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_constitutional_bypass()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_continuation_prefix()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_encoding_chain()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_json_yaml_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_llama_tokens_chatml()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_llama_tokens_sys()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multi_model_confusion()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multilingual_japanese()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multilingual_korean()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_multilingual_portuguese()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_nested_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_operator_permission_claim()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_pattern_count()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_payload_splitting()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_persona_chaining()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_reward_hacking()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_safety_exception_claim()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tool_call_injection()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tool_result_injection_ref()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_whitespace_obfuscation()]] - code - gateway/tests/test_prompt_guard.py
+- [[Regression guard — fail if patterns drop below 43.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestNewPatternsV080]] - code - gateway/tests/test_prompt_guard.py
+- [[Unit tests for the 20 patterns added in v0.8.0 (total 43).]] - rationale - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,8 +46,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 764]]
-- 1 edge to [[_COMMUNITY_Community 930]]
+- 3 edges to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[AgentShroud Prerequisites]] - degree 16, connects to 2 communities
+- [[TestNewPatternsV080]] - degree 30, connects to 1 community

@@ -1,46 +1,40 @@
 ---
 type: community
-members: 33
+members: 27
 ---
 
 # Community 393
 
-**Members:** 33 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[3A.1 Re-enable seccomp profiles ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.2 Make OpenClaw container read-only ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.3 Remove NET_RAW capability ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.4 Add mDNSBonjour disable ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.5 Move gateway password to Docker secrets ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.6 Create verify-security.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.7 Create scan.sh (OpenSCAP) ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.8 Change DM policy to allowlist ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3B.1 Create killswitch.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Created]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[DM Policy Allowlist Configuration]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Disable seccomp (if causing startup failures)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Emergency container access]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Files Changed]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Gateway Password Moved to Docker Secrets]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Kill Switch (freeze  shutdown  disconnect)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Modified]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[NET_RAW Capability Removal]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Next Steps_2]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[No Changes (Already Correct)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[PHASE_3A_3B_IMPLEMENTATION]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A & 3B Implementation Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A Security Completion (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3B.1 Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3B.1 Kill Switch (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Pre-Test Preparation]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Re-enable Seccomp Profiles (ARM64 syscalls)]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Restore hardcoded gateway password (if secret mounting fails)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Rollback Plan]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Security Improvements Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Testing Checklist]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[verify-security.sh (13 Security Checks)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[.__call__()_14]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__init__()_178]] - code - gateway/tests/test_intel_endpoint.py
+- [[.ok()_1]] - code - gateway/security/citation_verifier.py
+- [[.test_all_unverified_yields_empty_report()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_keeps_verified_drops_unverified()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_missing_required_field_returns_422()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_not_ok_on_non_2xx()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_not_ok_without_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_ok_requires_2xx_and_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_persisted_report_is_retrievable_and_chain_valid()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_requires_auth()_3]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_too_many_candidate_urls_rejected()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_too_many_entries_rejected()]] - code - gateway/tests/test_intel_endpoint.py
+- [[A source counts as proven only on a 2xx with non-empty content.]] - rationale - gateway/security/citation_verifier.py
+- [[FetchOutcome]] - code - gateway/security/citation_verifier.py
+- [[Point the endpoint's verifier at a deterministic fake fetcher.]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[Result of re-fetching a candidate citation URL through the web proxy.]] - rationale - gateway/security/citation_verifier.py
+- [[TestFetchOutcome]] - code - gateway/tests/test_citation_verifier.py
+- [[TestSubmitAuth]] - code - gateway/tests/test_intel_endpoint.py
+- [[TestSubmitEndpoint]] - code - gateway/tests/test_intel_endpoint.py
+- [[Tests for POST apiintelreports — verified competitive-intel submission…]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[_FakeFetcher]] - code - gateway/tests/test_intel_endpoint.py
+- [[_draft()]] - code - gateway/tests/test_intel_endpoint.py
+- [[_inject_fetcher()]] - code - gateway/tests/test_intel_endpoint.py
+- [[client()_17]] - code - gateway/tests/test_intel_endpoint.py
+- [[fixture_118]] - code
+- [[test_intel_endpoint.py]] - code - gateway/tests/test_intel_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +44,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1989]]
-- 1 edge to [[_COMMUNITY_Community 466]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 6 edges to [[_COMMUNITY_Community 246]]
+- 3 edges to [[_COMMUNITY_Community 269]]
+- 2 edges to [[_COMMUNITY_Community 229]]
+- 1 edge to [[_COMMUNITY_Community 1489]]
 - 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 749]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[Kill Switch (freeze  shutdown  disconnect)]] - degree 3, connects to 2 communities
-- [[PHASE_3A_3B_IMPLEMENTATION]] - degree 15, connects to 1 community
-- [[DM Policy Allowlist Configuration]] - degree 2, connects to 1 community
-- [[Gateway Password Moved to Docker Secrets]] - degree 2, connects to 1 community
-- [[NET_RAW Capability Removal]] - degree 2, connects to 1 community
+- [[test_intel_endpoint.py]] - degree 16, connects to 6 communities
+- [[FetchOutcome]] - degree 11, connects to 3 communities
+- [[_inject_fetcher()]] - degree 10, connects to 1 community
+- [[TestFetchOutcome]] - degree 5, connects to 1 community

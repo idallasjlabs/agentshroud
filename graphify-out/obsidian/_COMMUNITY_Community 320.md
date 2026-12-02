@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 320
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Accessibility Requirements_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Anti-Patterns to Flag_54]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[BEM (Block Element Modifier)_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Breakpoints (mobile-first)_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Button_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[CSS Architecture Recommendations_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[CSS Modules (React  Next.js)_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Component Patterns_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Component contract rules_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Component file structure_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Container Query Pattern (preferred over breakpoints for components)_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Core Discipline Structure → Component → Layout → Validate_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Dark  Light Theme Implementation_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Dashboard Grid_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Data Table_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Dependencies_40]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Form Field_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Modal  Dialog_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Navigation_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[React  Next.js Component Architecture_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Responsive Layout System_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Role_253]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Rules_56]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[SKILL_133]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Skill UI Expert (UI)_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[UI Validation Checklist_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
-- [[Utility-First (Tailwind  custom utilities)_6]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[_on_vg_state()]] - code - firmware/voice-terminal/main/app_main.c
+- [[delivery_resume_offset()]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[delivery_track_sent_ok()]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[face_set_state()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[face_state_t]] - code
+- [[main()_29]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[playback_gate_should_open()]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[playback_logic.h]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[playback_step()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[reset_all()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_drain_clears_playing_and_returns_idle()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_drain_keeps_face_off_idle_when_retriggered()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_open_sets_speaking_and_tts_playing()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_opens_on_20s_age()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_opens_on_768kb_cap()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_opens_on_reply_complete()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_stays_closed_before_any_cap()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_stays_closed_leaves_state_idle()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_playback_state.c]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_resume_offset_first_attempt_is_zero()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_resume_offset_rewinds_8kb()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_track_sent_ok_is_monotonic()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[tts_task()]] - code - firmware/voice-terminal/main/app_main.c
+- [[vt_agent_count()_2]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[vt_remote_log()_2]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[wakeword_set_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_stop_clear()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_stop_requested()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[ws_vg_state_t_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +47,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 12 edges to [[_COMMUNITY_Community 173]]
+- 8 edges to [[_COMMUNITY_Community 164]]
+- 3 edges to [[_COMMUNITY_Community 618]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[Skill UI Expert (UI)_6]] - degree 14, connects to 1 community
+- [[tts_task()]] - degree 9, connects to 2 communities
+- [[wakeword_tts_playing()]] - degree 8, connects to 2 communities
+- [[_on_vg_state()]] - degree 6, connects to 2 communities
+- [[wakeword_tts_stop_requested()]] - degree 6, connects to 2 communities
+- [[test_playback_state.c]] - degree 19, connects to 1 community

@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 424
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[Follow-up (within 48 hours)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Glue Job Rollback_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Immediate (within 2 hours)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Incident Response (INCIDENT)_2]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Incident Response Workflow_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Phase 1 ASSESS (Max 5 minutes)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Phase 3 MITIGATE (Rollback First!)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Post-Incident_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Post-Mortem Template_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Purpose_98]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[README_103]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Related Skills_122]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Role_280]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[S3 Data Rollback_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[SKILL_180]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Severity Matrix_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Skill Incident Response (INCIDENT)_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Step Function Rollback_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
-- [[Usage_124]] - document - docker/config/openclaw/skills/i-production/README.md
-- [[Zabbix Rollback_7]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Athena — Knowledge Distiller (SKILL)]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Atlas — Curriculum Architect_5]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Atlas — Curriculum Architect (README)]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[Atlas — Curriculum Architect (SKILL)]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Bloom's Taxonomy]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[CPA Curriculum Frontmatter Addition_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Coverage Types_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Episode Closing_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Exam Weight Integration_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Gleim CPA Review Study Unit Mapping]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Gleim CPA Review Study Unit Mapping_1]] - concept - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Gleim Unit Mapping_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Input Requirements_52]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Mandatory Acronym Expansion_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[OKE Channel — CPA Exam Context_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Output Format_70]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Persona_44]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Quality Checklist_50]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[Role_141]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[System Prompt_44]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[User Prompt Template_16]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[User Prompt Template — OKE Channel_3]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[cheatsheet.md Output Template]] - concept - docker/config/hermes/skills/i-athena/SKILL.md
+- [[curriculum.md Output Template]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[hermesskillsi-atlasSKILL]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[show_notes.md Output Template]] - concept - docker/config/hermes/skills/i-athena/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,3 +41,9 @@ members: 22
 TABLE source_file, type FROM #community/Community_424
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[Atlas — Curriculum Architect_5]] - degree 11, connects to 1 community

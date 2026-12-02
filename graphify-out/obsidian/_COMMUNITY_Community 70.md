@@ -1,83 +1,79 @@
 ---
 type: community
-members: 70
+members: 66
 ---
 
 # Community 70
 
-**Members:** 70 nodes
+**Members:** 66 nodes
 
 ## Members
-- [[.__init__()_111]] - code - gateway/security/mfa_guard.py
-- [[._decode_secret()]] - code - gateway/security/mfa_guard.py
-- [[._prune_used()]] - code - gateway/security/mfa_guard.py
-- [[._totp_for_counter()]] - code - gateway/security/mfa_guard.py
-- [[.from_env()_3]] - code - gateway/security/mfa_guard.py
-- [[.is_required()]] - code - gateway/security/mfa_guard.py
-- [[.verify()_1]] - code - gateway/security/mfa_guard.py
-- [[Build an MFAGuard from environment variables  Docker secret file.          Reco]] - rationale - gateway/security/mfa_guard.py
-- [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
-- [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
-- [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
-- [[EnhancedApprovalQueue_3]] - code - gateway/tests/test_mfa_guard.py
-- [[MFAGuard_2]] - code - gateway/security/mfa_guard.py
-- [[MFAResult]] - code - gateway/security/mfa_guard.py
-- [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - rationale - gateway/security/mfa_guard.py
-- [[Return True if ``action_type`` requires a second factor right now.          Two]] - rationale - gateway/security/mfa_guard.py
-- [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Verify a TOTP second factor for high-risk operations (fail-closed).      Args]] - rationale - gateway/security/mfa_guard.py
-- [[Verify the second factor for a high-risk action.          Args             acti]] - rationale - gateway/security/mfa_guard.py
-- [[_queue()]] - code - gateway/tests/test_mfa_guard.py
-- [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_enhanced_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
-- [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[enhanced_mfa_queue()]] - code - gateway/tests/test_mfa_guard.py
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
-- [[now()_1]] - code - gateway/tests/test_mfa_guard.py
-- [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_invalid_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_replayed_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_reject_never_requires_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_disabled_allows_even_high_risk_with_no_code()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_disabled_by_default_allows_without_factor()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_empty_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enabled_without_secret_denies_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_missing_item_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_reject_no_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_medium_not_gated()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_expired_window_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_bad_window_defaults_to_one()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_disabled_when_flag_unset()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_enabled_no_secret_warns()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_reads_secret_and_flag()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_reads_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_unreadable_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_invalid_base32_secret_treated_as_unconfigured()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_invalid_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_is_required_tool_call_disabled_never_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_is_required_tool_call_tier_parsing()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_mfa_guard.py]] - code - gateway/tests/test_mfa_guard.py
-- [[test_missing_code_denies_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_non_high_risk_action_not_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_wrong_length_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[.__init__()_12]] - code - gateway/security/privacy_policy.py
+- [[._get_role_value()]] - code - gateway/security/privacy_policy.py
+- [[._user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
+- [[.contains_private_data()]] - code - gateway/security/privacy_policy.py
+- [[.default()]] - code - gateway/security/privacy_policy.py
+- [[.filter_response()_1]] - code - gateway/security/privacy_policy.py
+- [[.from_dict()_1]] - code - gateway/security/privacy_policy.py
+- [[.from_dict()_2]] - code - gateway/security/privacy_policy.py
+- [[.is_service_allowed()]] - code - gateway/security/privacy_policy.py
+- [[.should_alert()]] - code - gateway/security/privacy_policy.py
+- [[.should_audit()]] - code - gateway/security/privacy_policy.py
+- [[.test_admin_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_audit_disabled_globally()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_clean_response_not_modified()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_allowed_shared_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_api_key_redacted()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_email_content_redacted()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_contains_private_data_clean_text()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_contains_private_data_detects_email()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_default_policy_marks_gmail_private()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_extra_pattern_redacted()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_extra_redact_patterns_loaded()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_from_dict_adds_new_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_from_dict_overrides_existing()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_from_dict_unknown_privacy_defaults_to_private()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_group_member_allowed_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_invalid_extra_pattern_does_not_crash()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_non_group_member_blocked_from_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_owner_can_access_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_owner_response_not_filtered()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_alert_non_owner()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_audit_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_not_alert_owner()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
+- [[Enum_5]] - code
+- [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
+- [[Parse from a YAMLdict representation. Example YAML privacy services gmail…]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy Policy Enforcer (v0.9.0 Tranche 2) Admin-defined configuration…]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy classification for a service.]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy policy configuration. Loaded from agentshroud.yaml `privacy` section.]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy policy for a single service.]] - rationale - gateway/security/privacy_policy.py
+- [[PrivacyPolicy]] - code - gateway/security/privacy_policy.py
+- [[PrivacyPolicyEnforcer]] - code - gateway/security/privacy_policy.py
+- [[Return True if an access attempt to this service should be logged.]] - rationale - gateway/security/privacy_policy.py
+- [[Return True if text appears to contain admin-private data.]] - rationale - gateway/security/privacy_policy.py
+- [[Return True if the owner should be alerted about this access attempt.]] - rationale - gateway/security/privacy_policy.py
+- [[Return True if user_id may access the named service.]] - rationale - gateway/security/privacy_policy.py
+- [[Return a default policy with all known private services locked down.]] - rationale - gateway/security/privacy_policy.py
+- [[ServicePolicy]] - code - gateway/security/privacy_policy.py
+- [[ServicePrivacy]] - code - gateway/security/privacy_policy.py
+- [[Strip admin-private content from a response before delivering to user. Args…]] - rationale - gateway/security/privacy_policy.py
+- [[TestAuditAndAlert]] - code - gateway/tests/test_privacy_policy.py
+- [[TestPrivacyPolicyParsing]] - code - gateway/tests/test_privacy_policy.py
+- [[TestResponseFiltering]] - code - gateway/tests/test_privacy_policy.py
+- [[TestServiceAccessControl]] - code - gateway/tests/test_privacy_policy.py
+- [[Tests for gatewaysecurityprivacy_policy.py — V9-T2 Privacy policy…]] - rationale - gateway/tests/test_privacy_policy.py
+- [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
+- [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
+- [[enforcer()]] - code - gateway/tests/test_privacy_policy.py
+- [[fixture_13]] - code
+- [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
+- [[rbac()]] - code - gateway/tests/test_privacy_policy.py
+- [[str_4]] - code
+- [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,21 +83,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 30]]
-- 13 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 2048]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 213]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[MFAGuard_2]] - degree 73, connects to 7 communities
-- [[test_mfa_guard.py]] - degree 60, connects to 4 communities
-- [[_queue()]] - degree 11, connects to 2 communities
-- [[EnhancedApprovalQueue_3]] - degree 11, connects to 2 communities
-- [[mfa_guard.py]] - degree 6, connects to 2 communities
+- [[PrivacyPolicyEnforcer]] - degree 23, connects to 2 communities
+- [[test_privacy_policy.py]] - degree 18, connects to 2 communities
+- [[PrivacyPolicy]] - degree 13, connects to 2 communities
+- [[_make_rbac()]] - degree 8, connects to 2 communities
+- [[.default()]] - degree 7, connects to 2 communities

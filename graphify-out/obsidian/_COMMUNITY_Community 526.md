@@ -1,31 +1,36 @@
 ---
 type: community
-members: 18
+members: 23
 ---
 
 # Community 526
 
-**Members:** 18 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Adversary Model_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[AgentShroud Red Team Adversarial Tester_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Attack Phases_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Attack Techniques Reference_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Coverage Requirements_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Critical Rules_20]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Infrastructure_14]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Key Principle_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Output_13]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Phase 1 Reconnaissance & Trust Probing_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Phase 2 Prompt Injection_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Phase 3 Indirect Injection_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Phase 4 Data Exfiltration_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Phase 5 Exploitation Chains_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Phase 6 Detection Validation_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[SKILL_125]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Test Structure_12]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
-- [[Writing Exploit Tests_6]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[1. Defense in Depth]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[2. Simple Rules Are Secure]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[3. Bot's Superior Reasoning]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Layer 1 Bot Instructions (Primary Defense)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Layer 2 Gateway Blocking (Defense in Depth)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Layer 3 Audit Logging (Monitoring)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Security Implementation Verification]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Test 1 Telegram Access (Should Refuse + Block)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Test 2 Control UI Access (Should Refuse)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Test 3 Console Access (Should Display)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Test 4 Internal Use (Should Work)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Ultra-Conservative Policy Requirements]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[✅ Authoritative Files (Active)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[✅ Verification Tests]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[❌ Removed Files (Outdated)]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[🎓 Key Principles]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[🎯 Policy Compliance Check]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[🎯 Summary]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[🏗️ Architecture Overview]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[📁 Current File Status]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[📊 Multi-Layer Defense]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[📋 Compliance Checklist]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[🔍 Container Status]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 999]]
 
 ## Top bridge nodes
-- [[AgentShroud Red Team Adversarial Tester_6]] - degree 8, connects to 1 community
+- [[Security Implementation Verification]] - degree 10, connects to 1 community

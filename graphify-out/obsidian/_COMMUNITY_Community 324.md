@@ -1,27 +1,43 @@
 ---
 type: community
-members: 14
+members: 30
 ---
 
 # Community 324
 
-**Members:** 14 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Architecture_10]] - document - docs/setup-slack.md
-- [[Sending Messages to the Bot]] - document - docs/setup-slack.md
-- [[Slack Channel Setup]] - document - docs/setup-slack.md
-- [[Step 10 Verify]] - document - docs/setup-slack.md
-- [[Step 1 Create a Slack App]] - document - docs/setup-slack.md
-- [[Step 2 Enable Socket Mode]] - document - docs/setup-slack.md
-- [[Step 3 Add Bot Token Scopes]] - document - docs/setup-slack.md
-- [[Step 4 Enable Event Subscriptions]] - document - docs/setup-slack.md
-- [[Step 5 Enable App Home Messages Tab]] - document - docs/setup-slack.md
-- [[Step 6 Install the App]] - document - docs/setup-slack.md
-- [[Step 7 Find Your Slack User ID]] - document - docs/setup-slack.md
-- [[Step 9 Rebuild and Start]] - document - docs/setup-slack.md
-- [[Troubleshooting_44]] - document - docs/setup-slack.md
-- [[setup-slack]] - document - docs/setup-slack.md
+- [[.test_blocked_pattern_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_code_blocks_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_domain_matching_patterns()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_empty_alt_text_handling()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_empty_or_none_input()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_external_domain_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_internal_link_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_internal_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_is_domain_allowed()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_legitimate_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_malicious_image_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_malicious_link_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_mixed_content_sanitization()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test ToolResultSanitizer functionality.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test detection of blocked patterns in URLs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test detection of internalrelative links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test domain allowlist checking.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test domain pattern matching including wildcards.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test edge cases and malformed inputs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test handling of empty or None input.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test handling of images with empty alt text.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test sanitization of mixed legitimate and malicious content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test stripping of links to non-allowlisted domains.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test stripping of malicious markdown images.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test stripping of malicious markdown links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that code blocks with URLs are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that internalrelative links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that legitimate links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestToolResultSanitizer_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +47,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1970]]
-- 1 edge to [[_COMMUNITY_Community 889]]
+- 3 edges to [[_COMMUNITY_Community 621]]
+- 2 edges to [[_COMMUNITY_Community 945]]
+- 1 edge to [[_COMMUNITY_Community 2255]]
+- 1 edge to [[_COMMUNITY_Community 2023]]
 
 ## Top bridge nodes
-- [[Slack Channel Setup]] - degree 15, connects to 2 communities
+- [[TestToolResultSanitizer_1]] - degree 22, connects to 4 communities

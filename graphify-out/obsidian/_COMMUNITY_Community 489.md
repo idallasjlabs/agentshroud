@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 489
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.do_request()]] - code - docker/bots/hermes/patch_telegram_do_request.py
-- [[.from_dict()_1]] - code - gateway/runtime/config.py
-- [[.from_env()]] - code - gateway/runtime/config.py
-- [[.from_env()_1]] - code - gateway/security/killswitch_config.py
-- [[.from_env()_2]] - code - gateway/security/memory_config.py
-- [[.from_environment()]] - code - gateway/security/egress_config.py
-- [[.from_file()]] - code - gateway/skills/manifest.py
-- [[.from_source()]] - code - gateway/skills/manifest.py
-- [[Build a ManifestEntry by reading path from disk.]] - rationale - gateway/skills/manifest.py
-- [[Build a manifest by walking source (``~.llm_settings``).          Raises]] - rationale - gateway/skills/manifest.py
-- [[Create config from environment variables and AGENTSHROUD_MODE.]] - rationale - gateway/security/egress_config.py
-- [[Create configuration from environment variables.]] - rationale - gateway/security/memory_config.py
-- [[Load configuration from environment variables.]] - rationale - gateway/runtime/config.py
-- [[Load configuration from environment variables._1]] - rationale - gateway/security/killswitch_config.py
-- [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
-- [[PTB HTTPXRequest __slots__ Crash-Loop Fix Rationale]] - rationale - docker/bots/hermes/patch_telegram_do_request.py
-- [[Path_23]] - code - gateway/skills/manifest.py
-- [[_Instr]] - code - docker/bots/hermes/patch_telegram_do_request.py
-- [[_wrapped()]] - code - docker/bots/hermes/patch_telegram_do_request.py
-- [[cls]] - code
-- [[patch_telegram_do_request.py]] - code - docker/bots/hermes/patch_telegram_do_request.py
+- [[.__init__()_40]] - code - gateway/security/memory_integrity.py
+- [[._compute_file_hash()]] - code - gateway/security/memory_integrity.py
+- [[._detect_modification_source()]] - code - gateway/security/memory_integrity.py
+- [[._is_in_write_window()]] - code - gateway/security/memory_integrity.py
+- [[._load_integrity_database()]] - code - gateway/security/memory_integrity.py
+- [[._load_write_windows()]] - code - gateway/security/memory_integrity.py
+- [[._save_integrity_database()]] - code - gateway/security/memory_integrity.py
+- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
+- [[.register_expected_write()]] - code - gateway/security/memory_integrity.py
+- [[.scan_all_monitored_files()]] - code - gateway/security/memory_integrity.py
+- [[.scan_file()]] - code - gateway/security/memory_integrity.py
+- [[Attempt to detect the source of a file modification. Detection strategy (in…]] - rationale - gateway/security/memory_integrity.py
+- [[Check if a file is currently in a write grace window.]] - rationale - gateway/security/memory_integrity.py
+- [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
+- [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
+- [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
+- [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
+- [[Path_14]] - code
+- [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
+- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
+- [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,26 +41,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 947]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 8 edges to [[_COMMUNITY_Community 343]]
+- 4 edges to [[_COMMUNITY_Community 1160]]
+- 3 edges to [[_COMMUNITY_Community 806]]
+- 2 edges to [[_COMMUNITY_Community 396]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[cls]] - degree 21, connects to 12 communities
-- [[.from_file()]] - degree 5, connects to 1 community
-- [[Path_23]] - degree 5, connects to 1 community
-- [[.from_source()]] - degree 5, connects to 1 community
-- [[.from_env()]] - degree 3, connects to 1 community
+- [[MemoryIntegrityMonitor]] - degree 29, connects to 9 communities
+- [[.scan_file()]] - degree 9, connects to 1 community
+- [[._detect_modification_source()]] - degree 6, connects to 1 community
+- [[.__init__()_40]] - degree 5, connects to 1 community
+- [[._load_integrity_database()]] - degree 4, connects to 1 community

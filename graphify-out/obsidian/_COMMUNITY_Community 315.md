@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 315
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Guardrails_34]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Invocation_20]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Jira ticket — every development batch gets one_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Mode A — Single task_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Mode B — Comprehensive review sweep_14]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Reviewers and fixer available to you_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Role_231]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[SKILL_97]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Skill Hermes Dev Workflow (HDEV)_6]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 1 — One branch + worktree for the whole sweep_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 1 — Sync and confirm clean state_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 10 — Notify the owner_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 11 — Merge (only on explicit owner instruction)_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 12 — Clean up_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 2 — Create a branch + worktree_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 2 — Work through directories one at a time_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 2b — Create the Jira ticket_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 3 — After the last directory (or a natural stopping point)_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 3 — Write and edit code_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 4 — Test and lint_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 5 — Multi-LLM review_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 6 — Build and validate containers_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 7 — Update documentation and website_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 8 — Update the knowledge graph_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 9 — Push and open the PR_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Step 9b — Update the Jira ticket with the PR link_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Tools you have for this workflow_12]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Action requires approval but none granted_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Browser timeout_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[CAPTCHA detected_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Rate limit exceeded_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[URL not in allowlist_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[1. Always Specify Risk Level_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[2. Use Allowlisting Liberally_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[3. Take Screenshots for Audit Trail_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[4. Handle CAPTCHAs Gracefully_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[5. Never Extract Credentials_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Approval Integration_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Audit Logging_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Best Practices_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Browser — Secure Browser Automation_4]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Click Element_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Core Security Principles_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Example Apple ID Creation (Semi-Automated)_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Extract Data_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Fetch JavaScript-Heavy Page (Node.js)_1]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Fill Form_1]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Limitations_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Navigate to URL_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Risk Levels_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Security Architecture_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Security Configuration_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Security Guarantees_3]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Take Screenshot_2]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Troubleshooting_14]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Usage_98]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[openclawskillsi-browserSKILL]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +45,9 @@ members: 27
 TABLE source_file, type FROM #community/Community_315
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Browser — Secure Browser Automation_4]] - degree 14, connects to 1 community

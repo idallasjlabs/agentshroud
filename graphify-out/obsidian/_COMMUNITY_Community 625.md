@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 625
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[._clean_report()]] - code - gateway/tests/test_security_toolchain.py
-- [[._make_app_state()]] - code - gateway/tests/test_security_toolchain.py
-- [[._make_store_result_fn()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_fs_compound_key_stored()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_history_accumulates_all_entries()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_image_key_summary_severity_computed()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_image_keys_do_not_overwrite_each_other()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_legacy_trivy_key_present()]] - code - gateway/tests/test_security_toolchain.py
-- [[Each _store_result call appends an entry to scanner_result_history.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Per-image compound keys are independent — last image doesn't clobber first.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Reproduce the _store_result closure from lifespan.py.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Simulate the _store_result keying logic from lifespan._startup_scanner.      The]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Summary status is derived correctly for compound 'trivyimage...' keys.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[TestStartupScannerKeying]] - code - gateway/tests/test_security_toolchain.py
-- [[trivy' key is always stored for backward compat (SOC scanners endpoint).]] - rationale - gateway/tests/test_security_toolchain.py
-- [[trivyfsapp' key is stored for per-target access.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[.test_fail_closed_replaces_caption_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_owner_id_redaction_continues_to_pipeline_scan()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_unknown_tool_call_quarantined()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_caption_pipeline_block_replaces_caption()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_caption_sanitized_in_place()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Fail-closed substitution must target the resolved text field. Regression the…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Markdown exfil links are stripped from form bodies (parity with JSON).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Markdown exfil links are stripped from multipart captions (parity).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner-ID-redacted form text must still reach the pipeline scan. Regression the…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pipeline-blocked caption payloads must have the caption replaced.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pipeline-sanitized sendPhoto captions must replace the caption itself.…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Regression tests for the JSONformmultipart scan unification. Each test pins a…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundScanUnification]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unknown raw tool-call JSON in form bodies is quarantined for audit. Tightening…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_18]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_19]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_20]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_21]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,8 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 7 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 323]]
 - 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 363]]
 
 ## Top bridge nodes
-- [[TestStartupScannerKeying]] - degree 11, connects to 2 communities
+- [[.test_json_caption_pipeline_block_replaces_caption()]] - degree 6, connects to 3 communities
+- [[.test_multipart_markdown_exfil_link_scrubbed()]] - degree 5, connects to 3 communities
+- [[TestOutboundScanUnification]] - degree 10, connects to 2 communities
+- [[.test_fail_closed_replaces_caption_payload()]] - degree 5, connects to 2 communities
+- [[.test_form_owner_id_redaction_continues_to_pipeline_scan()]] - degree 5, connects to 2 communities

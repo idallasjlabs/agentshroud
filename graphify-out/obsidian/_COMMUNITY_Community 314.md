@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 314
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Accessibility Requirements_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Anti-Patterns to Flag_14]] - document - .agents/skills/i-ui/SKILL.md
-- [[BEM (Block Element Modifier)_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Breakpoints (mobile-first)_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Button_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[CSS Architecture Recommendations_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[CSS Modules (React  Next.js)_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component Patterns_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component contract rules_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component file structure_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Container Query Pattern (preferred over breakpoints for components)_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Core Discipline Structure → Component → Layout → Validate_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dark  Light Theme Implementation_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dashboard Grid_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Data Table_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dependencies_10]] - document - .agents/skills/i-ui/SKILL.md
-- [[Form Field_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Modal  Dialog_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Navigation_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[React  Next.js Component Architecture_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Responsive Layout System_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Role_70]] - document - .agents/skills/i-ui/SKILL.md
-- [[Rules_14]] - document - .agents/skills/i-ui/SKILL.md
-- [[SKILL_59]] - document - .agents/skills/i-ui/SKILL.md
-- [[Skill UI Expert (UI)_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[UI Validation Checklist_1]] - document - .agents/skills/i-ui/SKILL.md
-- [[Utility-First (Tailwind  custom utilities)_1]] - document - .agents/skills/i-ui/SKILL.md
+- [[Action requires approval but none granted_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Browser timeout_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[CAPTCHA detected_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Rate limit exceeded_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[URL not in allowlist_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[1. Always Specify Risk Level_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[2. Use Allowlisting Liberally_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[3. Take Screenshots for Audit Trail_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[4. Handle CAPTCHAs Gracefully_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[5. Never Extract Credentials_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Approval Integration_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Audit Logging_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Best Practices_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Browser — Secure Browser Automation_3]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Click Element_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Core Security Principles_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Example Apple ID Creation (Semi-Automated)_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Extract Data_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Fetch JavaScript-Heavy Page (Node.js)]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Fill Form]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Limitations_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Navigate to URL_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Risk Levels_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Security Architecture_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Security Configuration_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Security Guarantees_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Take Screenshot_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Troubleshooting_13]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Usage_97]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[hermesskillsi-browserSKILL]] - document - docker/config/hermes/skills/i-browser/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +45,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_314
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-
-## Top bridge nodes
-- [[Skill UI Expert (UI)_1]] - degree 14, connects to 1 community

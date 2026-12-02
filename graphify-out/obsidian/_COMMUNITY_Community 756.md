@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 756
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Role_248]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Rules_52]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[SKILL_127]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Trigger_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_6]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Bootstrap cron copy must also exclude short UIDs.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Bootstrap cron copy must also have denial-token avoidance — except the Daily…]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Every collaborator report prompt must instruct LLM to exclude short UIDs.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Every collaborator report prompt must instruct the LLM to avoid 'denied' —…]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Path_47]] - code
+- [[Regression tests for cron job prompt content and SSH config. These tests guard…]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[SSH config must have a Host .tail240ea8.ts.net block BEFORE Host  block.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Tailnet Host block must route through the gateway CONNECT proxy.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[_collab_jobs()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[_load_jobs()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_bots_cron_prompts_exclude_short_uids()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_bots_cron_prompts_warn_against_denied_token()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_cron_jobs_prompts.py]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_cron_prompts_exclude_short_uids()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_cron_prompts_warn_against_denied_token()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_ssh_config_routes_tailnet_fqdn()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_ssh_tailnet_block_has_proxy_command()]] - code - gateway/tests/test_cron_jobs_prompts.py
 
 ## Live Query (requires Dataview plugin)
 

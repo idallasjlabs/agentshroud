@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 653
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Audit Procedure_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Critical Rules_22]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Heat Map Legend_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Infrastructure_15]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Loss Categories_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Methodology_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Output Format_107]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 1 Code-Level Module Audit_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 2 Heat Map Reconstruction_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 3 Integration Gap Analysis_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 4 Configuration Audit_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 5 Steve Hay's Specific Probes_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[SKILL_187]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Unsafe Control Actions (UCAs)_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Assigning Work_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[CHANGELOG.md Updates_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Continuity Files_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Definition of Done (from CLAUDE.md)_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Escalation_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Known Risks_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Project Roadmap_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Quick Status (for chatTelegram)_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[README.md Updates_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Risk Management_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Role_257]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Skill Project Management (PM)_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Status Reporting_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Task Coordination_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Tracking Format_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[`session-notesCONTINUE.md` (always current)_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_4]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[openclawskillsi-pmSKILL]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +34,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_653
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[AgentShroud Blue Team Security Auditor_7]] - degree 7, connects to 1 community

@@ -1,127 +1,99 @@
 ---
 type: community
-members: 114
+members: 86
 ---
 
 # Community 40
 
-**Members:** 114 nodes
+**Members:** 86 nodes
 
 ## Members
-- [[.test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_check_bot_updates_npm_missing_binary()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_check_bot_updates_update_available()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_check_openclaw_updates_alias()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_check_updates_git_failure_returns_error()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_check_updates_reports_behind()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_create_purges_expired_tokens()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_create_returns_registered_prefixed_token()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_default_bot_dockerfile_used()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_disconnect_reports_failure_on_engine_errors()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_disconnect_stops_and_removes_bot()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_echoes_status_until_disconnect()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_fallback_when_config_load_fails()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_fallback_when_default_bot_has_no_dockerfile()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_fallback_when_no_bots()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_first_bot_used_when_no_default_flag()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_freeze_reports_failure_when_pause_fails()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_engine_uses_runtime_config()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_logs_combined_handles_partial_failure()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_logs_for_service()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_logs_service_not_found_returns_404()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_logs_unknown_service_rejected()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_mode_default_enforce()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_invalid_mode_rejected()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_invalid_service_name_rejected()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_invalid_token_closes_4003()_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_invalid_token_raises_401()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_killswitch_action_default_unconfirmed()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_master_token_rejected_4003()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_missing_token_closes_4001()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_missing_token_closes_4001()_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_mode_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_rebuild_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_rebuild_success()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_report_with_healthy_runtime()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_report_with_unhealthy_runtime_falls_back_to_docker()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_requires_confirmation()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_restart_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_restart_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_rollback_agentshroud_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_rollback_agentshroud_success()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_rollback_bot()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_rollback_openclaw_alias()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_set_mode_cancels_previous_revert_task()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_set_mode_clamps_high_revert()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_set_mode_enforce_revert_task_is_noop()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_set_mode_invalid_returns_400()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_set_mode_monitor_auto_reverts()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_shutdown_brings_stack_down()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_shutdown_failure_reports_error()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_start_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_start_service_success()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_status_with_running_and_stopped_containers()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_stop_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_stop_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_streams_logs_then_cleans_up_on_disconnect()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_history_git_failure_returns_empty()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_history_returns_commits()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_bot_failure_reports_error_step()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_bot_success()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_openclaw_alias()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_pull_failure_triggers_rollback()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_skip_tests_skips_test_step()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_success_with_tests_and_security_review()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_upgrade_test_failure_triggers_rollback()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_valid_token_authenticates()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_validate_is_single_use()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_validate_rejects_empty_and_unprefixed()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_validate_rejects_expired_token()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_validate_rejects_unknown_token()]] - code - gateway/tests/test_web_api_coverage.py
-- [[Build a subprocess.run double that simulates the upgrade git flow.]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
-- [[KillSwitchAction]] - code - gateway/web/api.py
-- [[ModeRequest]] - code - gateway/web/api.py
-- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
-- [[Resolve the real Docker container name for a given bot_id — from     BotConfig.r]] - rationale - gateway/web/api.py
-- [[Restore AGENTSHROUD_MODE, revert task, and WS token registry per test.]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[SimpleNamespace_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestAgentshroudUpdates]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestBotUpdates]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestDefaultBotDockerfile]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestGetEngineHelper]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestKillSwitch_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestLogs]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestMgmtWsTokens]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestMode]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestOpenclawAliases]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestRebuild]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestRequireAuth]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestSecurityReport]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestServiceControl]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestStatus_1]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestWsLogs]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestWsUpdates]] - code - gateway/tests/test_web_api_coverage.py
-- [[UpdateRequest]] - code - gateway/web/api.py
-- [[Upgrade OpenClaw (backward-compat alias for updatesbotopenclawupgrade).]] - rationale - gateway/web/api.py
-- [[Upgrade a named bot container.]] - rationale - gateway/web/api.py
-- [[_container()]] - code - gateway/tests/test_web_api_coverage.py
-- [[_engine()]] - code - gateway/tests/test_web_api_coverage.py
-- [[_fake_ws()]] - code - gateway/tests/test_web_api_coverage.py
-- [[_gitless_run()]] - code - gateway/tests/test_web_api_coverage.py
-- [[_module_state_guard()]] - code - gateway/tests/test_web_api_coverage.py
-- [[_resolve_bot_container must use BotConfig.resolved_container_name, not     a har]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[_resolve_bot_container()]] - code - gateway/web/api.py
-- [[client()_21]] - code - gateway/tests/test_web_api_coverage.py
-- [[require_auth()_1]] - code - gateway/web/api.py
-- [[test_web_api_coverage.py]] - code - gateway/tests/test_web_api_coverage.py
-- [[upgrade_bot()_1]] - code - gateway/web/api.py
-- [[upgrade_openclaw()]] - code - gateway/web/api.py
+- [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bot_dict_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bot_id_augments_result_with_image_scan()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bot_id_calls_compute_bot_scorecard()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bot_id_returns_per_bot_config()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bots_backward_compat_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bots_no_config_returns_synthetic_entry()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bots_returns_correct_structure()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_bots_returns_default_true_on_default_bot()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_clean_image_score_100()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_config_none_returns_empty_dict()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_domains_has_vuln_and_egress()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_egress_filter_exception_defaults_denials_zero()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_filters_activity_by_bot_id_in_source()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_filters_egress_log_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_filters_events_by_exact_bot_id()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_filters_history_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_filters_pending_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_filters_services_by_bot_image()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_formula_combined_penalty()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_formula_critical_penalty()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_formula_egress_denials_penalty()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_formula_high_penalty()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_formula_medium_penalty()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_known_bot_returns_cve_summary()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_missing_bot_returns_empty_image()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_calls_global_scorecard()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_defaults_to_openclaw()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_omits_bot_keys()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_returns_all_events()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_returns_all_pending()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_returns_all_services()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_returns_full_history()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_bot_id_returns_global_config()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_no_scan_data_defaults_zeros()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_result_structure_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_returns_default_when_config_is_none()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_returns_default_when_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_returns_registered_bots()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_risk_level_red_below_50()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_risk_level_yellow_50_to_79()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_score_clamped_to_hundred()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_score_clamped_to_zero()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_security_events_filters_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_security_events_nonexistent_bot_returns_empty_not_404()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_unknown_bot_id_returns_error()]] - code - gateway/tests/test_soc_bots.py
+- [[.test_unknown_bot_returns_error()]] - code - gateway/tests/test_soc_bots.py
+- [[Backward-compat config attr absent → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
+- [[Backward-compat no bots section → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
+- [[Bot not in config → image='', scan skipped, score based on egress only.]] - rationale - gateway/tests/test_soc_bots.py
+- [[Bot with no image scan data should default criticalhighmedium to 0.]] - rationale - gateway/tests/test_soc_bots.py
+- [[Build an SCLCaller with OWNER role — no FastAPI dependency resolution.]] - rationale - gateway/tests/test_soc_bots.py
+- [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
+- [[Per-bot scorecard scoped to a single bot's image scan and egress stats. Scoring…]] - rationale - gateway/security/scanner_integration.py
+- [[Return the list of registered bots. Falls back to backward-compat OpenClaw…]] - rationale - gateway/soc/router.py
+- [[Return the tracked advisory registry for the wrapped AI agent. When bot_id is…]] - rationale - gateway/soc/router.py
+- [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
+- [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
+- [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[TestComputeBotScorecard_1]] - code - gateway/tests/test_soc_bots.py
+- [[TestConfigBotId]] - code - gateway/tests/test_soc_bots.py
+- [[TestEgressHistoryBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[TestEgressLogBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[TestEgressPendingBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[TestListBots]] - code - gateway/tests/test_soc_bots.py
+- [[TestScannersBotId]] - code - gateway/tests/test_soc_bots.py
+- [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
+- [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[TestServicesBotFilter]] - code - gateway/tests/test_soc_bots.py
+- [[Tests for M5 per-bot SOC backend. Covers - GET bots list endpoint (with and…]] - rationale - gateway/tests/test_soc_bots.py
+- [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
+- [[When app_state.config is None, return empty dict (backward-compat).]] - rationale - gateway/tests/test_soc_bots.py
+- [[When bot_id is given, services whose image matches the bot's image are…]] - rationale - gateway/tests/test_soc_bots.py
+- [[_make_app_state()]] - code - gateway/tests/test_soc_bots.py
+- [[_make_bot_config()]] - code - gateway/tests/test_soc_bots.py
+- [[_make_m6_app_state()]] - code - gateway/tests/test_soc_bots.py
+- [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
+- [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
+- [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
+- [[asyncio_76]] - code
+- [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
+- [[get_agent_cves()]] - code - gateway/soc/router.py
+- [[get_config()_1]] - code - gateway/soc/router.py
+- [[list_bots()]] - code - gateway/soc/router.py
+- [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -131,31 +103,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 68]]
-- 16 edges to [[_COMMUNITY_Community 92]]
-- 10 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 125]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 1015]]
-- 3 edges to [[_COMMUNITY_Community 890]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 707]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 1991]]
-- 1 edge to [[_COMMUNITY_Community 2177]]
-- 1 edge to [[_COMMUNITY_Community 1002]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 575]]
-- 1 edge to [[_COMMUNITY_Community 166]]
+- 47 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 101]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 515]]
 
 ## Top bridge nodes
-- [[require_auth()_1]] - degree 17, connects to 12 communities
-- [[ModeRequest]] - degree 47, connects to 8 communities
-- [[UpdateRequest]] - degree 29, connects to 6 communities
-- [[KillSwitchAction]] - degree 27, connects to 5 communities
-- [[test_web_api_coverage.py]] - degree 30, connects to 2 communities
+- [[test_soc_bots.py]] - degree 43, connects to 5 communities
+- [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
+- [[.test_filters_egress_log_by_bot_id()]] - degree 7, connects to 3 communities
+- [[.test_filters_events_by_exact_bot_id()]] - degree 7, connects to 3 communities
+- [[.test_no_bot_id_returns_all_events()]] - degree 7, connects to 3 communities

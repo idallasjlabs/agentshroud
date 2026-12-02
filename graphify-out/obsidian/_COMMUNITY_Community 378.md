@@ -1,51 +1,40 @@
 ---
 type: community
-members: 38
+members: 27
 ---
 
 # Community 378
 
-**Members:** 38 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[_apply_agent_cb()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[_apply_state_cb()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[_build_ws_url()]] - code - firmware/voice-terminal/main/app_main.c
-- [[_find_canvas()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[_lvgl_flush_wait_yield()]] - code - firmware/voice-terminal/main/app_main.c
-- [[_on_tts_pcm()]] - code - firmware/voice-terminal/main/app_main.c
-- [[_on_ws_ctrl()]] - code - firmware/voice-terminal/main/app_main.c
-- [[_report_and_place_canvas()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[_state_to_emotion()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[app_main()]] - code - firmware/voice-terminal/main/app_main.c
-- [[app_main.c]] - code - firmware/voice-terminal/main/app_main.c
-- [[audio.c]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_capture_frame()]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_get_saved_volume()]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_init()]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_play()]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_preinit()]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_set_volume()]] - code - firmware/voice-terminal/main/audio.c
-- [[audio_volume_tick()]] - code - firmware/voice-terminal/main/audio.c
-- [[esp_err_t]] - code - firmware/voice-terminal/main/audio.c
-- [[esp_err_t_2]] - code - firmware/voice-terminal/main/wakeword.c
-- [[esp_event_base_t]] - code - firmware/voice-terminal/main/app_main.c
-- [[face_emotion_t]] - code - firmware/voice-terminal/main/ui_face.c
-- [[lv_display_t]] - code - firmware/voice-terminal/main/app_main.c
-- [[lv_obj_t]] - code - firmware/voice-terminal/main/ui_face.c
-- [[remote_log.h]] - code - firmware/voice-terminal/main/remote_log.h
-- [[ui_face.c]] - code - firmware/voice-terminal/main/ui_face.c
-- [[ui_face_init()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[ui_face_set_agent()]] - code - firmware/voice-terminal/main/ui_face.c
-- [[ui_init()]] - code - firmware/voice-terminal/main/app_main.c
-- [[ui_state_t]] - code - firmware/voice-terminal/main/app_main.c
-- [[ui_update()]] - code - firmware/voice-terminal/main/app_main.c
-- [[vt_agent_count()]] - code - firmware/voice-terminal/main/app_main.c
-- [[vt_remote_log()]] - code - firmware/voice-terminal/main/app_main.c
-- [[wakeword_init()]] - code - firmware/voice-terminal/main/wakeword.c
-- [[wifi_event_handler()]] - code - firmware/voice-terminal/main/app_main.c
-- [[wifi_init()]] - code - firmware/voice-terminal/main/app_main.c
-- [[ws_vg_state_t_1]] - code - firmware/voice-terminal/main/ui_face.c
+- [[Guardrails_19]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Invocation_6]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Jira ticket — every development batch gets one_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Mode A — Single task_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Mode B — Comprehensive review sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Reviewers and fixer available to you_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Role_181]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Skill OpenClaw Dev Workflow (ODEV)]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 1 — One branch + worktree for the whole sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 1 — Sync and confirm clean state_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 10 — Notify the owner_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 11 — Merge (only on explicit owner instruction)_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 12 — Clean up_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 2 — Create a branch + worktree_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 2 — Work through directories one at a time_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 2b — Create the Jira ticket_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 3 — After the last directory (or a natural stopping point)_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 3 — Write and edit code_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 4 — Test and lint_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 5 — Multi-LLM review_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 6 — Build and validate containers_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 7 — Update documentation and website_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 8 — Update the knowledge graph_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 9 — Push and open the PR_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 9b — Update the Jira ticket with the PR link_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Tools you have for this workflow_1]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[hermesskillsi-odevSKILL]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,18 +42,3 @@ members: 38
 TABLE source_file, type FROM #community/Community_378
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 341]]
-- 5 edges to [[_COMMUNITY_Community 358]]
-- 4 edges to [[_COMMUNITY_Community 228]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 1039]]
-
-## Top bridge nodes
-- [[app_main.c]] - degree 21, connects to 5 communities
-- [[app_main()]] - degree 13, connects to 3 communities
-- [[ui_face.c]] - degree 14, connects to 2 communities
-- [[vt_remote_log()]] - degree 5, connects to 2 communities
-- [[remote_log.h]] - degree 4, connects to 2 communities

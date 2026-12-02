@@ -1,35 +1,86 @@
 ---
 type: community
-members: 22
+members: 73
 ---
 
 # Community 59
 
-**Members:** 22 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[.test_admin_allowed_at_trust_3()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_denied_at_trust_2()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_private_tool_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_admin_private_tool_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_exec_denied_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_memory_dot_search_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_memory_get_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_privacy_policy_overrides_patterns()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_privacy_policy_status_when_missing_file()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_agentshroud_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_gateway_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_nested_private_reference()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_session_store_path()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_data_parameter_denied_for_workspace_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_private_redaction_event_summary()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_read_tool_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_tool_allowed_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_tool_denied_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestToolPermission]] - code - gateway/tests/test_mcp_permissions.py
+- [[.fmt()]] - code - cli/src/main.rs
+- [[.get()_3]] - code - cli/src/main.rs
+- [[.get()_4]] - code - cli/src/main.rs
+- [[.new()_1]] - code - cli/src/main.rs
+- [[.new()_2]] - code - cli/src/main.rs
+- [[.post()_1]] - code - cli/src/main.rs
+- [[.post()_2]] - code - cli/src/main.rs
+- [[.request()_2]] - code - cli/src/main.rs
+- [[.request()_3]] - code - cli/src/main.rs
+- [[.request()_4]] - code - cli/src/main.rs
+- [[AddResource]] - code - cli/src/main.rs
+- [[ApprovalAction]] - code - cli/src/main.rs
+- [[Cli]] - code - cli/src/main.rs
+- [[Client]] - code
+- [[CollabMode]] - code - cli/src/main.rs
+- [[Commands_3]] - code - cli/src/main.rs
+- [[Display]] - code
+- [[FakeTransport]] - code - cli/src/main.rs
+- [[Formatter]] - code
+- [[GatewayClient_1]] - code - cli/src/main.rs
+- [[GatewayClientT]] - code - cli/src/main.rs
+- [[GetResource]] - code - cli/src/main.rs
+- [[HttpResponse]] - code - cli/src/main.rs
+- [[HttpTransport]] - code - cli/src/main.rs
+- [[Method_1]] - code - cli/src/main.rs
+- [[Option]] - code
+- [[OutputFormat]] - code - cli/src/main.rs
+- [[RefCell]] - code
+- [[ReqwestTransport]] - code - cli/src/main.rs
+- [[Result]] - code
+- [[SclClient]] - code - cli/src/main.rs
+- [[ServiceTarget]] - code - cli/src/main.rs
+- [[SetTarget]] - code - cli/src/main.rs
+- [[String]] - code
+- [[T_1]] - code
+- [[Value_5]] - code
+- [[Vec]] - code
+- [[build_url()]] - code - cli/src/main.rs
+- [[build_url_trims_slashes()]] - code - cli/src/main.rs
+- [[deploy_status_formats_version_and_services()]] - code - cli/src/main.rs
+- [[deploy_status_no_services()]] - code - cli/src/main.rs
+- [[encode_path_component()]] - code - cli/src/main.rs
+- [[encode_path_component_encodes_dots_and_dashes()]] - code - cli/src/main.rs
+- [[encode_path_component_encodes_special_chars()]] - code - cli/src/main.rs
+- [[encode_path_component_passes_simple()]] - code - cli/src/main.rs
+- [[format_approvals()]] - code - cli/src/main.rs
+- [[format_approvals_single_object()]] - code - cli/src/main.rs
+- [[format_decision()]] - code - cli/src/main.rs
+- [[format_deploy_status()]] - code - cli/src/main.rs
+- [[format_status()]] - code - cli/src/main.rs
+- [[format_status_handles_missing_fields()]] - code - cli/src/main.rs
+- [[json_str()]] - code - cli/src/main.rs
+- [[main()_38]] - code - cli/src/main.rs
+- [[main.rs]] - code - cli/src/main.rs
+- [[map_http_error()]] - code - cli/src/main.rs
+- [[map_http_error_401_message()]] - code - cli/src/main.rs
+- [[map_http_error_generic_status()]] - code - cli/src/main.rs
+- [[map_http_error_includes_detail()]] - code - cli/src/main.rs
+- [[map_http_error_none_on_success()]] - code - cli/src/main.rs
+- [[print_output()]] - code - cli/src/main.rs
+- [[render_output_json_is_still_pretty_json()]] - code - cli/src/main.rs
+- [[render_output_lines()]] - code - cli/src/main.rs
+- [[render_output_table_array_matches_prior_per_item_plus_separator_shape()]] - code - cli/src/main.rs
+- [[render_output_table_empty_array_produces_no_lines()]] - code - cli/src/main.rs
+- [[render_output_yaml_produces_real_yaml_not_json()]] - code - cli/src/main.rs
+- [[resolve_token()]] - code - cli/src/main.rs
+- [[resolve_token_empty_when_none()]] - code - cli/src/main.rs
+- [[resolve_token_falls_back_to_env()]] - code - cli/src/main.rs
+- [[resolve_token_prefers_cli()]] - code - cli/src/main.rs
+- [[run_approvals_decide()]] - code - cli/src/main.rs
+- [[run_approvals_list()]] - code - cli/src/main.rs
+- [[run_deploy_status()]] - code - cli/src/main.rs
+- [[run_status()]] - code - cli/src/main.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,10 +90,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 132]]
+- 50 edges to [[_COMMUNITY_Community 447]]
+- 3 edges to [[_COMMUNITY_Community 164]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 1316]]
+- 1 edge to [[_COMMUNITY_Community 618]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[TestToolPermission]] - degree 27, connects to 2 communities
-- [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
-- [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community
+- [[String]] - degree 37, connects to 7 communities
+- [[main.rs]] - degree 74, connects to 1 community
+- [[Value_5]] - degree 16, connects to 1 community
+- [[Result]] - degree 15, connects to 1 community
+- [[.get()_4]] - degree 13, connects to 1 community

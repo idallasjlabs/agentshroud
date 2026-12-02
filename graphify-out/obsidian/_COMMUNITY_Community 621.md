@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 621
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Conclusion_2]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Emergency Procedures_3]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Gitignore Protection (Multi-Layer)]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Root .gitignore]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Security Guarantees_8]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Security Verification Report]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Summary_41]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Test 1 Check Git Tracking]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Test 2 Check README Content]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Test 3 Test Gitignore]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Test 4 Check Remote Repository]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Verification Tests]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[What Is Protected (Never Committed)]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[What Users Need to Do]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[What Was Committed]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[docker.gitignore]] - document - docs/security/SECURITY_VERIFICATION.md
+- [[.test_convenience_function()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_custom_config()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_default_config()_6]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_performance_with_large_content()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_realistic_web_scraping_result()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Configuration for tool result markdown sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Convenience function to sanitize tool result content. Args content Content to…]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Integration tests for the sanitizer.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test ToolResultSanitizerConfig.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test custom configuration.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test default configuration values._4]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test performance with large content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test sanitizing a realistic web scraping result.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test the convenience sanitize_tool_result function.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestIntegration_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestToolResultSanitizerConfig]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[ToolResultSanitizerConfig]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[test_tool_result_sanitizer_enhanced.py]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[tool_result_sanitizer_enhanced.py]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 655]]
+- 8 edges to [[_COMMUNITY_Community 945]]
+- 3 edges to [[_COMMUNITY_Community 324]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 2255]]
 
 ## Top bridge nodes
-- [[Security Verification Report]] - degree 10, connects to 1 community
+- [[ToolResultSanitizerConfig]] - degree 17, connects to 5 communities
+- [[test_tool_result_sanitizer_enhanced.py]] - degree 7, connects to 2 communities
+- [[tool_result_sanitizer_enhanced.py]] - degree 5, connects to 2 communities
+- [[TestIntegration_1]] - degree 6, connects to 1 community
+- [[sanitize_tool_result()]] - degree 6, connects to 1 community

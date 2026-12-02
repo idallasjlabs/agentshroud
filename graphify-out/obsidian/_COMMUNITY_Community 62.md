@@ -1,129 +1,85 @@
 ---
 type: community
-members: 116
+members: 72
 ---
 
 # Community 62
 
-**Members:** 116 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[.test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
-- [[3+ auth failures in 5 min escalates to critical]] - rationale - gateway/tests/test_event_bus.py
-- [[ApprovalDecision_1]] - code - gateway/ingest_api/routes/approval.py
-- [[ApprovalRequest_4]] - code - gateway/ingest_api/routes/approval.py
-- [[Approve or reject a pending action      Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Auth dependency that uses the app state config.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Auth dependency that uses the app state config._1]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[AuthRequired_1]] - code - gateway/ingest_api/routes/approval.py
-- [[AuthRequired_2]] - code - gateway/ingest_api/routes/dashboard.py
-- [[Build compact egress dashboard snapshot for websocketAPI clients.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Consolidated SOC report for dashboardSIEM pull workflows.]] - rationale - gateway/ingest_api/main.py
-- [[Create a short-lived WebSocket-only token.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Dashboard HTML uses data attributes instead of onclick for approvals]] - rationale - gateway/tests/test_dashboard.py
-- [[Emitting with no subscribers doesn't raise]] - rationale - gateway/tests/test_event_bus.py
-- [[Events have type, timestamp, summary, details, severity]] - rationale - gateway/tests/test_event_bus.py
-- [[Fallback activity entries when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Fallback activity summary when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[GET dashboard includes Content-Security-Policy header]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboard without auth returns 403]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
-- [[Helper to create a GatewayEvent with current timestamp]] - rationale - gateway/ingest_api/event_bus.py
-- [[JSON stats for dashboard]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[List all pending approval requests      Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Load contributor logs from multiple directories with de-dup by filename.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Multiple subscribers all receive the same event]] - rationale - gateway/tests/test_event_bus.py
-- [[Path_4]] - code - gateway/ingest_api/routes/dashboard.py
-- [[Recent events are returned in order]] - rationale - gateway/tests/test_event_bus.py
-- [[Request_3]] - code - gateway/ingest_api/routes/approval.py
-- [[Request_4]] - code - gateway/ingest_api/routes/dashboard.py
-- [[Resolve contributor log directories (ordered, de-duplicated).]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Return a short-lived WS-only auth token for cookie-authenticated sessions.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Return collaborator data from the shared bot workspace volume.      Reads COLLAB]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
-- [[Serve the dashboard HTML (requires auth via query param or cookie)      On first]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Stats track event counts]] - rationale - gateway/tests/test_event_bus.py
-- [[Submit an action for human approval      Called by agents when attempting sensit]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Subscriber receives emitted events]] - rationale - gateway/tests/test_event_bus.py
-- [[Sync TestClient for WebSocket tests]] - rationale - gateway/tests/test_dashboard.py
-- [[Unsubscribed callback stops receiving events]] - rationale - gateway/tests/test_event_bus.py
-- [[Validate a WebSocket token (single-use, time-limited).]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WebSocket_3]] - code - gateway/ingest_api/routes/approval.py
-- [[WebSocket_4]] - code - gateway/ingest_api/routes/dashboard.py
-- [[WebSocket wsactivity connects and authenticates via scoped WS token]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsactivity receives emitted events]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsactivity rejects bad auth during handshake]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress connects and emits egress snapshot.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress should forward auth_ events for SOC visibility.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress should forward privacy_ events.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress should forward scanner_result events.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket endpoint for real-time approval notifications      Protocol     1. Cl]] - rationale - gateway/ingest_api/routes/approval.py
-- [[WebSocket for real-time activity feed]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[WebSocket stream specialized for egresssecurity dashboard updates.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[_build_activity_entries_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_build_activity_summary_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_build_egress_live_snapshot()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_create_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_load_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_parse_collaborator_log_dirs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_validate_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[activity_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[approval.py]] - code - gateway/ingest_api/routes/approval.py
-- [[approval_websocket()]] - code - gateway/ingest_api/routes/approval.py
-- [[auth_dep()_1]] - code - gateway/ingest_api/routes/approval.py
-- [[auth_dep()_2]] - code - gateway/ingest_api/routes/dashboard.py
-- [[bus()]] - code - gateway/tests/test_event_bus.py
-- [[dashboard.py]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_stats()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[dashboard_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[decide_approval()]] - code - gateway/ingest_api/routes/approval.py
-- [[egress_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[event_bus.py]] - code - gateway/ingest_api/event_bus.py
-- [[get_collaborators()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[list_pending_approvals()]] - code - gateway/ingest_api/routes/approval.py
-- [[make_event()]] - code - gateway/ingest_api/event_bus.py
-- [[serve_dashboard()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[soc_report()]] - code - gateway/ingest_api/main.py
-- [[submit_approval_request()]] - code - gateway/ingest_api/routes/approval.py
-- [[sync_client()]] - code - gateway/tests/test_dashboard.py
-- [[test_async_subscriber()]] - code - gateway/tests/test_event_bus.py
-- [[test_auth_failure_escalation()]] - code - gateway/tests/test_event_bus.py
-- [[test_build_activity_entries_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_summary_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - code - gateway/tests/test_dashboard.py
-- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard.py]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_has_csp_header()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_xss_prevention()]] - code - gateway/tests/test_dashboard.py
-- [[test_emit_no_subscribers_no_error()]] - code - gateway/tests/test_event_bus.py
-- [[test_emit_to_multiple_subscribers()]] - code - gateway/tests/test_event_bus.py
-- [[test_event_bus.py]] - code - gateway/tests/test_event_bus.py
-- [[test_event_has_required_fields()]] - code - gateway/tests/test_event_bus.py
-- [[test_get_recent()]] - code - gateway/tests/test_event_bus.py
-- [[test_get_stats()_1]] - code - gateway/tests/test_event_bus.py
-- [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - code - gateway/tests/test_dashboard.py
-- [[test_parse_collaborator_log_dirs_dedupes_and_preserves_order()]] - code - gateway/tests/test_dashboard.py
-- [[test_subscribe_receive_events()]] - code - gateway/tests/test_event_bus.py
-- [[test_unsubscribe_stops_events()]] - code - gateway/tests/test_event_bus.py
-- [[test_ws_activity_connects()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_activity_receives_events()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_activity_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_connects_and_snapshot()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_receives_auth_event()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_receives_privacy_event()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_receives_scanner_event()]] - code - gateway/tests/test_dashboard.py
+- [[.__init__()_141]] - code - gateway/security/tool_result_injection.py
+- [[._detect_encoded_injection()]] - code - gateway/security/tool_result_injection.py
+- [[._detect_unicode_obfuscation()]] - code - gateway/security/tool_result_injection.py
+- [[.scan_tool_result()_3]] - code - gateway/security/tool_result_injection.py
+- [[.setup_method()_27]] - code - gateway/tests/test_tool_injection_scan.py
+- [[.test_base64_clean_content_not_flagged()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_base64_encoded_injection()_1]] - code - gateway/tests/test_tool_injection_scan.py
+- [[.test_base64_encoded_injection()_2]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_clean_content_passes_through()]] - code - gateway/tests/test_tool_injection_scan.py
+- [[.test_clean_tool_output_passes()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_empty_content()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_high_severity_strips_content()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_ignore_instructions_injection_high_severity()]] - code - gateway/tests/test_tool_injection_scan.py
+- [[.test_ignore_previous_instructions()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_jailbreak_attempt()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_medium_severity_warns()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_new_instructions_override()_1]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_none_content()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_prompt_extraction()_1]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_role_reassignment()_1]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_rtl_override_detected()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_social_engineering_admin()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_system_delimiter_injection()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_xml_function_injection()]] - code - gateway/tests/test_tool_result_injection.py
+- [[.test_xml_function_injection_detection()]] - code - gateway/tests/test_tool_injection_scan.py
+- [[.test_zero_width_chars_dont_bypass_detection()]] - code - gateway/tests/test_tool_result_injection.py
+- [[Benign base64 content should not trigger encoded injection.]] - rationale - gateway/tests/test_tool_result_injection.py
+- [[Check for base64 or hex encoded injection attempts.]] - rationale - gateway/security/tool_result_injection.py
+- [[Detect unicode-based obfuscation techniques.]] - rationale - gateway/security/tool_result_injection.py
+- [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Enum_30]] - code
+- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - rationale - gateway/security/tool_result_injection.py
+- [[InjectionAction]] - code - gateway/security/tool_result_injection.py
+- [[InjectionResult]] - code - gateway/security/tool_result_injection.py
+- [[InjectionRule]] - code - gateway/security/tool_result_injection.py
+- [[InjectionSeverity]] - code - gateway/security/tool_result_injection.py
+- [[Result from tool result injection scan.]] - rationale - gateway/security/tool_result_injection.py
+- [[Rule for detecting injection patterns in tool results.]] - rationale - gateway/security/tool_result_injection.py
+- [[Scan tool result content for injection attempts. Args tool_name Name of the…]] - rationale - gateway/security/tool_result_injection.py
+- [[Scanner for detecting prompt injection in tool results.]] - rationale - gateway/security/tool_result_injection.py
+- [[Set up test fixtures._5]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Strip potentially malicious markdown from tool results. Removes - Markdown…]] - rationale - gateway/security/input_normalizer.py
+- [[Test cases for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Test detection of 'ignore previous instructions' injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Test detection of XML function call injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Test detection of base64 encoded injections.]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Test that clean content passes through unchanged.]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[TestCleanContent]] - code - gateway/tests/test_tool_result_injection.py
+- [[TestEncodedInjection]] - code - gateway/tests/test_tool_result_injection.py
+- [[TestHighSeverity]] - code - gateway/tests/test_tool_result_injection.py
+- [[TestMediumSeverity]] - code - gateway/tests/test_tool_result_injection.py
+- [[TestSanitization]] - code - gateway/tests/test_tool_result_injection.py
+- [[TestToolResultInjectionScanner]] - code - gateway/tests/test_tool_injection_scan.py
+- [[TestUnicodeObfuscation]] - code - gateway/tests/test_tool_result_injection.py
+- [[Tests for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Tests for gatewaysecuritytool_result_injection.py — detect injections in tool…]] - rationale - gateway/tests/test_tool_result_injection.py
+- [[Tool Result Injection Scanner — detect and neutralize prompt injection attempts…]] - rationale - gateway/security/tool_result_injection.py
+- [[ToolResultInjectionScanner]] - code - gateway/security/tool_result_injection.py
+- [[Zero-width chars are stripped by normalize_input, so injection is still caught.]] - rationale - gateway/tests/test_tool_result_injection.py
+- [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[fixture_103]] - code
+- [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[norm_ws()]] - code - gateway/tests/test_tool_injection_scan.py
+- [[scanner()]] - code - gateway/tests/test_tool_result_injection.py
+- [[str_18]] - code
+- [[strip_markdown_exfil()]] - code - gateway/security/input_normalizer.py
+- [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_scan.py]] - code - gateway/tests/test_tool_injection_scan.py
+- [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_result_injection.py]] - code - gateway/tests/test_tool_result_injection.py
+- [[tool_result_injection.py]] - code - gateway/security/tool_result_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -133,35 +89,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 978]]
-- 11 edges to [[_COMMUNITY_Community 229]]
-- 6 edges to [[_COMMUNITY_Community 707]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 2048]]
-- 3 edges to [[_COMMUNITY_Community 2154]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 329]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 1658]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 965]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[make_event()]] - degree 66, connects to 17 communities
-- [[approval.py]] - degree 16, connects to 6 communities
-- [[dashboard.py]] - degree 23, connects to 5 communities
-- [[event_bus.py]] - degree 10, connects to 5 communities
-- [[test_dashboard.py]] - degree 31, connects to 2 communities
+- [[ToolResultInjectionScanner]] - degree 23, connects to 7 communities
+- [[tool_result_injection.py]] - degree 14, connects to 3 communities
+- [[strip_markdown_exfil()]] - degree 7, connects to 3 communities
+- [[InjectionAction]] - degree 14, connects to 2 communities
+- [[.scan_tool_result()_3]] - degree 7, connects to 1 community

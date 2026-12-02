@@ -1,134 +1,88 @@
 ---
 type: community
-members: 121
+members: 75
 ---
 
 # Community 54
 
-**Members:** 121 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[.__ge__()]] - code - gateway/proxy/mcp_config.py
-- [[.__gt__()]] - code - gateway/proxy/mcp_config.py
-- [[.__init__()_42]] - code - gateway/proxy/mcp_permissions.py
-- [[.__le__()]] - code - gateway/proxy/mcp_config.py
-- [[.__lt__()]] - code - gateway/proxy/mcp_config.py
-- [[._load_privacy_policy()]] - code - gateway/proxy/mcp_permissions.py
-- [[._recompile_private_data_patterns()]] - code - gateway/proxy/mcp_permissions.py
-- [[._record_private_access_attempt()]] - code - gateway/proxy/mcp_permissions.py
-- [[.check_agent_server_access()]] - code - gateway/proxy/mcp_permissions.py
-- [[.check_all()]] - code - gateway/proxy/mcp_permissions.py
-- [[.check_rate_limit()]] - code - gateway/proxy/mcp_permissions.py
-- [[.check_tool_parameters()]] - code - gateway/proxy/mcp_permissions.py
-- [[.check_tool_permission()]] - code - gateway/proxy/mcp_permissions.py
-- [[.from_dict()]] - code - gateway/proxy/mcp_config.py
-- [[.get_privacy_policy_status()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_access_events()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_access_summary()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_data_patterns()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_redaction_events()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_redaction_summary()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_trust_level()]] - code - gateway/proxy/mcp_permissions.py
-- [[.infer_permission_level()]] - code - gateway/proxy/mcp_permissions.py
-- [[.level_value()]] - code - gateway/proxy/mcp_config.py
-- [[.record_private_data_redaction()]] - code - gateway/proxy/mcp_permissions.py
-- [[.set_trust_level()]] - code - gateway/proxy/mcp_permissions.py
-- [[.test_admin_ge_read()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_all_pass()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_allowed_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_clamp_high()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_clamp_low()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_combined_blocks_private_data_parameter()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_default_trust_is_1()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_default_write()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_denied_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_disabled_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_execute_lt_admin()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_explicit_config()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_full_access()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_level_values()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_no_limit_always_allowed()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_delete()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_list()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_read()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_pattern_sensitive()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_permission_denied()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_rate_limit_enforced()_1]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_rate_limit_per_agent()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_read_le_read()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_read_lt_write()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_server_denied_stops_early()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_set_and_get()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_0_read_only()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_1_write()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_2_execute()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_3_admin()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_permissions.py
-- [[.test_write_lt_execute()]] - code - gateway/tests/test_mcp_permissions.py
-- [[A single finding from inspection.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Aggregate recent private-data redaction events.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Aggregate recent private-tool violations for SOC reporting.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Any_26]] - code - gateway/proxy/mcp_config.py
-- [[Audit signal for blocked admin-private tool access attempts.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Audit signal when admin-private data is redacted from tool results.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Block non-owner tool calls that reference admin-private data pathscontent.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Check and update rate limits for a tool call.          Returns allowed=True and]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Check if an agent can access a server at all.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Check if an agent can call a specific tool.          Default-allow only blocks]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Compile private data patterns once for efficient repeated use.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Configuration for an MCP server.]] - rationale - gateway/proxy/mcp_config.py
-- [[Get trust level, defaulting to 1 (write) for unknown agents.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Infer the permission level needed for a tool based on its name.          Checks]] - rationale - gateway/proxy/mcp_permissions.py
-- [[InspectionFinding]] - code - gateway/proxy/mcp_inspector.py
-- [[Load optional admin-private tool patterns from policy file.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[MCPPermissionManager]] - code - gateway/proxy/mcp_permissions.py
-- [[MCPProxyConfig]] - code - gateway/proxy/mcp_config.py
-- [[MCPProxyConfig_1]] - code - gateway/proxy/mcp_permissions.py
-- [[MCPServerConfig]] - code - gateway/proxy/mcp_config.py
-- [[MCPServerConfig_1]] - code - gateway/proxy/mcp_permissions.py
-- [[Manages permissions for MCP tool calls.      Default-allow philosophy tools wor]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Parse config from a dictionary (e.g. loaded from YAML).]] - rationale - gateway/proxy/mcp_config.py
-- [[PermissionCheck]] - code - gateway/proxy/mcp_permissions.py
-- [[PermissionLevel]] - code - gateway/proxy/mcp_config.py
-- [[PermissionLevel_1]] - code - gateway/proxy/mcp_permissions.py
-- [[PrivateAccessAttempt]] - code - gateway/proxy/mcp_permissions.py
-- [[PrivateRedactionEvent]] - code - gateway/proxy/mcp_permissions.py
-- [[ProxyResult]] - code - gateway/proxy/mcp_proxy.py
-- [[RateLimitEntry]] - code - gateway/proxy/mcp_permissions.py
-- [[Record admin-private data redaction event for compliance audit.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Record blocked private-tool access attempts for SOCaudit views.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Result of a permission check.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Result of permission check.]] - rationale - gateway/security/rbac.py
-- [[Result of proxying an MCP tool call.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Return configured admin-private data redaction patterns.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Return privacy policy file load status for dashboardaudit APIs.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Return recent blocked private-tool attempts for auditing.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Return recent private-data redaction events.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Run all permission checks in order. Returns first failure or final success.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Set trust level for an agent.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[TestCheckAll]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestInferPermission]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestPermissionLevel]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestRateLimiting_1]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestTrustLevels]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestTrustMapping]] - code - gateway/tests/test_mcp_permissions.py
-- [[Top-level MCP proxy configuration.]] - rationale - gateway/proxy/mcp_config.py
-- [[Track rate limit state for a tool+agent combo.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[__init__.py_8]] - code - gateway/proxy/__init__.py
-- [[config()_2]] - code - gateway/tests/test_mcp_permissions.py
-- [[config()_3]] - code - gateway/tests/test_mcp_proxy.py
-- [[mcp_audit.py]] - code - gateway/proxy/mcp_audit.py
-- [[mcp_config.py]] - code - gateway/proxy/mcp_config.py
-- [[mcp_inspector.py]] - code - gateway/proxy/mcp_inspector.py
-- [[mcp_permissions.py]] - code - gateway/proxy/mcp_permissions.py
-- [[mcp_proxy.py]] - code - gateway/proxy/mcp_proxy.py
-- [[mgr()_1]] - code - gateway/tests/test_mcp_permissions.py
-- [[test_mcp_permissions.py]] - code - gateway/tests/test_mcp_permissions.py
-- [[test_mcp_proxy_endpoint.py]] - code - gateway/tests/test_mcp_proxy_endpoint.py
+- [[.__init__()]] - code - gateway/security/prompt_protection.py
+- [[.__init__()_1]] - code - gateway/security/xml_leak_filter.py
+- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
+- [[._compile_detection_patterns()]] - code - gateway/security/prompt_protection.py
+- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
+- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[.filter_function_calls_only()]] - code - gateway/security/xml_leak_filter.py
+- [[.filter_response()]] - code - gateway/security/xml_leak_filter.py
+- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
+- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[.scan_command_injection()]] - code - gateway/security/xml_leak_filter.py
+- [[.scan_response()]] - code - gateway/security/prompt_protection.py
+- [[.setup_method()_1]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_clean_response_passes_through()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_clean_text_passes()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_empty_text_returns_clean()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_file_path_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_function_calls_xml_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_python_eval_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_quick_function_calls_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_shell_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_sql_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.xml_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
+- [[Add bot container hostnames to the infrastructure detection patterns. Called at…]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry. Args name Identifier for this content…]] - rationale - gateway/security/prompt_protection.py
+- [[Any_2]] - code
+- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
+- [[Create a PromptProtection instance for testing.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Filter outbound response content to remove sensitive information. Args…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Filter to remove sensitive XML and path information from outbound responses.]] - rationale - gateway/security/xml_leak_filter.py
+- [[FilterResult]] - code - gateway/security/xml_leak_filter.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize prompt protection system. Args config Configuration dictionary…]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize the filter with predefined patterns.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
+- [[Main system prompt protection engine. Maintains fingerprints of sensitive…]] - rationale - gateway/security/prompt_protection.py
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
+- [[Quick filter that only removes function call XML (for performance). Args…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[RedactionResult]] - code - gateway/security/prompt_protection.py
+- [[Result from XML leak filtering.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
+- [[Sample protected content for testing.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Scan outbound text for command  code injection patterns. Does NOT modify the…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Scan text for protected content and return redacted version. Args text The…]] - rationale - gateway/security/prompt_protection.py
+- [[Set up test fixtures.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[System Prompt Protection for AgentShroud Gateway Prevents extraction of system…]] - rationale - gateway/security/prompt_protection.py
+- [[Test cases for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of file paths from responses.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of function call XML blocks.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test that clean responses pass through unchanged.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test the performance-optimized function calls only filter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[TestCommandInjectionScan]] - code - gateway/tests/test_xml_leak_filter.py
+- [[TestXMLLeakFilter]] - code - gateway/tests/test_xml_leak_filter.py
+- [[Tests for System Prompt Protection module.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Tests for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[XML Leak Filter — prevent sensitive XML and path information from leaking in…]] - rationale - gateway/security/xml_leak_filter.py
+- [[XMLLeakFilter]] - code - gateway/security/xml_leak_filter.py
+- [[enforcement-audit-script.py]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[fail()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[fixture]] - code
+- [[fixture_1]] - code
+- [[ok()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[prompt_protection()]] - code - gateway/tests/test_prompt_protection.py
+- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[run()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[sample_protected_content()]] - code - gateway/tests/test_prompt_protection.py
+- [[test_prompt_protection.py]] - code - gateway/tests/test_prompt_protection.py
+- [[test_xml_leak_filter.py]] - code - gateway/tests/test_xml_leak_filter.py
+- [[warn()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[xml_leak_filter.py]] - code - gateway/security/xml_leak_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -138,29 +92,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 123 edges to [[_COMMUNITY_Community 64]]
-- 112 edges to [[_COMMUNITY_Community 132]]
-- 31 edges to [[_COMMUNITY_Community 230]]
-- 14 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 184]]
-- 7 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 5 edges to [[_COMMUNITY_Community 965]]
-- 4 edges to [[_COMMUNITY_Community 1290]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 1210]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 191]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 1017]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 453]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 208]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 1399]]
 
 ## Top bridge nodes
-- [[mcp_proxy.py]] - degree 27, connects to 9 communities
-- [[MCPPermissionManager]] - degree 101, connects to 8 communities
-- [[MCPProxyConfig]] - degree 88, connects to 8 communities
-- [[MCPServerConfig]] - degree 90, connects to 7 communities
-- [[PermissionLevel]] - degree 71, connects to 7 communities
+- [[run()]] - degree 36, connects to 20 communities
+- [[enforcement-audit-script.py]] - degree 33, connects to 20 communities
+- [[XMLLeakFilter]] - degree 18, connects to 5 communities
+- [[PromptProtection]] - degree 20, connects to 3 communities
+- [[test_prompt_protection.py]] - degree 6, connects to 1 community

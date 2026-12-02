@@ -1,94 +1,88 @@
 ---
 type: community
-members: 81
+members: 75
 ---
 
 # Community 58
 
-**Members:** 81 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[API  Function Reference_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Architecture Decision Record (ADR)_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Branding Specialist (BS)_2]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Browser — Secure Browser Automation_9]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Code Review (CR)_2]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Expected output_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Expected ok_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Expected INFO Re-queued 3 jobs_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Git Workflow Guardian (GIT-GUARD)_2]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[If not → escalate to field team via ops-alerts_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[MCP Doctor (MCPM-DOCTOR)_2]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
-- [[Project Management (PM)_2]] - document - docker/config/openclaw/skills/i-pm/README.md
-- [[Purpose_78]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Purpose_79]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Purpose_81]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Purpose_85]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Purpose_88]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Purpose_92]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
-- [[Purpose_96]] - document - docker/config/openclaw/skills/i-pm/README.md
-- [[Purpose_101]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Purpose_102]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[Purpose_106]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[Query the control DB_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[README_83]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[README_84]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[README_86]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[README_90]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[README_93]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[README_97]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
-- [[README_101]] - document - docker/config/openclaw/skills/i-pm/README.md
-- [[README_106]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[README_107]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[README_111]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[Related Skills_99]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Related Skills_100]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Related Skills_102]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Related Skills_106]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Related Skills_109]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Related Skills_115]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
-- [[Related Skills_120]] - document - docker/config/openclaw/skills/i-pm/README.md
-- [[Related Skills_125]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Related Skills_126]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[Related Skills_130]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[Runbook — Operational Decision Tree_7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[SKILL_145]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
-- [[SKILL_148]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
-- [[SKILL_150]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
-- [[SKILL_152]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[SKILL_156]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
-- [[SKILL_159]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
-- [[SKILL_164]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
-- [[SKILL_165]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
-- [[SKILL_185]] - document - docker/config/openclaw/skills/i-scrum/SKILL.md
-- [[SKILL_186]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
-- [[SKILL_192]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
-- [[SKILL_195]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[Skill bdd_7]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
-- [[Skill cd_7]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
-- [[Skill ci_7]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
-- [[Skill devsecops_7]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
-- [[Skill gitops_7]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
-- [[Skill kaizen_7]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
-- [[Skill kanban_7]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
-- [[Skill scrum_7]] - document - docker/config/openclaw/skills/i-scrum/SKILL.md
-- [[Skill sdlc_7]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
-- [[Skill sre_7]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
-- [[Socrates — Dialogue Architect_9]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[System Audit Documentation_2]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[System Audit Vault_2]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[Usage_102]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Usage_104]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Usage_106]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Usage_110]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Usage_113]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Usage_118]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
-- [[Usage_122]] - document - docker/config/openclaw/skills/i-pm/README.md
-- [[Usage_127]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Usage_128]] - document - docker/config/openclaw/skills/i-sav/README.md
-- [[Usage_132]] - document - docker/config/openclaw/skills/i-socrates/README.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding..._7]] - document - docker/config/openclaw/skills/i-tw/SKILL.md
-- [[macOS System Administrator (MAC)_2]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[._can_use_tool_impl()]] - code - gateway/security/tool_acl.py
+- [[._get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
+- [[._get_role()]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool()_1]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool_from_origin()]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool_in_group_context()]] - code - gateway/security/tool_acl.py
+- [[.check_tool_rate_limit()]] - code - gateway/security/tool_acl.py
+- [[.get_allowed_tools()]] - code - gateway/security/tool_acl.py
+- [[.get_denial_counts()]] - code - gateway/security/tool_acl.py
+- [[.get_denied_tools()]] - code - gateway/security/tool_acl.py
+- [[.test_default_mode_is_enforce()_6]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_enforcer_without_trust_manager_unchanged()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_is_tool_allowed_returns_none_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_mapping_is_bijective_and_total()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_no_rbac_allows_read()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_no_rbac_defaults_to_viewer()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_renamed_rungs_map_correctly()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_trust_deny_wins_over_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_typed_penalty_from_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unknown_tool_falls_through_to_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unknown_tool_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unregistered_agent_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_untyped_violation_uses_legacy_points()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_vouching_required_for_top_rung()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
+- [[Authorize a tool call, refusing owner elevation over an unverified origin. WHY…]] - rationale - gateway/security/tool_acl.py
+- [[Check whether user_id may invoke the named tool. Returns (allowed bool,…]] - rationale - gateway/security/tool_acl.py
+- [[Check whether user_id may invoke tool_name when acting inside a group…]] - rationale - gateway/security/tool_acl.py
+- [[Collect additional tools granted to the user via their group memberships.]] - rationale - gateway/security/tool_acl.py
+- [[Enforces tool-level access control based on user role and group membership.…]] - rationale - gateway/security/tool_acl.py
+- [[High score with too few interactions must NOT climb the ladder.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[IntEnum_5]] - code
+- [[MALICIOUS_INTENT drops a level even when the score would not.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[ProgressiveTrustConfig → TrustManager integration tests. The trust ladder…]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[PromotionThreshold]] - code - gateway/security/progressive_trust_config.py
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…]] - rationale - gateway/security/tool_acl.py
+- [[Return True if the user is within rate limits for the given tool. Side-effect…]] - rationale - gateway/security/tool_acl.py
+- [[Return per-user tool denial counts since last restart (V9-2 SOC correlation).]] - rationale - gateway/security/tool_acl.py
+- [[Return the list of tools the user is allowed to use (union of all sets).]] - rationale - gateway/security/tool_acl.py
+- [[Return tools explicitly denied for this user.]] - rationale - gateway/security/tool_acl.py
+- [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestEnumMapping]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestGatedPromotion]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestNoRBACConfig]] - code - gateway/tests/test_tool_acl.py
+- [[TestToolACLComposition]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[Threshold for promoting to a trust level.]] - rationale - gateway/security/progressive_trust_config.py
+- [[ToolACLEnforcer]] - code - gateway/security/tool_acl.py
+- [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
+- [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[_fast_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[_make_tm()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[_set_state()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[test_progressive_trust_integration.py]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,66 +92,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 498]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 1035]]
-- 2 edges to [[_COMMUNITY_Community 1034]]
-- 1 edge to [[_COMMUNITY_Community 648]]
-- 1 edge to [[_COMMUNITY_Community 1224]]
-- 1 edge to [[_COMMUNITY_Community 698]]
-- 1 edge to [[_COMMUNITY_Community 1226]]
-- 1 edge to [[_COMMUNITY_Community 552]]
-- 1 edge to [[_COMMUNITY_Community 1227]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 1228]]
-- 1 edge to [[_COMMUNITY_Community 1093]]
-- 1 edge to [[_COMMUNITY_Community 1152]]
-- 1 edge to [[_COMMUNITY_Community 649]]
-- 1 edge to [[_COMMUNITY_Community 1229]]
-- 1 edge to [[_COMMUNITY_Community 864]]
-- 1 edge to [[_COMMUNITY_Community 1230]]
-- 1 edge to [[_COMMUNITY_Community 910]]
-- 1 edge to [[_COMMUNITY_Community 964]]
-- 1 edge to [[_COMMUNITY_Community 1232]]
-- 1 edge to [[_COMMUNITY_Community 1031]]
-- 1 edge to [[_COMMUNITY_Community 1233]]
-- 1 edge to [[_COMMUNITY_Community 321]]
-- 1 edge to [[_COMMUNITY_Community 1234]]
-- 1 edge to [[_COMMUNITY_Community 813]]
-- 1 edge to [[_COMMUNITY_Community 499]]
-- 1 edge to [[_COMMUNITY_Community 1236]]
-- 1 edge to [[_COMMUNITY_Community 912]]
-- 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 1237]]
-- 1 edge to [[_COMMUNITY_Community 1032]]
-- 1 edge to [[_COMMUNITY_Community 699]]
-- 1 edge to [[_COMMUNITY_Community 500]]
-- 1 edge to [[_COMMUNITY_Community 1238]]
-- 1 edge to [[_COMMUNITY_Community 966]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 444]]
-- 1 edge to [[_COMMUNITY_Community 1240]]
-- 1 edge to [[_COMMUNITY_Community 468]]
-- 1 edge to [[_COMMUNITY_Community 652]]
-- 1 edge to [[_COMMUNITY_Community 268]]
-- 1 edge to [[_COMMUNITY_Community 1241]]
-- 1 edge to [[_COMMUNITY_Community 653]]
-- 1 edge to [[_COMMUNITY_Community 1242]]
-- 1 edge to [[_COMMUNITY_Community 528]]
-- 1 edge to [[_COMMUNITY_Community 1243]]
-- 1 edge to [[_COMMUNITY_Community 759]]
-- 1 edge to [[_COMMUNITY_Community 529]]
-- 1 edge to [[_COMMUNITY_Community 1244]]
-- 1 edge to [[_COMMUNITY_Community 761]]
-- 1 edge to [[_COMMUNITY_Community 1245]]
-- 1 edge to [[_COMMUNITY_Community 425]]
-- 1 edge to [[_COMMUNITY_Community 1246]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 269]]
-- 1 edge to [[_COMMUNITY_Community 1247]]
-- 1 edge to [[_COMMUNITY_Community 967]]
+- 18 edges to [[_COMMUNITY_Community 5]]
+- 13 edges to [[_COMMUNITY_Community 10]]
+- 13 edges to [[_COMMUNITY_Community 180]]
+- 9 edges to [[_COMMUNITY_Community 518]]
+- 5 edges to [[_COMMUNITY_Community 188]]
+- 2 edges to [[_COMMUNITY_Community 1577]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 276]]
+- 2 edges to [[_COMMUNITY_Community 347]]
+- 1 edge to [[_COMMUNITY_Community 1417]]
+- 1 edge to [[_COMMUNITY_Community 944]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 1760]]
+- 1 edge to [[_COMMUNITY_Community 1610]]
+- 1 edge to [[_COMMUNITY_Community 1178]]
 
 ## Top bridge nodes
-- [[SKILL_152]] - degree 88, connects to 59 communities
-- [[SKILL_195]] - degree 8, connects to 2 communities
+- [[TrustLevel_1]] - degree 41, connects to 13 communities
+- [[ToolACLEnforcer]] - degree 44, connects to 5 communities
+- [[test_progressive_trust_integration.py]] - degree 24, connects to 3 communities
+- [[_make_tm()]] - degree 24, connects to 1 community
+- [[_set_state()]] - degree 18, connects to 1 community

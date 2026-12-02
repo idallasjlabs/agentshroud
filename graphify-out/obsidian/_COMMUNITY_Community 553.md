@@ -1,45 +1,35 @@
 ---
 type: community
-members: 32
+members: 22
 ---
 
 # Community 553
 
-**Members:** 32 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[2. Atlassian MCP Authentication Reset_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[3. AWS API MCP Authentication Reset_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Credentials_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Token expired (SSO)_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Unable to locate credentials_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth flow failed_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Reset Procedures_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub PAT_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Bad credentials_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Docker image not found_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[If Using SSO_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Manual Re-authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option A Default AWS Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option B Named Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Related Skills_112]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_269]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[SKILL_168]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Security Best Practices_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 1 Generate New Personal Access Token_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 2 Update .env File_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 3 Verify Authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 4 Restart Claude Code_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Troubleshooting_34]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_116]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verification Checklist_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_14]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_15]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[When Authentication Expires_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[When to Invoke_21]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[.opencodeagentsi-ti]] - document - .opencode/agents/i-ti.md
+- [[ASCII Art (fallback — no renderer available)_7]] - document - .opencode/agents/i-ti.md
+- [[Anti-Patterns to Flag_58]] - document - .opencode/agents/i-ti.md
+- [[Architecture (C4  block) — System boundaries and components_7]] - document - .opencode/agents/i-ti.md
+- [[Brand Theme Block (Mermaid)_7]] - document - .opencode/agents/i-ti.md
+- [[Core Discipline Understand → Diagram → Validate → Export_7]] - document - .opencode/agents/i-ti.md
+- [[Data Flow — How data moves and transforms_7]] - document - .opencode/agents/i-ti.md
+- [[Dependencies_44]] - document - .opencode/agents/i-ti.md
+- [[Diagram Types and Data Lakehouse Examples_7]] - document - .opencode/agents/i-ti.md
+- [[ER Diagram — Table relationships and control schema_7]] - document - .opencode/agents/i-ti.md
+- [[File and Directory Conventions_7]] - document - .opencode/agents/i-ti.md
+- [[Gantt — Daily pipeline schedule_7]] - document - .opencode/agents/i-ti.md
+- [[Online renderer_7]] - document - .opencode/agents/i-ti.md
+- [[Render locally with mmdc_7]] - document - .opencode/agents/i-ti.md
+- [[Rendering and Export_7]] - document - .opencode/agents/i-ti.md
+- [[Role_234]] - document - .opencode/agents/i-ti.md
+- [[Rules_60]] - document - .opencode/agents/i-ti.md
+- [[Sequence — Order of operations between systems_7]] - document - .opencode/agents/i-ti.md
+- [[Skill Technical Illustrator (TI)_7]] - document - .opencode/agents/i-ti.md
+- [[State Diagram — Job or process lifecycle_7]] - document - .opencode/agents/i-ti.md
+- [[Validate syntax without exporting_7]] - document - .opencode/agents/i-ti.md
+- [[Validation Checklist_23]] - document - .opencode/agents/i-ti.md
 
 ## Live Query (requires Dataview plugin)
 

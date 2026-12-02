@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 718
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Anthropic API Credits & Rate Limits]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[10. Seccomp Profile Conflicts (x86_64)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[11. Bot Token Migration Confusion]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[12. PandocLaTeX Dependency Issues]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[13. Hallucination in Competitor Reports]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[2. Bot Startup Crash-Loops (Config Errors)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[3. 1Password Session Expiry (`op-proxy`)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[4. SSH Key Regeneration on Restart]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[8. Colima  Docker Stability (Marvin)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[9. Glibc TLS Incompatibility (Trillian)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[AgentShroud™ Telegram-Reported Issues]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[🔴 CRITICAL System Blockers]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[🔵 LOW User Experience & Documentation]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[🟡 MEDIUM Infrastructure & Deployment]] - document - docs/project/TELEGRAM_ISSUES.md
+- [[._fake_get_updates_urlopen()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[._fake_urlopen_factory()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[._make_proxy_with_mock_buffer()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_body_still_calls_mark_delivered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_long_poll_timeout_remains_60s()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_non_long_poll_timeout_is_15s()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_url_encoded_body_calls_mark_delivered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON getUpdates body must still call mark_delivered (existing behaviour…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Return a urlopen mock that records the timeout kwarg and succeeds.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestForwardToTelegramTimeouts]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestReplayBufferOffsetParsing]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests that _forward_to_telegram uses correct urlopen timeouts. Regression guard…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[URL-encoded getUpdates body must call mark_delivered with the correct int…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Verify URL-encoded and JSON getUpdates bodies both trigger mark_delivered…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_fake()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_fake()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[getUpdates must use a 60s urlopen timeout so the long-poll is not aborted early.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[sendMessage and similar calls must use a 15s urlopen timeout.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 702]]
-- 1 edge to [[_COMMUNITY_Community 1356]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[AgentShroud™ Telegram-Reported Issues]] - degree 5, connects to 2 communities
+- [[TestReplayBufferOffsetParsing]] - degree 7, connects to 2 communities
+- [[TestForwardToTelegramTimeouts]] - degree 6, connects to 2 communities
+- [[.test_long_poll_timeout_remains_60s()]] - degree 5, connects to 2 communities
+- [[.test_non_long_poll_timeout_is_15s()]] - degree 5, connects to 2 communities
+- [[.test_json_body_still_calls_mark_delivered()]] - degree 5, connects to 1 community

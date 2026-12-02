@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 540
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Configuration  Environment Variables_27]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Default Limits]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Function Details_46]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Key Classes  Functions_49]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Purpose_167]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Related_53]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.__init__(limits)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.add_alert_callback(callback)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.cleanup_temp_files(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.get_usage_stats(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.start_request_tracking(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Responsibilities_51]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Threat Model_22]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[resource_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[resource_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ASGI application auth-gated transparent reverse proxy for Canvas. Handles…]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Any_69]] - code
+- [[Build headers to forward upstream, stripping hop-by-hop and Authorization.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Canvas Reverse Proxy with HTTP Basic Auth Gate (CVE-2026-34871 fix). Intercepts…]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Canvas reverse-proxy upstream wiring regression tests. The v1.1.0 container…]] - rationale - gateway/tests/test_canvas_proxy.py
+- [[Proxy a WebSocket connection after validating auth. Auth is extracted from the…]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Proxy an HTTP request after validating Basic Auth.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Return gateway password from secret file or env var.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Validate HTTP Basic Auth credentials against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Validate token query parameter against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[_build_proxy_headers()]] - code - gateway/proxy/canvas_proxy.py
+- [[_check_basic_auth()]] - code - gateway/proxy/canvas_proxy.py
+- [[_check_token_auth()]] - code - gateway/proxy/canvas_proxy.py
+- [[_handle_http()]] - code - gateway/proxy/canvas_proxy.py
+- [[_handle_websocket()]] - code - gateway/proxy/canvas_proxy.py
+- [[_read_gateway_password()]] - code - gateway/proxy/canvas_proxy.py
+- [[canvas_proxy.py]] - code - gateway/proxy/canvas_proxy.py
+- [[canvas_proxy_app()]] - code - gateway/proxy/canvas_proxy.py
+- [[client_to_upstream()]] - code - gateway/proxy/canvas_proxy.py
+- [[test_canvas_proxy.py]] - code - gateway/tests/test_canvas_proxy.py
+- [[test_default_upstream_is_current_container_name()]] - code - gateway/tests/test_canvas_proxy.py
+- [[test_env_override_takes_precedence()]] - code - gateway/tests/test_canvas_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +37,15 @@ members: 18
 TABLE source_file, type FROM #community/Community_540
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+
+## Top bridge nodes
+- [[canvas_proxy.py]] - degree 11, connects to 2 communities
+- [[canvas_proxy_app()]] - degree 7, connects to 2 communities
+- [[_handle_websocket()]] - degree 9, connects to 1 community

@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 674
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[ContainerConfig Defaults]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Environment Variables_5]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Function Details_26]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Integration Notes]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.generate_compose()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.verify_network_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.verify_shared_nothing()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[IsolationVerifier.verify_volume_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Key Classes  Functions_29]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Mode Enforce vs Monitor]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Purpose_147]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Related_33]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Responsibilities_31]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Threat Model_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[agent_isolation.py_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[agent_isolation.py_1]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[0) Model self-check (non-blocking)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[1) Establish context (read-only)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[2) Run OpenClaw security audits (read-only)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[3) Check OpenClaw versionupdate status (read-only)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[4) Determine risk tolerance (after system context)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[5) Produce a remediation plan]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[6) Offer execution options]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[7) Execute with confirmations]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[8) Verify and report]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Core rules]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Logging and audit trail]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Memory writes (conditional)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[OpenClaw Host Hardening]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[OpenClaw command accuracy]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Overview_32]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Periodic checks]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Required confirmations (always)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Required prompt to schedule (always)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[Workflow (follow in order)]] - document - skills/openclaw/healthcheck/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 690]]
+- 1 edge to [[_COMMUNITY_Community 1179]]
 
 ## Top bridge nodes
-- [[agent_isolation.py_2]] - degree 12, connects to 1 community
+- [[OpenClaw Host Hardening]] - degree 9, connects to 1 community

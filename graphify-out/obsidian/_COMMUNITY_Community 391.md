@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 391
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Branch Naming Convention (featfixhotfixchorerefactortestdocs)]] - concept - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[CICD Pipeline Advisor SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Code Review (CR) README (OpenClaw)]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Code Review (CR) SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Create PR with Pre-Flight Audit (CRPR) SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[GIT-GUARD Skill]] - document - .agents/skills/i-gg/SKILL.md
-- [[GIT-GUARD Skill Definition]] - document - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[GSDE&G Development Master Checklist (MC)]] - document - .agents/skills/i-mc/README.md
-- [[GSDE&G Development Master Checklist Skill]] - document - .agents/skills/i-mc/SKILL.md
-- [[GSDE&G SDLC Lifecycle (Plan-TDD-QA-CR-PR-CI-Deploy)]] - concept - .agents/skills/i-mc/SKILL.md
-- [[Git Workflow Guardian (GIT-GUARD) README]] - document - .agents/skills/i-gg/README.md
-- [[Mandatory 10-Step Git Workflow]] - concept - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Protected Branch Policy (main)]] - concept - docker/config/openclaw/skills/i-gg/SKILL.md
-- [[Purpose_13]] - document - .agents/skills/i-mc/README.md
-- [[README_13]] - document - .agents/skills/i-mc/README.md
-- [[Related Skills_16]] - document - .agents/skills/i-mc/README.md
-- [[Usage_18]] - document - .agents/skills/i-mc/README.md
-- [[devsecops SKILL stub (OpenClaw)]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
-- [[gitops Skill (stub)]] - document - .agents/skills/i-gitops/SKILL.md
-- [[gitops Skill (stub)_1]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
-- [[i-gg README (Git Workflow Guardian)]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[i-mc README (Development Master Checklist)]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[pr Skill (referenced, sibling dir)]] - document - docker/config/openclaw/skills/i-pr/SKILL.md
+- [[.__init__()_91]] - code - gateway/runtime/podman_engine.py
+- [[._cmd()_1]] - code - gateway/runtime/podman_engine.py
+- [[._detect_compose()]] - code - gateway/runtime/podman_engine.py
+- [[.build()_2]] - code - gateway/runtime/podman_engine.py
+- [[.compose_down()_2]] - code - gateway/runtime/podman_engine.py
+- [[.compose_up()_2]] - code - gateway/runtime/podman_engine.py
+- [[.exec()_2]] - code - gateway/runtime/podman_engine.py
+- [[.generate_systemd()]] - code - gateway/runtime/podman_engine.py
+- [[.health_check()_2]] - code - gateway/runtime/podman_engine.py
+- [[.inspect()_2]] - code - gateway/runtime/podman_engine.py
+- [[.logs()_2]] - code - gateway/runtime/podman_engine.py
+- [[.network_create()_2]] - code - gateway/runtime/podman_engine.py
+- [[.network_rm()_2]] - code - gateway/runtime/podman_engine.py
+- [[.pause()_2]] - code - gateway/runtime/podman_engine.py
+- [[.pull()_2]] - code - gateway/runtime/podman_engine.py
+- [[.push()_2]] - code - gateway/runtime/podman_engine.py
+- [[.rm()_2]] - code - gateway/runtime/podman_engine.py
+- [[.run()_3]] - code - gateway/runtime/podman_engine.py
+- [[.stop()_8]] - code - gateway/runtime/podman_engine.py
+- [[.unpause()_2]] - code - gateway/runtime/podman_engine.py
+- [[.volume_create()_2]] - code - gateway/runtime/podman_engine.py
+- [[.volume_rm()_2]] - code - gateway/runtime/podman_engine.py
+- [[Any_35]] - code
+- [[Container engine backed by the Podman CLI.]] - rationale - gateway/runtime/podman_engine.py
+- [[Detect podman compose or podman-compose.]] - rationale - gateway/runtime/podman_engine.py
+- [[Generate a systemd unit file for a container.]] - rationale - gateway/runtime/podman_engine.py
+- [[PodmanEngine]] - code - gateway/runtime/podman_engine.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,11 +44,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1018]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 1324]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 1319]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 275]]
 
 ## Top bridge nodes
-- [[GSDE&G Development Master Checklist Skill]] - degree 12, connects to 2 communities
-- [[Code Review (CR) SKILL (OpenClaw)]] - degree 6, connects to 1 community
-- [[GIT-GUARD Skill]] - degree 5, connects to 1 community
+- [[PodmanEngine]] - degree 33, connects to 4 communities

@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 351
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.test_add_protected_content()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_dynamic_bot_hostname_redaction()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_edge_cases()_2]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_file_reference_redaction()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_fuzzy_matching()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_infrastructure_redaction()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_initialization()_3]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_multiple_redactions()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_normal_content_passes()_1]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_product_name_not_redacted()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_protection_stats()]] - code - gateway/tests/test_prompt_protection.py
-- [[.test_user_id_redaction()]] - code - gateway/tests/test_prompt_protection.py
-- [[Product name 'agentshroud' and 'agentshroud-openclaw' are public branding — must]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test adding protected content.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test cases for PromptProtection class.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test edge cases and error conditions._1]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test fuzzy matching against protected content.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test getting protection statistics.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test proper initialization of PromptProtection.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test redaction of file references.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test redaction of targeted infrastructure details.          Generic hostnames (e]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test redaction of user ID patterns.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test text with multiple types of sensitive content.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test that dynamically registered bot hostnames are redacted.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Test that normal content passes through without redaction.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[TestPromptProtection]] - code - gateway/tests/test_prompt_protection.py
+- [[AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]] - document - reports/upgrade-2026-09-27.md
+- [[AgentShroud Sunday Upgrade — 2026-09-27, 0800 ET verification pass (DEV run, session 2)]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[AgentShroud Sunday Upgrade — 2026-09-27, 1400 ET verification pass (DEV run, session 3)]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Decision no rebuild performed]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Decision no rebuild performed_1]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Independent verification performed (all read-only)]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Independent verification performed (all read-only)_1]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Jira]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Manual follow-ups]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Manual follow-ups (unchanged from 0800 report — still outstanding)]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Process correction made Jira ticket SCRUM-187]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Still open (real, unresolved, carried from 0300 — not new, not investigated further this session)]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Still open (real, unresolved, carried from this morning — not new)]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Summary line_3]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Summary line_4]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Summary line_5]] - document - reports/upgrade-2026-09-27.md
+- [[Time spent_1]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Time spent_2]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[Why this report is short]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Why this report is short_1]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[§0 Preflight_1]] - document - reports/upgrade-2026-09-27.md
+- [[§1 Environment mapping_1]] - document - reports/upgrade-2026-09-27.md
+- [[§2 Inventory & versions checked_1]] - document - reports/upgrade-2026-09-27.md
+- [[§3 Bugs found and fixed this run (code changes, per owner directive — a needed fix is not grounds to skip)_1]] - document - reports/upgrade-2026-09-27.md
+- [[§4 Build  apply  verify (dev)_1]] - document - reports/upgrade-2026-09-27.md
+- [[§5 Security findings_1]] - document - reports/upgrade-2026-09-27.md
+- [[§6 Breaking changes  manual follow-ups_1]] - document - reports/upgrade-2026-09-27.md
+- [[§7 Rollback instructions_1]] - document - reports/upgrade-2026-09-27.md
+- [[§8 Time spent_1]] - document - reports/upgrade-2026-09-27.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,12 +46,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 2031]]
-- 1 edge to [[_COMMUNITY_Community 2400]]
-- 1 edge to [[_COMMUNITY_Community 2401]]
-- 1 edge to [[_COMMUNITY_Community 2402]]
-- 1 edge to [[_COMMUNITY_Community 2403]]
+- 3 edges to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[TestPromptProtection]] - degree 21, connects to 6 communities
+- [[AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]] - degree 11, connects to 1 community
+- [[AgentShroud Sunday Upgrade — 2026-09-27, 0800 ET verification pass (DEV run, session 2)]] - degree 9, connects to 1 community
+- [[AgentShroud Sunday Upgrade — 2026-09-27, 1400 ET verification pass (DEV run, session 3)]] - degree 9, connects to 1 community

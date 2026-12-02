@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 603
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[App + window management]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Capture screenshots + analyze]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common capture parameters]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common motiontyping parameters]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common targeting parameters (most interaction commands)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Examples]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Features (all CLI capabilities, excluding agentMCP)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Keyboard input]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Live capture (motion-aware)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Menus, menubar, dock]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Mouse + gesture input]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Peekaboo]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Quickstart (happy path)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[SKILL_235]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[See - click - type (most reliable flow)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Target by window id]] - document - skills/openclaw/peekaboo/SKILL.md
+- [[.agentsskillsi-qaSKILL]] - document - .agents/skills/i-qa/SKILL.md
+- [[A. AWS Glue Jobs]] - document - .agents/skills/i-qa/SKILL.md
+- [[B. AWS Step Functions]] - document - .agents/skills/i-qa/SKILL.md
+- [[C. AWS Athena]] - document - .agents/skills/i-qa/SKILL.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)]] - document - .agents/skills/i-qa/SKILL.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)]] - document - .agents/skills/i-qa/SKILL.md
+- [[F. IAM Policies]] - document - .agents/skills/i-qa/SKILL.md
+- [[G. Tailscale  Network]] - document - .agents/skills/i-qa/SKILL.md
+- [[General Rules]] - document - .agents/skills/i-qa/SKILL.md
+- [[H. Service Control for Production Testing]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.1 Pause Glue Jobs Before Testing]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.2 Pause Step Functions Before Testing]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.3 Database Tables for Test Data]] - document - .agents/skills/i-qa/SKILL.md
+- [[H.4 Cleanup Verification Checklist]] - document - .agents/skills/i-qa/SKILL.md
+- [[Objective_6]] - document - .agents/skills/i-qa/SKILL.md
+- [[Output Format_73]] - document - .agents/skills/i-qa/SKILL.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]] - document - .agents/skills/i-qa/SKILL.md
+- [[Role_162]] - document - .agents/skills/i-qa/SKILL.md
+- [[Skill Quality Assurance (QA)]] - document - .agents/skills/i-qa/SKILL.md
+- [[Testing Hierarchy]] - document - .agents/skills/i-qa/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +35,9 @@ members: 16
 TABLE source_file, type FROM #community/Community_603
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 98]]
+
+## Top bridge nodes
+- [[Skill Quality Assurance (QA)]] - degree 7, connects to 1 community

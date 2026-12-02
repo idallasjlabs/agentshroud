@@ -1,16 +1,32 @@
 ---
 type: community
-members: 3
+members: 19
 ---
 
 # Community 636
 
-**Members:** 3 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[internal network (isolated, internaltrue)]] - code - docker-compose.secure.yml
-- [[openclaw service (proxy mode, internal-only network)]] - code - docker-compose.secure.yml
-- [[wazuh service (proxy-mode HIDS sidecar)]] - code - docker-compose.secure.yml
+- [[.agentsagentsi-pm]] - document - .agents/agents/i-pm.md
+- [[Assigning Work_2]] - document - .agents/agents/i-pm.md
+- [[CHANGELOG.md Updates_2]] - document - .agents/agents/i-pm.md
+- [[Continuity Files_2]] - document - .agents/agents/i-pm.md
+- [[Definition of Done (from CLAUDE.md)_2]] - document - .agents/agents/i-pm.md
+- [[Escalation_2]] - document - .agents/agents/i-pm.md
+- [[Known Risks_2]] - document - .agents/agents/i-pm.md
+- [[Project Roadmap_2]] - document - .agents/agents/i-pm.md
+- [[Quick Status (for chatTelegram)_2]] - document - .agents/agents/i-pm.md
+- [[README.md Updates_2]] - document - .agents/agents/i-pm.md
+- [[Risk Management_2]] - document - .agents/agents/i-pm.md
+- [[Role_252]] - document - .agents/agents/i-pm.md
+- [[Skill Project Management (PM)_2]] - document - .agents/agents/i-pm.md
+- [[Status Reporting_2]] - document - .agents/agents/i-pm.md
+- [[Task Coordination_2]] - document - .agents/agents/i-pm.md
+- [[Tracking Format_2]] - document - .agents/agents/i-pm.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_2]] - document - .agents/agents/i-pm.md
+- [[`session-notesCONTINUE.md` (always current)_2]] - document - .agents/agents/i-pm.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_2]] - document - .agents/agents/i-pm.md
 
 ## Live Query (requires Dataview plugin)
 
