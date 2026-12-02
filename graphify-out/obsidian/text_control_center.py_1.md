@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "ControlCenter"
+community: "Community 364"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/Community_364
 ---
 
 # text_control_center.py
@@ -17,4 +17,4 @@ tags:
 - [[ControlCenter]] - `contains` [EXTRACTED]
 - [[main()_30]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ControlCenter
+#graphify/code #graphify/EXTRACTED #community/Community_364

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_us_ssn_regex_tightened.py"
 type: "code"
-community: "test_us_ssn_regex_tightened.py"
+community: "Community 1035"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_us_ssn_regex_tightenedpy
+  - community/Community_1035
 ---
 
 # test_ssn_at_start_of_string_still_flagged()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio_11]] - `references` [EXTRACTED]
 - [[test_us_ssn_regex_tightened.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy
+#graphify/code #graphify/EXTRACTED #community/Community_1035

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # test_security_alerts_dispatcher_raises()
 
 ## Connections
-- [[_boom()_13]] - `contains` [EXTRACTED]
 - [[_boom()_7]] - `indirect_call` [INFERRED]
+- [[_boom()_13]] - `contains` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_setup_store_one_cli.py"
 type: "code"
-community: "test_setup_store_one_cli.py"
+community: "Community 1110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_setup_store_one_clipy
+  - community/Community_1110
 ---
 
 # test_setup_store_one_cli.py
@@ -21,4 +21,4 @@ tags:
 - [[test_stores_only_the_named_secret()]] - `contains` [EXTRACTED]
 - [[test_unknown_name_refuses_and_stores_nothing()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy
+#graphify/code #graphify/EXTRACTED #community/Community_1110

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "ContributorManager"
+community: "Community 301"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/Community_301
 ---
 
 # test_soc_contributors.py
@@ -23,4 +23,4 @@ tags:
 - [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/Community_301

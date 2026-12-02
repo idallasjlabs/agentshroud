@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 276"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_276
 ---
 
 # test_security_integration.py
@@ -46,7 +46,7 @@ tags:
 - [[prompt_guard()]] - `contains` [EXTRACTED]
 - [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_4]] - `contains` [EXTRACTED]
+- [[sanitizer()_3]] - `contains` [EXTRACTED]
 - [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `contains` [EXTRACTED]
 - [[test_egress_blocks_unauthorized_after_trust_check()]] - `contains` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[trust_manager()_2]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_276

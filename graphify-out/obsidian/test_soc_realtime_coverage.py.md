@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_5
 ---
 
 # test_soc_realtime_coverage.py
@@ -55,7 +55,7 @@ tags:
 - [[_verify_session_token()]] - `imports` [EXTRACTED]
 - [[clean_auth_env()]] - `contains` [EXTRACTED]
 - [[event_adapter.py]] - `imports_from` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_caller()]] - `imports` [EXTRACTED]
 - [[issue_session_token()]] - `imports` [EXTRACTED]
 - [[issue_ws_token()]] - `imports` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_5

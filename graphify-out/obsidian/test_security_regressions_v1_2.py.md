@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 347"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_347
 ---
 
 # test_security_regressions_v1_2.py
@@ -32,4 +32,4 @@ tags:
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_347

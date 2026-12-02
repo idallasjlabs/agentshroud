@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Severity"
+community: "Community 101"
 location: "L463"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/Community_101
 ---
 
 # title()
 
 ## Connections
-- [[dot-test_conversion_error_path()_1]] - `contains` [EXTRACTED]
+- [[.test_conversion_error_path()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/Community_101

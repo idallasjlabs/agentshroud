@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestMultiBotIsolation"
+community: "Community 148"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/Community_148
 ---
 
 # test_session_manager.py
@@ -28,4 +28,4 @@ tags:
 - [[mgr()_2]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/code #graphify/EXTRACTED #community/Community_148

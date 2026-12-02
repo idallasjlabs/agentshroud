@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_integration.py"
 type: "code"
-community: "test_integration.py"
+community: "Community 1027"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_integrationpy
+  - community/Community_1027
 ---
 
 # test_websocket_auth()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio_10]] - `references` [EXTRACTED]
 - [[test_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_1027

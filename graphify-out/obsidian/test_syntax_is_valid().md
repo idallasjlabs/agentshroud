@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary_deploy.py"
 type: "code"
-community: "_run"
+community: "Community 946"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/Community_946
 ---
 
 # test_syntax_is_valid()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary_deploy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/Community_946

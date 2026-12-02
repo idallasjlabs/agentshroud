@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L191"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - graphify/INFERRED
+  - community/Community_26
 ---
 
 # test_task_ownership_check_is_a_no_op_for_an_unknown_task_id()
@@ -17,4 +17,4 @@ tags:
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c"
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 location: "L67"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/wakewordc
+  - graphify/INFERRED
+  - community/Community_173
 ---
 
 # test_tap_in_idle_starts_listen()
@@ -19,4 +19,4 @@ tags:
 - [[wakeword_ended()]] - `calls` [INFERRED]
 - [[wakeword_triggered()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/wakewordc
+#graphify/code #graphify/INFERRED #community/Community_173

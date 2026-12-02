@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/toggle-readonly.sh"
 type: "code"
-community: "toggle-readonly.sh"
+community: "Community 2172"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/toggle-readonlysh
+  - community/Community_2172
 ---
 
 # toggle-readonly.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[toggle-readonly.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/toggle-readonlysh
+#graphify/code #graphify/EXTRACTED #community/Community_2172

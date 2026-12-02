@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "test_telegram_pipeline.py"
+community: "Community 402"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_pipelinepy
+  - community/Community_402
 ---
 
 # test_telegram_pipeline.py
@@ -31,4 +31,4 @@ tags:
 - [[pipeline.py_1]] - `imports_from` [EXTRACTED]
 - [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/Community_402

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "code"
-community: "WebContentScanner"
+community: "Community 274"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/Community_274
 ---
 
 # test_xml_dtd_control.py
@@ -20,4 +20,4 @@ tags:
 - [[WebContentScanner]] - `imports` [EXTRACTED]
 - [[web_content_scanner.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/Community_274

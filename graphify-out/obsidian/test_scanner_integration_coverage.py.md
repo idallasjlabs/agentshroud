@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "Community 220"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/Community_220
 ---
 
 # test_scanner_integration_coverage.py
@@ -18,7 +18,7 @@ tags:
 - [[TestAggregateResults]] - `contains` [EXTRACTED]
 - [[TestAiModelSupplyChain]] - `contains` [EXTRACTED]
 - [[TestAppStateHas_1]] - `contains` [EXTRACTED]
-- [[TestClamavSummary_1]] - `contains` [EXTRACTED]
+- [[TestClamavSummary]] - `contains` [EXTRACTED]
 - [[TestComplianceAuditing]] - `contains` [EXTRACTED]
 - [[TestComplianceMaths]] - `contains` [EXTRACTED]
 - [[TestComputeBotScorecard]] - `contains` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[tools()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_220
