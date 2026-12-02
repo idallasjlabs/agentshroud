@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/hermes/SKILL.md"
 type: "document"
-community: "Hermes — Reference Verifier"
+community: "Community 1360"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes__Reference_Verifier
+  - community/Community_1360
 ---
 
 # Hermes — Reference Verifier
@@ -20,4 +20,4 @@ tags:
 - [[System Prompt_26]] - `contains` [EXTRACTED]
 - [[hermesSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier
+#graphify/document #graphify/EXTRACTED #community/Community_1360

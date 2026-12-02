@@ -1,19 +1,19 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Hermes Cron Jobs Reference & Recreation Guide"
+community: "Community 185"
 location: "L1-L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+  - community/Community_185
 ---
 
 # Hermes Cron Jobs Reference & Recreation Guide
 
 ## Connections
 - [[Cron Daily Competitive Landscape Update]] - `references` [EXTRACTED]
-- [[Hermes Bot_1]] - `references` [EXTRACTED]
+- [[Hermes Bot]] - `references` [EXTRACTED]
 - [[How to recreate a job_1]] - `contains` [EXTRACTED]
 - [[Job details]] - `contains` [EXTRACTED]
 - [[Job index_1]] - `contains` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[Provider-Must-Be-Custom Rule]] - `references` [EXTRACTED]
 - [[hermescronJOBS-REFERENCE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_185

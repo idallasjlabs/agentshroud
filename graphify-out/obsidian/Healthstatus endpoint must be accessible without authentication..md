@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_api_contract.py"
 type: "rationale"
-community: "TestOpenAPIContract"
+community: "Community 663"
 location: "L66"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOpenAPIContract
+  - community/Community_663
 ---
 
 # Health/status endpoint must be accessible without authentication.
 
 ## Connections
-- [[dot-test_health_endpoint_unauthenticated()]] - `rationale_for` [EXTRACTED]
+- [[.test_health_endpoint_unauthenticated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOpenAPIContract
+#graphify/rationale #graphify/EXTRACTED #community/Community_663

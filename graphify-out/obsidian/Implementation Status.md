@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/README.md"
 type: "document"
-community: "Credential Security Policy"
+community: "Community 421"
 location: "L90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Credential_Security_Policy
+  - community/Community_421
 ---
 
 # Implementation Status
@@ -24,4 +24,4 @@ tags:
 - [[Step 3 Update agentshroud.yaml]] - `contains` [EXTRACTED]
 - [[Step 4 Test the Protection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy
+#graphify/document #graphify/EXTRACTED #community/Community_421

@@ -1,17 +1,19 @@
 ---
-source_file: "README.md"
+source_file: "CHANGELOG.md"
 type: "concept"
-community: "AgentShroud Operations Cheat Sheet"
+community: "Community 1138"
+location: "## [1.1.0]"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Operations_Cheat_Sheet
+  - community/Community_1138
 ---
 
 # Hermes Bot
 
 ## Connections
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
-- [[Hermes Control Interface (HCI)]] - `conceptually_related_to` [EXTRACTED]
+- [[A2A Governance (A2APolicyEngine  A2AProxy)]] - `references` [EXTRACTED]
+- [[AgentShroud Changelog]] - `references` [EXTRACTED]
+- [[Hermes Cron Jobs Reference & Recreation Guide]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet
+#graphify/concept #graphify/EXTRACTED #community/Community_1138

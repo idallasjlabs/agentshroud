@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "rationale"
-community: "Severity"
+community: "Community 101"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Severity
+  - community/Community_101
 ---
 
 # Highest severity across all findings (``NONE`` when clean).
 
 ## Connections
-- [[dot-severity()]] - `rationale_for` [EXTRACTED]
+- [[.severity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Severity
+#graphify/rationale #graphify/EXTRACTED #community/Community_101

@@ -1,19 +1,19 @@
 ---
 source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
+community: "Community 418"
 location: "L117"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_418
 ---
 
 # If not → escalate to field team via #ops-alerts
 
 ## Connections
-- [[dot-agentsagentsi-tw]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-tw]] - `contains` [EXTRACTED]
 - [[API  Function Reference_2]] - `contains` [EXTRACTED]
 - [[Architecture Decision Record (ADR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_418

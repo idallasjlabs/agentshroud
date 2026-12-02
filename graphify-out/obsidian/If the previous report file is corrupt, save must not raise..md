@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_intel_pipeline.py"
 type: "rationale"
-community: "IntelReportStore"
+community: "Community 360"
 location: "L371"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/Community_360
 ---
 
 # If the previous report file is corrupt, save must not raise.
 
 ## Connections
-- [[dot-test_save_with_corrupt_previous_file_falls_back_to_genesis()]] - `rationale_for` [EXTRACTED]
+- [[.test_save_with_corrupt_previous_file_falls_back_to_genesis()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_360

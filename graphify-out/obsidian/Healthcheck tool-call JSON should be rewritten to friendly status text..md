@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOutboundPipelineIntegration"
+community: "Community 53"
 location: "L518"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/Community_53
 ---
 
 # Healthcheck tool-call JSON should be rewritten to friendly status text.
 
 ## Connections
-- [[dot-test_healthcheck_sessions_spawn_json_is_rewritten()]] - `rationale_for` [EXTRACTED]
+- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/rationale #graphify/EXTRACTED #community/Community_53

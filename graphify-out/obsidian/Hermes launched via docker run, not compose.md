@@ -1,14 +1,14 @@
 ---
 source_file: "docker/bots/hermes/run-standalone.sh"
 type: "rationale"
-community: "Hermes launched via docker run, not compose"
+community: "Community 2483"
 location: "docker/bots/hermes/run-standalone.sh:8"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Hermes_launched_via_docker_run_not_compose
+  - community/Community_2483
 ---
 
 # Hermes launched via docker run, not compose
 
-#graphify/rationale #graphify/EXTRACTED #community/Hermes_launched_via_docker_run_not_compose
+#graphify/rationale #graphify/EXTRACTED #community/Community_2483

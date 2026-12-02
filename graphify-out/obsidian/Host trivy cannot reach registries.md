@@ -1,17 +1,17 @@
 ---
 source_file: "reports/upgrade-2026-10-18.md"
 type: "document"
-community: "Community 1265"
+community: "Community 113"
 location: "L61"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1265
+  - community/Community_113
 ---
 
 # Host trivy cannot reach registries
 
 ## Connections
-- [[3b. Not updated this run — plan for the week]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1265
+#graphify/document #graphify/EXTRACTED #community/Community_113

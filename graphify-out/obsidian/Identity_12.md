@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/sf.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 1542"
-location: "L9"
+community: "Community 280"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1542
+  - community/Community_280
 ---
 
 # Identity
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_6]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1542
+#graphify/document #graphify/EXTRACTED #community/Community_280
