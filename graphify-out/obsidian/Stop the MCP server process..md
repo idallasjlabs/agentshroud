@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L144"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # Stop the MCP server process.
 
 ## Connections
-- [[dot-stop()_5]] - `rationale_for` [EXTRACTED]
+- [[.stop()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_21

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "SubagentMonitor"
+community: "Community 74"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/Community_74
 ---
 
 # SubagentEventType
 
 ## Connections
-- [[dot-_log_event()]] - `references` [EXTRACTED]
-- [[Enum_18]] - `inherits` [EXTRACTED]
+- [[._log_event()]] - `references` [EXTRACTED]
+- [[Enum_15]] - `inherits` [EXTRACTED]
 - [[TestAuditTrail_1]] - `uses` [INFERRED]
 - [[TestConcurrentLimits]] - `uses` [INFERRED]
 - [[TestKillSwitch_1]] - `uses` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[subagent_monitor.py_2]] - `contains` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_74

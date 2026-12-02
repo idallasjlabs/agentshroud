@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "StreamHead"
+community: "Community 36"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StreamHead
+  - community/Community_36
 ---
 
 # StreamHead
 
 ## Connections
-- [[dot-test_upstream_200_streams_sse_as_before()]] - `calls` [EXTRACTED]
-- [[dot-test_upstream_400_returns_400_with_body()]] - `calls` [EXTRACTED]
+- [[.test_upstream_200_streams_sse_as_before()]] - `calls` [EXTRACTED]
+- [[.test_upstream_400_returns_400_with_body()]] - `calls` [EXTRACTED]
 - [[First item yielded by proxy_messages_streaming(with_head=True). Carries the…]] - `rationale_for` [EXTRACTED]
 - [[TestStreamingProxyStatusPropagation]] - `uses` [INFERRED]
 - [[_run_stream()]] - `uses` [INFERRED]
@@ -26,4 +26,4 @@ tags:
 - [[test_streaming_with_head_reports_200_then_chunks()]] - `uses` [INFERRED]
 - [[test_streaming_with_head_reports_upstream_400_and_body()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/StreamHead
+#graphify/code #graphify/EXTRACTED #community/Community_36

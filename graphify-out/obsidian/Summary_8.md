@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Summary"
+community: "Community 986"
 location: "L404"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summary
+  - community/Community_986
 ---
 
 # Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.2.4 — releasev1.2.4 (2026-06-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summary
+#graphify/document #graphify/EXTRACTED #community/Community_986

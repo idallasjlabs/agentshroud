@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._sanitize_reason"
+community: "Community 1574"
 location: "L1025"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_sanitize_reason
+  - community/Community_1574
 ---
 
 # Strip internal paths and module names from block reasons before user display.
 
 ## Connections
-- [[dot-_sanitize_reason()]] - `rationale_for` [EXTRACTED]
+- [[._sanitize_reason()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_sanitize_reason
+#graphify/rationale #graphify/EXTRACTED #community/Community_1574

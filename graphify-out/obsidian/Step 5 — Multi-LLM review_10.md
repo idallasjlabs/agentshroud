@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-hdev.md"
+source_file: ".github/agents/i-hdev.agent.md"
 type: "document"
-community: "Community 878"
-location: "L190"
+community: "Community 493"
+location: "L194"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_878
+  - community/Community_493
 ---
 
 # Step 5 — Multi-LLM review
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_878
+#graphify/document #graphify/EXTRACTED #community/Community_493

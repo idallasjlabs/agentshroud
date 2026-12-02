@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-27.md"
+source_file: "reports/upgrade-2026-09-06.md"
 type: "document"
-community: "Community 1924"
-location: "L151"
+community: "Community 1125"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1924
+  - community/Community_1125
 ---
 
 # Summary line
 
 ## Connections
-- [[AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]] - `contains` [EXTRACTED]
+- [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1924
+#graphify/document #graphify/EXTRACTED #community/Community_1125

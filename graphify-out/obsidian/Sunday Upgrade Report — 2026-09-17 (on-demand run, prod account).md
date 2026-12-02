@@ -1,18 +1,18 @@
 ---
 source_file: "reports/upgrade-2026-09-17.md"
 type: "document"
-community: "Community 347"
+community: "Community 413"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/Community_413
 ---
 
 # Sunday Upgrade Report — 2026-09-17 (on-demand run, prod account)
 
 ## Connections
-- [[1. Summary line]] - `contains` [EXTRACTED]
+- [[1. Summary line_8]] - `contains` [EXTRACTED]
 - [[10. Jira — unavailable this run]] - `contains` [EXTRACTED]
 - [[11. Verification evidence]] - `contains` [EXTRACTED]
 - [[12. Breaking changes  manual follow-ups]] - `contains` [EXTRACTED]
@@ -23,9 +23,9 @@ tags:
 - [[4. Preflight (prod, read-only)]] - `contains` [EXTRACTED]
 - [[5. Inventory — wrapped agents (mandatory script, cited)]] - `contains` [EXTRACTED]
 - [[6. Preflighthygiene (git)]] - `contains` [EXTRACTED]
-- [[7. Security findings]] - `contains` [EXTRACTED]
+- [[7. Security findings_1]] - `contains` [EXTRACTED]
 - [[8. Security findings table]] - `contains` [EXTRACTED]
 - [[9. Upgrade table]] - `contains` [EXTRACTED]
-- [[upgrade-2026-09-17]] - `contains` [EXTRACTED]
+- [[Sunday Upgrade Report — 2026-09-17 (prod, on-demand)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_347
+#graphify/document #graphify/EXTRACTED #community/Community_413

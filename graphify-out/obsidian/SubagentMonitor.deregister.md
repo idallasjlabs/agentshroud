@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "SubagentMonitor._log_event"
+community: "Community 1579"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor_log_event
+  - community/Community_1579
 ---
 
 # SubagentMonitor.deregister
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SubagentMonitor._log_event]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor_log_event
+#graphify/code #graphify/EXTRACTED #community/Community_1579

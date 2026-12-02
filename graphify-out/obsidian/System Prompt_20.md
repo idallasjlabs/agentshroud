@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/mnemosyne.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Community 1987"
-location: "L90"
+community: "Community 1337"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1987
+  - community/Community_1337
 ---
 
 # System Prompt
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1987
+#graphify/document #graphify/EXTRACTED #community/Community_1337

@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "[Unreleased] — feat/http-connect-proxy + feat/credential-isolation"
+community: "Community 1457"
 location: "L946"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+  - community/Community_1457
 ---
 
 # Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+#graphify/document #graphify/EXTRACTED #community/Community_1457

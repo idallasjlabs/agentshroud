@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-08-30.md"
 type: "document"
-community: "check-vendor-compat.sh"
+community: "Community 1286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_1286
 ---
 
 # Sunday Upgrade Report 2026-08-30 (final)
@@ -15,4 +15,4 @@ tags:
 - [[Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution)]] - `references` [EXTRACTED]
 - [[check-vendor-compat.sh]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/document #graphify/EXTRACTED #community/Community_1286

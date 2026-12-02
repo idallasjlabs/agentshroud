@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-odev.md"
+source_file: ".cursor/agents/i-odev.md"
 type: "document"
-community: "Community 872"
-location: "L267"
+community: "Community 478"
+location: "L268"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_872
+  - community/Community_478
 ---
 
 # Step 8 — Update the knowledge graph
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_872
+#graphify/document #graphify/EXTRACTED #community/Community_478
