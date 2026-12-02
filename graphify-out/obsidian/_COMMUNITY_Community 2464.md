@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Pending OpenClaw migration repair (openclaw doctor --fix) before gateway start]] - code - docker/scripts/start-agentshroud.sh
+- [[Trivy (container vulnerability scanning)]] - concept - gateway/security/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2108
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_5]] - document - .agents/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_5]] - document - .agents/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)]] - document - .agents/agents/i-system-nfr.md
-- [[i-system-nfr]] - document - .agents/agents/i-system-nfr.md
+- [[.cursoragentsi-kaizen]] - document - .cursor/agents/i-kaizen.md
+- [[Skill kaizen_3]] - document - .cursor/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

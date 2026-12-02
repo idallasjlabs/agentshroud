@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2175
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[impact-map.sh]] - code - scripts/testing/impact-map.sh
-- [[impact-map.sh script]] - code - scripts/testing/impact-map.sh
-- [[jarr()]] - code - scripts/testing/impact-map.sh
-- [[list()]] - code - scripts/testing/impact-map.sh
+- [[Alert Thresholds (approval queue 1h timeout, context 200K hard limit, op-proxy 6 retries)]] - concept - docs/diagrams/images/diagram-20-observability-map.svg
+- [[Bot observability (docker logs, GET apihealth, context tokens 200K limit)]] - concept - docs/diagrams/images/diagram-20-observability-map.svg
 
 ## Live Query (requires Dataview plugin)
 

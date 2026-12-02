@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill Production Safety (PROD-SAFETY)_2]] - document - .cursor/agents/i-prod-safety.md
-- [[i-prod-safety_1]] - document - .cursor/agents/i-prod-safety.md
+- [[installapiprerequisites endpoint]] - concept - gateway/web/templates/installer.html
+- [[checkPrereqs()]] - code - gateway/web/templates/installer.html
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2110
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_7]] - document - .agents/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_7]] - document - .agents/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)]] - document - .agents/agents/i-unit-tdd.md
-- [[i-unit-tdd]] - document - .agents/agents/i-unit-tdd.md
+- [[.cursoragentsi-observability]] - document - .cursor/agents/i-observability.md
+- [[Skill observability_2]] - document - .cursor/agents/i-observability.md
 
 ## Live Query (requires Dataview plugin)
 

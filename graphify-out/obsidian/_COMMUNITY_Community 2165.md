@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2165
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_34]] - document - .opencode/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_34]] - document - .opencode/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_4]] - document - .opencode/agents/i-integration-qa.md
-- [[i-integration-qa_3]] - document - .opencode/agents/i-integration-qa.md
+- [[patch-telegram-sdk.sh]] - code - docker/scripts/patch-telegram-sdk.sh
+- [[patch-telegram-sdk.sh script]] - code - docker/scripts/patch-telegram-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 

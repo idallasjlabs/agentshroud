@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2207
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[check()_13]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[run_block()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[test_hermes_edge_delegate_profile.sh]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[test_hermes_edge_delegate_profile.sh script]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
-- [[yaml_get()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[.test_admin_private_service_data_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[Admin-private service references should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_2207
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1410]]
+
+## Top bridge nodes
+- [[.test_admin_private_service_data_redacted()]] - degree 2, connects to 1 community

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2095
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Blue Team Security Auditor (SEC-DEFENSE)]] - document - .agents/skills/sec-defense/README.md
-- [[Purpose_33]] - document - .agents/skills/sec-defense/README.md
-- [[README_33]] - document - .agents/skills/sec-defense/README.md
-- [[Related Skills_39]] - document - .agents/skills/sec-defense/README.md
-- [[Usage_39]] - document - .agents/skills/sec-defense/README.md
+- [[Competitive Intelligence Report Standard Prompt (Hermes)]] - document - docker/config/hermes/workspace/competitive-analysis.md
+- [[Gateway-Enforced Intel Verification (SCRUM-75)]] - concept - docker/config/hermes/workspace/competitive-analysis.md
 
 ## Live Query (requires Dataview plugin)
 

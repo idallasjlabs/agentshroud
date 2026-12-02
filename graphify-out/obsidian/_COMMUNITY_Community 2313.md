@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[sql-fixtures.sh]] - code - scripts/testing/sql-fixtures.sh
-- [[sql-fixtures.sh script]] - code - scripts/testing/sql-fixtures.sh
+- [[.opencodeagentsi-prod-safety]] - document - .opencode/agents/i-prod-safety.md
+- [[Skill Production Safety (PROD-SAFETY)_5]] - document - .opencode/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 

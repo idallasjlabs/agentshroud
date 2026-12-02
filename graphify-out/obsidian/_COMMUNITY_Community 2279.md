@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kanban_4]] - document - .omp/agents/i-kanban.md
-- [[i-kanban_2]] - document - .omp/agents/i-kanban.md
+- [[i-tdd README]] - document - docker/config/hermes/skills/i-tdd/README.md
+- [[i-tdd SKILL.md (TDD Coach, Red-Green-Refactor)]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2113
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_18]] - document - .github/agents/i-integration-qa.agent.md
-- [[Testing types owned (priority order)_18]] - document - .github/agents/i-integration-qa.agent.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_2]] - document - .github/agents/i-integration-qa.agent.md
-- [[i-integration-qa.agent]] - document - .github/agents/i-integration-qa.agent.md
+- [[.cursoragentsi-sdlc]] - document - .cursor/agents/i-sdlc.md
+- [[Skill sdlc_3]] - document - .cursor/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

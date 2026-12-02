@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill incident-response_5]] - document - .opencode/agents/i-incident-response.md
-- [[i-incident-response_3]] - document - .opencode/agents/i-incident-response.md
+- [[.ompagentsi-security-reviewer]] - document - .omp/agents/i-security-reviewer.md
+- [[security-reviewer_5]] - document - .omp/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

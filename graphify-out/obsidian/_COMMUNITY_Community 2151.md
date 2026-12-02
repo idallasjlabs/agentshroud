@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2151
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_5]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[SKILL_54]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[Skill System and non-functional testing (Pre-release)]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[Steps_6]] - document - .agents/skills/i-system-nfr/SKILL.md
+- [[Skill sdlc_4]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
+- [[openclawskillsi-sdlcSKILL]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

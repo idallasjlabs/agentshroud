@@ -1,56 +1,47 @@
 ---
 type: community
-members: 43
+members: 34
 ---
 
 # Community 223
 
-**Members:** 43 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.__init__()_53]] - code - gateway/proxy/telegram_proxy.py
-- [[.__post_init__()_8]] - code - gateway/security/rbac_config.py
-- [[.add_member()]] - code - gateway/security/rbac_config.py
-- [[.create_group()]] - code - gateway/security/rbac_config.py
-- [[.delete_group()]] - code - gateway/security/rbac_config.py
-- [[.get_group()]] - code - gateway/security/rbac_config.py
-- [[.init_auto_groups()]] - code - gateway/security/rbac_config.py
-- [[.list_groups()]] - code - gateway/security/rbac_config.py
-- [[.remove_member()]] - code - gateway/security/rbac_config.py
-- [[A named group of users.]] - rationale - gateway/security/rbac_config.py
-- [[Add a user to a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
-- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
-- [[Create or replace a custom group and persist it.]] - rationale - gateway/security/rbac_config.py
-- [[Delete a custom group. Returns True if deleted, False if not found.]] - rationale - gateway/security/rbac_config.py
-- [[Derive and reset auto-groups from current RBAC user list, then load custom group]] - rationale - gateway/security/rbac_config.py
-- [[Ensure the persistence store's parent directory exists. Returns False on failure]] - rationale - gateway/security/rbac_config.py
-- [[Group]] - code - gateway/security/rbac_config.py
-- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
-- [[Pause a collaborator's bot access without removing their record (file-locked).]] - rationale - gateway/security/rbac_config.py
-- [[Read custom groups from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix).      Appli]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted paused-collaborator IDs from disk.      Owner-initiated manual pa]] - rationale - gateway/security/rbac_config.py
-- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Remove a collaborator from effective access (file-locked).      Strips the UID f]] - rationale - gateway/security/rbac_config.py
-- [[Remove a user from a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
-- [[Resume a paused collaborator's bot access (file-locked).      Removes the UID fr]] - rationale - gateway/security/rbac_config.py
-- [[Return group by ID, or None.]] - rationale - gateway/security/rbac_config.py
-- [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
-- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
-- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
-- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
-- [[_load_persisted_groups()]] - code - gateway/security/rbac_config.py
-- [[_persist_groups()]] - code - gateway/security/rbac_config.py
-- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
-- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
-- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
-- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[rbac_config.py]] - code - gateway/security/rbac_config.py
-- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[1. Skills Installation (`.openclawskills`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[2. Conversation Memory (`.openclawMEMORY.md`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[3. Workspace Files (`workspace`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[4. npm Cache (`.npm`, `.cache`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[5. Temporary Files (`tmp`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[6. Session Configuration (`.config`, `.local`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Answer to Your Question]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Bind Mount vs Docker Volume]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Can We Use ONLY a Shared Folder]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Configuration_9]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Current Docker Configuration]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Current Location]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[For Read-Only to Work]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Goals]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[How to Access Workspace Files]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Minimum Required Configuration]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[OPENCLAW_WRITE_REQUIREMENTS]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option 1 Docker Volume (Current Setup - Recommended)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option 2 Bind Mount (Alternative - More Accessible)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option A Docker Volume (Current)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option B Bind Mount (Easier for You)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Recommended Configuration for Your Use Case]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Summary What the Bot Needs to Write]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[TL;DR]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What Does OpenClaw Actually Need to Write]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What Does the Bot NOT Need to Write]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What OpenClaw Writes During Normal Operation]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What You Can Do]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Your Shared Folder The Workspace]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[✅ Persistent Volumes (Data Survives Container Restart)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[✅ Temporary Filesystems (Cleared on Container Restart)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[❌ Currently Missing (Would Break Read-Only)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[❌ NO - Here's What Would Break]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[❌ System Directories (Read-Only in Production)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,24 +49,3 @@ members: 43
 TABLE source_file, type FROM #community/Community_223
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 890]]
-
-## Top bridge nodes
-- [[rbac_config.py]] - degree 25, connects to 6 communities
-- [[.__init__()_53]] - degree 5, connects to 4 communities
-- [[persist_approved_collaborator()]] - degree 10, connects to 3 communities
-- [[pause_collaborator()]] - degree 9, connects to 3 communities
-- [[unpause_collaborator()]] - degree 9, connects to 3 communities

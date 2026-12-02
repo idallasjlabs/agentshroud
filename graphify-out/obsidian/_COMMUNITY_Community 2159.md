@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2159
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_28]] - document - .omp/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_28]] - document - .omp/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)_3]] - document - .omp/agents/i-security-scanner.md
-- [[i-security-scanner_2]] - document - .omp/agents/i-security-scanner.md
+- [[gateway-start.sh]] - code - docker/scripts/gateway-start.sh
+- [[gateway-start.sh script]] - code - docker/scripts/gateway-start.sh
 
 ## Live Query (requires Dataview plugin)
 

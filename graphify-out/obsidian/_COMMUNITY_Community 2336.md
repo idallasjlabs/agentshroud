@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2336
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_empty_files_skipped()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_invalid_then_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_missing_dir_returns_none()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestLoadLatestJson_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[run-tests-batched.sh]] - code - scripts/run-tests-batched.sh
+- [[run-tests-batched.sh script]] - code - scripts/run-tests-batched.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,12 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2336
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 516]]
-
-## Top bridge nodes
-- [[TestLoadLatestJson_1]] - degree 4, connects to 1 community
-- [[.test_empty_files_skipped()]] - degree 2, connects to 1 community
-- [[.test_invalid_then_valid()]] - degree 2, connects to 1 community

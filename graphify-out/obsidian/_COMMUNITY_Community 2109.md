@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2109
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_6]] - document - .agents/agents/i-test-architect.md
-- [[Testing types owned (priority order)_6]] - document - .agents/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)]] - document - .agents/agents/i-test-architect.md
-- [[i-test-architect]] - document - .agents/agents/i-test-architect.md
+- [[.cursoragentsi-kanban]] - document - .cursor/agents/i-kanban.md
+- [[Skill kanban_3]] - document - .cursor/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

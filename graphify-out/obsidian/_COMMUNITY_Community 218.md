@@ -1,51 +1,48 @@
 ---
 type: community
-members: 38
+members: 35
 ---
 
 # Community 218
 
-**Members:** 38 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[1. Add Public Key to Target Host]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[2. Add Host Configuration (Optional but Recommended)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[3. Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Adding Additional Hosts]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Backup SSH Keys]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Backup and Recovery]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Configured Hosts]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Default Settings (All Hosts)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[From Docker Command Line]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[From OpenClaw Bot (Natural Language)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Next Steps_8]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[OPENCLAW_SSH_SETUP]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[One-Liner to Add to Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[OpenClaw Bot SSH Configuration]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Problem Bad owner or permissions on ~.sshconfig]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Problem Connection timeout]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Problem Host key verification failed]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Problem Permission denied (publickey)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Public Key]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Public Key (Copy-Paste Ready)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Quick Reference_12]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Raspberry Pi (pi-dev)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Restore SSH Keys]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[SSH Config File Location]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[SSH Configuration Details]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[SSH Key Generated]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Security Considerations]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Setup Instructions]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Step 1 Add Public Key to Raspberry Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Step 2 Test SSH Connection from OpenClaw Bot]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Step 3 Verify from OpenClaw UI or Telegram]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Troubleshooting_50]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Usage Examples_1]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Verification Checklist_8]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[⚠️ Important Security Notes]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[✅ Security Features Enabled]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[🔐 Credentials in 1Password]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[._card()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_after_use_a_new_request_needs_a_new_approval()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_approved_executes_exactly_once()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_card_has_no_field_for_agent_prose()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_card_snapshot()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_changed_args_are_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_concurrent_redeem_executes_once()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_expired_is_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_first_call_returns_pending_ticket_and_notifies()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_large_args_truncated_with_full_hash()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_markup_cannot_break_out_of_the_card()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_non_owner_button_ignored()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_one_approval_cannot_run_twice_via_two_tickets()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_other_client_cannot_use_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_other_tool_cannot_use_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_owner_button_approves()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_queue_timeout_is_deny()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_rejected_is_denied()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_repeat_request_reuses_the_pending_approval()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_ticket_is_excluded_from_args_hash()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unapproved_ticket_is_pending_not_executed()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unknown_request_and_garbage()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_unknown_ticket()]] - code - gateway/tests/test_edge_approvals.py
+- [[Any_48]] - code
+- [[Hash of the canonical arguments, excluding the ticket itself.]] - rationale - gateway/inbound_edge/approvals.py
+- [[T5 the owner sees raw arguments and their hash — never agent-written prose.]] - rationale - gateway/tests/test_edge_approvals.py
+- [[TestApprovalCard]] - code - gateway/tests/test_edge_approvals.py
+- [[TestCallback]] - code - gateway/tests/test_edge_approvals.py
+- [[TestIdempotency]] - code - gateway/tests/test_edge_approvals.py
+- [[TestNoApprovalNoExecution]] - code - gateway/tests/test_edge_approvals.py
+- [[TestTicketBinding]] - code - gateway/tests/test_edge_approvals.py
+- [[There is no summaryjustification input to render_card at all.]] - rationale - gateway/tests/test_edge_approvals.py
+- [[_ctx()]] - code - gateway/tests/test_edge_approvals.py
+- [[_principal()]] - code - gateway/tests/test_edge_approvals.py
+- [[args_sha256()]] - code - gateway/inbound_edge/approvals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,7 +52,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[OpenClaw Bot SSH Configuration]] - degree 13, connects to 1 community
+- [[args_sha256()]] - degree 12, connects to 2 communities
+- [[_principal()]] - degree 4, connects to 2 communities
+- [[_ctx()]] - degree 20, connects to 1 community
+- [[TestNoApprovalNoExecution]] - degree 10, connects to 1 community
+- [[TestApprovalCard]] - degree 8, connects to 1 community

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2328
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Deliverables_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Reports (`.reports`)_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Script Templates_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Scripts (`.scripts`)_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[deploy-gateway.sh]] - code - scripts/deploy-gateway.sh
+- [[deploy-gateway.sh script]] - code - scripts/deploy-gateway.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2328
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 494]]
-
-## Top bridge nodes
-- [[Deliverables_6]] - degree 4, connects to 1 community

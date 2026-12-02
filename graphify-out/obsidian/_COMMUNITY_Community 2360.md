@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[_is_local_oom returns False for non-OOM raw 500 bodies.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_raw_body_false_on_normal_500()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[spogo  spotify_player]] - document - skills/openclaw/spotify-player/SKILL.md
+- [[spotify-playerSKILL]] - document - skills/openclaw/spotify-player/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2360
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 208]]
-
-## Top bridge nodes
-- [[test_is_local_oom_raw_body_false_on_normal_500()]] - degree 2, connects to 1 community

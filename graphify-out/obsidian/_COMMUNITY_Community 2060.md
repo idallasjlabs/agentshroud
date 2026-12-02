@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2060
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Mode B — Comprehensive review sweep_5]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[Step 1 — One branch + worktree for the whole sweep_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[Step 2 — Work through directories one at a time_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[Step 3 — After the last directory (or a natural stopping point)_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
-- [[mode-b-sweep_1]] - document - .agents/skills/i-odev/references/mode-b-sweep.md
+- [[.agentsagentsi-chaos-engineering]] - document - .agents/agents/i-chaos-engineering.md
+- [[Skill chaos-engineering_3]] - document - .agents/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[run-unit.sh]] - code - scripts/testing/run-unit.sh
-- [[run-unit.sh script]] - code - scripts/testing/run-unit.sh
+- [[.opencodeagentsi-incident-response]] - document - .opencode/agents/i-incident-response.md
+- [[Skill incident-response_7]] - document - .opencode/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,118 +1,138 @@
 ---
 type: community
-members: 105
+members: 125
 ---
 
 # Community 21
 
-**Members:** 105 nodes
+**Members:** 125 nodes
 
 ## Members
-- [[.__init__()_173]] - code - gateway/tests/test_egress_filter.py
-- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
-- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_domain_exact()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_domain_wildcard()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_ip_cidr()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_ip_invalid()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_ip_single()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_port()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_matches_port_empty_allows_all()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_non_email_port_still_denied_for_unlisted_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
-- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
-- [[ApprovalResult]] - code - gateway/security/egress_approval.py
-- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
-- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
-- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy]] - code - gateway/security/egress_filter.py
-- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
-- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
-- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed     by the]] - rationale - gateway/tests/test_egress_filter.py
-- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
-- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
-- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
-- [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
-- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
-- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
-- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
-- [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
-- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
-- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
-- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
-- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
-- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
-- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
-- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
-- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
-- [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
-- [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
-- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
-- [[v0.9.0 cron-email fix SMTPIMAP ports 465587993 allowed for OpenClaw cron email]] - rationale - gateway/tests/test_egress_filter.py
+- [[.__ge__()]] - code - gateway/proxy/mcp_config.py
+- [[.__gt__()]] - code - gateway/proxy/mcp_config.py
+- [[.__init__()_49]] - code - gateway/proxy/mcp_permissions.py
+- [[.__init__()_50]] - code - gateway/proxy/mcp_proxy.py
+- [[.__init__()_51]] - code - gateway/proxy/mcp_proxy.py
+- [[.__init__()_52]] - code - gateway/proxy/mcp_proxy.py
+- [[.__init__()_53]] - code - gateway/proxy/mcp_proxy.py
+- [[.__init__()_54]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.__le__()]] - code - gateway/proxy/mcp_config.py
+- [[.__lt__()]] - code - gateway/proxy/mcp_config.py
+- [[._load_privacy_policy()]] - code - gateway/proxy/mcp_permissions.py
+- [[._recompile_private_data_patterns()]] - code - gateway/proxy/mcp_permissions.py
+- [[._record_private_access_attempt()]] - code - gateway/proxy/mcp_permissions.py
+- [[.check_agent_server_access()]] - code - gateway/proxy/mcp_permissions.py
+- [[.check_all()]] - code - gateway/proxy/mcp_permissions.py
+- [[.check_rate_limit()]] - code - gateway/proxy/mcp_permissions.py
+- [[.check_tool_parameters()]] - code - gateway/proxy/mcp_permissions.py
+- [[.check_tool_permission()_2]] - code - gateway/proxy/mcp_permissions.py
+- [[.from_dict()_6]] - code - gateway/proxy/mcp_config.py
+- [[.get_or_create()]] - code - gateway/proxy/mcp_proxy.py
+- [[.get_privacy_policy_status()]] - code - gateway/proxy/mcp_permissions.py
+- [[.get_private_data_patterns()]] - code - gateway/proxy/mcp_permissions.py
+- [[.get_trust_level()]] - code - gateway/proxy/mcp_permissions.py
+- [[.has_findings()]] - code - gateway/proxy/mcp_inspector.py
+- [[.infer_permission_level()]] - code - gateway/proxy/mcp_permissions.py
+- [[.is_running()]] - code - gateway/proxy/mcp_proxy.py
+- [[.kill()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.level_value()]] - code - gateway/proxy/mcp_config.py
+- [[.remove()]] - code - gateway/proxy/mcp_proxy.py
+- [[.set_event_bus()]] - code - gateway/proxy/mcp_proxy.py
+- [[.set_trust_level()]] - code - gateway/proxy/mcp_permissions.py
+- [[.shutdown()]] - code - gateway/proxy/mcp_proxy.py
+- [[.stop()_4]] - code - gateway/proxy/mcp_proxy.py
+- [[.stop()_5]] - code - gateway/proxy/mcp_proxy.py
+- [[.stop_all()]] - code - gateway/proxy/mcp_proxy.py
+- [[.terminate()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_disabled_server_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_basic()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_defaults()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_http_transport()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_get_or_create_by_transport_and_caching()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_missing_aiohttp_raises_runtime_error()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_passthrough_process_tool_result()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_send_request_and_session_reuse()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_start_send_and_stop()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_start_without_env_passes_none()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_stop_all_clears_pool()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_stop_kills_on_wait_timeout()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.wait()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[AgentShroud Proxy — security pipeline for all OpenClaw traffic.]] - rationale - gateway/proxy/__init__.py
+- [[Any_25]] - code
+- [[Audit signal for blocked admin-private tool access attempts.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Block non-owner tool calls that reference admin-private data pathscontent.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Check and update rate limits for a tool call. Returns allowed=True and…]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Check if an agent can access a server at all.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Check if an agent can call a specific tool. Default-allow only blocks if trust…]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Clean shutdown — close all connections.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Compile private data patterns once for efficient repeated use.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Configuration for a specific MCP tool.]] - rationale - gateway/proxy/mcp_config.py
+- [[Configuration for an MCP server.]] - rationale - gateway/proxy/mcp_config.py
+- [[ConnectionPool]] - code - gateway/proxy/mcp_proxy.py
+- [[Coverage tests for gatewayproxymcp_proxy.py. Targets the branches not…]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
+- [[Enum_13]] - code
+- [[FakeProcess]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[Get existing connection or create a new one.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Get trust level, defaulting to 1 (write) for unknown agents.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[HttpSseConnection]] - code - gateway/proxy/mcp_proxy.py
+- [[Infer the permission level needed for a tool based on its name. Checks explicit…]] - rationale - gateway/proxy/mcp_permissions.py
+- [[InspectionResult]] - code - gateway/proxy/mcp_inspector.py
+- [[Load optional admin-private tool patterns from policy file.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[MCP Inspector — tool call inspection for injection, PII, and sensitive ops.…]] - rationale - gateway/proxy/mcp_inspector.py
+- [[MCPPermissionManager]] - code - gateway/proxy/mcp_permissions.py
+- [[MCPProxy]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPProxyConfig]] - code - gateway/proxy/mcp_config.py
+- [[MCPServerConfig]] - code - gateway/proxy/mcp_config.py
+- [[MCPToolConfig]] - code - gateway/proxy/mcp_config.py
+- [[MCPTransport]] - code - gateway/proxy/mcp_config.py
+- [[Main MCP proxy that intercepts tool calls and routes through security.…]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Manages a stdio connection to an MCP server process.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Manages an HTTPSSE connection to an MCP server.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Manages permissions for MCP tool calls. Default-allow philosophy tools work…]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Parse config from a dictionary (e.g. loaded from YAML).]] - rationale - gateway/proxy/mcp_config.py
+- [[PermissionCheck]] - code - gateway/proxy/mcp_permissions.py
+- [[PermissionLevel]] - code - gateway/proxy/mcp_config.py
+- [[Pool of connections to MCP servers.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[PrivateAccessAttempt]] - code - gateway/proxy/mcp_permissions.py
+- [[RateLimitEntry]] - code - gateway/proxy/mcp_permissions.py
+- [[Record blocked private-tool access attempts for SOCaudit views.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Result of a permission check.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Result of inspecting a tool call or response.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Return configured admin-private data redaction patterns.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Return privacy policy file load status for dashboardaudit APIs.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Run all permission checks in order. Returns first failure or final success.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Set trust level for an agent.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Stand-in for asyncio.subprocess.Process — no real child process.]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
+- [[StdioConnection]] - code - gateway/proxy/mcp_proxy.py
+- [[Stop the MCP server process.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[TestAllowDenyList]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestConfigParsing]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestConnectionPool]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestHttpSseConnection]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestPassthrough]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestStdioConnection]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[Tests for MCP permission system.]] - rationale - gateway/tests/test_mcp_permissions.py
+- [[Top-level MCP proxy configuration.]] - rationale - gateway/proxy/mcp_config.py
+- [[Track rate limit state for a tool+agent combo.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Wire optional event bus for privacysecurity telemetry.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[_walk()]] - code - gateway/proxy/mcp_permissions.py
+- [[config()_2]] - code - gateway/tests/test_mcp_permissions.py
+- [[config()_3]] - code - gateway/tests/test_mcp_proxy.py
+- [[fake_exec()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[fake_exec()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[fake_exec()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[fixture_38]] - code
+- [[make_config()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[mcp_audit.py_2]] - code - gateway/proxy/mcp_audit.py
+- [[mcp_config.py_2]] - code - gateway/proxy/mcp_config.py
+- [[mcp_inspector.py_2]] - code - gateway/proxy/mcp_inspector.py
+- [[mcp_permissions.py_2]] - code - gateway/proxy/mcp_permissions.py
+- [[mcp_proxy.py_2]] - code - gateway/proxy/mcp_proxy.py
+- [[mgr()_1]] - code - gateway/tests/test_mcp_permissions.py
+- [[proxy__init__.py]] - code - gateway/proxy/__init__.py
+- [[str_8]] - code
+- [[test_mcp_permissions.py]] - code - gateway/tests/test_mcp_permissions.py
+- [[test_mcp_proxy_coverage.py]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -122,30 +142,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_Community 17]]
-- 25 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 22]]
-- 17 edges to [[_COMMUNITY_Community 329]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 941]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 577]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 25 edges to [[_COMMUNITY_Community 80]]
+- 21 edges to [[_COMMUNITY_Community 55]]
+- 16 edges to [[_COMMUNITY_Community 112]]
+- 12 edges to [[_COMMUNITY_Community 299]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 710]]
+- 8 edges to [[_COMMUNITY_Community 228]]
+- 4 edges to [[_COMMUNITY_Community 546]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 1501]]
+- 3 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 1500]]
+- 2 edges to [[_COMMUNITY_Community 1745]]
+- 2 edges to [[_COMMUNITY_Community 1863]]
+- 2 edges to [[_COMMUNITY_Community 1864]]
+- 2 edges to [[_COMMUNITY_Community 1865]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 1502]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 1595]]
+- 1 edge to [[_COMMUNITY_Community 1744]]
+- 1 edge to [[_COMMUNITY_Community 1873]]
+- 1 edge to [[_COMMUNITY_Community 1406]]
 
 ## Top bridge nodes
-- [[EgressPolicy]] - degree 100, connects to 17 communities
-- [[TestEnforceMode]] - degree 16, connects to 4 communities
-- [[test_egress_filter.py]] - degree 29, connects to 3 communities
-- [[ApprovalResult]] - degree 22, connects to 3 communities
-- [[EgressFilter_2]] - degree 21, connects to 3 communities
+- [[MCPProxy]] - degree 44, connects to 11 communities
+- [[MCPPermissionManager]] - degree 41, connects to 8 communities
+- [[mcp_proxy.py_2]] - degree 30, connects to 8 communities
+- [[test_mcp_permissions.py]] - degree 18, connects to 8 communities
+- [[test_mcp_proxy_coverage.py]] - degree 38, connects to 5 communities

@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 239
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[2. Atlassian MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[3. AWS API MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[AWS Credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[AWS Token expired (SSO)_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[AWS Unable to locate credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Atlassian OAuth_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Atlassian OAuth flow failed_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Authentication Reset Procedures_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[GitHub PAT_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[GitHub Bad credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[GitHub Docker image not found_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[If Using SSO_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Manual Re-authentication_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Option A Default AWS Profile_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Option B Named Profile_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Related Skills_46]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Role_125]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Security Best Practices_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Step 1 Generate New Personal Access Token_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Step 2 Update .env File_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Step 3 Verify Authentication_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Step 4 Restart Claude Code_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Troubleshooting_15]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Usage_48]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Verification Checklist_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Verify Authentication_6]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Verify Authentication_7]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[When Authentication Expires_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[When to Invoke_9]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[i-mcpm-auth-reset.agent]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[COLLABORATOR_IDS]] - code - docker/config/openclaw/apply-patches.js
+- [[COLLAB_LOCAL_INFO_ONLY]] - code - docker/config/openclaw/apply-patches.js
+- [[GROUP_CHAT_IDS]] - code - docker/config/openclaw/apply-patches.js
+- [[IMPORTANT Do NOT add explicit user IDs alongside ''. OpenClaw's…]] - rationale - docker/config/openclaw/apply-patches.js
+- [[MODEL_MODE]] - code - docker/config/openclaw/apply-patches.js
+- [[_COLLAB_TOOL_DENY]] - code - docker/config/openclaw/apply-patches.js
+- [[_COLLAB_TOOL_DENY_FULL_ACCESS]] - code - docker/config/openclaw/apply-patches.js
+- [[_GROUP_TOOL_DENY]] - code - docker/config/openclaw/apply-patches.js
+- [[_is_global_full_access]] - code - docker/config/openclaw/apply-patches.js
+- [[_rawGroupIds]] - code - docker/config/openclaw/apply-patches.js
+- [[_resolveCollabDenyList()]] - code - docker/config/openclaw/apply-patches.js
+- [[_resolveCollabToolConfig()]] - code - docker/config/openclaw/apply-patches.js
+- [[_userOverrides]] - code - docker/config/openclaw/apply-patches.js
+- [[allAllowedOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[allowedOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[apply-patches.js_2]] - code - docker/config/openclaw/apply-patches.js
+- [[cIdx]] - code - docker/config/openclaw/apply-patches.js
+- [[config]] - code - docker/config/openclaw/apply-patches.js
+- [[desiredAllowFrom]] - code - docker/config/openclaw/apply-patches.js
+- [[desiredProvider]] - code - docker/config/openclaw/apply-patches.js
+- [[extraOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[fs_6]] - code - docker/config/openclaw/apply-patches.js
+- [[gpIdx]] - code - docker/config/openclaw/apply-patches.js
+- [[hasChannelWideFallback]] - code - docker/config/openclaw/apply-patches.js
+- [[hasMain]] - code - docker/config/openclaw/apply-patches.js
+- [[hasOwnerBinding]] - code - docker/config/openclaw/apply-patches.js
+- [[missingOrigins]] - code - docker/config/openclaw/apply-patches.js
+- [[missingProxies]] - code - docker/config/openclaw/apply-patches.js
+- [[path_6]] - code - docker/config/openclaw/apply-patches.js
+- [[providerModels]] - code - docker/config/openclaw/apply-patches.js
+- [[staleGroupBindings]] - code - docker/config/openclaw/apply-patches.js
+- [[trustedProxies]] - code - docker/config/openclaw/apply-patches.js
+- [[{ profile _genericProfile, deny _genericCollabDeny }]] - code - docker/config/openclaw/apply-patches.js
 
 ## Live Query (requires Dataview plugin)
 

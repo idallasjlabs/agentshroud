@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2098
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_35]] - document - .agents/skills/socrates/README.md
-- [[README_35]] - document - .agents/skills/socrates/README.md
-- [[Related Skills_41]] - document - .agents/skills/socrates/README.md
-- [[Socrates — Dialogue Architect_1]] - document - .agents/skills/socrates/README.md
-- [[Usage_41]] - document - .agents/skills/socrates/README.md
+- [[Daily Component Health Digest_1]] - document - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Trivy (vulnerability scanner)]] - concept - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
 
 ## Live Query (requires Dataview plugin)
 

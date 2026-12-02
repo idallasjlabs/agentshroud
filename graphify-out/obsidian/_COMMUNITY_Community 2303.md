@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sre_5]] - document - .opencode/agents/i-sre.md
-- [[i-sre_3]] - document - .opencode/agents/i-sre.md
+- [[.opencodeagentsi-bdd]] - document - .opencode/agents/i-bdd.md
+- [[Skill bdd_7]] - document - .opencode/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[i-security-reviewer_1]] - document - .cursor/agents/i-security-reviewer.md
-- [[security-reviewer_1]] - document - .cursor/agents/i-security-reviewer.md
+- [[Skill architecture-review_5]] - document - .github/agents/i-architecture-review.agent.md
+- [[i-architecture-review.agent]] - document - .github/agents/i-architecture-review.agent.md
 
 ## Live Query (requires Dataview plugin)
 

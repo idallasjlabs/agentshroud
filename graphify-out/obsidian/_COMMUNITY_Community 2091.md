@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2091
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[3.1 Test Manual Send from Host]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[3.2 Test from Container]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[3.3 Test via OpenClaw chat Endpoint]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[3.4 Verify End-to-End Message Flow]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[PHASE 3 iMESSAGE INTEGRATION TEST]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[.agentsskillsi-value-stream-mappingSKILL]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
+- [[Skill value-stream-mapping]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2091
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 606]]
-
-## Top bridge nodes
-- [[PHASE 3 iMESSAGE INTEGRATION TEST]] - degree 5, connects to 1 community

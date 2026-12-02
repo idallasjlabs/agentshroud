@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[external network (gateway host-facing bridge)]] - code - docker-compose.secure.yml
+- [[Chatbot Service Dependencies (requirements.txt)]] - code - chatbot/requirements.txt
 
 ## Live Query (requires Dataview plugin)
 

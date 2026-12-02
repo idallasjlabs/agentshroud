@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2166
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_35]] - document - .opencode/agents/i-release-gate.md
-- [[Testing types owned (priority order)_35]] - document - .opencode/agents/i-release-gate.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_4]] - document - .opencode/agents/i-release-gate.md
-- [[i-release-gate_3]] - document - .opencode/agents/i-release-gate.md
+- [[patch-ws-proxy.sh]] - code - docker/scripts/patch-ws-proxy.sh
+- [[patch-ws-proxy.sh script]] - code - docker/scripts/patch-ws-proxy.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill cd_3]] - document - .github/agents/i-cd.agent.md
-- [[i-cd.agent]] - document - .github/agents/i-cd.agent.md
+- [[SOC Models SecurityEvent Tests]] - code - gateway/tests/test_soc_models.py
+- [[SOC ServiceManager Tests (get_logs, module_filter)]] - code - gateway/tests/test_soc_services.py
 
 ## Live Query (requires Dataview plugin)
 

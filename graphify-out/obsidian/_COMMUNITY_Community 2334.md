@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2334
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_loadEgress()]] - code - gateway/soc/static/soc.js
-- [[_renderEgressHistory()]] - code - gateway/soc/static/soc.js
-- [[_renderEgressRules()]] - code - gateway/soc/static/soc.js
-- [[_renderPendingEgress()]] - code - gateway/soc/static/soc.js
+- [[multi-host-test.sh]] - code - scripts/multi-host-test.sh
+- [[multi-host-test.sh script]] - code - scripts/multi-host-test.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,14 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2334
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 917]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-
-## Top bridge nodes
-- [[_loadEgress()]] - degree 7, connects to 3 communities
-- [[_renderEgressHistory()]] - degree 2, connects to 1 community
-- [[_renderPendingEgress()]] - degree 2, connects to 1 community
-- [[_renderEgressRules()]] - degree 2, connects to 1 community

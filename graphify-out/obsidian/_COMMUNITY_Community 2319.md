@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2319
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_empty_dir_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_fresh_file_returns_true()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_old_file_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_stat_error_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIsFresh]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[bspesp-bsp.h stub (playback state test)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
+- [[iot_button.h stub (playback state test)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,13 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2319
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 888]]
-
-## Top bridge nodes
-- [[.test_old_file_returns_false()]] - degree 3, connects to 2 communities
-- [[TestIsFresh]] - degree 5, connects to 1 community
-- [[.test_fresh_file_returns_true()]] - degree 2, connects to 1 community

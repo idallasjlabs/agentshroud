@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill bdd_4]] - document - .omp/agents/i-bdd.md
-- [[i-bdd_2]] - document - .omp/agents/i-bdd.md
+- [[Skill observability_5]] - document - .github/agents/i-observability.agent.md
+- [[i-observability.agent]] - document - .github/agents/i-observability.agent.md
 
 ## Live Query (requires Dataview plugin)
 

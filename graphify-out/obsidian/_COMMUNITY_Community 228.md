@@ -1,44 +1,47 @@
 ---
 type: community
-members: 31
+members: 34
 ---
 
 # Community 228
 
-**Members:** 31 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[delivery_resume_offset()]] - code - firmware/voice-terminal/main/playback_logic.h
-- [[delivery_track_sent_ok()]] - code - firmware/voice-terminal/main/playback_logic.h
-- [[face_set_state()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[face_state_t]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[main()_9]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[playback_gate_should_open()]] - code - firmware/voice-terminal/main/playback_logic.h
-- [[playback_logic.h]] - code - firmware/voice-terminal/main/playback_logic.h
-- [[playback_logic.h (pure END-gateresume math, extracted for host testing)]] - code - firmware/voice-terminal/main/playback_logic.h
-- [[playback_step()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[playback_step() — reproduces tts_task's gate-opendrain branches for testing]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[reset_all()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[stubsaudio.h (host-test stub replacing audio.h constants)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/audio.h
-- [[test_drain_clears_playing_and_returns_idle()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_drain_keeps_face_off_idle_when_retriggered()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_gate_open_sets_speaking_and_tts_playing()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_gate_opens_on_20s_age()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_gate_opens_on_768kb_cap()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_gate_opens_on_reply_complete()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_gate_stays_closed_before_any_cap()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_gate_stays_closed_leaves_state_idle()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_playback_state.c]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_playback_state.c (host-native unit tests, SCRUM-59)]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_resume_offset_first_attempt_is_zero()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_resume_offset_rewinds_8kb()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[test_track_sent_ok_is_monotonic()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[tts_task()]] - code - firmware/voice-terminal/main/app_main.c
-- [[vt_agent_count()_1]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[vt_remote_log()_1]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
-- [[wakeword_set_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
-- [[wakeword_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
-- [[wakeword_tts_stop_clear()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[.__init__()_55]] - code - gateway/proxy/mcp_audit.py
+- [[.__len__()]] - code - gateway/proxy/mcp_audit.py
+- [[._compute_chain_hash()]] - code - gateway/proxy/mcp_audit.py
+- [[.entries()]] - code - gateway/proxy/mcp_audit.py
+- [[.generate_report()]] - code - gateway/proxy/mcp_audit.py
+- [[.get_blocked_entries()]] - code - gateway/proxy/mcp_audit.py
+- [[.get_entries_for_agent()]] - code - gateway/proxy/mcp_audit.py
+- [[.get_entries_for_server()]] - code - gateway/proxy/mcp_audit.py
+- [[.get_entries_for_tool()]] - code - gateway/proxy/mcp_audit.py
+- [[.get_failed_entries()]] - code - gateway/proxy/mcp_audit.py
+- [[.last_hash()]] - code - gateway/proxy/mcp_audit.py
+- [[.log_tool_call()]] - code - gateway/proxy/mcp_audit.py
+- [[.log_tool_result()]] - code - gateway/proxy/mcp_audit.py
+- [[.start_call()]] - code - gateway/proxy/mcp_audit.py
+- [[.test_default_window_is_10k()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_report_total_reflects_all_appended()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_tamper_in_retained_window_detected()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_verify_chain_valid_after_wrap()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_window_capped_at_max_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.total_appended()]] - code - gateway/proxy/mcp_audit.py
+- [[.verify_chain()]] - code - gateway/proxy/mcp_audit.py
+- [[A single MCP tool call audit entry.]] - rationale - gateway/proxy/mcp_audit.py
+- [[Any_26]] - code
+- [[Audit trail for MCP tool calls, integrated with SHA-256 hash chain.]] - rationale - gateway/proxy/mcp_audit.py
+- [[Compute hash chain values. Returns (content_hash, chain_hash).]] - rationale - gateway/proxy/mcp_audit.py
+- [[Generate an MCP audit report summary.]] - rationale - gateway/proxy/mcp_audit.py
+- [[In-memory MCP audit window must be bounded (mirrors AuditChain).]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Log an incoming MCP tool result.]] - rationale - gateway/proxy/mcp_audit.py
+- [[Log an outgoing MCP tool call.]] - rationale - gateway/proxy/mcp_audit.py
+- [[MCPAuditEntry]] - code - gateway/proxy/mcp_audit.py
+- [[MCPAuditTrail]] - code - gateway/proxy/mcp_audit.py
+- [[Record the start time of a tool call for duration tracking.]] - rationale - gateway/proxy/mcp_audit.py
+- [[TestAuditTrailBounded]] - code - gateway/tests/test_mcp_proxy.py
+- [[Verify integrity of the retained MCP audit hash-chain window. Anchors at the…]] - rationale - gateway/proxy/mcp_audit.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,14 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 341]]
-- 4 edges to [[_COMMUNITY_Community 378]]
-- 3 edges to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[tts_task()]] - degree 9, connects to 2 communities
-- [[wakeword_tts_playing()]] - degree 8, connects to 2 communities
-- [[test_playback_state.c]] - degree 18, connects to 1 community
-- [[playback_step()]] - degree 10, connects to 1 community
-- [[reset_all()]] - degree 8, connects to 1 community
+- [[MCPAuditTrail]] - degree 36, connects to 4 communities
+- [[MCPAuditEntry]] - degree 11, connects to 1 community
+- [[TestAuditTrailBounded]] - degree 8, connects to 1 community

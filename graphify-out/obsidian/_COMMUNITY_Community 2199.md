@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2199
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Contact Information]] - document - docs/operations/incident-response.md
-- [[Emergency Contacts_2]] - document - docs/operations/incident-response.md
-- [[External Contacts]] - document - docs/operations/incident-response.md
+- [[.test_telegram_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that Telegram user IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[Contact Information]] - degree 3, connects to 1 community
+- [[.test_telegram_user_id_filtering()]] - degree 2, connects to 1 community

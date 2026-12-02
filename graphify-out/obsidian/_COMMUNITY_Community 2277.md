@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill incident-response_4]] - document - .omp/agents/i-incident-response.md
-- [[i-incident-response_2]] - document - .omp/agents/i-incident-response.md
+- [[Skill value-stream-mapping_5]] - document - .github/agents/i-value-stream-mapping.agent.md
+- [[i-value-stream-mapping.agent]] - document - .github/agents/i-value-stream-mapping.agent.md
 
 ## Live Query (requires Dataview plugin)
 

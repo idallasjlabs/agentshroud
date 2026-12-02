@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2131
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_15]] - document - .cursor/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_15]] - document - .cursor/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_1]] - document - .cursor/agents/i-unit-tdd.md
-- [[i-unit-tdd_1]] - document - .cursor/agents/i-unit-tdd.md
+- [[Skill kaizen_1]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
+- [[hermesskillsi-kaizenSKILL]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,55 +1,47 @@
 ---
 type: community
-members: 42
+members: 34
 ---
 
 # Community 231
 
-**Members:** 42 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[About AgentShroud™]] - document - branding/guidelines/brand-guidelines.md
-- [[AgentShroud Brand Guidelines_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Approval Process]] - document - branding/guidelines/brand-guidelines.md
-- [[Approved Logo Assets for Media]] - document - branding/guidelines/brand-guidelines.md
-- [[Backgrounds]] - document - branding/guidelines/brand-guidelines.md
-- [[Brand Applications]] - document - branding/guidelines/brand-guidelines.md
-- [[Brand Approval Process]] - document - branding/guidelines/brand-guidelines.md
-- [[Brand Identity_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Brand Personality]] - document - branding/guidelines/brand-guidelines.md
-- [[Clear Space]] - document - branding/guidelines/brand-guidelines.md
-- [[Co-Branding Guidelines]] - document - branding/guidelines/brand-guidelines.md
-- [[Color Constraints]] - document - branding/guidelines/brand-guidelines.md
-- [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
-- [[Contact]] - document - branding/guidelines/brand-guidelines.md
-- [[Documentation_3]] - document - branding/guidelines/brand-guidelines.md
-- [[ExternalPartnership Use]] - document - branding/guidelines/brand-guidelines.md
-- [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
-- [[Hierarchy]] - document - branding/guidelines/brand-guidelines.md
-- [[Internal Use]] - document - branding/guidelines/brand-guidelines.md
-- [[Key Facts]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Files_2]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Usage_2]] - document - branding/guidelines/brand-guidelines.md
-- [[Media Contact]] - document - branding/guidelines/brand-guidelines.md
-- [[Minimum Size]] - document - branding/guidelines/brand-guidelines.md
-- [[Mission]] - document - branding/guidelines/brand-guidelines.md
-- [[Placement Rules]] - document - branding/guidelines/brand-guidelines.md
-- [[Presentations]] - document - branding/guidelines/brand-guidelines.md
-- [[Press Kit]] - document - branding/guidelines/brand-guidelines.md
-- [[Principles]] - document - branding/guidelines/brand-guidelines.md
-- [[Print Materials]] - document - branding/guidelines/brand-guidelines.md
-- [[Prohibited Uses]] - document - branding/guidelines/brand-guidelines.md
-- [[Prohibited Uses_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Prohibited Uses_2]] - document - branding/guidelines/brand-guidelines.md
-- [[Readability]] - document - branding/guidelines/brand-guidelines.md
-- [[Social Media_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Typography in Practice]] - document - branding/guidelines/brand-guidelines.md
-- [[Values]] - document - branding/guidelines/brand-guidelines.md
-- [[Vision]] - document - branding/guidelines/brand-guidelines.md
-- [[Voice & Tone_7]] - document - branding/guidelines/brand-guidelines.md
-- [[Website]] - document - branding/guidelines/brand-guidelines.md
-- [[Writing Style]] - document - branding/guidelines/brand-guidelines.md
-- [[brand-guidelines]] - document - branding/guidelines/brand-guidelines.md
+- [[.__init__()_127]] - code - gateway/security/output_schema.py
+- [[._register_default_schema()]] - code - gateway/security/output_schema.py
+- [[.register_schema()]] - code - gateway/security/output_schema.py
+- [[.test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
+- [[.test_default_schema_used_when_unknown()]] - code - gateway/tests/test_output_schema.py
+- [[.test_large_base64_stripped()]] - code - gateway/tests/test_output_schema.py
+- [[.test_output_exceeding_max_length_trimmed()]] - code - gateway/tests/test_output_schema.py
+- [[.test_raw_file_path_stripped()]] - code - gateway/tests/test_output_schema.py
+- [[.test_raw_tool_payload_stripped()]] - code - gateway/tests/test_output_schema.py
+- [[.test_valid_output_passes()]] - code - gateway/tests/test_output_schema.py
+- [[.validate()_2]] - code - gateway/security/output_schema.py
+- [[A custom schema with a stricter max_length is applied correctly.]] - rationale - gateway/tests/test_output_schema.py
+- [[Absolute file paths should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
+- [[Base64 blobs  1 KB encoded (≈ 1370 chars) should be redacted.]] - rationale - gateway/tests/test_output_schema.py
+- [[Definition for a named output schema.]] - rationale - gateway/security/output_schema.py
+- [[JSON tool call payloads should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
+- [[Normal short text should pass without violations.]] - rationale - gateway/tests/test_output_schema.py
+- [[Output Schema Enforcement — C25 Validates and sanitizes outbound agent…]] - rationale - gateway/security/output_schema.py
+- [[Output longer than 100 000 chars should be trimmed.]] - rationale - gateway/tests/test_output_schema.py
+- [[OutputSchemaEnforcer]] - code - gateway/security/output_schema.py
+- [[Register or replace a named schema.]] - rationale - gateway/security/output_schema.py
+- [[Register the built-in default schema.]] - rationale - gateway/security/output_schema.py
+- [[Result of validating output against a schema.]] - rationale - gateway/security/output_schema.py
+- [[SchemaRule]] - code - gateway/security/output_schema.py
+- [[SchemaValidationResult]] - code - gateway/security/output_schema.py
+- [[TestOutputSchemaEnforcer]] - code - gateway/tests/test_output_schema.py
+- [[Tests for OutputSchemaEnforcer (C25).]] - rationale - gateway/tests/test_output_schema.py
+- [[Unknown schema names fall back to 'default'.]] - rationale - gateway/tests/test_output_schema.py
+- [[Validate output against the named schema. Args output The agent response text…]] - rationale - gateway/security/output_schema.py
+- [[Validates outbound responses against structural schemas. Usage enforcer =…]] - rationale - gateway/security/output_schema.py
+- [[enforcer()_2]] - code - gateway/tests/test_output_schema.py
+- [[fixture_97]] - code
+- [[output_schema.py]] - code - gateway/security/output_schema.py
+- [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,13 +51,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 192]]
-- 2 edges to [[_COMMUNITY_Community 976]]
-- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[brand-guidelines]] - degree 7, connects to 2 communities
-- [[AgentShroud Brand Guidelines_1]] - degree 13, connects to 1 community
-- [[Co-Branding Guidelines]] - degree 9, connects to 1 community
-- [[Brand Applications]] - degree 7, connects to 1 community
-- [[Brand Approval Process]] - degree 7, connects to 1 community
+- [[OutputSchemaEnforcer]] - degree 10, connects to 2 communities

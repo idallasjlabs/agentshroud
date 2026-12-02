@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill bdd_5]] - document - .opencode/agents/i-bdd.md
-- [[i-bdd_3]] - document - .opencode/agents/i-bdd.md
+- [[.ompagentsi-kaizen]] - document - .omp/agents/i-kaizen.md
+- [[Skill kaizen_5]] - document - .omp/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2196
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)]] - document - .github/copilot-instructions.md
-- [[Definition of Done]] - document - .github/copilot-instructions.md
-- [[Preferred Workflow]] - document - .github/copilot-instructions.md
+- [[get_activity_summary returns empty by_bot when no log file exists.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)]] - degree 3, connects to 1 community
+- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - degree 2, connects to 1 community

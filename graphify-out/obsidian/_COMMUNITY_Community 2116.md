@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2116
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_21]] - document - .github/agents/i-system-nfr.agent.md
-- [[Testing types owned (priority order)_21]] - document - .github/agents/i-system-nfr.agent.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_2]] - document - .github/agents/i-system-nfr.agent.md
-- [[i-system-nfr.agent]] - document - .github/agents/i-system-nfr.agent.md
+- [[.cursoragentsi-value-stream-mapping]] - document - .cursor/agents/i-value-stream-mapping.md
+- [[Skill value-stream-mapping_3]] - document - .cursor/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 

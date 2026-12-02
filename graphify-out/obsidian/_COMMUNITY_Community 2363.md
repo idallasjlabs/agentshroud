@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_common_tools_not_filtered()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that common English words are not filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[S3 apply-patches.js validates xoxb-xapp- Slack token prefixes]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[S7 apply-patches.js deletes stale channels.slack block when no tokens present]] - concept - tests/startup_smoke/test_bot_boot_static.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2363
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 98]]
-
-## Top bridge nodes
-- [[.test_common_tools_not_filtered()]] - degree 2, connects to 1 community

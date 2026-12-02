@@ -1,44 +1,47 @@
 ---
 type: community
-members: 31
+members: 34
 ---
 
 # Community 227
 
-**Members:** 31 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[ColimaDocker VM Storage Exhaustion]] - concept - reports/upgrade-2026-09-06-prod.md
-- [[Hermes 0.21.5 candidate fails A2A JSON-RPC compat check]] - concept - reports/upgrade-2026-09-24.md
-- [[OpenClaw 2026.10.2 agents.list - agents.entries migration]] - concept - reports/upgrade-2026-10-12.md
-- [[Sunday Upgrade Report 2026-08-30 (0734 first-pass abort)]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[Sunday Upgrade Report 2026-08-30 (final)]] - document - reports/upgrade-2026-08-30.md
-- [[Sunday Upgrade Report 2026-08-30 (local-llms upgrade requested)]] - document - reports/upgrade-2026-08-30-20260830-2010.md
-- [[Sunday Upgrade Report 2026-09-06 (dev-only scoped run)]] - document - reports/upgrade-2026-09-06-dev.md
-- [[Sunday Upgrade Report 2026-09-06 (dev-only, duplicate)]] - document - reports/upgrade-2026-09-06.md
-- [[Sunday Upgrade Report 2026-09-06 (prod read-only, pre-crisis)]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Sunday Upgrade Report 2026-09-14 (dev account)]] - document - reports/upgrade-2026-09-14.md
-- [[Sunday Upgrade Report Hermes-cron Delivery]] - code - scripts/hermes-cron/sunday-upgrade-report.sh
-- [[Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution)]] - concept - reports/upgrade-2026-09-06-prod.md
-- [[_rollback()]] - code - scripts/update-agentshroud.sh
-- [[_run_cleanup()]] - code - scripts/check-vendor-compat.sh
-- [[check-vendor-compat.sh]] - code - scripts/check-vendor-compat.sh
-- [[check-vendor-compat.sh script]] - code - scripts/check-vendor-compat.sh
-- [[check_hermes()]] - code - scripts/check-vendor-compat.sh
-- [[check_openclaw()]] - code - scripts/check-vendor-compat.sh
-- [[fail()_3]] - code - scripts/check-vendor-compat.sh
-- [[op-to-keychain.sh]] - code - scripts/op-to-keychain.sh
-- [[op-to-keychain.sh script]] - code - scripts/op-to-keychain.sh
-- [[pass()_2]] - code - scripts/check-vendor-compat.sh
-- [[restore-backup.sh]] - code - scripts/restore-backup.sh
-- [[restore-backup.sh script]] - code - scripts/restore-backup.sh
-- [[restore_tar_to_volume()]] - code - scripts/restore-backup.sh
-- [[sunday-upgrade.sh (remote-control launcher)]] - code - scripts/sunday-upgrade.sh
-- [[update-agentshroud.sh]] - code - scripts/update-agentshroud.sh
-- [[update-agentshroud.sh script]] - code - scripts/update-agentshroud.sh
-- [[upgrade-2026-09-24]] - document - reports/upgrade-2026-09-24.md
-- [[warn()_2]] - code - scripts/check-vendor-compat.sh
+- [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - rationale - gateway/ingest_api/config.py
+- [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.…]] - rationale - gateway/ingest_api/config.py
+- [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[Path_12]] - code
+- [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.…]] - rationale - gateway/ingest_api/config.py
+- [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[_drive()]] - code - gateway/tests/test_config_hot_reload.py
+- [[_drive()_1]] - code - gateway/tests/test_config_hot_reload.py
+- [[_drive()_2]] - code - gateway/tests/test_config_hot_reload.py
+- [[_fake_mtime()]] - code - gateway/tests/test_config_hot_reload.py
+- [[_load()_1]] - code - gateway/tests/test_config_hot_reload.py
+- [[_on_reload()]] - code - gateway/tests/test_config_hot_reload.py
+- [[_write()]] - code - gateway/tests/test_config_hot_reload.py
+- [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
+- [[config_watcher()]] - code - gateway/ingest_api/config.py
+- [[reload_config()]] - code - gateway/ingest_api/config.py
+- [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
+- [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_field_partition_is_disjoint_and_covers_model()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_reload_applies_valid_change()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_reload_missing_file_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_reload_no_reloadable_field_changed()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_reload_rejects_invalid_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_resolve_config_path_explicit_and_env()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_watcher_ignores_missing_file()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_watcher_reloads_on_mtime_change()]] - code - gateway/tests/test_config_hot_reload.py
+- [[test_watcher_stops_on_event()]] - code - gateway/tests/test_config_hot_reload.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,19 +51,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 420]]
-- 1 edge to [[_COMMUNITY_Community 547]]
-- 1 edge to [[_COMMUNITY_Community 1924]]
-- 1 edge to [[_COMMUNITY_Community 1143]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[upgrade-2026-09-24]] - degree 9, connects to 4 communities
-- [[check-vendor-compat.sh]] - degree 15, connects to 3 communities
-- [[check_openclaw()]] - degree 8, connects to 1 community
-- [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - degree 6, connects to 1 community
-- [[update-agentshroud.sh]] - degree 5, connects to 1 community
+- [[config_watcher()]] - degree 14, connects to 3 communities
+- [[test_config_hot_reload.py]] - degree 23, connects to 2 communities
+- [[reload_config()]] - degree 13, connects to 2 communities
+- [[_load()_1]] - degree 13, connects to 2 communities
+- [[apply_reloadable_config()]] - degree 6, connects to 2 communities

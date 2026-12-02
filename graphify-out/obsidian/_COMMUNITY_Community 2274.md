@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill ci_4]] - document - .omp/agents/i-ci.md
-- [[i-ci_2]] - document - .omp/agents/i-ci.md
+- [[Skill sdlc_5]] - document - .github/agents/i-sdlc.agent.md
+- [[i-sdlc.agent]] - document - .github/agents/i-sdlc.agent.md
 
 ## Live Query (requires Dataview plugin)
 

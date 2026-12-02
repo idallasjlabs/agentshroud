@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2107
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_4]] - document - .agents/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_4]] - document - .agents/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)]] - document - .agents/agents/i-security-scanner.md
-- [[i-security-scanner]] - document - .agents/agents/i-security-scanner.md
+- [[.cursoragentsi-incident-response]] - document - .cursor/agents/i-incident-response.md
+- [[Skill incident-response_4]] - document - .cursor/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

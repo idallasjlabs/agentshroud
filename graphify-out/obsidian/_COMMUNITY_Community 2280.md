@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill observability_4]] - document - .omp/agents/i-observability.md
-- [[i-observability_2]] - document - .omp/agents/i-observability.md
+- [[.ompagentsi-agile]] - document - .omp/agents/i-agile.md
+- [[Skill agile_6]] - document - .omp/agents/i-agile.md
 
 ## Live Query (requires Dataview plugin)
 

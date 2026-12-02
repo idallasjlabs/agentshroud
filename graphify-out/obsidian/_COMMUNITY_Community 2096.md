@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2096
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_34]] - document - .agents/skills/sec-offense/README.md
-- [[README_34]] - document - .agents/skills/sec-offense/README.md
-- [[Red Team Adversarial Tester (SEC-OFFENSE)]] - document - .agents/skills/sec-offense/README.md
-- [[Related Skills_40]] - document - .agents/skills/sec-offense/README.md
-- [[Usage_40]] - document - .agents/skills/sec-offense/README.md
+- [[.gitguardian.yaml — ggshield CLI secret scanning allowlist config]] - document - .gitguardian.yaml
+- [[GitGuardian ignored-paths + ignored-matches for synthetic test fixtures]] - concept - .gitguardian.yaml
 
 ## Live Query (requires Dataview plugin)
 

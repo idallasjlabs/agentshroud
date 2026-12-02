@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2036
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[03-threat-model]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[1. Trust boundaries]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[2. Threats, controls, tests and residual risk]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[3. Taxonomy corrections versus the brief]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[4. Mutation evidence (2026-11-09)]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[5. Defects found while building]] - document - docs/inbound-mcp-edge/03-threat-model.md
-- [[Inbound MCP Edge — Threat Model]] - document - docs/inbound-mcp-edge/03-threat-model.md
+- [[goplaces]] - document - skills/openclaw/goplaces/SKILL.md
+- [[goplaces CLI]] - concept - skills/openclaw/goplaces/SKILL.md
+- [[goplacesSKILL]] - document - skills/openclaw/goplaces/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill value-stream-mapping_4]] - document - .omp/agents/i-value-stream-mapping.md
-- [[i-value-stream-mapping_2]] - document - .omp/agents/i-value-stream-mapping.md
+- [[.ompagentsi-devsecops]] - document - .omp/agents/i-devsecops.md
+- [[Skill devsecops_5]] - document - .omp/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

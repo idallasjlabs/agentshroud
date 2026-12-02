@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2117
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_22]] - document - .github/agents/i-test-architect.agent.md
-- [[Testing types owned (priority order)_22]] - document - .github/agents/i-test-architect.agent.md
-- [[i-test-architect — Test architect (planning)_2]] - document - .github/agents/i-test-architect.agent.md
-- [[i-test-architect.agent]] - document - .github/agents/i-test-architect.agent.md
+- [[email_helper.sh]] - code - docker/bots/hermes/email_helper.sh
+- [[email_helper.sh script]] - code - docker/bots/hermes/email_helper.sh
 
 ## Live Query (requires Dataview plugin)
 
