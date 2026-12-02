@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-ti/SKILL.md"
+source_file: "docker/config/hermes/skills/i-tdd/SKILL.md"
 type: "document"
-community: "Community 423"
-location: "L23"
+community: "Community 994"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/Community_994
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_6]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_423
+#graphify/document #graphify/EXTRACTED #community/Community_994

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".github/agents/i-bs.agent.md"
 type: "document"
-community: "Community 1034"
-location: "L22"
+community: "Community 671"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1034
+  - community/Community_671
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Writer (TW)_7]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1034
+#graphify/document #graphify/EXTRACTED #community/Community_671

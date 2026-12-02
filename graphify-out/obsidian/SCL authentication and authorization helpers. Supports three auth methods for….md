@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "rationale"
-community: "test_soc_realtime_coverage.py"
+community: "Community 5"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_5
 ---
 
 # SCL authentication and authorization helpers. Supports three auth methods for…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[socauth.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

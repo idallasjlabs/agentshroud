@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-sec-defense/SKILL.md"
 type: "concept"
-community: "agentshroud-blueteam/SKILL.md"
+community: "Community 334"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/agentshroud-blueteam/SKILLmd
+  - community/Community_334
 ---
 
 # STPA-Sec Methodology
@@ -15,4 +15,4 @@ tags:
 - [[Red Team Assessment Plan (Steve Hay Plan, Red Team copy)]] - `references` [EXTRACTED]
 - [[agentshroud-blueteamSKILL]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd
+#graphify/concept #graphify/EXTRACTED #community/Community_334

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 2"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_2
 ---
 
 # SHA-256 hash of content string Args: content: Text to hash Returns: Hexadecimal…
 
 ## Connections
-- [[dot-_hash_content()]] - `rationale_for` [EXTRACTED]
+- [[._hash_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

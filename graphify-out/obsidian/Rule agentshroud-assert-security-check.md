@@ -1,11 +1,11 @@
 ---
 source_file: ".semgrep.yml"
 type: "concept"
-community: "AgentShroud Semgrep SAST Configuration"
+community: "Community 810"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Semgrep_SAST_Configuration
+  - community/Community_810
 ---
 
 # Rule: agentshroud-assert-security-check
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Semgrep SAST Configuration]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Semgrep_SAST_Configuration
+#graphify/concept #graphify/EXTRACTED #community/Community_810

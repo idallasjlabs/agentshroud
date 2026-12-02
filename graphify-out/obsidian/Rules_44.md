@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ti.md"
+source_file: ".opencode/agents/i-ui.md"
 type: "document"
-community: "Community 898"
-location: "L25"
+community: "Community 411"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_898
+  - community/Community_411
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_5]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_898
+#graphify/document #graphify/EXTRACTED #community/Community_411

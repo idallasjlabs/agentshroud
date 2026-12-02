@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mm.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
-community: "Community 662"
-location: "L29"
+community: "Community 365"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/Community_365
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_662
+#graphify/document #graphify/EXTRACTED #community/Community_365

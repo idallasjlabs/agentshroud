@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPIIDetection"
+community: "Community 166"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/Community_166
 ---
 
 # SSN without dashes: 123456789 — Presidio+spaCy only (regex needs dashes).
 
 ## Connections
-- [[dot-test_ssn_no_dashes()]] - `rationale_for` [EXTRACTED]
+- [[.test_ssn_no_dashes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_166

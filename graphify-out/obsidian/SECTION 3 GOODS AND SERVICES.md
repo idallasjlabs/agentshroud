@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_TRADEMARK_APPLICATION.md"
 type: "document"
-community: "AGENTSHROUD standard character mark"
+community: "Community 1564"
 location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AGENTSHROUD_standard_character_mark
+  - community/Community_1564
 ---
 
 # SECTION 3: GOODS AND SERVICES
@@ -16,4 +16,4 @@ tags:
 - [[Class 42 — Software as a Service (SaaS)]] - `contains` [EXTRACTED]
 - [[Class 9 — Computer Software]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AGENTSHROUD_standard_character_mark
+#graphify/document #graphify/EXTRACTED #community/Community_1564

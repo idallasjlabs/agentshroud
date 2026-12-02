@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tdd.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Community 1537"
-location: "L24"
+community: "Community 372"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1537
+  - community/Community_372
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1537
+#graphify/document #graphify/EXTRACTED #community/Community_372

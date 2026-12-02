@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sad.agent.md"
+source_file: "docker/config/hermes/skills/i-sad/SKILL.md"
 type: "document"
-community: "Community 1294"
-location: "L29"
+community: "Community 848"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1294
+  - community/Community_848
 ---
 
 # SECTION 2 — COMPLETE FILE & DIRECTORY MAP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1294
+#graphify/document #graphify/EXTRACTED #community/Community_848

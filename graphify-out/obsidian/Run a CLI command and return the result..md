@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "Community 106"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_106
 ---
 
 # Run a CLI command and return the result.
 
 ## Connections
-- [[dot-_run()_3]] - `rationale_for` [EXTRACTED]
+- [[._run()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_106

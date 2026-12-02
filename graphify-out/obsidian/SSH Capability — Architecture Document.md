@@ -1,22 +1,22 @@
 ---
 source_file: "docs/ssh-capability.md"
 type: "document"
-community: "Community 703"
+community: "Community 858"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_703
+  - community/Community_858
 ---
 
 # SSH Capability — Architecture Document
 
 ## Connections
-- [[Architecture_11]] - `contains` [EXTRACTED]
+- [[Architecture_10]] - `contains` [EXTRACTED]
 - [[Components_1]] - `contains` [EXTRACTED]
-- [[Overview_23]] - `contains` [EXTRACTED]
+- [[Overview_26]] - `contains` [EXTRACTED]
 - [[Request Flow]] - `contains` [EXTRACTED]
+- [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
 - [[Security Layers]] - `contains` [EXTRACTED]
-- [[ssh-capability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_703
+#graphify/document #graphify/EXTRACTED #community/Community_858

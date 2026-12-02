@@ -1,13 +1,13 @@
 ---
 source_file: ".agents/skills/i-sre/SKILL.md"
 type: "document"
-community: "SRE Practices"
+community: "Community 2379"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SRE_Practices
+  - community/Community_2379
 ---
 
 # SRE Practices
 
-#graphify/document #graphify/EXTRACTED #community/SRE_Practices
+#graphify/document #graphify/EXTRACTED #community/Community_2379

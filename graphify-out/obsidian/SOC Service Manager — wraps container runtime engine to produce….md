@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "services.py"
+community: "Community 49"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/servicespy
+  - community/Community_49
 ---
 
 # SOC Service Manager — wraps container runtime engine to produce…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[services.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/servicespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_49

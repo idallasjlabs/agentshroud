@@ -1,19 +1,17 @@
 ---
-source_file: "SECURITY.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "AgentShroud™ README"
-location: "L1"
+community: "Community 1457"
+location: "L971"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_README
+  - community/Community_1457
 ---
 
-# SECURITY.md
+# Security
 
 ## Connections
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
-- [[AgentShroud™ Security Policy]] - `contains` [EXTRACTED]
-- [[CONTRIBUTING_1]] - `references` [EXTRACTED]
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_README
+#graphify/document #graphify/EXTRACTED #community/Community_1457
