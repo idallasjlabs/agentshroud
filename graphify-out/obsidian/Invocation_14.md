@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-hdev.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 871"
-location: "L26"
+community: "Community 472"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_871
+  - community/Community_472
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)_4]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_871
+#graphify/document #graphify/EXTRACTED #community/Community_472

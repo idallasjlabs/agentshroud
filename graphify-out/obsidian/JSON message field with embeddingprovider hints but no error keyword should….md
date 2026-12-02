@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "_make_sanitizer"
+community: "Community 53"
 location: "L1556"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/Community_53
 ---
 
 # JSON message field with embedding/provider hints but no error keyword should…
 
 ## Connections
-- [[dot-test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - `rationale_for` [EXTRACTED]
+- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_53

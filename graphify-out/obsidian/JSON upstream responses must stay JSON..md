@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "app"
+community: "Community 1594"
 location: "L268"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_1594
 ---
 
 # JSON upstream responses must stay JSON.
 
 ## Connections
-- [[dot-test_google_proxy_json_body_passthrough()]] - `rationale_for` [EXTRACTED]
+- [[.test_google_proxy_json_body_passthrough()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/Community_1594

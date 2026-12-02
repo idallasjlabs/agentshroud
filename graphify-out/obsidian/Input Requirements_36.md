@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mnemosyne.agent.md"
+source_file: ".cursor/agents/mnemosyne.md"
 type: "document"
-community: "Community 1981"
-location: "L25"
+community: "Community 1368"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1981
+  - community/Community_1368
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1981
+#graphify/document #graphify/EXTRACTED #community/Community_1368

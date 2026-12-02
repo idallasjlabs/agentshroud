@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/slack/SKILL.md"
 type: "document"
-community: "Actions"
+community: "Community 728"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Actions
+  - community/Community_728
 ---
 
 # Inputs to collect
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Slack Actions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Actions
+#graphify/document #graphify/EXTRACTED #community/Community_728

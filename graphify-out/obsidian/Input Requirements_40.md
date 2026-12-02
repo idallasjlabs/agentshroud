@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/apollo.md"
+source_file: "docker/config/openclaw/skills/i-oracle/SKILL.md"
 type: "document"
-community: "Community 1405"
-location: "L128"
+community: "Community 1379"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1405
+  - community/Community_1379
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1405
+#graphify/document #graphify/EXTRACTED #community/Community_1379

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 2070"
-location: "L175"
+community: "Community 284"
+location: "L176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2070
+  - community/Community_284
 ---
 
 # Infrastructure You Must Know
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FY26 Cost Reduction Context_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2070
+#graphify/document #graphify/EXTRACTED #community/Community_284

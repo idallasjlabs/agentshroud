@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
+source_file: ".cursor/agents/socrates.md"
 type: "document"
-community: "Community 812"
-location: "L21"
+community: "Community 690"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/Community_690
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_10]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_812
+#graphify/document #graphify/EXTRACTED #community/Community_690

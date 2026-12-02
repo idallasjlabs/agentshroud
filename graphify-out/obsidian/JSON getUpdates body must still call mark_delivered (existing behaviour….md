@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestReplayBufferOffsetParsing"
+community: "Community 718"
 location: "L4655"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestReplayBufferOffsetParsing
+  - community/Community_718
 ---
 
 # JSON getUpdates body must still call mark_delivered (existing behaviour…
 
 ## Connections
-- [[dot-test_json_body_still_calls_mark_delivered()]] - `rationale_for` [EXTRACTED]
+- [[.test_json_body_still_calls_mark_delivered()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestReplayBufferOffsetParsing
+#graphify/rationale #graphify/EXTRACTED #community/Community_718

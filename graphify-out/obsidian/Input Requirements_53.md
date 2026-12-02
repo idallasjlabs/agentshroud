@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "Community 1921"
-location: "L21"
+community: "Community 695"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1921
+  - community/Community_695
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1921
+#graphify/document #graphify/EXTRACTED #community/Community_695

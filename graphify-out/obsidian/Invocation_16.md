@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-crpr.md"
+source_file: ".cursor/agents/i-hdev.md"
 type: "document"
-community: "Community 1335"
-location: "L19"
+community: "Community 477"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_477
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_5]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1335
+#graphify/document #graphify/EXTRACTED #community/Community_477

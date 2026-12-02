@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Job details"
+community: "Community 311"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Job_details
+  - community/Community_311
 ---
 
 # Job details
@@ -44,4 +44,4 @@ tags:
 - [[Weekly job-log cleanup]] - `contains` [EXTRACTED]
 - [[jira-weekly-review]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Job_details
+#graphify/document #graphify/EXTRACTED #community/Community_311

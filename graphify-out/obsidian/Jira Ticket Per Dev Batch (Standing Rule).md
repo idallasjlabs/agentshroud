@@ -1,14 +1,14 @@
 ---
 source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
 type: "rationale"
-community: "Jira Ticket Per Dev Batch (Standing Rule)"
+community: "Community 2527"
 location: "lines 70-101"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Jira_Ticket_Per_Dev_Batch_Standing_Rule
+  - community/Community_2527
 ---
 
 # Jira Ticket Per Dev Batch (Standing Rule)
 
-#graphify/rationale #graphify/EXTRACTED #community/Jira_Ticket_Per_Dev_Batch_Standing_Rule
+#graphify/rationale #graphify/EXTRACTED #community/Community_2527

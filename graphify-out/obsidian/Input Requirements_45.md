@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/hermes.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 1995"
+community: "Community 1430"
 location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1995
+  - community/Community_1430
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1995
+#graphify/document #graphify/EXTRACTED #community/Community_1430

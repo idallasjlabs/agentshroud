@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: ".github/agents/i-oracle.agent.md"
 type: "document"
-community: "Community 1920"
-location: "L21"
+community: "Community 1426"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1920
+  - community/Community_1426
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1920
+#graphify/document #graphify/EXTRACTED #community/Community_1426

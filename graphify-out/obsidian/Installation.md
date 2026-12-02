@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Installation"
+community: "Community 1764"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Installation
+  - community/Community_1764
 ---
 
 # Installation
@@ -18,4 +18,4 @@ tags:
 - [[macOS  Linux]] - `contains` [EXTRACTED]
 - [[npm (Cross-platform)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Installation
+#graphify/document #graphify/EXTRACTED #community/Community_1764

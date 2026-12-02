@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md"
 type: "document"
-community: "AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap"
+community: "Community 1532"
 location: "L246"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v080__25-Domain_Prompt_Injection_Defense_Assessment__Roadmap
+  - community/Community_1532
 ---
 
 # Item 3: LLM Proxy User Identity Propagation — **DONE (v0.8.0)**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DELIVERABLE 3 — v0.8.0 Implementation Items]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__25-Domain_Prompt_Injection_Defense_Assessment__Roadmap
+#graphify/document #graphify/EXTRACTED #community/Community_1532

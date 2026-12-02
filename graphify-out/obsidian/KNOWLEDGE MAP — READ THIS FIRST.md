@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "copilot-instructions.md"
+community: "Community 1514"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/copilot-instructionsmd
+  - community/Community_1514
 ---
 
 # KNOWLEDGE MAP — READ THIS FIRST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CLAUDE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/copilot-instructionsmd
+#graphify/document #graphify/EXTRACTED #community/Community_1514
