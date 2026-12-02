@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # put
@@ -19,4 +19,4 @@ tags:
 - [[set_user_role()]] - `references` [EXTRACTED]
 - [[update_display_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

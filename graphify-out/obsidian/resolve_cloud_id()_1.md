@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "code"
-community: "jira_dev_ticket.py"
+community: "Community 170"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_dev_ticketpy
+  - community/Community_170
 ---
 
 # resolve_cloud_id()
@@ -17,4 +17,4 @@ tags:
 - [[fetch_credentials()]] - `calls` [EXTRACTED]
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/Community_170

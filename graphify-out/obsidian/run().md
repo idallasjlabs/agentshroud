@@ -1,19 +1,19 @@
 ---
 source_file: "docs/planning/reviews/enforcement-audit-script.py"
 type: "code"
-community: "run"
+community: "Community 54"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_54
 ---
 
 # run()
 
 ## Connections
-- [[dot-add_protected_content()]] - `indirect_call` [INFERRED]
-- [[dot-scan_outbound()]] - `indirect_call` [INFERRED]
+- [[.add_protected_content()]] - `indirect_call` [INFERRED]
+- [[.scan_outbound()]] - `indirect_call` [INFERRED]
 - [[Action]] - `uses` [INFERRED]
 - [[ApprovalHardening]] - `calls` [EXTRACTED]
 - [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[ok()]] - `calls` [EXTRACTED]
 - [[warn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/Community_54

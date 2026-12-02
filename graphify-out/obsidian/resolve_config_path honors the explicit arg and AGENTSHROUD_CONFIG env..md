@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "Community 227"
 location: "L266"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_227
 ---
 
 # resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resolve_config_path_explicit_and_env()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_227

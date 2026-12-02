@@ -1,22 +1,22 @@
 ---
 source_file: "scripts/verify-proxy.sh"
 type: "code"
-community: "verify-proxy.sh"
+community: "Community 630"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify-proxysh
+  - community/Community_630
 ---
 
 # run_canary()
 
 ## Connections
-- [[fail()_7]] - `calls` [EXTRACTED]
+- [[fail()_6]] - `calls` [EXTRACTED]
 - [[info()_2]] - `calls` [EXTRACTED]
-- [[pass()_5]] - `calls` [EXTRACTED]
+- [[pass()_4]] - `calls` [EXTRACTED]
 - [[run_full()]] - `calls` [EXTRACTED]
 - [[verify-proxy.sh]] - `defines` [EXTRACTED]
 - [[verify-proxy.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify-proxysh
+#graphify/code #graphify/EXTRACTED #community/Community_630

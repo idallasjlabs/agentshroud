@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "TestUpstreamAlertDedup"
+community: "Community 1238"
 location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestUpstreamAlertDedup
+  - community/Community_1238
 ---
 
 # read()
 
 ## Connections
-- [[dot-test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
+- [[.test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup
+#graphify/code #graphify/EXTRACTED #community/Community_1238

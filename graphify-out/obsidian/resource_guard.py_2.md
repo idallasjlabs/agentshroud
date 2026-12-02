@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/resource_guard.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 707"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_707
 ---
 
 # resource_guard.py
@@ -19,7 +19,7 @@ tags:
 - [[Purpose_194]] - `contains` [EXTRACTED]
 - [[Related_57]] - `contains` [EXTRACTED]
 - [[Responsibilities_57]] - `contains` [EXTRACTED]
-- [[Threat Model_27]] - `contains` [EXTRACTED]
+- [[Threat Model_26]] - `contains` [EXTRACTED]
 - [[resource_guard.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_707

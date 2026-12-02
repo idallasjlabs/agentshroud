@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/preflight-check.sh"
 type: "code"
-community: "verify-proxy.sh"
+community: "Community 630"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify-proxysh
+  - community/Community_630
 ---
 
 # preflight-check.sh script
 
 ## Connections
-- [[check()_15]] - `calls` [EXTRACTED]
+- [[check()_14]] - `calls` [EXTRACTED]
 - [[preflight-check.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify-proxysh
+#graphify/code #graphify/EXTRACTED #community/Community_630

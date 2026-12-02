@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.sh"
 type: "code"
-community: "deployment-mode.sh"
+community: "Community 902"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deployment-modesh
+  - community/Community_902
 ---
 
 # run_test()
@@ -16,4 +16,4 @@ tags:
 - [[scriptssmoke.sh]] - `defines` [EXTRACTED]
 - [[smoke.sh script_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deployment-modesh
+#graphify/code #graphify/EXTRACTED #community/Community_902

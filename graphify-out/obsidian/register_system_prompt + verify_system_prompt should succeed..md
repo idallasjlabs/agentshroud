@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "prompt_guard.py"
+community: "Community 6"
 location: "L180"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_6
 ---
 
 # register_system_prompt + verify_system_prompt should succeed.
 
 ## Connections
-- [[dot-test_register_and_verify()]] - `rationale_for` [EXTRACTED]
+- [[.test_register_and_verify()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

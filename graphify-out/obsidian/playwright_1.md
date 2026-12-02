@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/browser-fetch/skill.json"
 type: "concept"
-community: "skill.json"
+community: "Community 900"
 location: "L41"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/skilljson
+  - community/Community_900
 ---
 
 # playwright
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[skill.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/skilljson
+#graphify/concept #graphify/EXTRACTED #community/Community_900

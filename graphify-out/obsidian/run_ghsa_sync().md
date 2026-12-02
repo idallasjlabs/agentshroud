@@ -1,22 +1,22 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "sync-cve-registry.py"
+community: "Community 64"
 location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/Community_64
 ---
 
 # run_ghsa_sync()
 
 ## Connections
-- [[Path_70]] - `references` [EXTRACTED]
+- [[Path_51]] - `references` [EXTRACTED]
 - [[Run the GHSA pipeline for EVERY registered agent, each on its OWN path. Returns…]] - `rationale_for` [EXTRACTED]
 - [[list_cve_agents()]] - `calls` [EXTRACTED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[main()_34]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 - [[sync_agent_ghsa()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/code #graphify/EXTRACTED #community/Community_64

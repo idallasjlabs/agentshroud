@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "test_cross_bot_trust_ledger.py"
+community: "Community 10"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cross_bot_trust_ledgerpy
+  - community/Community_10
 ---
 
 # policy()
@@ -18,4 +18,4 @@ tags:
 - [[fixture_33]] - `references` [EXTRACTED]
 - [[test_cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy
+#graphify/code #graphify/EXTRACTED #community/Community_10

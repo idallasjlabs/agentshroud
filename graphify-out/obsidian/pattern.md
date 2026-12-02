@@ -1,17 +1,16 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: ""
 type: "code"
-community: "properties"
-location: "L9"
+community: "Community 85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/properties
+  - community/Community_85
 ---
 
-# pattern
+# Pattern
 
 ## Connections
-- [[vendor]] - `contains` [EXTRACTED]
+- [[._create_detection_patterns()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/properties
+#graphify/code #graphify/EXTRACTED #community/Community_85

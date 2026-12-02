@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/run-integration.sh"
 type: "code"
-community: "run-integration.sh"
+community: "Community 2340"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run-integrationsh
+  - community/Community_2340
 ---
 
 # run-integration.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run-integration.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run-integrationsh
+#graphify/code #graphify/EXTRACTED #community/Community_2340

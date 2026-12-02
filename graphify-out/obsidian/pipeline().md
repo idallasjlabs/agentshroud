@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 7"
 location: "L67"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_e2e_watchtowerpy
+  - community/Community_7
 ---
 
 # pipeline()
@@ -20,4 +20,4 @@ tags:
 - [[fixture_17]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/INFERRED #community/Community_7

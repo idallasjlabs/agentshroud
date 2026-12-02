@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/resolve_model.py"
 type: "code"
-community: "test_hermes_model_resolver.py"
+community: "Community 104"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_model_resolverpy
+  - community/Community_104
 ---
 
 # resolve_model.py
@@ -20,4 +20,4 @@ tags:
 - [[resolve_model()]] - `contains` [EXTRACTED]
 - [[strip_provider_prefix()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy
+#graphify/code #graphify/EXTRACTED #community/Community_104

@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "run_multi_host"
+community: "Community 1028"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_multi_host
+  - community/Community_1028
 ---
 
 # run_multi_host()
 
 ## Connections
-- [[dot-test_all_pass()]] - `calls` [EXTRACTED]
-- [[dot-test_empty_host_list_is_not_ok()]] - `calls` [EXTRACTED]
-- [[dot-test_mixed_pass_fail_unreachable()]] - `calls` [EXTRACTED]
-- [[dot-test_on_host_callback_invoked_per_host()]] - `calls` [EXTRACTED]
-- [[dot-test_output_tail_is_truncated()]] - `calls` [EXTRACTED]
-- [[dot-test_runner_exception_marks_unreachable()]] - `calls` [EXTRACTED]
+- [[.test_all_pass()]] - `calls` [EXTRACTED]
+- [[.test_empty_host_list_is_not_ok()]] - `calls` [EXTRACTED]
+- [[.test_mixed_pass_fail_unreachable()]] - `calls` [EXTRACTED]
+- [[.test_on_host_callback_invoked_per_host()]] - `calls` [EXTRACTED]
+- [[.test_output_tail_is_truncated()]] - `calls` [EXTRACTED]
+- [[.test_runner_exception_marks_unreachable()]] - `calls` [EXTRACTED]
 - [[HostResult]] - `calls` [EXTRACTED]
 - [[HostRunner]] - `references` [EXTRACTED]
 - [[MultiHostResult]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[tail()]] - `calls` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_multi_host
+#graphify/code #graphify/EXTRACTED #community/Community_1028
