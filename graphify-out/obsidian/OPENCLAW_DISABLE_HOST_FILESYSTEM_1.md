@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md"
 type: "document"
-community: "OPENCLAW_SANDBOX_MODE"
+community: "Community 870"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OPENCLAW_SANDBOX_MODE
+  - community/Community_870
 ---
 
 # OPENCLAW_DISABLE_HOST_FILESYSTEM
@@ -19,4 +19,4 @@ tags:
 - [[Set In_1]] - `contains` [EXTRACTED]
 - [[Value_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OPENCLAW_SANDBOX_MODE
+#graphify/document #graphify/EXTRACTED #community/Community_870

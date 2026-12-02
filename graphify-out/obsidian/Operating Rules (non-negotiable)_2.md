@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 259"
-location: "L28"
+community: "Community 256"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_256
 ---
 
 # Operating Rules (Non-Negotiable)
@@ -20,4 +20,4 @@ tags:
 - [[Rule 5 Safe Tagging_2]] - `contains` [EXTRACTED]
 - [[Rule 6 Never Delete Automatically_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_259
+#graphify/document #graphify/EXTRACTED #community/Community_256

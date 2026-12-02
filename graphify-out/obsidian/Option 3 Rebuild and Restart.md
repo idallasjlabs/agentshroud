@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "Crash Recovery"
+community: "Community 660"
 location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/Community_660
 ---
 
 # Option 3: Rebuild and Restart
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Recovery Procedures]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_660

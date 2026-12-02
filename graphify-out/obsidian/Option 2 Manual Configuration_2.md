@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
+community: "Community 200"
 location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+  - community/Community_200
 ---
 
 # Option 2: Manual Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Configure New Profile_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+#graphify/document #graphify/EXTRACTED #community/Community_200

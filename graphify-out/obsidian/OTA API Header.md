@@ -1,13 +1,13 @@
 ---
 source_file: "firmware/voice-terminal/main/ota.h"
 type: "code"
-community: "OTA API Header"
+community: "Community 2626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OTA_API_Header
+  - community/Community_2626
 ---
 
 # OTA API Header
 
-#graphify/code #graphify/EXTRACTED #community/OTA_API_Header
+#graphify/code #graphify/EXTRACTED #community/Community_2626

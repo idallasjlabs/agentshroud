@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/oauth_security.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 771"
 location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_771
 ---
 
 # OAuthSecurityValidator.create_consent_cookie(client_id, scopes, user_id)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_40]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_771

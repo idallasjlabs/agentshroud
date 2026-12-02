@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pr.agent.md"
+source_file: ".agents/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 1953"
-location: "L17"
+community: "Community 603"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1953
+  - community/Community_603
 ---
 
 # Objective
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_3]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1953
+#graphify/document #graphify/EXTRACTED #community/Community_603

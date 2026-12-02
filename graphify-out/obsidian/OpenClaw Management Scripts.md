@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/README.md"
 type: "document"
-community: "OpenClaw Management Scripts"
+community: "Community 291"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Management_Scripts
+  - community/Community_291
 ---
 
 # OpenClaw Management Scripts
@@ -16,8 +16,8 @@ tags:
 - [[Direct Docker Commands]] - `contains` [EXTRACTED]
 - [[File Locations_1]] - `contains` [EXTRACTED]
 - [[Quick Reference_13]] - `contains` [EXTRACTED]
-- [[Security Notes_4]] - `contains` [EXTRACTED]
-- [[Troubleshooting_39]] - `contains` [EXTRACTED]
+- [[Security Notes_3]] - `contains` [EXTRACTED]
+- [[Troubleshooting_38]] - `contains` [EXTRACTED]
 - [[check-status.sh_1]] - `contains` [EXTRACTED]
 - [[devices.sh_1]] - `contains` [EXTRACTED]
 - [[dockerscripts README]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[set-model.sh_1]] - `contains` [EXTRACTED]
 - [[telegram.sh_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts
+#graphify/document #graphify/EXTRACTED #community/Community_291

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
+source_file: "docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt"
 type: "document"
-community: "Job details"
-location: "L254"
+community: "Community 1287"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Job_details
+  - community/Community_1287
 ---
 
-# OMLX MoE Streaming Health Check
+# oMLX MoE Streaming Health Check
 
 ## Connections
-- [[Job details]] - `contains` [EXTRACTED]
+- [[MoE (Mixture-of-Experts) Streaming Inference]] - `references` [EXTRACTED]
+- [[oMLX (local model backend)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Job_details
+#graphify/document #graphify/EXTRACTED #community/Community_1287

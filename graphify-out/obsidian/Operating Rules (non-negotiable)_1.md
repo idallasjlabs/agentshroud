@@ -1,17 +1,23 @@
 ---
-source_file: ".agents/skills/sf/SKILL.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L51"
+community: "Community 254"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_254
 ---
 
-# Operating Rules (non-negotiable)
+# Operating Rules (Non-Negotiable)
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_1]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_1]] - `contains` [EXTRACTED]
+- [[Rule 1 All Regions, Every Time_1]] - `contains` [EXTRACTED]
+- [[Rule 2 Default Read-Only_1]] - `contains` [EXTRACTED]
+- [[Rule 3 Script Everything_1]] - `contains` [EXTRACTED]
+- [[Rule 4 Evidence-First Recommendations_1]] - `contains` [EXTRACTED]
+- [[Rule 5 Safe Tagging_1]] - `contains` [EXTRACTED]
+- [[Rule 6 Never Delete Automatically_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_254

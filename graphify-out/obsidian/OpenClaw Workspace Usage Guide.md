@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "OpenClaw Workspace Usage Guide"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Workspace_Usage_Guide
+  - community/Community_169
 ---
 
 # OpenClaw Workspace Usage Guide
@@ -19,11 +19,11 @@ tags:
 - [[Integration with Bot]] - `contains` [EXTRACTED]
 - [[Quick Reference_3]] - `contains` [EXTRACTED]
 - [[Summary_19]] - `contains` [EXTRACTED]
-- [[Troubleshooting_5]] - `contains` [EXTRACTED]
+- [[Troubleshooting_4]] - `contains` [EXTRACTED]
 - [[WORKSPACE_USAGE]] - `contains` [EXTRACTED]
 - [[What is the Workspace]] - `contains` [EXTRACTED]
 - [[Why Docker Volume vs Bind Mount]] - `contains` [EXTRACTED]
 - [[Workspace Organization Tips]] - `contains` [EXTRACTED]
 - [[Workspace Size]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_169

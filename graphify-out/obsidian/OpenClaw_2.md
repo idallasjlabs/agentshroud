@@ -1,13 +1,16 @@
 ---
-source_file: "docs/project/glossary.md"
+source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "OpenClaw"
+community: "Community 647"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenClaw
+  - community/Community_647
 ---
 
 # OpenClaw
 
-#graphify/concept #graphify/EXTRACTED #community/OpenClaw
+## Connections
+- [[hermesSOUL]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Community_647

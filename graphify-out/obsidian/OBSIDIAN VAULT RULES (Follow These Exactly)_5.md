@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sav.md"
+source_file: ".github/agents/i-sav.agent.md"
 type: "document"
-community: "Community 412"
-location: "L15"
+community: "Community 326"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_326
 ---
 
 # OBSIDIAN VAULT RULES (Follow These Exactly)
@@ -18,4 +18,4 @@ tags:
 - [[Tags_5]] - `contains` [EXTRACTED]
 - [[YAML Frontmatter_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_326

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 50"
 location: "L1007"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_50
 ---
 
 # OpenClaw and Hermes are processed on fully separate paths; one failing never…
 
 ## Connections
-- [[dot-test_all_agents_runs_each_independently_and_isolates_failure()]] - `rationale_for` [EXTRACTED]
+- [[.test_all_agents_runs_each_independently_and_isolates_failure()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

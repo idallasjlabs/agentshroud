@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Credential Security Policy"
+community: "Community 421"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Credential_Security_Policy
+  - community/Community_421
 ---
 
 # Option 1: Gateway-Level Filtering (Recommended)
@@ -15,4 +15,4 @@ tags:
 - [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Implementation Strategy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy
+#graphify/document #graphify/EXTRACTED #community/Community_421
