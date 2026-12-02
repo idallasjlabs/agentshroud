@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "rationale"
-community: "OutputSchemaEnforcer"
+community: "Community 231"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_231
 ---
 
 # Register the built-in default schema.
 
 ## Connections
-- [[dot-_register_default_schema()]] - `rationale_for` [EXTRACTED]
+- [[._register_default_schema()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_231

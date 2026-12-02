@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "_mock_forward"
+community: "Community 212"
 location: "L2156"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_mock_forward
+  - community/Community_212
 ---
 
 # Repeated NO_REPLY payloads should still return deterministic non-empty replies.
 
 ## Connections
-- [[dot-test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - `rationale_for` [EXTRACTED]
+- [[.test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_mock_forward
+#graphify/rationale #graphify/EXTRACTED #community/Community_212

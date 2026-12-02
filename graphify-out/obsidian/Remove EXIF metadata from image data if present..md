@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "MetadataGuard"
+community: "Community 61"
 location: "L141"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/Community_61
 ---
 
 # Remove EXIF metadata from image data if present.
 
 ## Connections
-- [[dot-sanitize_image_metadata()]] - `rationale_for` [EXTRACTED]
+- [[.sanitize_image_metadata()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MetadataGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_61

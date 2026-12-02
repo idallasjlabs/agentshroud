@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Redaction"
+community: "Community 2606"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Redaction
+  - community/Community_2606
 ---
 
 # Redaction
 
-#graphify/concept #graphify/EXTRACTED #community/Redaction
+#graphify/concept #graphify/EXTRACTED #community/Community_2606

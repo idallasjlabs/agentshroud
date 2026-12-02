@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "rationale"
-community: "AlertTelegramRelay"
+community: "Community 46"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AlertTelegramRelay
+  - community/Community_46
 ---
 
 # Regression (SCRUM-61): /api/alerts used to call event_bus.publish(), a method…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_api_alerts_endpoint_emits_bus_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AlertTelegramRelay
+#graphify/rationale #graphify/EXTRACTED #community/Community_46

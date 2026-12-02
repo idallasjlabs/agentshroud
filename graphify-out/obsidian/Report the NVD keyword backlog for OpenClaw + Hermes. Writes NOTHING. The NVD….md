@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "sync-cve-registry.py"
+community: "Community 64"
 location: "L673"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/Community_64
 ---
 
 # Report the NVD keyword backlog for OpenClaw + Hermes. Writes NOTHING. The NVD…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_run_nvd_sync()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_64

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 432"
 location: "L352"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_432
 ---
 
 # Replace message text in payload with sanitized version.
 
 ## Connections
-- [[dot-_replace_message()]] - `rationale_for` [EXTRACTED]
+- [[._replace_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_432

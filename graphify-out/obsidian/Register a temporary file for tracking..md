@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "ResourceGuard"
+community: "Community 147"
 location: "L401"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_147
 ---
 
 # Register a temporary file for tracking.
 
 ## Connections
-- [[dot-register_temp_file()]] - `rationale_for` [EXTRACTED]
+- [[.register_temp_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_147

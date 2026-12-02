@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cron_jobs_prompts.py"
 type: "rationale"
-community: "test_cron_jobs_prompts.py"
+community: "Community 756"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_cron_jobs_promptspy
+  - community/Community_756
 ---
 
 # Regression tests for cron job prompt content and SSH config. These tests guard…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_cron_jobs_prompts.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_cron_jobs_promptspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_756

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._filter_outbound"
+community: "Community 88"
 location: "L3487"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/Community_88
 ---
 
 # Replace a non-file text field value in a multipart/form-data body. Only the…
 
 ## Connections
-- [[dot-_multipart_replace_field()]] - `rationale_for` [EXTRACTED]
+- [[._multipart_replace_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound
+#graphify/rationale #graphify/EXTRACTED #community/Community_88

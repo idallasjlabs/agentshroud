@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "TestNewPatternsV080"
+community: "Community 346"
 location: "L165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNewPatternsV080
+  - community/Community_346
 ---
 
 # Regression guard — fail if patterns drop below 43.
 
 ## Connections
-- [[dot-test_pattern_count()]] - `rationale_for` [EXTRACTED]
+- [[.test_pattern_count()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080
+#graphify/rationale #graphify/EXTRACTED #community/Community_346
