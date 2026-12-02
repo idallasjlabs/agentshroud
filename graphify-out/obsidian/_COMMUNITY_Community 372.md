@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 372
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__init__()_61]] - code - gateway/runtime/docker_engine.py
-- [[._cmd()_1]] - code - gateway/runtime/docker_engine.py
-- [[.build()_1]] - code - gateway/runtime/docker_engine.py
-- [[.compose_down()_1]] - code - gateway/runtime/docker_engine.py
-- [[.compose_up()_1]] - code - gateway/runtime/docker_engine.py
-- [[.exec()_1]] - code - gateway/runtime/docker_engine.py
-- [[.health_check()_3]] - code - gateway/runtime/docker_engine.py
-- [[.inspect()_1]] - code - gateway/runtime/docker_engine.py
-- [[.logs()_1]] - code - gateway/runtime/docker_engine.py
-- [[.network_create()_1]] - code - gateway/runtime/docker_engine.py
-- [[.network_rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[.pause()_1]] - code - gateway/runtime/docker_engine.py
-- [[.ps()_1]] - code - gateway/runtime/docker_engine.py
-- [[.pull()_1]] - code - gateway/runtime/docker_engine.py
-- [[.push()_1]] - code - gateway/runtime/docker_engine.py
-- [[.rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[.run()_6]] - code - gateway/runtime/docker_engine.py
-- [[.stop()_6]] - code - gateway/runtime/docker_engine.py
-- [[.unpause()_1]] - code - gateway/runtime/docker_engine.py
-- [[.volume_create()_1]] - code - gateway/runtime/docker_engine.py
-- [[.volume_rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[Any_36]] - code - gateway/runtime/docker_engine.py
-- [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
-- [[ContainerEngine_1]] - code
-- [[ContainerInfo_1]] - code - gateway/runtime/docker_engine.py
-- [[DockerEngine]] - code - gateway/runtime/docker_engine.py
+- [[.cursoragentsi-mm]] - document - .cursor/agents/i-mm.md
+- [[Anti-Patterns to Flag_33]] - document - .cursor/agents/i-mm.md
+- [[Brainstorming Session Map_3]] - document - .cursor/agents/i-mm.md
+- [[Core Discipline Frame → Structure → Generate → Validate_3]] - document - .cursor/agents/i-mm.md
+- [[Curriculum Design (with `i-atlas`)_3]] - document - .cursor/agents/i-mm.md
+- [[Decision Tree Map_3]] - document - .cursor/agents/i-mm.md
+- [[Dependencies_24]] - document - .cursor/agents/i-mm.md
+- [[Example FODL Pipeline Overview_3]] - document - .cursor/agents/i-mm.md
+- [[Export and Sharing Conventions_3]] - document - .cursor/agents/i-mm.md
+- [[Hierarchy Design — Outline First_3]] - document - .cursor/agents/i-mm.md
+- [[Invocation Pattern_3]] - document - .cursor/agents/i-mm.md
+- [[Knowledge Map (PKE  OKE integration)_3]] - document - .cursor/agents/i-mm.md
+- [[MCP Tool markmap-mcp-server_3]] - document - .cursor/agents/i-mm.md
+- [[MCP Tool xmind-generator-mcp_3]] - document - .cursor/agents/i-mm.md
+- [[Markdown-to-Mindmap Conversion_3]] - document - .cursor/agents/i-mm.md
+- [[Markmap Generation via MCP_3]] - document - .cursor/agents/i-mm.md
+- [[Markmap Invocation Pattern_3]] - document - .cursor/agents/i-mm.md
+- [[Markmap Source Format_3]] - document - .cursor/agents/i-mm.md
+- [[Outline Template_3]] - document - .cursor/agents/i-mm.md
+- [[Project Planning Map_3]] - document - .cursor/agents/i-mm.md
+- [[Role_179]] - document - .cursor/agents/i-mm.md
+- [[Rules_35]] - document - .cursor/agents/i-mm.md
+- [[Skill Mindmap Architect (MM)_3]] - document - .cursor/agents/i-mm.md
+- [[Use Case Patterns_3]] - document - .cursor/agents/i-mm.md
+- [[Validation Checklist_8]] - document - .cursor/agents/i-mm.md
+- [[When to Use Mindmaps vs Other Formats_3]] - document - .cursor/agents/i-mm.md
+- [[XMind Generation via MCP_3]] - document - .cursor/agents/i-mm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,18 +42,3 @@ members: 26
 TABLE source_file, type FROM #community/Community_372
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 240]]
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 918]]
-- 2 edges to [[_COMMUNITY_Community 203]]
-- 2 edges to [[_COMMUNITY_Community 385]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 743]]
-
-## Top bridge nodes
-- [[DockerEngine]] - degree 43, connects to 6 communities
-- [[ContainerEngine_1]] - degree 3, connects to 2 communities
-- [[ContainerInfo_1]] - degree 3, connects to 2 communities
-- [[Any_36]] - degree 3, connects to 2 communities

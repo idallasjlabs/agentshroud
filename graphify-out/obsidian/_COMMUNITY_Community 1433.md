@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1433
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_11]] - document - .agents/skills/i-architecture-review/SKILL.md
-- [[Skill architecture-review_1]] - document - .agents/skills/i-architecture-review/SKILL.md
+- [[.opencodeagentsmnemosyne]] - document - .opencode/agents/mnemosyne.md
+- [[Input Requirements_48]] - document - .opencode/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_6]] - document - .opencode/agents/mnemosyne.md
+- [[Output Format_63]] - document - .opencode/agents/mnemosyne.md
+- [[Persona_42]] - document - .opencode/agents/mnemosyne.md
+- [[Quality Checklist_48]] - document - .opencode/agents/mnemosyne.md
+- [[Role_114]] - document - .opencode/agents/mnemosyne.md
+- [[System Prompt_42]] - document - .opencode/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

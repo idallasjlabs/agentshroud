@@ -1,17 +1,18 @@
 ---
-source_file: "docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md"
+source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
 type: "document"
-community: "AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap"
-location: "L3"
+community: "Community 1130"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v080__25-Domain_Prompt_Injection_Defense_Assessment__Roadmap
+  - community/Community_1130
 ---
 
 # Context
 
 ## Connections
-- [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - `contains` [EXTRACTED]
+- [[ADR-002 Default-Allow Security Philosophy]] - `contains` [EXTRACTED]
+- [[Evaluation Criteria]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__25-Domain_Prompt_Injection_Defense_Assessment__Roadmap
+#graphify/document #graphify/EXTRACTED #community/Community_1130

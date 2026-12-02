@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # Request
@@ -34,4 +34,4 @@ tags:
 - [[slack_api_proxy()]] - `references` [EXTRACTED]
 - [[telegram_api_proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

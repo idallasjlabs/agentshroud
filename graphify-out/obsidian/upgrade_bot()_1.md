@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L579"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # upgrade_bot()
 
 ## Connections
-- [[dot-from_env()_1]] - `calls` [EXTRACTED]
+- [[.from_env()_1]] - `calls` [EXTRACTED]
 - [[RuntimeConfig]] - `uses` [INFERRED]
 - [[UpdateRequest]] - `references` [EXTRACTED]
 - [[Upgrade a named bot container.]] - `rationale_for` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[post_7]] - `references` [EXTRACTED]
 - [[upgrade_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

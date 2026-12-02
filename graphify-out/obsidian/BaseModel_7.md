@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "SSHProxy"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/Community_2
 ---
 
 # BaseModel
@@ -14,4 +14,4 @@ tags:
 - [[SSHConfig]] - `inherits` [EXTRACTED]
 - [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/Community_2

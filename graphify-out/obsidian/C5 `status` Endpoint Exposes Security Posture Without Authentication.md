@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md"
 type: "document"
-community: "LOW — Informational"
+community: "Community 386"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LOW__Informational
+  - community/Community_386
 ---
 
 # C5: `/status` Endpoint Exposes Security Posture Without Authentication
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CRITICAL — Must Fix Before Release]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LOW__Informational
+#graphify/document #graphify/EXTRACTED #community/Community_386

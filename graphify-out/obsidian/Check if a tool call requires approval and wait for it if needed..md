@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "._extract_egress_targets"
+community: "Community 299"
 location: "L860"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/Community_299
 ---
 
 # Check if a tool call requires approval and wait for it if needed.
 
 ## Connections
-- [[dot-check_approval_required()]] - `rationale_for` [EXTRACTED]
+- [[.check_approval_required()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/rationale #graphify/EXTRACTED #community/Community_299

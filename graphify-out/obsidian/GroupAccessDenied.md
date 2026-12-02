@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: "GroupWorkspaceManager"
+community: "Community 65"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/Community_65
 ---
 
 # GroupAccessDenied
 
 ## Connections
-- [[dot-resolve_workspace()]] - `calls` [EXTRACTED]
+- [[.resolve_workspace()]] - `calls` [EXTRACTED]
 - [[PermissionError]] - `inherits` [EXTRACTED]
 - [[Raised when a user is not permitted to access a group workspace. Subclasses…]] - `rationale_for` [EXTRACTED]
 - [[TestConfigGate]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[group_workspace.py]] - `contains` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/Community_65

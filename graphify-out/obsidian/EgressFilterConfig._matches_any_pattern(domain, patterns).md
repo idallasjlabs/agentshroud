@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
 type: "document"
-community: "egress_config.py"
+community: "Community 865"
 location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/egress_configpy
+  - community/Community_865
 ---
 
 # EgressFilterConfig._matches_any_pattern(domain, patterns)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/egress_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_865

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "apply-patches.js"
+community: "Community 239"
 location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apply-patchesjs
+  - community/Community_239
 ---
 
 # _resolveCollabDenyList()
@@ -15,4 +15,4 @@ tags:
 - [[_resolveCollabToolConfig()]] - `calls` [EXTRACTED]
 - [[apply-patches.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apply-patchesjs
+#graphify/code #graphify/EXTRACTED #community/Community_239

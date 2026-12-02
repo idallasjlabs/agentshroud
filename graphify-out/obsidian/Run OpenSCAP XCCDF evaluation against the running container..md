@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "Community 1"
 location: "L2620"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # Run OpenSCAP XCCDF evaluation against the running container.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_openscap_scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

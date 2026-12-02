@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sf.agent.md"
+source_file: "docker/config/openclaw/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1494"
-location: "L134"
+community: "Community 1378"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1494
+  - community/Community_1378
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1494
+#graphify/document #graphify/EXTRACTED #community/Community_1378

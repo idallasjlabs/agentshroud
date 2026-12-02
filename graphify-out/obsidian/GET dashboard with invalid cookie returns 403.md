@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 589"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_589
 ---
 
 # GET /dashboard with invalid cookie returns 403
 
 ## Connections
-- [[dot-test_dashboard_bad_cookie_returns_403()]] - `rationale_for` [EXTRACTED]
+- [[.test_dashboard_bad_cookie_returns_403()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_589

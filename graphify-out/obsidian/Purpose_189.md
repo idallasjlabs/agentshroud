@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/openscap.md"
+source_file: "docker/config/hermes/skills/i-vulcan/README.md"
 type: "document"
-community: "Community 690"
-location: "L16"
+community: "Community 83"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_690
+  - community/Community_83
 ---
 
 # Purpose
 
 ## Connections
-- [[OpenSCAP]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_690
+#graphify/document #graphify/EXTRACTED #community/Community_83

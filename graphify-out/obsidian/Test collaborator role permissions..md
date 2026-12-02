@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Community 5"
 location: "L167"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_5
 ---
 
 # Test collaborator role permissions.
 
 ## Connections
-- [[dot-test_permission_matrix_collaborator()]] - `rationale_for` [EXTRACTED]
+- [[.test_permission_matrix_collaborator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

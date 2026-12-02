@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md"
+source_file: ".opencode/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Community 499"
-location: "L119"
+community: "Community 679"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_499
+  - community/Community_679
 ---
 
 # Diagnostic Workflow
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill MCP Doctor (MCPM-DOCTOR)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_499
+#graphify/document #graphify/EXTRACTED #community/Community_679

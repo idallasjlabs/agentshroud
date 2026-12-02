@@ -1,34 +1,39 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # Community 443
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[1. Change Documentation_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[2. Testing Evidence_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[3. Backups & Rollback_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[4. Blast Radius_13]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[5. Observability_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[6. Security_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[7. Communication_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[8. Service Control Commands_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Emergency Stop (P1 Incidents Only)_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[If Something Goes Wrong_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Immediate (0–15 min)_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Invoke Before_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Pause Before Testing (Copy-Paste Ready)_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Post-Deployment Verification_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Pre-Deployment Checklist_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Resume After Testing (MANDATORY)_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Role_245]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[SKILL_118]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Short-Term (15 min – 24 hr)_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Sign-Off_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_6]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[DELIVERABLE 1 — Domain-by-Domain Assessment]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 1 — Threat Modeling and Security Boundaries]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 10 — Human Approval Design]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 11 — Prompt and Policy Hardening]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 12 — Output Validation and Secondary Controls]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 13 — Sandboxing and Execution Isolation]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 14 — Browser and Document Ingestion Hardening]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 15 — Secret Management and Anti-Exfiltration Design]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 16 — Detection Engineering and Monitoring]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 17 — Canary and Tripwire Strategies]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 18 — Policy-as-Code and Formal Guardrails]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 19 — Resilience Against Long-Horizon Attacks]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 2 — Instruction  Data Separation]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 20 — Training, Tuning, and Specialized Models]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 21 — Secure UX and Operator Ergonomics]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 22 — Incident Response and Recovery]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 23 — Red Teaming and Continuous Evaluation]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 24 — Supply Chain and Ecosystem Controls]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 25 — Governance and Change Control]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 3 — Taint Tracking and Data Lineage]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 4 — Capability Security and Least Privilege]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 5 — Tool-Call Governance]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 6 — Egress Control and Exfiltration Resistance]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 7 — Retrieval and RAG Hardening]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 8 — Memory Hardening]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Domain 9 — Multi-Agent Trust Architecture]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +43,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 1352]]
 
 ## Top bridge nodes
-- [[Skill Production Safety Checklist (PROD-SAFETY)_6]] - degree 7, connects to 1 community
+- [[DELIVERABLE 1 — Domain-by-Domain Assessment]] - degree 26, connects to 1 community

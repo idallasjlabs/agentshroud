@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "rationale"
-community: "run_trivy_scan"
+community: "Community 875"
 location: "L217"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_trivy_scan
+  - community/Community_875
 ---
 
 # A 0-byte/empty stdout means the scan failed to produce output -- it must never…
 
 ## Connections
-- [[dot-test_run_empty_stdout_is_error_not_clean()]] - `rationale_for` [EXTRACTED]
+- [[.test_run_empty_stdout_is_error_not_clean()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_trivy_scan
+#graphify/rationale #graphify/EXTRACTED #community/Community_875

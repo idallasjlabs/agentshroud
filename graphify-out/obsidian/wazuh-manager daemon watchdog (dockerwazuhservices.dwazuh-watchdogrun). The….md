@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_wazuh_watchdog.py"
 type: "rationale"
-community: "_run_4b"
+community: "Community 349"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/Community_349
 ---
 
 # wazuh-manager daemon watchdog (docker/wazuh/services.d/wazuh-watchdog/run). The…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_wazuh_watchdog.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_run_4b
+#graphify/rationale #graphify/EXTRACTED #community/Community_349

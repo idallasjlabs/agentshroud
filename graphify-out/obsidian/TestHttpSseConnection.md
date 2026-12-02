@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # TestHttpSseConnection
 
 ## Connections
-- [[dot-_fake_aiohttp()]] - `method` [EXTRACTED]
-- [[dot-test_missing_aiohttp_raises_runtime_error()]] - `method` [EXTRACTED]
-- [[dot-test_send_request_and_session_reuse()]] - `method` [EXTRACTED]
+- [[._fake_aiohttp()]] - `method` [EXTRACTED]
+- [[.test_missing_aiohttp_raises_runtime_error()]] - `method` [EXTRACTED]
+- [[.test_send_request_and_session_reuse()]] - `method` [EXTRACTED]
 - [[HttpSseConnection]] - `uses` [INFERRED]
 - [[MCPServerConfig]] - `uses` [INFERRED]
 - [[MCPTransport]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_21

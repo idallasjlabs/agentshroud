@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-bs.agent.md"
+source_file: ".agents/agents/i-cicd.md"
 type: "document"
-community: "Community 1013"
-location: "L13"
+community: "Community 1449"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1013
+  - community/Community_1449
 ---
 
 # Role
 
 ## Connections
-- [[Skill Branding Specialist (BS)_3]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1013
+#graphify/document #graphify/EXTRACTED #community/Community_1449

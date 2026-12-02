@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPromptGuard"
+community: "Community 463"
 location: "L269"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/Community_463
 ---
 
 # Normal messages should pass.
 
 ## Connections
-- [[dot-test_clean_message_not_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_clean_message_not_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_463

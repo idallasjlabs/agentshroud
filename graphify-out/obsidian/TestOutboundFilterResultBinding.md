@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "SecurityPipeline"
+community: "Community 7"
 location: "L786"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_7
 ---
 
 # TestOutboundFilterResultBinding
 
 ## Connections
-- [[dot-test_no_outbound_filter_does_not_unbind()]] - `method` [EXTRACTED]
-- [[dot-test_outbound_filter_still_escalates_fabricated_notice()]] - `method` [EXTRACTED]
+- [[.test_no_outbound_filter_does_not_unbind()]] - `method` [EXTRACTED]
+- [[.test_outbound_filter_still_escalates_fabricated_notice()]] - `method` [EXTRACTED]
 - [[OutboundInfoFilter]] - `uses` [INFERRED]
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[Regression filter_result was possibly-unbound in process_outbound when no…]] - `rationale_for` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[asyncio_33]] - `references` [EXTRACTED]
 - [[test_pipeline_unit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 859
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ADR-008-progressive-trust-levels]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[ADR-008 Progressive Trust Levels for Agents]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Consequences_7]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Context_8]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Decision_9]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Mitigation_4]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Negative Consequences_6]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Positive Consequences_6]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Progressive Controls]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Status_7]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Trust Calculation]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Trust Levels (0-4)]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Approval Queue]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Auto-Restart]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Crash Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Data Integrity After Crash]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Detecting a Crash]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Graceful Shutdown]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Kill Switch (Emergency Stop)]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Ledger Database]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Manual Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Normal Stop]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[OOM Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Related Notes_5]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Shutdown & Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Shutdown Sequence]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[State After Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +30,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_859
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Shutdown & Recovery]] - degree 7, connects to 1 community

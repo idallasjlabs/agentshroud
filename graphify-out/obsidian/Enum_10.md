@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestOutboundInfoFilter"
+community: "Community 5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/Community_5
 ---
 
 # Enum
 
 ## Connections
-- [[InfoCategory]] - `inherits` [EXTRACTED]
-- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
+- [[Role]] - `inherits` [EXTRACTED]
+- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[rbac_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/Community_5

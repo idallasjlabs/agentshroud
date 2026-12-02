@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "rationale"
-community: "jira_dev_ticket.py"
+community: "Community 170"
 location: "L116"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/jira_dev_ticketpy
+  - community/Community_170
 ---
 
 # REST v3 add-comment URL for an arbitrary issue key.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build_comment_url()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/jira_dev_ticketpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_170

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 75"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # Build the group thread reply notification text.
 
 ## Connections
-- [[dot-_build_group_reply_text()]] - `rationale_for` [EXTRACTED]
+- [[._build_group_reply_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Summary"
+community: "Community 986"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summary
+  - community/Community_986
 ---
 
 # Summary
@@ -36,4 +36,4 @@ tags:
 - [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 - [[Unreleased — featv0.8.0-enforcement-hardening (session 3 — 2026-03-15)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summary
+#graphify/document #graphify/EXTRACTED #community/Community_986

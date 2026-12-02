@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/gh-issues/SKILL.md"
 type: "document"
-community: "gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents"
+community: "Community 719"
 location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/gh-issues__Auto-fix_GitHub_Issues_with_Parallel_Sub-agents
+  - community/Community_719
 ---
 
 # Phase 4 — Pre-flight Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/gh-issues__Auto-fix_GitHub_Issues_with_Parallel_Sub-agents
+#graphify/document #graphify/EXTRACTED #community/Community_719

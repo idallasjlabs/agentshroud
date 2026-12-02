@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_log_sanitizer.py"
 type: "rationale"
-community: "LogSanitizer"
+community: "Community 78"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/Community_78
 ---
 
 # Test Log Sanitizer - verify PII and credential scrubbing from log output.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_log_sanitizer.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/LogSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_78

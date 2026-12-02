@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "GitGuard"
+community: "Community 111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/Community_111
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThreatLevel_2]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_111

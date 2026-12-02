@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 276"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_276
 ---
 
 # test_encrypted_store_in_pipeline()
@@ -15,4 +15,4 @@ tags:
 - [[Sensitive audit data can be encrypted at rest.]] - `rationale_for` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_276

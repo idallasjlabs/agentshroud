@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 724"
-location: "L213"
+community: "Community 422"
+location: "L210"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_422
 ---
 
 # Formatting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Style Rules_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_422

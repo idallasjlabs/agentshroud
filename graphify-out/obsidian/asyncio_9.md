@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_collaborator_greeter.py"
+community: "Community 161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_greeterpy
+  - community/Community_161
 ---
 
 # asyncio
@@ -23,4 +23,4 @@ tags:
 - [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
 - [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy
+#graphify/code #graphify/EXTRACTED #community/Community_161

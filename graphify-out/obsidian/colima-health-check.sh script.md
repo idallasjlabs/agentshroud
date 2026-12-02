@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "colima-health-check.sh"
+community: "Community 1077"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/colima-health-checksh
+  - community/Community_1077
 ---
 
 # colima-health-check.sh script
@@ -23,4 +23,4 @@ tags:
 - [[resolve_docker_host()]] - `calls` [EXTRACTED]
 - [[write_state()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/colima-health-checksh
+#graphify/code #graphify/EXTRACTED #community/Community_1077

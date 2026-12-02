@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "iCloud Services"
-location: "L126"
+community: "Community 417"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_417
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_8]] - `contains` [EXTRACTED]
+- [[OpenClaw Integration (Primary Target)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_417

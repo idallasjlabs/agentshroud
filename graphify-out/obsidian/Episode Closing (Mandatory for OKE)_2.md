@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/socrates.md"
+source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
-community: "Community 1081"
-location: "L151"
+community: "Community 687"
+location: "L149"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1081
+  - community/Community_687
 ---
 
 # Episode Closing (Mandatory for OKE)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1081
+#graphify/document #graphify/EXTRACTED #community/Community_687

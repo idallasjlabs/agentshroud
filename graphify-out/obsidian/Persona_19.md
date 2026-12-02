@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/hermes.md"
+source_file: "docker/config/openclaw/skills/i-vulcan/SKILL.md"
 type: "document"
-community: "Community 1986"
-location: "L16"
+community: "Community 1300"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1986
+  - community/Community_1300
 ---
 
 # Persona
 
 ## Connections
-- [[Hermes — Reference Verifier_2]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1986
+#graphify/document #graphify/EXTRACTED #community/Community_1300

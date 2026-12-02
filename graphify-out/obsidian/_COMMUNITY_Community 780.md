@@ -1,32 +1,29 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 780
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Container Health]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[High Risk]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[High Value (Critical Security Gaps)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Live System Status]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Lower Value (Nice-to-Have)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Medium Risk]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Medium Value (Enhancement & Hardening)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Monitoring Blindspots]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Unit Test Suite]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[2. Security Value Audit_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[3. Remaining Work — Prioritized by Value_2]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[4. Risks & Gaps_2]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[5. Test Results]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[AgentShroud Phase Review — 2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Summary_32]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[phase-review-2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[⚠️ Areas Requiring Vigilance]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[✅ Genuine Security Value_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[❌ Potential Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[.agentsagentsi-pca]] - document - .agents/agents/i-pca.md
+- [[1. Scope of Change]] - document - .agents/agents/i-pca.md
+- [[2. What Changes and Why]] - document - .agents/agents/i-pca.md
+- [[3. Scalability Gate]] - document - .agents/agents/i-pca.md
+- [[4. Blast Radius]] - document - .agents/agents/i-pca.md
+- [[5. Known Limits and Assumptions]] - document - .agents/agents/i-pca.md
+- [[6. Alternatives Considered]] - document - .agents/agents/i-pca.md
+- [[7. Open Questions]] - document - .agents/agents/i-pca.md
+- [[8. Verification Plan]] - document - .agents/agents/i-pca.md
+- [[9. Current Production Status Reviewed]] - document - .agents/agents/i-pca.md
+- [[Closing Gate]] - document - .agents/agents/i-pca.md
+- [[Output Format Rules]] - document - .agents/agents/i-pca.md
+- [[Output Sections (ALL required)]] - document - .agents/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)]] - document - .agents/agents/i-pca.md
+- [[Role_8]] - document - .agents/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)]] - document - .agents/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +31,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_780
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 2052]]
-
-## Top bridge nodes
-- [[AgentShroud Phase Review — 2026-02-24]] - degree 7, connects to 1 community
-- [[2. Security Value Audit_1]] - degree 5, connects to 1 community
-- [[3. Remaining Work — Prioritized by Value_2]] - degree 5, connects to 1 community
-- [[4. Risks & Gaps_2]] - degree 5, connects to 1 community
-- [[5. Test Results]] - degree 5, connects to 1 community

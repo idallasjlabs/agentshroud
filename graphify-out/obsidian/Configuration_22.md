@@ -1,17 +1,21 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/GATEWAY_URL.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "Community 578"
-location: "L34"
+community: "Community 510"
+location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_578
+  - community/Community_510
 ---
 
 # Configuration
 
 ## Connections
-- [[GATEWAY_URL_1]] - `contains` [EXTRACTED]
+- [[Constructor dependencies (dependency injection)]] - `contains` [EXTRACTED]
+- [[Environment variables]] - `contains` [EXTRACTED]
+- [[Header pass-through policy]] - `contains` [EXTRACTED]
+- [[Retry policy (`_forward_request`)]] - `contains` [EXTRACTED]
+- [[llm_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_578
+#graphify/document #graphify/EXTRACTED #community/Community_510

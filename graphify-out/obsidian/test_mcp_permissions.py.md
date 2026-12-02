@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # test_mcp_permissions.py
@@ -31,4 +31,4 @@ tags:
 - [[mcp_permissions.py_2]] - `imports_from` [EXTRACTED]
 - [[mgr()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_21

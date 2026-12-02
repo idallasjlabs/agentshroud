@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: ".opencode/agents/daedalus.md"
 type: "document"
-community: "Community 1652"
-location: "L23"
+community: "Community 1183"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1652
+  - community/Community_1183
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1652
+#graphify/document #graphify/EXTRACTED #community/Community_1183

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "WebProxy"
+community: "Community 26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_26
 ---
 
 # Enum
 
 ## Connections
-- [[ProxyAction]] - `inherits` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[A2AMethod]] - `inherits` [EXTRACTED]
+- [[A2APolicyAction]] - `inherits` [EXTRACTED]
+- [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/Community_26

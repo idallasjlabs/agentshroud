@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "Community 16"
 location: "L7928"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/Community_16
 ---
 
 # Handle /projects — list accessible projects.
 
 ## Connections
-- [[dot-_handle_projects_command()]] - `rationale_for` [EXTRACTED]
+- [[._handle_projects_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

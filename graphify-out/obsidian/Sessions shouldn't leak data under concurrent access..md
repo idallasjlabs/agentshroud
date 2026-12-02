@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestConcurrency"
+community: "Community 6"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestConcurrency
+  - community/Community_6
 ---
 
 # Sessions shouldn't leak data under concurrent access.
 
 ## Connections
-- [[dot-test_context_guard_session_isolation_under_load()]] - `rationale_for` [EXTRACTED]
+- [[.test_context_guard_session_isolation_under_load()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestConcurrency
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

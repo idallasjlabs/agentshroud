@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-oracle/SKILL.md"
 type: "concept"
-community: "show_notes.md (podcast pipeline distilled content artifact)"
+community: "Community 2812"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/show_notesmd_podcast_pipeline_distilled_content_artifact
+  - community/Community_2812
 ---
 
 # show_notes.md (podcast pipeline distilled content artifact)
 
-#graphify/concept #graphify/EXTRACTED #community/show_notesmd_podcast_pipeline_distilled_content_artifact
+#graphify/concept #graphify/EXTRACTED #community/Community_2812

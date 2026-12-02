@@ -1,32 +1,32 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # MCPProxy
 
 ## Connections
-- [[dot-__init__()_53]] - `method` [EXTRACTED]
-- [[dot-_emit_privacy_event()]] - `method` [EXTRACTED]
-- [[dot-_execute_tool_call()]] - `method` [EXTRACTED]
-- [[dot-_extract_egress_targets()]] - `method` [EXTRACTED]
-- [[dot-_sanitize_admin_private_data()]] - `method` [EXTRACTED]
-- [[dot-check_approval_required()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_19]] - `method` [EXTRACTED]
-- [[dot-mcp_proxy_with_approval()]] - `calls` [EXTRACTED]
-- [[dot-process_tool_call()]] - `method` [EXTRACTED]
-- [[dot-process_tool_result()_1]] - `method` [EXTRACTED]
-- [[dot-set_event_bus()]] - `method` [EXTRACTED]
-- [[dot-shutdown()]] - `method` [EXTRACTED]
-- [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
-- [[dot-test_egress_allows_non_url_tool_call()]] - `calls` [EXTRACTED]
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - `calls` [EXTRACTED]
+- [[.__init__()_52]] - `method` [EXTRACTED]
+- [[._emit_privacy_event()]] - `method` [EXTRACTED]
+- [[._execute_tool_call()]] - `method` [EXTRACTED]
+- [[._extract_egress_targets()]] - `method` [EXTRACTED]
+- [[._sanitize_admin_private_data()]] - `method` [EXTRACTED]
+- [[.check_approval_required()]] - `method` [EXTRACTED]
+- [[.get_stats()_19]] - `method` [EXTRACTED]
+- [[.mcp_proxy_with_approval()]] - `calls` [EXTRACTED]
+- [[.process_tool_call()]] - `method` [EXTRACTED]
+- [[.process_tool_result()_1]] - `method` [EXTRACTED]
+- [[.set_event_bus()]] - `method` [EXTRACTED]
+- [[.shutdown()]] - `method` [EXTRACTED]
+- [[.test_disabled_server_blocked()]] - `calls` [EXTRACTED]
+- [[.test_egress_allows_non_url_tool_call()]] - `calls` [EXTRACTED]
+- [[.test_egress_denied_blocks_url_tool_call()]] - `calls` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[InspectionResult]] - `uses` [INFERRED]
@@ -57,4 +57,4 @@ tags:
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_21

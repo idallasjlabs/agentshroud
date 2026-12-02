@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "rationale"
-community: "scrub_output"
+community: "Community 394"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scrub_output
+  - community/Community_394
 ---
 
 # Test Environment Leakage Guard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_env_guard.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scrub_output
+#graphify/rationale #graphify/EXTRACTED #community/Community_394

@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "Community 133"
 location: "L400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_133
 ---
 
 # Return complete audit log
 
 ## Connections
-- [[dot-get_audit_log()_8]] - `rationale_for` [EXTRACTED]
+- [[.get_audit_log()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/Community_133

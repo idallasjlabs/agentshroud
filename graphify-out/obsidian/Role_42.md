@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-sec.agent.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
+community: "Community 1036"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_1036
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Security Review (SEC)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_1036

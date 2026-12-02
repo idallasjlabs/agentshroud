@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPromptGuard"
+community: "Community 463"
 location: "L264"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/Community_463
 ---
 
 # Base64 encoded instruction.
 
 ## Connections
-- [[dot-test_base64_injection()]] - `rationale_for` [EXTRACTED]
+- [[.test_base64_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_463

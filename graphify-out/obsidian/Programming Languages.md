@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2023"
+community: "Community 1515"
 location: "L162"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2023
+  - community/Community_1515
 ---
 
 # Programming Languages
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[4. Technical Environment Baseline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2023
+#graphify/document #graphify/EXTRACTED #community/Community_1515

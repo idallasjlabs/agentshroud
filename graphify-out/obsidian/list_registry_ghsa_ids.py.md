@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/list_registry_ghsa_ids.py"
 type: "code"
-community: "list_cve_agents"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_64
 ---
 
 # list_registry_ghsa_ids.py
@@ -16,4 +16,4 @@ tags:
 - [[agent_cve_registry.py]] - `imports_from` [EXTRACTED]
 - [[main()_22]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/list_cve_agents
+#graphify/code #graphify/EXTRACTED #community/Community_64

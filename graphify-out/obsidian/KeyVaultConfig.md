@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 208"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_208
 ---
 
 # KeyVaultConfig
 
 ## Connections
-- [[dot-__init__()_29]] - `references` [EXTRACTED]
-- [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
-- [[dot-test_detect_api_key_patterns()]] - `calls` [EXTRACTED]
-- [[dot-test_key_vault_init()]] - `calls` [EXTRACTED]
+- [[.__init__()_29]] - `references` [EXTRACTED]
+- [[._make_vault_pipeline()]] - `calls` [EXTRACTED]
+- [[.test_detect_api_key_patterns()]] - `calls` [EXTRACTED]
+- [[.test_key_vault_init()]] - `calls` [EXTRACTED]
 - [[TestCryptography]] - `uses` [INFERRED]
 - [[TestKeyLeakDetection]] - `uses` [INFERRED]
 - [[TestKeyLeakDetection_1]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_208

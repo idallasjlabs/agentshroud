@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchError"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/Community_8
 ---
 
 # RuntimeError
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KillSwitchError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "URLAnalyzer"
+community: "Community 1093"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/Community_1093
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[URLVerdict]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/Community_1093

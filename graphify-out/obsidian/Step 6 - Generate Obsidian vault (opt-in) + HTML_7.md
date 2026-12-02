@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
+source_file: ".opencode/agents/graphify.md"
 type: "document"
-community: "Community 375"
-location: "L460"
+community: "Community 595"
+location: "L262"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_375
+  - community/Community_595
 ---
 
 # Step 6 - Generate Obsidian vault (opt-in) + HTML
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_375
+#graphify/document #graphify/EXTRACTED #community/Community_595

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "Community 6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/Community_6
 ---
 
 # fixture
@@ -14,4 +14,4 @@ tags:
 - [[guard()]] - `references` [EXTRACTED]
 - [[scorer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/Community_6

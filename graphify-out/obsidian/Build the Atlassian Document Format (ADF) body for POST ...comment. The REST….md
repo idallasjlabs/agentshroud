@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "rationale"
-community: "jira_weekly_review.py"
+community: "Community 296"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/jira_weekly_reviewpy
+  - community/Community_296
 ---
 
 # Build the Atlassian Document Format (ADF) body for POST .../comment. The REST…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build_comment_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/jira_weekly_reviewpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_296

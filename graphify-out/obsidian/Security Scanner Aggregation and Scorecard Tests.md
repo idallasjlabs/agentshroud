@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Security Scanner Aggregation and Scorecard Tests"
+community: "Community 2744"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Security_Scanner_Aggregation_and_Scorecard_Tests
+  - community/Community_2744
 ---
 
 # Security Scanner Aggregation and Scorecard Tests
 
-#graphify/code #graphify/EXTRACTED #community/Security_Scanner_Aggregation_and_Scorecard_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_2744

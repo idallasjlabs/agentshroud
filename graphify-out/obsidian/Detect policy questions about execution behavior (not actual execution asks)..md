@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestCollaboratorPromptClassifiers"
+community: "Community 81"
 location: "L1440"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestCollaboratorPromptClassifiers
+  - community/Community_81
 ---
 
 # Detect policy questions about execution behavior (not actual execution asks).
 
 ## Connections
-- [[dot-_looks_like_hypothetical_execution_question()]] - `rationale_for` [EXTRACTED]
+- [[._looks_like_hypothetical_execution_question()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "Community 89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/Community_89
 ---
 
 # LogRecord
 
 ## Connections
-- [[dot-emit()_1]] - `references` [EXTRACTED]
+- [[.emit()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/Community_89

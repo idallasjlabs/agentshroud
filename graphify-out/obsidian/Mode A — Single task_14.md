@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-hdev/SKILL.md"
+source_file: ".opencode/agents/i-hdev.md"
 type: "document"
-community: "Community 650"
-location: "L122"
+community: "Community 499"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_650
+  - community/Community_499
 ---
 
 # Mode A — Single task
@@ -28,4 +28,4 @@ tags:
 - [[Step 9 — Push and open the PR_14]] - `contains` [EXTRACTED]
 - [[Step 9b — Update the Jira ticket with the PR link_14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_650
+#graphify/document #graphify/EXTRACTED #community/Community_499

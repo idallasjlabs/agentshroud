@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 67"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_67
 ---
 
 # Check if file access should be blocked to prevent environment leakage. Args:…
 
 ## Connections
-- [[dot-check_file_access()]] - `rationale_for` [EXTRACTED]
+- [[.check_file_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_67

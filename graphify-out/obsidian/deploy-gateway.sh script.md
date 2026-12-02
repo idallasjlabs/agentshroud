@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/deploy-gateway.sh"
 type: "code"
-community: "deploy-gateway.sh"
+community: "Community 2328"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deploy-gatewaysh
+  - community/Community_2328
 ---
 
 # deploy-gateway.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[deploy-gateway.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deploy-gatewaysh
+#graphify/code #graphify/EXTRACTED #community/Community_2328

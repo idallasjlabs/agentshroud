@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md"
 type: "document"
-community: "PHASE_3A_3B_IMPLEMENTATION.md"
+community: "Community 236"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PHASE_3A_3B_IMPLEMENTATIONmd
+  - community/Community_236
 ---
 
 # PHASE_3A_3B_IMPLEMENTATION.md
@@ -28,4 +28,4 @@ tags:
 - [[Testing Checklist]] - `contains` [EXTRACTED]
 - [[verify-security.sh (13 Security Checks)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd
+#graphify/document #graphify/EXTRACTED #community/Community_236

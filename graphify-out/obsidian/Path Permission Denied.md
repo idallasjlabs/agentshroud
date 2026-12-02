@@ -1,17 +1,17 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 2077"
+community: "Community 1762"
 location: "L421"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2077
+  - community/Community_1762
 ---
 
 # Path Permission Denied
 
 ## Connections
-- [[Troubleshooting_12]] - `contains` [EXTRACTED]
+- [[Troubleshooting_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2077
+#graphify/document #graphify/EXTRACTED #community/Community_1762

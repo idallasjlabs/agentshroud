@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/attack-teardowns-rovoblast-cross-turn.md"
 type: "document"
-community: "Cross-Turn Correlation Capability"
+community: "Community 1230"
 location: "line 16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cross-Turn_Correlation_Capability
+  - community/Community_1230
 ---
 
 # Varonis: "RovoBlast: How One Click Triggered Atlassian's AI Assistant to Leak Data"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RovoBlast Attack (Atlassian Rovo AI)]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cross-Turn_Correlation_Capability
+#graphify/document #graphify/EXTRACTED #community/Community_1230

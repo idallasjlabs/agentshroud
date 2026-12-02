@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 546
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[1Password Integration]] - document - docs/api/integration-guide.md
-- [[API Reference]] - document - docs/api/api-reference.md
-- [[AgentShroud v0.9.0]] - document - docs/api/integration-guide.md
-- [[AgentShroud v1.3.0]] - document - docs/api/api-reference.md
-- [[Authentication_1]] - document - docs/api/api-reference.md
-- [[CICD Pipeline Integration]] - document - docs/api/integration-guide.md
-- [[Docker Security Scanning]] - document - docs/api/integration-guide.md
-- [[Error responses]] - document - docs/api/api-reference.md
-- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
-- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
-- [[Generic AI Agent Integration]] - document - docs/api/integration-guide.md
-- [[GitHub Actions Integration]] - document - docs/api/integration-guide.md
-- [[HTTP Proxy Mode]] - document - docs/api/integration-guide.md
-- [[Integration Guide]] - document - docs/api/integration-guide.md
-- [[MCP Proxy Configuration]] - document - docs/api/integration-guide.md
-- [[MCP Server Integration_1]] - document - docs/api/integration-guide.md
-- [[Monitoring System Integration]] - document - docs/api/integration-guide.md
-- [[Overview_9]] - document - docs/api/api-reference.md
-- [[Overview_10]] - document - docs/api/integration-guide.md
-- [[Prometheus Metrics]] - document - docs/api/integration-guide.md
-- [[Service Account Setup]] - document - docs/api/integration-guide.md
-- [[Source of truth]] - document - docs/api/api-reference.md
-- [[Webhook Alerts]] - document - docs/api/integration-guide.md
-- [[api-reference]] - document - docs/api/api-reference.md
-- [[integration-guide]] - document - docs/api/integration-guide.md
+- [[.test_admin_allowed_at_trust_3()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_denied_at_trust_2()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_private_tool_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_private_tool_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_exec_denied_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_memory_dot_search_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_memory_get_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_privacy_policy_overrides_patterns()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_privacy_policy_status_when_missing_file()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_agentshroud_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_gateway_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_nested_private_reference()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_session_store_path()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_workspace_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_redaction_event_summary()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_read_tool_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_tool_allowed_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_tool_denied_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestToolPermission]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +39,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 520]]
-- 1 edge to [[_COMMUNITY_Community 690]]
+- 4 edges to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[Integration Guide]] - degree 9, connects to 1 community
-- [[API Reference]] - degree 8, connects to 1 community
+- [[TestToolPermission]] - degree 23, connects to 1 community
+- [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
+- [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community

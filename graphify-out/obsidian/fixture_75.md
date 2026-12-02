@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_0
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()_3]] - `references` [EXTRACTED]
+- [[sanitizer()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_0

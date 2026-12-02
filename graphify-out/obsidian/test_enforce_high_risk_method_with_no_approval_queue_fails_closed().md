@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L374"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - graphify/INFERRED
+  - community/Community_26
 ---
 
 # test_enforce_high_risk_method_with_no_approval_queue_fails_closed()
@@ -19,4 +19,4 @@ tags:
 - [[asyncio_73]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_26

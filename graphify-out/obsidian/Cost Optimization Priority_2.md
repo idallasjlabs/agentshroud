@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 259"
-location: "L113"
+community: "Community 256"
+location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_256
 ---
 
 # Cost Optimization Priority
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Decision Framework_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_259
+#graphify/document #graphify/EXTRACTED #community/Community_256

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/agents/openclaw-identity.md"
 type: "concept"
-community: "hermes/SOUL.md"
+community: "Community 647"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/hermes/SOULmd
+  - community/Community_647
 ---
 
 # marvin (dev host, per openclaw-identity.md)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenClawAgentShroud Bot Identity]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/hermes/SOULmd
+#graphify/concept #graphify/EXTRACTED #community/Community_647

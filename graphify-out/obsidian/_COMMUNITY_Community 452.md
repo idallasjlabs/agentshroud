@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 452
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.__aenter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__aexit__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__init__()_161]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__init__()_162]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.request()_3]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_compression_pointer()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_dns_blocklist_import_failure_sets_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_pointer_loop_bounded()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_simple_name()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_truncated_name_breaks()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Parse a DNS domain name from wire format, handling compression pointers.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[Provision a gateway password file and return the password.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Stands in for httpx.AsyncClient; records request kwargs.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[TestImportFallback]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestParseDomainName]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_FakeAsyncClient]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_FakeUpstreamResponse]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[fake_httpx_client()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[gateway_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[parse_domain_name()]] - code - gateway/proxy/dns_forwarder.py
-- [[test_dns_canvas_coverage.py]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[._extract_first_egress_target()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_extract_first_egress_target_accepts_uppercase_http_scheme()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_does_not_treat_email_as_domain_target()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_handles_bare_domain_with_query()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_handles_empty_inputs()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_ignores_markdown_filename_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_ignores_non_http_scheme_and_uses_bare_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_ignores_text_filename_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_ignores_version_like_tokens()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_prefers_first_http_url()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_rejects_ip_literal_bare_target()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_returns_none_when_no_url_or_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_skips_email_then_finds_http_url()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_skips_md_filenames()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_skips_protocol_relative_host_without_tld()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_strips_markdown_wrapper_punctuation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_strips_trailing_punctuation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_supports_parenthesized_bare_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_supports_protocol_relative_urls()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_supports_protocol_relative_with_query()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_trims_wrapping_quotes()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[BOOTSTRAP.md must NOT be treated as an egress domain.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Extract first outbound web target (URL or bare domain) for egress preflight.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestEgressTargetExtraction]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for outbound target extraction helper used by egress preflight.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,19 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 158]]
-- 8 edges to [[_COMMUNITY_Community 590]]
-- 8 edges to [[_COMMUNITY_Community 302]]
-- 3 edges to [[_COMMUNITY_Community 774]]
-- 3 edges to [[_COMMUNITY_Community 1057]]
-- 3 edges to [[_COMMUNITY_Community 683]]
-- 2 edges to [[_COMMUNITY_Community 789]]
-- 1 edge to [[_COMMUNITY_Community 595]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[test_dns_canvas_coverage.py]] - degree 35, connects to 9 communities
-- [[parse_domain_name()]] - degree 8, connects to 2 communities
-- [[_FakeAsyncClient]] - degree 8, connects to 2 communities
-- [[TestParseDomainName]] - degree 7, connects to 2 communities
-- [[_FakeUpstreamResponse]] - degree 5, connects to 2 communities
+- [[._extract_first_egress_target()]] - degree 25, connects to 2 communities
+- [[TestEgressTargetExtraction]] - degree 22, connects to 2 communities
+- [[.test_extract_first_egress_target_skips_md_filenames()]] - degree 3, connects to 1 community

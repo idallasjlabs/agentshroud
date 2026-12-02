@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/healthcheck/SKILL.md"
 type: "document"
-community: "Workflow (follow in order)"
+community: "Community 674"
 location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_follow_in_order
+  - community/Community_674
 ---
 
 # 4) Determine risk tolerance (after system context)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflow (follow in order)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_follow_in_order
+#graphify/document #graphify/EXTRACTED #community/Community_674

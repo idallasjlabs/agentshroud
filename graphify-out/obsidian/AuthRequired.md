@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "Community 1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_1
 ---
 
 # AuthRequired
@@ -15,4 +15,4 @@ tags:
 - [[list_pending_approvals()_1]] - `references` [EXTRACTED]
 - [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_1

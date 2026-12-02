@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 45"
 location: "L7607"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_45
 ---
 
 # Exception in safe-info response should still deliver unavailable notice.
 
 ## Connections
-- [[dot-test_safe_info_response_exception_sends_unavailable_fallback()]] - `rationale_for` [EXTRACTED]
+- [[.test_safe_info_response_exception_sends_unavailable_fallback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_45

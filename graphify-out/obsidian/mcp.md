@@ -1,12 +1,12 @@
 ---
 source_file: "opencode.json"
 type: "code"
-community: "mcp"
+community: "Community 143"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp
+  - community/Community_143
 ---
 
 # mcp
@@ -23,4 +23,4 @@ tags:
 - [[safari]] - `contains` [EXTRACTED]
 - [[xmind]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp
+#graphify/code #graphify/EXTRACTED #community/Community_143

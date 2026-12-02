@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[telemetry-check.sh]] - code - scripts/testing/telemetry-check.sh
-- [[telemetry-check.sh script]] - code - scripts/testing/telemetry-check.sh
+- [[.opencodeagentsi-scrum]] - document - .opencode/agents/i-scrum.md
+- [[Skill scrum_7]] - document - .opencode/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

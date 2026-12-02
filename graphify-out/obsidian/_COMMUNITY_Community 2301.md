@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sdlc_5]] - document - .opencode/agents/i-sdlc.md
-- [[i-sdlc_3]] - document - .opencode/agents/i-sdlc.md
+- [[.opencodeagentsi-agile]] - document - .opencode/agents/i-agile.md
+- [[Skill agile_7]] - document - .opencode/agents/i-agile.md
 
 ## Live Query (requires Dataview plugin)
 

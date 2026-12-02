@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1452
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AGENTSHROUD_ENV auto-detected from invoking account]] - rationale - docker/bots/hermes/run-standalone.sh
-- [[Hermes resource caps by environment]] - rationale - docker/bots/hermes/run-standalone.sh
+- [[.agentsskillsi-mcpm-aws-profileREADME]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[MCP AWS Profile Configuration README]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[MCP AWS Profile Configuration Skill_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Purpose_167]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[Related Skills_110]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[Usage_123]] - document - .agents/skills/i-mcpm-aws-profile/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1452
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 98]]
+
+## Top bridge nodes
+- [[MCP AWS Profile Configuration README]] - degree 6, connects to 1 community

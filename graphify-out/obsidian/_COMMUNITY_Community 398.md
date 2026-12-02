@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 398
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud Security Scripts Reference]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Alerting]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Automation Examples]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Best Practices_16]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[CICD Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Daily Security Check (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Kill Switch]] - document - dashboard/README.md
-- [[Logging]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Mode 1 freeze]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Mode 2 shutdown]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Mode 3 disconnect (⚠️ DANGEROUS)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Monitoring Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Troubleshooting_43]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[scan.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[scan.sh reports missing OpenSCAP]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[verify-security.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[verify-security.sh fails]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[.__init__()_165]] - code - gateway/tests/test_egress_filter.py
+- [[.log_event()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
+- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
+- [[FakeAuditStore_1]] - code - gateway/tests/test_egress_filter.py
+- [[Only DENY decisions are persisted to the tamper-evident audit store. ALLOW…]] - rationale - gateway/tests/test_egress_filter.py
+- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
+- [[__init__()_16]] - code - gateway/tests/test_egress_filter.py
+- [[__init__()_17]] - code - gateway/tests/test_egress_filter.py
+- [[asyncio_64]] - code
+- [[emit()_9]] - code - gateway/tests/test_egress_filter.py
+- [[get_pending_requests()_2]] - code - gateway/tests/test_egress_filter.py
+- [[get_pending_requests()_3]] - code - gateway/tests/test_egress_filter.py
+- [[get_pending_requests()_4]] - code - gateway/tests/test_egress_filter.py
+- [[notify_pending()]] - code - gateway/tests/test_egress_filter.py
+- [[notify_pending()_1]] - code - gateway/tests/test_egress_filter.py
+- [[request_approval()]] - code - gateway/tests/test_egress_filter.py
+- [[request_approval()_1]] - code - gateway/tests/test_egress_filter.py
+- [[request_approval()_2]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,11 +44,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 465]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Community 1016]]
+- 10 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 165]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[Kill Switch]] - degree 9, connects to 4 communities
-- [[verify-security.sh_1]] - degree 3, connects to 1 community
+- [[test_egress_filter_no_notification_on_allow()]] - degree 7, connects to 3 communities
+- [[test_egress_filter_notifies_on_deny()]] - degree 7, connects to 3 communities
+- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - degree 7, connects to 3 communities
+- [[.test_unknown_domain_allowed_when_approved()]] - degree 6, connects to 3 communities
+- [[.test_unknown_domain_denied_when_denied()]] - degree 6, connects to 3 communities

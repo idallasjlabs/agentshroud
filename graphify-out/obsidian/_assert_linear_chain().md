@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 254"
+community: "Community 1493"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_1493
 ---
 
 # _assert_linear_chain()
@@ -16,4 +16,4 @@ tags:
 - [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - `calls` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_1493

@@ -1,43 +1,38 @@
 ---
 type: community
-members: 30
+members: 25
 ---
 
 # Community 454
 
-**Members:** 30 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[1. Container Hardening]] - document - docs/security/container-policy.md
-- [[1.1 Capabilities]] - document - docs/security/container-policy.md
-- [[1.2 Seccomp Profile]] - document - docs/security/container-policy.md
-- [[1.3 Read-Only Filesystem (Planned)]] - document - docs/security/container-policy.md
-- [[1.4 Non-Root Execution]] - document - docs/security/container-policy.md
-- [[1.5 Resource Limits]] - document - docs/security/container-policy.md
-- [[2. Network Isolation]] - document - docs/security/container-policy.md
-- [[2.1 Docker Networks]] - document - docs/security/container-policy.md
-- [[2.2 Exposed Ports]] - document - docs/security/container-policy.md
-- [[2.3 Tailscale Network]] - document - docs/security/container-policy.md
-- [[3. Secret Management]] - document - docs/security/container-policy.md
-- [[3.1 Hierarchy]] - document - docs/security/container-policy.md
-- [[3.2 Rules]] - document - docs/security/container-policy.md
-- [[3.3 Secret Rotation]] - document - docs/security/container-policy.md
-- [[4. Image Provenance and Updates]] - document - docs/security/container-policy.md
-- [[4.1 Base Images]] - document - docs/security/container-policy.md
-- [[4.2 Dependencies]] - document - docs/security/container-policy.md
-- [[4.3 Image Build]] - document - docs/security/container-policy.md
-- [[4.4 Image Storage]] - document - docs/security/container-policy.md
-- [[5. Network Isolation]] - document - docs/security/security-architecture.md
-- [[5. Runtime Monitoring]] - document - docs/security/container-policy.md
-- [[5.1 Health Checks]] - document - docs/security/container-policy.md
-- [[5.2 Logging]] - document - docs/security/container-policy.md
-- [[5.3 Monitoring Checklist]] - document - docs/security/container-policy.md
-- [[6. DNS Filter]] - document - docs/security/security-architecture.md
-- [[6. Incident Response (Container-Specific)]] - document - docs/security/container-policy.md
-- [[7. TLS Termination and Inspection]] - document - docs/security/security-architecture.md
-- [[8. Network Rate Limiter]] - document - docs/security/security-architecture.md
-- [[Container Security Policy — AgentShroud]] - document - docs/security/container-policy.md
-- [[Layer 2 Network Security (4 Modules)]] - document - docs/security/security-architecture.md
+- [[.test_agent_isolation_module()]] - code - gateway/tests/test_security_audit.py
+- [[.test_clamav_parse_clean()]] - code - gateway/tests/test_security_audit.py
+- [[.test_clamav_parse_infected()]] - code - gateway/tests/test_security_audit.py
+- [[.test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
+- [[.test_parse_clean_output()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_empty_output()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_has_timestamp()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_infected_files_details()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_infected_output()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_scanner_name()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_signatures()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_security_toolchain_clamav()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
+- [[.test_security_toolchain_wazuh()]] - code - gateway/tests/test_security_audit.py
+- [[.test_summary_clean()_3]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_error()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_infected()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
+- [[Parse clamscan output into structured results. Args output Raw stdout from…]] - rationale - gateway/security/clamav_scanner.py
+- [[Test container hardening and runtime security.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestClamAVParser]] - code - gateway/tests/test_security_toolchain.py
+- [[TestClamAVSummary]] - code - gateway/tests/test_security_toolchain.py
+- [[TestContainerSecurity]] - code - gateway/tests/test_security_audit.py
+- [[parse_clamscan_output()]] - code - gateway/security/clamav_scanner.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,11 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1219]]
-- 1 edge to [[_COMMUNITY_Community 1016]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 4 edges to [[_COMMUNITY_Community 872]]
+- 3 edges to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 875]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[Container Security Policy — AgentShroud]] - degree 7, connects to 1 community
-- [[2. Network Isolation]] - degree 6, connects to 1 community
-- [[Layer 2 Network Security (4 Modules)]] - degree 6, connects to 1 community
+- [[parse_clamscan_output()]] - degree 18, connects to 4 communities
+- [[TestContainerSecurity]] - degree 14, connects to 4 communities
+- [[TestClamAVParser]] - degree 8, connects to 1 community
+- [[TestClamAVSummary]] - degree 4, connects to 1 community
+- [[.test_network_validator_init()]] - degree 2, connects to 1 community

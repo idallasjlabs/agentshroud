@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
+community: "Community 4"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_4
 ---
 
 # reset_session()
 
 ## Connections
-- [[dot-test_start_resets_multi_turn_tracker_for_collaborator()]] - `contains` [EXTRACTED]
+- [[.test_start_resets_multi_turn_tracker_for_collaborator()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_4

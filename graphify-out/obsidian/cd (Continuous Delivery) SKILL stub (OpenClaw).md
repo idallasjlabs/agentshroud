@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-cd/SKILL.md"
 type: "document"
-community: "cd (Continuous Delivery) SKILL stub (OpenClaw)"
+community: "Community 2795"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/cd_Continuous_Delivery_SKILL_stub_OpenClaw
+  - community/Community_2795
 ---
 
 # cd (Continuous Delivery) SKILL stub (OpenClaw)
 
-#graphify/document #graphify/EXTRACTED #community/cd_Continuous_Delivery_SKILL_stub_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Community_2795

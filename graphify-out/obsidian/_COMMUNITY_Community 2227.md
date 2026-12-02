@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill value-stream-mapping]] - document - .agents/agents/i-value-stream-mapping.md
-- [[i-value-stream-mapping]] - document - .agents/agents/i-value-stream-mapping.md
+- [[MiddlewareManager Session Enforcement Tests]] - code - gateway/tests/test_session_isolation.py
+- [[SSHProxy.validate_cwd() Unit Tests]] - code - gateway/tests/test_ssh_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 

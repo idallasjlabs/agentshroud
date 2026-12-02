@@ -1,17 +1,17 @@
 ---
-source_file: "skills/README.md"
+source_file: "docker/config/hermes/skills/i-sav/README.md"
 type: "document"
-community: "Community 431"
-location: "L24"
+community: "Community 83"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_431
+  - community/Community_83
 ---
 
 # Usage
 
 ## Connections
-- [[AgentShroud Skills Library]] - `contains` [EXTRACTED]
+- [[System Audit Vault_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_431
+#graphify/document #graphify/EXTRACTED #community/Community_83

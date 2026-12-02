@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/SKILL.md"
 type: "document"
-community: "Skill Creation Process"
+community: "Community 354"
 location: "L70"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Creation_Process
+  - community/Community_354
 ---
 
 # Bundled Resources (optional)
@@ -17,4 +17,4 @@ tags:
 - [[References (`references`)]] - `contains` [EXTRACTED]
 - [[Scripts (`scripts`)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Creation_Process
+#graphify/document #graphify/EXTRACTED #community/Community_354

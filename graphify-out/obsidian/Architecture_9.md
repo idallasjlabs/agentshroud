@@ -1,17 +1,22 @@
 ---
-source_file: "docs/claude-security-audit-prompt.md"
+source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
 type: "document"
-community: "AgentShroud v0.8.0 — Full Security & Functionality Audit"
-location: "L30"
+community: "Community 337"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v080__Full_Security__Functionality_Audit
+  - community/Community_337
 ---
 
 # Architecture
 
 ## Connections
-- [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - `contains` [EXTRACTED]
+- [[AgentShroud™ — Project Knowledge Base]] - `contains` [EXTRACTED]
+- [[Design Philosophy_1]] - `contains` [EXTRACTED]
+- [[Infrastructure_7]] - `contains` [EXTRACTED]
+- [[Multi-Platform Support]] - `contains` [EXTRACTED]
+- [[Security Modules]] - `contains` [EXTRACTED]
+- [[The Security Pipeline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__Full_Security__Functionality_Audit
+#graphify/document #graphify/EXTRACTED #community/Community_337

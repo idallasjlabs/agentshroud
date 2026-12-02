@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-gitops/SKILL.md"
+source_file: ".opencode/agents/i-gitops.md"
 type: "document"
-community: "Community 174"
-location: "L5"
+community: "Community 2308"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_2308
 ---
 
 # Skill: gitops
 
 ## Connections
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_96]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-gitops]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_2308

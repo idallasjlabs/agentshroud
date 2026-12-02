@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/v0.9.0-testing-guide.md"
 type: "document"
-community: "AgentShroud v0.9.0 — Human Interface Testing Guide"
+community: "Community 332"
 location: "L77"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v090__Human_Interface_Testing_Guide
+  - community/Community_332
 ---
 
 # Dashboard Tabs to Verify
@@ -20,4 +20,4 @@ tags:
 - [[Security Tab]] - `contains` [EXTRACTED]
 - [[Users Tab]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v090__Human_Interface_Testing_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_332

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "check_upstream_cves"
+community: "Community 434"
 location: "L352"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/check_upstream_cves
+  - community/Community_434
 ---
 
 # _capture_req()
 
 ## Connections
-- [[dot-test_uses_github_token_in_header()]] - `indirect_call` [INFERRED]
+- [[.test_uses_github_token_in_header()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/check_upstream_cves
+#graphify/code #graphify/INFERRED #community/Community_434

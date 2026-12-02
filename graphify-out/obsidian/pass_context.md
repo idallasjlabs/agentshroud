@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "cli/main.py"
+community: "Community 72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/Community_72
 ---
 
 # pass_context
@@ -36,4 +36,4 @@ tags:
 - [[stop_service()_3]] - `references` [EXTRACTED]
 - [[tail()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_72

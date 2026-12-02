@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 1008
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Command Details]] - document - skills/openclaw/xurl/SKILL.md
-- [[Direct Messages]] - document - skills/openclaw/xurl/SKILL.md
-- [[Engagement]] - document - skills/openclaw/xurl/SKILL.md
-- [[Media Upload]] - document - skills/openclaw/xurl/SKILL.md
-- [[Posting]] - document - skills/openclaw/xurl/SKILL.md
-- [[Reading]] - document - skills/openclaw/xurl/SKILL.md
-- [[Social Graph]] - document - skills/openclaw/xurl/SKILL.md
-- [[Timelines & Mentions]] - document - skills/openclaw/xurl/SKILL.md
-- [[User Info]] - document - skills/openclaw/xurl/SKILL.md
+- [[Backup]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Cleanup Warning]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Docker Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Inspecting Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Related Notes_11]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Volume Details]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Volume Inventory]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-browsers]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-config]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-ssh]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[agentshroud-workspace]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[gateway-data]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +28,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1008
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 416]]
-
-## Top bridge nodes
-- [[Command Details]] - degree 9, connects to 1 community

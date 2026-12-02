@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[eval-run.sh]] - code - scripts/testing/eval-run.sh
-- [[eval-run.sh script]] - code - scripts/testing/eval-run.sh
+- [[.opencodeagentsi-ci]] - document - .opencode/agents/i-ci.md
+- [[Skill ci_6]] - document - .opencode/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

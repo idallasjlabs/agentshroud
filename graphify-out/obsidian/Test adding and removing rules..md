@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 397"
 location: "L268"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_397
 ---
 
 # Test adding and removing rules.
 
 ## Connections
-- [[dot-test_rule_management()]] - `rationale_for` [EXTRACTED]
+- [[.test_rule_management()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_397

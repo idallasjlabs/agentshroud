@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "MCPToolCall"
+community: "Community 55"
 location: "L986"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/Community_55
 ---
 
 # TestHashChainIntegration
 
 ## Connections
-- [[dot-test_chain_includes_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_chain_valid_after_calls()]] - `method` [EXTRACTED]
+- [[.test_chain_includes_blocked()]] - `method` [EXTRACTED]
+- [[.test_chain_valid_after_calls()]] - `method` [EXTRACTED]
 - [[MCPToolCall]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/Community_55

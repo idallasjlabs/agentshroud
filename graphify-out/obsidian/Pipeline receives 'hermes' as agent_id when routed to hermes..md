@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "rationale"
-community: "ForwardRequest"
+community: "Community 18"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_18
 ---
 
 # Pipeline receives 'hermes' as agent_id when routed to hermes.
 
 ## Connections
-- [[dot-test_agent_id_propagated_for_hermes()]] - `rationale_for` [EXTRACTED]
+- [[.test_agent_id_propagated_for_hermes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_18

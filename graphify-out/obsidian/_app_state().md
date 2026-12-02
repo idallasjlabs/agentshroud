@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # _app_state()
 
 ## Connections
-- [[dot-_emit_quarantine_event()]] - `indirect_call` [INFERRED]
-- [[dot-_filter_inbound_updates()]] - `indirect_call` [INFERRED]
-- [[dot-_proxy_request_impl()]] - `indirect_call` [INFERRED]
-- [[dot-_quarantine_blocked_message()]] - `indirect_call` [INFERRED]
-- [[dot-_quarantine_outbound_block()]] - `indirect_call` [INFERRED]
-- [[dot-_send_collaborator_safe_info_response()]] - `indirect_call` [INFERRED]
-- [[dot-_send_owner_activity_notice()]] - `indirect_call` [INFERRED]
-- [[dot-_send_owner_collabs_notice()]] - `indirect_call` [INFERRED]
-- [[dot-_send_owner_pending_notice()]] - `indirect_call` [INFERRED]
-- [[dot-_trigger_web_fetch_approval()]] - `indirect_call` [INFERRED]
-- [[dot-_trigger_web_search_log()]] - `indirect_call` [INFERRED]
-- [[dot-process_webhook()]] - `indirect_call` [INFERRED]
+- [[._emit_quarantine_event()]] - `indirect_call` [INFERRED]
+- [[._filter_inbound_updates()]] - `indirect_call` [INFERRED]
+- [[._proxy_request_impl()]] - `indirect_call` [INFERRED]
+- [[._quarantine_blocked_message()]] - `indirect_call` [INFERRED]
+- [[._quarantine_outbound_block()]] - `indirect_call` [INFERRED]
+- [[._send_collaborator_safe_info_response()]] - `indirect_call` [INFERRED]
+- [[._send_owner_activity_notice()]] - `indirect_call` [INFERRED]
+- [[._send_owner_collabs_notice()]] - `indirect_call` [INFERRED]
+- [[._send_owner_pending_notice()]] - `indirect_call` [INFERRED]
+- [[._trigger_web_fetch_approval()]] - `indirect_call` [INFERRED]
+- [[._trigger_web_search_log()]] - `indirect_call` [INFERRED]
+- [[.process_webhook()]] - `indirect_call` [INFERRED]
 - [[_build_egress_live_snapshot()]] - `indirect_call` [INFERRED]
 - [[_decide_approval()]] - `calls` [EXTRACTED]
 - [[_edge_service()]] - `calls` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[verify_audit_chain()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

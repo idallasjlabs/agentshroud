@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "Community 25"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/Community_25
 ---
 
 # CredentialEntryBlocked
 
 ## Connections
-- [[dot-can_enter_credentials()]] - `calls` [EXTRACTED]
+- [[.can_enter_credentials()]] - `calls` [EXTRACTED]
 - [[Exception_8]] - `inherits` [EXTRACTED]
 - [[TestCredentialProtection]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/Community_25

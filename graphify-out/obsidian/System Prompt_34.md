@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: "docker/config/openclaw/skills/i-oracle/SKILL.md"
 type: "document"
-community: "Community 1920"
-location: "L67"
+community: "Community 1379"
+location: "L73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1920
+  - community/Community_1379
 ---
 
 # System Prompt
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1920
+#graphify/document #graphify/EXTRACTED #community/Community_1379

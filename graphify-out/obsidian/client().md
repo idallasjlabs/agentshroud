@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_chat_completions_alias.py"
 type: "code"
-community: "app"
+community: "Community 1324"
 location: "L27"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/app
+  - graphify/INFERRED
+  - community/Community_1324
 ---
 
 # client()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_2]] - `references` [EXTRACTED]
 - [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/INFERRED #community/Community_1324

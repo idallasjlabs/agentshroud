@@ -1,13 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "document"
-community: "Cron: Daily CVE Triage & Remediation Scan"
+community: "Community 2489"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cron_Daily_CVE_Triage__Remediation_Scan
+  - community/Community_2489
 ---
 
 # Cron: Daily CVE Triage & Remediation Scan
 
-#graphify/document #graphify/EXTRACTED #community/Cron_Daily_CVE_Triage__Remediation_Scan
+#graphify/document #graphify/EXTRACTED #community/Community_2489

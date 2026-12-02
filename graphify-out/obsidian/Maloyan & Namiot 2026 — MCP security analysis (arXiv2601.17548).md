@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "paper"
-community: "Maloyan & Namiot 2026 — MCP security analysis (arXiv:2601.17548)"
+community: "Community 2800"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Maloyan__Namiot_2026__MCP_security_analysis_arXiv260117548
+  - community/Community_2800
 ---
 
 # Maloyan & Namiot 2026 — MCP security analysis (arXiv:2601.17548)
 
-#graphify/paper #graphify/EXTRACTED #community/Maloyan__Namiot_2026__MCP_security_analysis_arXiv260117548
+#graphify/paper #graphify/EXTRACTED #community/Community_2800

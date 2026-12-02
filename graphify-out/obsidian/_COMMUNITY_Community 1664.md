@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1664
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CVE-2026-35190 — execute_command owner-only fix]] - document - gateway/security/tool_acl.py
+- [[Apollo — Audio Systems Producer_7]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Purpose_118]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Related Skills_48]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Usage_58]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[hermesskillsi-apolloREADME]] - document - docker/config/hermes/skills/i-apollo/README.md
 
 ## Live Query (requires Dataview plugin)
 

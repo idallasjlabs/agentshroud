@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "._scan_for_canary"
+community: "Community 85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_scan_for_canary
+  - community/Community_85
 ---
 
 # Any
 
 ## Connections
-- [[dot-_scan_for_canary()]] - `references` [EXTRACTED]
-- [[dot-get_status()]] - `references` [EXTRACTED]
+- [[._scan_for_canary()]] - `references` [EXTRACTED]
+- [[.get_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_scan_for_canary
+#graphify/code #graphify/EXTRACTED #community/Community_85

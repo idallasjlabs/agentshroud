@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "rationale"
-community: "api.py"
+community: "Community 22"
 location: "L58"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # Load from a config dictionary (e.g. from YAML).
 
 ## Connections
-- [[dot-from_dict()_9]] - `rationale_for` [EXTRACTED]
+- [[.from_dict()_9]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/Community_22

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "Community 159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/Community_159
 ---
 
 # BaseModel
@@ -14,4 +14,4 @@ tags:
 - [[EgressAllowlistResponse]] - `inherits` [EXTRACTED]
 - [[EgressAllowlistUpdate]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/Community_159

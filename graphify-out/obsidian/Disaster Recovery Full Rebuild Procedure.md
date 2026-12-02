@@ -1,11 +1,11 @@
 ---
 source_file: "docs/runbooks/backup-restore.md"
 type: "concept"
-community: "Backup & Restore Runbook — AgentShroud"
+community: "Community 568"
 tags:
   - graphify/concept
-  - graphify/AMBIGUOUS
-  - community/Backup__Restore_Runbook__AgentShroud
+  - graphify/EXTRACTED
+  - community/Community_568
 ---
 
 # Disaster Recovery Full Rebuild Procedure
@@ -14,4 +14,4 @@ tags:
 - [[backup-restore]] - `references` [EXTRACTED]
 - [[raspberry-pi]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/AMBIGUOUS #community/Backup__Restore_Runbook__AgentShroud
+#graphify/concept #graphify/EXTRACTED #community/Community_568

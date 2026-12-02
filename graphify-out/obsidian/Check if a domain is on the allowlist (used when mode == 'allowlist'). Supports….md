@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "rationale"
-community: "WebProxy"
+community: "Community 94"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_94
 ---
 
 # Check if a domain is on the allowlist (used when mode == 'allowlist'). Supports…
 
 ## Connections
-- [[dot-is_domain_allowed()]] - `rationale_for` [EXTRACTED]
+- [[.is_domain_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_94

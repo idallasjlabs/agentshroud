@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt"
 type: "document"
-community: "Hermes Cron Jobs Reference & Recreation Guide"
+community: "Community 185"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+  - community/Community_185
 ---
 
 # Prompt: OMLX MoE Streaming Health Check
@@ -16,4 +16,4 @@ tags:
 - [[Streaming Probe Metrics (time-to-first-token, stall detection, total latency)]] - `implements` [EXTRACTED]
 - [[oMLX Chat Completions Endpoint (host.docker.internal8000v1)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_185

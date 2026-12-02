@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestAgentShroudSourceCodeProtection"
+community: "Community 41"
 location: "L75"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAgentShroudSourceCodeProtection
+  - community/Community_41
 ---
 
 # Agent cannot write to security module source files.
 
 ## Connections
-- [[dot-test_modules_source_write_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_modules_source_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAgentShroudSourceCodeProtection
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

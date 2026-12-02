@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "test_key_rotation.py"
+community: "Community 23"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/Community_23
 ---
 
 # Register a validator for a credential type.
 
 ## Connections
-- [[dot-register_validator()]] - `rationale_for` [EXTRACTED]
+- [[.register_validator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

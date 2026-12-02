@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "Community 1020"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_1020
 ---
 
 # ApprovalResult
 
 ## Connections
-- [[dot-request_approval()]] - `references` [EXTRACTED]
-- [[Enum_9]] - `inherits` [EXTRACTED]
+- [[.request_approval()]] - `references` [EXTRACTED]
+- [[Enum_7]] - `inherits` [EXTRACTED]
 - [[Result of an approval request.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
@@ -22,4 +22,4 @@ tags:
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
 - [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/Community_1020

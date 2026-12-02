@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "AgentShroud Device Pairing Management"
+community: "Community 331"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Device_Pairing_Management
+  - community/Community_331
 ---
 
 # AgentShroud Device Pairing Management
@@ -26,7 +26,7 @@ tags:
 - [[Revoking Device Access]] - `contains` [EXTRACTED]
 - [[Security Best Practices]] - `contains` [EXTRACTED]
 - [[Security Notes_1]] - `contains` [EXTRACTED]
-- [[Troubleshooting_16]] - `contains` [EXTRACTED]
+- [[Troubleshooting_15]] - `contains` [EXTRACTED]
 - [[Why Device Pairing Matters]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management
+#graphify/document #graphify/EXTRACTED #community/Community_331

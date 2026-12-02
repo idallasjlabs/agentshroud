@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "LockdownLevel"
+community: "Community 459"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/Community_459
 ---
 
 # progressive_lockdown.py
 
 ## Connections
-- [[Enum_38]] - `imports_from` [EXTRACTED]
+- [[Enum_34]] - `imports_from` [EXTRACTED]
 - [[LockdownAction]] - `contains` [EXTRACTED]
 - [[LockdownLevel]] - `contains` [EXTRACTED]
 - [[Progressive Lockdown — per-principal cumulative risk scoring and escalation.…]] - `rationale_for` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_soc_contributors.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/Community_459

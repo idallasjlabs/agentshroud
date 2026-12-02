@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "Known Log Messages"
+community: "Community 241"
 location: "L200"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Known_Log_Messages
+  - community/Community_241
 ---
 
 # Known Log Messages
@@ -30,6 +30,6 @@ tags:
 - [[`health-monitor slackdefault health-monitor restarting (reason stale-socket)`]] - `contains` [EXTRACTED]
 - [[`openclaw Non-fatal unhandled rejection (continuing) Error A request error occurred`]] - `contains` [EXTRACTED]
 - [[`telegram autoSelectFamily=false (config)`  `fetch fallback forcing autoSelectFamily=false + dnsResultOrder=ipv4first`]] - `contains` [EXTRACTED]
-- [[troubleshooting_46]] - `references` [EXTRACTED]
+- [[troubleshooting]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Known_Log_Messages
+#graphify/document #graphify/EXTRACTED #community/Community_241

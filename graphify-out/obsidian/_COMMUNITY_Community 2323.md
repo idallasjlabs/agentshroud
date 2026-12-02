@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2323
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_installed()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_no_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_with_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestWazuhSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[ContextGuard Bug — should_block_message() Always Returns False (monitor-only in enforce mode)]] - concept - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Prompt Injection Threat Assessment v0.7.0 — 4-Layer Defense Analysis]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2323
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-
-## Top bridge nodes
-- [[TestWazuhSummary]] - degree 5, connects to 1 community
-- [[.test_installed_not_running()]] - degree 2, connects to 1 community

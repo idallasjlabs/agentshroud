@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L1164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # submit_competitive_intel()
@@ -20,4 +20,4 @@ tags:
 - [[api.py_2]] - `contains` [EXTRACTED]
 - [[post_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

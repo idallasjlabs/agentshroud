@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/apollo/SKILL.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 907"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_907
 ---
 
 # Technical Specification
@@ -21,4 +21,4 @@ tags:
 - [[Script Parsing_1]] - `contains` [EXTRACTED]
 - [[Voice Configuration_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_907

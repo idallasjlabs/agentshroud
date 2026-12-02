@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/tmux/SKILL.md"
 type: "document"
-community: "tmux Session Control"
+community: "Community 729"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/tmux_Session_Control
+  - community/Community_729
 ---
 
 # tmux Session Control
@@ -21,4 +21,4 @@ tags:
 - [[When to Use_4]] - `contains` [EXTRACTED]
 - [[tmuxSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/tmux_Session_Control
+#graphify/document #graphify/EXTRACTED #community/Community_729

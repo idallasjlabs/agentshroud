@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-gg.md"
+source_file: ".opencode/agents/i-gg.md"
 type: "document"
-community: "Community 1959"
+community: "Community 1341"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1959
+  - community/Community_1341
 ---
 
 # Mandatory Workflow  (10 steps)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1959
+#graphify/document #graphify/EXTRACTED #community/Community_1341

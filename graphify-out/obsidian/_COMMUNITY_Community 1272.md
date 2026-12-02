@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 1272
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[log()_8]] - code - scripts/openclaw_triage.sh
-- [[openclaw_triage.sh]] - code - scripts/openclaw_triage.sh
-- [[openclaw_triage.sh script]] - code - scripts/openclaw_triage.sh
-- [[save_cmd()]] - code - scripts/openclaw_triage.sh
-- [[save_shell()]] - code - scripts/openclaw_triage.sh
+- [[.agentsagentsi-gg]] - document - .agents/agents/i-gg.md
+- [[Branch Naming]] - document - .agents/agents/i-gg.md
+- [[Commit Messages  (Conventional Commits)]] - document - .agents/agents/i-gg.md
+- [[Emergency Hotfix_7]] - document - .agents/agents/i-gg.md
+- [[Mandatory Workflow  (10 steps)]] - document - .agents/agents/i-gg.md
+- [[Protected Branch]] - document - .agents/agents/i-gg.md
+- [[REFUSE These]] - document - .agents/agents/i-gg.md
+- [[Role_76]] - document - .agents/agents/i-gg.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - document - .agents/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)
 

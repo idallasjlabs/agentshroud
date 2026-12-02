@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "Community 751"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_751
 ---
 
 # Declaration for a single bot encapsulated by AgentShroud. Required bot HTTP…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BotConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_751

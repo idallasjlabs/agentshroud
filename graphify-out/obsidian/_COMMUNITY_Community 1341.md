@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1341
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Audit Procedure_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Critical Rules_4]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Heat Map Legend_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Infrastructure_2]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Loss Categories_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Methodology_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Output Format_24]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 1 Code-Level Module Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 2 Heat Map Reconstruction_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 3 Integration Gap Analysis_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 4 Configuration Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Phase 5 Steve Hay's Specific Probes_1]] - document - .agents/skills/sec-defense/SKILL.md
-- [[SKILL_69]] - document - .agents/skills/sec-defense/SKILL.md
-- [[Unsafe Control Actions (UCAs)_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[.opencodeagentsi-gg]] - document - .opencode/agents/i-gg.md
+- [[Branch Naming_4]] - document - .opencode/agents/i-gg.md
+- [[Commit Messages  (Conventional Commits)_4]] - document - .opencode/agents/i-gg.md
+- [[Emergency Hotfix_11]] - document - .opencode/agents/i-gg.md
+- [[Mandatory Workflow  (10 steps)_4]] - document - .opencode/agents/i-gg.md
+- [[Protected Branch_4]] - document - .opencode/agents/i-gg.md
+- [[REFUSE These_4]] - document - .opencode/agents/i-gg.md
+- [[Role_91]] - document - .opencode/agents/i-gg.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - document - .opencode/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)
 

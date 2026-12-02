@@ -1,20 +1,17 @@
 ---
-source_file: "branding/typography/typography.md"
+source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "AgentShroud Typography Guidelines"
-location: "L1"
+community: "Community 782"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Typography_Guidelines
+  - community/Community_782
 ---
 
-# typography.md
+# Typography
 
 ## Connections
-- [[AgentShroud Typography Guidelines]] - `contains` [EXTRACTED]
-- [[INDEX]] - `references` [EXTRACTED]
-- [[Inter Typeface (Primary)]] - `references` [EXTRACTED]
-- [[JetBrains Mono Typeface (Monospace)]] - `references` [EXTRACTED]
+- [[AgentShroud Brand Quick Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_782

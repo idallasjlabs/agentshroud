@@ -1,19 +1,19 @@
 ---
 source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "🛡️ AgentShroud Release Plan"
+community: "Community 350"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_AgentShroud_Release_Plan
+  - community/Community_350
 ---
 
 # 🛡️ AgentShroud Release Plan
 
 ## Connections
 - [[Current Execution Tracker (2026-03-14)]] - `contains` [EXTRACTED]
-- [[Dependencies_10]] - `contains` [EXTRACTED]
+- [[Dependencies_9]] - `contains` [EXTRACTED]
 - [[Features_3]] - `contains` [EXTRACTED]
 - [[Features_2]] - `contains` [EXTRACTED]
 - [[Milestones]] - `contains` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[v1.2.0 Local LLMs — Offline Model Support (4 items)]] - `contains` [EXTRACTED]
 - [[v1.3.0 — Platform Expansion (53 items)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_AgentShroud_Release_Plan
+#graphify/document #graphify/EXTRACTED #community/Community_350

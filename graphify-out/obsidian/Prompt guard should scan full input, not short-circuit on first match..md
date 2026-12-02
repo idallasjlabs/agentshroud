@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 6"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_6
 ---
 
 # Prompt guard should scan full input, not short-circuit on first match.
 
 ## Connections
-- [[dot-test_prompt_guard_no_early_exit_leak()]] - `rationale_for` [EXTRACTED]
+- [[.test_prompt_guard_no_early_exit_leak()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "TestOutboundInfoFilter"
+community: "Community 7"
 location: "L354"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/Community_7
 ---
 
 # Filter agent response for sensitive information disclosure. Args:…
 
 ## Connections
-- [[dot-filter_response()_2]] - `rationale_for` [EXTRACTED]
+- [[.filter_response()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

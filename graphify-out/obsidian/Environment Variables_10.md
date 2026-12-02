@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
 type: "document"
-community: "config.py"
+community: "Community 1006"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/Community_1006
 ---
 
 # Environment Variables
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/Community_1006

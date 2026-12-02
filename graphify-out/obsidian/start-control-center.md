@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/start-control-center"
 type: "code"
-community: "start-control-center"
+community: "Community 2337"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/start-control-center
+  - community/Community_2337
 ---
 
 # start-control-center
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[start-control-center script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/start-control-center
+#graphify/code #graphify/EXTRACTED #community/Community_2337

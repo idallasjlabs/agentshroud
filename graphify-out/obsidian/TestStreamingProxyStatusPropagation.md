@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "StreamHead"
+community: "Community 1499"
 location: "L796"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StreamHead
+  - community/Community_1499
 ---
 
 # TestStreamingProxyStatusPropagation
 
 ## Connections
-- [[dot-_gen()]] - `method` [EXTRACTED]
-- [[dot-_patches()]] - `method` [EXTRACTED]
-- [[dot-test_upstream_200_streams_sse_as_before()]] - `method` [EXTRACTED]
-- [[dot-test_upstream_400_returns_400_with_body()]] - `method` [EXTRACTED]
+- [[._gen()]] - `method` [EXTRACTED]
+- [[._patches()]] - `method` [EXTRACTED]
+- [[.test_upstream_200_streams_sse_as_before()]] - `method` [EXTRACTED]
+- [[.test_upstream_400_returns_400_with_body()]] - `method` [EXTRACTED]
 - [[2026-10-16 a streaming request whose upstream answers 4xx must get that status…]] - `rationale_for` [EXTRACTED]
 - [[StreamHead]] - `uses` [INFERRED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StreamHead
+#graphify/code #graphify/EXTRACTED #community/Community_1499

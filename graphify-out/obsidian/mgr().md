@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 1100"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_1100
 ---
 
 # mgr()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_10]] - `references` [EXTRACTED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_1100

@@ -1,53 +1,40 @@
 ---
 type: community
-members: 40
+members: 27
 ---
 
 # Community 400
 
-**Members:** 40 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud Threat Model (L-1..L-4 Loss Categories)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Agents Rule of Two]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[CVE-2026-22708 (Indirect Prompt Injection via Web Browsing)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[CVE-2026-25253 (OpenClaw RCE)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Credential Isolation Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[DNS-Layer Enforcement]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Debenedetti et al., The Attacker Moves Second (2025)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[Enforce-by-Default Semantics (R-02, R-03)]] - rationale - docs/papers/agentshroud-ieee-paper.md
-- [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[Human-in-the-Loop Approval Gating (R-08, R-09)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Leveson, Engineering a Safer World (2012)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[Log-To-Leak MCP Exfiltration Attack]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[MCP Proxy Layer]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Microsoft Presidio PII Detection Engine]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[MiddlewareManager (35 Modules)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Mutual TLS Container Communication]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[NanoClaw Agent Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[OpenClaw Agent Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Outbound Information Filter (R-01)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[PII Sanitizer_2]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Per-User Session Isolation (R-04, R-05)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Pi-hole DNS Filtering]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Prompt Injection Defense (Ensemble of 20+ Patterns)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[RELEASE-PLAN]] - document - docs/planning/RELEASE-PLAN.md
-- [[STPA-Sec Analysis of AgentShroud]] - rationale - docs/papers/agentshroud-ieee-paper.md
-- [[SecurityPipeline (8-Guard Ordered Sequence)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Separation of Concerns  Isolated Bot Accounts]] - rationale - docs/reference/PREREQUISITES.md
-- [[Separation of Privilege (R-06, R-07)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Steve Hay Blue Team Assessment]] - concept - docs/planning/RELEASE-PLAN.md
-- [[ToolHijacker Attack]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Transparent Proxy Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Zetherion AI Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[agentshroud-ieee-paper]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[step-ca Private Certificate Authority]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[v0.8.0 Watchtower — Security Fixes + Module Wiring]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v0.9.0 Sentinel — Data Isolation + SOC]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.0.0 Fortress — Ship-Ready Public Release]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.1.0 Groups — Workspaces for Teams]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.2.0 Local LLMs — Offline Model Support]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.3.0 — Platform Expansion]] - concept - docs/planning/RELEASE-PLAN.md
+- [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_case_insensitive()_3]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_redaction_applied()]] - code - gateway/tests/test_outbound_filter.py
+- [[Matched text is replaced with RESPONSE_FILTERED.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is in the OPERATIONAL category.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
+- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,12 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 654]]
-- 1 edge to [[_COMMUNITY_Community 330]]
-- 1 edge to [[_COMMUNITY_Community 406]]
-- 1 edge to [[_COMMUNITY_Community 764]]
+- 4 edges to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[agentshroud-ieee-paper]] - degree 24, connects to 2 communities
-- [[RELEASE-PLAN]] - degree 7, connects to 1 community
-- [[Separation of Concerns  Isolated Bot Accounts]] - degree 2, connects to 1 community
+- [[TestFabricatedSecurityNotice]] - degree 19, connects to 1 community

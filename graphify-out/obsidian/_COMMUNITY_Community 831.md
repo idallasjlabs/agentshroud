@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 831
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Advanced Integrations (Phase 19)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Browser Extension_1]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Full Configuration System (Phase 18)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Infrastructure — Deferred (moved from v0.9.0 → post-v1.0.0 on 2026-03-04)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Integration Hub (Phase 13)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Mac Mini Onboarding (Phase 14)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Multi-Host Deployment]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Multi-Platform Container Support]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Personal Infrastructure Monitor (Phase 15)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Post-v1.0.0 — Deferred]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Secure Voice (moved from v0.9.0 → post-v1.0.0 on 2026-03-04)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[iOSmacOS Shortcuts]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[.agentsskillsi-abSKILL]] - document - .agents/skills/i-ab/SKILL.md
+- [[Check A — Substantive change on the losing side_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Check B — Tied to a real ticket_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Check C — Still broken at HEAD (not self-healed)_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Guardrails_22]] - document - .agents/skills/i-ab/SKILL.md
+- [[Invocation Forms_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Jira  PR Comment Format_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Role_195]] - document - .agents/skills/i-ab/SKILL.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Step 1 — Verify the script exists_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Step 2 — Determine the target_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Step 3 — Run the audit script_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Step 4 — Triage each finding_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Step 5 — Classify findings_5]] - document - .agents/skills/i-ab/SKILL.md
+- [[Step 6 — Output the report_5]] - document - .agents/skills/i-ab/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 560]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Post-v1.0.0 — Deferred]] - degree 12, connects to 1 community
+- [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - degree 12, connects to 1 community

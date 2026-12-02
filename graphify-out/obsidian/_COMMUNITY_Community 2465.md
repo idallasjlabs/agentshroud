@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[OpenClawHermesMCP sandbox container reaper]] - code - docker/scripts/start-agentshroud.sh
+- [[Wazuh (file integrity monitoring)]] - concept - gateway/security/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

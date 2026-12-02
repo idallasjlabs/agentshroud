@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "TestMultiBotIsolation"
+community: "Community 1505"
 location: "L449"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/Community_1505
 ---
 
 # Original system prompt content is always preserved in the output.
 
 ## Connections
-- [[dot-test_reanchor_preserves_original_content()]] - `rationale_for` [EXTRACTED]
+- [[.test_reanchor_preserves_original_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/rationale #graphify/EXTRACTED #community/Community_1505

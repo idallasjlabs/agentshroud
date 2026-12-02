@@ -1,66 +1,59 @@
 ---
 type: community
-members: 53
+members: 46
 ---
 
 # Community 125
 
-**Members:** 53 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.__call__()_3]] - code - gateway/tests/test_citation_verifier.py
-- [[.__init__()_74]] - code - gateway/security/citation_verifier.py
-- [[.__init__()_153]] - code - gateway/tests/test_citation_verifier.py
-- [[._verifier()]] - code - gateway/tests/test_citation_verifier.py
-- [[._verifier()_1]] - code - gateway/tests/test_citation_verifier.py
-- [[._verify_url()]] - code - gateway/security/citation_verifier.py
-- [[.test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_dropped_count_is_tamper_evident()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_generated_at_is_preserved()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_host_confusion_urls_rejected_and_never_fetched()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_mixed_valid_and_invalid_keeps_only_valid()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_multiple_valid_citations_all_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_no_candidate_urls_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_not_ok_on_non_2xx()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_not_ok_without_content()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_off_allowlist_url_dropped_and_not_fetched()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_ok_requires_2xx_and_content()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_report_all_unverified_is_empty()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_report_keeps_verified_and_counts_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_self_asserted_verified_is_ignored()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_source_without_content_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_ssrf_unsafe_urls_rejected_before_fetch()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_unparseable_url_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_unreachable_source_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_verified_report_persists_with_intact_hashchain()]] - code - gateway/tests/test_citation_verifier.py
-- [[.test_wildcard_allowlist_match_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[.verify_entry()]] - code - gateway/security/citation_verifier.py
-- [[.verify_report()]] - code - gateway/security/citation_verifier.py
-- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
-- [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
-- [[Build a CitationVerifier wired to the production (httpx) fetcher.      Isolated]] - rationale - gateway/web/api.py
-- [[CitationVerifier]] - code - gateway/security/citation_verifier.py
-- [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[DraftEntry]] - code - gateway/security/citation_verifier.py
-- [[FetchOutcome_1]] - code - gateway/tests/test_citation_verifier.py
-- [[IntelDraftEntry]] - code - gateway/web/api.py
-- [[IntelDraftRequest]] - code - gateway/web/api.py
-- [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
-- [[Re-fetch url and return a Citation iff it is allowlisted + live.          SSRF]] - rationale - gateway/security/citation_verifier.py
-- [[Return a CompetitorEntry with only its valid citations, or None.          None m]] - rationale - gateway/security/citation_verifier.py
-- [[TestFetchOutcome]] - code - gateway/tests/test_citation_verifier.py
-- [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
-- [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
-- [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
-- [[Verify and persist a draft competitive-intel report (SCRUM-75).      Each draft]] - rationale - gateway/web/api.py
-- [[Verify every draft claim; return a report of only verified claims.          Clai]] - rationale - gateway/security/citation_verifier.py
-- [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
-- [[_intel_verifier()]] - code - gateway/web/api.py
-- [[citation_verifier module]] - code - gateway/security/citation_verifier.py
-- [[intel_report module (CompetitiveIntelReport, IntelReportStore)]] - code - gateway/security/intel_report.py
-- [[submit_competitive_intel()]] - code - gateway/web/api.py
-- [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
-- [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
+- [[A connection-level error (not a statustimeout) also falls back to the trouble-…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A read-timeout (worst-case latency) is still recorded, then falls back.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[A turn exceeding the soft threshold is flagged as an outlier.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[A turn under the soft threshold is recorded as a non-outlier.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Build the ``metadata`` dict attached to a voice ``forward`` request. Default…]] - rationale - voice_gateway/server.py
+- [[DEFAULT OFF forwardstream body carries NO metadata key — byte-for-byte…]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[DEFAULT OFF no_memory=False → empty metadata (request unchanged).]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Emit a structured per-turn latency record for a voice ``forward`` call.…]] - rationale - voice_gateway/server.py
+- [[Exactly at the threshold is NOT an outlier (strict , not =).]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Mock httpx.Response usable as the yield value of a mocked AsyncClient.stream()…]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Normal (sub-threshold) turns log at INFO, not WARNING.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[ON forwardstream body carries metadata={no_memory True}.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[ON no_memory=True → {no_memory True} ephemeral tag.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Outliers log at WARNING; normal turns do not.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Route a voice utterance to a proxied agent via the AgentShroud gateway's POST…]] - rationale - voice_gateway/server.py
+- [[SCRUM-56 — Hermes voice-turn latency guard. Covers the two config-gated…]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[The module-level default flag is OFF unless VG_VOICE_NO_MEMORY is set.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[When soft_threshold_s is omitted it is read from the module config at call time.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[_aiter_lines()_3]] - code - gateway/tests/test_voice_latency_guard.py
+- [[_call_agent_stream emits a latency record on the success path.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[_call_agent_stream()]] - code - voice_gateway/server.py
+- [[_mock_stream_resp()_1]] - code - gateway/tests/test_voice_latency_guard.py
+- [[_record_turn_latency()]] - code - voice_gateway/server.py
+- [[_sse_body()_1]] - code - gateway/tests/test_voice_latency_guard.py
+- [[_voice_forward_metadata()]] - code - voice_gateway/server.py
+- [[asyncio_77]] - code
+- [[mock_stream()_24]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_25]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()_26]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()_27]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()_28]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_default_body_has_no_metadata()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_records_latency_on_read_timeout()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_records_latency_on_success()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_stream_generic_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_record_turn_latency_boundary_is_not_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_default_threshold_from_module()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_normal_logs_info()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_normal_not_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_outlier_logs_warning()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_over_threshold_is_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_forward_metadata_default_off_is_empty()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_forward_metadata_module_default_is_off()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_forward_metadata_on_sets_no_memory_tag()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_latency_guard.py]] - code - gateway/tests/test_voice_latency_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,16 +63,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 57]]
-- 22 edges to [[_COMMUNITY_Community 137]]
-- 17 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 7 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 167]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[DraftEntry]] - degree 45, connects to 4 communities
-- [[CitationVerifier]] - degree 43, connects to 4 communities
-- [[IntelDraftRequest]] - degree 7, connects to 3 communities
-- [[IntelDraftEntry]] - degree 6, connects to 3 communities
-- [[TestVerifyEntry]] - degree 19, connects to 2 communities
+- [[_call_agent_stream()]] - degree 18, connects to 3 communities
+- [[test_call_agent_stream_generic_http_error_falls_back()]] - degree 6, connects to 3 communities
+- [[test_voice_latency_guard.py]] - degree 20, connects to 1 community
+- [[_record_turn_latency()]] - degree 10, connects to 1 community
+- [[_voice_forward_metadata()]] - degree 7, connects to 1 community

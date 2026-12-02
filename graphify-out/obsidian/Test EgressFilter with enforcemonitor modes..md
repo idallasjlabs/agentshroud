@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 39"
 location: "L110"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_39
 ---
 
 # Test EgressFilter with enforce/monitor modes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEgressFilterEnforcement]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_39

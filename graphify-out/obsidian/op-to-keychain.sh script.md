@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/op-to-keychain.sh"
 type: "code"
-community: "check-vendor-compat.sh"
+community: "Community 1286"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_1286
 ---
 
 # op-to-keychain.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[op-to-keychain.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/code #graphify/EXTRACTED #community/Community_1286

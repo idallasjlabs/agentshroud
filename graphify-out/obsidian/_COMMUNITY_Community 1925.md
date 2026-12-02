@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 1925
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[L4 CSP Allows `unsafe-inline` for Scripts and Styles]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L5 WebSocket Token in Query String]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L6 Auto-Refresh via JavaScript on Root Page]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L7 Dead Code After Return in webhook_receiver.py]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L8 `python-jose` Dependency Has Known CVEs]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[LOW — Informational]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[.opencodeagentsi-release-gate]] - document - .opencode/agents/i-release-gate.md
+- [[Playbook_35]] - document - .opencode/agents/i-release-gate.md
+- [[Testing types owned (priority order)_35]] - document - .opencode/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_4]] - document - .opencode/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1925
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 354]]
-
-## Top bridge nodes
-- [[LOW — Informational]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "AgentShroud Changelog"
+community: "Community 1138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Changelog
+  - community/Community_1138
 ---
 
 # AgentShroud Changelog
@@ -13,11 +13,11 @@ tags:
 ## Connections
 - [[A2A Governance (A2APolicyEngine  A2AProxy)]] - `references` [EXTRACTED]
 - [[ESP32-S3-BOX-3 Voice Terminal]] - `references` [EXTRACTED]
-- [[Hermes Bot_1]] - `references` [EXTRACTED]
-- [[OpenClaw Bot_1]] - `references` [EXTRACTED]
+- [[Hermes Bot]] - `references` [EXTRACTED]
+- [[OpenClaw Bot]] - `references` [EXTRACTED]
 - [[Prompt AgentShroud Daily Check-in]] - `references` [EXTRACTED]
 - [[Prompt Daily Component Health Digest]] - `references` [EXTRACTED]
 - [[TrustManager Progressive-Trust Ladder]] - `references` [EXTRACTED]
 - [[Voice Gateway]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Changelog
+#graphify/document #graphify/EXTRACTED #community/Community_1138

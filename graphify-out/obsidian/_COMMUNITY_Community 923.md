@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 923
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[0) Model self-check (non-blocking)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[1) Establish context (read-only)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[2) Run OpenClaw security audits (read-only)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[3) Check OpenClaw versionupdate status (read-only)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[4) Determine risk tolerance (after system context)]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[5) Produce a remediation plan]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[6) Offer execution options]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[7) Execute with confirmations]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[8) Verify and report]] - document - skills/openclaw/healthcheck/SKILL.md
-- [[Workflow (follow in order)]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[AgentShroud Phase 3 - Quick Start Guide]] - document - docker/QUICKSTART.md
+- [[Architecture Diagram_1]] - document - docker/QUICKSTART.md
+- [[Check File Permissions]] - document - docker/QUICKSTART.md
+- [[Graceful Shutdown_1]] - document - docker/QUICKSTART.md
+- [[Next Steps_6]] - document - docker/QUICKSTART.md
+- [[Nuclear Option (Reset Everything)]] - document - docker/QUICKSTART.md
+- [[Prerequisites_5]] - document - docker/QUICKSTART.md
+- [[QUICKSTART]] - document - docker/QUICKSTART.md
+- [[Security Validation_1]] - document - docker/QUICKSTART.md
+- [[Setup (One-Time)]] - document - docker/QUICKSTART.md
+- [[Step 1 Add Your API Key]] - document - docker/QUICKSTART.md
+- [[Stop the Stack_1]] - document - docker/QUICKSTART.md
+- [[Success Criteria]] - document - docker/QUICKSTART.md
+- [[Verify Isolation]] - document - docker/QUICKSTART.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 769]]
+- 1 edge to [[_COMMUNITY_Community 654]]
+- 1 edge to [[_COMMUNITY_Community 1838]]
+- 1 edge to [[_COMMUNITY_Community 1717]]
+- 1 edge to [[_COMMUNITY_Community 1718]]
+- 1 edge to [[_COMMUNITY_Community 1839]]
 
 ## Top bridge nodes
-- [[Workflow (follow in order)]] - degree 10, connects to 1 community
+- [[AgentShroud Phase 3 - Quick Start Guide]] - degree 12, connects to 4 communities
+- [[QUICKSTART]] - degree 2, connects to 1 community

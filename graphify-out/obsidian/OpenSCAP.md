@@ -1,17 +1,25 @@
 ---
 source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "OpenSCAP"
-location: "L1"
+community: "Community 417"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenSCAP
+  - community/Community_417
 ---
 
-# openscap.md
+# OpenSCAP
 
 ## Connections
-- [[OpenSCAP_1]] - `contains` [EXTRACTED]
+- [[Installation in Gateway]] - `contains` [EXTRACTED]
+- [[Integration Point]] - `contains` [EXTRACTED]
+- [[Integration Testing]] - `contains` [EXTRACTED]
+- [[Key Commands]] - `contains` [EXTRACTED]
+- [[Purpose_170]] - `contains` [EXTRACTED]
+- [[Related Notes_70]] - `contains` [EXTRACTED]
+- [[Relationship to Other Security Tools]] - `contains` [EXTRACTED]
+- [[What It Checks_1]] - `contains` [EXTRACTED]
+- [[openscap]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenSCAP
+#graphify/document #graphify/EXTRACTED #community/Community_417

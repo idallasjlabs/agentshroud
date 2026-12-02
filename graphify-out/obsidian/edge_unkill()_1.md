@@ -1,28 +1,24 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 10"
-location: "L2379"
+community: "Community 72"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_72
 ---
 
 # edge_unkill()
 
 ## Connections
-- [[EdgeUnkillRequest]] - `references` [EXTRACTED]
-- [[HTTPException]] - `calls` [EXTRACTED]
-- [[Lift a kill. Lifting a kill that does not exist is a 404, never a silent ok.]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[_confirmation_required()]] - `calls` [EXTRACTED]
-- [[_edge_service()]] - `calls` [EXTRACTED]
-- [[_kill_present()]] - `calls` [EXTRACTED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
-- [[_not_found()]] - `calls` [EXTRACTED]
-- [[_require_edge()]] - `calls` [EXTRACTED]
-- [[_require_edge_owner()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[_edge_result()]] - `calls` [EXTRACTED]
+- [[_edge_target()]] - `calls` [EXTRACTED]
+- [[_edge_target_options()]] - `references` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[command_9]] - `references` [EXTRACTED]
+- [[option]] - `references` [EXTRACTED]
+- [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_72

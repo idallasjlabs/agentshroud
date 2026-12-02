@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1940
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[1. Schema Validation_5]] - document - .opencode/agents/i-data.md
-- [[2. Partition Coverage_5]] - document - .opencode/agents/i-data.md
-- [[3. Data Quality Checks_5]] - document - .opencode/agents/i-data.md
-- [[4. Cross-Site Comparison_5]] - document - .opencode/agents/i-data.md
-- [[Critical Cost Control_5]] - document - .opencode/agents/i-data.md
-- [[Role_194]] - document - .opencode/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)_5]] - document - .opencode/agents/i-data.md
-- [[Test Data Validation Pattern_5]] - document - .opencode/agents/i-data.md
-- [[Validation Layers_5]] - document - .opencode/agents/i-data.md
-- [[i-data_3]] - document - .opencode/agents/i-data.md
+- [[find-sessions.sh]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[find-sessions.sh script]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[list_sessions()]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[usage()_4]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
 
 ## Live Query (requires Dataview plugin)
 

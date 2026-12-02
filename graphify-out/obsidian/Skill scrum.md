@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/i-scrum/SKILL.md"
 type: "document"
-community: ".agents/skills/i-scrum/SKILL.md"
+community: "Community 2089"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-scrum/SKILLmd
+  - community/Community_2089
 ---
 
 # Skill: scrum
 
 ## Connections
-- [[dot-agentsskillsi-scrumSKILL]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-scrumSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-scrum/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2089

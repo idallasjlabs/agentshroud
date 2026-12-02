@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_0
 ---
 
 # BaseModel
@@ -23,4 +23,4 @@ tags:
 - [[ToolRiskConfig]] - `inherits` [EXTRACTED]
 - [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_0

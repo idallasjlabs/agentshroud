@@ -1,237 +1,73 @@
 ---
 type: community
-members: 224
+members: 60
 ---
 
 # Community 84
 
-**Members:** 224 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[.__call__()_8]] - code - gateway/tests/test_edge_pipeline.py
-- [[.__init__()_31]] - code - gateway/ingest_api/sanitizer.py
-- [[.__init__()_90]] - code - gateway/security/encoding_detector.py
-- [[.__init__()_170]] - code - gateway/tests/test_edge_pipeline.py
-- [[.__init__()_171]] - code - gateway/tests/test_edge_pipeline.py
-- [[._apply_enforcement()]] - code - gateway/ingest_api/sanitizer.py
-- [[._check_encoded()]] - code - gateway/security/canary_tripwire.py
-- [[._check_plain()]] - code - gateway/security/canary_tripwire.py
-- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
-- [[._init_presidio()]] - code - gateway/ingest_api/sanitizer.py
-- [[._normalize()]] - code - gateway/security/canary_tripwire.py
-- [[._record()_1]] - code - gateway/security/canary_tripwire.py
-- [[._resolve_threshold()]] - code - gateway/ingest_api/sanitizer.py
-- [[._sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
-- [[._sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
-- [[.analyze()_1]] - code - gateway/security/encoding_detector.py
-- [[.block_credentials()]] - code - gateway/ingest_api/sanitizer.py
-- [[.decode_base64_segments()]] - code - gateway/security/encoding_detector.py
-- [[.decode_hex()]] - code - gateway/security/encoding_detector.py
-- [[.decode_rot13()]] - code - gateway/security/encoding_detector.py
-- [[.decode_url()]] - code - gateway/security/encoding_detector.py
-- [[.detection_count()]] - code - gateway/security/canary_tripwire.py
-- [[.filter_xml_blocks()]] - code - gateway/ingest_api/sanitizer.py
-- [[.get_mode()]] - code - gateway/ingest_api/sanitizer.py
-- [[.get_stats()_6]] - code - gateway/proxy/pipeline.py
-- [[.guard()_5]] - code - gateway/tests/test_security_audit.py
-- [[.pipeline()]] - code - gateway/tests/test_performance.py
-- [[.pipeline()_1]] - code - gateway/tests/test_performance.py
-- [[.reanchor_delimiters()]] - code - gateway/security/prompt_guard.py
-- [[.register_canary()]] - code - gateway/security/canary_tripwire.py
-- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
-- [[.replace_homoglyphs()]] - code - gateway/security/encoding_detector.py
-- [[.run()_11]] - code - gateway/tests/test_edge_pipeline.py
-- [[.sanitize()]] - code - gateway/ingest_api/sanitizer.py
-- [[.sanitizer()_1]] - code - gateway/tests/test_security_audit.py
-- [[.scan()_2]] - code - gateway/security/canary_tripwire.py
-- [[.scan_response()_1]] - code - gateway/security/canary_tripwire.py
-- [[.set_global_mode()]] - code - gateway/proxy/pipeline.py
-- [[.setup_method()_5]] - code - gateway/tests/test_encoding_detector.py
-- [[.strip_zero_width()]] - code - gateway/security/encoding_detector.py
-- [[.test_agents_process_independently()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_api_key_scrubbed()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_approved_write_executes_once()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_bad_ticket_does_not_execute()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_base64_content_decoded()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_base64_detected()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_benign_message_passes()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_benign_read_call_dispatches()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_blocked_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_canary_blocks_and_suspends()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_canary_token_triggers_block()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_classic_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_clean_response_not_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_clean_response_passes_unchanged()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_concurrency_cap()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_config_disable_base64()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_credit_card_stripped_from_response()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_cross_context_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_daily_call_budget()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_daily_delegation_budget()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_disabled_vendor_gets_nothing()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_email_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_empty_input()_1]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_encoded_injection_blocked()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_encoding_detector_is_wired()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_escalation_ladder()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_extra_argument_rejected()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_forwarded_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_garbage_token()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_homoglyph_replaced()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_injection_in_arguments_blocked()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_jailbreak_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_lists_only_profile_tools()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_local_agent_tools_hidden_without_local_agent()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_low_trust_cannot_delete_file()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_monitor_mode_logs_but_allows_injection()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_nested_encoding()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_oversized_response_denied()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_per_client_rate_limit()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_per_vendor_rate_limit_spans_clients()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_phone_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_pii_blocks_in_block_mode()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_pii_from_agent_a_not_in_agent_b_audit()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_pii_redacted_in_redact_mode()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_pipeline_raises_with_only_prompt_guard()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_pipeline_raises_without_pii_sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_plain_text_no_detection()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_principal_is_never_the_owner()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_prompt_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_prompt_guard_large_input()]] - code - gateway/tests/test_security_audit.py
-- [[.test_rate_window_slides()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_recent_call_carries_vendor_and_timestamp()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_record_has_fr9_fields()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_short_base64_not_flagged()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_ssn_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_tool_not_in_vendor_profile()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_trusted_agent_can_send_message()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_unknown_tool_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_url_encoding_detected()]] - code - gateway/tests/test_encoding_detector.py
-- [[.test_vendor_kill_switch()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_write_without_approval_never_executes()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_writes_disabled_at_escalated()]] - code - gateway/tests/test_edge_pipeline.py
-- [[.test_zero_width_stripped()]] - code - gateway/tests/test_encoding_detector.py
-- [[.verify_audit_chain()]] - code - gateway/proxy/pipeline.py
-- [[.verify_chain()_1]] - code - gateway/proxy/pipeline.py
-- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
-- [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Attempting to create a pipeline with no PII sanitizer raises RuntimeError.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Block credential display via untrusted sources (e.g., Telegram)          Args]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Blocking agent A does not affect agent B's processing.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[CanaryResult_1]] - code - gateway/security/canary_tripwire.py
-- [[CanaryTripwire]] - code - gateway/security/canary_tripwire.py
-- [[Clock_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
-- [[Decode rot13-obfuscated injection payloads.          rot13 is self-inverse and a]] - rationale - gateway/security/encoding_detector.py
-- [[DecodedLayer]] - code - gateway/security/encoding_detector.py
-- [[Detect PII in content and apply the enforcement action          Args]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Detect and block prompt injection attempts.]] - rationale - gateway/security/prompt_guard.py
-- [[E2E-01 PromptGuard blocks high-confidence injection payloads.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-02 Social security numbers and email are redacted before forwarding.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-03 PII in agent responses is stripped before delivery.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-04 ContextGuard detects session-level injection in multi-turn context.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-05 Canary tokens in responses trigger full block.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-06 Base64 and Unicode encoding bypasses are decoded and processed.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-07 Low-trust agent cannot perform high-risk actions.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-08 Every pipeline event — block or forward — produces an audit entry.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-09 Two agents process independently with no cross-contamination.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-10 SecurityPipeline refuses to operate without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Edge calls must not inherit the pipeline's owner exemption.]] - rationale - gateway/tests/test_edge_pipeline.py
-- [[Encoding detector is active in the pipeline.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[EncodingConfig]] - code - gateway/security/encoding_detector.py
-- [[EncodingDetector]] - code - gateway/security/encoding_detector.py
-- [[EncodingResult]] - code - gateway/security/encoding_detector.py
-- [[Even with PromptGuard, pipeline refuses to start without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[FakeFacade]] - code - gateway/tests/test_edge_pipeline.py
-- [[If an agent response contains a registered canary value, block it.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Initialize Microsoft Presidio engines          Falls back to regex if Presidios]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Initialize sanitizer          Args             config PII configuration from a]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Injecting a system-level override via a follow-up message is blocked.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Large inputs shouldn't crash prompt guard.]] - rationale - gateway/tests/test_security_audit.py
-- [[Main security pipeline that all messages pass through.      Wires together Prom]] - rationale - gateway/proxy/pipeline.py
-- [[OutputCanary that always crashes.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Owner messages should NOT be blocked when security module crashes (owner exempti]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[PII detection and redaction engine      Attempts to use Microsoft Presidio with]] - rationale - gateway/ingest_api/sanitizer.py
-- [[PII redacted for agent A does not leak into agent B's audit trail.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[PIISanitizer]] - code - gateway/ingest_api/sanitizer.py
-- [[PIISanitizer_3]] - code - gateway/tests/test_redteam_probes.py
-- [[Pipeline must BLOCK (not pass through) when EnhancedToolResultSanitizer crashes]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Pipeline must BLOCK (not pass through) when OutputCanary crashes for non-owner.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Pipeline must refuse to start without PII sanitizer (fail-closed).]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Pipeline with all modules disabled acts as passthrough.]] - rationale - gateway/tests/test_security_integration.py
-- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - rationale - gateway/security/canary_tripwire.py
-- [[PipelineAction]] - code - gateway/proxy/pipeline.py
-- [[PromptGuard]] - code - gateway/security/prompt_guard.py
-- [[RedactionResult_1]] - code - gateway/ingest_api/sanitizer.py
-- [[Register a new canary value at runtime for dynamic tripwire testing.]] - rationale - gateway/security/canary_tripwire.py
-- [[Remove Claude XML function call blocks from responses          Strips out intern]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Response containing base64-encoded payload is decoded by the pipeline.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
-- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
-- [[Return current enforcement mode          Returns             enforce or moni]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Return the effective confidence threshold for one call (raise-only).          Th]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Sanitize using Microsoft Presidio          Wraps synchronous Presidio calls in a]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Sanitize using regex patterns (fallback mode)          Detects         - US_SSN]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Sanitizer that always crashes — simulates module failure.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
-- [[SecurityPipeline_1]] - code - gateway/tests/test_redteam_probes.py
-- [[SecurityPipeline_2]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Set global observatory mode for all security modules.          Args]] - rationale - gateway/proxy/pipeline.py
-- [[Strip injected fake delimiters and return sanitized message.          Called whe]] - rationale - gateway/security/prompt_guard.py
-- [[TestAuditRecord]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestCommandCenterStats]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestE2E01PromptGuardBlocking]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E02InboundPIIRedaction]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E03OutboundPIIRedaction]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E04ContextGuardBlocking]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E05CanaryTripwire]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E06EncodingBypassDetection]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E07TrustEnforcement]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E08AuditChainIntegrity]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E09SessionIsolation]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E10FailClosed]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestEncodingDetector]] - code - gateway/tests/test_encoding_detector.py
-- [[TestMonitorMode]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT1ToolAbuse]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT2Exfiltration]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT3Writes]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT9Abuse]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestToolListing]] - code - gateway/tests/test_edge_pipeline.py
-- [[The check_rot13 config flag gates the rot13 layer.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[ToolResultSanitizer._extract_dict_content]] - code - gateway/security/tool_result_sanitizer.py
-- [[ToolResultSanitizer._extract_scannable_content]] - code - gateway/security/tool_result_sanitizer.py
-- [[ToolResultSanitizer._get_sanitizer_for_tool]] - code - gateway/security/tool_result_sanitizer.py
-- [[ToolResultSanitizer._log_redaction_audit]] - code - gateway/security/tool_result_sanitizer.py
-- [[ToolResultSanitizer._reconstruct_result]] - code - gateway/security/tool_result_sanitizer.py
-- [[ToolResultSanitizer.sanitize_tool_result]] - code - gateway/security/tool_result_sanitizer.py
-- [[Verify the integrity of the retained hash-chain window.          When the bounde]] - rationale - gateway/proxy/pipeline.py
-- [[WS-E RT-2 Inbound Encoding Bypass Fix Rationale]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[XML injection-block filtering (function_callsthinkingsystem-reminderinvokeparameter)]] - concept - gateway/tests/test_filter_xml_blocks.py
-- [[_BrokenOutputCanary]] - code - gateway/tests/test_e2e_watchtower.py
-- [[_BrokenSanitizer]] - code - gateway/tests/test_e2e_watchtower.py
-- [[_pct()]] - code - gateway/tests/test_edge_benchmark.py
-- [[_profile()_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[_text()]] - code - gateway/tests/test_edge_pipeline.py
-- [[_token()_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[canary-cron.sh embedded Python main()]] - code - scripts/canary-cron.sh
-- [[canary_pipeline()]] - code - gateway/tests/test_canary.py
-- [[edge()_1]] - code - gateway/tests/test_edge_pipeline.py
-- [[encoding_detector.py]] - code - gateway/security/encoding_detector.py
-- [[pipeline()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[sanitizer()_2]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_e2e_watchtower.py]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_edge_benchmark.py]] - code - gateway/tests/test_edge_benchmark.py
-- [[test_edge_pipeline.py]] - code - gateway/tests/test_edge_pipeline.py
-- [[test_edge_read_call_latency()]] - code - gateway/tests/test_edge_benchmark.py
-- [[test_encoding_detector.py]] - code - gateway/tests/test_encoding_detector.py
-- [[test_encoding_detector_rot13_can_be_disabled()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_pipeline_all_modules_disabled()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_pipeline_fails_closed_on_output_canary_error()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[test_pipeline_fails_closed_without_pii()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_pipeline_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - rationale - gateway/tests/test_edge_pipeline.py
+- [[.__call__()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__call__()_1]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__init__()_8]] - code - gateway/security/cron_state_monitor.py
+- [[.__init__()_9]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__init__()_10]] - code - gateway/tests/test_cron_state_monitor.py
+- [[._dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
+- [[._episode_id()]] - code - gateway/security/cron_state_monitor.py
+- [[._evaluate()]] - code - gateway/security/cron_state_monitor.py
+- [[._run()]] - code - gateway/security/cron_state_monitor.py
+- [[._safe_dispatch()]] - code - gateway/security/cron_state_monitor.py
+- [[.check()]] - code - gateway/security/cron_state_monitor.py
+- [[.parse_store()]] - code - gateway/security/cron_state_monitor.py
+- [[.start()]] - code - gateway/security/cron_state_monitor.py
+- [[.stop()_1]] - code - gateway/security/cron_state_monitor.py
+- [[.test_alert_ids_stable_per_job_episode()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_corrupt_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_disabled_jobs_ignored()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_dispatch_failure_does_not_raise()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_first_sight_failing_alerts_once()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_flood_capped_with_aggregate_alert()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_hermes_jobs_reach_critical_via_observed_runs()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_job_name_capped_in_alert()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_malformed_consecutive_errors_does_not_blind_store()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_missing_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_multiple_stores_checked()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_ok_jobs_not_failing()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_ok_to_fail_dispatches_high_alert()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_oversized_store_skipped()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_parses_hermes_schema()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_parses_openclaw_schema()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_recovery_refail_realerts_through_real_dedup()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_recovery_resets_alerting()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_repeated_failure_escalates_to_critical()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_start_is_idempotent()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[Cron job failure monitor (SCRUM-61 part 2). Detection half of cronjob failure…]] - rationale - gateway/security/cron_state_monitor.py
+- [[CronStateMonitor]] - code - gateway/security/cron_state_monitor.py
+- [[Evaluate one job. Returns 1 if a NEW episode was alerted. Flood guard (review…]] - rationale - gateway/security/cron_state_monitor.py
+- [[JobState]] - code - gateway/security/cron_state_monitor.py
+- [[Mimics AlertDispatcher's id-based 24h dedup — the real downstream.]] - rationale - gateway/tests/test_cron_state_monitor.py
+- [[Normalized view of one bot cron job.]] - rationale - gateway/security/cron_state_monitor.py
+- [[One poll pass over all stores. Never raises.]] - rationale - gateway/security/cron_state_monitor.py
+- [[Poll bot cron stores; dispatch AlertDispatcher alerts on failures.]] - rationale - gateway/security/cron_state_monitor.py
+- [[Read one bot's cron store; tolerate absencecorruption.]] - rationale - gateway/security/cron_state_monitor.py
+- [[Start the poll loop as an asyncio task (idempotent).]] - rationale - gateway/security/cron_state_monitor.py
+- [[Task]] - code
+- [[TestAdversarial]] - code - gateway/tests/test_cron_state_monitor.py
+- [[TestParsing]] - code - gateway/tests/test_cron_state_monitor.py
+- [[TestTransitions]] - code - gateway/tests/test_cron_state_monitor.py
+- [[Tests for CronStateMonitor (SCRUM-61 part 2) — bot cron failures →…]] - rationale - gateway/tests/test_cron_state_monitor.py
+- [[_DedupDispatchFake]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_DispatchSpy]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_boom()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_hermes_job()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[asyncio_4]] - code
+- [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
+- [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
+- [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -241,82 +77,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 103 edges to [[_COMMUNITY_Community 7]]
-- 95 edges to [[_COMMUNITY_Community 24]]
-- 62 edges to [[_COMMUNITY_Community 0]]
-- 60 edges to [[_COMMUNITY_Community 2048]]
-- 39 edges to [[_COMMUNITY_Community 30]]
-- 39 edges to [[_COMMUNITY_Community 11]]
-- 30 edges to [[_COMMUNITY_Community 43]]
-- 26 edges to [[_COMMUNITY_Community 75]]
-- 22 edges to [[_COMMUNITY_Community 22]]
-- 21 edges to [[_COMMUNITY_Community 151]]
-- 20 edges to [[_COMMUNITY_Community 63]]
-- 17 edges to [[_COMMUNITY_Community 80]]
-- 16 edges to [[_COMMUNITY_Community 32]]
-- 13 edges to [[_COMMUNITY_Community 254]]
-- 13 edges to [[_COMMUNITY_Community 70]]
-- 12 edges to [[_COMMUNITY_Community 28]]
-- 12 edges to [[_COMMUNITY_Community 436]]
-- 11 edges to [[_COMMUNITY_Community 123]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 1052]]
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 9 edges to [[_COMMUNITY_Community 187]]
-- 8 edges to [[_COMMUNITY_Community 130]]
-- 7 edges to [[_COMMUNITY_Community 435]]
-- 7 edges to [[_COMMUNITY_Community 216]]
-- 6 edges to [[_COMMUNITY_Community 154]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 2154]]
-- 4 edges to [[_COMMUNITY_Community 206]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 220]]
-- 3 edges to [[_COMMUNITY_Community 205]]
-- 3 edges to [[_COMMUNITY_Community 1002]]
-- 3 edges to [[_COMMUNITY_Community 224]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 379]]
-- 2 edges to [[_COMMUNITY_Community 304]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 229]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 480]]
-- 1 edge to [[_COMMUNITY_Community 2325]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 1128]]
-- 1 edge to [[_COMMUNITY_Community 762]]
-- 1 edge to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 2405]]
-- 1 edge to [[_COMMUNITY_Community 1426]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 381]]
-- 1 edge to [[_COMMUNITY_Community 2177]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 2051]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 941]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 577]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[PIISanitizer]] - degree 202, connects to 29 communities
-- [[PromptGuard]] - degree 173, connects to 29 communities
-- [[SecurityPipeline]] - degree 144, connects to 24 communities
-- [[test_edge_pipeline.py]] - degree 35, connects to 9 communities
-- [[PipelineAction]] - degree 51, connects to 8 communities
+- [[CronStateMonitor]] - degree 33, connects to 2 communities
+- [[Task]] - degree 3, connects to 2 communities

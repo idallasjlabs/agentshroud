@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1905
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[SDK patch path resolution via the real openclaw binary]] - rationale - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[14. Decision-Making Hierarchy]] - document - .github/copilot-instructions.md
+- [[When to Act]] - document - .github/copilot-instructions.md
+- [[When to Clarify]] - document - .github/copilot-instructions.md
+- [[When to Defer]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1905
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1117]]
+
+## Top bridge nodes
+- [[14. Decision-Making Hierarchy]] - degree 4, connects to 1 community

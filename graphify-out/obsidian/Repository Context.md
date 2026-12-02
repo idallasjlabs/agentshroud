@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 2137"
+community: "Community 1902"
 location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2137
+  - community/Community_1902
 ---
 
 # Repository Context
@@ -17,4 +17,4 @@ tags:
 - [[Key Testing Requirements]] - `contains` [EXTRACTED]
 - [[Primary Focus]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2137
+#graphify/document #graphify/EXTRACTED #community/Community_1902

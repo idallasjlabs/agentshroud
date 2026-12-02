@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "document"
-community: "Community 1317"
+community: "Community 888"
 location: "L157"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1317
+  - community/Community_888
 ---
 
 # Root cause (proven with live calls, not inferred)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Second half (0600–0735 EDT) the real cause of no replies in Telegram]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1317
+#graphify/document #graphify/EXTRACTED #community/Community_888

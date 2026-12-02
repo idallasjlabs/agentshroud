@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "TestGroupRoleResolver"
+community: "Community 1103"
 location: "L233"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestGroupRoleResolver
+  - community/Community_1103
 ---
 
 # Regular member IS allowed web_search in group context.
 
 ## Connections
-- [[dot-test_member_allowed_web_search_in_group()]] - `rationale_for` [EXTRACTED]
+- [[.test_member_allowed_web_search_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestGroupRoleResolver
+#graphify/rationale #graphify/EXTRACTED #community/Community_1103

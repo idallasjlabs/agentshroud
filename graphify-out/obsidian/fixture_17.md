@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/Community_7
 ---
 
 # fixture
@@ -16,4 +16,4 @@ tags:
 - [[sanitizer()]] - `references` [EXTRACTED]
 - [[trust_manager()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/Community_7

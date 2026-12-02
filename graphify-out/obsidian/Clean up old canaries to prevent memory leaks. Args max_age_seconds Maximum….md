@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "OutputCanary"
+community: "Community 85"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/Community_85
 ---
 
 # Clean up old canaries to prevent memory leaks. Args: max_age_seconds: Maximum…
 
 ## Connections
-- [[dot-cleanup_expired_canaries()]] - `rationale_for` [EXTRACTED]
+- [[.cleanup_expired_canaries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/Community_85

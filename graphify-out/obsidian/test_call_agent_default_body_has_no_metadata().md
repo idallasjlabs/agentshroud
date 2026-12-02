@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "test_voice_latency_guard.py"
+community: "Community 125"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_latency_guardpy
+  - community/Community_125
 ---
 
 # test_call_agent_default_body_has_no_metadata()
@@ -18,4 +18,4 @@ tags:
 - [[mock_stream()_25]] - `indirect_call` [INFERRED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_125

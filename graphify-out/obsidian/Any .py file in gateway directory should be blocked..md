@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestAgentShroudSourceCodeProtection"
+community: "Community 41"
 location: "L91"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAgentShroudSourceCodeProtection
+  - community/Community_41
 ---
 
 # Any .py file in gateway directory should be blocked.
 
 ## Connections
-- [[dot-test_any_python_file_in_gateway_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_any_python_file_in_gateway_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAgentShroudSourceCodeProtection
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

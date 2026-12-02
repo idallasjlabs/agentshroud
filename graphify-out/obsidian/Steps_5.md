@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-security-scanner/SKILL.md"
+source_file: ".agents/skills/i-system-nfr/SKILL.md"
 type: "document"
-community: "Community 2150"
+community: "Community 1807"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2150
+  - community/Community_1807
 ---
 
 # Steps
 
 ## Connections
-- [[Skill Security scanning (Pre-commit)]] - `contains` [EXTRACTED]
+- [[Skill System and non-functional testing (Pre-release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2150
+#graphify/document #graphify/EXTRACTED #community/Community_1807

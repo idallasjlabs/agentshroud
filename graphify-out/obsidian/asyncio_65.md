@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AlertTelegramRelay"
+community: "Community 46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertTelegramRelay
+  - community/Community_46
 ---
 
 # asyncio
@@ -29,4 +29,4 @@ tags:
 - [[test_warning_alert_relayed_with_orange_marker()]] - `references` [EXTRACTED]
 - [[test_warning_flood_cannot_starve_critical()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -1,17 +1,18 @@
 ---
-source_file: ".omp/agents/apollo.md"
+source_file: "docker/config/openclaw/skills/i-mac/SKILL.md"
 type: "document"
-community: "Community 1405"
-location: "L122"
+community: "Community 238"
+location: "L344"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1405
+  - community/Community_238
 ---
 
 # Error Handling
 
 ## Connections
-- [[Technical Specification_4]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1405
+#graphify/document #graphify/EXTRACTED #community/Community_238

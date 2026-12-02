@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "Community 13"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/Community_13
 ---
 
 # persist_group_collab_mode()
 
 ## Connections
-- [[dot-_handle_setmode_command()]] - `calls` [EXTRACTED]
+- [[._handle_setmode_command()]] - `calls` [EXTRACTED]
 - [[Persist a runtime collab mode change for a group.]] - `rationale_for` [EXTRACTED]
 - [[_load_overrides()]] - `calls` [EXTRACTED]
 - [[_save_overrides()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/Community_13

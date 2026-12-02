@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Community 892"
-location: "L263"
+community: "Community 530"
+location: "L260"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_892
+  - community/Community_530
 ---
 
 # Online renderer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Rendering and Export_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_892
+#graphify/document #graphify/EXTRACTED #community/Community_530

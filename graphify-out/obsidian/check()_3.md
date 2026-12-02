@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-edge-keygen.sh"
 type: "code"
-community: "run_sourced"
+community: "Community 1439"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_sourced
+  - community/Community_1439
 ---
 
 # check()
@@ -15,4 +15,4 @@ tags:
 - [[test-edge-keygen.sh]] - `defines` [EXTRACTED]
 - [[test-edge-keygen.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_sourced
+#graphify/code #graphify/EXTRACTED #community/Community_1439

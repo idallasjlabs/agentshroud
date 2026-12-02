@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_correlation.py"
+community: "Community 1738"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/Community_1738
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_7]] - `references` [EXTRACTED]
+- [[.to_dict()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/Community_1738

@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1999
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_56]] - document - .opencode/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_6]] - document - .opencode/agents/mnemosyne.md
-- [[Output Format_79]] - document - .opencode/agents/mnemosyne.md
-- [[Persona_44]] - document - .opencode/agents/mnemosyne.md
-- [[Quality Checklist_50]] - document - .opencode/agents/mnemosyne.md
-- [[Role_216]] - document - .opencode/agents/mnemosyne.md
-- [[System Prompt_44]] - document - .opencode/agents/mnemosyne.md
-- [[mnemosyne_3]] - document - .opencode/agents/mnemosyne.md
+- [[.test_raw_web_fetch_json_queues_egress_approval_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw web_fetch JSON should queue interactive egress approval for the destination.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_37]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,11 @@ members: 8
 TABLE source_file, type FROM #community/Community_1999
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_queues_egress_approval_when_available()]] - degree 5, connects to 3 communities

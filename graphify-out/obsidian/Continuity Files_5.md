@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-pm.md"
+source_file: ".github/agents/i-pm.agent.md"
 type: "document"
-community: "Community 1050"
-location: "L28"
+community: "Community 673"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1050
+  - community/Community_673
 ---
 
 # Continuity Files
@@ -17,4 +17,4 @@ tags:
 - [[`session-notesCONTINUE.md` (always current)_5]] - `contains` [EXTRACTED]
 - [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1050
+#graphify/document #graphify/EXTRACTED #community/Community_673

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2088
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Oracle — Feedback Analyst_1]] - document - .agents/skills/oracle/README.md
-- [[Purpose_30]] - document - .agents/skills/oracle/README.md
-- [[README_30]] - document - .agents/skills/oracle/README.md
-- [[Related Skills_36]] - document - .agents/skills/oracle/README.md
-- [[Usage_36]] - document - .agents/skills/oracle/README.md
+- [[SDLC Governance]] - document - .agents/skills/i-sdlc/SKILL.md
+- [[Scrum Ceremony Facilitation]] - document - .agents/skills/i-scrum/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

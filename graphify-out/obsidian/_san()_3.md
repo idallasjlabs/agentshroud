@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "AlertTelegramRelay"
+community: "Community 46"
 location: "L248"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AlertTelegramRelay
+  - community/Community_46
 ---
 
 # _san()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_async_sanitizer_supported()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/AlertTelegramRelay
+#graphify/code #graphify/INFERRED #community/Community_46

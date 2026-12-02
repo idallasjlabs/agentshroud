@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 1543
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[lib.sh]] - code - scripts/testing/lib.sh
-- [[lib.sh script]] - code - scripts/testing/lib.sh
-- [[t_die()]] - code - scripts/testing/lib.sh
-- [[t_finish()]] - code - scripts/testing/lib.sh
-- [[t_have()]] - code - scripts/testing/lib.sh
-- [[t_help()]] - code - scripts/testing/lib.sh
-- [[t_init()]] - code - scripts/testing/lib.sh
-- [[t_json_escape()]] - code - scripts/testing/lib.sh
-- [[t_parse()]] - code - scripts/testing/lib.sh
-- [[t_record()]] - code - scripts/testing/lib.sh
-- [[t_run()]] - code - scripts/testing/lib.sh
-- [[t_skip()]] - code - scripts/testing/lib.sh
-- [[t_status()]] - code - scripts/testing/lib.sh
+- [[Added_13]] - document - CHANGELOG.md
+- [[Fixed_12]] - document - CHANGELOG.md
+- [[Removed]] - document - CHANGELOG.md
+- [[Security_10]] - document - CHANGELOG.md
+- [[Summary_27]] - document - CHANGELOG.md
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +21,13 @@ members: 13
 TABLE source_file, type FROM #community/Community_1543
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 532]]
+- 1 edge to [[_COMMUNITY_Community 986]]
+- 1 edge to [[_COMMUNITY_Community 838]]
+- 1 edge to [[_COMMUNITY_Community 912]]
+- 1 edge to [[_COMMUNITY_Community 839]]
+
+## Top bridge nodes
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - degree 10, connects to 5 communities

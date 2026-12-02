@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "Severity"
+community: "Community 101"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/Community_101
 ---
 
 # from_dict()
@@ -20,4 +20,4 @@ tags:
 - [[get_security_alerts()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/Community_101

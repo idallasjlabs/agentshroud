@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # Normalize a peer-id reference for robust, evasion-resistant matching. Same…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_norm()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

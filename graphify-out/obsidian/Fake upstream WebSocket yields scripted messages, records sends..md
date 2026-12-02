@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "rationale"
-community: "_run_asgi"
+community: "Community 345"
 location: "L716"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/Community_345
 ---
 
 # Fake upstream WebSocket: yields scripted messages, records sends.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeUpstreamWS]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_run_asgi
+#graphify/rationale #graphify/EXTRACTED #community/Community_345

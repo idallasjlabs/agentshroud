@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # check_noop_gate()
@@ -25,4 +25,4 @@ tags:
 - [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[write_handoff()]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

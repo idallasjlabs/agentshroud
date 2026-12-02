@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
-location: "L279"
+community: "Community 303"
+location: "L285"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_303
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_303

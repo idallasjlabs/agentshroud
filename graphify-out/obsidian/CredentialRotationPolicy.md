@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "code"
-community: "test_key_rotation.py"
+community: "Community 23"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/Community_23
 ---
 
 # CredentialRotationPolicy
 
 ## Connections
-- [[dot-add_custom_policy()]] - `references` [EXTRACTED]
-- [[dot-get_policy()]] - `references` [EXTRACTED]
-- [[dot-should_rotate()]] - `references` [EXTRACTED]
-- [[dot-should_warn()]] - `references` [EXTRACTED]
-- [[dot-test_add_custom_policy()]] - `calls` [EXTRACTED]
-- [[dot-test_default_policy_values()]] - `calls` [EXTRACTED]
-- [[dot-test_should_rotate()]] - `calls` [EXTRACTED]
-- [[dot-test_should_warn()]] - `calls` [EXTRACTED]
+- [[.add_custom_policy()]] - `references` [EXTRACTED]
+- [[.get_policy()]] - `references` [EXTRACTED]
+- [[.should_rotate()]] - `references` [EXTRACTED]
+- [[.should_warn()]] - `references` [EXTRACTED]
+- [[.test_add_custom_policy()]] - `calls` [EXTRACTED]
+- [[.test_default_policy_values()]] - `calls` [EXTRACTED]
+- [[.test_should_rotate()]] - `calls` [EXTRACTED]
+- [[.test_should_warn()]] - `calls` [EXTRACTED]
 - [[CredentialInfo]] - `uses` [INFERRED]
 - [[Rotation policy for a specific credential type.]] - `rationale_for` [EXTRACTED]
 - [[TestCredentialInfo]] - `uses` [INFERRED]
@@ -29,4 +29,4 @@ tags:
 - [[key_rotation_config.py]] - `contains` [EXTRACTED]
 - [[test_key_rotation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/Community_23

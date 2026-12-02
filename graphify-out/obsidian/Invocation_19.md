@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-crpr/SKILL.md"
+source_file: ".github/agents/i-odev.agent.md"
 type: "document"
-community: "Community 643"
-location: "L17"
+community: "Community 495"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/Community_495
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_6]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/document #graphify/EXTRACTED #community/Community_495

@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/socrates.md"
+source_file: "docker/config/openclaw/skills/i-socrates/SKILL.md"
 type: "document"
-community: "Community 1089"
-location: "L134"
+community: "Community 697"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1089
+  - community/Community_697
 ---
 
 # OKE Channel — CPA Exam Prep Dialogue Guidelines
@@ -15,6 +15,6 @@ tags:
 - [[Dialogue Adaptations_4]] - `contains` [EXTRACTED]
 - [[Episode Closing (Mandatory for OKE)_4]] - `contains` [EXTRACTED]
 - [[Expert Persona_4]] - `contains` [EXTRACTED]
-- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1089
+#graphify/document #graphify/EXTRACTED #community/Community_697

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_benchmark.py"
 type: "code"
-community: "Community 84"
+community: "Community 96"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_96
 ---
 
 # _pct()
@@ -15,4 +15,4 @@ tags:
 - [[test_edge_benchmark.py]] - `contains` [EXTRACTED]
 - [[test_edge_read_call_latency()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_96

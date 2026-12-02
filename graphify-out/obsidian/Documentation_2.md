@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "11. Hard Guardrails (Non-Negotiables)"
-location: "L387"
+community: "Community 1542"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/11_Hard_Guardrails_Non-Negotiables
+  - community/Community_1542
 ---
 
 # Documentation
 
 ## Connections
-- [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
+- [[Brand Applications]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/11_Hard_Guardrails_Non-Negotiables
+#graphify/document #graphify/EXTRACTED #community/Community_1542

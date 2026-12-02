@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-oracle/SKILL.md"
+source_file: ".github/agents/i-ps.agent.md"
 type: "document"
-community: "Community 1027"
-location: "L8"
+community: "Community 592"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1027
+  - community/Community_592
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_8]] - `contains` [EXTRACTED]
+- [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1027
+#graphify/document #graphify/EXTRACTED #community/Community_592

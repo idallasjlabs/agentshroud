@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sav.md"
+source_file: ".github/agents/i-sav.agent.md"
 type: "document"
-community: "Community 412"
-location: "L251"
+community: "Community 326"
+location: "L255"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_326
 ---
 
 # `05 - Dependencies/All Dependencies.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_326

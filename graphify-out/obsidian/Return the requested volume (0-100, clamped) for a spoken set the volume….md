@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "rationale"
-community: "server.py"
+community: "Community 167"
 location: "L484"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/Community_167
 ---
 
 # Return the requested volume (0-100, clamped) for a spoken "set [the] volume…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_parse_volume_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/serverpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_167

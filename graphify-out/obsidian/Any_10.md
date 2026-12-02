@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "Community 75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_18]] - `references` [EXTRACTED]
-- [[dot-_default_send()]] - `references` [EXTRACTED]
+- [[.__init__()_18]] - `references` [EXTRACTED]
+- [[._default_send()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_75

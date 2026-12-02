@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 107"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_107
 ---
 
 # webhook_receiver.py
@@ -20,4 +20,4 @@ tags:
 - [[test_e2e_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_session_isolation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_107

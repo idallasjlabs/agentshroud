@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "Community 227"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_227
 ---
 
 # A structurally-valid YAML that violates the pydantic schema is rejected.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_227

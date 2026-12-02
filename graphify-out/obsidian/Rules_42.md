@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-session-prompt.md"
+source_file: ".omp/agents/i-ui.md"
 type: "document"
-community: "Community 1540"
-location: "L139"
+community: "Community 408"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1540
+  - community/Community_408
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1540
+#graphify/document #graphify/EXTRACTED #community/Community_408

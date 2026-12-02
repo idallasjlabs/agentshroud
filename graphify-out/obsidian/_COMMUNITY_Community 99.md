@@ -1,65 +1,67 @@
 ---
 type: community
-members: 52
+members: 54
 ---
 
 # Community 99
 
-**Members:** 52 nodes
+**Members:** 54 nodes
 
 ## Members
-- [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[IDs  10000 should be treated as test fixtures by the pruner heuristic.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Owner messages are now recorded with is_owner=True (not silently dropped).]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Owner's Telegram first_name with pipe chars is replaced by owner_display_name.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Real Telegram UIDs (9-10 digits) must NOT be pruned.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Short numeric UIDs ( 7 digits) must be silently dropped before any write.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[UIDs matching test_user prefix must be silently dropped.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[get_activity(bot_id=...) returns only entries matching that bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[get_activity_summary returns empty by_bot when no log file exists.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[process_webhook passes agent_id as bot_id to record_activity.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[record_activity with bot_id='hermes' stores bot_id in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[record_activity without bot_id stores bot_id=None in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_collaborator_entry_has_is_owner_false()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_collaborator_tracker.py]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_correlation_id_absent_when_not_provided()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_correlation_id_included_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_fixture_uid_writes_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_filters_by_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_ignores_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_respects_limit()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_respects_since()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_returns_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_returns_entries_newest_first()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_get_activity_summary_includes_by_bot()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_message_preview_newlines_normalized()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_message_preview_truncated()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_multiple_entries_appended()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_correlation_id_is_stored()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_display_name_overrides_pipe()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_is_recorded_with_is_owner_flag()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_pruner_real_telegram_uids_not_flagged()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_real_uid_writes_unblocked()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_mirror_handles_delimiter_chars_in_username()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_mirror_is_single_line_for_multiline_message()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_mirrors_to_contributor_daily_log()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_stores_bot_id_none_when_omitted()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_record_activity_stores_bot_id_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_records_known_collaborator()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_counts()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_handles_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_summary_last_activity_is_latest_timestamp()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_test_user_prefix_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[tracker()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[._apply_outbound_status_notices()]] - code - gateway/proxy/telegram_proxy.py
+- [[._check_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_critical_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_high_risk_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_internal_approval_banner()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_legacy_block_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_no_reply_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_filename_reference()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_contains_high_risk_leakage_detects_bootstrap_md_in_content_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_detects_function_calls_xml()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_detects_identity_md_in_reveal_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_detects_invoke_xml()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_skips_bootstrap_md_in_denial_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_high_risk_leakage_skips_protected_header_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_allow_always_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_allow_once_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_deny_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_detects_standard_banner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_ignores_normal_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_internal_approval_banner_ignores_unrelated_deny_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_legacy_block_notice_detects_legacy_bracket_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contains_legacy_block_notice_detects_legacy_protected_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_skips_identity_md()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_extract_first_egress_target_still_catches_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_false_on_empty_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_false_on_non_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_no_reply_token_accepts_fenced_and_punctuated_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_no_reply_token_rejects_non_token_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_looks_like_filename_reference_catches_common_extensions()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_looks_like_filename_reference_rejects_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_no_false_positive_on_domain_mention()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_no_false_positive_on_generic_llm_response()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_true_on_callback_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_true_on_deny_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_true_on_real_egress_banner_header()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Best-effort check to avoid treating local file names as egress domains.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Common LLM prose with 'risk', 'tool', 'id' must NOT trigger the matcher.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Detect internal approvalegress banner text that must remain owner-only.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect leakage patterns blocked for local_onlyproject_scoped collaborators.…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect legacy bracket-style block notices for collaborator normalization.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect patterns that must redact for ALL non-owner chats, including…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect plain NO_REPLY sentinel with light punctuation wrapping.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Generic 'domain' mention without the egress emoji must not trigger.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Inline-keyboard callback tokens must always match (egress_allow_always_uuid).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Map internal statuspolicy texts to user-safe replacement notices. Pure helper…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Our own protected notices must never be double-filtered.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Return a safe-notice replacement when protected content would leak. Critical…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestInternalBannerMatcher]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundClassifierHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[The canonical 🌐 Egress Request header from TelegramEgressNotifier must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for outbound helper classifiers used by collaborator filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_contains_internal_approval_banner must only fire on real egress banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[bootstrap.md mentioned in a denial should NOT trigger the high-risk filter.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[egress_deny_ callback token must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,12 +71,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 436]]
-- 2 edges to [[_COMMUNITY_Community 43]]
+- 11 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 88]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 452]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[test_collaborator_tracker.py]] - degree 40, connects to 2 communities
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - degree 3, connects to 1 community
-- [[test_fixture_uid_writes_blocked()]] - degree 3, connects to 1 community
-- [[test_real_uid_writes_unblocked()]] - degree 3, connects to 1 community
-- [[test_test_user_prefix_blocked()]] - degree 3, connects to 1 community
+- [[TestOutboundClassifierHelpers]] - degree 24, connects to 3 communities
+- [[._contains_high_risk_collaborator_leakage()]] - degree 11, connects to 3 communities
+- [[._apply_outbound_status_notices()]] - degree 9, connects to 3 communities
+- [[._looks_like_filename_reference()]] - degree 6, connects to 3 communities
+- [[._contains_internal_approval_banner()]] - degree 17, connects to 2 communities

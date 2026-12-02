@@ -1,44 +1,36 @@
 ---
 type: community
-members: 31
+members: 23
 ---
 
 # Community 511
 
-**Members:** 31 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[._time_fn()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.setup_method()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_100_inbound_requests()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_baseline_file_exists()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_baseline_values_are_reasonable()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_percentile_empty_raises()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_percentile_nearest_rank()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_percentile_unsorted_and_single()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_single_inbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_single_outbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
-- [[.test_summarize_p99_reflects_tail()]] - code - gateway/tests/test_benchmark_regression.py
-- [[100 sequential inbound requests should stay within baseline.          Baseline k]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Assert measured value is within THRESHOLD of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Baseline file must exist and contain expected keys.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Baseline values should be positive and within expected ranges.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Benchmark regression tests — ensure latency stays within 20% of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Nearest-rank percentile (pct in 0..100) of a non-empty sample list.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Return meanp50p99 of per-iteration latencies (milliseconds).]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Single inbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Single outbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[TestBenchmarkRegression]] - code - gateway/tests/test_benchmark_regression.py
-- [[TestPercentileMath]] - code - gateway/tests/test_benchmark_regression.py
-- [[The P50P99 the gate consumes must be computed correctly.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[Time each of N iterations; return meanp50p99 in ms.]] - rationale - gateway/tests/test_benchmark_regression.py
-- [[_write_results()]] - code - gateway/tests/test_benchmark_regression.py
-- [[assert_within_threshold()]] - code - gateway/tests/test_benchmark_regression.py
-- [[load_baseline()]] - code - gateway/tests/test_benchmark_regression.py
-- [[percentile()]] - code - gateway/tests/test_benchmark_regression.py
-- [[record()]] - code - gateway/tests/test_benchmark_regression.py
-- [[summarize_ms()]] - code - gateway/tests/test_benchmark_regression.py
-- [[test_benchmark_regression.py]] - code - gateway/tests/test_benchmark_regression.py
+- [[CVE Mitigations]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Configuration_23]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Early Return on Block]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Fail-Open ClamAV]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Guard Presence and Startup Behavior]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Important Behaviors]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Inbound (`process_inbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Key Classes_1]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Key Thresholds]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Monitor vs. Enforce Mode]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Outbound (`process_outbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Overview_30]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Owner Exemption]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Owner Exemption — Logging Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Pipeline Stages]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Related_51]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Stats Counter]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`AuditChain.append_block()` — Guaranteed Persistence Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`AuditChain`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`PipelineAction` (Enum)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`PipelineResult` (Dataclass)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`SecurityPipeline`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[pipeline.py — Security Pipeline]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[TestBenchmarkRegression]] - degree 10, connects to 1 community
+- [[pipeline.py — Security Pipeline]] - degree 8, connects to 1 community

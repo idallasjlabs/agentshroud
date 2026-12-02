@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 751"
-location: "L42"
+community: "Community 405"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_751
+  - community/Community_405
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Technical Writer (TW)_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_751
+#graphify/document #graphify/EXTRACTED #community/Community_405

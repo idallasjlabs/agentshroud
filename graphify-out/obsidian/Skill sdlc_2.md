@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-sdlc.md"
 type: "document"
-community: ".agents/agents/i-sdlc.md"
+community: "Community 2070"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-sdlcmd
+  - community/Community_2070
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[dot-agentsagentsi-sdlc]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-sdlc]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-sdlcmd
+#graphify/document #graphify/EXTRACTED #community/Community_2070

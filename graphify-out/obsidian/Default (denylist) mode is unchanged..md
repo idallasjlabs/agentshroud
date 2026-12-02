@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "rationale"
-community: "WebProxy"
+community: "Community 97"
 location: "L565"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_97
 ---
 
 # Default (denylist) mode is unchanged.
 
 ## Connections
-- [[dot-test_denylist_mode_still_works()]] - `rationale_for` [EXTRACTED]
+- [[.test_denylist_mode_still_works()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_97

@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Security & Permissions"
+community: "Community 1765"
 location: "L236"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security__Permissions
+  - community/Community_1765
 ---
 
 # URL Access Control
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Security & Permissions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security__Permissions
+#graphify/document #graphify/EXTRACTED #community/Community_1765

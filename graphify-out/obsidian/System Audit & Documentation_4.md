@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sad.md"
+source_file: "docker/config/openclaw/skills/i-sad/SKILL.md"
 type: "document"
-community: "Community 1326"
-location: "L7"
+community: "Community 852"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1326
+  - community/Community_852
 ---
 
 # System Audit & Documentation
@@ -25,6 +25,6 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_4]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_4]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_4]] - `contains` [EXTRACTED]
-- [[sad_2]] - `contains` [EXTRACTED]
+- [[openclawskillsi-sadSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1326
+#graphify/document #graphify/EXTRACTED #community/Community_852

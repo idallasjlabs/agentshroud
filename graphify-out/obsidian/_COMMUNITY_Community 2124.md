@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2124
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_8]] - document - .cursor/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)_8]] - document - .cursor/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_1]] - document - .cursor/agents/i-code-reviewer.md
-- [[i-code-reviewer_1]] - document - .cursor/agents/i-code-reviewer.md
+- [[Skill architecture-review_3]] - document - docker/config/hermes/skills/i-architecture-review/SKILL.md
+- [[hermesskillsi-architecture-reviewSKILL]] - document - docker/config/hermes/skills/i-architecture-review/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

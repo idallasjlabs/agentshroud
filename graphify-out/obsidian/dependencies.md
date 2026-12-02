@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
-type: "document"
-community: "prompt_guard.py"
-location: "L106"
+source_file: "skills/custom/browser-fetch/skill.json"
+type: "code"
+community: "Community 900"
+location: "L40"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_900
 ---
 
-# Dependencies
+# dependencies
 
 ## Connections
-- [[prompt_guard.py_1]] - `contains` [EXTRACTED]
+- [[playwright]] - `contains` [EXTRACTED]
+- [[skill.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_900

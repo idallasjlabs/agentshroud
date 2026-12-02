@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "test_docs_accuracy.py"
+community: "Community 7"
 location: "L308"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/Community_7
 ---
 
 # Verify test count claims in README/docs are reasonable.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestTestCountAccuracy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

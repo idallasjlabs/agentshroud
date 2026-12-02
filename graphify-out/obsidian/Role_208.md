@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: ".opencode/agents/i-tw.md"
 type: "document"
-community: "Community 993"
-location: "L11"
+community: "Community 440"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_993
+  - community/Community_440
 ---
 
 # Role
 
 ## Connections
-- [[Skill Quality Assurance (QA)_5]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_993
+#graphify/document #graphify/EXTRACTED #community/Community_440

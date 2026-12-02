@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-eightd.agent.md"
+source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
 type: "document"
-community: "Community 768"
-location: "L432"
+community: "Community 445"
+location: "L435"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_768
+  - community/Community_445
 ---
 
 # Agent Interaction Protocol
@@ -16,4 +16,4 @@ tags:
 - [[How to Collaborate with the AWS Agent_3]] - `contains` [EXTRACTED]
 - [[How to Interact with the Human Investigator_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_768
+#graphify/document #graphify/EXTRACTED #community/Community_445

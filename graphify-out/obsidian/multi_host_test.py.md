@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "multi_host_test.py"
+community: "Community 878"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/Community_878
 ---
 
 # multi_host_test.py
 
 ## Connections
-- [[Enum_6]] - `imports_from` [EXTRACTED]
+- [[Enum_4]] - `imports_from` [EXTRACTED]
 - [[HostResult]] - `contains` [EXTRACTED]
 - [[HostStatus]] - `contains` [EXTRACTED]
 - [[MultiHostResult]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[tail()]] - `contains` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_878

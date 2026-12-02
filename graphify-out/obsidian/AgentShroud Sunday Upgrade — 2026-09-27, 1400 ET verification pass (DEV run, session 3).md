@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-27-20260927-1400.md"
 type: "document"
-community: "Community 1924"
+community: "Community 351"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1924
+  - community/Community_351
 ---
 
 # AgentShroud Sunday Upgrade — 2026-09-27, 14:00 ET verification pass (DEV run, session #3)
@@ -17,9 +17,9 @@ tags:
 - [[Jira]] - `contains` [EXTRACTED]
 - [[Manual follow-ups (unchanged from 0800 report — still outstanding)]] - `contains` [EXTRACTED]
 - [[Still open (real, unresolved, carried from 0300 — not new, not investigated further this session)]] - `contains` [EXTRACTED]
-- [[Summary line_7]] - `contains` [EXTRACTED]
-- [[Time spent_4]] - `contains` [EXTRACTED]
+- [[Summary line_4]] - `contains` [EXTRACTED]
+- [[Time spent_2]] - `contains` [EXTRACTED]
 - [[Why this report is short_1]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-27-20260927-1400]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1924
+#graphify/document #graphify/EXTRACTED #community/Community_351

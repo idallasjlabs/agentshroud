@@ -1,17 +1,20 @@
 ---
-source_file: "scripts/sunday-upgrade.sh"
+source_file: ""
 type: "code"
-community: "Community 1924"
-location: "L31"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1924
+  - community/Community_0
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[sunday-upgrade.sh]] - `defines` [EXTRACTED]
+- [[_default_mtime()]] - `references` [EXTRACTED]
+- [[config_watcher()]] - `references` [EXTRACTED]
+- [[load_config()]] - `references` [EXTRACTED]
+- [[reload_config()]] - `references` [EXTRACTED]
+- [[resolve_config_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1924
+#graphify/code #graphify/EXTRACTED #community/Community_0

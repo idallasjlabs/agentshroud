@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "rationale"
-community: "SkillGuard"
+community: "Community 116"
 location: "L297"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/Community_116
 ---
 
 # Scan skill / MCP / agent-definition payloads for supply-chain risk. Usage::…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SkillGuard]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SkillGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_116

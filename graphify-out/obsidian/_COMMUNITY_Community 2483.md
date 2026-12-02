@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ingest API (POST ingest)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
+- [[Hermes launched via docker run, not compose]] - rationale - docker/bots/hermes/run-standalone.sh
 
 ## Live Query (requires Dataview plugin)
 

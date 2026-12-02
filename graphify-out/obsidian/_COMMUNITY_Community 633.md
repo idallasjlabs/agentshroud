@@ -1,28 +1,33 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 633
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Guardrails_7]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Invocation_3]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Role_48]] - document - .agents/skills/i-crpr/SKILL.md
-- [[SKILL_20]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 0 — Pre-flight checks_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 1 — Check for an in-progress merge_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 2 — Merge without committing_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 3 — Audit the pending merge_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 3a — Present and resolve confirmed regressions_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 3b — Re-audit to confirm clean_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 3c — Commit the merge_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 4 — Push the branch_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 5 — Generate the PR description_1]] - document - .agents/skills/i-crpr/SKILL.md
-- [[Step 6 — Create the PR_1]] - document - .agents/skills/i-crpr/SKILL.md
+- [[11. Current status (v1.2.0)]] - document - firmware/voice-terminal/SETUP.md
+- [[12. OTA Wireless Firmware Updates]] - document - firmware/voice-terminal/SETUP.md
+- [[2. Toolchain — install ESP-IDF v5.4]] - document - firmware/voice-terminal/SETUP.md
+- [[3. Get the firmware]] - document - firmware/voice-terminal/SETUP.md
+- [[4. Configure WiFi credentials]] - document - firmware/voice-terminal/SETUP.md
+- [[5. Build · flash · monitor]] - document - firmware/voice-terminal/SETUP.md
+- [[5a. IDF v5.4 auto-patches (applied automatically — for reference)]] - document - firmware/voice-terminal/SETUP.md
+- [[7. Voice Gateway — server-side ✅ LIVE (installconfigOTA docsintegrationsvoice-terminal-esp32-s3.md)]] - document - firmware/voice-terminal/SETUP.md
+- [[8. Connect to Hermes (governed path) ✅ LIVE — Hermes is the boot-default agent]] - document - firmware/voice-terminal/SETUP.md
+- [[9. Bring-up order — one cause per failure]] - document - firmware/voice-terminal/SETUP.md
+- [[Adding a future agent]] - document - firmware/voice-terminal/SETUP.md
+- [[Agent toggle — runtime button]] - document - firmware/voice-terminal/SETUP.md
+- [[Credentials file]] - document - firmware/voice-terminal/SETUP.md
+- [[ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]] - document - firmware/voice-terminal/SETUP.md
+- [[How it works]] - document - firmware/voice-terminal/SETUP.md
+- [[One-time bootstrap (USB flash — do this when back at marvin)]] - document - firmware/voice-terminal/SETUP.md
+- [[Ongoing update workflow (no USB ever again)]] - document - firmware/voice-terminal/SETUP.md
+- [[SETUP]] - document - firmware/voice-terminal/SETUP.md
+- [[Troubleshooting OTA]] - document - firmware/voice-terminal/SETUP.md
+- [[What you're building]] - document - firmware/voice-terminal/SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 471]]
+- 1 edge to [[_COMMUNITY_Community 1625]]
+- 1 edge to [[_COMMUNITY_Community 333]]
+- 1 edge to [[_COMMUNITY_Community 426]]
 
 ## Top bridge nodes
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_1]] - degree 15, connects to 1 community
+- [[ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]] - degree 16, connects to 4 communities
+- [[9. Bring-up order — one cause per failure]] - degree 2, connects to 1 community

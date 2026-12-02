@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L2871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # _fetch_latest_release()
@@ -18,4 +18,4 @@ tags:
 - [[test_fetch_latest_release_error()]] - `calls` [EXTRACTED]
 - [[test_fetch_latest_release_success()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_9

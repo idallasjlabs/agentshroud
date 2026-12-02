@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/volumes.md"
 type: "document"
-community: "Docker Volumes"
+community: "Community 1008"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Docker_Volumes
+  - community/Community_1008
 ---
 
 # Docker Volumes
@@ -18,6 +18,6 @@ tags:
 - [[Related Notes_11]] - `contains` [EXTRACTED]
 - [[Volume Details]] - `contains` [EXTRACTED]
 - [[Volume Inventory]] - `contains` [EXTRACTED]
-- [[volumes_2]] - `contains` [EXTRACTED]
+- [[volumes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Docker_Volumes
+#graphify/document #graphify/EXTRACTED #community/Community_1008

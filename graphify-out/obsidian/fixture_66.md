@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSessionManager"
+community: "Community 347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_347
 ---
 
 # fixture
@@ -16,4 +16,4 @@ tags:
 - [[tmp_workspace()_1]] - `references` [EXTRACTED]
 - [[trust_manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_347

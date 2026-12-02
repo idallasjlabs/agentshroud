@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "EgressScope"
+community: "Community 874"
 location: "L696"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/Community_874
 ---
 
 # Add or modify an egress rule. Args: domain: Target domain action: "allow" or…
 
 ## Connections
-- [[dot-add_rule()]] - `rationale_for` [EXTRACTED]
+- [[.add_rule()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressScope
+#graphify/rationale #graphify/EXTRACTED #community/Community_874

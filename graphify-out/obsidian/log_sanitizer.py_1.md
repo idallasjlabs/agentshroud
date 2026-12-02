@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
 type: "document"
-community: "log_sanitizer.py"
+community: "Community 935"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/log_sanitizerpy
+  - community/Community_935
 ---
 
 # log_sanitizer.py
@@ -22,4 +22,4 @@ tags:
 - [[Threat Model_13]] - `contains` [EXTRACTED]
 - [[log_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy
+#graphify/document #graphify/EXTRACTED #community/Community_935

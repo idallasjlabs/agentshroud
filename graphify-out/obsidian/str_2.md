@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 1158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_1158
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DelegationPrivilege]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_1158

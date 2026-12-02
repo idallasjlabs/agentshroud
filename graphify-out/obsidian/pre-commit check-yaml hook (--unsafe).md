@@ -1,14 +1,14 @@
 ---
 source_file: ".pre-commit-config.yaml"
 type: "code"
-community: "pre-commit check-yaml hook (--unsafe)"
+community: "Community 2814"
 location: "30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pre-commit_check-yaml_hook_--unsafe
+  - community/Community_2814
 ---
 
 # pre-commit check-yaml hook (--unsafe)
 
-#graphify/code #graphify/EXTRACTED #community/pre-commit_check-yaml_hook_--unsafe
+#graphify/code #graphify/EXTRACTED #community/Community_2814

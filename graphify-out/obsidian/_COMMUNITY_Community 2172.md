@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2172
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[1. Starting and Stopping AgentShroud]] - document - docs/operations/runbook.md
-- [[Restart Procedure]] - document - docs/operations/runbook.md
-- [[Starting the System]] - document - docs/operations/runbook.md
-- [[Stopping the System]] - document - docs/operations/runbook.md
+- [[toggle-readonly.sh]] - code - docker/scripts/toggle-readonly.sh
+- [[toggle-readonly.sh script]] - code - docker/scripts/toggle-readonly.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2172
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
-
-## Top bridge nodes
-- [[1. Starting and Stopping AgentShroud]] - degree 4, connects to 1 community

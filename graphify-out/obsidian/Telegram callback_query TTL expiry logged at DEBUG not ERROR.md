@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_egress_callback_stale.py"
 type: "rationale"
-community: "Telegram callback_query TTL expiry logged at DEBUG not ERROR"
+community: "Community 2829"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Telegram_callback_query_TTL_expiry_logged_at_DEBUG_not_ERROR
+  - community/Community_2829
 ---
 
 # Telegram callback_query TTL expiry logged at DEBUG not ERROR
 
-#graphify/rationale #graphify/EXTRACTED #community/Telegram_callback_query_TTL_expiry_logged_at_DEBUG_not_ERROR
+#graphify/rationale #graphify/EXTRACTED #community/Community_2829

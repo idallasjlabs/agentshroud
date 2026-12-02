@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 0"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # Get or create a PIISanitizer instance for the specified tool
 
 ## Connections
-- [[dot-_get_sanitizer_for_tool()]] - `rationale_for` [EXTRACTED]
+- [[._get_sanitizer_for_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

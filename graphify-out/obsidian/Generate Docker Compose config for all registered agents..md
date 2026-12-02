@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: "AgentRegistry"
+community: "Community 38"
 location: "L180"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/Community_38
 ---
 
 # Generate Docker Compose config for all registered agents.
 
 ## Connections
-- [[dot-generate_compose()]] - `rationale_for` [EXTRACTED]
+- [[.generate_compose()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

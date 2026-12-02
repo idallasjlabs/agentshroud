@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1059"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1059
 ---
 
 # Persona
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Athena — Knowledge Distiller_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1059

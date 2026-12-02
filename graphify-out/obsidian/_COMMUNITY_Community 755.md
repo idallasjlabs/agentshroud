@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 755
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_50]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Core Principle_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Layer 1 Application Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Layer 2 Container Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Layer 3 Network Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Layer 4 Data Flow Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Output Format_95]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Review Layers_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Role_247]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[SKILL_126]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[SecureClaw-Specific Threat Model_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Skill Security Review (SEC)_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
-- [[Verification Commands_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[._cve()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_does_not_claim_registration()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_says_when_no_fix_is_published()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_shows_fixed_in_version()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_titled_for_agent_label()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_cve_id()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_severity_icon()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_total_count()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_handles_missing_optional_fields()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_more_indicator_when_under_item_limit()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_plural_header_for_multiple_cves()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_singular_header_for_one_cve()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_summary_under_telegram_limit_for_100_cves()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Format a Telegram alert for newly detected upstream CVEs. The alert is titled…]] - rationale - gateway/security/daily_cve_report.py
+- [[TestFormatUpstreamCveAlert]] - code - gateway/tests/test_daily_cve_report.py
+- [[The gateway never writes the registry, so the alert must not say it did. It…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[format_upstream_cve_alert()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 3 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 434]]
 
 ## Top bridge nodes
-- [[Skill Security Review (SEC)_6]] - degree 9, connects to 1 community
+- [[format_upstream_cve_alert()]] - degree 17, connects to 2 communities
+- [[TestFormatUpstreamCveAlert]] - degree 14, connects to 1 community

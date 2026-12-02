@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt"
 type: "concept"
-community: "Turbo Fieldfare (MLX inference backend)"
+community: "Community 1287"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Turbo_Fieldfare_MLX_inference_backend
+  - community/Community_1287
 ---
 
 # Turbo Fieldfare (MLX inference backend)
@@ -16,4 +16,4 @@ tags:
 - [[Today in AI (Daily Newsletter)]] - `references` [EXTRACTED]
 - [[Turbo Fieldfare GitHub Issue 84 (decoder_consume bug)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Turbo_Fieldfare_MLX_inference_backend
+#graphify/concept #graphify/EXTRACTED #community/Community_1287

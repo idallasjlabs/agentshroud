@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "LockdownLevel"
+community: "Community 459"
 location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/Community_459
 ---
 
 # What the caller should do in response to this block.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LockdownAction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/LockdownLevel
+#graphify/rationale #graphify/EXTRACTED #community/Community_459

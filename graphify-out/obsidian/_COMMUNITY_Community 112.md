@@ -1,40 +1,62 @@
 ---
 type: community
-members: 27
+members: 49
 ---
 
 # Community 112
 
-**Members:** 27 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[Cloud mode Anthropic tool_use responses are unmodified (baseline parity).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Exception during secondary dispatch increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Full round-trip each model ref is normalized and dispatched to the correct back]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Hermes sends OpenAI-compat requests; local qwen3 model routes to LM Studio.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[In cloud mode, Hermes Claude model routes to Anthropic endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Secondary model returning non-200 increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Unknown path (not v1messages, not is_openai) returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[When AGENTSHROUD_LOCAL_FAILOVER_ON_OOM=0, OOM passes through without retry.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_secondary_model reads AGENTSHROUD_LOCAL_SECONDARY_MODEL_REF.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_make_proxy()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[deepseek-r1 is routed to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[mlx-communitydeepseek-r1 full ID routes to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[ollama prefix is stripped during proxy_messages dispatch and normalization foll]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_deepseek_r1_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_secondary_model_reads_env()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_openai_path_local_model_routed_correctly()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_failover_disabled_does_not_retry()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_exception_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_secondary_non_200_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_unknown_path_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_mlx_community_deepseek_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_model_ref_round_trip()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_23]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.__init__()_24]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.get_item()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.send_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.stop()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.submit_tool_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_approved_decision_allows()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_async_egress_filter_deny_uses_rule_as_reason()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_denied_decision_blocks_with_item_status()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_denied_decision_with_missing_item_defaults_denied()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_egress_filter_allow_passes_through()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_emit_swallows_bus_errors()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_emits_event_to_bus()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_execution_redacts_admin_private_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_execution_with_none_content_skips_result_inspection()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_generic_exception()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_get_stats_after_allowed_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_get_stats_zero_and_after_calls()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_no_patterns_returns_unchanged()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_no_queue_allows_by_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_owner_bypasses_redaction()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_passthrough_with_execute()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_process_tool_call_blocks_on_denial()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_process_tool_result_handles_none_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_process_tool_result_redacts_private_data()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_redacts_nested_dict_list_tuple()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_sanitized_params_preferred_over_originals()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_server_error_response()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_server_error_response_without_message()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_shutdown_stops_all_connections()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_successful_execution_with_result_inspection()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_sync_egress_filter_deny_blocks()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_timeout_error()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_tool_not_requiring_approval_allowed()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_unknown_server_returns_error_result()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.wait_for_decision()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[Exception_1]] - code
+- [[FakeApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[FakeConn]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[Stand-in connection injected into the proxy's pool.]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestEgressFilterPaths]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestEmitPrivacyEvent]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestExecuteToolCall]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestResultProcessingAndLifecycle]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestSanitizeAdminPrivateData]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[check_async()_28]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[make_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[make_proxy()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,22 +66,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 208]]
-- 3 edges to [[_COMMUNITY_Community 1969]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 1278]]
-- 1 edge to [[_COMMUNITY_Community 2005]]
-- 1 edge to [[_COMMUNITY_Community 2352]]
-- 1 edge to [[_COMMUNITY_Community 2351]]
-- 1 edge to [[_COMMUNITY_Community 2348]]
-- 1 edge to [[_COMMUNITY_Community 2349]]
-- 1 edge to [[_COMMUNITY_Community 2350]]
-- 1 edge to [[_COMMUNITY_Community 2099]]
-- 1 edge to [[_COMMUNITY_Community 2361]]
+- 16 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 398]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 710]]
 
 ## Top bridge nodes
-- [[_make_proxy()]] - degree 28, connects to 12 communities
-- [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - degree 3, connects to 1 community
-- [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - degree 3, connects to 1 community
-- [[test_local_oom_failover_disabled_does_not_retry()]] - degree 3, connects to 1 community
-- [[test_get_local_secondary_model_reads_env()]] - degree 3, connects to 1 community
+- [[make_proxy()]] - degree 34, connects to 3 communities
+- [[make_call()]] - degree 22, connects to 2 communities
+- [[FakeApprovalQueue]] - degree 13, connects to 2 communities
+- [[TestResultProcessingAndLifecycle]] - degree 7, connects to 2 communities
+- [[FakeConn]] - degree 16, connects to 1 community

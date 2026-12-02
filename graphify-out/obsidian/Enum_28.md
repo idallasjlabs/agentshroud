@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_module_stats.py"
+community: "Community 6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/Community_6
 ---
 
 # Enum
 
 ## Connections
-- [[Decision]] - `inherits` [EXTRACTED]
-- [[module_stats.py]] - `imports_from` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/Community_6

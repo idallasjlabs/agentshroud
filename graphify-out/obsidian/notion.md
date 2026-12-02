@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/notion/SKILL.md"
 type: "document"
-community: "notion"
+community: "Community 1443"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/notion
+  - community/Community_1443
 ---
 
 # notion
@@ -20,4 +20,4 @@ tags:
 - [[Setup_1]] - `contains` [EXTRACTED]
 - [[notionSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/notion
+#graphify/document #graphify/EXTRACTED #community/Community_1443

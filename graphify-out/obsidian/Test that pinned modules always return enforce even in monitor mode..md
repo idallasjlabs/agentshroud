@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "TestObservatoryMode"
+community: "Community 89"
 location: "L349"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestObservatoryMode
+  - community/Community_89
 ---
 
 # Test that pinned modules always return enforce even in monitor mode.
 
 ## Connections
-- [[dot-test_get_module_mode_pinned_modules()]] - `rationale_for` [EXTRACTED]
+- [[.test_get_module_mode_pinned_modules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestObservatoryMode
+#graphify/rationale #graphify/EXTRACTED #community/Community_89

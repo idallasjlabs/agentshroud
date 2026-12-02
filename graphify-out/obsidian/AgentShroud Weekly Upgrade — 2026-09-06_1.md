@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "SecurityFinding"
+community: "Community 506"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/Community_506
 ---
 
 # AgentShroud Weekly Upgrade — 2026-09-06
@@ -17,11 +17,11 @@ tags:
 - [[Environment Mapping_1]] - `contains` [EXTRACTED]
 - [[Preflight  Baseline_1]] - `contains` [EXTRACTED]
 - [[Rollback Instructions_1]] - `contains` [EXTRACTED]
-- [[Security Findings_2]] - `contains` [EXTRACTED]
+- [[Security Findings_1]] - `contains` [EXTRACTED]
 - [[SecurityFinding_1]] - `contains` [EXTRACTED]
-- [[Summary_53]] - `contains` [EXTRACTED]
+- [[Summary_50]] - `contains` [EXTRACTED]
 - [[Time spent_4]] - `contains` [EXTRACTED]
-- [[Upgrade Table_2]] - `contains` [EXTRACTED]
+- [[Upgrade Table_1]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-06-20260906-0808]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecurityFinding
+#graphify/document #graphify/EXTRACTED #community/Community_506

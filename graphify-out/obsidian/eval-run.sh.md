@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/eval-run.sh"
 type: "code"
-community: "eval-run.sh"
+community: "Community 2338"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eval-runsh
+  - community/Community_2338
 ---
 
 # eval-run.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[eval-run.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eval-runsh
+#graphify/code #graphify/EXTRACTED #community/Community_2338

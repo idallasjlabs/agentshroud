@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "rationale"
-community: "DNSBlocklist"
+community: "Community 73"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/Community_73
 ---
 
 # is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIsBlocked]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/rationale #graphify/EXTRACTED #community/Community_73

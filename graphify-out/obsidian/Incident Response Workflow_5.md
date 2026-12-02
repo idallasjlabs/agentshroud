@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-production.md"
+source_file: "docker/config/hermes/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 1189"
-location: "L24"
+community: "Community 740"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1189
+  - community/Community_740
 ---
 
 # Incident Response Workflow
@@ -17,4 +17,4 @@ tags:
 - [[Phase 3 MITIGATE (Rollback First!)_5]] - `contains` [EXTRACTED]
 - [[Skill Incident Response (INCIDENT)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1189
+#graphify/document #graphify/EXTRACTED #community/Community_740

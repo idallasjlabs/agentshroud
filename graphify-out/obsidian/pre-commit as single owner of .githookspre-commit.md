@@ -1,12 +1,12 @@
 ---
 source_file: ".pre-commit-config.yaml"
 type: "rationale"
-community: "pre-commit as single owner of .git/hooks/pre-commit"
+community: "Community 2039"
 location: "6"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/pre-commit_as_single_owner_of_git/hooks/pre-commit
+  - community/Community_2039
 ---
 
 # pre-commit as single owner of .git/hooks/pre-commit
@@ -15,4 +15,4 @@ tags:
 - [[pre-commit detect-secrets hook (v1.5.0, .secrets.baseline)]] - `rationale_for` [EXTRACTED]
 - [[pre-commit git-secrets local hook (AWS credential patterns)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/pre-commit_as_single_owner_of_git/hooks/pre-commit
+#graphify/rationale #graphify/EXTRACTED #community/Community_2039

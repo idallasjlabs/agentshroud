@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm.md"
+source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 1939"
-location: "L9"
+community: "Community 610"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1939
+  - community/Community_610
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_4]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1939
+#graphify/document #graphify/EXTRACTED #community/Community_610

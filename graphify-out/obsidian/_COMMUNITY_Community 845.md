@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 845
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.store()_1]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_after_archival_uses_explicit_anchor()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_after_archival_without_anchor_fails_closed()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_from_first_row_keeps_genesis_semantics()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_from_mid_chain_detects_relinked_first_row()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_from_mid_chain_detects_tampered_row()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_from_mid_chain_start_id_succeeds()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_unknown_start_id_fails_closed()]] - code - gateway/tests/test_audit_export.py
-- [[After the head is archived, the archived predecessor's entry_hash is the anchor.]] - rationale - gateway/tests/test_audit_export.py
-- [[Rewriting the first examined row's prev_hash must not be self-anchoring.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditStoreAnchoredVerify]] - code - gateway/tests/test_audit_export.py
-- [[verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204).]] - rationale - gateway/tests/test_audit_export.py
+- [[Check A — Substantive change on the losing side_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Check B — Tied to a real ticket_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Check C — Still broken at HEAD (not self-healed)_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Guardrails_26]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Invocation Forms_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Jira  PR Comment Format_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Role_201]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Step 1 — Verify the script exists_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Step 2 — Determine the target_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Step 3 — Run the audit script_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Step 4 — Triage each finding_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Step 5 — Classify findings_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[Step 6 — Output the report_6]] - document - docker/config/hermes/skills/i-ab/SKILL.md
+- [[hermesskillsi-abSKILL]] - document - docker/config/hermes/skills/i-ab/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[TestAuditStoreAnchoredVerify]] - degree 14, connects to 1 community
-- [[.store()_1]] - degree 2, connects to 1 community
+- [[Skill Audit Branch (AB) — Merge Regression Detection_6]] - degree 12, connects to 1 community

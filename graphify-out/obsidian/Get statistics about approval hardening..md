@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "ApprovalHardening"
+community: "Community 453"
 location: "L473"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalHardening
+  - community/Community_453
 ---
 
 # Get statistics about approval hardening.
 
 ## Connections
-- [[dot-get_stats()_11]] - `rationale_for` [EXTRACTED]
+- [[.get_stats()_11]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardening
+#graphify/rationale #graphify/EXTRACTED #community/Community_453

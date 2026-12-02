@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auto_remediate_cves.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "Community 90"
 location: "213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/Community_90
 ---
 
 # test_real_registry_plan_is_internally_consistent
@@ -15,4 +15,4 @@ tags:
 - [[_OPENCLAW_CVE_REGISTRY]] - `calls` [EXTRACTED]
 - [[plan_remediation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "TestGroupRoleResolver"
+community: "Community 665"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestGroupRoleResolver
+  - community/Community_665
 ---
 
 # owner_in_group resolves to GroupRole.OWNER.
 
 ## Connections
-- [[dot-test_owner_resolves_to_owner_role()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_resolves_to_owner_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestGroupRoleResolver
+#graphify/rationale #graphify/EXTRACTED #community/Community_665

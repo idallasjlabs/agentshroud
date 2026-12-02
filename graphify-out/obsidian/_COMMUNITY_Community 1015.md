@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 1015
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_export_config_delegates_to_get()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_config_reads_yaml()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_config_when_file_missing()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_import_config_delegates_to_update()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
-- [[SCRUM-107 the `bots` top-level key must be allowed through PUT         apicon]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[TestConfig_1]] - code - gateway/tests/test_web_api_coverage.py
+- [[._bot_is_mentioned()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_bot_command_with_username_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_bot_command_without_username_not_matched()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_caption_entities_supported()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_direct_mention_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_empty_bot_username_never_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_mention_case_insensitive()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_mention_different_bot_not_matched()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_no_entities_not_matched()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Media messages use caption + caption_entities.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Return True if the bot is @mentioned or a bot_command targets this bot. Checks…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestBotIsMentioned]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for TelegramAPIProxy._bot_is_mentioned().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 323]]
 
 ## Top bridge nodes
-- [[TestConfig_1]] - degree 12, connects to 1 community
+- [[TestBotIsMentioned]] - degree 11, connects to 2 communities
+- [[._bot_is_mentioned()]] - degree 11, connects to 1 community

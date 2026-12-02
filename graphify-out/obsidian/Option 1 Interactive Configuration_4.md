@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 183"
-location: "L71"
+community: "Community 204"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_204
 ---
 
 # Option 1: Interactive Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Configure New Profile_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_183
+#graphify/document #graphify/EXTRACTED #community/Community_204

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "rationale"
-community: "test_security.py"
+community: "Community 1"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/Community_1
 ---
 
 # Security and edge case tests for AgentShroud Gateway
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_security.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_securitypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

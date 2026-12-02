@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wakewordc
+  - community/Community_173
 ---
 
 # lv_event_t
@@ -14,4 +14,4 @@ tags:
 - [[_touch_pressed()]] - `references` [EXTRACTED]
 - [[_touch_start_only()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wakewordc
+#graphify/code #graphify/EXTRACTED #community/Community_173

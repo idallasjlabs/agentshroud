@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-ti/SKILL.md"
 type: "document"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 537"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_537
 ---
 
 # Skill: Technical Illustrator (TI)
@@ -15,7 +15,7 @@ tags:
 - [[Anti-Patterns to Flag_20]] - `contains` [EXTRACTED]
 - [[Brand Theme Block (Mermaid)_1]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Diagram → Validate → Export_1]] - `contains` [EXTRACTED]
-- [[Dependencies_12]] - `contains` [EXTRACTED]
+- [[Dependencies_11]] - `contains` [EXTRACTED]
 - [[Diagram Types and Data Lakehouse Examples_1]] - `contains` [EXTRACTED]
 - [[File and Directory Conventions_1]] - `contains` [EXTRACTED]
 - [[Rendering and Export_1]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[hermesskillsi-tiSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_537

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-unit-tdd/SKILL.md"
 type: "document"
-community: "Skill: Unit-level TDD (Implement stage)"
+community: "Community 1809"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Unit-level_TDD_Implement_stage
+  - community/Community_1809
 ---
 
 # i-unit-tdd/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Unit-level TDD (Implement stage)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Unit-level_TDD_Implement_stage
+#graphify/document #graphify/EXTRACTED #community/Community_1809

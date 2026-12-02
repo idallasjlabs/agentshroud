@@ -1,11 +1,11 @@
 ---
 source_file: "branding/QUICK-REFERENCE.md"
 type: "concept"
-community: "AgentShroud Primary Logo"
+community: "Community 1364"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Primary_Logo
+  - community/Community_1364
 ---
 
 # AgentShroud Blue — #1583f0
@@ -16,4 +16,4 @@ tags:
 - [[QUICK-REFERENCE]] - `references` [EXTRACTED]
 - [[brandingREADME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Primary_Logo
+#graphify/concept #graphify/EXTRACTED #community/Community_1364

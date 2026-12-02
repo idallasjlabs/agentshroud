@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2318
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_invalid_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_missing_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_no_files()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestGetSbom_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.opencodeagentsi-value-stream-mapping]] - document - .opencode/agents/i-value-stream-mapping.md
+- [[Skill value-stream-mapping_7]] - document - .opencode/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2318
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 516]]
-
-## Top bridge nodes
-- [[TestGetSbom_1]] - degree 5, connects to 1 community
-- [[.test_invalid_json()]] - degree 2, connects to 1 community
-- [[.test_valid()]] - degree 2, connects to 1 community

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 43"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_43
 ---
 
 # _StubForwarder
 
 ## Connections
-- [[dot-__init__()_230]] - `method` [EXTRACTED]
-- [[dot-forward()_3]] - `method` [EXTRACTED]
+- [[.__init__()_228]] - `method` [EXTRACTED]
+- [[.forward()_3]] - `method` [EXTRACTED]
 - [[Records what it was asked to forward; returns a canned response.]] - `rationale_for` [EXTRACTED]
 - [[forwarder()_1]] - `calls` [EXTRACTED]
 - [[proxy()_3]] - `references` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[test_process_inbound_request_task_ownership_violation_blocked()]] - `references` [EXTRACTED]
 - [[test_process_inbound_request_unknown_token_is_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_43

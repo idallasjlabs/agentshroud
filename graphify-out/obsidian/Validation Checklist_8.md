@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Skill: Mindmap Architect (MM)"
+community: "Community 372"
 location: "L323"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Mindmap_Architect_MM
+  - community/Community_372
 ---
 
 # Validation Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM
+#graphify/document #graphify/EXTRACTED #community/Community_372

@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 996
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[_real_err()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[_stale_callback_err()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[_stale_edit_err()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_answer_callback_real_error_still_logs_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_answer_callback_stale_logs_debug_not_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_edit_decision_message_real_error_still_logs_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_edit_decision_message_stale_logs_debug_not_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_egress_callback_stale.py]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_stale_detectors()]] - code - gateway/tests/test_egress_callback_stale.py
+- [[Re-injection Command (for reference)_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Role_41]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Rules_4]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 1 — Survey the Repo_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 2 — Answer Six Questions_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 3 — Write SESSION_PROMPT_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 4 — Write the File_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 5 — Inject into All Three LLMs_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 6 — Confirm_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Trigger_3]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Workflow Survey → Draft → Inject → Confirm_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[openclawskillsi-session-promptSKILL]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,15 +28,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_996
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 383]]
-- 4 edges to [[_COMMUNITY_Community 1163]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-
-## Top bridge nodes
-- [[test_egress_callback_stale.py]] - degree 11, connects to 2 communities
-- [[test_stale_detectors()]] - degree 7, connects to 2 communities
-- [[test_answer_callback_stale_logs_debug_not_error()]] - degree 3, connects to 1 community
-- [[test_answer_callback_real_error_still_logs_error()]] - degree 3, connects to 1 community
-- [[test_edit_decision_message_stale_logs_debug_not_error()]] - degree 3, connects to 1 community

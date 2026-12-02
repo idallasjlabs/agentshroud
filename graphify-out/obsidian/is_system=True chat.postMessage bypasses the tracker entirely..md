@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L306"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # is_system=True chat.postMessage bypasses the tracker entirely.
 
 ## Connections
-- [[dot-test_system_message_not_tracked()]] - `rationale_for` [EXTRACTED]
+- [[.test_system_message_not_tracked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

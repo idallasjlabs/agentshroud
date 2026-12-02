@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Distributed OpenClaw Node Architecture — Raspberry Pi 4"
+community: "Community 604"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Distributed_OpenClaw_Node_Architecture__Raspberry_Pi_4
+  - community/Community_604
 ---
 
 # Distributed OpenClaw Node Architecture — Raspberry Pi 4
@@ -26,7 +26,7 @@ tags:
 - [[Monitoring and Observability]] - `contains` [EXTRACTED]
 - [[Next Steps_9]] - `contains` [EXTRACTED]
 - [[Resources]] - `contains` [EXTRACTED]
-- [[Security Architecture_5]] - `contains` [EXTRACTED]
+- [[Security Architecture_4]] - `contains` [EXTRACTED]
 - [[Use Cases_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Distributed_OpenClaw_Node_Architecture__Raspberry_Pi_4
+#graphify/document #graphify/EXTRACTED #community/Community_604

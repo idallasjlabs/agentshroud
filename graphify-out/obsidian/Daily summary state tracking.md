@@ -1,14 +1,14 @@
 ---
 source_file: "docker/scripts/colima-health-check.sh"
 type: "rationale"
-community: "Daily summary state tracking"
+community: "Community 2570"
 location: "docker/scripts/colima-health-check.sh:519"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Daily_summary_state_tracking
+  - community/Community_2570
 ---
 
 # Daily summary state tracking
 
-#graphify/rationale #graphify/EXTRACTED #community/Daily_summary_state_tracking
+#graphify/rationale #graphify/EXTRACTED #community/Community_2570

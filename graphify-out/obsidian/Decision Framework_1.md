@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/aws.md"
 type: "document"
-community: "AWS Cloud Management & FinOps Agent"
+community: "Community 254"
 location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/Community_254
 ---
 
 # Decision Framework
@@ -17,4 +17,4 @@ tags:
 - [[EBS Performance Analysis (Critical Pattern)_1]] - `contains` [EXTRACTED]
 - [[Rightsizing Logic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_254

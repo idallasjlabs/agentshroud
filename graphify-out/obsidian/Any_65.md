@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Any"
+community: "Community 515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/Community_515
 ---
 
 # Any
@@ -34,4 +34,4 @@ tags:
 - [[get_trivy_summary()]] - `references` [EXTRACTED]
 - [[get_wazuh_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/Community_515

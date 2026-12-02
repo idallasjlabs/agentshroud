@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-06-dev.md"
 type: "document"
-community: "AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)"
+community: "Community 1188"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Sunday_Upgrade__2026-09-06_dev-only_read-only_inventory__scoped_fixes
+  - community/Community_1188
 ---
 
 # AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)
@@ -30,4 +30,4 @@ tags:
 - [[upgrade-2026-09-06-dev]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-06]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Sunday_Upgrade__2026-09-06_dev-only_read-only_inventory__scoped_fixes
+#graphify/document #graphify/EXTRACTED #community/Community_1188

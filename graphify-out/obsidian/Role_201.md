@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: "docker/config/hermes/skills/i-ab/SKILL.md"
 type: "document"
-community: "Community 685"
-location: "L9"
+community: "Community 845"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_685
+  - community/Community_845
 ---
 
 # Role
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
+- [[Skill Audit Branch (AB) — Merge Regression Detection_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_685
+#graphify/document #graphify/EXTRACTED #community/Community_845

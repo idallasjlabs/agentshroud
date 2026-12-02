@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "rationale"
-community: "MetadataGuard"
+community: "Community 61"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/Community_61
 ---
 
 # Test that non-EXIF data is preserved.
 
 ## Connections
-- [[dot-test_sanitize_image_metadata_preserves_non_exif()]] - `rationale_for` [EXTRACTED]
+- [[.test_sanitize_image_metadata_preserves_non_exif()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MetadataGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_61

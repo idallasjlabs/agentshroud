@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-tdd.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
+community: "Community 989"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/Community_989
 ---
 
 # Glue Job Logic  →  test transformations outside Spark
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Stack-Specific Testing Patterns_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/Community_989

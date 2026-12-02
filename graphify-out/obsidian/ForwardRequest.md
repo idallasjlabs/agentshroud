@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ForwardRequest"
+community: "Community 14"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_14
 ---
 
 # ForwardRequest
 
 ## Connections
-- [[dot-content_not_empty()]] - `method` [EXTRACTED]
-- [[dot-resolve_target()]] - `references` [EXTRACTED]
-- [[dot-test_agent_id_propagated_for_openclaw()]] - `calls` [EXTRACTED]
-- [[dot-test_empty_content_rejected()]] - `calls` [EXTRACTED]
-- [[dot-test_invalid_source_rejected()]] - `calls` [EXTRACTED]
-- [[dot-test_valid_forward_request()]] - `calls` [EXTRACTED]
-- [[dot-validate_source()]] - `method` [EXTRACTED]
+- [[.content_not_empty()]] - `method` [EXTRACTED]
+- [[.resolve_target()]] - `references` [EXTRACTED]
+- [[.test_agent_id_propagated_for_openclaw()]] - `calls` [EXTRACTED]
+- [[.test_empty_content_rejected()]] - `calls` [EXTRACTED]
+- [[.test_invalid_source_rejected()]] - `calls` [EXTRACTED]
+- [[.test_valid_forward_request()]] - `calls` [EXTRACTED]
+- [[.validate_source()]] - `method` [EXTRACTED]
 - [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
 - [[Request to forward content through the gateway Received from iOS Shortcuts,…]] - `rationale_for` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[test_shortcut_source_accepted()]] - `calls` [EXTRACTED]
 - [[test_valid_sources()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_14

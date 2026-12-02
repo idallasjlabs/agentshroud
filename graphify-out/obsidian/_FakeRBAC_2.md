@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 5"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_5
 ---
 
 # _FakeRBAC
 
 ## Connections
-- [[dot-__init__()_178]] - `method` [EXTRACTED]
-- [[dot-check_permission()_2]] - `method` [EXTRACTED]
-- [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
-- [[dot-test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]
-- [[dot-test_is_group_admin_without_teams_config()]] - `calls` [EXTRACTED]
-- [[dot-test_is_owner_delegates_to_config()]] - `calls` [EXTRACTED]
-- [[dot-test_require_allowed_does_not_raise()]] - `calls` [EXTRACTED]
-- [[dot-test_require_denied_raises_403_with_reason()]] - `calls` [EXTRACTED]
-- [[dot-test_require_denied_without_reason_uses_forbidden()]] - `calls` [EXTRACTED]
+- [[.__init__()_177]] - `method` [EXTRACTED]
+- [[.check_permission()_2]] - `method` [EXTRACTED]
+- [[.test_get_caller_passthrough()]] - `calls` [EXTRACTED]
+- [[.test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]
+- [[.test_is_group_admin_without_teams_config()]] - `calls` [EXTRACTED]
+- [[.test_is_owner_delegates_to_config()]] - `calls` [EXTRACTED]
+- [[.test_require_allowed_does_not_raise()]] - `calls` [EXTRACTED]
+- [[.test_require_denied_raises_403_with_reason()]] - `calls` [EXTRACTED]
+- [[.test_require_denied_without_reason_uses_forbidden()]] - `calls` [EXTRACTED]
 - [[Minimal RBAC stand-in with controllable check_permission results.]] - `rationale_for` [EXTRACTED]
 - [[PermissionResult]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_5

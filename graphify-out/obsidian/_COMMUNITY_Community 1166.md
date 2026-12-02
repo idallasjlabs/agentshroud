@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1166
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[1. Approval Queue (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[2. PII Sanitization (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[3. Audit Ledger (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[4. Persona System (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[5. Docker Isolation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[6. Separate Bot Accounts (iCloud, Gmail)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[7. Ultra-Conservative Credential Policy]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[8. Seccomp Profiles (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[9. Read-Only Filesystem (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Where's The REAL Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[⚖️ Medium-Value Features (Nice to Have)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[❓ Low-Value Features (Questionable ROI)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[🎯 High-Value Features (Justify the Effort)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Gemini-model-via-OpenAI-path translation. Mirrors…]] - rationale - gateway/tests/test_gemini_via_openai_path.py
+- [[If openai_to_gemini_request raises, the request must still be forwarded…]] - rationale - gateway/tests/test_gemini_via_openai_path.py
+- [[The combined path v1chatcompletions with model=gemini- must end up POSTing…]] - rationale - gateway/tests/test_gemini_via_openai_path.py
+- [[_broken_translator()]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[asyncio_22]] - code
+- [[fake_open()_1]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[mock_forward()_16]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[mock_forward()_17]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[test_gemini_via_openai_path.py]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - code - gateway/tests/test_gemini_via_openai_path.py
+- [[test_proxy_rewrites_gemini_via_openai_path()]] - code - gateway/tests/test_gemini_via_openai_path.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 411]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[Where's The REAL Value]] - degree 4, connects to 1 community
+- [[test_gemini_via_openai_path.py]] - degree 5, connects to 2 communities
+- [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - degree 7, connects to 1 community
+- [[test_proxy_rewrites_gemini_via_openai_path()]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/LOCAL_LLM_REVIEW.md"
 type: "document"
-community: "Local LLM Support — Implementation Review"
+community: "Community 970"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Local_LLM_Support__Implementation_Review
+  - community/Community_970
 ---
 
 # Local LLM Support — Implementation Review
@@ -26,4 +26,4 @@ tags:
 - [[Architecture Overview_3]] - `contains` [EXTRACTED]
 - [[LOCAL_LLM_REVIEW]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Local_LLM_Support__Implementation_Review
+#graphify/document #graphify/EXTRACTED #community/Community_970

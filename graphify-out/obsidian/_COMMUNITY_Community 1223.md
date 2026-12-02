@@ -1,29 +1,23 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # Community 1223
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[1. Scope of Change_3]] - document - .github/agents/i-pca.agent.md
-- [[2. What Changes and Why_3]] - document - .github/agents/i-pca.agent.md
-- [[3. Scalability Gate_3]] - document - .github/agents/i-pca.agent.md
-- [[4. Blast Radius_6]] - document - .github/agents/i-pca.agent.md
-- [[5. Known Limits and Assumptions_3]] - document - .github/agents/i-pca.agent.md
-- [[6. Alternatives Considered_3]] - document - .github/agents/i-pca.agent.md
-- [[7. Open Questions_3]] - document - .github/agents/i-pca.agent.md
-- [[8. Verification Plan_3]] - document - .github/agents/i-pca.agent.md
-- [[9. Current Production Status Reviewed_3]] - document - .github/agents/i-pca.agent.md
-- [[Closing Gate_3]] - document - .github/agents/i-pca.agent.md
-- [[Output Format Rules_3]] - document - .github/agents/i-pca.agent.md
-- [[Output Sections (ALL required)_3]] - document - .github/agents/i-pca.agent.md
-- [[Persisted Artifact Mode (opt-in repos only)_3]] - document - .github/agents/i-pca.agent.md
-- [[Role_133]] - document - .github/agents/i-pca.agent.md
-- [[Skill Pre-Change Analysis (PCA)_3]] - document - .github/agents/i-pca.agent.md
-- [[i-pca.agent]] - document - .github/agents/i-pca.agent.md
+- [[Abstract Method Reference]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Configuration  Environment Variables_26]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[ContainerEngine._run(cmd, check, capture, timeout)]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Function Details_39]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Key Classes  Functions_42]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Purpose_64]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Related_43]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Responsibilities_43]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[engine.py_1]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[engine.py]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
 
 ## Live Query (requires Dataview plugin)
 

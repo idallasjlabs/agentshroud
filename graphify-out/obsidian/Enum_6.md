@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_host_test.py"
+community: "Community 1093"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/Community_1093
 ---
 
 # Enum
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
-- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
+- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[url_analyzer.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_1093

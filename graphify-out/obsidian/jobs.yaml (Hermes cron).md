@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/cron/jobs.yaml"
 type: "document"
-community: "jobs.yaml (Hermes cron)"
+community: "Community 2495"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/jobsyaml_Hermes_cron
+  - community/Community_2495
 ---
 
 # jobs.yaml (Hermes cron)
 
-#graphify/document #graphify/EXTRACTED #community/jobsyaml_Hermes_cron
+#graphify/document #graphify/EXTRACTED #community/Community_2495

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "Community 159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/Community_159
 ---
 
 # get
@@ -26,4 +26,4 @@ tags:
 - [[ssh()]] - `references` [EXTRACTED]
 - [[wazuh_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/Community_159

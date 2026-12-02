@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 251
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[A healthy 200 message body must NOT be failed over.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[A real production incident a stalled chunked response from a local     model ba]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Failover for a qwen3 local ref must dispatch to LM Studio (not Ollama,     which]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[HTTP 200 with an overloaded_error body must trigger local failover.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[HTTP 529 with an overloaded_error body must trigger local failover.]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[LLMProxy_1]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[Same freeze, but on the HTTPError branch's e.read() — also moved off     the eve]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Updated 2026-06-15 a plain 429 that escaped the upstream retry loop     NOW tri]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[Without the interactive flag the 3-retry loop is unchanged (guards the     herme]] - rationale - gateway/tests/test_llm_proxy_failover.py
-- [[_call_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[make_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_already_local_request_does_not_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_failover_notification_cooldown()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_failover_notification_distinguishes_translated_vs_not()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_failover_routes_qwen3_to_lm_studio_with_normalized_model()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_default_still_retries_429()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_interactive_header_skips_retries()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_slow_http_error_read_does_not_block_event_loop()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_forward_request_slow_read_does_not_block_event_loop()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_llm_proxy_failover.py]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_per_request_opt_out_header_skips_failover()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_anthropic_overloaded_529()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_anthropic_overloaded_http200()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_anthropic_quota_success()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_flag_off_returns_429()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_ollama_down_no_false_notice()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_quota_success()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_streaming_passthrough()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_gemini_tools_passthrough()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_ollama_unreachable_returns_original_429()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_failover_openai_quota_dropin()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_normal_200_passthrough_untouched()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[test_proxy_post_retry_429_now_failovers()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[x-agentshroud-interactive 1 → the first 429 returns immediately (no     2s4s8]] - rationale - gateway/tests/test_llm_proxy_failover.py
+- [[1. Summary line_9]] - document - reports/upgrade-2026-11-15.md
+- [[2. Environment mapping_9]] - document - reports/upgrade-2026-11-15.md
+- [[3. Upgrade table (latest via scriptsdiscover_upstream_versions.py, 2026-11-15 ~0105 ET)]] - document - reports/upgrade-2026-11-15.md
+- [[3a. Per-component change report_2]] - document - reports/upgrade-2026-11-15.md
+- [[3a. Per-component change report_3]] - document - reports/upgrade-2026-11-15.md
+- [[3b. Not updated this run — plan]] - document - reports/upgrade-2026-11-15.md
+- [[3b. Not updated this run — plan for the week_3]] - document - reports/upgrade-2026-11-15.md
+- [[4. Security findings_7]] - document - reports/upgrade-2026-11-15.md
+- [[4. Security findings_8]] - document - reports/upgrade-2026-11-15.md
+- [[5. Verification evidence_8]] - document - reports/upgrade-2026-11-15.md
+- [[5. Verification evidence (trimmed)]] - document - reports/upgrade-2026-11-15.md
+- [[6. Breaking changes  needs human_3]] - document - reports/upgrade-2026-11-15.md
+- [[6. Needs human  follow-ups]] - document - reports/upgrade-2026-11-15.md
+- [[7. Rollback_3]] - document - reports/upgrade-2026-11-15.md
+- [[7. Rollback_4]] - document - reports/upgrade-2026-11-15.md
+- [[8. Time_2]] - document - reports/upgrade-2026-11-15.md
+- [[8. Time_3]] - document - reports/upgrade-2026-11-15.md
+- [[ADDENDUM — second DEV session, 0400 ET onward (written mid-run; superseded by final summary if one follows)]] - document - reports/upgrade-2026-11-15.md
+- [[Arm-2 CVE triage (`triage-cve-mitigations.py --apply`) and WazuhSOC alert review — NOT RUN. Target Mon 2026-11-16.]] - document - reports/upgrade-2026-11-15.md
+- [[Attempt 4 (0401–0517) — exit FAIL, auto-rolled back]] - document - reports/upgrade-2026-11-15.md
+- [[ClamAV — stays on Debian package, wanted upstream 1.5.4 (or 1.4.6)]] - document - reports/upgrade-2026-11-15.md
+- [[Conduit push plugin — stays 0.58.0, upstream 0.177.3 (HEAD 7aaaea559a)]] - document - reports/upgrade-2026-11-15.md
+- [[Deltas (re-read from machine records, not narrative)]] - document - reports/upgrade-2026-11-15.md
+- [[FINAL (0635 ET, second DEV session) — PARTIAL]] - document - reports/upgrade-2026-11-15.md
+- [[Fixed this session (branch `choreupgrade-2026-11-15`, local, unpushed)]] - document - reports/upgrade-2026-11-15.md
+- [[GitHub Actions  lockfiles  sidecars  other images  model IDs + SDKs — not inventoried. Plan full inventory pass. Target Mon–Tue.]] - document - reports/upgrade-2026-11-15.md
+- [[Hermes — 0.23.0 → 0.23.1 (dev)]] - document - reports/upgrade-2026-11-15.md
+- [[Hermes — stays on 0.23.0, wanted 0.23.1]] - document - reports/upgrade-2026-11-15.md
+- [[OpenClaw — 2026.11.1 → 2026.11.3 (dev)]] - document - reports/upgrade-2026-11-15.md
+- [[OpenClaw — stays on 2026.11.1, wanted 2026.11.3]] - document - reports/upgrade-2026-11-15.md
+- [[Prod promotion — BLOCKED (0800 window) the dev run cannot touch prod; prod's own job must run the §4 gates against the merge-commit file above. Not started by this session.]] - document - reports/upgrade-2026-11-15.md
+- [[Sunday Upgrade 2026-11-15 — DEV run (agentshroud-bot), 0100–0225 ET]] - document - reports/upgrade-2026-11-15.md
+- [[upgrade-2026-11-15]] - document - reports/upgrade-2026-11-15.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,12 +48,3 @@ members: 34
 TABLE source_file, type FROM #community/Community_251
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1278]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-
-## Top bridge nodes
-- [[test_llm_proxy_failover.py]] - degree 25, connects to 2 communities
-- [[make_proxy()]] - degree 24, connects to 1 community
-- [[LLMProxy_1]] - degree 2, connects to 1 community

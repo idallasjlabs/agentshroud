@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md"
+source_file: "docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md"
 type: "document"
-community: "Collaborator Setup Checklist"
-location: "L3"
+community: "Community 1187"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Collaborator_Setup_Checklist
+  - community/Community_1187
 ---
 
-# Executive Summary
+# EXECUTIVE SUMMARY
 
 ## Connections
-- [[Secrets Usage and Collaborator Checklist]] - `contains` [EXTRACTED]
+- [[AgentShroud Recovery Plan v0.4.0_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Collaborator_Setup_Checklist
+#graphify/document #graphify/EXTRACTED #community/Community_1187

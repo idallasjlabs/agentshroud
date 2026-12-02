@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "test_main_simple.py"
+community: "Community 1"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Community_1
 ---
 
 # security_headers_middleware adds expected security headers.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_security_headers_middleware_normal_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

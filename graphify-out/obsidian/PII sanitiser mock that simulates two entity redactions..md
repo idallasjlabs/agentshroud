@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "SecurityPipeline"
+community: "Community 7"
 location: "L742"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_7
 ---
 
 # PII sanitiser mock that simulates two entity redactions.
 
 ## Connections
-- [[dot-_redacting_pii()]] - `rationale_for` [EXTRACTED]
+- [[._redacting_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

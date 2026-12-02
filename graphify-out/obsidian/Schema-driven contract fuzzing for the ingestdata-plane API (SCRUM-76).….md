@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_api_contract_fuzz.py"
 type: "rationale"
-community: "test_api_contract_fuzz.py"
+community: "Community 1164"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_api_contract_fuzzpy
+  - community/Community_1164
 ---
 
 # Schema-driven contract fuzzing for the ingest/data-plane API (SCRUM-76).…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_api_contract_fuzz.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_api_contract_fuzzpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1164

@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 710
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[PYTHONPATH]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[SKILLGUARD_TEST_DEST_ROOT]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[_python()]] - code - scripts/sync-llm-settings.sh
-- [[_sha256()_2]] - code - scripts/sync-llm-settings.sh
-- [[_sha256()_3]] - code - scripts/validate-skills-manifest.sh
-- [[_write_manifest()]] - code - scripts/sync-llm-settings.sh
-- [[check()_6]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[gatewayskillsscan.py (scan CLI)]] - code - gateway/skills/scan.py
-- [[sync-llm-settings.sh]] - code - scripts/sync-llm-settings.sh
-- [[sync-llm-settings.sh script]] - code - scripts/sync-llm-settings.sh
-- [[test-skills-sync.sh]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[test-skills-sync.sh script]] - code - scripts/smoke.d/test-skills-sync.sh
-- [[validate-skills-manifest.sh]] - code - scripts/validate-skills-manifest.sh
-- [[validate-skills-manifest.sh script]] - code - scripts/validate-skills-manifest.sh
+- [[.__init__()_190]] - code - gateway/proxy/mcp_inspector.py
+- [[._redact_pii()]] - code - gateway/proxy/mcp_inspector.py
+- [[._scan_text()]] - code - gateway/proxy/mcp_inspector.py
+- [[._scan_value()]] - code - gateway/proxy/mcp_inspector.py
+- [[._should_block()]] - code - gateway/proxy/mcp_inspector.py
+- [[.inspect_tool_call()]] - code - gateway/proxy/mcp_inspector.py
+- [[.inspect_tool_result()]] - code - gateway/proxy/mcp_inspector.py
+- [[A single finding from inspection.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Any_76]] - code
+- [[Decide whether to block based on findings and mode.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Inspect a tool result for PII and encoding issues.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Inspect an outgoing tool call for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[InspectionFinding]] - code - gateway/proxy/mcp_inspector.py
+- [[Inspects MCP tool calls and responses for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[MCPInspector]] - code - gateway/proxy/mcp_inspector.py
+- [[Recursively redact HIGH-severity PII from a value.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Recursively scan a value, appending findings in-place.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Scan a single string for all threat types.]] - rationale - gateway/proxy/mcp_inspector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[gatewayskillsscan.py (scan CLI)]] - degree 2, connects to 1 community
+- [[MCPInspector]] - degree 22, connects to 4 communities
+- [[.inspect_tool_call()]] - degree 7, connects to 1 community
+- [[InspectionFinding]] - degree 6, connects to 1 community
+- [[.inspect_tool_result()]] - degree 6, connects to 1 community

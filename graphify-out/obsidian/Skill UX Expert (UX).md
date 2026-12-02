@@ -1,24 +1,24 @@
 ---
 source_file: ".agents/skills/i-ux/SKILL.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
+community: "Community 290"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_290
 ---
 
 # Skill: UX Expert (UX)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-uxSKILL]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-uxSKILL]] - `contains` [EXTRACTED]
 - [[Anti-Patterns to Flag_12]] - `contains` [EXTRACTED]
 - [[CLI  TUI UX]] - `contains` [EXTRACTED]
 - [[Core Discipline Discover → Define → Design → Validate]] - `contains` [EXTRACTED]
 - [[Dashboard UX]] - `contains` [EXTRACTED]
-- [[Dependencies_3]] - `contains` [EXTRACTED]
+- [[Dependencies_2]] - `contains` [EXTRACTED]
 - [[Form UX]] - `contains` [EXTRACTED]
 - [[Information Architecture]] - `contains` [EXTRACTED]
 - [[Interaction Design Patterns]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Usability Audit Checklist]] - `contains` [EXTRACTED]
 - [[User Flow Diagrams]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_290

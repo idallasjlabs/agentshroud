@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-sec-defense.agent.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
+community: "Community 887"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/Community_887
 ---
 
 # Loss Categories
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Methodology_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_887

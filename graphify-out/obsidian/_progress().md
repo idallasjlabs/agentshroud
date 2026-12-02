@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "main"
+community: "Community 666"
 location: "L324"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/main
+  - community/Community_666
 ---
 
 # _progress()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[main()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/main
+#graphify/code #graphify/INFERRED #community/Community_666

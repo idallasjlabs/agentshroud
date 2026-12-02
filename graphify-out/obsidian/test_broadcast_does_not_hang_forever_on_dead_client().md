@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 0"
 location: "L533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_0
 ---
 
 # test_broadcast_does_not_hang_forever_on_dead_client()
@@ -17,4 +17,4 @@ tags:
 - [[broadcast() bounds each client's send with a timeout — defense in depth so an…]] - `rationale_for` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_0

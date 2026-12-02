@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-mcpm.agent.md"
 type: "document"
-community: "Available MCP Servers"
+community: "Community 1252"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_1252
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_1252

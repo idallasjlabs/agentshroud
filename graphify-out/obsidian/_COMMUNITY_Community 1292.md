@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 1292
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_five_with_soc_correlation_and_killswitch()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_with_soc_correlation()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_baseline_neither_running()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_with_falco_and_wazuh()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreIncidentResponse_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.cursoragentsvulcan]] - document - .cursor/agents/vulcan.md
+- [[Input Requirements_24]] - document - .cursor/agents/vulcan.md
+- [[Output Format_39]] - document - .cursor/agents/vulcan.md
+- [[Persona_18]] - document - .cursor/agents/vulcan.md
+- [[Quality Checklist_24]] - document - .cursor/agents/vulcan.md
+- [[Role_82]] - document - .cursor/agents/vulcan.md
+- [[System Prompt_18]] - document - .cursor/agents/vulcan.md
+- [[User Prompt Template_11]] - document - .cursor/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_2]] - document - .cursor/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +24,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1292
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 686]]
-
-## Top bridge nodes
-- [[TestScoreIncidentResponse_1]] - degree 5, connects to 1 community

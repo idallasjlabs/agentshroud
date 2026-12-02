@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 848
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. System Profiler (most comprehensive single source)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[10. Spotlight Catch-All_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[2. Applications Folders (catch drag-and-drop installs)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[3. Homebrew (formulae + casks)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[4. Mac App Store (via `mas` CLI)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[5. Setapp Detection_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[6. Package Receipts (direct .pkg installs)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[7. CLI Tools & Utilities (non-.app installs)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[8. Launch Agents & Daemons (background services)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[9. Browser Extensions (optional but useful)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Discovery Strategy_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Error Handling_5]] - document - .cursor/agents/mac-app-discovery.md
-- [[Future Extensions (for collaborative sharing)_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Mac App Discovery Skill_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Performance Notes_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 1 — Raw Collection_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 2 — Deduplication & Normalization_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 3 — Categorization_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 4 — Enrichment_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 5 — Output Generation_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[When to Use This Skill_2]] - document - .cursor/agents/mac-app-discovery.md
-- [[mac-app-discovery_1]] - document - .cursor/agents/mac-app-discovery.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 13 — QUICK REFERENCE CARD_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 8 — DATA FLOW_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 9 — ERROR CATALOG_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[System Audit & Documentation_3]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[hermesskillsi-sadSKILL]] - document - docker/config/hermes/skills/i-sad/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

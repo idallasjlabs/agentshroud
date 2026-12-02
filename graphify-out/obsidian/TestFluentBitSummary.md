@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestFluentBitSummary"
+community: "Community 1876"
 location: "L476"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFluentBitSummary
+  - community/Community_1876
 ---
 
 # TestFluentBitSummary
 
 ## Connections
-- [[dot-test_not_running()]] - `method` [EXTRACTED]
-- [[dot-test_running_with_fresh_log()]] - `method` [EXTRACTED]
-- [[dot-test_running_without_logs()]] - `method` [EXTRACTED]
+- [[.test_not_running()]] - `method` [EXTRACTED]
+- [[.test_running_with_fresh_log()]] - `method` [EXTRACTED]
+- [[.test_running_without_logs()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFluentBitSummary
+#graphify/code #graphify/EXTRACTED #community/Community_1876

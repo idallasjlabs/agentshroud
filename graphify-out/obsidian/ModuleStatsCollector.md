@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "test_module_stats.py"
+community: "Community 188"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/Community_188
 ---
 
 # ModuleStatsCollector
 
 ## Connections
-- [[dot-__init__()_107]] - `method` [EXTRACTED]
-- [[dot-record()_2]] - `method` [EXTRACTED]
-- [[dot-reset()]] - `method` [EXTRACTED]
-- [[dot-snapshot()]] - `method` [EXTRACTED]
+- [[.__init__()_106]] - `method` [EXTRACTED]
+- [[.record()_2]] - `method` [EXTRACTED]
+- [[.reset()]] - `method` [EXTRACTED]
+- [[.snapshot()]] - `method` [EXTRACTED]
 - [[Thread-safe per-module allowblocksanitize counters.]] - `rationale_for` [EXTRACTED]
 - [[get_collector()]] - `references` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[test_thread_safe_under_concurrency()]] - `calls` [EXTRACTED]
 - [[test_unknown_module_created_on_demand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/Community_188

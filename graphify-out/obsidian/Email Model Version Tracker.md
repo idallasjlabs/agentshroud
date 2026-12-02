@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Job details"
+community: "Community 311"
 location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Job_details
+  - community/Community_311
 ---
 
 # Email: Model Version Tracker
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Job details]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Job_details
+#graphify/document #graphify/EXTRACTED #community/Community_311

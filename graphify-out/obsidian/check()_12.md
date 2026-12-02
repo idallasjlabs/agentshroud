@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_cron_html_email.sh"
+source_file: "tests/startup_smoke/test_openclaw_photo.sh"
 type: "code"
-community: "test_hermes_cron_html_email.sh"
-location: "L12"
+community: "Community 2053"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_cron_html_emailsh
+  - community/Community_2053
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_cron_html_email.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_cron_html_email.sh script]] - `calls` [EXTRACTED]
+- [[test_openclaw_photo.sh]] - `defines` [EXTRACTED]
+- [[test_openclaw_photo.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_cron_html_emailsh
+#graphify/code #graphify/EXTRACTED #community/Community_2053

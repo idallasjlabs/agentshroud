@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "test_security_toolchain.py"
+community: "Community 177"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/Community_177
 ---
 
 # test_security_toolchain.py
@@ -39,9 +39,9 @@ tags:
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[format_report()]] - `imports` [EXTRACTED]
 - [[generate_report()]] - `imports` [EXTRACTED]
+- [[generate_summary()]] - `imports` [EXTRACTED]
 - [[generate_summary()_1]] - `imports` [EXTRACTED]
 - [[generate_summary()_2]] - `imports` [EXTRACTED]
-- [[generate_summary()]] - `imports` [EXTRACTED]
 - [[generate_summary()_3]] - `imports` [EXTRACTED]
 - [[get_fim_events()]] - `imports` [EXTRACTED]
 - [[get_rootkit_events()]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[update_virus_db()]] - `imports` [EXTRACTED]
 - [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/Community_177

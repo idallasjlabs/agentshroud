@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "Community 846"
 location: "browse.py:73"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/Community_846
 ---
 
 # SecureBrowser._load_config()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SecureBrowser Security Configuration (config.yaml)]] - `references` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/code #graphify/INFERRED #community/Community_846

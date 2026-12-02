@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "rationale"
-community: "TrustManager"
+community: "Community 10"
 location: "L344"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_10
 ---
 
 # Return the number of incidents currently in the ledger.
 
 ## Connections
-- [[dot-incident_count()]] - `rationale_for` [EXTRACTED]
+- [[.incident_count()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

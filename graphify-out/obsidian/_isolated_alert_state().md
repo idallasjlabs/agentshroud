@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "_build_image_targets"
+community: "Community 576"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_build_image_targets
+  - community/Community_576
 ---
 
 # _isolated_alert_state()
@@ -16,4 +16,4 @@ tags:
 - [[fixture_94]] - `references` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_build_image_targets
+#graphify/code #graphify/EXTRACTED #community/Community_576

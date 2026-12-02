@@ -1,18 +1,17 @@
 ---
-source_file: "docs/ssh-capability.md"
+source_file: "docs/architecture/per-agent-isolation.md"
 type: "document"
-community: "SSH Capability Architecture Document"
+community: "Community 983"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSH_Capability_Architecture_Document
+  - community/Community_983
 ---
 
 # Overview
 
 ## Connections
-- [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
-- [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
+- [[Per-Agent Container Isolation Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document
+#graphify/document #graphify/EXTRACTED #community/Community_983

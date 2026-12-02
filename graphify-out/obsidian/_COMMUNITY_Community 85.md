@@ -1,41 +1,73 @@
 ---
 type: community
-members: 28
+members: 60
 ---
 
 # Community 85
 
-**Members:** 28 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[Limit param caps the number of returned items.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
-- [[Returns empty result when scanner_result_history is empty.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
-- [[Returns scanner events from app_state.scanner_result_history.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
-- [[Status query param filters by summary.status.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_egress_add_remove_rule_and_risk()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_egress_emergency_toggle()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_egress_log_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_egress_pending_endpoint_includes_summary()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_egress_rules_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_privacy_policy_and_audit_endpoints()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_scan_all_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_scanners_history_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_scanners_summary_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_soc_correlation_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_soc_events_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_soc_export_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_soc_export_invalid_format()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_soc_report_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_outbound_quarantine_endpoints()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_quarantine_list_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_quarantine_release_and_discard_flow()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_quarantine_summary_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_soc_egress_endpoints.py]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_soc_scanners_recent_empty()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_soc_scanners_recent_limit()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_soc_scanners_recent_returns_history()]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[test_soc_scanners_recent_status_filter()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[.__init__()_21]] - code - gateway/security/output_canary.py
+- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
+- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
+- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
+- [[.check_response()_1]] - code - gateway/security/output_canary.py
+- [[.cleanup_expired_canaries()]] - code - gateway/security/output_canary.py
+- [[.generate_canary()]] - code - gateway/security/output_canary.py
+- [[.get_status()]] - code - gateway/security/output_canary.py
+- [[.setup_method()_7]] - code - gateway/tests/test_output_canary.py
+- [[.test_canary_cleanup()]] - code - gateway/tests/test_output_canary.py
+- [[.test_canary_generation_per_session()]] - code - gateway/tests/test_output_canary.py
+- [[.test_clean_response_passes()]] - code - gateway/tests/test_output_canary.py
+- [[.test_detection_patterns_creation()]] - code - gateway/tests/test_output_canary.py
+- [[.test_different_sessions_get_different_canaries()]] - code - gateway/tests/test_output_canary.py
+- [[.test_incident_logging()]] - code - gateway/tests/test_output_canary.py
+- [[.test_invisible_canary_creation()]] - code - gateway/tests/test_output_canary.py
+- [[.test_leaked_canary_detected_in_response()]] - code - gateway/tests/test_output_canary.py
+- [[.test_output_canary_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_partial_canary_match_handling()]] - code - gateway/tests/test_output_canary.py
+- [[.test_session_without_canary_returns_safe_result()]] - code - gateway/tests/test_output_canary.py
+- [[.test_status_reporting()_1]] - code - gateway/tests/test_output_canary.py
+- [[.test_unicode_normalization_resistance()]] - code - gateway/tests/test_output_canary.py
+- [[.test_zero_width_character_detection()]] - code - gateway/tests/test_output_canary.py
+- [[Any_16]] - code
+- [[CanaryConfig]] - code - gateway/security/output_canary.py
+- [[CanaryResult]] - code - gateway/security/output_canary.py
+- [[Check if response contains the session's canary (prompt leakage detected).…]] - rationale - gateway/security/output_canary.py
+- [[Clean up old canaries to prevent memory leaks. Args max_age_seconds Maximum…]] - rationale - gateway/security/output_canary.py
+- [[Configuration for the Output Canary System.]] - rationale - gateway/security/output_canary.py
+- [[Create an invisible version of the canary using various techniques. Args…]] - rationale - gateway/security/output_canary.py
+- [[Create regex patterns to detect the canary in responses. Args base_canary…]] - rationale - gateway/security/output_canary.py
+- [[Generate and store a canary for this session. Args session_id Unique session…]] - rationale - gateway/security/output_canary.py
+- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - rationale - gateway/security/output_canary.py
+- [[Main Output Canary System for detecting prompt leakage. This system generates…]] - rationale - gateway/security/output_canary.py
+- [[Output Canary System for AgentShroud Gateway Detects prompt leakage by…]] - rationale - gateway/security/output_canary.py
+- [[OutputCanary]] - code - gateway/security/output_canary.py
+- [[Pattern]] - code
+- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
+- [[Return canary status for dashboard. Args session_id Session identifier…]] - rationale - gateway/security/output_canary.py
+- [[Scan response text for a specific canary. Args session_id Session identifier…]] - rationale - gateway/security/output_canary.py
+- [[Set up test fixtures._1]] - rationale - gateway/tests/test_output_canary.py
+- [[Test canary status reporting for dashboard.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cases for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cleanup of expired canaries.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test detection of canaries with zero-width characters.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test handling of partial canary matches.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that canaries work with different Unicode representations.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that clean responses pass without detection.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that detection patterns are created correctly.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that different sessions get different canaries.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that incidents are logged when enabled.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that invisible canaries are created properly.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that leaked canaries are detected in responses.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that sessions without canaries return safe results.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that unique canaries are generated per session.]] - rationale - gateway/tests/test_output_canary.py
+- [[TestOutputCanary]] - code - gateway/tests/test_output_canary.py
+- [[Tests for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
+- [[output_canary.py]] - code - gateway/security/output_canary.py
+- [[patch_3]] - code
+- [[test_output_canary.py]] - code - gateway/tests/test_output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,11 +77,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[test_soc_egress_endpoints.py]] - degree 25, connects to 2 communities
-- [[test_manage_soc_report_endpoint()]] - degree 3, connects to 2 communities
-- [[test_manage_soc_events_endpoint()]] - degree 2, connects to 1 community
+- [[OutputCanary]] - degree 21, connects to 4 communities
+- [[output_canary.py]] - degree 7, connects to 2 communities
+- [[.test_output_canary_instantiates()]] - degree 2, connects to 1 community

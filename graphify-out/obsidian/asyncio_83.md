@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_proxy"
+community: "Community 51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/Community_51
 ---
 
 # asyncio
@@ -33,4 +33,4 @@ tags:
 - [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - `references` [EXTRACTED]
 - [[test_stats_local_secondary_failover_succeeded_incremented()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/Community_51

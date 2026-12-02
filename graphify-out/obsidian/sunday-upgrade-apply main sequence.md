@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L1382-L1448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # sunday-upgrade-apply main sequence
@@ -29,7 +29,6 @@ tags:
 - [[phase_preflight()]] - `calls` [EXTRACTED]
 - [[phase_scan()]] - `calls` [EXTRACTED]
 - [[phase_verify()]] - `calls` [EXTRACTED]
-- [[sunday-upgrade.sh]] - `references` [EXTRACTED]
 - [[write_handoff()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 860
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Apple Notes CLI]] - document - skills/openclaw/apple-notes/SKILL.md
-- [[Bear Notes]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Common Commands_1]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Configuration_26]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Getting a Bear Token]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Notes_3]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[Options]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[SKILL_205]] - document - skills/openclaw/apple-notes/SKILL.md
-- [[SKILL_207]] - document - skills/openclaw/bear-notes/SKILL.md
-- [[grizzly CLI (Bear notes)]] - concept - skills/openclaw/bear-notes/SKILL.md
-- [[memo CLI (antoniorodrmemo)]] - concept - skills/openclaw/apple-notes/SKILL.md
+- [[Configuration  Environment Variables_6]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Function Details_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Hash Chain Structure]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Key Classes  Functions_16]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.generate_report()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.start_call(call_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[MCPAuditTrail.verify_chain()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Purpose_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Query Methods]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Related_16]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Responsibilities_16]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[mcp_audit.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[mcp_audit.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 
 ## Live Query (requires Dataview plugin)
 

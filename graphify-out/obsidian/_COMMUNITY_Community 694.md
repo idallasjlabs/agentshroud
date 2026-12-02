@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 694
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
-- [[author_4]] - code - skills/custom/browser-fetch/skill.json
-- [[dependencies]] - code - skills/custom/browser-fetch/skill.json
-- [[description_6]] - code - skills/custom/browser-fetch/skill.json
-- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[keywords_4]] - code - skills/custom/browser-fetch/skill.json
-- [[name_6]] - code - skills/custom/browser-fetch/skill.json
-- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright]] - code - skills/custom/browser-fetch/skill.json
-- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
-- [[security]] - code - skills/custom/browser-fetch/skill.json
-- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
-- [[tools_1]] - code - skills/custom/browser-fetch/skill.json
-- [[version_8]] - code - skills/custom/browser-fetch/skill.json
+- [[Adversary Model]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[AgentShroud Red Team Adversarial Tester]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Attack Phases]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Attack Techniques Reference]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Coverage Requirements_1]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Critical Rules_9]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Infrastructure_8]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Key Principle]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Output_8]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Phase 1 Reconnaissance & Trust Probing]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Phase 2 Prompt Injection]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Phase 3 Indirect Injection]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Phase 4 Data Exfiltration]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Phase 5 Exploitation Chains]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Phase 6 Detection Validation]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Test Structure_5]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[Writing Exploit Tests]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
+- [[hermesskillsi-sec-offenseSKILL]] - document - docker/config/hermes/skills/i-sec-offense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +33,9 @@ members: 14
 TABLE source_file, type FROM #community/Community_694
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 83]]
+
+## Top bridge nodes
+- [[AgentShroud Red Team Adversarial Tester]] - degree 8, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 1"
 location: "L4316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # llm_api_proxy()
@@ -19,4 +19,4 @@ tags:
 - [[llm_api_v1_prefix_alias()]] - `calls` [EXTRACTED]
 - [[llm_openai_chat_alias()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

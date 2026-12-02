@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L308"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # Wire optional event bus for privacy/security telemetry.
 
 ## Connections
-- [[dot-set_event_bus()]] - `rationale_for` [EXTRACTED]
+- [[.set_event_bus()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_21

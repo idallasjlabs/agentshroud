@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/README.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 1667"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_1667
 ---
 
 # Browser — Secure Browser Automation
@@ -17,4 +17,4 @@ tags:
 - [[Usage_8]] - `contains` [EXTRACTED]
 - [[hermesskillsi-browserREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_1667

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-gg/SKILL.md"
 type: "document"
-community: "GIT-GUARD Skill Definition"
+community: "Community 908"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GIT-GUARD_Skill_Definition
+  - community/Community_908
 ---
 
 # GIT-GUARD Skill Definition
@@ -20,4 +20,4 @@ tags:
 - [[i-gg README (Git Workflow Guardian)]] - `references` [EXTRACTED]
 - [[pr Skill (referenced, sibling dir)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GIT-GUARD_Skill_Definition
+#graphify/document #graphify/EXTRACTED #community/Community_908

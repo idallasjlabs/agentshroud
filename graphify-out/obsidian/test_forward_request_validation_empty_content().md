@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "test_main_simple.py"
+community: "Community 1"
 location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Community_1
 ---
 
 # test_forward_request_validation_empty_content()
@@ -17,4 +17,4 @@ tags:
 - [[asyncio_25]] - `references` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/code #graphify/EXTRACTED #community/Community_1

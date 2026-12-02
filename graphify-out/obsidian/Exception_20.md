@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TestAuth"
+community: "Community 105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/Community_105
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OAuthError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/Community_105

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "CollaboratorActivityTracker"
+community: "Community 455"
 location: "L259"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/Community_455
 ---
 
 # Return activity entries sorted newest-first. Args: since: Unix timestamp — only…
 
 ## Connections
-- [[dot-get_activity()]] - `rationale_for` [EXTRACTED]
+- [[.get_activity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/rationale #graphify/EXTRACTED #community/Community_455

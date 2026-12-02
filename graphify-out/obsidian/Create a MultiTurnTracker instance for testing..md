@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "TestResponseConsistency"
+community: "Community 1170"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResponseConsistency
+  - community/Community_1170
 ---
 
 # Create a MultiTurnTracker instance for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[multi_turn_tracker()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResponseConsistency
+#graphify/rationale #graphify/EXTRACTED #community/Community_1170

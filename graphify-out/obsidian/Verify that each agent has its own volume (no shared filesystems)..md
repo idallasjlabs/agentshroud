@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: ".verify_shared_nothing"
+community: "Community 38"
 location: "L123"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/verify_shared_nothing
+  - community/Community_38
 ---
 
 # Verify that each agent has its own volume (no shared filesystems).
 
 ## Connections
-- [[dot-verify_volume_isolation()]] - `rationale_for` [EXTRACTED]
+- [[.verify_volume_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/verify_shared_nothing
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

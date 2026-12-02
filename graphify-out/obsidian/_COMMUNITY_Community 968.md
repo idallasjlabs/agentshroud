@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 968
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1Password (trusted for secrets, gateway-only access)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[AgentShroud Bot (no direct credentialinternet access)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[AgentShroud Gateway (holds 1Password service account)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[Isaiah Jefferson (full control)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[Trust Zone 0 — Owner (Highest Trust)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[Trust Zone 1 — Gateway (Trusted Enforcer)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[Trust Zone 2 — Bot (Supervised Agent)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[Trust Zone 3 — External Services (Conditional)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
-- [[Trust Zone 4 — Infrastructure Nodes (SSH-gated)]] - concept - docs/diagrams/images/diagram-11-trust-boundary.svg
+- [[DOCKER_API_VERSION]] - code - scripts/asb
+- [[_asb_banner()]] - code - scripts/asb
+- [[_deployment_setup()]] - code - scripts/asb
+- [[_ensure_sandbox_image()]] - code - scripts/asb
+- [[_fstrim_colima_datadisk()]] - code - scripts/asb
+- [[_hermes_down()]] - code - scripts/asb
+- [[_hermes_up()]] - code - scripts/asb
+- [[_preserve_nonempty_secrets()]] - code - scripts/asb
+- [[_prune_docker()]] - code - scripts/asb
+- [[_prune_superseded_images()]] - code - scripts/asb
+- [[_reset_device_store()]] - code - scripts/asb
+- [[asb]] - code - scripts/asb
+- [[asb script]] - code - scripts/asb
+- [[setup_ephemeral_secrets()]] - code - scripts/asb
 
 ## Live Query (requires Dataview plugin)
 

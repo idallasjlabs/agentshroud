@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # SCLCaller
 
 ## Connections
-- [[dot-__init__()_31]] - `method` [EXTRACTED]
-- [[dot-is_group_admin()_2]] - `method` [EXTRACTED]
-- [[dot-is_owner()]] - `method` [EXTRACTED]
-- [[dot-require()]] - `method` [EXTRACTED]
-- [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
-- [[dot-test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]
-- [[dot-test_is_group_admin_without_teams_config()]] - `calls` [EXTRACTED]
-- [[dot-test_is_owner_delegates_to_config()]] - `calls` [EXTRACTED]
-- [[dot-test_require_allowed_does_not_raise()]] - `calls` [EXTRACTED]
-- [[dot-test_require_denied_raises_403_with_reason()]] - `calls` [EXTRACTED]
-- [[dot-test_require_denied_without_reason_uses_forbidden()]] - `calls` [EXTRACTED]
+- [[.__init__()_31]] - `method` [EXTRACTED]
+- [[.is_group_admin()_2]] - `method` [EXTRACTED]
+- [[.is_owner()]] - `method` [EXTRACTED]
+- [[.require()]] - `method` [EXTRACTED]
+- [[.test_get_caller_passthrough()]] - `calls` [EXTRACTED]
+- [[.test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]
+- [[.test_is_group_admin_without_teams_config()]] - `calls` [EXTRACTED]
+- [[.test_is_owner_delegates_to_config()]] - `calls` [EXTRACTED]
+- [[.test_require_allowed_does_not_raise()]] - `calls` [EXTRACTED]
+- [[.test_require_denied_raises_403_with_reason()]] - `calls` [EXTRACTED]
+- [[.test_require_denied_without_reason_uses_forbidden()]] - `calls` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
 - [[RBACManager]] - `uses` [INFERRED]
 - [[Resolved identity of the SCL caller, including role and user_id.]] - `rationale_for` [EXTRACTED]
@@ -127,4 +127,4 @@ tags:
 - [[upgrade_hermes()]] - `uses` [INFERRED]
 - [[verify_audit_chain()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/soc/routerpy
+#graphify/code #graphify/INFERRED #community/Community_8

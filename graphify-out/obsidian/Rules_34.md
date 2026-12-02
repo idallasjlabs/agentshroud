@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-session-prompt.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Community 1536"
-location: "L139"
+community: "Community 366"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1536
+  - community/Community_366
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_4]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1536
+#graphify/document #graphify/EXTRACTED #community/Community_366

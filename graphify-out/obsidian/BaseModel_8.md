@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/models.py"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # BaseModel
@@ -29,4 +29,4 @@ tags:
 - [[SSHWriteFileResponse]] - `inherits` [EXTRACTED]
 - [[StatusResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_0

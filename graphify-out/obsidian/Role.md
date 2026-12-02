@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "RBACConfig"
+community: "Community 5"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_5
 ---
 
 # Role
 
 ## Connections
-- [[dot-__init__()_31]] - `references` [EXTRACTED]
-- [[dot-_build_permission_matrix()]] - `references` [EXTRACTED]
-- [[dot-_build_tool_permissions()]] - `references` [EXTRACTED]
-- [[dot-audit_privilege_change()]] - `references` [EXTRACTED]
-- [[dot-get_user_role()_1]] - `references` [EXTRACTED]
-- [[dot-get_user_role()_2]] - `references` [EXTRACTED]
-- [[dot-get_users_by_role()]] - `references` [EXTRACTED]
-- [[dot-is_privilege_escalation()]] - `references` [EXTRACTED]
-- [[dot-set_user_role()]] - `references` [EXTRACTED]
-- [[dot-set_user_role()_1]] - `references` [EXTRACTED]
-- [[Enum_12]] - `inherits` [EXTRACTED]
+- [[.__init__()_31]] - `references` [EXTRACTED]
+- [[._build_permission_matrix()]] - `references` [EXTRACTED]
+- [[._build_tool_permissions()]] - `references` [EXTRACTED]
+- [[.audit_privilege_change()]] - `references` [EXTRACTED]
+- [[.get_user_role()_1]] - `references` [EXTRACTED]
+- [[.get_user_role()_2]] - `references` [EXTRACTED]
+- [[.get_users_by_role()]] - `references` [EXTRACTED]
+- [[.is_privilege_escalation()]] - `references` [EXTRACTED]
+- [[.set_user_role()]] - `references` [EXTRACTED]
+- [[.set_user_role()_1]] - `references` [EXTRACTED]
+- [[Enum_10]] - `inherits` [EXTRACTED]
 - [[FakeCaller_1]] - `uses` [INFERRED]
 - [[FakeCaller]] - `uses` [INFERRED]
 - [[RBACManager]] - `uses` [INFERRED]
@@ -69,4 +69,4 @@ tags:
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_5

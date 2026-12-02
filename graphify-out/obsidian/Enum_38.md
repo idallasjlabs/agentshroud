@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "LockdownLevel"
+community: "Community 23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/Community_23
 ---
 
 # Enum
 
 ## Connections
-- [[LockdownLevel]] - `inherits` [EXTRACTED]
-- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
+- [[RotationStatus]] - `inherits` [EXTRACTED]
+- [[key_rotation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/Community_23

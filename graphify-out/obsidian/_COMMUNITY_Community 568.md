@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 568
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Configuration  Environment Variables_28]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Function Details_47]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Key Classes  Functions_50]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Purpose_168]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Related_54]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Responsibilities_52]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.cleanup_expired()]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.create_session(ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.destroy_session(session_id)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.register_event_source(session_id, source)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.rotate_session(old_session_id, ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.validate_event(session_id, source, event)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[SessionManager.validate_session(session_id, ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Threat Model_23]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[session_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[session_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[ARM64 Seccomp Profile Requirement]] - rationale - docs/operations/raspberry-pi.md
+- [[Backup & Restore Runbook — AgentShroud]] - document - docs/runbooks/backup-restore.md
+- [[Backup Procedure]] - document - docs/runbooks/backup-restore.md
+- [[Backup Retention]] - document - docs/runbooks/backup-restore.md
+- [[Daily Audit Ledger Review]] - concept - docs/runbooks/daily-operations.md
+- [[Daily Automated Backup]] - document - docs/runbooks/backup-restore.md
+- [[Disaster Recovery (Full Rebuild)]] - document - docs/runbooks/backup-restore.md
+- [[Disaster Recovery Full Rebuild Procedure]] - concept - docs/runbooks/backup-restore.md
+- [[Manual Backup]] - document - docs/runbooks/backup-restore.md
+- [[Off-Site Backup]] - document - docs/runbooks/backup-restore.md
+- [[Restore Procedure]] - document - docs/runbooks/backup-restore.md
+- [[Restore from Backup]] - document - docs/runbooks/backup-restore.md
+- [[Seccomp Profile Conflict (x86_64)]] - rationale - docs/project/TELEGRAM_ISSUES.md
+- [[Secrets Setup Script (dockersecretssetup-secrets.sh)]] - concept - docs/operations/raspberry-pi.md
+- [[Tailscale Remote Access (Pi)]] - concept - docs/operations/raspberry-pi.md
+- [[Tamper-Evident Audit (SHA-256 Hash Chain)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[What to Back Up]] - document - docs/runbooks/backup-restore.md
+- [[agentshroud.yaml Configuration File]] - concept - docs/operations/raspberry-pi.md
+- [[backup-restore]] - document - docs/runbooks/backup-restore.md
+- [[daily-operations]] - document - docs/runbooks/daily-operations.md
+- [[raspberry-pi]] - document - docs/operations/raspberry-pi.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +36,16 @@ members: 17
 TABLE source_file, type FROM #community/Community_568
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 967]]
+- 1 edge to [[_COMMUNITY_Community 507]]
+- 1 edge to [[_COMMUNITY_Community 597]]
+- 1 edge to [[_COMMUNITY_Community 658]]
+- 1 edge to [[_COMMUNITY_Community 925]]
+
+## Top bridge nodes
+- [[raspberry-pi]] - degree 7, connects to 2 communities
+- [[daily-operations]] - degree 3, connects to 1 community
+- [[Tamper-Evident Audit (SHA-256 Hash Chain)]] - degree 2, connects to 1 community
+- [[Seccomp Profile Conflict (x86_64)]] - degree 2, connects to 1 community

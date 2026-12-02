@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1289
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.guard()]] - code - gateway/tests/test_context_guard.py
-- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
-- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
-- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
+- [[Code Style]] - document - CONTRIBUTING.md
+- [[Code of Conduct]] - document - CONTRIBUTING.md
+- [[Contributing to AgentShroud™]] - document - CONTRIBUTING.md
+- [[Pull Request Process]] - document - CONTRIBUTING.md
+- [[Questions_1]] - document - CONTRIBUTING.md
+- [[Requirements]] - document - CONTRIBUTING.md
+- [[Response SLA]] - document - CONTRIBUTING.md
+- [[Test Guidelines]] - document - CONTRIBUTING.md
+- [[What to Contribute]] - document - CONTRIBUTING.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 1283]]
+- 1 edge to [[_COMMUNITY_Community 1366]]
 
 ## Top bridge nodes
-- [[TestSourceTagging]] - degree 9, connects to 3 communities
-- [[.guard()]] - degree 2, connects to 1 community
+- [[Contributing to AgentShroud™]] - degree 9, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIHit"
+community: "Community 943"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIHit
+  - community/Community_943
 ---
 
 # IntEnum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[PIIHitSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIHit
+#graphify/code #graphify/EXTRACTED #community/Community_943

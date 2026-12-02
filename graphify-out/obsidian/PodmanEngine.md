@@ -1,41 +1,41 @@
 ---
 source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "PodmanEngine"
+community: "Community 391"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PodmanEngine
+  - community/Community_391
 ---
 
 # PodmanEngine
 
 ## Connections
-- [[dot-__init__()_92]] - `method` [EXTRACTED]
-- [[dot-_cmd()_1]] - `method` [EXTRACTED]
-- [[dot-_detect_compose()]] - `method` [EXTRACTED]
-- [[dot-build()_2]] - `method` [EXTRACTED]
-- [[dot-compose_down()_2]] - `method` [EXTRACTED]
-- [[dot-compose_up()_2]] - `method` [EXTRACTED]
-- [[dot-exec()_2]] - `method` [EXTRACTED]
-- [[dot-generate_systemd()]] - `method` [EXTRACTED]
-- [[dot-health_check()_2]] - `method` [EXTRACTED]
-- [[dot-inspect()_2]] - `method` [EXTRACTED]
-- [[dot-logs()_2]] - `method` [EXTRACTED]
-- [[dot-network_create()_2]] - `method` [EXTRACTED]
-- [[dot-network_rm()_2]] - `method` [EXTRACTED]
-- [[dot-pause()_2]] - `method` [EXTRACTED]
-- [[dot-ps()_3]] - `method` [EXTRACTED]
-- [[dot-pull()_2]] - `method` [EXTRACTED]
-- [[dot-push()_2]] - `method` [EXTRACTED]
-- [[dot-rm()_2]] - `method` [EXTRACTED]
-- [[dot-run()_3]] - `method` [EXTRACTED]
-- [[dot-setup_method()_3]] - `calls` [EXTRACTED]
-- [[dot-stop()_8]] - `method` [EXTRACTED]
-- [[dot-unpause()_2]] - `method` [EXTRACTED]
-- [[dot-volume_create()_2]] - `method` [EXTRACTED]
-- [[dot-volume_rm()_2]] - `method` [EXTRACTED]
+- [[.__init__()_91]] - `method` [EXTRACTED]
+- [[._cmd()_1]] - `method` [EXTRACTED]
+- [[._detect_compose()]] - `method` [EXTRACTED]
+- [[.build()_2]] - `method` [EXTRACTED]
+- [[.compose_down()_2]] - `method` [EXTRACTED]
+- [[.compose_up()_2]] - `method` [EXTRACTED]
+- [[.exec()_2]] - `method` [EXTRACTED]
+- [[.generate_systemd()]] - `method` [EXTRACTED]
+- [[.health_check()_2]] - `method` [EXTRACTED]
+- [[.inspect()_2]] - `method` [EXTRACTED]
+- [[.logs()_2]] - `method` [EXTRACTED]
+- [[.network_create()_2]] - `method` [EXTRACTED]
+- [[.network_rm()_2]] - `method` [EXTRACTED]
+- [[.pause()_2]] - `method` [EXTRACTED]
+- [[.ps()_3]] - `method` [EXTRACTED]
+- [[.pull()_2]] - `method` [EXTRACTED]
+- [[.push()_2]] - `method` [EXTRACTED]
+- [[.rm()_2]] - `method` [EXTRACTED]
+- [[.run()_3]] - `method` [EXTRACTED]
+- [[.setup_method()_3]] - `calls` [EXTRACTED]
+- [[.stop()_8]] - `method` [EXTRACTED]
+- [[.unpause()_2]] - `method` [EXTRACTED]
+- [[.volume_create()_2]] - `method` [EXTRACTED]
+- [[.volume_rm()_2]] - `method` [EXTRACTED]
 - [[Container engine backed by the Podman CLI.]] - `rationale_for` [EXTRACTED]
 - [[ContainerEngine]] - `inherits` [EXTRACTED]
 - [[ContainerInfo]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[runtime__init__.py]] - `imports` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PodmanEngine
+#graphify/code #graphify/EXTRACTED #community/Community_391

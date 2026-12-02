@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/templates/html-report-instructions.md"
 type: "document"
-community: "Report Delivery Format Instructions"
+community: "Community 536"
 location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Report_Delivery_Format_Instructions
+  - community/Community_536
 ---
 
 # Source Verification Policy (MANDATORY)
@@ -16,4 +16,4 @@ tags:
 - [[Rules_12]] - `contains` [EXTRACTED]
 - [[Verification checklist (run before saving any report)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Report_Delivery_Format_Instructions
+#graphify/document #graphify/EXTRACTED #community/Community_536

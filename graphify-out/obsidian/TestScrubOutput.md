@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "code"
-community: "scrub_output"
+community: "Community 394"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scrub_output
+  - community/Community_394
 ---
 
 # TestScrubOutput
 
 ## Connections
-- [[dot-test_clean_text_unchanged()]] - `method` [EXTRACTED]
-- [[dot-test_scrubs_aws_key()]] - `method` [EXTRACTED]
-- [[dot-test_scrubs_github_token()]] - `method` [EXTRACTED]
-- [[dot-test_scrubs_multiple_keys()]] - `method` [EXTRACTED]
-- [[dot-test_scrubs_openai_key()]] - `method` [EXTRACTED]
+- [[.test_clean_text_unchanged()]] - `method` [EXTRACTED]
+- [[.test_scrubs_aws_key()]] - `method` [EXTRACTED]
+- [[.test_scrubs_github_token()]] - `method` [EXTRACTED]
+- [[.test_scrubs_multiple_keys()]] - `method` [EXTRACTED]
+- [[.test_scrubs_openai_key()]] - `method` [EXTRACTED]
 - [[test_env_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scrub_output
+#graphify/code #graphify/EXTRACTED #community/Community_394

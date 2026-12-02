@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._bot_is_mentioned"
+community: "Community 1015"
 location: "L680"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_bot_is_mentioned
+  - community/Community_1015
 ---
 
 # Return True if the bot is @mentioned or a bot_command targets this bot. Checks…
 
 ## Connections
-- [[dot-_bot_is_mentioned()]] - `rationale_for` [EXTRACTED]
+- [[._bot_is_mentioned()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_bot_is_mentioned
+#graphify/rationale #graphify/EXTRACTED #community/Community_1015

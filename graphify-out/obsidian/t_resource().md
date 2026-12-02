@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ResourceGuard"
+community: "Community 147"
 location: "L3598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_147
 ---
 
 # t_resource()
@@ -16,4 +16,4 @@ tags:
 - [[ResourceLimits]] - `calls` [EXTRACTED]
 - [[deep_security_test()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/Community_147

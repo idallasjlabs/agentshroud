@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 2"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ingest_api/configpy
+  - community/Community_2
 ---
 
 # test_config()
@@ -20,4 +20,4 @@ tags:
 - [[fixture_30]] - `references` [EXTRACTED]
 - [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/configpy
+#graphify/code #graphify/INFERRED #community/Community_2

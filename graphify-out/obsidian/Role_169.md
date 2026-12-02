@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pr.md"
+source_file: "docker/config/hermes/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 1960"
-location: "L9"
+community: "Community 650"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1960
+  - community/Community_650
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_4]] - `contains` [EXTRACTED]
+- [[Skill Project Management (PM)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1960
+#graphify/document #graphify/EXTRACTED #community/Community_650

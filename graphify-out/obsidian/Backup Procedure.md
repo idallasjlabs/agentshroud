@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/backup-restore.md"
 type: "document"
-community: "Backup & Restore Runbook — AgentShroud"
+community: "Community 568"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Backup__Restore_Runbook__AgentShroud
+  - community/Community_568
 ---
 
 # Backup Procedure
@@ -17,4 +17,4 @@ tags:
 - [[Manual Backup]] - `contains` [EXTRACTED]
 - [[Off-Site Backup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Backup__Restore_Runbook__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_568

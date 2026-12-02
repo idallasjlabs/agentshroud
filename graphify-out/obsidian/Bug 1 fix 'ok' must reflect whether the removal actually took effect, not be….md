@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "rationale"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L974"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # Bug 1 fix: 'ok' must reflect whether the removal actually took effect, not be…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_revoke_collaborator_ok_reflects_actual_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

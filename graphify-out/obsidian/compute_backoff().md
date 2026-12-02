@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
+community: "Community 68"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/Community_68
 ---
 
 # compute_backoff()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-test_capped_at_cap_for_large_attempts()]] - `calls` [EXTRACTED]
-- [[dot-test_first_attempt_uses_base()]] - `calls` [EXTRACTED]
-- [[dot-test_grows_exponentially_with_attempt()]] - `calls` [EXTRACTED]
-- [[dot-test_jitter_stays_within_half_to_full_ceiling()]] - `calls` [EXTRACTED]
+- [[.run()_1]] - `calls` [EXTRACTED]
+- [[.test_capped_at_cap_for_large_attempts()]] - `calls` [EXTRACTED]
+- [[.test_first_attempt_uses_base()]] - `calls` [EXTRACTED]
+- [[.test_grows_exponentially_with_attempt()]] - `calls` [EXTRACTED]
+- [[.test_jitter_stays_within_half_to_full_ceiling()]] - `calls` [EXTRACTED]
 - [[Capped exponential backoff with jitter for reconnect attempts. Returns a wait…]] - `rationale_for` [EXTRACTED]
 - [[slack_socket_client.py]] - `contains` [EXTRACTED]
 - [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/Community_68

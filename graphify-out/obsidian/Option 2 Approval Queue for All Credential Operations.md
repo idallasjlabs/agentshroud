@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Community 396"
+community: "Community 421"
 location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_396
+  - community/Community_421
 ---
 
 # Option 2: Approval Queue for All Credential Operations
 
 ## Connections
-- [[Implementation Strategy_1]] - `contains` [EXTRACTED]
+- [[Implementation Strategy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_396
+#graphify/document #graphify/EXTRACTED #community/Community_421

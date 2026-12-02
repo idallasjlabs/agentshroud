@@ -1,16 +1,16 @@
 ---
 source_file: "docs/diagrams/images/diagram-17-state-bot-session.svg"
 type: "concept"
-community: "active"
+community: "Community 1727"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/active
+  - community/Community_1727
 ---
 
 # idle (health monitor 300s interval)
 
 ## Connections
-- [[active_1]] - `calls` [EXTRACTED]
+- [[active]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/active
+#graphify/concept #graphify/EXTRACTED #community/Community_1727

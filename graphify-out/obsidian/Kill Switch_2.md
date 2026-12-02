@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Kill Switch"
+community: "Community 2602"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kill_Switch
+  - community/Community_2602
 ---
 
 # Kill Switch
 
-#graphify/concept #graphify/EXTRACTED #community/Kill_Switch
+#graphify/concept #graphify/EXTRACTED #community/Community_2602

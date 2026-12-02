@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 0"
 location: "L492"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_0
 ---
 
 # Block credential display via untrusted sources (e.g., Telegram) Args: content:…
 
 ## Connections
-- [[dot-block_credentials()]] - `rationale_for` [EXTRACTED]
+- [[.block_credentials()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

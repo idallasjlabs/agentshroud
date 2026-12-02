@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/clawhub/SKILL.md"
 type: "document"
-community: "clawhub/SKILL.md"
+community: "Community 2353"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/clawhub/SKILLmd
+  - community/Community_2353
 ---
 
 # clawhub/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ClawHub CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/clawhub/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2353

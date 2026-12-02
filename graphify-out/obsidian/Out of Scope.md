@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
+source_file: "docs/governance/GSD_CADENCE.md"
 type: "document"
-community: "Workstream D — Sync agents/skills/MCP from `~/.llm_settings` into both bots"
-location: "L53"
+community: "Community 612"
+location: "L79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workstream_D__Sync_agents/skills/MCP_from_/llm_settings_into_both_bots
+  - community/Community_612
 ---
 
-# Out of scope
+# Out of Scope
 
 ## Connections
-- [[Workstream A — Groups & Teamwork in OpenClaw]] - `contains` [EXTRACTED]
-- [[Workstream A Groups and Teamwork in OpenClaw]] - `contains` [EXTRACTED]
+- [[GSD Cadence — Get Shit Done Governance]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workstream_D__Sync_agents/skills/MCP_from_/llm_settings_into_both_bots
+#graphify/document #graphify/EXTRACTED #community/Community_612

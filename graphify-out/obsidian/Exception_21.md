@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "_patch_urlopen"
+community: "Community 622"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/Community_622
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_patch_urlopen()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/code #graphify/EXTRACTED #community/Community_622

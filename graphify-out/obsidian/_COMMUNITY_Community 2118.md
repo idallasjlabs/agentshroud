@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2118
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_23]] - document - .github/agents/i-unit-tdd.agent.md
-- [[Testing types owned (priority order)_23]] - document - .github/agents/i-unit-tdd.agent.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_2]] - document - .github/agents/i-unit-tdd.agent.md
-- [[i-unit-tdd.agent]] - document - .github/agents/i-unit-tdd.agent.md
+- [[_read()]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[patch_telegram_send_base_url.py]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
 
 ## Live Query (requires Dataview plugin)
 

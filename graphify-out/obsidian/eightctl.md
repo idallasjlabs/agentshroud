@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/eightctl/SKILL.md"
 type: "document"
-community: "eightctl/SKILL.md"
+community: "Community 1982"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/eightctl/SKILLmd
+  - community/Community_1982
 ---
 
 # eightctl
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[eightctlSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/eightctl/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1982

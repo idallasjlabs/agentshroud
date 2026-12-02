@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1122
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Competitive Security Matrix — AgentShroud vs AI Agent Platforms]] - document - docs/security/competitive-security-matrix.md
-- [[Container Security Toolchain Comparison]] - document - docs/security/competitive-security-matrix.md
-- [[Key Takeaways]] - document - docs/security/competitive-security-matrix.md
-- [[Module Comparison]] - document - docs/security/competitive-security-matrix.md
-- [[Security Score (out of 28)]] - document - docs/security/competitive-security-matrix.md
-- [[Updated Magic Quadrant Position]] - document - docs/security/competitive-security-matrix.md
-- [[competitive-security-matrix]] - document - docs/security/competitive-security-matrix.md
+- [[Advanced Integrations (Phase 19)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Browser Extension_2]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Full Configuration System (Phase 18)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Infrastructure — Deferred (moved from v0.9.0 → post-v1.0.0 on 2026-03-04)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Integration Hub (Phase 13)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Mac Mini Onboarding (Phase 14)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Multi-Host Deployment_1]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Multi-Platform Container Support_1]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Personal Infrastructure Monitor (Phase 15)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Post-v1.0.0 — Deferred]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Secure Voice (moved from v0.9.0 → post-v1.0.0 on 2026-03-04)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[iOSmacOS Shortcuts_1]] - document - docs/planning/MASTER-FEATURE-LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +27,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_1122
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 767]]
+
+## Top bridge nodes
+- [[Post-v1.0.0 — Deferred]] - degree 12, connects to 1 community

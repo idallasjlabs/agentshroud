@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "E - Elevation of Privilege"
+community: "Community 1938"
 location: "L196"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/E_-_Elevation_of_Privilege
+  - community/Community_1938
 ---
 
 # E - Elevation of Privilege
@@ -17,4 +17,4 @@ tags:
 - [[Threat Docker Socket Access]] - `contains` [EXTRACTED]
 - [[Threat Prompt Injection Attacks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/E_-_Elevation_of_Privilege
+#graphify/document #graphify/EXTRACTED #community/Community_1938

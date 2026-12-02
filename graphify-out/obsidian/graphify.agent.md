@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/graphify.agent.md"
 type: "document"
-community: "Community 922"
+community: "Community 591"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_922
+  - community/Community_591
 ---
 
 # graphify.agent.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[graphify_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_922
+#graphify/document #graphify/EXTRACTED #community/Community_591

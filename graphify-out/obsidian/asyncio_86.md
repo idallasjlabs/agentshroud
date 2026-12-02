@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "Community 60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_60
 ---
 
 # asyncio
@@ -27,4 +27,4 @@ tags:
 - [[test_enhanced_tool_call_high_blocked_without_mfa()]] - `references` [EXTRACTED]
 - [[test_enhanced_tool_call_medium_not_gated()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_60

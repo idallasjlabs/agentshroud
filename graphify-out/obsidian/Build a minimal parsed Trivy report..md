@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "test_daily_cve_report.py"
+community: "Community 754"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_daily_cve_reportpy
+  - community/Community_754
 ---
 
 # Build a minimal parsed Trivy report.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_daily_cve_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_754

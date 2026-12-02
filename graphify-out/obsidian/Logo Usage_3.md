@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Logo Usage"
+community: "Community 1660"
 location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Logo_Usage
+  - community/Community_1660
 ---
 
 # Logo Usage
@@ -18,4 +18,4 @@ tags:
 - [[Minimum Size]] - `contains` [EXTRACTED]
 - [[Prohibited Uses_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Logo_Usage
+#graphify/document #graphify/EXTRACTED #community/Community_1660

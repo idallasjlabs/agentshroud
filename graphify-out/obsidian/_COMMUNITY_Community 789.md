@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 789
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.test_basic_auth_invalid_base64()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_no_password_configured()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_not_basic_scheme()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_basic_auth_wrong_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_build_proxy_headers_strips_hop_by_hop_and_auth()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_read_password_env_fallback()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_read_password_from_file()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_auth_empty_expected_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_auth_wrong_and_missing()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasAuthHelpers]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_basic()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Config Keys Read_3]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Database Schema]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Environment Variables Used_3]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Function Details_5]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Imports From  Exports To_3]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Key Classes  Functions_7]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Known Issues  Notes_3]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Purpose_8]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Related_7]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Responsibilities_7]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[enforce_retention()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[initialize()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[ledger.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[ledger.py]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[query(page, page_size, source, since, until, forwarded_to)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 302]]
-- 2 edges to [[_COMMUNITY_Community 452]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 590]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[TestCanvasAuthHelpers]] - degree 14, connects to 3 communities
-- [[_basic()]] - degree 7, connects to 2 communities
+- [[ledger.py]] - degree 2, connects to 1 community

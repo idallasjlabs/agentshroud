@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check-vendor-compat.sh"
 type: "code"
-community: "check-vendor-compat.sh"
+community: "Community 113"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_113
 ---
 
 # check-vendor-compat.sh
@@ -27,4 +27,4 @@ tags:
 - [[upgrade-2026-10-12]] - `references` [EXTRACTED]
 - [[warn()_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/code #graphify/EXTRACTED #community/Community_113

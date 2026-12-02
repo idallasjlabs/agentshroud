@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # Thread reply with no cached corr → conversations.replies lookup recovers the…
 
 ## Connections
-- [[dot-test_thread_reply_recovers_inbound_via_conversations_replies()]] - `rationale_for` [EXTRACTED]
+- [[.test_thread_reply_recovers_inbound_via_conversations_replies()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

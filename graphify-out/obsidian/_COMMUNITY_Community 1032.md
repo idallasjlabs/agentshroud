@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1032
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Input Requirements_76]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[Mnemosyne — Retention Engineer_10]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[Output Format_104]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[Persona_60]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[Quality Checklist_68]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[Role_274]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[SKILL_173]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
-- [[System Prompt_60]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[.test_bad_scope_422()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_confirm_required()_1]] - code - gateway/tests/test_soc_edge.py
+- [[.test_disabled_edge_is_503()_1]] - code - gateway/tests/test_soc_edge.py
+- [[.test_kill_client_must_exist()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_kill_jti_must_be_issued()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_kill_unknown_vendor_404()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_kill_vendor_writes_store_and_audits()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_kill_write_that_did_not_land_is_500()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_unkill_removes_and_noop_is_404()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_unkill_write_that_did_not_land_is_500()]] - code - gateway/tests/test_soc_edge.py
+- [[TestEdgeKill]] - code - gateway/tests/test_soc_edge.py
+- [[_lost_write()]] - code - gateway/tests/test_soc_edge.py
+- [[_lost_write()_1]] - code - gateway/tests/test_soc_edge.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 1418]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[Mnemosyne — Retention Engineer_10]] - degree 8, connects to 1 community
+- [[TestEdgeKill]] - degree 15, connects to 3 communities

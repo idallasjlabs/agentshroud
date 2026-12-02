@@ -1,19 +1,19 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
+community: "Community 59"
 location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # GatewayClient<T>
 
 ## Connections
-- [[dot-get()_3]] - `method` [EXTRACTED]
-- [[dot-new()_1]] - `method` [EXTRACTED]
-- [[dot-post()_1]] - `method` [EXTRACTED]
+- [[.get()_3]] - `method` [EXTRACTED]
+- [[.new()_1]] - `method` [EXTRACTED]
+- [[.post()_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

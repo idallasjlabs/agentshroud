@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "rationale"
-community: "run_canary"
+community: "Community 17"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/Community_17
 ---
 
 # Run the canary verification system. Args: pipeline: SecurityPipeline instance…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_canary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_canary
+#graphify/rationale #graphify/EXTRACTED #community/Community_17

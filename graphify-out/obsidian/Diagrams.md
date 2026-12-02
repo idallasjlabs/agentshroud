@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/00 - START HERE/Home.md"
 type: "document"
-community: "AgentShroud — Vault Home"
+community: "Community 1565"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__Vault_Home
+  - community/Community_1565
 ---
 
 # Diagrams
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud — Vault Home]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__Vault_Home
+#graphify/document #graphify/EXTRACTED #community/Community_1565

@@ -1,17 +1,17 @@
 ---
-source_file: "firmware/voice-terminal/SETUP.md"
+source_file: "docs/TEAM.md"
 type: "document"
-community: "ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook"
-location: "L494"
+community: "Community 659"
+location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ESP32-S3-BOX-3_Voice_Terminal__Manual_Setup_Runbook
+  - community/Community_659
 ---
 
-# How it works
+# How It Works
 
 ## Connections
-- [[12. OTA Wireless Firmware Updates]] - `contains` [EXTRACTED]
+- [[AgentShroud Development Team — Agile Structure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ESP32-S3-BOX-3_Voice_Terminal__Manual_Setup_Runbook
+#graphify/document #graphify/EXTRACTED #community/Community_659

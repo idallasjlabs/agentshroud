@@ -1,43 +1,37 @@
 ---
 type: community
-members: 30
+members: 24
 ---
 
 # Community 476
 
-**Members:** 30 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Action requires approval but none granted_4]] - document - .omp/agents/browser.md
-- [[Browser timeout_4]] - document - .omp/agents/browser.md
-- [[CAPTCHA detected_4]] - document - .omp/agents/browser.md
-- [[Rate limit exceeded_4]] - document - .omp/agents/browser.md
-- [[URL not in allowlist_4]] - document - .omp/agents/browser.md
-- [[1. Always Specify Risk Level_4]] - document - .omp/agents/browser.md
-- [[2. Use Allowlisting Liberally_4]] - document - .omp/agents/browser.md
-- [[3. Take Screenshots for Audit Trail_4]] - document - .omp/agents/browser.md
-- [[4. Handle CAPTCHAs Gracefully_4]] - document - .omp/agents/browser.md
-- [[5. Never Extract Credentials_4]] - document - .omp/agents/browser.md
-- [[Approval Integration_4]] - document - .omp/agents/browser.md
-- [[Audit Logging_4]] - document - .omp/agents/browser.md
-- [[Best Practices_8]] - document - .omp/agents/browser.md
-- [[Browser — Secure Browser Automation_5]] - document - .omp/agents/browser.md
-- [[Click Element_4]] - document - .omp/agents/browser.md
-- [[Core Security Principles_4]] - document - .omp/agents/browser.md
-- [[Example Apple ID Creation (Semi-Automated)_4]] - document - .omp/agents/browser.md
-- [[Extract Data_4]] - document - .omp/agents/browser.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - document - .omp/agents/browser.md
-- [[Fill Form_4]] - document - .omp/agents/browser.md
-- [[Limitations_4]] - document - .omp/agents/browser.md
-- [[Navigate to URL_4]] - document - .omp/agents/browser.md
-- [[Risk Levels_4]] - document - .omp/agents/browser.md
-- [[Security Architecture_4]] - document - .omp/agents/browser.md
-- [[Security Configuration_4]] - document - .omp/agents/browser.md
-- [[Security Guarantees_4]] - document - .omp/agents/browser.md
-- [[Take Screenshot_4]] - document - .omp/agents/browser.md
-- [[Troubleshooting_17]] - document - .omp/agents/browser.md
-- [[Usage_50]] - document - .omp/agents/browser.md
-- [[browser_2]] - document - .omp/agents/browser.md
+- [[Core Identity (from IDENTITY.md, SOUL.md, USER.md)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Critical Constraint]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[DEFERRED TO PHASE 4+ (Advanced Features)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Deferred Security Controls (Phase 5+)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Files to Mount in Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[MUST HAVE (Phase 3 - Minimum Viable Chat)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Must-Implement Security Controls (from 10_skills_to_harden_openclaw.txt)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Notes_6]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[PHASE3_REQUIREMENTS]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 1 Isaiah's Persona Package]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 2 Phase 3 Feature Scope]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 3 Security Requirements for Base Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 4 Implementation Checklist]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Personality Traits to Embed]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Phase 3 Requirements Working Chat Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Professional Context (for relevant responses)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[References_4]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 1 Container Configuration (Day 1)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 2 Persona Integration (Day 1)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 3 Security Hardening (Day 2)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 4 Integration Testing (Day 2)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 5 Documentation (Day 3)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Success Criteria_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Timeline_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
 
 ## Live Query (requires Dataview plugin)
 

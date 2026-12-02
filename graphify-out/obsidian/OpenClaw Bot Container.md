@@ -1,13 +1,13 @@
 ---
 source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "concept"
-community: "OpenClaw Bot Container"
+community: "Community 2455"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenClaw_Bot_Container
+  - community/Community_2455
 ---
 
 # OpenClaw Bot Container
 
-#graphify/concept #graphify/EXTRACTED #community/OpenClaw_Bot_Container
+#graphify/concept #graphify/EXTRACTED #community/Community_2455

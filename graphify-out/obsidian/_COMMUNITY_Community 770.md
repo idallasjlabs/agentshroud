@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 770
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[1. Verify CI and update the PR]] - document - .agents/skills/i-release/SKILL.md
-- [[2. Merge]] - document - .agents/skills/i-release/SKILL.md
-- [[3. Update graphify]] - document - .agents/skills/i-release/SKILL.md
-- [[4. Tag and release]] - document - .agents/skills/i-release/SKILL.md
-- [[5. Documentation and version visibility]] - document - .agents/skills/i-release/SKILL.md
-- [[6. Close Jira]] - document - .agents/skills/i-release/SKILL.md
-- [[7. Rebuildrestart prod and dev from main]] - document - .agents/skills/i-release/SKILL.md
-- [[Guardrails_10]] - document - .agents/skills/i-release/SKILL.md
-- [[Invocation_6]] - document - .agents/skills/i-release/SKILL.md
-- [[Role_64]] - document - .agents/skills/i-release/SKILL.md
-- [[SKILL_47]] - document - .agents/skills/i-release/SKILL.md
-- [[Skill Release (i-release)]] - document - .agents/skills/i-release/SKILL.md
-- [[Steps_4]] - document - .agents/skills/i-release/SKILL.md
+- [[1. ContextGuard NEVER BLOCKS (Severity HIGH)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[2. Regex-Only Detection (Severity MEDIUM-HIGH)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[3. No Cross-Turn Analysis (Severity HIGH)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[4. No Semantic Understanding (Severity MEDIUM)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Critical Findings_1]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Current Defenses (3 Layers)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 1 PromptGuard (11 regex patterns) — P0, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 2 ContextGuard (23 patterns + session tracking) — P1, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 3 ToolResultInjectionScanner (12 patterns) — P1, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 4 PromptProtection (outbound) — P2, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[P0 — Ship Blockers]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[P1 — High Value]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[P2 — Defense in Depth]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Prompt Injection Assessment — AgentShroud v0.7.0]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Threat Matrix What Gets Through]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[prompt-injection-assessment-2026-02-25]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[v0.8.0 Recommendations (Priority Order)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
 
 ## Live Query (requires Dataview plugin)
 

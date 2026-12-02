@@ -1,133 +1,124 @@
 ---
 type: community
-members: 120
+members: 111
 ---
 
 # Community 26
 
-**Members:** 120 nodes
+**Members:** 111 nodes
 
 ## Members
-- [[.__init__()_119]] - code - gateway/security/path_isolation.py
-- [[._apply_path_rewriting()]] - code - gateway/security/path_isolation.py
-- [[._check_cross_user_access()]] - code - gateway/security/path_isolation.py
-- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
-- [[._ensure_base_directory()]] - code - gateway/security/path_isolation.py
-- [[._ensure_user_directory()]] - code - gateway/security/path_isolation.py
-- [[._get_user_temp_dir()]] - code - gateway/security/path_isolation.py
-- [[._is_base_directory_access()]] - code - gateway/security/path_isolation.py
-- [[._sanitize_user_id()]] - code - gateway/security/path_isolation.py
-- [[.cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
-- [[.config()_4]] - code - gateway/tests/test_path_isolation.py
-- [[.end_user_session()]] - code - gateway/security/path_isolation.py
-- [[.get_active_users()]] - code - gateway/security/path_isolation.py
-- [[.get_stats()_18]] - code - gateway/security/path_isolation.py
-- [[.get_user_temp_path()]] - code - gateway/security/path_isolation.py
-- [[.manager()_1]] - code - gateway/tests/test_path_isolation.py
-- [[.register_user_session()]] - code - gateway/security/path_isolation.py
-- [[.rewrite_path()]] - code - gateway/security/path_isolation.py
-- [[.temp_dir()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_basic_result()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_block_cross_user_access()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_context_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_custom_config()_2]] - code - gateway/tests/test_path_isolation.py
-- [[.test_default_config()_5]] - code - gateway/tests/test_path_isolation.py
-- [[.test_dns_filter_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_egress_monitor_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_file_sandbox_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_git_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_initialization()_2]] - code - gateway/tests/test_path_isolation.py
-- [[.test_multi_turn_tracker_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_output_canary_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_path_isolation_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_egress_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_killswitch_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_mcp_proxy_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_pii_sanitizer_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_prompt_guard_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_subagent_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_subagent_monitor_default_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_tool_chain_analyzer_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
-- [[Apply path rewriting rules to isolate paths per user.]] - rationale - gateway/security/path_isolation.py
-- [[Check if path is trying to access another user's isolated namespace.          Re]] - rationale - gateway/security/path_isolation.py
-- [[Check if path is trying to access the base AgentShroud directory.]] - rationale - gateway/security/path_isolation.py
-- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
-- [[Complete security configuration]] - rationale - gateway/ingest_api/config.py
-- [[Configuration for path isolation system.]] - rationale - gateway/security/path_isolation.py
-- [[Create base agentshroud temp directory if it doesn't exist.]] - rationale - gateway/security/path_isolation.py
-- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Create test configuration._1]] - rationale - gateway/tests/test_path_isolation.py
-- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[Ensure user's isolated directory exists.]] - rationale - gateway/security/path_isolation.py
-- [[Get a path within the user's isolated temp directory.]] - rationale - gateway/security/path_isolation.py
-- [[Get set of currently active users.]] - rationale - gateway/security/path_isolation.py
-- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
-- [[Get the isolated temp directory path for a user.]] - rationale - gateway/security/path_isolation.py
-- [[Manages per-user path isolation for temporary files and directories.]] - rationale - gateway/security/path_isolation.py
-- [[Path Isolation Manager Tests]] - code - gateway/tests/test_path_isolation.py
-- [[PathIsolationConfig]] - code - gateway/security/path_isolation.py
-- [[PathIsolationManager]] - code - gateway/security/path_isolation.py
-- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
-- [[Register a new user session and create their isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
-- [[Rewrite a path to isolate it to the user's namespace.          Args]] - rationale - gateway/security/path_isolation.py
-- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
-- [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
-- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test default configuration values._4]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test ending user session.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test getting active users.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test getting user temp path.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test manager initialization.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path isolation manager.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path rewriting for tmp files.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path rewriting for nested tmp paths.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test paths that don't need rewriting.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test that active user directories are not cleaned up.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test that already isolated paths are not double-rewritten.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
-- [[TestGetModuleModeEnforceDefault]] - code - gateway/tests/test_all_modules_enforce.py
-- [[TestModuleConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
-- [[TestModuleInstantiationInEnforceMode]] - code - gateway/tests/test_all_modules_enforce.py
-- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
-- [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
-- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
-- [[TestSecurityConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
-- [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[Verify get_module_mode returns enforce when no override is set.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[Verify individual module configs default to enforce mode.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[Verify modules can instantiate and operate in enforce mode.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[any]] - code - gateway/security/path_isolation.py
-- [[path_isolation.py]] - code - gateway/security/path_isolation.py
-- [[test_all_modules_enforce.py]] - code - gateway/tests/test_all_modules_enforce.py
-- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
+- [[NOTE gatewaysecurityegress_filter.py_is_private_ip has the same class]] - rationale - gateway/security/a2a_policy.py
+- [[.__init__()_187]] - code - gateway/tests/test_a2a_policy.py
+- [[.__init__()_225]] - code - gateway/security/a2a_policy.py
+- [[.__post_init__()_9]] - code - gateway/security/a2a_policy.py
+- [[._decide()_1]] - code - gateway/security/a2a_policy.py
+- [[._tier_for()_1]] - code - gateway/security/a2a_policy.py
+- [[.allowed()_1]] - code - gateway/security/a2a_policy.py
+- [[.enforce()_1]] - code - gateway/security/a2a_policy.py
+- [[.evaluate()_1]] - code - gateway/security/a2a_policy.py
+- [[.from_dict()_11]] - code - gateway/security/a2a_policy.py
+- [[.submit_tool_request()_4]] - code - gateway/tests/test_a2a_policy.py
+- [[.test_bare_config_denies_every_peer()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.test_configured_allowlist_still_works_alongside_fail_closed_default()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.test_from_dict_empty_dict_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.test_from_dict_none_is_fail_closed()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.test_invalid_default_action_string_falls_back_to_deny()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.test_owner_bypass_is_always_false_regardless_of_input()]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[.wait_for_decision()_4]] - code - gateway/tests/test_a2a_policy.py
+- [[A 10-digit decimal string (matches the decimal-IPv4 pattern) whose value…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[A queue reporting requires_wait=False for a call the engine deemed high-risk…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[A task_id AgentShroud never saw created (e.g. the very first GetTask against a…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[A typo'd default_action (e.g. 'allow-all') must not silently open the gate —…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[A2A (Agent-to-Agent) security policy engine (SCRUM-129). Governance for Hermes…]] - rationale - gateway/security/a2a_policy.py
+- [[A2A peers are never equivalent to the human operator — unlike MCP, owner_bypass…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[A2AMethod]] - code - gateway/security/a2a_policy.py
+- [[A2APolicyAction]] - code - gateway/security/a2a_policy.py
+- [[A2APolicyConfig]] - code - gateway/security/a2a_policy.py
+- [[A2APolicyConfig() with no arguments — the shape a fresh deploy gets if nothing…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[A2APolicyDecision]] - code - gateway/security/a2a_policy.py
+- [[A2APolicyEngine]] - code - gateway/security/a2a_policy.py
+- [[Accept either the enum or its string value (JSON-RPC payloads arrive as plain…]] - rationale - gateway/security/a2a_policy.py
+- [[An operator who explicitly opts into default_action=allow gets normal risk-tier…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Any_88]] - code
+- [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - rationale - gateway/security/a2a_policy.py
+- [[DNS rebinding a public-looking hostname that currently resolves to a…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Decides allow  deny  require-approval for inbound A2A requests. Usage…]] - rationale - gateway/security/a2a_policy.py
+- [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - rationale - gateway/security/a2a_policy.py
+- [[Enum_35]] - code
+- [[Evaluate a single A2A request. Pure — no IO, no side effects beyond best-…]] - rationale - gateway/security/a2a_policy.py
+- [[Evaluate and resolve the decision to a terminal ALLOWDENY. Identical fail-…]] - rationale - gateway/security/a2a_policy.py
+- [[Fail-closed-by-default must not mean impossible to allow anything — an…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[Hardened SSRF guard for A2A push-notification callback URLs. Independent…]] - rationale - gateway/security/a2a_policy.py
+- [[Hostname resolution is mocked — this test asserts the validator's own logic,…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Normalize a peer-id reference for robust, evasion-resistant matching. Same…]] - rationale - gateway/security/a2a_policy.py
+- [[Ownership is checked before the risk-tier gate — a mismatched peer must be…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/a2a_policy.py
+- [[Real JSON-RPC payloads deliver the method as a plain string — evaluate() must…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[SCRUM-129 — A2A policy engine must never ship dormant or default-open. Mirrors…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[TestDefaultA2APolicyIsFailClosed]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[Tests for the A2A (Agent-to-Agent) security policy engine (SCRUM-129).…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[The `engine` fixture has no approval_queue configured at all — a high-risk…]] - rationale - gateway/tests/test_a2a_policy.py
+- [[The result of evaluating a single A2A request against the policy.]] - rationale - gateway/security/a2a_policy.py
+- [[The three terminal policy outcomes for an A2A request.]] - rationale - gateway/security/a2a_policy.py
+- [[True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on its own —…_1]] - rationale - gateway/security/a2a_policy.py
+- [[Two allowlisted peers, one denylisted peer, default-deny for everyone else.]] - rationale - gateway/tests/test_a2a_policy.py
+- [[Unlike MCP, owner_bypass is not operator-configurable for A2A at all — an…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[_StubApprovalQueue]] - code - gateway/tests/test_a2a_policy.py
+- [[_address_is_public()]] - code - gateway/security/a2a_policy.py
+- [[_base_config()_1]] - code - gateway/tests/test_a2a_policy.py
+- [[_method_of()]] - code - gateway/security/a2a_policy.py
+- [[_norm()_1]] - code - gateway/security/a2a_policy.py
+- [[`A2APolicyEngine()` with no config argument — the laziest possible call site —…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[a2a_policy.py]] - code - gateway/security/a2a_policy.py
+- [[asyncio_73]] - code
+- [[engine()_1]] - code - gateway/tests/test_a2a_policy.py
+- [[fixture_125]] - code
+- [[is_safe_a2a_callback_url()]] - code - gateway/security/a2a_policy.py
+- [[load_config-style callers pass whatever the YAML section resolved to, which is…]] - rationale - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[parametrize_21]] - code
+- [[str_23]] - code
+- [[test_a2a_policy.py]] - code - gateway/tests/test_a2a_policy.py
+- [[test_a2a_policy_default_failclosed.py]] - code - gateway/tests/test_a2a_policy_default_failclosed.py
+- [[test_allowlisted_peer_low_risk_method_is_allowed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_bare_dot_host_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_hostname_resolving_to_a_private_ip_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_ipv4_mapped_ipv6_loopback_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_legitimate_public_urls_are_allowed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_malformed_url_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_out_of_range_decimal_literal_is_not_treated_as_a_valid_ip()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_rejects_non_http_schemes()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_scheme_only_no_host_is_rejected()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_ssrf_bypass_encodings_are_rejected()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_callback_url_unresolvable_hostname_fails_closed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_decision_allowed_property_only_true_for_terminal_allow()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_default_action_allow_lets_unlisted_peers_through_to_risk_tier_check()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_deny_wins_over_allow_for_a_peer_on_both_lists()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_denylisted_peer_is_denied_even_if_method_safe()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_denies_when_queue_downgrades_requires_wait_to_false()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_falls_back_to_legacy_queue_signature_without_force_tier()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_high_risk_method_approved_resolves_to_allow()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_high_risk_method_rejected_resolves_to_deny()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_high_risk_method_with_no_approval_queue_fails_closed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_low_risk_method_bypasses_approval_queue_entirely()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_enforce_task_ownership_violation_never_reaches_approval_queue()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_evaluate_accepts_a_plain_string_method_not_just_the_enum()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_high_risk_methods_require_approval()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_low_risk_methods_are_allowed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_medium_risk_methods_are_allowed()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_owner_bypass_defaults_false_and_does_not_bypass_a2a_high_risk()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_peer_cannot_access_another_peers_task()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_peer_cannot_cancel_another_peers_task()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_peer_cannot_subscribe_to_another_peers_task()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_proxy_without_trust_manager_does_not_raise()]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[test_set_push_notification_config_with_safe_callback_still_requires_approval()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_set_push_notification_config_with_unsafe_callback_is_denied_and_severe()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_task_creator_can_access_their_own_task()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_task_ownership_check_is_a_no_op_for_an_unknown_task_id()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - code - gateway/tests/test_a2a_policy.py
+- [[test_unknown_peer_is_denied_by_default()]] - code - gateway/tests/test_a2a_policy.py
+- [[trust_manager is an optional dependency — a proxy built without one (e.g.…]] - rationale - gateway/tests/test_a2a_trust_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -137,29 +128,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 151]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 1281]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 196]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 140]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 233]]
-- 6 edges to [[_COMMUNITY_Community 84]]
-- 6 edges to [[_COMMUNITY_Community 146]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 181]]
-- 1 edge to [[_COMMUNITY_Community 431]]
+- 26 edges to [[_COMMUNITY_Community 43]]
+- 18 edges to [[_COMMUNITY_Community 430]]
+- 14 edges to [[_COMMUNITY_Community 180]]
+- 3 edges to [[_COMMUNITY_Community 1658]]
+- 2 edges to [[_COMMUNITY_Community 1739]]
+- 2 edges to [[_COMMUNITY_Community 188]]
 
 ## Top bridge nodes
-- [[TestModuleInstantiationInEnforceMode]] - degree 31, connects to 14 communities
-- [[TestSecurityConfigDefaults]] - degree 30, connects to 14 communities
-- [[TestModuleConfigDefaults]] - degree 25, connects to 14 communities
-- [[test_all_modules_enforce.py]] - degree 24, connects to 14 communities
-- [[TestGetModuleModeEnforceDefault]] - degree 23, connects to 14 communities
+- [[a2a_policy.py]] - degree 21, connects to 5 communities
+- [[A2APolicyEngine]] - degree 59, connects to 3 communities
+- [[A2APolicyConfig]] - degree 29, connects to 3 communities
+- [[.from_dict()_11]] - degree 26, connects to 3 communities
+- [[test_proxy_without_trust_manager_does_not_raise()]] - degree 7, connects to 2 communities

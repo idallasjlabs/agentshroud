@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "rationale"
-community: "get_wazuh_summary"
+community: "Community 580"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_580
 ---
 
 # Filter alerts to file integrity monitoring events only. Args: alerts: List of…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_fim_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/rationale #graphify/EXTRACTED #community/Community_580

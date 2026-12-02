@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-bs.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Community 1043"
-location: "L299"
+community: "Community 372"
+location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1043
+  - community/Community_372
 ---
 
 # Dependencies
 
 ## Connections
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1043
+#graphify/document #graphify/EXTRACTED #community/Community_372

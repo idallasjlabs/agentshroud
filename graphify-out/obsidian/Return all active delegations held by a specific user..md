@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "DelegationPrivilege"
+community: "Community 1490"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_1490
 ---
 
 # Return all active delegations held by a specific user.
 
 ## Connections
-- [[dot-get_delegations_for_user()]] - `rationale_for` [EXTRACTED]
+- [[.get_delegations_for_user()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/rationale #graphify/EXTRACTED #community/Community_1490

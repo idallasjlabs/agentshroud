@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pr.md"
+source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 1960"
-location: "L13"
+community: "Community 610"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1960
+  - community/Community_610
 ---
 
 # Objective
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_4]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1960
+#graphify/document #graphify/EXTRACTED #community/Community_610

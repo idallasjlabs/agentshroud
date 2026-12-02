@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "Community 180"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/Community_180
 ---
 
 # ProgressiveTrustConfig
 
 ## Connections
-- [[dot-__init__()_220]] - `references` [EXTRACTED]
-- [[dot-get_next_trust_level()]] - `method` [EXTRACTED]
-- [[dot-get_previous_trust_level()]] - `method` [EXTRACTED]
-- [[dot-get_trust_level_order()]] - `method` [EXTRACTED]
-- [[dot-is_tool_allowed()]] - `method` [EXTRACTED]
+- [[.__init__()_218]] - `references` [EXTRACTED]
+- [[.get_next_trust_level()]] - `method` [EXTRACTED]
+- [[.get_previous_trust_level()]] - `method` [EXTRACTED]
+- [[.get_trust_level_order()]] - `method` [EXTRACTED]
+- [[.is_tool_allowed()]] - `method` [EXTRACTED]
 - [[Configuration for the progressive trust system.]] - `rationale_for` [EXTRACTED]
 - [[TestEnforcementMode]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[trust_manager()_3]] - `uses` [INFERRED]
 - [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/Community_180

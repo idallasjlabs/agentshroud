@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1207
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Browser — Secure Browser Automation_7]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[Purpose_41]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[README_46]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[Related Skills_59]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[Usage_62]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[1. Schema Validation_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[2. Partition Coverage_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[3. Data Quality Checks_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[4. Cross-Site Comparison_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Critical Cost Control_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Role_262]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Skill Data Validation (DATA-VAL)_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Test Data Validation Pattern_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Validation Layers_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[hermesskillsi-dataSKILL]] - document - docker/config/hermes/skills/i-data/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1207
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[Skill Data Validation (DATA-VAL)_6]] - degree 6, connects to 1 community

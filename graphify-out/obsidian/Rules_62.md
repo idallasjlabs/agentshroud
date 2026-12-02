@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tdd/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Community 761"
-location: "L20"
+community: "Community 634"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/Community_634
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_7]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/Community_634

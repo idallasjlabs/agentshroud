@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/06-operations.md"
 type: "concept"
-community: "06-operations.md"
+community: "Community 1370"
 tags:
   - graphify/concept
-  - graphify/AMBIGUOUS
-  - community/06-operationsmd
+  - graphify/EXTRACTED
+  - community/Community_1370
 ---
 
 # Runbook / Decision Tree — On-Call Logic
@@ -15,4 +15,4 @@ tags:
 - [[DM Policy Allowlist Configuration]] - `conceptually_related_to` [AMBIGUOUS]
 - [[Incident Response Flow — Severity & Escalation]] - `references` [INFERRED]
 
-#graphify/concept #graphify/AMBIGUOUS #community/06-operationsmd
+#graphify/concept #graphify/EXTRACTED #community/Community_1370

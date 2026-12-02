@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_archive.py"
 type: "code"
-community: "archive_old_events"
+community: "Community 146"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/Community_146
 ---
 
 # audit_archive.py
@@ -18,4 +18,4 @@ tags:
 - [[purge_low_value_events()]] - `contains` [EXTRACTED]
 - [[test_audit_archive.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/Community_146

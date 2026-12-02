@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/peekaboo/SKILL.md"
 type: "document"
-community: "Examples"
+community: "Community 823"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Examples
+  - community/Community_823
 ---
 
 # Features (all CLI capabilities, excluding agent/MCP)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Peekaboo]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Examples
+#graphify/document #graphify/EXTRACTED #community/Community_823

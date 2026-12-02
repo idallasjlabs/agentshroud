@@ -1,12 +1,12 @@
 ---
 source_file: "docs/testing/test-coverage-report.md"
 type: "concept"
-community: "Test Coverage Report (AgentShroud v1.3.0)"
+community: "Community 1544"
 location: "line 11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Test_Coverage_Report_AgentShroud_v130
+  - community/Community_1544
 ---
 
 # NO SECURITY THEATER Policy (CLAUDE.md §2)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Test Coverage Report (AgentShroud v1.3.0)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Test_Coverage_Report_AgentShroud_v130
+#graphify/concept #graphify/EXTRACTED #community/Community_1544

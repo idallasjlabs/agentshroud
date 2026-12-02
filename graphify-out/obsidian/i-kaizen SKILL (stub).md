@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-kaizen/SKILL.md"
 type: "document"
-community: "i-incident-response SKILL (stub)"
+community: "Community 2129"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/i-incident-response_SKILL_stub
+  - community/Community_2129
 ---
 
 # i-kaizen SKILL (stub)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-incident-response SKILL (stub)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/i-incident-response_SKILL_stub
+#graphify/document #graphify/INFERRED #community/Community_2129

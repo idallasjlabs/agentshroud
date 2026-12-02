@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_voice_gateway.py"
+community: "Community 29"
 location: "L122"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_gatewaypy
+  - community/Community_29
 ---
 
 # fake_get_model()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_stt_transcribe_mocked_model()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy
+#graphify/code #graphify/INFERRED #community/Community_29

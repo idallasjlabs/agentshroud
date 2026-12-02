@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_136
 ---
 
 # Enum
 
 ## Connections
-- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
-- [[mcp_policy.py]] - `imports_from` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,42 +1,34 @@
 ---
 type: community
-members: 29
+members: 21
 ---
 
 # Community 575
 
-**Members:** 29 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.__init__()_224]] - code - gateway/web/dashboard_endpoints.py
-- [[.append()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[.emit()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[.push()_4]] - code - gateway/web/dashboard_endpoints.py
-- [[.recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[.summary()]] - code - gateway/web/dashboard_endpoints.py
-- [[.tail()]] - code - gateway/web/dashboard_endpoints.py
-- [[Alert]] - code - gateway/web/dashboard_endpoints.py
-- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
-- [[Any_81]] - code - gateway/web/dashboard_endpoints.py
-- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
-- [[Live Dashboard Module Badge Icon]] - image - branding/icons/modules/live-dashboard-256x256.png
-- [[LogRecord_2]] - code - gateway/web/dashboard_endpoints.py
-- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - rationale - gateway/web/dashboard_endpoints.py
-- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Test Dashboard Endpoints Suite]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
-- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
-- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
-- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
-- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[.__init__()_183]] - code - gateway/security/consent_framework.py
+- [[.add_to_blacklist()]] - code - gateway/security/consent_framework.py
+- [[.add_to_whitelist()]] - code - gateway/security/consent_framework.py
+- [[.get_blacklist()]] - code - gateway/security/consent_framework.py
+- [[.get_whitelist()]] - code - gateway/security/consent_framework.py
+- [[.remove_from_blacklist()]] - code - gateway/security/consent_framework.py
+- [[.remove_from_whitelist()]] - code - gateway/security/consent_framework.py
+- [[.test_decision_approved()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_decision_denied()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_decision_has_timestamp()]] - code - gateway/tests/test_consent_framework.py
+- [[.validate_config()]] - code - gateway/security/consent_framework.py
+- [[.validate_configs()]] - code - gateway/security/consent_framework.py
+- [[ConfigValidationError]] - code - gateway/security/consent_framework.py
+- [[Consent Framework Module - Pre-configuration consent for MCP server…]] - rationale - gateway/security/consent_framework.py
+- [[ConsentDecision]] - code - gateway/security/consent_framework.py
+- [[ConsentFramework]] - code - gateway/security/consent_framework.py
+- [[Exception_18]] - code
+- [[ShellInjectionDetected]] - code - gateway/security/consent_framework.py
+- [[TestConsentDecision]] - code - gateway/tests/test_consent_framework.py
+- [[Validate a server configuration before execution.]] - rationale - gateway/security/consent_framework.py
+- [[consent_framework.py]] - code - gateway/security/consent_framework.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,16 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 801]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 626]]
+- 7 edges to [[_COMMUNITY_Community 456]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 950]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 485]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[dashboard_endpoints.py]] - degree 16, connects to 5 communities
-- [[AlertStore]] - degree 9, connects to 1 community
-- [[.append()_1]] - degree 5, connects to 1 community
-- [[BufferHandler]] - degree 4, connects to 1 community
-- [[.tail()]] - degree 3, connects to 1 community
+- [[ConsentFramework]] - degree 14, connects to 4 communities
+- [[ConsentDecision]] - degree 10, connects to 3 communities
+- [[consent_framework.py]] - degree 7, connects to 2 communities
+- [[.validate_config()]] - degree 6, connects to 1 community
+- [[ShellInjectionDetected]] - degree 5, connects to 1 community

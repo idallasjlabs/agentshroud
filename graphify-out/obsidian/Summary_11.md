@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "CVE Registry — Manual Review List"
+community: "Community 1773"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE_Registry__Manual_Review_List
+  - community/Community_1773
 ---
 
 # Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE_Registry__Manual_Review_List
+#graphify/document #graphify/EXTRACTED #community/Community_1773

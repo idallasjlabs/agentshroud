@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-scrum/SKILL.md"
 type: "document"
-community: "hermes/skills/i-scrum/SKILL.md"
+community: "Community 2136"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-scrum/SKILLmd
+  - community/Community_2136
 ---
 
 # Skill: scrum
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermesskillsi-scrumSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-scrum/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2136

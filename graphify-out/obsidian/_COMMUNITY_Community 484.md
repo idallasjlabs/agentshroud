@@ -1,28 +1,37 @@
 ---
 type: community
-members: 15
+members: 24
 ---
 
 # Community 484
 
-**Members:** 15 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[2. Atlassian MCP Authentication Reset_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[3. AWS API MCP Authentication Reset_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Reset Procedures_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[If Using SSO_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Manual Re-authentication_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option A Default AWS Profile_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option B Named Profile_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 1 Generate New Personal Access Token_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 2 Update .env File_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 3 Verify Authentication_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 4 Restart Claude Code_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_2]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_3]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[When Authentication Expires_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[CONNECT Retry Logic]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Configuration  Environment Variables_29]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Constructor Parameters]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Domain Policy Decision Tree]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Function Details_43]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Internal State (`_stats`)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Key Classes]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Module-level Constants]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Purpose_171]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Related_47]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Responsibilities_50]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Security Notes_5]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[TCP Keepalive]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._agent_id_for_peer(peer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._clamav_scan_bytes(data bytes, host str)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._handle_client(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._process_connect(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._relay(reader, writer, idle_timeout=120.0)` (static)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy._relay_and_scan(reader, writer, host, scan_limit=410241024)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy.get_stats()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy.start()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[`HTTPConnectProxy.stop()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[http_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[http_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +39,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_484
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 583]]
-
-## Top bridge nodes
-- [[Authentication Reset Procedures_1]] - degree 4, connects to 1 community

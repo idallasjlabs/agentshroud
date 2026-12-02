@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 1"
 location: "L1119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_1
 ---
 
 # Write file content to an allowlisted SSH host via structured transport. Unlike…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ssh_write_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

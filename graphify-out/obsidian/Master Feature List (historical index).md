@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Planning Docs Index (redteam, reviews, recovery, version buckets)"
+community: "Community 1201"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Planning_Docs_Index_redteam_reviews_recovery_version_buckets
+  - community/Community_1201
 ---
 
 # Master Feature List (historical index)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Blue 1583f0]] - `references` [EXTRACTED]
 - [[Planning Docs Index (redteam, reviews, recovery, version buckets)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Planning_Docs_Index_redteam_reviews_recovery_version_buckets
+#graphify/document #graphify/EXTRACTED #community/Community_1201

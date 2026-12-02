@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "test_edge_service_routes.py"
+community: "Community 24"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_24
 ---
 
 # main()
@@ -21,4 +21,4 @@ tags:
 - [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
 - [[verify_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-26.md"
 type: "document"
-community: "AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)"
+community: "Community 1050"
 location: "L206"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Sunday_Upgrade__2026-09-26_DEV_run
+  - community/Community_1050
 ---
 
 # Summary line
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Sunday_Upgrade__2026-09-26_DEV_run
+#graphify/document #graphify/EXTRACTED #community/Community_1050

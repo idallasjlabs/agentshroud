@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/oracle/SKILL.md"
 type: "document"
-community: "Oracle — Feedback Analyst"
+community: "Community 1362"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/Community_1362
 ---
 
 # Oracle — Feedback Analyst
@@ -20,4 +20,4 @@ tags:
 - [[System Prompt_28]] - `contains` [EXTRACTED]
 - [[skillsoracleSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/document #graphify/EXTRACTED #community/Community_1362

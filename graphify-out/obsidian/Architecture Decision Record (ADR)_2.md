@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
+community: "Community 418"
 location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_418
 ---
 
 # Architecture Decision Record (ADR)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[If not → escalate to field team via ops-alerts_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_418

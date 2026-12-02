@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/vulcan.md"
+source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 1961"
-location: "L9"
+community: "Community 382"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1961
+  - community/Community_382
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1961
+#graphify/document #graphify/EXTRACTED #community/Community_382

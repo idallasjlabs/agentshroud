@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "asb"
+community: "Community 968"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asb
+  - community/Community_968
 ---
 
 # DOCKER_API_VERSION
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[asb]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asb
+#graphify/code #graphify/EXTRACTED #community/Community_968

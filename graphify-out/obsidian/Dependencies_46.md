@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
+source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Community 323"
-location: "L390"
+community: "Community 643"
+location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_643
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_323
+#graphify/document #graphify/EXTRACTED #community/Community_643

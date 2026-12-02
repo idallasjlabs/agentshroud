@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Step-by-Step Deployment"
+community: "Community 145"
 location: "L563"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step-by-Step_Deployment
+  - community/Community_145
 ---
 
 # Troubleshooting Common Issues
@@ -18,4 +18,4 @@ tags:
 - [[Port Already in Use_2]] - `contains` [EXTRACTED]
 - [[SSL Certificate Issues]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment
+#graphify/document #graphify/EXTRACTED #community/Community_145

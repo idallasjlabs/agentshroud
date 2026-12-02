@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_2
 ---
 
 # fixture
@@ -15,4 +15,4 @@ tags:
 - [[client()_6]] - `references` [EXTRACTED]
 - [[test_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "Community 60"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_60
 ---
 
 # Verify the second factor for a high-risk action. Args: action_type: The action…
 
 ## Connections
-- [[dot-verify()_1]] - `rationale_for` [EXTRACTED]
+- [[.verify()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_60

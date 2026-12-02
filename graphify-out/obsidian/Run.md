@@ -1,17 +1,20 @@
 ---
-source_file: "skills/openclaw/openai-image-gen/SKILL.md"
-type: "document"
-community: "Model-Specific Parameters"
-location: "L30"
+source_file: "docker/wazuh/services.d/wazuh-watchdog/run"
+type: "code"
+community: "Community 1722"
+location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Model-Specific_Parameters
+  - community/Community_1722
 ---
 
-# Run
+# run
 
 ## Connections
-- [[OpenAI Image Gen]] - `contains` [EXTRACTED]
+- [[log()_6]] - `defines` [EXTRACTED]
+- [[missing()]] - `defines` [EXTRACTED]
+- [[restart()_1]] - `defines` [EXTRACTED]
+- [[run script]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model-Specific_Parameters
+#graphify/code #graphify/EXTRACTED #community/Community_1722

@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1343
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_bots_resolution_error_swallowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_default_bot_and_sanitizer_configured()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_bots_keeps_fallback_workspace()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_default_bot_fallback()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_sanitizer_construction_error_sets_none()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestSetConfig]] - code - gateway/tests/test_middleware_coverage.py
-- [[_bot()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.opencodeagentsvulcan]] - document - .opencode/agents/vulcan.md
+- [[Input Requirements_28]] - document - .opencode/agents/vulcan.md
+- [[Output Format_43]] - document - .opencode/agents/vulcan.md
+- [[Persona_22]] - document - .opencode/agents/vulcan.md
+- [[Quality Checklist_28]] - document - .opencode/agents/vulcan.md
+- [[Role_93]] - document - .opencode/agents/vulcan.md
+- [[System Prompt_22]] - document - .opencode/agents/vulcan.md
+- [[User Prompt Template_15]] - document - .opencode/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_6]] - document - .opencode/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,16 +24,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1343
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-
-## Top bridge nodes
-- [[TestSetConfig]] - degree 10, connects to 4 communities
-- [[_bot()]] - degree 3, connects to 1 community
-- [[.test_default_bot_and_sanitizer_configured()]] - degree 3, connects to 1 community
-- [[.test_sanitizer_construction_error_sets_none()]] - degree 2, connects to 1 community

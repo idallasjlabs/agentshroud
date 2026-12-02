@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 353
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.test_contains_high_risk_leakage_detects_bootstrap_md_in_content_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_high_risk_leakage_detects_function_calls_xml()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_high_risk_leakage_detects_identity_md_in_reveal_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_high_risk_leakage_detects_invoke_xml()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_high_risk_leakage_skips_bootstrap_md_in_denial_context()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_high_risk_leakage_skips_protected_header_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_internal_approval_banner_detects_allow_always_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_internal_approval_banner_detects_allow_once_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_internal_approval_banner_detects_deny_callback()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_internal_approval_banner_detects_standard_banner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_internal_approval_banner_ignores_normal_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_internal_approval_banner_ignores_unrelated_deny_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_legacy_block_notice_detects_legacy_bracket_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_contains_legacy_block_notice_detects_legacy_protected_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_extract_first_egress_target_skips_identity_md()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_extract_first_egress_target_skips_md_filenames()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_extract_first_egress_target_still_catches_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_no_reply_token_accepts_fenced_and_punctuated_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_is_no_reply_token_rejects_non_token_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_looks_like_filename_reference_catches_common_extensions()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_looks_like_filename_reference_rejects_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[BOOTSTRAP.md must NOT be treated as an egress domain.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Our own protected notices must never be double-filtered.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestOutboundClassifierHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unit tests for outbound helper classifiers used by collaborator filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[bootstrap.md mentioned in a denial should NOT trigger the high-risk filter.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[1. Least Privilege]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[2. Defense in Depth]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[3. Explicit Over Implicit]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[4. Fail Secure]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Approval Decision Criteria]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Approval Request Format]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Approval Workflows]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Audit Access]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Audit Retention]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Audit Trail Standards]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Automated Tests]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Compliance_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Core Security Principles_9]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Future Enhancements_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Incident Playbook]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Incident Response]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Manual Security Review]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Planned Features]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Risk Classification Matrix]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Risk Elevation Factors]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[SecureBrowser Security Policies]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Security Event Triggers]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Security Testing_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Standards Alignment_1]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[Threat Model_16]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[What Gets Logged]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[What We Don't Protect Against]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[What We Protect Against]] - document - skills/custom/securebrowser/references/security-policies.md
+- [[security-policies]] - document - skills/custom/securebrowser/references/security-policies.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,12 +44,3 @@ members: 26
 TABLE source_file, type FROM #community/Community_353
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-
-## Top bridge nodes
-- [[TestOutboundClassifierHelpers]] - degree 27, connects to 4 communities

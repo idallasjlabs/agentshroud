@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 772"
 location: "L61"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_772
 ---
 
 # SessionManager.destroy_session(session_id)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_41]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_772

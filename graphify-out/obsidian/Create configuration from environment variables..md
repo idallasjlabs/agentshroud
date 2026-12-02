@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "rationale"
-community: "middleware.py"
+community: "Community 343"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_343
 ---
 
 # Create configuration from environment variables.
 
 ## Connections
-- [[dot-from_env()]] - `rationale_for` [EXTRACTED]
+- [[.from_env()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_343

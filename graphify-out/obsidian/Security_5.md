@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 635"
-location: "L137"
+community: "Community 912"
+location: "L702"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_635
+  - community/Community_912
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_2]] - `contains` [EXTRACTED]
+- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_635
+#graphify/document #graphify/EXTRACTED #community/Community_912

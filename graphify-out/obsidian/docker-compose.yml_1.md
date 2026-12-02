@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/docker-compose.yml.md"
 type: "document"
-community: "docker-compose.yml"
+community: "Community 1224"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docker-composeyml
+  - community/Community_1224
 ---
 
 # docker-compose.yml
@@ -17,7 +17,7 @@ tags:
 - [[Related Notes_25]] - `contains` [EXTRACTED]
 - [[Secrets Files]] - `contains` [EXTRACTED]
 - [[Services]] - `contains` [EXTRACTED]
-- [[Volumes_3]] - `contains` [EXTRACTED]
+- [[Volumes_2]] - `contains` [EXTRACTED]
 - [[docker-compose.yml]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docker-composeyml
+#graphify/document #graphify/EXTRACTED #community/Community_1224

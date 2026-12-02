@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "test_telegram_proxy_inbound.py"
+community: "Community 323"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_inboundpy
+  - community/Community_323
 ---
 
 # Owner messages must pass even if the pipeline would block them.
 
 ## Connections
-- [[dot-test_owner_message_not_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_message_not_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_323

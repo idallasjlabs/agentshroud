@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1059"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1059
 ---
 
 # Athena — Knowledge Distiller
@@ -18,4 +18,4 @@ tags:
 - [[Role_52]] - `contains` [EXTRACTED]
 - [[athenaSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1059

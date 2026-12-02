@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "EgressScope"
+community: "Community 874"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/Community_874
 ---
 
 # Return True if this scope applies to the given user context.
 
 ## Connections
-- [[dot-matches()]] - `rationale_for` [EXTRACTED]
+- [[.matches()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressScope
+#graphify/rationale #graphify/EXTRACTED #community/Community_874

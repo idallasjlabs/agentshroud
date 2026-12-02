@@ -1,14 +1,14 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "asb build"
+community: "Community 2838"
 location: "L589-L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asb_build
+  - community/Community_2838
 ---
 
 # asb build
 
-#graphify/code #graphify/EXTRACTED #community/asb_build
+#graphify/code #graphify/EXTRACTED #community/Community_2838

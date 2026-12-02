@@ -1,18 +1,17 @@
 ---
-source_file: ""
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "soc/router.py"
+community: "Community 784"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_784
 ---
 
-# Enum
+# enum
 
 ## Connections
-- [[Action]] - `inherits` [EXTRACTED]
-- [[Resource]] - `inherits` [EXTRACTED]
-- [[rbac.py]] - `imports_from` [EXTRACTED]
+- [[connection]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_784

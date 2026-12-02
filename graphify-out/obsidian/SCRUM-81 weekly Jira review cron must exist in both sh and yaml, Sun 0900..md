@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_cron_seed.py"
 type: "rationale"
-community: "test_hermes_cron_seed.py"
+community: "Community 462"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_hermes_cron_seedpy
+  - community/Community_462
 ---
 
 # SCRUM-81: weekly Jira review cron must exist in both sh and yaml, Sun 09:00.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_jira_weekly_review_job_present()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_hermes_cron_seedpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_462

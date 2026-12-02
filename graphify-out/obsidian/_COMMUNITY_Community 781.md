@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 781
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AgentShroud v0.8.0 Peer Review Round 3 (FINAL)]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[AgentShroud v0.8.0 — Peer Review Round 3 (FINAL)]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[Architecture Review (Positive Observations)]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[Prior Findings — Verification]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R1 Findings (all verified fixed in R2)]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R2 Findings (all verified fixed)]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R3 Findings (NEW — this round)]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R3-W1 — WARNING Stale version string in control page HTML]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R3-W2 — WARNING Stale OCI label version in Dockerfile]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R3-W3 — WARNING Dead code `_is_imessage_recipient_allowed` in forward.py]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[R3-W4 — WARNING Debug log leaking agent response content]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[Release Recommendation]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[Summary_33]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[Test Results]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
-- [[phase-review-2026-03-05-r3]] - document - docs/planning/reviews/phase-review-2026-03-05-r3.md
+- [[.agentsskillsi-mcpm-auth-resetREADME]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[.agentsskillsi-mcpm-auth-resetSKILL]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[AWS Credentials_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Atlassian OAuth_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[GitHub PAT_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Purpose_168]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Related Skills_111]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Related Skills_112]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_188]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Security Best Practices_8]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Usage_124]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[Usage_125]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Verification Checklist_8]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[When to Invoke_17]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 1115]]
-- 1 edge to [[_COMMUNITY_Community 357]]
+- 2 edges to [[_COMMUNITY_Community 333]]
+- 1 edge to [[_COMMUNITY_Community 833]]
 
 ## Top bridge nodes
-- [[AgentShroud v0.8.0 Peer Review Round 3 (FINAL)]] - degree 8, connects to 3 communities
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]] - degree 10, connects to 2 communities

@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1169
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_2]] - document - .agents/skills/atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_1]] - document - .agents/skills/atlas/SKILL.md
-- [[Coverage Types_1]] - document - .agents/skills/atlas/SKILL.md
-- [[Episode Closing_1]] - document - .agents/skills/atlas/SKILL.md
-- [[Exam Weight Integration_1]] - document - .agents/skills/atlas/SKILL.md
-- [[Gleim Unit Mapping_1]] - document - .agents/skills/atlas/SKILL.md
-- [[Input Requirements_12]] - document - .agents/skills/atlas/SKILL.md
-- [[Mandatory Acronym Expansion_1]] - document - .agents/skills/atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_1]] - document - .agents/skills/atlas/SKILL.md
-- [[Output Format_15]] - document - .agents/skills/atlas/SKILL.md
-- [[Persona_9]] - document - .agents/skills/atlas/SKILL.md
-- [[Quality Checklist_11]] - document - .agents/skills/atlas/SKILL.md
-- [[Role_41]] - document - .agents/skills/atlas/SKILL.md
-- [[SKILL_2]] - document - .agents/skills/atlas/SKILL.md
-- [[System Prompt_9]] - document - .agents/skills/atlas/SKILL.md
-- [[User Prompt Template_5]] - document - .agents/skills/atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_1]] - document - .agents/skills/atlas/SKILL.md
+- [[.test_comma_separated()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_custom_default()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_dedup_preserves_first_order()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_empty_string_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_mixed_separators_and_stripping()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_none_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_only_separators_falls_back_to_default()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_whitespace_separated()]] - code - gateway/tests/test_multi_host_test.py
+- [[Parse a commawhitespace-separated host list into a de-duplicated list.…]] - rationale - gateway/tools/multi_host_test.py
+- [[TestParseHosts]] - code - gateway/tests/test_multi_host_test.py
+- [[parse_hosts()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,12 @@ members: 17
 TABLE source_file, type FROM #community/Community_1169
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 877]]
+- 1 edge to [[_COMMUNITY_Community 666]]
+- 1 edge to [[_COMMUNITY_Community 878]]
+
+## Top bridge nodes
+- [[parse_hosts()]] - degree 12, connects to 3 communities
+- [[TestParseHosts]] - degree 9, connects to 1 community

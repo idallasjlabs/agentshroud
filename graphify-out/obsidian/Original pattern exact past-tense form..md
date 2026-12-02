@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestFabricatedSecurityNotice"
+community: "Community 400"
 location: "L529"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFabricatedSecurityNotice
+  - community/Community_400
 ---
 
 # Original pattern: exact past-tense form.
 
 ## Connections
-- [[dot-test_exact_past_tense()]] - `rationale_for` [EXTRACTED]
+- [[.test_exact_past_tense()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFabricatedSecurityNotice
+#graphify/rationale #graphify/EXTRACTED #community/Community_400

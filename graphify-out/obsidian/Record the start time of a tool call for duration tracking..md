@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "rationale"
-community: "MCPAuditTrail"
+community: "Community 228"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPAuditTrail
+  - community/Community_228
 ---
 
 # Record the start time of a tool call for duration tracking.
 
 ## Connections
-- [[dot-start_call()]] - `rationale_for` [EXTRACTED]
+- [[.start_call()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail
+#graphify/rationale #graphify/EXTRACTED #community/Community_228

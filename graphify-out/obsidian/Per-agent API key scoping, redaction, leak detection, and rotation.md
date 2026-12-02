@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "concept"
-community: "Per-agent API key scoping, redaction, leak detection, and rotation"
+community: "Community 2453"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Per-agent_API_key_scoping_redaction_leak_detection_and_rotation
+  - community/Community_2453
 ---
 
 # Per-agent API key scoping, redaction, leak detection, and rotation
 
-#graphify/concept #graphify/EXTRACTED #community/Per-agent_API_key_scoping_redaction_leak_detection_and_rotation
+#graphify/concept #graphify/EXTRACTED #community/Community_2453

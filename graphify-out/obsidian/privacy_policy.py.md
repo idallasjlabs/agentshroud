@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/Community_70
 ---
 
 # privacy_policy.py
 
 ## Connections
-- [[Enum_7]] - `imports_from` [EXTRACTED]
+- [[Enum_5]] - `imports_from` [EXTRACTED]
 - [[Privacy Policy Enforcer (v0.9.0 Tranche 2) Admin-defined configuration…]] - `rationale_for` [EXTRACTED]
 - [[PrivacyPolicy]] - `contains` [EXTRACTED]
 - [[PrivacyPolicyEnforcer]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[test_privacy_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_70

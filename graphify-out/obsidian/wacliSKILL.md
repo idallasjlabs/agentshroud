@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/wacli/SKILL.md"
 type: "document"
-community: "wacli/SKILL.md"
+community: "Community 2362"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/wacli/SKILLmd
+  - community/Community_2362
 ---
 
 # wacli/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[wacli]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/wacli/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2362

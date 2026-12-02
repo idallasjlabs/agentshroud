@@ -1,30 +1,69 @@
 ---
 type: community
-members: 17
+members: 56
 ---
 
 # Community 94
 
-**Members:** 17 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[1Password credential isolation]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[AgentShroud Security Perimeter]] - concept - docs/vault/00 - START HERE/System Overview.md
-- [[Architecture Overview_2]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Audit ledger (hash-verifiable chain)]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[Data Flow]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Enforce mode by default]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[Fail-closed by default]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[Home]] - document - docs/vault/00 - START HERE/Home.md
-- [[Human-in-the-loop approval queue]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[Least privilege MCP permissions]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[PII redacted before forwarding]] - rationale - docs/vault/00 - START HERE/System Overview.md
-- [[Quick Reference_14]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Shutdown & Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Startup Sequence]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[System Overview]] - document - docs/vault/00 - START HERE/System Overview.md
-- [[ledger.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[main.py_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[NOTE api.telegram.org is intentionally NOT listed here. The bot is]] - rationale - gateway/proxy/http_proxy.py
+- [[.__init__()_157]] - code - gateway/proxy/http_proxy.py
+- [[.get_domain_settings()]] - code - gateway/proxy/web_config.py
+- [[.is_domain_allowed()]] - code - gateway/proxy/web_config.py
+- [[.is_domain_denied()]] - code - gateway/proxy/web_config.py
+- [[.setUp()]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_case_insensitive()_2]] - code - gateway/tests/test_web_proxy.py
+- [[.test_custom_denylist()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_domain_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_domain_malware()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_subdomain_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_different_domains_independent()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_domain_denied()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_domain_not_in_denylist_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_empty_allowlist_blocks_everything()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_exact_match()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_domain_settings_custom()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_domain_settings_default()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_github_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_mode_default_off()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_does_not_match_other_root()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_domain_settings()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_matches_root_domain()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_matches_subdomain()]] - code - gateway/tests/test_web_proxy.py
+- [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse…]] - rationale - gateway/tests/test_http_proxy.py
+- [[Check if a domain is on the allowlist (used when mode == 'allowlist'). Supports…]] - rationale - gateway/proxy/web_config.py
+- [[Check if a domain is on the denylist.]] - rationale - gateway/proxy/web_config.py
+- [[Configuration for the web traffic proxy. Default-allow all URLs pass unless…]] - rationale - gateway/proxy/web_config.py
+- [[DomainSettings]] - code - gateway/proxy/web_config.py
+- [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
+- [[HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…]] - rationale - gateway/proxy/http_proxy.py
+- [[HTTP web traffic proxy for OpenClaw. Intercepts all outbound web requests, runs…]] - rationale - gateway/proxy/web_proxy.py
+- [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
+- [[Set up test fixtures._4]] - rationale - gateway/tests/test_web_proxy_security.py
+- [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
+- [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
+- [[TestRateLimiting_2]] - code - gateway/tests/test_web_proxy.py
+- [[TestResponseSizeLimits]] - code - gateway/tests/test_web_proxy.py
+- [[TestWebProxyConfig]] - code - gateway/tests/test_web_proxy.py
+- [[Unit tests for WebProxyConfig.is_domain_allowed().]] - rationale - gateway/tests/test_web_proxy.py
+- [[Verify hc-ping.com (Healthchecks.io) is on the egress allowlist. Without this…]] - rationale - gateway/tests/test_heartbeat_egress.py
+- [[WebProxy]] - code - gateway/proxy/web_proxy.py
+- [[WebProxyConfig]] - code - gateway/proxy/web_config.py
+- [[http_proxy.py]] - code - gateway/proxy/http_proxy.py
+- [[test_hc_ping_allowed()]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_hc_ping_subdomain_not_blocked()]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_heartbeat_egress.py]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[web_config.py_2]] - code - gateway/proxy/web_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,28 +73,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 1357]]
-- 1 edge to [[_COMMUNITY_Community 1285]]
-- 1 edge to [[_COMMUNITY_Community 1148]]
-- 1 edge to [[_COMMUNITY_Community 1425]]
-- 1 edge to [[_COMMUNITY_Community 1219]]
-- 1 edge to [[_COMMUNITY_Community 306]]
-- 1 edge to [[_COMMUNITY_Community 1555]]
-- 1 edge to [[_COMMUNITY_Community 707]]
-- 1 edge to [[_COMMUNITY_Community 229]]
-- 1 edge to [[_COMMUNITY_Community 800]]
-- 1 edge to [[_COMMUNITY_Community 657]]
-- 1 edge to [[_COMMUNITY_Community 1082]]
-- 1 edge to [[_COMMUNITY_Community 401]]
+- 18 edges to [[_COMMUNITY_Community 97]]
+- 16 edges to [[_COMMUNITY_Community 69]]
+- 13 edges to [[_COMMUNITY_Community 25]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 136]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 1016]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 1511]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 1094]]
+- 1 edge to [[_COMMUNITY_Community 274]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 872]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[main.py_3]] - degree 16, connects to 9 communities
-- [[Startup Sequence]] - degree 10, connects to 6 communities
-- [[Data Flow]] - degree 11, connects to 5 communities
-- [[ledger.py_1]] - degree 7, connects to 3 communities
-- [[Home]] - degree 8, connects to 1 community
+- [[WebProxy]] - degree 51, connects to 14 communities
+- [[http_proxy.py]] - degree 16, connects to 8 communities
+- [[WebProxyConfig]] - degree 49, connects to 6 communities
+- [[web_config.py_2]] - degree 9, connects to 5 communities
+- [[TestDomainDenylist]] - degree 12, connects to 2 communities

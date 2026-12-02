@@ -1,20 +1,22 @@
 ---
-source_file: "docs/operations/raspberry-pi.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Community 451"
-location: "L123"
+community: "Community 309"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_451
+  - community/Community_309
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Container Won't Start_2]] - `contains` [EXTRACTED]
-- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - `contains` [EXTRACTED]
-- [[Out-of-Memory (OOM) Kills]] - `contains` [EXTRACTED]
-- [[Slow Builds]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_4]] - `contains` [EXTRACTED]
+- [[Browser timeout_5]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_5]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_4]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_5]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_451
+#graphify/document #graphify/EXTRACTED #community/Community_309

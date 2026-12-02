@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # submit_one()
 
 ## Connections
-- [[dot-test_100_concurrent_submissions()]] - `contains` [EXTRACTED]
+- [[.test_100_concurrent_submissions()]] - `contains` [EXTRACTED]
 - [[ApprovalRequest]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_0

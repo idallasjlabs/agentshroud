@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1762
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[audio_volume_tick() — zipper-free ramp + NVS persist]] - code - firmware/voice-terminal/main/audio.c
+- [[Agent Not Found]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Authentication Issues_5]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Configuration Not Loading]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Path Permission Denied]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Troubleshooting_7]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1762
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Troubleshooting_7]] - degree 5, connects to 1 community

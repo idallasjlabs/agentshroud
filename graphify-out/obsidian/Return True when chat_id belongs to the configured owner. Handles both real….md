@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._filter_outbound"
+community: "Community 16"
 location: "L632"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/Community_16
 ---
 
 # Return True when chat_id belongs to the configured owner. Handles both real…
 
 ## Connections
-- [[dot-_is_owner_chat()]] - `rationale_for` [EXTRACTED]
+- [[._is_owner_chat()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

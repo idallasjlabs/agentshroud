@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-tdd/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Community 757"
-location: "L7"
+community: "Community 634"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_757
+  - community/Community_634
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_6]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_757
+#graphify/document #graphify/EXTRACTED #community/Community_634

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "SSHProxy"
+community: "Community 2"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/Community_2
 ---
 
 # Source code uses StrictHostKeyChecking=yes
 
 ## Connections
-- [[dot-test_strict_host_key_checking_in_source()]] - `rationale_for` [EXTRACTED]
+- [[.test_strict_host_key_checking_in_source()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SSHProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

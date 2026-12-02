@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "MetadataGuard"
+community: "Community 61"
 location: "L620"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/Community_61
 ---
 
 # Legit domains have lower entropy.
 
 ## Connections
-- [[dot-test_dns_low_entropy_legit()]] - `rationale_for` [EXTRACTED]
+- [[.test_dns_low_entropy_legit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MetadataGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_61

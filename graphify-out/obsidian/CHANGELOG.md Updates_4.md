@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-pm.md"
+source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 1046"
-location: "L123"
+community: "Community 653"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1046
+  - community/Community_653
 ---
 
 # CHANGELOG.md Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1046
+#graphify/document #graphify/EXTRACTED #community/Community_653

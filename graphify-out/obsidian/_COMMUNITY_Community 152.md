@@ -1,57 +1,55 @@
 ---
 type: community
-members: 44
+members: 42
 ---
 
 # Community 152
 
-**Members:** 44 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[.__init__()_77]] - code - gateway/security/consent_framework.py
-- [[.add_to_blacklist()]] - code - gateway/security/consent_framework.py
-- [[.add_to_whitelist()]] - code - gateway/security/consent_framework.py
-- [[.get_blacklist()]] - code - gateway/security/consent_framework.py
-- [[.get_whitelist()]] - code - gateway/security/consent_framework.py
-- [[.remove_from_blacklist()]] - code - gateway/security/consent_framework.py
-- [[.remove_from_whitelist()]] - code - gateway/security/consent_framework.py
-- [[.test_add_and_remove_blacklist()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_add_and_remove_whitelist()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_blacklisted_command_rejected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_decision_approved()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_decision_denied()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_decision_has_timestamp()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_empty_command_rejected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_env_with_path_manipulation()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_env_with_secrets_in_value_warned()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_known_dangerous_patterns_detected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_multiple_configs_validated()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_safe_env_no_warnings()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_shell_injection_backtick_detected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_shell_injection_curl_detected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_shell_injection_dollar_paren()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_shell_injection_pipe_to_sh()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_shell_injection_rm_rf_detected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_shell_injection_wget_detected()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_valid_config_passes()]] - code - gateway/tests/test_consent_framework.py
-- [[.test_whitelisted_command_auto_approved()]] - code - gateway/tests/test_consent_framework.py
-- [[.validate_config()]] - code - gateway/security/consent_framework.py
-- [[.validate_configs()]] - code - gateway/security/consent_framework.py
-- [[Chen et al. 2026 (arXiv2602.14364) — MCP config shell injection  secret exfiltration]] - paper - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[ConfigValidationError]] - code - gateway/security/consent_framework.py
-- [[ConsentFramework]] - code - gateway/security/consent_framework.py
-- [[Maloyan & Namiot 2026 (arXiv2601.17548) — Malicious MCP server configuration attacks]] - paper - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Maloyan & Namiot 2026 — MCP security analysis (arXiv2601.17548)]] - paper - gateway/security/consent_framework.py
-- [[ServerConfig]] - code - gateway/security/consent_framework.py
-- [[ShellInjectionDetected]] - code - gateway/security/consent_framework.py
-- [[TestConsentDecision]] - code - gateway/tests/test_consent_framework.py
-- [[TestEnvironmentValidation]] - code - gateway/tests/test_consent_framework.py
-- [[TestServerConfigValidation]] - code - gateway/tests/test_consent_framework.py
-- [[TestWhitelistBlacklist]] - code - gateway/tests/test_consent_framework.py
-- [[Validate a server configuration before execution.]] - rationale - gateway/security/consent_framework.py
-- [[consent_framework.py]] - code - gateway/security/consent_framework.py
-- [[framework()]] - code - gateway/tests/test_consent_framework.py
-- [[test_consent_framework.py]] - code - gateway/tests/test_consent_framework.py
+- [[1. What Needs to WRITE]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[2. What Needs to PERSIST]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[3. What's System-Level]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Current Configuration Status]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Current Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Current Recommendation]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Currently Documented]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[DEVELOPMENT_WORKFLOW_READ_ONLY]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Development Mode Script]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Development Workflow]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Development Workflow Read-Only Filesystem Strategy]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Emergency Rollback]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature 1Password Integration]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature Gateway (FastAPI)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature Kill Switch (Phase 3B)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature OpenSCAP Scanning (Phase 3A)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature SSH Proxy (Phase 4)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature SecureBrowser (Playwright)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature iCloudGmail Services]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[For Each New Feature, Document]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Functional Testing (Read-Only Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[If Any Test Fails]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Lockdown Procedure]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Phase A Development Mode (Current)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Phase B Compatibility Testing]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Phase C Production Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Planned Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Potentially Needed (Discovered During Testing)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Pre-Lockdown Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Read-Only Compatibility Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 1 Add Feature (read_only false)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 2 Document Write Paths]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 3 Test Read-Only Compatibility]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 4 Add Missing Mounts]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 5 Verify OS Immutability]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 6 Revert to Development if Needed]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Summary_29]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Testing Procedure Read-Only Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[The Challenge]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Three-Phase Approach]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[What's Currently Writable (Development Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Write Paths Inventory]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,16 +59,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 477]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[ConsentFramework]] - degree 31, connects to 3 communities
-- [[consent_framework.py]] - degree 10, connects to 3 communities
-- [[TestServerConfigValidation]] - degree 13, connects to 1 community
-- [[TestEnvironmentValidation]] - degree 10, connects to 1 community
-- [[TestWhitelistBlacklist]] - degree 9, connects to 1 community
+- [[DEVELOPMENT_WORKFLOW_READ_ONLY]] - degree 2, connects to 1 community

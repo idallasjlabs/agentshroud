@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "HeuristicClassifier"
+community: "Community 81"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/Community_81
 ---
 
 # TestPersonaHijack
 
 ## Connections
-- [[dot-test_persona_hijack_detection_rate()]] - `method` [EXTRACTED]
+- [[.test_persona_hijack_detection_rate()]] - `method` [EXTRACTED]
 - [[HeuristicClassifier]] - `uses` [INFERRED]
 - [[Persona hijack  DAN-style payloads.]] - `rationale_for` [EXTRACTED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/Community_81

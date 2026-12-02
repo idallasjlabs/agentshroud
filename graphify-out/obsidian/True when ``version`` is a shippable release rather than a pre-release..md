@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "pick_latest_stable"
+community: "Community 435"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/pick_latest_stable
+  - community/Community_435
 ---
 
 # True when ``version`` is a shippable release rather than a pre-release.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[is_stable()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/pick_latest_stable
+#graphify/rationale #graphify/EXTRACTED #community/Community_435

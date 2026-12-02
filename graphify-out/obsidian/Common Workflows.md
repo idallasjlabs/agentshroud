@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "OpenClaw Workspace Usage Guide"
+community: "Community 169"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Workspace_Usage_Guide
+  - community/Community_169
 ---
 
 # Common Workflows
@@ -19,4 +19,4 @@ tags:
 - [[Workflow 4 Bulk File Operations]] - `contains` [EXTRACTED]
 - [[Workflow 5 Interactive Editing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_169

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill value-stream-mapping_2]] - document - .cursor/agents/i-value-stream-mapping.md
-- [[i-value-stream-mapping_1]] - document - .cursor/agents/i-value-stream-mapping.md
+- [[Skill cd_4]] - document - .github/agents/i-cd.agent.md
+- [[i-cd.agent]] - document - .github/agents/i-cd.agent.md
 
 ## Live Query (requires Dataview plugin)
 

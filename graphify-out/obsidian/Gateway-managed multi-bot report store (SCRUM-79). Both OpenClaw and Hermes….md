@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/report_store.py"
 type: "rationale"
-community: "test_report_store.py"
+community: "Community 1491"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_report_storepy
+  - community/Community_1491
 ---
 
 # Gateway-managed multi-bot report store (SCRUM-79). Both OpenClaw and Hermes…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[report_store.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_report_storepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1491

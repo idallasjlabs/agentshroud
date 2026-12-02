@@ -1,17 +1,22 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
 type: "document"
-community: "Security Architecture"
-location: "L189"
+community: "Community 314"
+location: "L227"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_314
 ---
 
 # Best Practices
 
 ## Connections
-- [[Secrets Management]] - `contains` [EXTRACTED]
+- [[1. Always Specify Risk Level_1]] - `contains` [EXTRACTED]
+- [[2. Use Allowlisting Liberally_1]] - `contains` [EXTRACTED]
+- [[3. Take Screenshots for Audit Trail_1]] - `contains` [EXTRACTED]
+- [[4. Handle CAPTCHAs Gracefully_1]] - `contains` [EXTRACTED]
+- [[5. Never Extract Credentials_1]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_314

@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 684"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_684
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[dot-agentsagentssocrates]] - `contains` [EXTRACTED]
+- [[.agentsagentssocrates]] - `contains` [EXTRACTED]
 - [[Dialogue Techniques_1]] - `contains` [EXTRACTED]
 - [[ElevenLabs v3 Audio Tags_1]] - `contains` [EXTRACTED]
 - [[Input Requirements_69]] - `contains` [EXTRACTED]
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines_1]] - `contains` [EXTRACTED]
-- [[Output Format_111]] - `contains` [EXTRACTED]
+- [[Output Format_103]] - `contains` [EXTRACTED]
 - [[Persona_53]] - `contains` [EXTRACTED]
 - [[Quality Checklist_61]] - `contains` [EXTRACTED]
 - [[Role_271]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[System Prompt_53]] - `contains` [EXTRACTED]
 - [[User Prompt Template_21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_684

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "middleware.py"
+community: "Community 714"
 location: "L206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_714
 ---
 
 # Test PII detection in memory content.
 
 ## Connections
-- [[dot-test_pii_detection()]] - `rationale_for` [EXTRACTED]
+- [[.test_pii_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_714

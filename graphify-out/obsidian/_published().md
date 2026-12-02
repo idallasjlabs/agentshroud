@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 108"
-location: "L136"
+community: "Community 76"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_76
 ---
 
 # _published()
 
 ## Connections
-- [[Any_75]] - `references` [EXTRACTED]
+- [[Any_8]] - `references` [EXTRACTED]
 - [[Normalise a compose port (short or long syntax) to host_ippublishedtarget.]] - `rationale_for` [EXTRACTED]
 - [[check_gateway_edge_port_loopback_only()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_76

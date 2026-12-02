@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "Community 90"
 location: "55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/Community_90
 ---
 
 # _OPENCLAW_CVE_REGISTRY
@@ -16,4 +16,4 @@ tags:
 - [[test_no_entry_id_looks_like_a_cve]] - `calls` [EXTRACTED]
 - [[test_real_registry_plan_is_internally_consistent]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

@@ -1,18 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".opencode/agents/vulcan.md"
 type: "document"
-community: "Community 1564"
-location: "L31"
+community: "Community 1343"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1564
+  - community/Community_1343
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
-- [[show_notes_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1564
+#graphify/document #graphify/EXTRACTED #community/Community_1343

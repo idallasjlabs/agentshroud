@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "rationale"
-community: "ResourceGuard"
+community: "Community 362"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_362
 ---
 
 # Test handling of invalid resource types.
 
 ## Connections
-- [[dot-test_invalid_resource_type()]] - `rationale_for` [EXTRACTED]
+- [[.test_invalid_resource_type()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_362

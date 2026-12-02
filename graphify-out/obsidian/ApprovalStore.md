@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # ApprovalStore
 
 ## Connections
-- [[dot-__init__()_105]] - `references` [EXTRACTED]
-- [[dot-__init__()_106]] - `method` [EXTRACTED]
-- [[dot-close()_10]] - `method` [EXTRACTED]
-- [[dot-initialize()_2]] - `method` [EXTRACTED]
-- [[dot-load_all()]] - `method` [EXTRACTED]
-- [[dot-load_pending()]] - `method` [EXTRACTED]
-- [[dot-save()_1]] - `method` [EXTRACTED]
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
-- [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
-- [[dot-test_store_persists_across_reopen()]] - `calls` [EXTRACTED]
-- [[dot-update_status()]] - `method` [EXTRACTED]
+- [[.__init__()_104]] - `references` [EXTRACTED]
+- [[.__init__()_105]] - `method` [EXTRACTED]
+- [[.close()_9]] - `method` [EXTRACTED]
+- [[.initialize()_2]] - `method` [EXTRACTED]
+- [[.load_all()]] - `method` [EXTRACTED]
+- [[.load_pending()]] - `method` [EXTRACTED]
+- [[.save()_1]] - `method` [EXTRACTED]
+- [[.test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
+- [[.test_restore_pending_items()]] - `calls` [EXTRACTED]
+- [[.test_store_persists_across_reopen()]] - `calls` [EXTRACTED]
+- [[.update_status()]] - `method` [EXTRACTED]
 - [[ApprovalQueueItem]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[SQLite-backed persistence for approval queue items.]] - `rationale_for` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_0

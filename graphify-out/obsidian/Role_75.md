@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-mcpm.md"
 type: "document"
-community: "Available MCP Servers"
+community: "Community 1257"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_1257
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_1257

@@ -1,16 +1,13 @@
 ---
 source_file: "docs/index.html"
 type: "concept"
-community: "upgrade-2026-10-12.md"
+community: "Community 2593"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/upgrade-2026-10-12md
+  - graphify/EXTRACTED
+  - community/Community_2593
 ---
 
 # Features: Prompt Injection Defense, PII Sanitization, Egress Filtering, Human-in-the-Loop, IEC 62443
 
-## Connections
-- [[Presidio PII detection deps (analyzeranonymizerspacy)]] - `conceptually_related_to` [INFERRED]
-
-#graphify/concept #graphify/INFERRED #community/upgrade-2026-10-12md
+#graphify/concept #graphify/EXTRACTED #community/Community_2593

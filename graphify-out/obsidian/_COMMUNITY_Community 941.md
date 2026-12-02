@@ -1,24 +1,27 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 941
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
-- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
-- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
+- [[._rewrite_known_runtime_errors()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_rewrite_known_runtime_errors_accepts_hyphen_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_accepts_underscore_delimiter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_handles_non_string_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_cannot_to_access_variant()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_healthcheck_skill_sandbox_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_http_status_without_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_memory_embedding_provider_error()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_matches_no_response_generated_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_requires_skill_marker_for_healthcheck_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_rewrite_known_runtime_errors_returns_none_for_unrelated_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Map recurring runtimeprovider failures to deterministic operator guidance.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestRuntimeRewriteHelpers]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for deterministic runtime error rewrite helper behavior.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[TestEgressSSRF]] - degree 28, connects to 8 communities
-- [[.setup_method()_33]] - degree 3, connects to 2 communities
+- [[TestRuntimeRewriteHelpers]] - degree 13, connects to 2 communities
+- [[._rewrite_known_runtime_errors()]] - degree 13, connects to 2 communities

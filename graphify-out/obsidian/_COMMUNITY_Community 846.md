@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 846
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[A stalemismatched If-None-Match must serve the full new binary (200).]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Authenticated request but no firmware on disk → 404 (not a 500empty 200).]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Empty allowlist = OTA un-gated any non-empty token is accepted (200).]] - rationale - gateway/tests/test_voice_gateway.py
-- [[GET firmwarebin token gate, 200 + quoted SHA-256 ETag, HEAD ETag parity.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[If-None-Match equal to the current ETag → 304 with no body.      This is the who]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Wire the firmwarebin route to a fake binary + a fixed OTA token allowlist.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_fw_client()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_firmware_bin_304_on_matching_if_none_match()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_firmware_bin_404_when_absent()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_firmware_bin_auth_and_etag()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_firmware_bin_stale_if_none_match_returns_body()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_firmware_bin_ungated_when_allowlist_empty()]] - code - gateway/tests/test_voice_gateway.py
+- [[One Claw Tied Behind Your Back Security Framework]] - concept - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Browser — Secure Browser Automation (README)]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Browser — Secure Browser Automation (SKILL)]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[SecureBrowser Security Configuration (config.yaml)]] - document - docker/config/hermes/skills/i-browser/config.yaml
+- [[SecureBrowser._domain_matches()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser._init_browser()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser._load_config()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser._log_action()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser._log_security_event()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser._take_screenshot()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser._validate_url()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser.click()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser.extract()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser.fill_field()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[SecureBrowser.navigate()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +30,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_846
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 46]]
-
-## Top bridge nodes
-- [[_fw_client()]] - degree 7, connects to 1 community
-- [[test_firmware_bin_auth_and_etag()]] - degree 3, connects to 1 community
-- [[test_firmware_bin_304_on_matching_if_none_match()]] - degree 3, connects to 1 community
-- [[test_firmware_bin_stale_if_none_match_returns_body()]] - degree 3, connects to 1 community
-- [[test_firmware_bin_404_when_absent()]] - degree 3, connects to 1 community

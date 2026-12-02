@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1638
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Badge Icon 180x180]] - image - branding/logos/variants/badge-180x180.png
+- [[.agentsskillsi-crREADME]] - document - .agents/skills/i-cr/README.md
+- [[Code Review (CR)]] - document - .agents/skills/i-cr/README.md
+- [[Purpose_104]] - document - .agents/skills/i-cr/README.md
+- [[Related Skills_34]] - document - .agents/skills/i-cr/README.md
+- [[Usage_44]] - document - .agents/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 location: "L496"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/wakewordc
+  - graphify/INFERRED
+  - community/Community_173
 ---
 
 # wakeword_agent_index()
@@ -15,4 +15,4 @@ tags:
 - [[voice_task()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wakewordc
+#graphify/code #graphify/INFERRED #community/Community_173

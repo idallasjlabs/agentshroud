@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT_2026-10-16_conduit-outage.md"
 type: "document"
-community: "Community 849"
+community: "Community 465"
 location: "L378"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_849
+  - community/Community_465
 ---
 
 # Morning verification + Sunday-upgrade prep (dev, 09:15–10:15 EDT, 2026-10-16)
@@ -24,4 +24,4 @@ tags:
 - [[Verified working (dev side)]] - `contains` [EXTRACTED]
 - [[lazydocker leak recurred (0913–0946 EDT) — found during the first dry run]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_849
+#graphify/document #graphify/EXTRACTED #community/Community_465

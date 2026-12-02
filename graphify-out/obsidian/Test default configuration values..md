@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "ApprovalHardeningConfig"
+community: "Community 1017"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalHardeningConfig
+  - community/Community_1017
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[dot-test_default_config()]] - `rationale_for` [EXTRACTED]
+- [[.test_default_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardeningConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_1017

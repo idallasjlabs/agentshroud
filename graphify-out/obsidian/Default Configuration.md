@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Step 5: Configure Ports"
+community: "Community 1859"
 location: "L314"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step_5_Configure_Ports
+  - community/Community_1859
 ---
 
 # Default Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 5 Configure Ports]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step_5_Configure_Ports
+#graphify/document #graphify/EXTRACTED #community/Community_1859

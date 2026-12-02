@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 319
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Guardrails_35]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Invocation_21]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Jira ticket — every development batch gets one_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Mode A — Single task_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Mode B — Comprehensive review sweep_15]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Reviewers and fixer available to you_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Role_239]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[SKILL_112]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_6]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 1 — One branch + worktree for the whole sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 1 — Sync and confirm clean state_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 10 — Notify the owner_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 11 — Merge (only on explicit owner instruction)_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 12 — Clean up_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 2 — Create a branch + worktree_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 2 — Work through directories one at a time_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 2b — Create the Jira ticket_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 3 — After the last directory (or a natural stopping point)_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 3 — Write and edit code_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 4 — Test and lint_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 5 — Multi-LLM review_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 6 — Build and validate containers_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 7 — Update documentation and website_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 8 — Update the knowledge graph_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 9 — Push and open the PR_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Step 9b — Update the Jira ticket with the PR link_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
-- [[Tools you have for this workflow_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[1. Re-enable Seccomp Profiles]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[2. Enable Read-Only Filesystem]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[3. Remove NET_RAW Capability]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[4. Disable mDNSBonjour Broadcasting]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[5. Set DM Policy to Allowlist]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[AgentShroud Security Value Proposition - REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[AgentShroud Security Value Proposition - Revised]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Bottom Line (Corrected)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Create scan.sh Script]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Critical Context (What I Missed)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Immediate Action Plan (Phase 3A - Completion)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Immediate Next Steps (This Session)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[NOTHING is over-engineered. Everything has a purpose.]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[OpenSCAP & IEC 62443 Compliance - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 1 Fix Broken Security (CRITICAL)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 2 Add OpenSCAP Scanning (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 3 Create IEC 62443 Compliance Matrix (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 4 Create Security Verification Script (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Read-Only Filesystem - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Revised Assessment Nothing is Over-Engineered]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Revised Threat Model]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[SECURITY_VALUE_PROPOSITION_REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 1 Multi-User Bot Access]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 2 External Hosting (AWSGCP)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 3 Prompt Injection → System Compromise]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 4 Supply Chain Attack (Malicious Skill)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Seccomp Profiles - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[This is NOT a Personal Tool]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Ultra-Conservative Credential Policy - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[What's Actually Over-Engineered (Revised Answer)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +45,10 @@ members: 27
 TABLE source_file, type FROM #community/Community_319
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 999]]
+- 1 edge to [[_COMMUNITY_Community 508]]
+
+## Top bridge nodes
+- [[AgentShroud Security Value Proposition - Revised]] - degree 9, connects to 2 communities

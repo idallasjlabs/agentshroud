@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "TestPresidioPathContract"
+community: "Community 1101"
 location: "L200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPresidioPathContract
+  - community/Community_1101
 ---
 
 # Exercise the Presidio detection path with an injected fake analyzer. The real…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPresidioPathContract]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPresidioPathContract
+#graphify/rationale #graphify/EXTRACTED #community/Community_1101

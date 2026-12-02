@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Community 5"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_5
 ---
 
 # Get all users with a specific role.
 
 ## Connections
-- [[dot-get_users_by_role()]] - `rationale_for` [EXTRACTED]
+- [[.get_users_by_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

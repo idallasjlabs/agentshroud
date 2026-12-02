@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
 type: "document"
-community: "prompt_guard.py"
+community: "Community 748"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_748
 ---
 
 # PromptGuard._check_unicode_tricks(text)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/document #graphify/EXTRACTED #community/Community_748

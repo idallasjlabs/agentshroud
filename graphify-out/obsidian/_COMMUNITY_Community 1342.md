@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1342
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[additionalProperties_1]] - code - config/inbound-edge/schema.json
-- [[auth]] - code - config/inbound-edge/schema.json
-- [[dynamic_registration]] - code - config/inbound-edge/schema.json
-- [[oauth]] - code - config/inbound-edge/schema.json
-- [[properties_1]] - code - config/inbound-edge/schema.json
-- [[required_1]] - code - config/inbound-edge/schema.json
-- [[static_bearer]] - code - config/inbound-edge/schema.json
-- [[type_7]] - code - config/inbound-edge/schema.json
-- [[type_8]] - code - config/inbound-edge/schema.json
-- [[type_9]] - code - config/inbound-edge/schema.json
-- [[type_11]] - code - config/inbound-edge/schema.json
+- [[.opencodeagentsi-pr]] - document - .opencode/agents/i-pr.md
+- [[Constraints_5]] - document - .opencode/agents/i-pr.md
+- [[Content Requirements_5]] - document - .opencode/agents/i-pr.md
+- [[Header_5]] - document - .opencode/agents/i-pr.md
+- [[Objective_5]] - document - .opencode/agents/i-pr.md
+- [[Role_92]] - document - .opencode/agents/i-pr.md
+- [[Safety_6]] - document - .opencode/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator_5]] - document - .opencode/agents/i-pr.md
+- [[Technical Detail_5]] - document - .opencode/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +24,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1342
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1139]]
-- 1 edge to [[_COMMUNITY_Community 1552]]
-
-## Top bridge nodes
-- [[auth]] - degree 5, connects to 1 community
-- [[properties_1]] - degree 5, connects to 1 community

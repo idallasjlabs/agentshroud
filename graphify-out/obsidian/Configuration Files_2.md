@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Configuration Files"
+community: "Community 2028"
 location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Configuration_Files
+  - community/Community_2028
 ---
 
 # Configuration Files
@@ -16,4 +16,4 @@ tags:
 - [[MCP Servers]] - `contains` [EXTRACTED]
 - [[User-Level Config]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Configuration_Files
+#graphify/document #graphify/EXTRACTED #community/Community_2028

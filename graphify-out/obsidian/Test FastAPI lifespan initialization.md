@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "test_main_simple.py"
+community: "Community 1"
 location: "L286"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Community_1
 ---
 
 # Test FastAPI lifespan initialization
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_lifespan_initialization()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

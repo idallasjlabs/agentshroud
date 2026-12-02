@@ -1,11 +1,11 @@
 ---
 source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
 type: "document"
-community: "All Environment Variables"
+community: "Community 777"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/All_Environment_Variables
+  - community/Community_777
 ---
 
 # All Environment Variables (reference)
@@ -15,4 +15,4 @@ tags:
 - [[Dockerfile — Gateway]] - `shares_data_with` [EXTRACTED]
 - [[Startup Sequence_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/All_Environment_Variables
+#graphify/document #graphify/EXTRACTED #community/Community_777

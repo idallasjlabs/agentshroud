@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/collaborator_greeter.py"
 type: "code"
-community: "test_collaborator_greeter.py"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_greeterpy
+  - community/Community_2
 ---
 
 # collaborator_greeter.py
@@ -18,4 +18,4 @@ tags:
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[test_collaborator_greeter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy
+#graphify/code #graphify/EXTRACTED #community/Community_2

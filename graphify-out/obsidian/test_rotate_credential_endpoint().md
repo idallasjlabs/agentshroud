@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "TestKeyRotationWorkflow"
+community: "Community 23"
 location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotationWorkflow
+  - community/Community_23
 ---
 
 # test_rotate_credential_endpoint()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio_52]] - `references` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotationWorkflow
+#graphify/code #graphify/EXTRACTED #community/Community_23

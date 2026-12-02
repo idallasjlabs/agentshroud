@@ -1,67 +1,47 @@
 ---
 type: community
-members: 54
+members: 34
 ---
 
 # Community 225
 
-**Members:** 54 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[._run()]] - code - gateway/runtime/engine.py
-- [[.build()_2]] - code - gateway/runtime/engine.py
-- [[.compose_down()_2]] - code - gateway/runtime/engine.py
-- [[.compose_up()_2]] - code - gateway/runtime/engine.py
-- [[.effective_rootless()]] - code - gateway/runtime/config.py
-- [[.exec()_2]] - code - gateway/runtime/engine.py
-- [[.health_check()_4]] - code - gateway/runtime/engine.py
-- [[.inspect()_2]] - code - gateway/runtime/engine.py
-- [[.logs()_2]] - code - gateway/runtime/engine.py
-- [[.network_create()_2]] - code - gateway/runtime/engine.py
-- [[.network_rm()_2]] - code - gateway/runtime/engine.py
-- [[.pause()_2]] - code - gateway/runtime/engine.py
-- [[.pull()_2]] - code - gateway/runtime/engine.py
-- [[.push()_2]] - code - gateway/runtime/engine.py
-- [[.rm()_2]] - code - gateway/runtime/engine.py
-- [[.stop()_7]] - code - gateway/runtime/engine.py
-- [[.test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_effective_rootless_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
-- [[.unpause()_2]] - code - gateway/runtime/engine.py
-- [[.volume_create()_2]] - code - gateway/runtime/engine.py
-- [[.volume_rm()_2]] - code - gateway/runtime/engine.py
-- [[ABC]] - code
-- [[Any_37]] - code - gateway/runtime/engine.py
-- [[Bring up services from a compose file.]] - rationale - gateway/runtime/engine.py
-- [[Build an image. Returns the image idtag.]] - rationale - gateway/runtime/engine.py
-- [[CompletedProcess]] - code - gateway/runtime/engine.py
-- [[Configuration for container runtime selection and behavior.      Loaded from env]] - rationale - gateway/runtime/config.py
-- [[ContainerEngine_2]] - code - gateway/runtime/engine.py
-- [[Execute a command inside a running container.]] - rationale - gateway/runtime/engine.py
-- [[Pull an image from a registry.]] - rationale - gateway/runtime/engine.py
-- [[Push an image to a registry.]] - rationale - gateway/runtime/engine.py
-- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
-- [[Retrieve container logs.]] - rationale - gateway/runtime/engine.py
-- [[Return True if the runtime is available and responsive.]] - rationale - gateway/runtime/engine.py
-- [[Return detailed container metadata.]] - rationale - gateway/runtime/engine.py
-- [[Run a CLI command and return the result.]] - rationale - gateway/runtime/engine.py
-- [[RuntimeConfig]] - code - gateway/runtime/config.py
-- [[Start a container. Returns container id.]] - rationale - gateway/runtime/engine.py
-- [[Stop a running container.]] - rationale - gateway/runtime/engine.py
-- [[Tear down services from a compose file.]] - rationale - gateway/runtime/engine.py
-- [[TestRuntimeConfig]] - code - gateway/tests/test_runtime_engines.py
-- [[Unified interface for container runtimes (Docker  Podman  Apple Containers).]] - rationale - gateway/runtime/engine.py
-- [[__init__.py_9]] - code - gateway/runtime/__init__.py
-- [[apple_engine.py]] - code - gateway/runtime/apple_engine.py
-- [[compose_generator.py]] - code - gateway/runtime/compose_generator.py
-- [[config.py_1]] - code - gateway/runtime/config.py
-- [[docker_engine.py]] - code - gateway/runtime/docker_engine.py
-- [[engine.py]] - code - gateway/runtime/engine.py
-- [[podman_engine.py]] - code - gateway/runtime/podman_engine.py
-- [[security.py]] - code - gateway/runtime/security.py
+- [[AgentShroud Recovery Plan v0.4.0 (Partial)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[AgentShroud White Paper (HTML rendering)]] - paper - docs/papers/agentshroud-whitepaper.html
+- [[AgentShroud White Paper v1.1 (Feb 2026)]] - paper - docs/papers/agentshroud-whitepaper.md
+- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[AgentShroud v0.7.0 Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[AgentShroud v0.7.0 — Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[ContextGuard (context window poisoning defense)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[Egress Filter  SSRF Protection]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[End-to-End Verification]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[FileSandbox (path isolation)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[GitGuard (supply-chain hook scanning)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[Kill Switch (FREEZESHUTDOWNDISCONNECT)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[Known Gaps (Documented for v0.8.0)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[MCP Proxy Layer (tool-call interception)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[P0 — Critical Path (1616 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[P1 — Active Defense (1414 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[P2 — Infrastructure (1010 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[PII Sanitizer (Presidio + regex hybrid)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[PromptGuard (Prompt Injection Defense)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[RBAC (Role-Based Access Control)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[Summary_17]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[Trust Manager  Progressive Trust System]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[Verdict ✅ CONDITIONAL GO]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Wazuh CVE-2025-24016 (CVSS 9.9 RCE)]] - concept - docs/papers/agentshroud-whitepaper.md
+- [[XMLFunction-Call Leak Filter]] - concept - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[enforcement-audit-v0.7.0]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[v0.8.0 Feature Interactive Egress Firewall + Observatory Mode]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[voice-gateway service (ESP32 voice terminal backend)]] - concept - docs/integrations/voice-terminal-esp32-s3.md
+- [[⚠️ Warning ContextGuard Enforcement]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[⚠️ Warning SecurityPipeline]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[⚠️ Warning killswitch.sh Path]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[⚠️ Warnings]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,19 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 240]]
-- 6 edges to [[_COMMUNITY_Community 203]]
-- 6 edges to [[_COMMUNITY_Community 372]]
-- 6 edges to [[_COMMUNITY_Community 250]]
-- 6 edges to [[_COMMUNITY_Community 743]]
-- 5 edges to [[_COMMUNITY_Community 918]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 236]]
+- 11 edges to [[_COMMUNITY_Community 193]]
+- 2 edges to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[ContainerEngine_2]] - degree 36, connects to 5 communities
-- [[TestRuntimeConfig]] - degree 12, connects to 4 communities
-- [[__init__.py_9]] - degree 10, connects to 4 communities
-- [[RuntimeConfig]] - degree 13, connects to 3 communities
-- [[security.py]] - degree 13, connects to 3 communities
+- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 1 community
+- [[AgentShroud White Paper v1.1 (Feb 2026)]] - degree 12, connects to 1 community
+- [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - degree 11, connects to 1 community
+- [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "Community 5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/Community_5
 ---
 
 # fixture
@@ -17,4 +17,4 @@ tags:
 - [[rbac()_5]] - `references` [EXTRACTED]
 - [[teams()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/Community_5

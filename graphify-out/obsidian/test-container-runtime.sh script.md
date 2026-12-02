@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-container-runtime.sh"
 type: "code"
-community: "test-container-runtime.sh"
+community: "Community 1777"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-container-runtimesh
+  - community/Community_1777
 ---
 
 # test-container-runtime.sh script
@@ -17,4 +17,4 @@ tags:
 - [[run_detect()]] - `calls` [EXTRACTED]
 - [[test-container-runtime.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-container-runtimesh
+#graphify/code #graphify/EXTRACTED #community/Community_1777

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_hermes_model_resolver.py"
+community: "Community 104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_model_resolverpy
+  - community/Community_104
 ---
 
 # parametrize
@@ -14,4 +14,4 @@ tags:
 - [[test_provider_for_model()]] - `references` [EXTRACTED]
 - [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy
+#graphify/code #graphify/EXTRACTED #community/Community_104

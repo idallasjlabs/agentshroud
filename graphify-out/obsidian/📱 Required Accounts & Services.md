@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "📱 Required Accounts & Services"
+community: "Community 1347"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_Required_Accounts__Services
+  - community/Community_1347
 ---
 
 # 📱 Required Accounts & Services
@@ -20,4 +20,4 @@ tags:
 - [[6. Anthropic Account (Claude API)]] - `contains` [EXTRACTED]
 - [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_Required_Accounts__Services
+#graphify/document #graphify/EXTRACTED #community/Community_1347

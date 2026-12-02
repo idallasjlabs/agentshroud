@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 41"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_24
 ---
 
 # test_edge_service_routes.py
@@ -15,7 +15,7 @@ tags:
 - [[EdgeGuard]] - `imports` [EXTRACTED]
 - [[EdgeSettings]] - `imports` [EXTRACTED]
 - [[GatewayBackedProvider]] - `imports` [EXTRACTED]
-- [[GatewayClient_1]] - `imports` [EXTRACTED]
+- [[GatewayClient]] - `imports` [EXTRACTED]
 - [[GatewayError]] - `imports` [EXTRACTED]
 - [[OAuthFailure]] - `imports` [EXTRACTED]
 - [[PIIConfig]] - `imports` [EXTRACTED]
@@ -23,12 +23,17 @@ tags:
 - [[Raises]] - `contains` [EXTRACTED]
 - [[_app_state()_1]] - `contains` [EXTRACTED]
 - [[_err()]] - `contains` [EXTRACTED]
-- [[_post()_1]] - `contains` [EXTRACTED]
+- [[_post()]] - `contains` [EXTRACTED]
 - [[_provider()]] - `contains` [EXTRACTED]
 - [[_rpc_app()]] - `contains` [EXTRACTED]
 - [[create_app()]] - `imports` [EXTRACTED]
 - [[descriptors.py]] - `imports_from` [EXTRACTED]
+- [[edge_jwt.py]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[generate_signing_key_pem()]] - `imports` [EXTRACTED]
+- [[httpx]] - `imports` [EXTRACTED]
+- [[oauth_service.py]] - `imports_from` [EXTRACTED]
+- [[routes.py]] - `imports_from` [EXTRACTED]
 - [[secrets_dir()_1]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports_from` [EXTRACTED]
 - [[settings_from_env()]] - `imports` [EXTRACTED]
@@ -56,4 +61,4 @@ tags:
 - [[test_unreadable_public_key_refuses()]] - `contains` [EXTRACTED]
 - [[test_unsigned_descriptors_refuse()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "prompt_guard.py"
+community: "Community 6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_6
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThreatAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_6

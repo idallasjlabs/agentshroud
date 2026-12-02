@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h"
 type: "code"
-community: "test_wakeword_state/stubs/freertos/FreeRTOS.h"
+community: "Community 1572"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_wakeword_state/stubs/freertos/FreeRTOSh
+  - community/Community_1572
 ---
 
 # vTaskDelay()
@@ -15,4 +15,4 @@ tags:
 - [[TickType_t_3]] - `references` [EXTRACTED]
 - [[test_wakeword_statestubsfreertostask.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_wakeword_state/stubs/freertos/FreeRTOSh
+#graphify/code #graphify/EXTRACTED #community/Community_1572

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "rationale"
-community: "GroupWorkspaceManager"
+community: "Community 65"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/Community_65
 ---
 
 # TDD — SCRUM-67 WS-A: Group workspace manager. Enforces that a Telegram GROUP…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_group_workspace_manager.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_65

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "rationale"
-community: "telegram_proxy.py"
+community: "Community 13"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Community_13
 ---
 
 # Format detailed info for a single group.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[format_group_info()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

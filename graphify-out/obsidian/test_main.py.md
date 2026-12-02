@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/test_main.py"
 type: "code"
-community: "test_main.py"
+community: "Community 63"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mainpy
+  - community/Community_63
 ---
 
 # test_main.py
@@ -23,4 +23,4 @@ tags:
 - [[app()_1]] - `contains` [EXTRACTED]
 - [[client()_9]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_63

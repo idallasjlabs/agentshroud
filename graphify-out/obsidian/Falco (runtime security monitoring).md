@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/__init__.py"
 type: "concept"
-community: "Falco (runtime security monitoring)"
+community: "Community 2452"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Falco_runtime_security_monitoring
+  - community/Community_2452
 ---
 
 # Falco (runtime security monitoring)
 
-#graphify/concept #graphify/EXTRACTED #community/Falco_runtime_security_monitoring
+#graphify/concept #graphify/EXTRACTED #community/Community_2452

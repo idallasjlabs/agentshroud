@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1461
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[i-incident-response SKILL (stub)]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
-- [[i-kaizen SKILL (stub)]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
+- [[_count_recent_restarts()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_log()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_read_last_alert_epoch()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_telegram_alert()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_write_last_alert_epoch()]] - code - docker/bots/hermes/crashwatch.sh
+- [[crashwatch.sh]] - code - docker/bots/hermes/crashwatch.sh
+- [[crashwatch.sh script]] - code - docker/bots/hermes/crashwatch.sh
 
 ## Live Query (requires Dataview plugin)
 

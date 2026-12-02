@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 668"
 location: "L466"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_668
 ---
 
 # Input normalization should strip zero-width obfuscation before guards run.
 
 ## Connections
-- [[dot-test_middleware_normalizes_invisible_unicode()]] - `rationale_for` [EXTRACTED]
+- [[.test_middleware_normalizes_invisible_unicode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_668

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1646
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud LinkedIn Banner]] - image - branding/social/linkedin-banner-1584x396.png
+- [[Purpose_109]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Related Skills_39]] - document - .agents/skills/mac-app-discovery/README.md
+- [[Usage_49]] - document - .agents/skills/mac-app-discovery/README.md
+- [[mac-app-discoveryREADME]] - document - .agents/skills/mac-app-discovery/README.md
+- [[macOS System Administrator (MAC)]] - document - .agents/skills/mac-app-discovery/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "Community 274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/Community_274
 ---
 
 # Enum
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
-- [[group_rbac.py]] - `imports_from` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
+- [[web_content_scanner.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/Community_274

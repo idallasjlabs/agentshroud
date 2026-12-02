@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 1203
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CLAUDE_1]] - document - CLAUDE.md
-- [[CLAUDE_2]] - document - CLAUDE.md
-- [[Guidance for Claude Code (claude.aicode) when working in this repository._1]] - document - CLAUDE.md
-- [[Keep actions deterministic, minimal, and aligned with how this repo is actually run._1]] - document - CLAUDE.md
-- [[Stale Repository-Context Description in COPILOT_CLI_SETUP]] - rationale - .github/COPILOT_CLI_SETUP.md
-- [[These instructions are authoritative. Follow them strictly._1]] - document - CLAUDE.md
+- [[.cursoragentsi-data]] - document - .cursor/agents/i-data.md
+- [[1. Schema Validation_1]] - document - .cursor/agents/i-data.md
+- [[2. Partition Coverage_1]] - document - .cursor/agents/i-data.md
+- [[3. Data Quality Checks_1]] - document - .cursor/agents/i-data.md
+- [[4. Cross-Site Comparison_1]] - document - .cursor/agents/i-data.md
+- [[Critical Cost Control_1]] - document - .cursor/agents/i-data.md
+- [[Role_65]] - document - .cursor/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)_1]] - document - .cursor/agents/i-data.md
+- [[Test Data Validation Pattern_1]] - document - .cursor/agents/i-data.md
+- [[Validation Layers_1]] - document - .cursor/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1203
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1173]]
-- 1 edge to [[_COMMUNITY_Community 1051]]
-- 1 edge to [[_COMMUNITY_Community 695]]
-
-## Top bridge nodes
-- [[CLAUDE_1]] - degree 8, connects to 3 communities

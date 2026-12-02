@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-vulcan.agent.md"
+source_file: ".github/agents/i-hermes.agent.md"
 type: "document"
-community: "Community 1954"
+community: "Community 1424"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1954
+  - community/Community_1424
 ---
 
 # Output Format
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1954
+#graphify/document #graphify/EXTRACTED #community/Community_1424

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2112
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_17]] - document - .github/agents/i-data-ai-ot.agent.md
-- [[Testing types owned (priority order)_17]] - document - .github/agents/i-data-ai-ot.agent.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_2]] - document - .github/agents/i-data-ai-ot.agent.md
-- [[i-data-ai-ot.agent]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[.cursoragentsi-scrum]] - document - .cursor/agents/i-scrum.md
+- [[Skill scrum_3]] - document - .cursor/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

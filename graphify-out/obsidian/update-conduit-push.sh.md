@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/update-conduit-push.sh"
 type: "code"
-community: "update-conduit-push.sh"
+community: "Community 1052"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update-conduit-pushsh
+  - community/Community_1052
 ---
 
 # update-conduit-push.sh
 
 ## Connections
-- [[die()_3]] - `defines` [EXTRACTED]
+- [[die()_2]] - `defines` [EXTRACTED]
 - [[install_ref()]] - `defines` [EXTRACTED]
 - [[installed_ref()]] - `defines` [EXTRACTED]
 - [[installed_status()]] - `defines` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[say()_1]] - `defines` [EXTRACTED]
 - [[update-conduit-push.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update-conduit-pushsh
+#graphify/code #graphify/EXTRACTED #community/Community_1052

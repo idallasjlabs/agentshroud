@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mcpm-aws-profile.md"
+source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
 type: "document"
-community: "Community 202"
-location: "L71"
+community: "Community 214"
+location: "L75"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_214
 ---
 
 # Option 1: Interactive Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Configure New Profile_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Community_214

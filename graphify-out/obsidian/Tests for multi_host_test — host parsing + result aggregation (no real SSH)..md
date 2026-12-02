@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "rationale"
-community: "test_multi_host_test.py"
+community: "Community 877"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_multi_host_testpy
+  - community/Community_877
 ---
 
 # Tests for multi_host_test — host parsing + result aggregation (no real SSH).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_multi_host_test.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_multi_host_testpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_877

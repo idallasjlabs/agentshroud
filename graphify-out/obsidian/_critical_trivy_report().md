@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "get_trivy_image_summaries"
+community: "Community 516"
 location: "L1063"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_trivy_image_summaries
+  - community/Community_516
 ---
 
 # _critical_trivy_report()
 
 ## Connections
-- [[dot-test_critical_report_status_is_critical()]] - `calls` [EXTRACTED]
-- [[Any_74]] - `references` [EXTRACTED]
+- [[.test_critical_report_status_is_critical()]] - `calls` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
 - [[_clean_trivy_report()]] - `calls` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_trivy_image_summaries
+#graphify/code #graphify/EXTRACTED #community/Community_516

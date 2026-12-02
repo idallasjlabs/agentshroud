@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/tailscale-serve.sh"
 type: "code"
-community: "tailscale-serve.sh"
+community: "Community 889"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tailscale-servesh
+  - community/Community_889
 ---
 
 # tailscale-serve.sh
@@ -26,4 +26,4 @@ tags:
 - [[hermes-dashboard-relay container (9119 Tailscale bypass of gateway)]] - `references` [EXTRACTED]
 - [[tailscale-serve.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tailscale-servesh
+#graphify/code #graphify/EXTRACTED #community/Community_889

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "mock_stream"
+community: "Community 403"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/Community_403
 ---
 
 # _mock_llm_stream_resp()
@@ -22,4 +22,4 @@ tags:
 - [[mock_stream()_13]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/Community_403

@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "Community 126"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_126
 ---
 
 # Check if domain matches pattern (supports wildcards)
 
 ## Connections
-- [[dot-_domain_matches()]] - `rationale_for` [EXTRACTED]
+- [[._domain_matches()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/Community_126

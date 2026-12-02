@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 616
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Allowlist Behavior]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Audit Log]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Configuration (DNSFilterConfig)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[DNSFilter._detect_tunneling(domain)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[DNSFilter.check(domain, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[EntropyCalculator.shannon_entropy(s)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Function Details_32]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Key Classes  Functions_35]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Mode Enforce vs Monitor_4]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Purpose_153]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Related_39]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Responsibilities_37]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Threat Model_8]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[dns_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[dns_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Base-Image Change Flagged For Decision, Not Attempted]] - rationale - docs/security/cve-mitigation-matrix.md
+- [[Currently Unmitigable Residual Class]] - rationale - docs/security/cve-mitigation-matrix.md
+- [[Dev-Side Copy of the 2026-09-06 Report]] - document - reports/upgrade-2026-09-06-dev.md
+- [[DevProd Mapping Keyed Off $USER via scriptsasb]] - rationale - reports/upgrade-2026-09-06.md
+- [[Governed Voice Path (device to gateway to Hermes)]] - concept - firmware/voice-terminal/SETUP.md
+- [[Hermes BLOCKED — A2A Config Key Stripped On Boot]] - rationale - reports/upgrade-2026-09-14.md
+- [[Hermes Vendored-Base Residual (upstream-owned)]] - rationale - docs/security/cve-mitigation-matrix.md
+- [[One-Cause-Per-Failure Bring-Up Order]] - rationale - firmware/voice-terminal/SETUP.md
+- [[OpenClaw BLOCKED — nodesqlite NUL Truncation]] - rationale - reports/upgrade-2026-09-14.md
+- [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - concept - reports/upgrade-2026-09-14.md
+- [[Reachability Context (cap_drop ALL, isolated network)]] - rationale - docs/security/cve-mitigation-matrix.md
+- [[Spoken High-Risk Command Approval Pause]] - rationale - firmware/voice-terminal/SETUP.md
+- [[Sunday Upgrade 2026-09-06 (dev-only scoped run)]] - document - reports/upgrade-2026-09-06.md
+- [[Sunday Upgrade 2026-09-14 (dev)]] - document - reports/upgrade-2026-09-14.md
+- [[Tailscale Funnel Exposure (supersedes on-device client)]] - rationale - firmware/voice-terminal/SETUP.md
+- [[Telegram Send-Base-URL Patch Re-Anchoring]] - rationale - reports/upgrade-2026-09-14.md
+- [[Two-Terminal-State Finding Taxonomy]] - rationale - docs/security/cve-mitigation-matrix.md
+- [[Voice Gateway Service (STTTTS on marvin)]] - concept - firmware/voice-terminal/SETUP.md
+- [[Voice-Gateway Bookworm Rebase Measured And Reverted]] - rationale - reports/upgrade-2026-09-06.md
+- [[Zeroed .trivyignore (no suppressions)]] - rationale - docs/security/cve-mitigation-matrix.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +35,13 @@ members: 16
 TABLE source_file, type FROM #community/Community_616
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 237]]
+- 1 edge to [[_COMMUNITY_Community 1138]]
+
+## Top bridge nodes
+- [[Governed Voice Path (device to gateway to Hermes)]] - degree 4, connects to 1 community
+- [[Sunday Upgrade 2026-09-14 (dev)]] - degree 3, connects to 1 community
+- [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - degree 2, connects to 1 community

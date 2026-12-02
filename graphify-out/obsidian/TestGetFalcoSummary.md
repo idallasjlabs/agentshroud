@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "get_wazuh_summary"
+community: "Community 1400"
 location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_1400
 ---
 
 # TestGetFalcoSummary
 
 ## Connections
-- [[dot-test_clean_when_installed_not_running()]] - `method` [EXTRACTED]
-- [[dot-test_not_run_when_no_alert_dir()]] - `method` [EXTRACTED]
-- [[dot-test_returns_summary_for_empty_dir()]] - `method` [EXTRACTED]
+- [[.test_clean_when_installed_not_running()]] - `method` [EXTRACTED]
+- [[.test_not_run_when_no_alert_dir()]] - `method` [EXTRACTED]
+- [[.test_returns_summary_for_empty_dir()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/Community_1400

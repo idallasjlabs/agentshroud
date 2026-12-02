@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sav/README.md"
+source_file: "docker/config/hermes/skills/i-sav/README.md"
 type: "document"
-community: "Community 58"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_83
 ---
 
 # System Audit Vault
 
 ## Connections
-- [[Purpose_102]] - `contains` [EXTRACTED]
-- [[README_107]] - `contains` [EXTRACTED]
-- [[Related Skills_126]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_128]] - `contains` [EXTRACTED]
+- [[Purpose_185]] - `contains` [EXTRACTED]
+- [[Related Skills_127]] - `contains` [EXTRACTED]
+- [[Usage_143]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-savREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_83

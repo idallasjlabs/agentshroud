@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "code"
-community: "installer.py"
+community: "Community 22"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Community_22
 ---
 
 # SecurityFeature
@@ -17,4 +17,4 @@ tags:
 - [[get_missing_features()]] - `references` [EXTRACTED]
 - [[security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/Community_22

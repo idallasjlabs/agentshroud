@@ -1,65 +1,58 @@
 ---
 type: community
-members: 52
+members: 45
 ---
 
 # Community 133
 
-**Members:** 52 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[.test_1password_env_dump_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_absolute_system_path_write_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_at_limit_file_scans_normally()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_base64_exec_payload_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_binary_content_is_scanned_not_crash()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_clean_skill_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_clean_skill_tree_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_crypto_miner_indicator_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_curl_pipe_to_shell_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_empty_content_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_eval_of_decoded_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_large_opaque_base64_blob_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_line_at_out_of_range_returns_empty()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_manifest_all_tools_wildcard_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_manifest_disable_approval_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_manifest_sudo_command_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_normal_relative_import_no_false_positive()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_oversized_file_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reads_aws_credentials_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reads_env_secrets_file_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reads_ssh_private_key_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_requests_post_to_external_host_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reverse_shell_indicator_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_scan_rejects_non_string_content()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_severity_ordering()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_single_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_subprocess_shell_true_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_tree_blocks_on_any_critical()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_tree_flags_on_medium()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_urllib_urlopen_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_wget_pipe_sh_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[CompletedProcess_5]] - code - gateway/tests/test_skill_guard.py
-- [[IntEnum]] - code
-- [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - rationale - gateway/security/skill_guard.py
-- [[ScanResult_4]] - code - gateway/tests/test_skill_guard.py
-- [[Severity]] - code - gateway/security/skill_guard.py
-- [[SkillGuard_1]] - code - gateway/tests/test_skill_guard.py
-- [[TestAggregation]] - code - gateway/tests/test_skill_guard.py
-- [[TestCleanSkill]] - code - gateway/tests/test_skill_guard.py
-- [[TestExecOfDownload]] - code - gateway/tests/test_skill_guard.py
-- [[TestExfiltration]] - code - gateway/tests/test_skill_guard.py
-- [[TestKnownMalicious]] - code - gateway/tests/test_skill_guard.py
-- [[TestObfuscation]] - code - gateway/tests/test_skill_guard.py
-- [[TestOversizedUnscannable]] - code - gateway/tests/test_skill_guard.py
-- [[TestPathTraversal]] - code - gateway/tests/test_skill_guard.py
-- [[TestPrivilegeEscalation_1]] - code - gateway/tests/test_skill_guard.py
-- [[TestSecretAccess]] - code - gateway/tests/test_skill_guard.py
-- [[_finding_categories()]] - code - gateway/tests/test_skill_guard.py
-- [[gatewaysecurityskill_guard.py (SkillGuard)]] - code - gateway/security/skill_guard.py
-- [[guard()_4]] - code - gateway/tests/test_skill_guard.py
-- [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
+- [[.__init__()_79]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._classify_risk()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._domain_matches()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._init_browser()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._load_config()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._log_action()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._log_security_event()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._requires_approval()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._take_screenshot()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[._validate_url()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.click()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.close()_5]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.extract()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.fill_field()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.get_audit_log()_7]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[.navigate()_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[CLI interface for SecureBrowser_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Check if action requires approval Security Approval queue integration_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Check if domain matches pattern (supports wildcards)_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Classify action risk level Security Determines if approval is needed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Clean up browser resources_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Click an element Security Risk classification for destructive actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Enum_20]] - code
+- [[Exception_9]] - code
+- [[Extract data from page Security No credential extraction allowed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Fill a single form field Security Risk classification, approval for sensitive…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Initialize browser with security settings_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Load security configuration_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Log browser action to audit trail_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Log security-related events_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Navigate to URL Security URL validation, audit logging_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Raised when security policy is violated_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Return complete audit log_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Risk classification for browser actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[RiskLevel_4]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[Secure browser automation with enterprise controls Security guarantees - Only…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[SecureBrowser_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Security configuration for browser automation_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[SecurityConfig_4]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[SecurityError_3]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[Take screenshot and save to audit directory_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[Validate URL against allowlistblocklist Security This is the primary URL…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
+- [[main()_13]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[securebrowserscriptsbrowse.py]] - code - skills/custom/securebrowser/scripts/browse.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,22 +60,3 @@ members: 52
 TABLE source_file, type FROM #community/Community_133
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 924]]
-- 27 edges to [[_COMMUNITY_Community 281]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 710]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-
-## Top bridge nodes
-- [[IntEnum]] - degree 7, connects to 6 communities
-- [[test_skill_guard.py]] - degree 28, connects to 5 communities
-- [[SkillGuard_1]] - degree 36, connects to 2 communities
-- [[Severity]] - degree 24, connects to 2 communities
-- [[TestAggregation]] - degree 12, connects to 2 communities

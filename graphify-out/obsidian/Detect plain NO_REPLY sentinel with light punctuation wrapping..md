@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestOutboundClassifierHelpers"
+community: "Community 99"
 location: "L1126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Community_99
 ---
 
 # Detect plain NO_REPLY sentinel with light punctuation wrapping.
 
 ## Connections
-- [[dot-_is_no_reply_token()]] - `rationale_for` [EXTRACTED]
+- [[._is_no_reply_token()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_99

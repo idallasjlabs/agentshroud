@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
 type: "document"
-community: "web_config.py"
+community: "Community 1090"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_configpy
+  - community/Community_1090
 ---
 
 # Function Details
@@ -17,4 +17,4 @@ tags:
 - [[WebProxyConfig.is_domain_denied(domain)]] - `contains` [EXTRACTED]
 - [[web_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_1090

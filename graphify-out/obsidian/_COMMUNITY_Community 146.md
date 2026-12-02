@@ -1,69 +1,56 @@
 ---
 type: community
-members: 56
+members: 43
 ---
 
 # Community 146
 
-**Members:** 56 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[.__init__()_132]] - code - gateway/security/subagent_monitor.py
-- [[._log_event()]] - code - gateway/security/subagent_monitor.py
-- [[.check_tool_usage()]] - code - gateway/security/subagent_monitor.py
-- [[.deregister()]] - code - gateway/security/subagent_monitor.py
-- [[.get_active()]] - code - gateway/security/subagent_monitor.py
-- [[.kill_agent()]] - code - gateway/security/subagent_monitor.py
-- [[.kill_all()]] - code - gateway/security/subagent_monitor.py
-- [[.register_spawn()]] - code - gateway/security/subagent_monitor.py
-- [[.test_audit_filterable_by_agent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_audit_has_timestamps()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_default_mode_is_enforce()_7]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_deregister_frees_slot()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_deregister_logged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_deregister_subagent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_enforce_mode_blocks_over_limit()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_enforce_mode_blocks_trust_violation()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_generous_concurrent_default()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_logs_event()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_specific_agent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_switch_marks_all_for_termination()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_kill_switch_propagates_to_children()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_list_active_subagents()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_monitor_mode_allows_all_tools()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_monitor_mode_allows_over_limit()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_nested_subagent_inherits_chain()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_register_subagent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_spawn_logged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_subagent_cannot_exceed_parent()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_subagent_info_has_spawn_time()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_subagent_inherits_parent_trust()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_tool_usage_logged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_tool_within_trust_allowed()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_trust_inheritance_default_on()]] - code - gateway/tests/test_subagent_monitor.py
-- [[.test_trust_violation_flagged()]] - code - gateway/tests/test_subagent_monitor.py
-- [[Default mode is enforce after v0.8.0 enforcement hardening._2]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[If sub-agent tries tool above its trust, flag it.]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[In monitor mode, even trust violations are allowed (just flagged).]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[Monitor mode flags but allows.]] - rationale - gateway/tests/test_subagent_monitor.py
-- [[SubagentInfo]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitorConfig]] - code - gateway/security/subagent_monitor.py
-- [[TestAuditTrail_2]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestConcurrentLimits]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestKillSwitch]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestPermissionMonitoring]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestSubagentMonitorConfig]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestSubagentTracking]] - code - gateway/tests/test_subagent_monitor.py
-- [[TestTrustInheritance]] - code - gateway/tests/test_subagent_monitor.py
-- [[ToolCheckResult]] - code - gateway/security/subagent_monitor.py
-- [[default_config()_4]] - code - gateway/tests/test_subagent_monitor.py
-- [[monitor()_1]] - code - gateway/tests/test_subagent_monitor.py
-- [[monitor_config()_2]] - code - gateway/tests/test_subagent_monitor.py
-- [[strict_config()_2]] - code - gateway/tests/test_subagent_monitor.py
-- [[strict_monitor()]] - code - gateway/tests/test_subagent_monitor.py
-- [[subagent_monitor.py]] - code - gateway/security/subagent_monitor.py
-- [[test_subagent_monitor.py]] - code - gateway/tests/test_subagent_monitor.py
+- [[.db()]] - code - gateway/inbound_edge/store.py
+- [[.test_archived_rows_preserved_verbatim()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_archives_only_events_older_than_cutoff()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_idempotent_rerun_finds_nothing_left()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_live_forward_chain_still_valid_after_archival()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_missing_db_is_reported_not_raised()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_missing_db_reported_not_raised()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_no_events_to_archive_is_a_noop()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_no_matching_rows_is_a_clean_noop()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_no_vacuum_flag_skips_vacuum()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_processes_in_multiple_batches()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_purges_only_matching_event_type_and_severity()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_running_twice_is_idempotent()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_vacuum_failure_does_not_discard_a_successful_archive()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_vacuum_reduces_file_size_after_bulk_delete()]] - code - gateway/tests/test_audit_archive.py
+- [[.test_waits_out_a_concurrent_writer_lock_instead_of_failing()]] - code - gateway/tests/test_audit_archive.py
+- [[A full disk (or any VACUUM-specific OperationalError) must not raise past a…]] - rationale - gateway/tests/test_audit_archive.py
+- [[Archive+delete ALL rows matching (event_type, severity), regardless of age. For…]] - rationale - gateway/security/audit_archive.py
+- [[Build n chained events, oldest first, spaced spacing_days apart ending at…]] - rationale - gateway/tests/test_audit_archive.py
+- [[Connection_1]] - code
+- [[Move audit_events older than cutoff_days into archive_path, then delete +…]] - rationale - gateway/security/audit_archive.py
+- [[Path_34]] - code
+- [[TestArchiveOldEvents]] - code - gateway/tests/test_audit_archive.py
+- [[TestPurgeLowValueEvents]] - code - gateway/tests/test_audit_archive.py
+- [[The remaining live rows' own internal chain (row N's prev_hash == row N-1's…]] - rationale - gateway/tests/test_audit_archive.py
+- [[_chain_events()]] - code - gateway/tests/test_audit_archive.py
+- [[_cli()]] - code - gateway/security/audit_archive.py
+- [[_make_live_db()]] - code - gateway/tests/test_audit_archive.py
+- [[_make_mixed_live_db()]] - code - gateway/tests/test_audit_archive.py
+- [[archive_old_events()]] - code - gateway/security/audit_archive.py
+- [[audit.db uses SQLite's default DELETE journal mode, which requires an exclusive…]] - rationale - gateway/tests/test_audit_archive.py
+- [[audit_archive.py]] - code - gateway/security/audit_archive.py
+- [[datetime_4]] - code
+- [[events list of (event_id, timestamp, prev_hash, entry_hash).]] - rationale - gateway/tests/test_audit_archive.py
+- [[execute()]] - code - gateway/tests/test_audit_archive.py
+- [[failing_vacuum_connect()]] - code - gateway/tests/test_audit_archive.py
+- [[fixture_100]] - code
+- [[hold_write_lock()]] - code - gateway/tests/test_audit_archive.py
+- [[n_noisy events of (egress_filter, INFO); n_denies of (egress_filter, HIGH);…]] - rationale - gateway/tests/test_audit_archive.py
+- [[now()_7]] - code - gateway/tests/test_audit_archive.py
+- [[purge_low_value_events()]] - code - gateway/security/audit_archive.py
+- [[release_after_delay()]] - code - gateway/tests/test_audit_archive.py
+- [[test_audit_archive.py]] - code - gateway/tests/test_audit_archive.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,20 +60,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 307]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[SubagentMonitor]] - degree 46, connects to 5 communities
-- [[subagent_monitor.py]] - degree 10, connects to 5 communities
-- [[SubagentMonitorConfig]] - degree 30, connects to 3 communities
-- [[test_subagent_monitor.py]] - degree 15, connects to 1 community
-- [[TestTrustInheritance]] - degree 9, connects to 1 community
+- [[.db()]] - degree 3, connects to 1 community

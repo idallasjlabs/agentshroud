@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 205
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.__init__()_82]] - code - gateway/security/data_exfil_volume_guard.py
-- [[._size()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[.get_stats()_15]] - code - gateway/security/data_exfil_volume_guard.py
-- [[.observe()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[.reset_session()]] - code - gateway/security/data_exfil_volume_guard.py
-- [[A blocked (undelivered) response must not consume the session budget,     otherw]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[Clear cumulative + baseline state for a session (e.g. on new session).]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Configuration for class`DataExfilVolumeGuard`.]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Cumulative + adaptive outbound-volume anomaly detector, per session.]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[DataExfilVolumeConfig]] - code - gateway/security/data_exfil_volume_guard.py
-- [[DataExfilVolumeGuard]] - code - gateway/security/data_exfil_volume_guard.py
-- [[If the guard raises, non-owner outbound is blocked (fail-closed).]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[Observe one outbound response and decide allowblock.          A blocked respons]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[Structured verdict returned by meth`DataExfilVolumeGuard.observe`.]] - rationale - gateway/security/data_exfil_volume_guard.py
-- [[The rolling baseline deque is trimmed to adaptive_window; old samples drop.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[Tiny baselines must not turn ordinary small growth into spikes.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
-- [[VolumeVerdict]] - code - gateway/security/data_exfil_volume_guard.py
-- [[_SessionState]] - code - gateway/security/data_exfil_volume_guard.py
-- [[_make_pipeline()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[data_exfil_volume_guard.py]] - code - gateway/security/data_exfil_volume_guard.py
-- [[test_accepts_str_and_bytes()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_floor_prevents_noise_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_needs_min_samples()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_spike_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_adaptive_window_bounds_baseline_memory()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_blocked_response_does_not_add_to_cumulative()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_cumulative_cap_blocks_when_crossed()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_cumulative_is_per_session()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_data_exfil_volume_guard.py]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_disabled_never_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_get_stats()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_allows_small_response()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_blocks_and_downstream_not_reached()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_fail_closed_for_non_owner_on_error()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_pipeline_no_guard_is_unchanged()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_reset_session_clears_state()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_single_response_over_cap_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
-- [[test_under_single_cap_allows()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[Bot was blocked by user Error]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[IMAP not enabled Error]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Invalid credentials Error]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[1. Backup Configuration]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[2. Regular Health Checks]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[3. Auto-Restart on Reboot]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[4. Monitor Logs]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[5. Test Regularly]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Bot Not Responding]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Bot Responds Slowly]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Current Status_10]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Documentation Created]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Gmail Not Detecting New Emails]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Gmail Not Receiving Emails from Bot]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[If Bot Doesn't Respond]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Monthly Checklist]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 1 Test Telegram Bot]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 2 Set Up Gmail Integration]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 3 Ensure Functionality Remains]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 4 Gmail Troubleshooting]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 5 Telegram Troubleshooting]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 6 Complete System Test]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Part 7 Maintaining Functionality]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Prerequisites_6]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Quick Start Commands]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Step 1 Enable IMAP in Gmail]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Step 2 Create Gmail App Password]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Step 3 Add Gmail to OpenClaw]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Step 4 Verify Gmail Channel]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Step 5 Test Gmail]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Summary_33]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[TELEGRAM_GMAIL_SETUP]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Telegram & Gmail Integration Guide]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[Test Now]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[When Upgrading macOS]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[✅ Current Status]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,16 +53,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 151]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[DataExfilVolumeGuard]] - degree 26, connects to 2 communities
-- [[_make_pipeline()_1]] - degree 6, connects to 2 communities
-- [[test_pipeline_no_guard_is_unchanged()]] - degree 3, connects to 2 communities
-- [[DataExfilVolumeConfig]] - degree 21, connects to 1 community
-- [[test_data_exfil_volume_guard.py]] - degree 21, connects to 1 community
+- [[TELEGRAM_GMAIL_SETUP]] - degree 2, connects to 1 community

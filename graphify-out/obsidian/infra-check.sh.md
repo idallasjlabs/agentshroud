@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/infra-check.sh"
 type: "code"
-community: "verify-proxy.sh"
+community: "Community 630"
 location: "L1"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/verify-proxysh
+  - community/Community_630
 ---
 
 # infra-check.sh
@@ -16,4 +16,4 @@ tags:
 - [[preflight-check.sh]] - `semantically_similar_to` [INFERRED]
 - [[tailscale-check.sh]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/verify-proxysh
+#graphify/code #graphify/INFERRED #community/Community_630

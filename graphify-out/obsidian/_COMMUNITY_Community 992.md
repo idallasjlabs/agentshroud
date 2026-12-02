@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 992
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[R - Repudiation]] - document - docs/security/threat-model.md
-- [[S - Spoofing Identity]] - document - docs/security/threat-model.md
-- [[STRIDE Threat Analysis]] - document - docs/security/threat-model.md
-- [[T - Tampering with Data]] - document - docs/security/threat-model.md
-- [[Threat API Key Impersonation]] - document - docs/security/threat-model.md
-- [[Threat Agent Identity Spoofing]] - document - docs/security/threat-model.md
-- [[Threat Audit Log Tampering]] - document - docs/security/threat-model.md
-- [[Threat Configuration Drift]] - document - docs/security/threat-model.md
-- [[Threat Non-Repudiation Bypass]] - document - docs/security/threat-model.md
+- [[Anti-Patterns to Flag_51]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Core Principle_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 1 Application Security_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 2 Container Security_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 3 Network Security_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 4 Data Flow Security_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Output Format_87]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Review Layers_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Role_225]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[SecureClaw-Specific Threat Model_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Skill Security Review (SEC)_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Verification Commands_7]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[hermesskillsi-secSKILL]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 935]]
-- 1 edge to [[_COMMUNITY_Community 971]]
-- 1 edge to [[_COMMUNITY_Community 1353]]
-- 1 edge to [[_COMMUNITY_Community 1274]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[STRIDE Threat Analysis]] - degree 7, connects to 4 communities
+- [[Skill Security Review (SEC)_7]] - degree 9, connects to 1 community

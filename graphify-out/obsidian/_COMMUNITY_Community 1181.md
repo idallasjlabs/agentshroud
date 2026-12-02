@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1181
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Future Enhancements_1]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Priority 1 Auto-Discovery]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Priority 2 Enhanced Extraction]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Priority 3 Screenshot Capture]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Priority 4 Multi-Page Support]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Priority 5 Direct Gmail Configuration]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Common Operations_1]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Delete an Email]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Forward an Email]] - document - skills/openclaw/himalaya/SKILL.md
+- [[List Emails]] - document - skills/openclaw/himalaya/SKILL.md
+- [[List Folders]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Manage Flags]] - document - skills/openclaw/himalaya/SKILL.md
+- [[MoveCopy Emails]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Read an Email]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Reply to an Email]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Search Emails]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Write a New Email]] - document - skills/openclaw/himalaya/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 837]]
+- 1 edge to [[_COMMUNITY_Community 786]]
 
 ## Top bridge nodes
-- [[Future Enhancements_1]] - degree 6, connects to 1 community
+- [[Common Operations_1]] - degree 11, connects to 1 community

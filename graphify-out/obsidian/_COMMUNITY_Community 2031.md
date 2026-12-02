@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 2031
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Create a PromptProtection instance for testing.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[Sample protected content for testing.]] - rationale - gateway/tests/test_prompt_protection.py
-- [[prompt_protection()]] - code - gateway/tests/test_prompt_protection.py
-- [[sample_protected_content()]] - code - gateway/tests/test_prompt_protection.py
-- [[test_prompt_protection.py]] - code - gateway/tests/test_prompt_protection.py
+- [[1) PROJECT IDENTITY]] - document - .github/copilot-instructions.md
+- [[Key Files]] - document - .github/copilot-instructions.md
+- [[Usage_36]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 351]]
+- 1 edge to [[_COMMUNITY_Community 1117]]
 
 ## Top bridge nodes
-- [[test_prompt_protection.py]] - degree 4, connects to 2 communities
-- [[prompt_protection()]] - degree 3, connects to 1 community
+- [[1) PROJECT IDENTITY]] - degree 3, connects to 1 community

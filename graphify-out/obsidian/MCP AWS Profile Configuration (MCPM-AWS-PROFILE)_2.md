@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/README.md"
+source_file: ".agents/skills/i-mcpm-aws-profile/README.md"
 type: "document"
-community: "Community 175"
+community: "Community 1452"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_1452
 ---
 
 # MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
 
 ## Connections
-- [[Purpose_91]] - `contains` [EXTRACTED]
-- [[README_96]] - `contains` [EXTRACTED]
-- [[Related Skills_113]] - `contains` [EXTRACTED]
-- [[SKILL_169]] - `contains` [EXTRACTED]
-- [[Usage_117]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-mcpm-aws-profileREADME]] - `contains` [EXTRACTED]
+- [[Purpose_167]] - `contains` [EXTRACTED]
+- [[Related Skills_110]] - `contains` [EXTRACTED]
+- [[Usage_123]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_175
+#graphify/document #graphify/EXTRACTED #community/Community_1452

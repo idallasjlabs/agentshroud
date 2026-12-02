@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/init-config.sh"
 type: "code"
-community: "start.sh"
+community: "Community 257"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/startsh
+  - community/Community_257
 ---
 
 # init-config.sh script
@@ -16,4 +16,4 @@ tags:
 - [[_write_soul()]] - `calls` [EXTRACTED]
 - [[init-config.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/startsh
+#graphify/code #graphify/EXTRACTED #community/Community_257

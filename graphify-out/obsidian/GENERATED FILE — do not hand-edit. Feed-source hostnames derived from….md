@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/feed_hosts.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 137"
 location: "L3"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_137
 ---
 
 # GENERATED FILE — do not hand-edit. Feed-source hostnames derived from…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[feed_hosts.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

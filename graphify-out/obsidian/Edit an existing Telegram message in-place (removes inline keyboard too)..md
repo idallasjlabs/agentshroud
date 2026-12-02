@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "Community 16"
 location: "L7237"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/Community_16
 ---
 
 # Edit an existing Telegram message in-place (removes inline keyboard too).
 
 ## Connections
-- [[dot-_edit_telegram_message()]] - `rationale_for` [EXTRACTED]
+- [[._edit_telegram_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "SessionManager"
+community: "Community 579"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_579
 ---
 
 # session_security.py
@@ -21,6 +21,5 @@ tags:
 - [[SessionExpired]] - `contains` [EXTRACTED]
 - [[SessionManager]] - `contains` [EXTRACTED]
 - [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[secrets.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_579

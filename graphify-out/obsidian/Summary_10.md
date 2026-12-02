@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Changelog — AgentShroud™"
+community: "Community 839"
 location: "L220"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog__AgentShroud
+  - community/Community_839
 ---
 
 # Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.5.1 A2A Governance (2026-08-22)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_839

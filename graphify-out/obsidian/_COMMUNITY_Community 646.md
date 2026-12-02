@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 646
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Audit Procedure_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Critical Rules_19]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Heat Map Legend_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Infrastructure_13]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Loss Categories_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Methodology_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Output Format_94]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 1 Code-Level Module Audit_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 2 Heat Map Reconstruction_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 3 Integration Gap Analysis_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 4 Configuration Audit_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Phase 5 Steve Hay's Specific Probes_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[SKILL_124]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
-- [[Unsafe Control Actions (UCAs)_6]] - document - docker/config/hermes/skills/i-sec-defense/SKILL.md
+- [[02-infrastructure]] - document - docs/diagrams/02-infrastructure.md
+- [[07-team-planning]] - document - docs/diagrams/07-team-planning.md
+- [[21. Agile Team Diagram — Structure & Roles]] - document - docs/diagrams/07-team-planning.md
+- [[22. Dependency Graph — Component Dependencies]] - document - docs/diagrams/07-team-planning.md
+- [[23. Roadmap  Timeline — Development Phases]] - document - docs/diagrams/07-team-planning.md
+- [[4. Infrastructure Diagram — Hosting & Servers]] - document - docs/diagrams/02-infrastructure.md
+- [[5. Network Topology Diagram]] - document - docs/diagrams/02-infrastructure.md
+- [[6. Deployment Diagram — What Runs Where]] - document - docs/diagrams/02-infrastructure.md
+- [[AgentShroud — Infrastructure & Network Diagrams]] - document - docs/diagrams/02-infrastructure.md
+- [[AgentShroud — Team, Planning & Dependency Diagrams]] - document - docs/diagrams/07-team-planning.md
+- [[Agile Team Diagram — Structure & Roles]] - concept - docs/diagrams/07-team-planning.md
+- [[Dependency Graph — Component Deployment Order]] - concept - docs/diagrams/07-team-planning.md
+- [[Deployment Diagram — What Runs Where]] - concept - docs/diagrams/02-infrastructure.md
+- [[Infrastructure Diagram — Hosting & Servers]] - concept - docs/diagrams/02-infrastructure.md
+- [[Network Topology Diagram]] - concept - docs/diagrams/02-infrastructure.md
+- [[Rendered CICD Deployment Diagram (PNG)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.png
+- [[Rendered Infrastructure Hosting Diagram (PNG)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.png
+- [[Rendered Network Topology Diagram (PNG)]] - image - docs/diagrams/images/diagram-05-network-topology.png
+- [[Roadmap  Timeline — Development Phases]] - concept - docs/diagrams/07-team-planning.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[AgentShroud Blue Team Security Auditor_6]] - degree 7, connects to 1 community
+- [[Roadmap  Timeline — Development Phases]] - degree 2, connects to 1 community

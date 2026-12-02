@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L70"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # AuditResult
 
 ## Connections
-- [[Enum_37]] - `inherits` [EXTRACTED]
+- [[Enum_33]] - `inherits` [EXTRACTED]
 - [[_decide_approval()]] - `uses` [INFERRED]
 - [[_log_audit()]] - `uses` [INFERRED]
 - [[_run_killswitch()]] - `uses` [INFERRED]
@@ -29,4 +29,4 @@ tags:
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 - [[update_service()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/soc/routerpy
+#graphify/code #graphify/INFERRED #community/Community_8

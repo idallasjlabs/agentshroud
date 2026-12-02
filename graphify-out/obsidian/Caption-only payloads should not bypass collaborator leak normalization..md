@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOutboundPipelineIntegration"
+community: "Community 52"
 location: "L1069"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/Community_52
 ---
 
 # Caption-only payloads should not bypass collaborator leak normalization.
 
 ## Connections
-- [[dot-test_collaborator_caption_tool_payload_is_normalized_json()]] - `rationale_for` [EXTRACTED]
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/rationale #graphify/EXTRACTED #community/Community_52

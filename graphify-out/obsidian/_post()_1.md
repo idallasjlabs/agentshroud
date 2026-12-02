@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 41"
-location: "L186"
+community: "Community 42"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_42
 ---
 
 # _post()
 
 ## Connections
-- [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
-- [[test_rpc_error_mapping()]] - `calls` [EXTRACTED]
-- [[test_rpc_params_must_be_object()]] - `calls` [EXTRACTED]
-- [[test_rpc_too_large_and_disabled()]] - `calls` [EXTRACTED]
+- [[_api()]] - `calls` [EXTRACTED]
+- [[_connectWS()]] - `calls` [EXTRACTED]
+- [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_42

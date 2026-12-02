@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 772"
 location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_772
 ---
 
 # SessionManager.create_session(ip, user_agent)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_41]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_772

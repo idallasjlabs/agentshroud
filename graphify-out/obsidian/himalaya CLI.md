@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/himalaya/SKILL.md"
 type: "concept"
-community: "Himalaya Email CLI"
+community: "Community 786"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Himalaya_Email_CLI
+  - community/Community_786
 ---
 
 # himalaya CLI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[himalayaSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Himalaya_Email_CLI
+#graphify/concept #graphify/EXTRACTED #community/Community_786

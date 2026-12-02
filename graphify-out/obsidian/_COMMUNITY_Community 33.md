@@ -1,56 +1,114 @@
 ---
 type: community
-members: 43
+members: 101
 ---
 
 # Community 33
 
-**Members:** 43 nodes
+**Members:** 101 nodes
 
 ## Members
-- [[.__init__()_96]] - code - gateway/security/group_rbac.py
-- [[.get_all_roles()]] - code - gateway/security/group_rbac.py
-- [[.get_role()]] - code - gateway/security/group_rbac.py
-- [[.is_high_risk_tool()]] - code - gateway/security/group_rbac.py
-- [[.is_member_or_higher()]] - code - gateway/security/group_rbac.py
-- [[.is_owner()]] - code - gateway/security/group_rbac.py
-- [[.remove_role()]] - code - gateway/security/group_rbac.py
-- [[.set_role()]] - code - gateway/security/group_rbac.py
-- [[.test_can_use_high_risk_member()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_can_use_high_risk_owner()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_can_use_high_risk_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_all_roles_empty_for_unknown_group()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_all_roles_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_all_roles_returns_all_entries()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_get_role_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_member_or_higher_false_for_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_member_or_higher_for_member()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_member_or_higher_for_owner()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_owner_false_for_member()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_is_owner_true()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_rank_member_middle()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_rank_owner_highest()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_rank_readonly_lowest()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_remove_role_falls_back_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
-- [[.test_set_role_updates_existing_entry()]] - code - gateway/tests/test_group_rbac.py
-- [[An invalid role string in the map falls back to READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
-- [[GroupRoleResolver]] - code - gateway/security/group_rbac.py
-- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
-- [[Resolve per-group roles for Telegram group workspace members.      Args]] - rationale - gateway/security/group_rbac.py
-- [[Return True if the tool is classified as high-risk.          High-risk tools req]] - rationale - gateway/security/group_rbac.py
-- [[Return True if user_id is at least a member (member or owner).]] - rationale - gateway/security/group_rbac.py
-- [[Return True if user_id is the owner in group_chat_id.]] - rationale - gateway/security/group_rbac.py
-- [[Return all user→role mappings for a group.]] - rationale - gateway/security/group_rbac.py
-- [[Return the GroupRole for user_id in group_chat_id.          Returns GroupRole.RE]] - rationale - gateway/security/group_rbac.py
-- [[Set or update the role for a user in a specific group.]] - rationale - gateway/security/group_rbac.py
-- [[Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.]] - rationale - gateway/tests/test_group_rbac.py
-- [[TestGroupRoleProperties]] - code - gateway/tests/test_group_rbac.py
-- [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
-- [[group_rbac.py]] - code - gateway/security/group_rbac.py
-- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
-- [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
+- [[agent=direct must route to _call_llm (fast path), not forward.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[agent=hermes must route to _call_agent (gateway forward), not _call_llm.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A 'set volume' updates the tracked level so a later query reports it — proves…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A 'use Claude' override must survive a reconnect a later connection with no…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A STOP arriving outside SPEAKING (e.g. the tap landed just as TTS ended) must…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare 'tell Hermes' must NOT reach any agent yet it only sets the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare 'use Claude' must NOT reach any agent the server updates the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A device 'STOP' text frame during the TTS send phase must abort the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A resume cache older than the freshness window must not replay.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A wedged TTS synthesis (e.g. blocked voice-pack download — live incident…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Before any set, 'what is the volume' speaks the unknown-state reply and still…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a MagicMock WebSocket for direct voice_endpoint() tests. Frames are…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Direct-path replies must start TTS synthesis on the first sentence while the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If a device sends LISTEN but never sends END (crash  stuck firmware), the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If the socket dies during the TTS downlink, the NEXT connection must receive…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[LISTEN offset with an expired cache must behave like a fresh LISTEN (the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Minimal S16LE silence.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Remote-diag {log...} frames arriving DURING the TTS send phase must be…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Set volume 80. What time is it' must apply the volume AND route the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Tell Hermes to check my email.' must switch the agent AND route the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Use Claude. What's on my calendar' must switch the model AND route the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[What's the volume' must NOT reach the agent after a prior set the server…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When split_for_speech returns multiple sentences, the pipelined TTS loop must…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_9]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_9]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_10]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_11]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth2()]] - code - gateway/tests/test_voice_gateway.py
+- [[_hung_synthesize()]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm_stream()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_ws()]] - code - gateway/tests/test_voice_gateway.py
+- [[_pcm_bytes()]] - code - gateway/tests/test_voice_gateway.py
+- [[_push_stop_on_first_pcm()]] - code - gateway/tests/test_voice_gateway.py
+- [[_receive()]] - code - gateway/tests/test_voice_gateway.py
+- [[_send_bytes_then_die()]] - code - gateway/tests/test_voice_gateway.py
+- [[asyncio_50]] - code
+- [[set volume X%' must NOT reach the agent the server sends a…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[test_bare_listen_starts_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_offset_with_stale_cache_degrades_to_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_without_end_times_out()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_switch_overrides_persist_across_reconnect()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_resume_after_mid_stream_disconnect()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_resume_stale_cache_ignored()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_device_log_during_speaking_still_recorded()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_calls_call_llm()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_streams_tts_before_full_reply()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_hermes_agent_calls_call_agent()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_hung_tts_synthesis_still_returns_idle()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_set_then_query_reports_the_set_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_stale_stop_when_idle_is_ignored()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_stop_during_speaking_aborts_tts()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tell_agent_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tell_agent_command_with_chained_instruction()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tts_pipeline_sends_all_sentences()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_local_command_confirms_with_model_name()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_local_command_reflects_live_voice_model()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_model_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_model_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_query_intercepted_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_query_unknown_state_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[use local' must confirm with and display whatever _VOICE_MODEL currently is,…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[use qwen' sets agent='direct', model='qwen3-14b', and confirms with the actual…]] - rationale - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,15 +118,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 884]]
+- 29 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 403]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 1611]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
-- [[GroupRoleResolver]] - degree 36, connects to 4 communities
-- [[TestGroupRoleProperties]] - degree 27, connects to 2 communities
-- [[group_rbac.py]] - degree 3, connects to 2 communities
-- [[.get_role()]] - degree 5, connects to 1 community
-- [[.set_role()]] - degree 3, connects to 1 community
+- [[asyncio_50]] - degree 42, connects to 5 communities
+- [[_mock_ws()]] - degree 26, connects to 3 communities
+- [[_pcm_bytes()]] - degree 26, connects to 2 communities
+- [[test_ws_hermes_agent_calls_call_agent()]] - degree 9, connects to 2 communities
+- [[test_ws_stop_during_speaking_aborts_tts()]] - degree 9, connects to 2 communities

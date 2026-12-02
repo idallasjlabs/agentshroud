@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "ForwardRequest"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_1
 ---
 
 # forward.py
@@ -37,7 +37,7 @@ tags:
 - [[email_send_owner()]] - `contains` [EXTRACTED]
 - [[email_service.py]] - `imports_from` [EXTRACTED]
 - [[event_bus.py]] - `imports_from` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[forward_content()]] - `contains` [EXTRACTED]
 - [[forward_content_stream()]] - `contains` [EXTRACTED]
 - [[ingest_apiauth.py]] - `imports_from` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[test_gmail_credential_retrieval.py]] - `imports_from` [EXTRACTED]
 - [[webhook_receiver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_1

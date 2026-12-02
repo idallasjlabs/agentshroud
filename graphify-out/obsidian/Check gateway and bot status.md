@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/chat_console.py"
 type: "rationale"
-community: "chat_console.py"
+community: "Community 1129"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/chat_consolepy
+  - community/Community_1129
 ---
 
 # Check gateway and bot status
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/chat_consolepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1129

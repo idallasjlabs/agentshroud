@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/CONNECTION-GUIDE.md"
+source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "AgentShroud Control UI Connection Guide"
-location: "L175"
+community: "Community 241"
+location: "L519"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Control_UI_Connection_Guide
+  - community/Community_241
 ---
 
 # Getting Help
 
 ## Connections
-- [[AgentShroud Control UI Connection Guide]] - `contains` [EXTRACTED]
+- [[Troubleshooting Runbook — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_241

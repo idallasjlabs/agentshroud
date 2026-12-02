@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sav.md"
+source_file: ".github/agents/i-sav.agent.md"
 type: "document"
-community: "Community 412"
-location: "L53"
+community: "Community 326"
+location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_326
 ---
 
 # Folder Structure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_326

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "RBACConfig"
+community: "Community 5"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_5
 ---
 
 # unpause_collaborator()
 
 ## Connections
-- [[dot-_filter_inbound_updates()]] - `calls` [EXTRACTED]
+- [[._filter_inbound_updates()]] - `calls` [EXTRACTED]
 - [[Resume a paused collaborator's bot access (file-locked). Removes the UID from…]] - `rationale_for` [EXTRACTED]
 - [[_ensure_collab_dir()]] - `calls` [EXTRACTED]
 - [[_load_collab_store()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
 - [[unpause_collaborator_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Community_5

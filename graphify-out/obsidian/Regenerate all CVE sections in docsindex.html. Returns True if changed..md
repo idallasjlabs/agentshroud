@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-cve-page.py"
 type: "rationale"
-community: "list_cve_agents"
+community: "Community 711"
 location: "L395"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_711
 ---
 
 # Regenerate all CVE sections in docs/index.html. Returns True if changed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/list_cve_agents
+#graphify/rationale #graphify/EXTRACTED #community/Community_711

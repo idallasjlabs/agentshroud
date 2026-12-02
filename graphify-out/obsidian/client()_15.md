@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "Community 18"
 location: "L16"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - graphify/INFERRED
+  - community/Community_18
 ---
 
 # client()
@@ -17,4 +17,4 @@ tags:
 - [[lifespan()]] - `calls` [INFERRED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/INFERRED #community/Community_18

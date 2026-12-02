@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "Community 336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/Community_336
 ---
 
 # DatagramTransport
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[start_dns_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_336

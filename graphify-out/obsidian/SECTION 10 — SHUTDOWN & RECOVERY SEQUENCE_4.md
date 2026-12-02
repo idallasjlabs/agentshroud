@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sad.md"
+source_file: "docker/config/openclaw/skills/i-sad/SKILL.md"
 type: "document"
-community: "Community 1326"
-location: "L127"
+community: "Community 852"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1326
+  - community/Community_852
 ---
 
 # SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1326
+#graphify/document #graphify/EXTRACTED #community/Community_852

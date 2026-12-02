@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "AuditEvent"
+community: "Community 541"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditEvent
+  - community/Community_541
 ---
 
 # Test hash chain computation.
 
 ## Connections
-- [[dot-test_entry_hash_chain()]] - `rationale_for` [EXTRACTED]
+- [[.test_entry_hash_chain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditEvent
+#graphify/rationale #graphify/EXTRACTED #community/Community_541

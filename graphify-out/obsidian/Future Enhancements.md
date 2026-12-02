@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "Future Enhancements"
+community: "Community 1617"
 location: "L338"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Future_Enhancements
+  - community/Community_1617
 ---
 
 # Future Enhancements
@@ -19,4 +19,4 @@ tags:
 - [[Priority 4 Multi-Page Support]] - `contains` [EXTRACTED]
 - [[Priority 5 Direct Gmail Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Future_Enhancements
+#graphify/document #graphify/EXTRACTED #community/Community_1617

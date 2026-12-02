@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-crpr.md"
+source_file: ".agents/skills/i-crpr/SKILL.md"
 type: "document"
-community: "Community 1335"
-location: "L48"
+community: "Community 832"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_832
 ---
 
 # Step 1 — Check for an in-progress merge
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1335
+#graphify/document #graphify/EXTRACTED #community/Community_832

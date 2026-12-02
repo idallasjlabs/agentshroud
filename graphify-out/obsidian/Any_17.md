@@ -1,26 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "Community 457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_457
 ---
 
 # Any
 
 ## Connections
-- [[dot-_generate_new_credential()]] - `references` [EXTRACTED]
-- [[dot-_validate_credential()]] - `references` [EXTRACTED]
-- [[dot-check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
-- [[dot-cleanup_retired_credentials()]] - `references` [EXTRACTED]
-- [[dot-emergency_rotate_credential()]] - `references` [EXTRACTED]
-- [[dot-get_all_credentials_status()]] - `references` [EXTRACTED]
-- [[dot-get_credential_status()]] - `references` [EXTRACTED]
-- [[dot-get_health_score()]] - `references` [EXTRACTED]
-- [[dot-register_credential()]] - `references` [EXTRACTED]
-- [[dot-rotate_credential()]] - `references` [EXTRACTED]
-- [[dot-validate()]] - `references` [EXTRACTED]
+- [[._generate_new_credential()]] - `references` [EXTRACTED]
+- [[._validate_credential()]] - `references` [EXTRACTED]
+- [[.check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
+- [[.cleanup_retired_credentials()]] - `references` [EXTRACTED]
+- [[.emergency_rotate_credential()]] - `references` [EXTRACTED]
+- [[.get_all_credentials_status()]] - `references` [EXTRACTED]
+- [[.get_credential_status()]] - `references` [EXTRACTED]
+- [[.get_health_score()]] - `references` [EXTRACTED]
+- [[.register_credential()]] - `references` [EXTRACTED]
+- [[.rotate_credential()]] - `references` [EXTRACTED]
+- [[.validate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/Community_457

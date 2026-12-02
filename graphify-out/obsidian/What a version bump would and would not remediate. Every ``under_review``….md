@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "rationale"
-community: "plan_remediation"
+community: "Community 86"
 location: "L132"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # What a version bump would and would not remediate. Every ``under_review``…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RemediationPlan]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/plan_remediation
+#graphify/rationale #graphify/EXTRACTED #community/Community_86

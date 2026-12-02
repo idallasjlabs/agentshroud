@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "rationale"
-community: "EnvelopeSigner"
+community: "Community 122"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/Community_122
 ---
 
 # Modifying the signature directly should fail verification.
 
 ## Connections
-- [[dot-test_tampered_signature_fails()]] - `rationale_for` [EXTRACTED]
+- [[.test_tampered_signature_fails()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/rationale #graphify/EXTRACTED #community/Community_122

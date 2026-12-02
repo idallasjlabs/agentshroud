@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 97"
 location: "L39"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/WebProxy
+  - graphify/INFERRED
+  - community/Community_97
 ---
 
 # passthrough_proxy()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_111]] - `references` [EXTRACTED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/INFERRED #community/Community_97

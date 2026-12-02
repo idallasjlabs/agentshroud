@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2188
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Codex CLI (TERTIARY agent, TOML config)]] - concept - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Codex CLI role contract (test augmentation  validation)]] - concept - .llm_settings/scripts/AGENTS.md
-- [[MCP server integration matrix per tool]] - concept - .llm_settings/docs/CONFIGURATION_SUMMARY.md
-- [[UVuvx package manager prerequisite]] - concept - .llm_settings/docs/MCP_README.md
-- [[awslabs.aws-api-mcp-server configuration (--readonly)]] - concept - .llm_settings/docs/MCP_README.md
+- [[.remove_role()]] - code - gateway/security/group_rbac.py
+- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 742]]
-- 1 edge to [[_COMMUNITY_Community 1942]]
+- 1 edge to [[_COMMUNITY_Community 395]]
 
 ## Top bridge nodes
-- [[awslabs.aws-api-mcp-server configuration (--readonly)]] - degree 5, connects to 2 communities
+- [[.remove_role()]] - degree 2, connects to 1 community

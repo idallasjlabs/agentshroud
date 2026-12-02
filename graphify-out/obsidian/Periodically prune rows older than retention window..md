@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "rationale"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # Periodically prune rows older than retention window.
 
 ## Connections
-- [[dot-cleanup_if_due()]] - `rationale_for` [EXTRACTED]
+- [[.cleanup_if_due()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_121

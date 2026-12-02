@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # FakeGroup
 
 ## Connections
-- [[dot-__init__()_35]] - `method` [EXTRACTED]
-- [[dot-model_dump()]] - `method` [EXTRACTED]
+- [[.__init__()_35]] - `method` [EXTRACTED]
+- [[.model_dump()]] - `method` [EXTRACTED]
 - [[test_add_group_member_paths()]] - `calls` [EXTRACTED]
 - [[test_create_group_paths()]] - `calls` [EXTRACTED]
 - [[test_delete_group_paths()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[test_set_group_mode_paths()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_9

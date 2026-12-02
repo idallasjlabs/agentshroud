@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/cve_prefetch.py"
 type: "code"
-community: "cve_prefetch.py"
+community: "Community 1683"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cve_prefetchpy
+  - community/Community_1683
 ---
 
 # cve_prefetch.py
@@ -17,4 +17,4 @@ tags:
 - [[known_ghsa_ids()]] - `contains` [EXTRACTED]
 - [[main()_14]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cve_prefetchpy
+#graphify/code #graphify/EXTRACTED #community/Community_1683

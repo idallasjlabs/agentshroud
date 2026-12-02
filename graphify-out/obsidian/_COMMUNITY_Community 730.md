@@ -1,27 +1,30 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 730
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Canary Checks]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[CanaryResult.to_dict()]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Environment Variables_7]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Function Details_29]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Key Classes  Functions_32]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Operational Notes_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Purpose_150]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Related_36]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Responsibilities_34]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[canary.py_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[canary.py_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[run_canary(pipeline, forwarder)]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[1Password credential isolation]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[AgentShroud Security Perimeter]] - concept - docs/vault/00 - START HERE/System Overview.md
+- [[AgentShroud — System Overview]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Audit ledger (hash-verifiable chain)]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[Components_2]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Enforce mode by default]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[Fail-closed by default]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[Human-in-the-loop approval queue]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[Key Design Decisions]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Least privilege MCP permissions]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[PII redacted before forwarding]] - rationale - docs/vault/00 - START HERE/System Overview.md
+- [[Related Notes_73]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Security Layers (in order)]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[System Overview]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[What It Is]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Who Depends On It]] - document - docs/vault/00 - START HERE/System Overview.md
+- [[Why It Exists]] - document - docs/vault/00 - START HERE/System Overview.md
 
 ## Live Query (requires Dataview plugin)
 

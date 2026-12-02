@@ -1,45 +1,45 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 107"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_107
 ---
 
 # UserSessionManager
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_87]] - `calls` [EXTRACTED]
-- [[dot-__init__()_88]] - `method` [EXTRACTED]
-- [[dot-_load_sessions()]] - `method` [EXTRACTED]
-- [[dot-_save_sessions()]] - `method` [EXTRACTED]
-- [[dot-_session_key()]] - `method` [EXTRACTED]
-- [[dot-_validate_bot_id()]] - `method` [EXTRACTED]
-- [[dot-_validate_user_id()]] - `method` [EXTRACTED]
-- [[dot-add_conversation_message()]] - `method` [EXTRACTED]
-- [[dot-can_user_access_session()]] - `method` [EXTRACTED]
-- [[dot-get_or_create_group_session()]] - `method` [EXTRACTED]
-- [[dot-get_or_create_session()]] - `method` [EXTRACTED]
-- [[dot-get_session_context()]] - `method` [EXTRACTED]
-- [[dot-get_session_prompt_addition()]] - `method` [EXTRACTED]
-- [[dot-get_user_workspace_path()]] - `method` [EXTRACTED]
-- [[dot-list_sessions_for_user()]] - `method` [EXTRACTED]
-- [[dot-middleware_manager()]] - `calls` [EXTRACTED]
-- [[dot-reanchor_system_prompt()]] - `method` [EXTRACTED]
-- [[dot-session_manager()]] - `calls` [EXTRACTED]
-- [[dot-session_manager()_1]] - `calls` [EXTRACTED]
-- [[dot-test_complete_user_isolation()]] - `calls` [EXTRACTED]
-- [[dot-test_lazy_migration_copies_legacy_memory()]] - `calls` [EXTRACTED]
-- [[dot-test_legacy_session_promoted_on_load()]] - `calls` [EXTRACTED]
-- [[dot-test_load_tolerates_corrupt_registry()]] - `calls` [EXTRACTED]
-- [[dot-test_load_tolerates_empty_registry()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_admin_access()]] - `calls` [EXTRACTED]
-- [[dot-test_session_persistence()]] - `calls` [EXTRACTED]
-- [[dot-update_user_trust_level()]] - `method` [EXTRACTED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_86]] - `calls` [EXTRACTED]
+- [[.__init__()_87]] - `method` [EXTRACTED]
+- [[._load_sessions()]] - `method` [EXTRACTED]
+- [[._save_sessions()]] - `method` [EXTRACTED]
+- [[._session_key()]] - `method` [EXTRACTED]
+- [[._validate_bot_id()]] - `method` [EXTRACTED]
+- [[._validate_user_id()]] - `method` [EXTRACTED]
+- [[.add_conversation_message()]] - `method` [EXTRACTED]
+- [[.can_user_access_session()]] - `method` [EXTRACTED]
+- [[.get_or_create_group_session()]] - `method` [EXTRACTED]
+- [[.get_or_create_session()]] - `method` [EXTRACTED]
+- [[.get_session_context()]] - `method` [EXTRACTED]
+- [[.get_session_prompt_addition()]] - `method` [EXTRACTED]
+- [[.get_user_workspace_path()]] - `method` [EXTRACTED]
+- [[.list_sessions_for_user()]] - `method` [EXTRACTED]
+- [[.middleware_manager()]] - `calls` [EXTRACTED]
+- [[.reanchor_system_prompt()]] - `method` [EXTRACTED]
+- [[.session_manager()]] - `calls` [EXTRACTED]
+- [[.session_manager()_1]] - `calls` [EXTRACTED]
+- [[.test_complete_user_isolation()]] - `calls` [EXTRACTED]
+- [[.test_lazy_migration_copies_legacy_memory()]] - `calls` [EXTRACTED]
+- [[.test_legacy_session_promoted_on_load()]] - `calls` [EXTRACTED]
+- [[.test_load_tolerates_corrupt_registry()]] - `calls` [EXTRACTED]
+- [[.test_load_tolerates_empty_registry()]] - `calls` [EXTRACTED]
+- [[.test_owner_admin_access()]] - `calls` [EXTRACTED]
+- [[.test_session_persistence()]] - `calls` [EXTRACTED]
+- [[.update_user_trust_level()]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[Manages per-user, per-bot session isolation. Sessions are keyed by (user_id,…]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
@@ -77,4 +77,4 @@ tags:
 - [[usm()]] - `uses` [INFERRED]
 - [[webhook_receiver.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_107

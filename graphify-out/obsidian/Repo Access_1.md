@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 2002"
+community: "Community 118"
 location: "L791"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2002
+  - community/Community_118
 ---
 
 # Repo Access
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 3 GitHub Setup_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2002
+#graphify/document #graphify/EXTRACTED #community/Community_118

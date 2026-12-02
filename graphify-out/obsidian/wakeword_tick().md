@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 location: "L419"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/wakewordc
+  - community/Community_173
 ---
 
 # wakeword_tick()
@@ -17,4 +17,4 @@ tags:
 - [[vt_remote_log()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/wakewordc
+#graphify/code #graphify/INFERRED #community/Community_173

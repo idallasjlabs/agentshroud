@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.0/ROADMAP-POST-v1.0.md"
 type: "document"
-community: "Apple Platform Integration"
+community: "Community 1472"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple_Platform_Integration
+  - community/Community_1472
 ---
 
 # Implementation Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Apple Platform Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple_Platform_Integration
+#graphify/document #graphify/EXTRACTED #community/Community_1472

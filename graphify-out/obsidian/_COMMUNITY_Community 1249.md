@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1249
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Collaborator System (multi-user agentic workspace)]] - concept - docs/agentshroud-knowledge.md
-- [[Dashboard Overview (request volume, security events, audit trail)]] - concept - docs/user-guide.md
-- [[Kill Switch (freezeshutdowndisconnect)]] - concept - docs/user-guide.md
-- [[OpenClaw — primary integration target agent]] - concept - docs/agentshroud-knowledge.md
-- [[SOC Command Center — Five Pillars]] - concept - docs/agentshroud-knowledge.md
+- [[.test_export_config_delegates_to_get()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_config_reads_yaml()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_config_when_file_missing()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_import_config_delegates_to_update()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
+- [[SCRUM-107 the `bots` top-level key must be allowed through PUT apiconfig,…]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[TestConfig]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1249
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 549]]
+
+## Top bridge nodes
+- [[TestConfig]] - degree 9, connects to 1 community

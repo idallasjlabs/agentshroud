@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
+community: "Community 1292"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Community_1292
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_1292

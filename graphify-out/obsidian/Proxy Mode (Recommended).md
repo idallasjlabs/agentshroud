@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/deployment-diagram.md"
 type: "document"
-community: "ADR-001: Transparent Proxy Decision"
+community: "Community 1271"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-001_Transparent_Proxy_Decision
+  - community/Community_1271
 ---
 
 # Proxy Mode (Recommended)
@@ -15,4 +15,4 @@ tags:
 - [[ADR-001 Transparent Proxy Decision]] - `implements` [EXTRACTED]
 - [[Deployment Modes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-001_Transparent_Proxy_Decision
+#graphify/document #graphify/EXTRACTED #community/Community_1271

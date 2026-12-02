@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 1090
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[4. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[5. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Critical]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Critical Risks]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Deferred Items That Matter]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Design Decisions That Could Backfire]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Design Decisions to Reconsider]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[High]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Medium]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Configuration  Environment Variables_24]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[Function Details_37]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[Key Classes  Functions_40]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[Purpose_61]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[Related_41]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[Responsibilities_40]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[WebProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[WebProxyConfig.get_domain_settings(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[WebProxyConfig.is_domain_allowed(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[WebProxyConfig.is_domain_denied(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[web_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[web_config.py]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +27,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1090
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 1115]]
-
-## Top bridge nodes
-- [[4. Risks & Gaps]] - degree 8, connects to 1 community
-- [[5. Risks & Gaps]] - degree 4, connects to 1 community

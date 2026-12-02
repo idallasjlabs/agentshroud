@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 437
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.test_0_0_0_0_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_10_255_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_10_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_127_0_0_1_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_127_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_169_254_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_172_16_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_172_31_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_192_168_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_decimal_ip_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_hex_ip_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ip6_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv4_mapped_ipv6_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv4_mapped_ipv6_private_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_loopback_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_ula_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[0x7f000001 = 127.0.0.1 in hex.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[2130706433 = 127.0.0.1 in decimal.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[SSRF blocking — the one hard block.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestSSRFDetection]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_auto_revert_restores_enforce()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_custom_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_default_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_mode_default_enforce()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_mode_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_revert_task_created_on_put()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_second_put_cancels_previous_task()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_mode_cancels_previous_revert_task()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_clamps_high_revert()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_enforce_revert_task_is_noop()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_invalid_returns_400()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_monitor_auto_reverts()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_valid_modes_constant()]] - code - gateway/tests/test_observatory_mode.py
+- [[A revert task is created (and is an asyncio.Task).]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Auto-revert task sets mode back to enforce after delay.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[ModeRequest]] - code - gateway/web/api.py
+- [[Second PUT cancels the first revert task.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - rationale - gateway/web/api.py
+- [[TestAutoRevert]] - code - gateway/tests/test_observatory_mode.py
+- [[TestMode]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestModeRequestModel]] - code - gateway/tests/test_observatory_mode.py
+- [[_auto_revert()]] - code - gateway/web/api.py
+- [[fake_sleep()_1]] - code - gateway/tests/test_web_api_coverage.py
+- [[fast_sleep()]] - code - gateway/tests/test_observatory_mode.py
+- [[put_1]] - code
+- [[set_mode()]] - code - gateway/web/api.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,7 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1000]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 1171]]
+- 2 edges to [[_COMMUNITY_Community 549]]
 
 ## Top bridge nodes
-- [[TestSSRFDetection]] - degree 22, connects to 1 community
+- [[ModeRequest]] - degree 18, connects to 3 communities
+- [[set_mode()]] - degree 9, connects to 2 communities
+- [[.test_revert_task_created_on_put()]] - degree 6, connects to 2 communities
+- [[TestMode]] - degree 9, connects to 1 community
+- [[.test_auto_revert_restores_enforce()]] - degree 6, connects to 1 community

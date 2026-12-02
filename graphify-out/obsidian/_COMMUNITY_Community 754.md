@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 754
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Input Requirements_66]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Mnemosyne — Retention Engineer_7]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Mnemosyne — Retention Engineer_8]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Output Format_91]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Persona_52]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Purpose_57]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Quality Checklist_59]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[README_62]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Related Skills_78]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Role_238]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[SKILL_110]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[System Prompt_52]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Usage_80]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[.test_affected_packages_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_cve_ids()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_header()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_package_names()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_severity_counts()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_error_report_shows_error_message()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_fixed_version_shown()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_status_clean_when_no_critical_high()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_status_critical_when_critical_present()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_total_vulnerability_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_zero_count_severity_omitted()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Build a minimal parsed Trivy report.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Format a Trivy scan result into a Telegram-ready Markdown message. Args…]] - rationale - gateway/security/daily_cve_report.py
+- [[TestFormatCveReport]] - code - gateway/tests/test_daily_cve_report.py
+- [[_make_error_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_make_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[format_cve_report()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +32,15 @@ members: 13
 TABLE source_file, type FROM #community/Community_754
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 434]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+
+## Top bridge nodes
+- [[format_cve_report()]] - degree 17, connects to 4 communities
+- [[_make_report()]] - degree 21, connects to 2 communities
+- [[_make_error_report()]] - degree 3, connects to 2 communities
+- [[TestFormatCveReport]] - degree 12, connects to 1 community

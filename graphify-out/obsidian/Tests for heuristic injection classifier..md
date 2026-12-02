@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_heuristic_classifier.py"
 type: "rationale"
-community: "HeuristicClassifier"
+community: "Community 179"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/Community_179
 ---
 
 # Tests for heuristic injection classifier.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_heuristic_classifier.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/rationale #graphify/EXTRACTED #community/Community_179

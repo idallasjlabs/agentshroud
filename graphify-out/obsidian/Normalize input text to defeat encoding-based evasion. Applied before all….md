@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "rationale"
-community: "TestCollaboratorPromptClassifiers"
+community: "Community 81"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestCollaboratorPromptClassifiers
+  - community/Community_81
 ---
 
 # Normalize input text to defeat encoding-based evasion. Applied before all…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[normalize_input()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

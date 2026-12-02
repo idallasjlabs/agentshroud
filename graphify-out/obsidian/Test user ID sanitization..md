@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "TestPathIsolationManager"
+community: "Community 34"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPathIsolationManager
+  - community/Community_34
 ---
 
 # Test user ID sanitization.
 
 ## Connections
-- [[dot-test_user_id_sanitization()]] - `rationale_for` [EXTRACTED]
+- [[.test_user_id_sanitization()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPathIsolationManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1441
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_62]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
-- [[Skill value-stream-mapping_1]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
+- [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - document - docs/security/threat-model.md
+- [[E — Elevation of Privilege Cross-Process Isolation Break]] - document - docs/security/threat-model.md
+- [[I — Information Disclosure  Elevation of Privilege Unsandboxed Live-Session Injection]] - document - docs/security/threat-model.md
+- [[I — Information Disclosure SSRF via Push-Notification Callback URLs]] - document - docs/security/threat-model.md
+- [[Not Yet Mitigated (Explicitly Deferred)]] - document - docs/security/threat-model.md
+- [[R — Repudiation Rejected Auth Attempts Not Audited]] - document - docs/security/threat-model.md
+- [[S — Spoofing Peer Identity Collapse Behind a Reverse Proxy]] - document - docs/security/threat-model.md
+- [[T — Tampering Cross-Tenant Task Ownership via `contextId` Collision]] - document - docs/security/threat-model.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +23,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1441
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1264]]
+
+## Top bridge nodes
+- [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - degree 8, connects to 1 community

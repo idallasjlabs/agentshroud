@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: ".config"
+community: "Community 34"
 location: "L70"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/config
+  - community/Community_34
 ---
 
 # Create path isolation manager for testing.
 
 ## Connections
-- [[dot-manager()]] - `rationale_for` [EXTRACTED]
+- [[.manager()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/config
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

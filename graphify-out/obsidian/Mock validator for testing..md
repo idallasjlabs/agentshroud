@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "TestKeyRotationWorkflow"
+community: "Community 23"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestKeyRotationWorkflow
+  - community/Community_23
 ---
 
 # Mock validator for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MockValidator]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestKeyRotationWorkflow
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

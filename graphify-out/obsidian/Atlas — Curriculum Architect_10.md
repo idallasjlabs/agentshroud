@@ -1,27 +1,26 @@
 ---
-source_file: "docker/config/openclaw/skills/i-atlas/SKILL.md"
+source_file: ".cursor/agents/atlas.md"
 type: "document"
-community: "Community 552"
-location: "L6"
+community: "Community 737"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_552
+  - community/Community_737
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Input Requirements_72]] - `contains` [EXTRACTED]
+- [[.cursoragentsatlas]] - `contains` [EXTRACTED]
+- [[Input Requirements_79]] - `contains` [EXTRACTED]
 - [[OKE Channel — CPA Exam Context_7]] - `contains` [EXTRACTED]
-- [[Output Format_99]] - `contains` [EXTRACTED]
-- [[Persona_57]] - `contains` [EXTRACTED]
-- [[Quality Checklist_65]] - `contains` [EXTRACTED]
-- [[Role_259]] - `contains` [EXTRACTED]
-- [[SKILL_143]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[System Prompt_57]] - `contains` [EXTRACTED]
-- [[User Prompt Template_29]] - `contains` [EXTRACTED]
+- [[Output Format_113]] - `contains` [EXTRACTED]
+- [[Persona_63]] - `contains` [EXTRACTED]
+- [[Quality Checklist_71]] - `contains` [EXTRACTED]
+- [[Role_288]] - `contains` [EXTRACTED]
+- [[System Prompt_63]] - `contains` [EXTRACTED]
+- [[User Prompt Template_31]] - `contains` [EXTRACTED]
 - [[User Prompt Template — OKE Channel_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_552
+#graphify/document #graphify/EXTRACTED #community/Community_737

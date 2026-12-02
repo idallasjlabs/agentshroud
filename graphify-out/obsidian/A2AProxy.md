@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 43"
 location: "L123"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2AProxy
+  - community/Community_43
 ---
 
 # A2AProxy
 
 ## Connections
-- [[dot-__init__()_225]] - `method` [EXTRACTED]
-- [[dot-_audit()_1]] - `method` [EXTRACTED]
-- [[dot-_record_trust_violation()]] - `method` [EXTRACTED]
-- [[dot-extract_text_for_pii_scan()]] - `method` [EXTRACTED]
-- [[dot-parse_jsonrpc_request()]] - `method` [EXTRACTED]
-- [[dot-process_agent_card_request()]] - `method` [EXTRACTED]
-- [[dot-process_inbound_request()]] - `method` [EXTRACTED]
-- [[dot-resolve_peer_id()]] - `method` [EXTRACTED]
+- [[.__init__()_223]] - `method` [EXTRACTED]
+- [[._audit()_1]] - `method` [EXTRACTED]
+- [[._record_trust_violation()]] - `method` [EXTRACTED]
+- [[.extract_text_for_pii_scan()]] - `method` [EXTRACTED]
+- [[.parse_jsonrpc_request()]] - `method` [EXTRACTED]
+- [[.process_agent_card_request()]] - `method` [EXTRACTED]
+- [[.process_inbound_request()]] - `method` [EXTRACTED]
+- [[.resolve_peer_id()]] - `method` [EXTRACTED]
 - [[A2AMethod]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage proxy…]] - `rationale_for` [EXTRACTED]
@@ -71,4 +71,4 @@ tags:
 - [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `uses` [INFERRED]
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/A2AProxy
+#graphify/code #graphify/INFERRED #community/Community_43

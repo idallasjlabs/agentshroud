@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "Community 24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Community_24
 ---
 
 # parametrize
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[test_rpc_error_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "document"
-community: "🟠 HIGH: Security & Logic Issues"
+community: "Community 960"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_HIGH_Security__Logic_Issues
+  - community/Community_960
 ---
 
 # AgentShroud™ Telegram-Reported Issues
@@ -18,4 +18,4 @@ tags:
 - [[🟠 HIGH Security & Logic Issues]] - `contains` [EXTRACTED]
 - [[🟡 MEDIUM Infrastructure & Deployment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_HIGH_Security__Logic_Issues
+#graphify/document #graphify/EXTRACTED #community/Community_960

@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "document"
-community: "AgentShroud Weekly Upgrade — 2026-09-06"
+community: "Community 681"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Weekly_Upgrade__2026-09-06
+  - community/Community_681
 ---
 
 # AgentShroud Weekly Upgrade — 2026-09-06
@@ -20,11 +20,11 @@ tags:
 - [[Pipeline remediation (the actual work of this run)]] - `contains` [EXTRACTED]
 - [[Preflight  Baseline]] - `contains` [EXTRACTED]
 - [[Rollback Instructions]] - `contains` [EXTRACTED]
-- [[Security Findings_1]] - `contains` [EXTRACTED]
+- [[Security Findings]] - `contains` [EXTRACTED]
 - [[Summary_37]] - `contains` [EXTRACTED]
 - [[Time spent_3]] - `contains` [EXTRACTED]
-- [[Upgrade Table_1]] - `contains` [EXTRACTED]
+- [[Upgrade Table]] - `contains` [EXTRACTED]
 - [[Verification evidence_1]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-06-prod]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Weekly_Upgrade__2026-09-06
+#graphify/document #graphify/EXTRACTED #community/Community_681

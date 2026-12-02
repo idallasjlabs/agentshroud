@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1317
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Context]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Daily Brief backfill — in progress, not complete]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Fixes (all verified live)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Fixes applied (liveruntime, working as of 0550 EDT)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[For dev  prod sync]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[INCIDENT-2026-10-16-conduit-and-stability]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[OpenClaw rebuild (makes the sandbox stopgap durable) — and what it dragged in]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Other state]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Root cause (proven with live calls, not inferred)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Second half (0600–0735 EDT) the real cause of no replies in Telegram]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Still open (unchanged)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Telegram token findings (corrections included)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Unresolved — flagged, not fixed tonight]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[What requires a code change (deferred, needs review — NOT done tonight)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[BaseException]] - code
+- [[Egress Firewall Telegram Inline Button Notifications. Sends inline keyboard…]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[Tests for Egress Firewall Telegram inline button notifications.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[_err_text()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[_is_stale_callback_error()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[_is_stale_edit_error()]] - code - gateway/proxy/telegram_egress_notify.py
+- [[telegram_egress_notify.py]] - code - gateway/proxy/telegram_egress_notify.py
+- [[test_egress_telegram_notify.py]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[urllib HTTPError carries the response body on .read(); fall back to str.]] - rationale - gateway/proxy/telegram_egress_notify.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,14 @@ members: 15
 TABLE source_file, type FROM #community/Community_1317
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 1165]]
+- 4 edges to [[_COMMUNITY_Community 513]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+
+## Top bridge nodes
+- [[telegram_egress_notify.py]] - degree 7, connects to 2 communities
+- [[_is_stale_callback_error()]] - degree 6, connects to 2 communities
+- [[_is_stale_edit_error()]] - degree 6, connects to 2 communities
+- [[test_egress_telegram_notify.py]] - degree 4, connects to 2 communities

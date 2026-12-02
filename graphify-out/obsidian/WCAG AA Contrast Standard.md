@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-bs/SKILL.md"
 type: "concept"
-community: "CI/CD Pipeline Advisor (SKILL)"
+community: "Community 289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CI/CD_Pipeline_Advisor_SKILL
+  - community/Community_289
 ---
 
 # WCAG AA Contrast Standard
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Branding Specialist (BS) (SKILL)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL
+#graphify/concept #graphify/EXTRACTED #community/Community_289

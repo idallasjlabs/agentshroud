@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[triage_agent]] - code - scripts/triage-cve-mitigations.py
+- [[Collaborator workspace SOUL.md (Isaiah persona)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 
 ## Live Query (requires Dataview plugin)
 

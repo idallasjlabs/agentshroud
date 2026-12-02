@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 1198
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Closing Gate_1]] - document - .agents/skills/i-pca/SKILL.md
-- [[Output Format Rules_1]] - document - .agents/skills/i-pca/SKILL.md
-- [[Persisted Artifact Mode (opt-in repos only)_1]] - document - .agents/skills/i-pca/SKILL.md
-- [[Role_58]] - document - .agents/skills/i-pca/SKILL.md
-- [[SKILL_39]] - document - .agents/skills/i-pca/SKILL.md
-- [[Skill Pre-Change Analysis (PCA)_1]] - document - .agents/skills/i-pca/SKILL.md
+- [[CONFIG]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[args]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[createEvent()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[getCredentials()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[https_2]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[listEvents()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[makeRequest()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[parseCalendarData()]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[skillsicloudscriptscalendar.js]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[{ execSync }]] - code - .agents/skills/icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1198
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 950]]
-
-## Top bridge nodes
-- [[Skill Pre-Change Analysis (PCA)_1]] - degree 7, connects to 2 communities

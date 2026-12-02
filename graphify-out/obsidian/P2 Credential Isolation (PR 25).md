@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Added"
+community: "Community 532"
 location: "L960"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Added
+  - community/Community_532
 ---
 
 # P2: Credential Isolation (PR #25)
@@ -15,4 +15,4 @@ tags:
 - [[Added]] - `contains` [EXTRACTED]
 - [[Added_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Added
+#graphify/document #graphify/EXTRACTED #community/Community_532

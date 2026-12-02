@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/sec-defense/README.md"
 type: "document"
-community: "Blue Team Security Auditor (SEC-DEFENSE)"
+community: "Community 1651"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blue_Team_Security_Auditor_SEC-DEFENSE
+  - community/Community_1651
 ---
 
 # Blue Team Security Auditor (SEC-DEFENSE)
@@ -17,4 +17,4 @@ tags:
 - [[Usage_54]] - `contains` [EXTRACTED]
 - [[sec-defenseREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Auditor_SEC-DEFENSE
+#graphify/document #graphify/EXTRACTED #community/Community_1651

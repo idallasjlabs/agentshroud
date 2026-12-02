@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "RateLimitGuard"
+community: "Community 153"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/Community_153
 ---
 
 # FakeClock
 
 ## Connections
-- [[dot-__call__()_4]] - `method` [EXTRACTED]
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
-- [[dot-advance()]] - `method` [EXTRACTED]
+- [[.__call__()_4]] - `method` [EXTRACTED]
+- [[.__init__()_90]] - `method` [EXTRACTED]
+- [[.advance()]] - `method` [EXTRACTED]
 - [[clock()]] - `calls` [EXTRACTED]
 - [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_153

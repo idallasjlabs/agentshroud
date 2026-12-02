@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/socrates.md"
+source_file: "docker/config/hermes/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 1102"
-location: "L41"
+community: "Community 849"
+location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1102
+  - community/Community_849
 ---
 
 # Output Format
 
 ## Connections
-- [[Socrates — Dialogue Architect_6]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1102
+#graphify/document #graphify/EXTRACTED #community/Community_849

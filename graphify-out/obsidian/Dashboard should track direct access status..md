@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_proxy_dashboard.py"
 type: "rationale"
-community: "ProxyDashboard"
+community: "Community 134"
 location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/Community_134
 ---
 
 # Dashboard should track direct access status.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_direct_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/rationale #graphify/EXTRACTED #community/Community_134

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/incident-response.md"
 type: "document"
-community: "Incident Response Playbook — AgentShroud"
+community: "Community 617"
 location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Incident_Response_Playbook__AgentShroud
+  - community/Community_617
 ---
 
 # Recovering from Kill Switch
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[4. Kill Switch Usage Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Incident_Response_Playbook__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_617

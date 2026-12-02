@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-cicd/README.md"
 type: "document"
-community: "CI/CD Pipeline Advisor (SKILL)"
+community: "Community 1546"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CI/CD_Pipeline_Advisor_SKILL
+  - community/Community_1546
 ---
 
 # Related Skills
@@ -15,4 +15,4 @@ tags:
 - [[CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
 - [[CICD Pipeline Advisor (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_1546

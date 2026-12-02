@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # soc/router.py
@@ -105,7 +105,7 @@ tags:
 - [[emergency_block_egress()]] - `contains` [EXTRACTED]
 - [[execute_killswitch()]] - `imports` [EXTRACTED]
 - [[export_audit()]] - `contains` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[from_dict()]] - `imports` [EXTRACTED]
 - [[get_agent_cve_summary()]] - `imports` [EXTRACTED]
 - [[get_agent_cves()]] - `contains` [EXTRACTED]
@@ -127,8 +127,8 @@ tags:
 - [[get_privacy_policies()]] - `contains` [EXTRACTED]
 - [[get_risk_score()]] - `contains` [EXTRACTED]
 - [[get_risk_summary()]] - `contains` [EXTRACTED]
-- [[get_sbom()_1]] - `imports` [EXTRACTED]
 - [[get_sbom()]] - `contains` [EXTRACTED]
+- [[get_sbom()_1]] - `imports` [EXTRACTED]
 - [[get_scan_results()]] - `contains` [EXTRACTED]
 - [[get_scanner_recent_events()]] - `contains` [EXTRACTED]
 - [[get_scanner_results()]] - `contains` [EXTRACTED]
@@ -169,7 +169,6 @@ tags:
 - [[persist_user_collab_mode()]] - `imports` [EXTRACTED]
 - [[pydantic]] - `imports_from` [EXTRACTED]
 - [[rbac.py]] - `imports_from` [EXTRACTED]
-- [[read_secret()]] - `imports` [EXTRACTED]
 - [[rebuild_all_services()]] - `contains` [EXTRACTED]
 - [[remove_egress_rule()]] - `contains` [EXTRACTED]
 - [[remove_group_member()]] - `contains` [EXTRACTED]
@@ -207,4 +206,4 @@ tags:
 - [[verify_audit_chain()]] - `contains` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

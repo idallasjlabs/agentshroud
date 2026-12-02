@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 873
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. System Profiler (most comprehensive single source)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[10. Spotlight Catch-All_4]] - document - .omp/agents/mac-app-discovery.md
-- [[2. Applications Folders (catch drag-and-drop installs)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[3. Homebrew (formulae + casks)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[4. Mac App Store (via `mas` CLI)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[5. Setapp Detection_4]] - document - .omp/agents/mac-app-discovery.md
-- [[6. Package Receipts (direct .pkg installs)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[7. CLI Tools & Utilities (non-.app installs)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[8. Launch Agents & Daemons (background services)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[9. Browser Extensions (optional but useful)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_4]] - document - .omp/agents/mac-app-discovery.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Discovery Strategy_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Error Handling_9]] - document - .omp/agents/mac-app-discovery.md
-- [[Future Extensions (for collaborative sharing)_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Mac App Discovery Skill_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Performance Notes_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Phase 1 — Raw Collection_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Phase 2 — Deduplication & Normalization_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Phase 3 — Categorization_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Phase 4 — Enrichment_4]] - document - .omp/agents/mac-app-discovery.md
-- [[Phase 5 — Output Generation_4]] - document - .omp/agents/mac-app-discovery.md
-- [[When to Use This Skill_4]] - document - .omp/agents/mac-app-discovery.md
-- [[mac-app-discovery_2]] - document - .omp/agents/mac-app-discovery.md
+- [[._redact()]] - code - gateway/security/differential_pii_detector.py
+- [[._scan()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_prompt()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_tool_result()_1]] - code - gateway/security/differential_pii_detector.py
+- [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Differential PII Detector for Tool Results — Module 28 (v1.2.0) IEC 62443 FR3…]] - rationale - gateway/security/differential_pii_detector.py
+- [[Full scan result for a tool result or prompt.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Replace detected PII tokens with ENTITY_TYPE placeholders.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a prompt with the standard (higher) confidence floor. Args content…]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a tool result with the lower confidence floor. Args tool_name Name of…]] - rationale - gateway/security/differential_pii_detector.py
+- [[Strip common adversarial encoding tricks, return (normalized, count_removed).]] - rationale - gateway/security/differential_pii_detector.py
+- [[ToolResultPIIReport]] - code - gateway/security/differential_pii_detector.py
+- [[_collapse_spaced()]] - code - gateway/security/differential_pii_detector.py
+- [[_normalize_adversarial()]] - code - gateway/security/differential_pii_detector.py
+- [[differential_pii_detector.py]] - code - gateway/security/differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +30,15 @@ members: 24
 TABLE source_file, type FROM #community/Community_873
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 577]]
+- 4 edges to [[_COMMUNITY_Community 943]]
+- 2 edges to [[_COMMUNITY_Community 1019]]
+
+## Top bridge nodes
+- [[differential_pii_detector.py]] - degree 8, connects to 3 communities
+- [[._scan()]] - degree 8, connects to 2 communities
+- [[._redact()]] - degree 4, connects to 2 communities
+- [[.scan_prompt()]] - degree 4, connects to 1 community
+- [[.scan_tool_result()_1]] - degree 4, connects to 1 community

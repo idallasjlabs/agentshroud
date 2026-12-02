@@ -1,40 +1,34 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 599
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Accessibility Requirements_3]] - document - .github/agents/i-ui.agent.md
-- [[Anti-Patterns to Flag_30]] - document - .github/agents/i-ui.agent.md
-- [[BEM (Block Element Modifier)_3]] - document - .github/agents/i-ui.agent.md
-- [[Breakpoints (mobile-first)_3]] - document - .github/agents/i-ui.agent.md
-- [[Button_3]] - document - .github/agents/i-ui.agent.md
-- [[CSS Architecture Recommendations_3]] - document - .github/agents/i-ui.agent.md
-- [[CSS Modules (React  Next.js)_3]] - document - .github/agents/i-ui.agent.md
-- [[Component Patterns_3]] - document - .github/agents/i-ui.agent.md
-- [[Component contract rules_3]] - document - .github/agents/i-ui.agent.md
-- [[Component file structure_3]] - document - .github/agents/i-ui.agent.md
-- [[Container Query Pattern (preferred over breakpoints for components)_3]] - document - .github/agents/i-ui.agent.md
-- [[Core Discipline Structure → Component → Layout → Validate_3]] - document - .github/agents/i-ui.agent.md
-- [[Dark  Light Theme Implementation_3]] - document - .github/agents/i-ui.agent.md
-- [[Dashboard Grid_3]] - document - .github/agents/i-ui.agent.md
-- [[Data Table_3]] - document - .github/agents/i-ui.agent.md
-- [[Dependencies_22]] - document - .github/agents/i-ui.agent.md
-- [[Form Field_3]] - document - .github/agents/i-ui.agent.md
-- [[Modal  Dialog_3]] - document - .github/agents/i-ui.agent.md
-- [[Navigation_3]] - document - .github/agents/i-ui.agent.md
-- [[React  Next.js Component Architecture_3]] - document - .github/agents/i-ui.agent.md
-- [[Responsive Layout System_3]] - document - .github/agents/i-ui.agent.md
-- [[Role_145]] - document - .github/agents/i-ui.agent.md
-- [[Rules_30]] - document - .github/agents/i-ui.agent.md
-- [[Skill UI Expert (UI)_3]] - document - .github/agents/i-ui.agent.md
-- [[UI Validation Checklist_3]] - document - .github/agents/i-ui.agent.md
-- [[Utility-First (Tailwind  custom utilities)_3]] - document - .github/agents/i-ui.agent.md
-- [[i-ui.agent]] - document - .github/agents/i-ui.agent.md
+- [[Audit & Compliance (4)]] - document - docs/security/security-inventory.md
+- [[Collaborator Testing]] - document - docs/security/security-inventory.md
+- [[Encryption & Key Management (3)]] - document - docs/security/security-inventory.md
+- [[External Integrations (4)]] - document - docs/security/security-inventory.md
+- [[Inbound Defense (6)]] - document - docs/security/security-inventory.md
+- [[Infrastructure Protection (8)]] - document - docs/security/security-inventory.md
+- [[MCPTool Security (6)]] - document - docs/security/security-inventory.md
+- [[Network & Egress (6)]] - document - docs/security/security-inventory.md
+- [[Orchestration (3)]] - document - docs/security/security-inventory.md
+- [[Outbound Defense (6)]] - document - docs/security/security-inventory.md
+- [[Owner Testing]] - document - docs/security/security-inventory.md
+- [[PII & Data Protection (3)]] - document - docs/security/security-inventory.md
+- [[Security Architecture Documents (24)]] - document - docs/security/security-inventory.md
+- [[Security Configuration Files (9)]] - document - docs/security/security-inventory.md
+- [[Security Modules (58)]] - document - docs/security/security-inventory.md
+- [[Security Test Files (38)]] - document - docs/security/security-inventory.md
+- [[Summary_36]] - document - docs/security/security-inventory.md
+- [[Supply Chain & Browser (2)]] - document - docs/security/security-inventory.md
+- [[Testing Checklist_1]] - document - docs/security/security-inventory.md
+- [[security-inventory]] - document - docs/security/security-inventory.md
+- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - document - docs/security/security-inventory.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +36,9 @@ members: 27
 TABLE source_file, type FROM #community/Community_599
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 421]]
+
+## Top bridge nodes
+- [[Security Modules (58)]] - degree 13, connects to 1 community

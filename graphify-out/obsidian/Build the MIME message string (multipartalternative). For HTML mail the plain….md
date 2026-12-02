@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/email_service.py"
 type: "rationale"
-community: "GatewayEmailService"
+community: "Community 207"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # Build the MIME message string (multipart/alternative). For HTML mail the plain…
 
 ## Connections
-- [[dot-build_message()]] - `rationale_for` [EXTRACTED]
+- [[.build_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/rationale #graphify/EXTRACTED #community/Community_207

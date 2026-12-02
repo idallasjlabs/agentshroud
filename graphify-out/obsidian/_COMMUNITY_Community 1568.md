@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Community 1568
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[description of what this does_1]] - document - .agents/skills/athena/SKILL.md
-- [[Athena — Knowledge Distiller_2]] - document - .agents/skills/athena/SKILL.md
-- [[Input Requirements_11]] - document - .agents/skills/athena/SKILL.md
-- [[Output Format_14]] - document - .agents/skills/athena/SKILL.md
-- [[Persona_8]] - document - .agents/skills/athena/SKILL.md
-- [[Quality Checklist_10]] - document - .agents/skills/athena/SKILL.md
-- [[Role_40]] - document - .agents/skills/athena/SKILL.md
-- [[SKILL_1]] - document - .agents/skills/athena/SKILL.md
-- [[System Prompt_8]] - document - .agents/skills/athena/SKILL.md
-- [[User Prompt Template_4]] - document - .agents/skills/athena/SKILL.md
-- [[cheatsheet_1]] - document - .agents/skills/athena/SKILL.md
-- [[show_notes_1]] - document - .agents/skills/athena/SKILL.md
+- [[Key Output]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Purpose_92]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Related Notes_65]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[Responsibilities_46]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[proxy_status.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
+- [[proxy_status.py]] - document - docs/vault/02 - Modules/Web & Dashboard/proxy_status.py.md
 
 ## Live Query (requires Dataview plugin)
 

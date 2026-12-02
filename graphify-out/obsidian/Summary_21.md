@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "[1.5.0] \"A2A Governance\" (2026-08-14)"
+community: "Community 1063"
 location: "L262"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/150_A2A_Governance_2026-08-14
+  - community/Community_1063
 ---
 
 # Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.5.0 A2A Governance (2026-08-14)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/150_A2A_Governance_2026-08-14
+#graphify/document #graphify/EXTRACTED #community/Community_1063

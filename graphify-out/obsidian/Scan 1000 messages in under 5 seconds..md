@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 6"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_6
 ---
 
 # Scan 1000 messages in under 5 seconds.
 
 ## Connections
-- [[dot-test_1000_messages_under_5s()]] - `rationale_for` [EXTRACTED]
+- [[.test_1000_messages_under_5s()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

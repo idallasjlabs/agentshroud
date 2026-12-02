@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 907
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[CONFIG_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[args_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[calendar.js_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[createEvent()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[getCredentials()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[https_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[listEvents()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[makeRequest()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[parseCalendarData()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[{ execSync }_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[API Call Structure_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Apollo — Audio Systems Producer_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Audio Quality Settings_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Error Handling_2]] - document - .agents/skills/apollo/SKILL.md
+- [[Input Requirements_5]] - document - .agents/skills/apollo/SKILL.md
+- [[Output_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Primary API Text-to-Dialogue_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Quality Checklist_5]] - document - .agents/skills/apollo/SKILL.md
+- [[Quick Mode Create Podcast API_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Role_27]] - document - .agents/skills/apollo/SKILL.md
+- [[Script Parsing_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Technical Specification_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Voice Configuration_1]] - document - .agents/skills/apollo/SKILL.md
+- [[apolloSKILL]] - document - .agents/skills/apollo/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

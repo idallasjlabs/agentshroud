@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 510"
+community: "Community 341"
 location: "L206"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_510
+  - community/Community_341
 ---
 
 # "Missing auth" for a provider
 
 ## Connections
-- [[Troubleshooting_52]] - `contains` [EXTRACTED]
+- [[Troubleshooting_44]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_510
+#graphify/document #graphify/EXTRACTED #community/Community_341

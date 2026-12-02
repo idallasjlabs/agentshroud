@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "app"
+community: "Community 18"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_18
 ---
 
 # sync_client()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_3]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_18

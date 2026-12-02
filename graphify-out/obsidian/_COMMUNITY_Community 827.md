@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 827
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[After Filing]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Application Fields]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Class 009 — Downloadable Software (Optional — add $250)]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Class 042 — Scientific and Technological Services (Primary)]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Filing Basis]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Filing Instructions (TEAS Plus)]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[International Classification]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Mark]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Notes_2]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Owner_3]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[Specimen]] - document - docs/project/legal/USPTO-APPLICATION.md
-- [[USPTO Trademark Application — AgentShroud™]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[.agentsagentsi-ab]] - document - .agents/agents/i-ab.md
+- [[Check A — Substantive change on the losing side]] - document - .agents/agents/i-ab.md
+- [[Check B — Tied to a real ticket]] - document - .agents/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)]] - document - .agents/agents/i-ab.md
+- [[Guardrails]] - document - .agents/agents/i-ab.md
+- [[Invocation Forms]] - document - .agents/agents/i-ab.md
+- [[Jira  PR Comment Format]] - document - .agents/agents/i-ab.md
+- [[Role_13]] - document - .agents/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection]] - document - .agents/agents/i-ab.md
+- [[Step 1 — Verify the script exists]] - document - .agents/agents/i-ab.md
+- [[Step 2 — Determine the target]] - document - .agents/agents/i-ab.md
+- [[Step 3 — Run the audit script]] - document - .agents/agents/i-ab.md
+- [[Step 4 — Triage each finding]] - document - .agents/agents/i-ab.md
+- [[Step 5 — Classify findings]] - document - .agents/agents/i-ab.md
+- [[Step 6 — Output the report]] - document - .agents/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_827
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1098]]
-
-## Top bridge nodes
-- [[USPTO Trademark Application — AgentShroud™]] - degree 7, connects to 1 community

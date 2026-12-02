@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1700
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[SecureBrowser.detect_captcha()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[Mnemosyne — Retention Engineer_9]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Purpose_140]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Related Skills_70]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Usage_80]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[openclawskillsi-mnemosyneREADME]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
 
 ## Live Query (requires Dataview plugin)
 

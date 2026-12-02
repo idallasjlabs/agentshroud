@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-icloud.agent.md"
+source_file: ".agents/skills/icloud/SKILL.md"
 type: "document"
-community: "Community 554"
-location: "L102"
+community: "Community 370"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_554
+  - community/Community_370
 ---
 
 # Search Mail
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mail Operations_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_554
+#graphify/document #graphify/EXTRACTED #community/Community_370

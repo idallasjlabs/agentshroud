@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_proxy_dashboard.py"
 type: "code"
-community: "ProxyDashboard"
+community: "Community 134"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/Community_134
 ---
 
 # test_dashboard_canary_failed()
@@ -16,4 +16,4 @@ tags:
 - [[ProxyDashboard]] - `calls` [EXTRACTED]
 - [[test_proxy_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/Community_134

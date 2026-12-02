@@ -1,22 +1,42 @@
 ---
 type: community
-members: 9
+members: 29
 ---
 
 # Community 354
 
-**Members:** 9 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[C4 Root Endpoint `` Exposes System Metrics Without Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[C5 `status` Endpoint Exposes Security Posture Without Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[CRITICAL — Must Fix Before Release]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H4 Docker Network `agentshroud-isolated` Not Actually Isolated]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H5 `dashboardws-token` Returns Master Auth Token to Browser]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H6 Session Manager Path Traversal via Crafted User ID]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H7 Error Messages Disclose Internal Details]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[HIGH — Should Fix Before Release]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[About Skills]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Anatomy of a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Assets (`assets`)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Body]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Bundled Resources (optional)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Concise is Key]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Core Principles]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Frontmatter]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Learn Proven Design Patterns]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Progressive Disclosure Design Principle]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Progressive Disclosure Patterns]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[References (`references`)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[SKILL.md (required)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Scripts (`scripts`)]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Set Appropriate Degrees of Freedom]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Skill Creation Process]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Skill Creator]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Skill Naming]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Start with Reusable Skill Contents]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 1 Understanding the Skill with Concrete Examples]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 2 Planning the Reusable Skill Contents]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 3 Initializing the Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 4 Edit the Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 5 Packaging a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Step 6 Iterate]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[Update SKILL]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[What Skills Provide]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[What to Not Include in a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[skill-creatorSKILL]] - document - skills/openclaw/skill-creator/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +44,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_354
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1119]]
-- 1 edge to [[_COMMUNITY_Community 1925]]
-- 1 edge to [[_COMMUNITY_Community 1926]]
-
-## Top bridge nodes
-- [[New Findings]] - degree 5, connects to 3 communities

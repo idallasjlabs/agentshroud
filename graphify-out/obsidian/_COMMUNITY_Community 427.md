@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 427
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[1. Generate the voice gateway token]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[2. Create `wifi_credentials.h`]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[3. Start the voice gateway]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[4. Enable Tailscale Funnel]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[5. Build and flash the firmware]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Adding a future agent]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Agent toggle (MUTE button — BSP_BUTTON_MUTE)]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Architecture_5]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Installation_1]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Physical button (top button — BSP_BUTTON_MAIN)]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Prerequisites_2]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Security notes]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Success pattern — `docker logs agentshroud-voice-gateway`]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Tap to talk]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Troubleshooting_38]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Updating the firmware (OTA — the normal deploy path)]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Usage_137]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Voice volume]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Voice-gateway configuration (env vars, set in `dockerdocker-compose.yml`)]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Wake word]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[voice-terminal-esp32-s3]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[1. Prior Review Verification]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[2. New Blue Team Changes Since Round 1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[3. Round 2 Findings]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4a. Blue Team Fixes — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4b. Remaining Risk Tailscale Networking (E1)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[4c. Test Coverage Improvements]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[5. Summary]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[6. Verdict_2]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[7. Fix Log]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[AgentShroud Phase Review — 2026-03-05 (Round 2)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[E1 Tailscale sidecar on internal-only network cannot reach control plane]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I1 Missing trailing newlines in route files]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I2 Duplicated constants between `main.py` and `routesforward.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I3 `managednsblocklist` reads pihole password inline]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I4 `AppState` class missing dynamically-set attributes]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[I5 Inline import on hot path in LLM proxy]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W1 Duplicate `import time` in `dashboard.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W2 Redundant function-level `import threading` in `lifespan.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W3 Redundant function-level `import fnmatch` in `main.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W4 Tailscale image not pinned to SHA256 digest]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[W5 Hardcoded owner ID fallback `'1234567890'` in `lifespan.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[phase-review-2026-03-05-r2]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[🔴 ERRORS (must fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[🟡 WARNINGS (should fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[🟢 INFO (nice to have)_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
 
 ## Live Query (requires Dataview plugin)
 

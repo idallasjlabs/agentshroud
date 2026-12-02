@@ -1,14 +1,14 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "rationale"
-community: "PII Sanitizer Mitigation (Presidio + custom regex)"
+community: "Community 2617"
 location: "line 130"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PII_Sanitizer_Mitigation_Presidio__custom_regex
+  - community/Community_2617
 ---
 
 # PII Sanitizer Mitigation (Presidio + custom regex)
 
-#graphify/rationale #graphify/EXTRACTED #community/PII_Sanitizer_Mitigation_Presidio__custom_regex
+#graphify/rationale #graphify/EXTRACTED #community/Community_2617

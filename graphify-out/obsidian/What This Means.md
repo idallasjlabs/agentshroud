@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docs/planning/reviews/phase-review-2026-03-03.md"
 type: "document"
-community: "Security Architecture"
-location: "L30"
+community: "Community 318"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_318
 ---
 
 # What This Means
 
 ## Connections
-- [[Build Process Security]] - `contains` [EXTRACTED]
+- [[1. Accomplishments This Phase (Feb 25 – Mar 3)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_318

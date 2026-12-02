@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "rationale"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L441"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # Real JSON-RPC payloads deliver the method as a plain string — evaluate() must…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_evaluate_accepts_a_plain_string_method_not_just_the_enum()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

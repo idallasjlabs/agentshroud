@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/socrates.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Community 1081"
-location: "L42"
+community: "Community 1337"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1081
+  - community/Community_1337
 ---
 
 # Output Format
 
 ## Connections
-- [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1081
+#graphify/document #graphify/EXTRACTED #community/Community_1337

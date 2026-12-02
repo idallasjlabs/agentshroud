@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 10"
+community: "Community 8"
 location: "L2039"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_8
 ---
 
 # _worst_lockdown()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[_edge_snapshot()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_8

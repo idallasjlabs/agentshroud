@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-11-15.md"
 type: "document"
-community: "Community 417"
+community: "Community 251"
 location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_417
+  - community/Community_251
 ---
 
 # ClamAV — stays on Debian package, wanted upstream 1.5.4 (or 1.4.6)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3b. Not updated this run — plan for the week_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_417
+#graphify/document #graphify/EXTRACTED #community/Community_251

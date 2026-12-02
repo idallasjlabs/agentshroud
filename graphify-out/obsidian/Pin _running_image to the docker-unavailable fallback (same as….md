@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 50"
 location: "L1302"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_50
 ---
 
 # Pin _running_image to the docker-unavailable fallback (same as…
 
 ## Connections
-- [[dot-_no_docker()]] - `rationale_for` [EXTRACTED]
+- [[._no_docker()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

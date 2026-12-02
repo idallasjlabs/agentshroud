@@ -1,22 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSessionManager"
+community: "Community 432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_432
 ---
 
 # Any
 
 ## Connections
-- [[dot-_extract_message()]] - `references` [EXTRACTED]
-- [[dot-_extract_user_id()_1]] - `references` [EXTRACTED]
-- [[dot-_extract_username()]] - `references` [EXTRACTED]
-- [[dot-_prepare_session_payload()]] - `references` [EXTRACTED]
-- [[dot-_replace_message()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_5]] - `references` [EXTRACTED]
-- [[dot-process_webhook()]] - `references` [EXTRACTED]
+- [[._extract_message()]] - `references` [EXTRACTED]
+- [[._extract_user_id()_1]] - `references` [EXTRACTED]
+- [[._extract_username()]] - `references` [EXTRACTED]
+- [[._prepare_session_payload()]] - `references` [EXTRACTED]
+- [[._replace_message()]] - `references` [EXTRACTED]
+- [[.get_stats()_5]] - `references` [EXTRACTED]
+- [[.process_webhook()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_432

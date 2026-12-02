@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "get_wazuh_summary"
+community: "Community 1401"
 location: "L745"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_1401
 ---
 
 # Return latest Wazuh alert summary from the shared alert volume. wazuh-agentd…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_wazuh_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/rationale #graphify/EXTRACTED #community/Community_1401

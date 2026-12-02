@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2330
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[max_response_bytes]] - code - config/inbound-edge/schema.json
-- [[maximum_6]] - code - config/inbound-edge/schema.json
-- [[minimum_5]] - code - config/inbound-edge/schema.json
-- [[type_22]] - code - config/inbound-edge/schema.json
+- [[emergency-rollback.sh]] - code - scripts/emergency-rollback.sh
+- [[emergency-rollback.sh script]] - code - scripts/emergency-rollback.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2330
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1139]]
-
-## Top bridge nodes
-- [[max_response_bytes]] - degree 4, connects to 1 community

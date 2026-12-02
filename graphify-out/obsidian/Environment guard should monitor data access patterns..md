@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 67"
 location: "L605"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_67
 ---
 
 # Environment guard should monitor data access patterns.
 
 ## Connections
-- [[dot-test_env_guard_detects_data_access()]] - `rationale_for` [EXTRACTED]
+- [[.test_env_guard_detects_data_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_67

@@ -1,36 +1,36 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "code"
-community: "WebProxy"
+community: "Community 94"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_94
 ---
 
 # WebProxyConfig
 
 ## Connections
-- [[dot-__init__()_158]] - `calls` [EXTRACTED]
-- [[dot-__init__()_57]] - `references` [EXTRACTED]
-- [[dot-allowlist_config()]] - `calls` [EXTRACTED]
-- [[dot-get_domain_settings()]] - `method` [EXTRACTED]
-- [[dot-is_domain_allowed()]] - `method` [EXTRACTED]
-- [[dot-is_domain_denied()]] - `method` [EXTRACTED]
-- [[dot-test_case_insensitive()_2]] - `calls` [EXTRACTED]
-- [[dot-test_custom_denylist()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
-- [[dot-test_default_mode_is_denylist()]] - `calls` [EXTRACTED]
-- [[dot-test_different_domains_independent()]] - `calls` [EXTRACTED]
-- [[dot-test_empty_allowlist_blocks_everything()]] - `calls` [EXTRACTED]
-- [[dot-test_exact_match()]] - `calls` [EXTRACTED]
-- [[dot-test_get_domain_settings_custom()]] - `calls` [EXTRACTED]
-- [[dot-test_rate_limit_blocks_excess()]] - `calls` [EXTRACTED]
-- [[dot-test_wildcard_does_not_match_other_root()]] - `calls` [EXTRACTED]
-- [[dot-test_wildcard_domain_settings()]] - `calls` [EXTRACTED]
-- [[dot-test_wildcard_matches_root_domain()]] - `calls` [EXTRACTED]
-- [[dot-test_wildcard_matches_subdomain()]] - `calls` [EXTRACTED]
+- [[.__init__()_157]] - `calls` [EXTRACTED]
+- [[.__init__()_56]] - `references` [EXTRACTED]
+- [[.allowlist_config()]] - `calls` [EXTRACTED]
+- [[.get_domain_settings()]] - `method` [EXTRACTED]
+- [[.is_domain_allowed()]] - `method` [EXTRACTED]
+- [[.is_domain_denied()]] - `method` [EXTRACTED]
+- [[.test_case_insensitive()_2]] - `calls` [EXTRACTED]
+- [[.test_custom_denylist()]] - `calls` [EXTRACTED]
+- [[.test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
+- [[.test_default_mode_is_denylist()]] - `calls` [EXTRACTED]
+- [[.test_different_domains_independent()]] - `calls` [EXTRACTED]
+- [[.test_empty_allowlist_blocks_everything()]] - `calls` [EXTRACTED]
+- [[.test_exact_match()]] - `calls` [EXTRACTED]
+- [[.test_get_domain_settings_custom()]] - `calls` [EXTRACTED]
+- [[.test_rate_limit_blocks_excess()]] - `calls` [EXTRACTED]
+- [[.test_wildcard_does_not_match_other_root()]] - `calls` [EXTRACTED]
+- [[.test_wildcard_domain_settings()]] - `calls` [EXTRACTED]
+- [[.test_wildcard_matches_root_domain()]] - `calls` [EXTRACTED]
+- [[.test_wildcard_matches_subdomain()]] - `calls` [EXTRACTED]
 - [[Configuration for the web traffic proxy. Default-allow all URLs pass unless…]] - `rationale_for` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[TestAllowlistMode]] - `uses` [INFERRED]
@@ -62,4 +62,4 @@ tags:
 - [[web_config.py_2]] - `contains` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/Community_94

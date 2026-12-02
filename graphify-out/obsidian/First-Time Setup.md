@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/deployment.md"
 type: "document"
-community: "Deployment Runbook — AgentShroud"
+community: "Community 854"
 location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deployment_Runbook__AgentShroud
+  - community/Community_854
 ---
 
 # First-Time Setup
@@ -15,4 +15,4 @@ tags:
 - [[Deployment Runbook — AgentShroud]] - `contains` [EXTRACTED]
 - [[Quick Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deployment_Runbook__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_854

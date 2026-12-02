@@ -1,26 +1,25 @@
 ---
-source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
+source_file: ".opencode/agents/i-odev.md"
 type: "document"
-community: "Community 1033"
-location: "L6"
+community: "Community 500"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1033
+  - community/Community_500
 ---
 
 # Skill: OpenClaw Dev Workflow (ODEV)
 
 ## Connections
-- [[Guardrails_40]] - `contains` [EXTRACTED]
-- [[Invocation_24]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-odev]] - `contains` [EXTRACTED]
+- [[Guardrails_39]] - `contains` [EXTRACTED]
+- [[Invocation_23]] - `contains` [EXTRACTED]
 - [[Jira ticket — every development batch gets one_15]] - `contains` [EXTRACTED]
 - [[Mode A — Single task_15]] - `contains` [EXTRACTED]
 - [[Mode B — Comprehensive review sweep_17]] - `contains` [EXTRACTED]
 - [[Reviewers and fixer available to you_15]] - `contains` [EXTRACTED]
-- [[Role_275]] - `contains` [EXTRACTED]
-- [[SKILL_160]] - `contains` [EXTRACTED]
-- [[SKILL_175]] - `contains` [EXTRACTED]
+- [[Role_220]] - `contains` [EXTRACTED]
 - [[Tools you have for this workflow_15]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1033
+#graphify/document #graphify/EXTRACTED #community/Community_500

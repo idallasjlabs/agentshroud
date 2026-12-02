@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "ApprovalMode"
+community: "Community 1020"
 location: "L396"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_1020
 ---
 
 # Test suite for egress approval API endpoints.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEgressApprovalAPI]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalMode
+#graphify/rationale #graphify/EXTRACTED #community/Community_1020

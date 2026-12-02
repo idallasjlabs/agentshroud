@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sad/SKILL.md"
+source_file: ".opencode/agents/sad.md"
 type: "document"
-community: "Community 652"
-location: "L6"
+community: "Community 896"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_652
+  - community/Community_896
 ---
 
 # System Audit & Documentation
 
 ## Connections
+- [[.opencodeagentssad]] - `contains` [EXTRACTED]
 - [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_7]] - `contains` [EXTRACTED]
 - [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_7]] - `contains` [EXTRACTED]
 - [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_7]] - `contains` [EXTRACTED]
@@ -25,7 +26,5 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_7]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_7]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_7]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_183]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_652
+#graphify/document #graphify/EXTRACTED #community/Community_896

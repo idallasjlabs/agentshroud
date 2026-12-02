@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-bdd/SKILL.md"
+source_file: ".omp/agents/i-bdd.md"
 type: "document"
-community: "Community 174"
-location: "L5"
+community: "Community 2282"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_2282
 ---
 
 # Skill: bdd
 
 ## Connections
-- [[SKILL_82]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[.ompagentsi-bdd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_2282

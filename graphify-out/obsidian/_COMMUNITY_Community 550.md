@@ -1,45 +1,35 @@
 ---
 type: community
-members: 32
+members: 22
 ---
 
 # Community 550
 
-**Members:** 32 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[2. Atlassian MCP Authentication Reset_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[3. AWS API MCP Authentication Reset_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Credentials_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Token expired (SSO)_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Unable to locate credentials_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth flow failed_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Reset Procedures_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub PAT_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Bad credentials_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Docker image not found_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[If Using SSO_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Manual Re-authentication_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option A Default AWS Profile_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option B Named Profile_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Related Skills_72]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_233]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[SKILL_105]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Security Best Practices_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 1 Generate New Personal Access Token_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 2 Update .env File_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 3 Verify Authentication_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 4 Restart Claude Code_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Troubleshooting_30]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_76]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verification Checklist_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_12]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_13]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[When Authentication Expires_6]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[When to Invoke_18]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
+- [[ASCII Art (fallback — no renderer available)_5]] - document - .github/agents/i-ti.agent.md
+- [[Anti-Patterns to Flag_56]] - document - .github/agents/i-ti.agent.md
+- [[Architecture (C4  block) — System boundaries and components_5]] - document - .github/agents/i-ti.agent.md
+- [[Brand Theme Block (Mermaid)_5]] - document - .github/agents/i-ti.agent.md
+- [[Core Discipline Understand → Diagram → Validate → Export_5]] - document - .github/agents/i-ti.agent.md
+- [[Data Flow — How data moves and transforms_5]] - document - .github/agents/i-ti.agent.md
+- [[Dependencies_42]] - document - .github/agents/i-ti.agent.md
+- [[Diagram Types and Data Lakehouse Examples_5]] - document - .github/agents/i-ti.agent.md
+- [[ER Diagram — Table relationships and control schema_5]] - document - .github/agents/i-ti.agent.md
+- [[File and Directory Conventions_5]] - document - .github/agents/i-ti.agent.md
+- [[Gantt — Daily pipeline schedule_5]] - document - .github/agents/i-ti.agent.md
+- [[Online renderer_5]] - document - .github/agents/i-ti.agent.md
+- [[Render locally with mmdc_5]] - document - .github/agents/i-ti.agent.md
+- [[Rendering and Export_5]] - document - .github/agents/i-ti.agent.md
+- [[Role_232]] - document - .github/agents/i-ti.agent.md
+- [[Rules_58]] - document - .github/agents/i-ti.agent.md
+- [[Sequence — Order of operations between systems_5]] - document - .github/agents/i-ti.agent.md
+- [[Skill Technical Illustrator (TI)_5]] - document - .github/agents/i-ti.agent.md
+- [[State Diagram — Job or process lifecycle_5]] - document - .github/agents/i-ti.agent.md
+- [[Validate syntax without exporting_5]] - document - .github/agents/i-ti.agent.md
+- [[Validation Checklist_21]] - document - .github/agents/i-ti.agent.md
+- [[i-ti.agent]] - document - .github/agents/i-ti.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "document"
-community: "AgentShroud™ CVE Mitigation Matrix"
+community: "Community 217"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_CVE_Mitigation_Matrix
+  - community/Community_217
 ---
 
 # Application CVEs (OpenClaw / Hermes)
@@ -16,4 +16,4 @@ tags:
 - [[Hermes Agent (7 tracked)]] - `contains` [EXTRACTED]
 - [[OpenClaw (816 tracked)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix
+#graphify/document #graphify/EXTRACTED #community/Community_217

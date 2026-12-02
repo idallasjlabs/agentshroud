@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "rationale"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # Two allowlisted peers, one denylisted peer, default-deny for everyone else.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_base_config()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

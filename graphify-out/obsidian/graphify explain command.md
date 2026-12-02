@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/references/query.md"
 type: "concept"
-community: "/graphify explain command"
+community: "Community 2553"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community//graphify_explain_command
+  - community/Community_2553
 ---
 
 # /graphify explain command
 
-#graphify/concept #graphify/EXTRACTED #community//graphify_explain_command
+#graphify/concept #graphify/EXTRACTED #community/Community_2553

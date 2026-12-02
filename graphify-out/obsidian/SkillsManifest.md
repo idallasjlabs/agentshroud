@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: ".from_source"
+community: "Community 91"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/from_source
+  - community/Community_91
 ---
 
 # SkillsManifest
 
 ## Connections
-- [[dot-by_name()]] - `method` [EXTRACTED]
-- [[dot-from_source()]] - `method` [EXTRACTED]
-- [[dot-to_dict()_13]] - `method` [EXTRACTED]
-- [[dot-to_json()]] - `method` [EXTRACTED]
+- [[.by_name()]] - `method` [EXTRACTED]
+- [[.from_source()]] - `method` [EXTRACTED]
+- [[.to_dict()_13]] - `method` [EXTRACTED]
+- [[.to_json()]] - `method` [EXTRACTED]
 - [[In-memory representation of the skillsagentsMCP manifest.]] - `rationale_for` [EXTRACTED]
 - [[TestDeployDryRun]] - `uses` [INFERRED]
 - [[TestDeployManifest]] - `uses` [INFERRED]
@@ -33,4 +33,4 @@ tags:
 - [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 - [[validate_manifest()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/from_source
+#graphify/code #graphify/EXTRACTED #community/Community_91

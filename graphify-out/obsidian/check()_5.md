@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-skills-sync.sh"
 type: "code"
-community: "test-skills-sync.sh"
+community: "Community 1778"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-skills-syncsh
+  - community/Community_1778
 ---
 
 # check()
@@ -15,4 +15,4 @@ tags:
 - [[test-skills-sync.sh]] - `defines` [EXTRACTED]
 - [[test-skills-sync.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-skills-syncsh
+#graphify/code #graphify/EXTRACTED #community/Community_1778

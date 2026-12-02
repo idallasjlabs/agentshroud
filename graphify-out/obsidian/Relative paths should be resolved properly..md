@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestEdgeCases"
+community: "Community 41"
 location: "L326"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEdgeCases
+  - community/Community_41
 ---
 
 # Relative paths should be resolved properly.
 
 ## Connections
-- [[dot-test_relative_path_resolution()]] - `rationale_for` [EXTRACTED]
+- [[.test_relative_path_resolution()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEdgeCases
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/icloud/scripts/calendar.js"
+source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "skills/icloud/scripts/calendar.js"
-location: "L10"
+community: "Community 239"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/skills/icloud/scripts/calendarjs
+  - community/Community_239
 ---
 
-# CONFIG
+# config
 
 ## Connections
-- [[skillsicloudscriptscalendar.js]] - `contains` [EXTRACTED]
+- [[apply-patches.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skills/icloud/scripts/calendarjs
+#graphify/code #graphify/EXTRACTED #community/Community_239

@@ -1,18 +1,18 @@
 ---
 source_file: ".agents/skills/i-tdd/README.md"
 type: "document"
-community: "Test-Driven Development README"
+community: "Community 637"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Test-Driven_Development_README
+  - community/Community_637
 ---
 
 # Test-Driven Development README
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-tddREADME]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-tddREADME]] - `contains` [EXTRACTED]
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
 - [[Purpose_158]] - `contains` [EXTRACTED]
 - [[Purpose_159]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Usage_116]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README
+#graphify/document #graphify/EXTRACTED #community/Community_637

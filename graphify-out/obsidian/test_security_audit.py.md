@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "ResourceGuard"
+community: "Community 105"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_105
 ---
 
 # test_security_audit.py
@@ -55,7 +55,6 @@ tags:
 - [[TestResourceProtection]] - `contains` [EXTRACTED]
 - [[TestSupplyChain]] - `contains` [EXTRACTED]
 - [[ThreatAssessment]] - `imports` [EXTRACTED]
-- [[TokenValidator]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[clamav_scanner.py_2]] - `imports_from` [EXTRACTED]
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
@@ -67,4 +66,4 @@ tags:
 - [[trivy_report.py_2]] - `imports_from` [EXTRACTED]
 - [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/Community_105

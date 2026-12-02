@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/email_service.py"
 type: "rationale"
-community: "GatewayEmailService"
+community: "Community 207"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # Send one email synchronously. Blocking — call in an executor. Raises the…
 
 ## Connections
-- [[dot-send()]] - `rationale_for` [EXTRACTED]
+- [[.send()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/rationale #graphify/EXTRACTED #community/Community_207

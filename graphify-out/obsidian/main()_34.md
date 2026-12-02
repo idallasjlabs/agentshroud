@@ -1,19 +1,19 @@
 ---
-source_file: ".llm_settings/scripts/mcp_oauth_preflight.py"
+source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "mcp_oauth_preflight.py"
-location: "L497"
+community: "Community 64"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp_oauth_preflightpy
+  - community/Community_64
 ---
 
 # main()
 
 ## Connections
-- [[cmd_oauth()]] - `calls` [EXTRACTED]
-- [[cmd_reachability()]] - `calls` [EXTRACTED]
-- [[mcp_oauth_preflight.py]] - `contains` [EXTRACTED]
+- [[_run_nvd_sync()]] - `calls` [EXTRACTED]
+- [[run_ghsa_sync()]] - `calls` [EXTRACTED]
+- [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp_oauth_preflightpy
+#graphify/code #graphify/EXTRACTED #community/Community_64

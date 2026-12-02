@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1091
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[i-ab merge regression audit skill]] - concept - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[i-pr PR description skill]] - concept - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[crSKILL.md code review skill]] - concept - docker/config/hermes/skills/i-gg/SKILL.md
-- [[i-crpr Create PR with Pre-Flight Audit (CRPR)]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[i-gg README — Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/hermes/skills/i-gg/README.md
-- [[i-gg SKILL — Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/hermes/skills/i-gg/SKILL.md
-- [[tddSKILL.md test-driven development skill]] - concept - docker/config/hermes/skills/i-gg/SKILL.md
+- [[First Time Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Prerequisites_2]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Related Notes_18]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 1 Create Secret Files]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 2 Configure agentshroud.yaml]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 3 Configure 1Password Items]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 4 Build Container Images]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 5 Start Containers]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 6 Verify Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 7 Configure iOS Shortcuts (Optional)]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Step 8 Verify Security Posture]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Troubleshooting First Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +27,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_1091
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[First Time Setup]] - degree 12, connects to 1 community

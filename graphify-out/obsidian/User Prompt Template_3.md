@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1057"
 location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1057
 ---
 
 # User Prompt Template
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[description of what this does]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1057

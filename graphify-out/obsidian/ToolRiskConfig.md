@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # ToolRiskConfig
 
 ## Connections
-- [[dot-__init__()_105]] - `references` [EXTRACTED]
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
+- [[.__init__()_104]] - `references` [EXTRACTED]
+- [[.test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestPersistence_2]] - `uses` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 - [[tool_risk_config()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_0

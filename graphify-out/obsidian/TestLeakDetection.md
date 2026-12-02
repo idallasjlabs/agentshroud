@@ -1,26 +1,24 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "code"
-community: "TestLeakDetection"
+community: "Community 1403"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLeakDetection
+  - community/Community_1403
 ---
 
 # TestLeakDetection
 
 ## Connections
-- [[dot-test_aws_key_detected()]] - `method` [EXTRACTED]
-- [[dot-test_clean_content_passes()_1]] - `method` [EXTRACTED]
-- [[dot-test_github_token_detected()]] - `method` [EXTRACTED]
-- [[dot-test_jwt_detected()]] - `method` [EXTRACTED]
-- [[dot-test_leak_detection_disabled()_1]] - `method` [EXTRACTED]
-- [[dot-test_openai_key_detected()]] - `method` [EXTRACTED]
-- [[dot-test_slack_token_detected()]] - `method` [EXTRACTED]
-- [[CredentialInjector]] - `uses` [INFERRED]
-- [[CredentialInjectorConfig]] - `uses` [INFERRED]
+- [[.test_aws_key_detected()]] - `method` [EXTRACTED]
+- [[.test_clean_content_passes()_1]] - `method` [EXTRACTED]
+- [[.test_github_token_detected()]] - `method` [EXTRACTED]
+- [[.test_jwt_detected()]] - `method` [EXTRACTED]
+- [[.test_leak_detection_disabled()_1]] - `method` [EXTRACTED]
+- [[.test_openai_key_detected()]] - `method` [EXTRACTED]
+- [[.test_slack_token_detected()]] - `method` [EXTRACTED]
 - [[test_credential_injector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLeakDetection
+#graphify/code #graphify/EXTRACTED #community/Community_1403

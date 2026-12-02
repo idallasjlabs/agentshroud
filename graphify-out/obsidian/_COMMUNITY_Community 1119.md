@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 1119
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AgentShroud v0.8.0 — Blue Team Security Assessment (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[BT-H1 Cross-Bot Shared Memory Isolation Finding]] - concept - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[Blue Team Assessment v1.2.0 (First Dual-Bot Assessment)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[Fixes Applied]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Prior Assessment (v0.8.0) — Status]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Summary_35]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Test Results_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[blue-team-assessment-v0.8.0-final]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[blue-team-assessment-v0.8.0]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[.ompagentsi-mc]] - document - .omp/agents/i-mc.md
+- [[Emergency Hotfix_5]] - document - .omp/agents/i-mc.md
+- [[GSDE&G Development Master Checklist_5]] - document - .omp/agents/i-mc.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Phase 3 · QA  → `qaSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_5]] - document - .omp/agents/i-mc.md
+- [[Quick Commands_5]] - document - .omp/agents/i-mc.md
+- [[Skill Index_5]] - document - .omp/agents/i-mc.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +27,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1119
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 357]]
-- 1 edge to [[_COMMUNITY_Community 414]]
-- 1 edge to [[_COMMUNITY_Community 2073]]
-
-## Top bridge nodes
-- [[blue-team-assessment-v0.8.0]] - degree 4, connects to 2 communities
-- [[AgentShroud v0.8.0 — Blue Team Security Assessment (Final)]] - degree 6, connects to 1 community
-- [[Blue Team Assessment v1.2.0 (First Dual-Bot Assessment)]] - degree 3, connects to 1 community

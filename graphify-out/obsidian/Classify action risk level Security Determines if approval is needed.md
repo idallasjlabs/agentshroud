@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "Community 126"
 location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_126
 ---
 
 # Classify action risk level Security: Determines if approval is needed
 
 ## Connections
-- [[dot-_classify_risk()]] - `rationale_for` [EXTRACTED]
+- [[._classify_risk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/Community_126

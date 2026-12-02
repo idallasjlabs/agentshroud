@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1369
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Step 2.5 - Transcribe video  audio files (only if video files detected)]] - document - .agents/skills/graphify/references/transcribe.md
-- [[graphify reference transcribe video and audio]] - document - .agents/skills/graphify/references/transcribe.md
-- [[transcribe]] - document - .agents/skills/graphify/references/transcribe.md
+- [[.cursoragentsoracle]] - document - .cursor/agents/oracle.md
+- [[Input Requirements_38]] - document - .cursor/agents/oracle.md
+- [[Oracle — Feedback Analyst_3]] - document - .cursor/agents/oracle.md
+- [[Output Format_53]] - document - .cursor/agents/oracle.md
+- [[Persona_32]] - document - .cursor/agents/oracle.md
+- [[Quality Checklist_38]] - document - .cursor/agents/oracle.md
+- [[Role_103]] - document - .cursor/agents/oracle.md
+- [[System Prompt_32]] - document - .cursor/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

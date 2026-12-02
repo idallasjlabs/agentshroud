@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-mcpm/SKILL.md"
 type: "concept"
-community: "Atlassian MCP Server (Jira + Confluence, concept)"
+community: "Community 2411"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Atlassian_MCP_Server_Jira__Confluence_concept
+  - community/Community_2411
 ---
 
 # Atlassian MCP Server (Jira + Confluence, concept)
 
-#graphify/concept #graphify/EXTRACTED #community/Atlassian_MCP_Server_Jira__Confluence_concept
+#graphify/concept #graphify/EXTRACTED #community/Community_2411

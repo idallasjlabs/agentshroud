@@ -1,19 +1,14 @@
 ---
 type: community
-members: 6
+members: 1
 ---
 
 # Community 2408
 
-**Members:** 6 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.__enter__()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.__exit__()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.__init__()_155]] - code - gateway/tests/test_cli_coverage.py
-- [[.read()]] - code - gateway/tests/test_cli_coverage.py
-- [[Context-manager stand-in for the object urlopen() yields.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[_FakeHTTPResponse]] - code - gateway/tests/test_cli_coverage.py
+- [[SCRUM-154 Fix submit()decide() held the approval lock while broadcasting to a hung WebSocket client, deadlocking indefinitely — fixed with a bounded per-client broadcast timeout]] - rationale - gateway/tests/test_approval_queue.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +16,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_2408
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 488]]
-
-## Top bridge nodes
-- [[_FakeHTTPResponse]] - degree 7, connects to 2 communities

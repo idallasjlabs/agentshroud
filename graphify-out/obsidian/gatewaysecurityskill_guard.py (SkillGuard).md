@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "gateway/security/skill_guard.py (SkillGuard)"
+community: "Community 2699"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gateway/security/skill_guardpy_SkillGuard
+  - community/Community_2699
 ---
 
 # gateway/security/skill_guard.py (SkillGuard)
 
-#graphify/code #graphify/EXTRACTED #community/gateway/security/skill_guardpy_SkillGuard
+#graphify/code #graphify/EXTRACTED #community/Community_2699

@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-data.agent.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
+community: "Community 1251"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Community_1251
 ---
 
 # Skill: Data Validation (DATA-VAL)
@@ -18,4 +18,4 @@ tags:
 - [[Validation Layers_2]] - `contains` [EXTRACTED]
 - [[i-data.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Community_1251

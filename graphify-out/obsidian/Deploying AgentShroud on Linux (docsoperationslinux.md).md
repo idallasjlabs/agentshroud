@@ -1,11 +1,11 @@
 ---
 source_file: "docs/operations/linux.md"
 type: "document"
-community: "Updating AgentShroud"
+community: "Community 656"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Updating_AgentShroud
+  - community/Community_656
 ---
 
 # Deploying AgentShroud on Linux (docs/operations/linux.md)
@@ -16,6 +16,6 @@ tags:
 - [[Docker Buildx multi-arch build (linuxamd64, linuxarm64)]] - `conceptually_related_to` [EXTRACTED]
 - [[dockersecretssetup-secrets.sh (secret bootstrap step shared by Linux and macOS install guides)]] - `conceptually_related_to` [EXTRACTED]
 - [[systemd service etcsystemdsystemagentshroud.service for auto-start]] - `conceptually_related_to` [EXTRACTED]
-- [[updating_1]] - `references` [EXTRACTED]
+- [[updating]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Updating_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_656

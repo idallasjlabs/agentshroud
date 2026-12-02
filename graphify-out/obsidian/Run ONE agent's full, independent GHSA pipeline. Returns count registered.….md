@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "sync-cve-registry.py"
+community: "Community 64"
 location: "L586"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/Community_64
 ---
 
 # Run ONE agent's full, independent GHSA pipeline. Returns count registered.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sync_agent_ghsa()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_64

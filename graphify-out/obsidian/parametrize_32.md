@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "A2AProxy"
+community: "Community 430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_430
 ---
 
 # parametrize
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_430

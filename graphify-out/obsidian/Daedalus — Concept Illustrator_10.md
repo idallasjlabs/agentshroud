@@ -1,24 +1,24 @@
 ---
 source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "Community 864"
+community: "Community 1146"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_864
+  - community/Community_1146
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_73]] - `contains` [EXTRACTED]
-- [[Output Format_101]] - `contains` [EXTRACTED]
-- [[Persona_58]] - `contains` [EXTRACTED]
-- [[Quality Checklist_66]] - `contains` [EXTRACTED]
-- [[Role_264]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_154]] - `contains` [EXTRACTED]
-- [[System Prompt_58]] - `contains` [EXTRACTED]
+- [[Input Requirements_68]] - `contains` [EXTRACTED]
+- [[Output Format_93]] - `contains` [EXTRACTED]
+- [[Persona_52]] - `contains` [EXTRACTED]
+- [[Quality Checklist_60]] - `contains` [EXTRACTED]
+- [[Role_246]] - `contains` [EXTRACTED]
+- [[System Prompt_52]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-daedalusSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_864
+#graphify/document #graphify/EXTRACTED #community/Community_1146

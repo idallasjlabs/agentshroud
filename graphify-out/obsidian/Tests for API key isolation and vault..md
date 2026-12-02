@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "rationale"
-community: "lifespan.py"
+community: "Community 230"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_230
 ---
 
 # Tests for API key isolation and vault.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_key_vault.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_230

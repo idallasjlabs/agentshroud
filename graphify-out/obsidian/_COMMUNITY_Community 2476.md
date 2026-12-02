@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[_HERMES_CVE_REGISTRY (HERMES_CVE_REGISTRY alias)]] - code - gateway/security/agent_cve_registry.py
+- [[patch_edge_tts_proxy.py]] - code - docker/bots/hermes/patch_edge_tts_proxy.py
 
 ## Live Query (requires Dataview plugin)
 

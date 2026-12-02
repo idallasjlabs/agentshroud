@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SecureBrowser"
+community: "Community 133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_133
 ---
 
 # Enum
 
 ## Connections
-- [[RiskLevel_2]] - `inherits` [EXTRACTED]
-- [[hermesskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `inherits` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/Community_133

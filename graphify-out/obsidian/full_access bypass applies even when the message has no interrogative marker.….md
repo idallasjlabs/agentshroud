@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 45"
 location: "L9453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_45
 ---
 
 # full_access bypass applies even when the message has no interrogative marker.…
 
 ## Connections
-- [[dot-test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - `rationale_for` [EXTRACTED]
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_45

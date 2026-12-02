@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/daily-memory-journal.txt"
 type: "document"
-community: "Daily Memory Journal (Hermes Prompt)"
+community: "Community 2497"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daily_Memory_Journal_Hermes_Prompt
+  - community/Community_2497
 ---
 
 # Daily Memory Journal (Hermes Prompt)
 
-#graphify/document #graphify/EXTRACTED #community/Daily_Memory_Journal_Hermes_Prompt
+#graphify/document #graphify/EXTRACTED #community/Community_2497

@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1990
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[alert_if_critical()]] - code - docker/scripts/security-scan.sh
-- [[log()_4]] - code - docker/scripts/security-scan.sh
-- [[run_clamav()]] - code - docker/scripts/security-scan.sh
-- [[run_oscap()]] - code - docker/scripts/security-scan.sh
-- [[run_sbom()]] - code - docker/scripts/security-scan.sh
-- [[run_trivy()]] - code - docker/scripts/security-scan.sh
-- [[security-scan.sh]] - code - docker/scripts/security-scan.sh
-- [[security-scan.sh script]] - code - docker/scripts/security-scan.sh
+- [[.test_returns_false_on_import_error()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_returns_true_when_attr_set()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestAppStateHas]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1990
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1174]]
+
+## Top bridge nodes
+- [[TestAppStateHas]] - degree 3, connects to 1 community

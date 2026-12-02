@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: ".cursor/agents/socrates.md"
 type: "document"
-community: "Community 1076"
-location: "L25"
+community: "Community 690"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1076
+  - community/Community_690
 ---
 
 # Speaker Definitions
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EXPERT_3]] - `contains` [EXTRACTED]
 - [[HOST_3]] - `contains` [EXTRACTED]
-- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1076
+#graphify/document #graphify/EXTRACTED #community/Community_690

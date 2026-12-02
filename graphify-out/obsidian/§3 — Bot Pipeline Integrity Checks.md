@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/blue-team-assessment-v1.2.0.md"
 type: "document"
-community: "§3 — Bot Pipeline Integrity Checks"
+community: "Community 1446"
 location: "L61"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3__Bot_Pipeline_Integrity_Checks
+  - community/Community_1446
 ---
 
 # §3 — Bot Pipeline Integrity Checks
@@ -21,4 +21,4 @@ tags:
 - [[3.7 agentshroud-isolated network isolation]] - `contains` [EXTRACTED]
 - [[AgentShroud v1.2.0 — Blue Team Security Assessment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3__Bot_Pipeline_Integrity_Checks
+#graphify/document #graphify/EXTRACTED #community/Community_1446

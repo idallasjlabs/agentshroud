@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1894
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Skill Package Symlink Security Tests]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[Playbook_18]] - document - .github/agents/i-integration-qa.agent.md
+- [[Testing types owned (priority order)_18]] - document - .github/agents/i-integration-qa.agent.md
+- [[i-integration-qa — Integration and regression QA (PRCI)_2]] - document - .github/agents/i-integration-qa.agent.md
+- [[i-integration-qa.agent]] - document - .github/agents/i-integration-qa.agent.md
 
 ## Live Query (requires Dataview plugin)
 

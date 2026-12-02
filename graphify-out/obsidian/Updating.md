@@ -1,21 +1,19 @@
 ---
-source_file: "docs/setup/setup-guide.md"
+source_file: "docs/operations/updating.md"
 type: "document"
-community: "Updating"
-location: "L724"
+community: "Community 656"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Updating
+  - community/Community_656
 ---
 
-# Updating
+# updating.md
 
 ## Connections
-- [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
-- [[Manual Update Process]] - `contains` [EXTRACTED]
-- [[Rollback If Needed]] - `contains` [EXTRACTED]
-- [[Update AgentShroud]] - `contains` [EXTRACTED]
-- [[Update OpenClaw]] - `contains` [EXTRACTED]
+- [[Deploying AgentShroud on Linux (docsoperationslinux.md)]] - `references` [EXTRACTED]
+- [[Deploying AgentShroud on macOS (docsoperationsmacos.md)]] - `references` [EXTRACTED]
+- [[Updating AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Updating
+#graphify/document #graphify/EXTRACTED #community/Community_656

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ForwardRequest"
+community: "Community 18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_18
 ---
 
 # fixture
@@ -14,4 +14,4 @@ tags:
 - [[bypass_auth()]] - `references` [EXTRACTED]
 - [[client()_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_18

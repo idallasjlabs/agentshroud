@@ -1,27 +1,40 @@
 ---
 type: community
-members: 14
+members: 27
 ---
 
 # Community 386
 
-**Members:** 14 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud v1.0.0 Fortress Release Announcement]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[AgentShroud™ v1.0.0 Fortress — Release Announcement]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[Awesome-List PR Templates]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[GitHub Release Notes]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[IEC 62443 Alignment (FR3 SL3, FR6 SL3, FR7 SL2)]] - concept - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[LinkedIn Post]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[Notes_1]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[POST_FABLE5_TASK_DELEGATION]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[Post-fable-5 Task Delegation]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[RELEASE-ANNOUNCEMENT-v1.0.0]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[Task list]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
-- [[awesome-ai-security]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[awesome-llm-apps  awesome-llm]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
-- [[awesome-security  defensive security list]] - document - docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md
+- [[AgentShroud v0.8.0 — Blue Team Security Assessment (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[C4 Root Endpoint `` Exposes System Metrics Without Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[C5 `status` Endpoint Exposes Security Posture Without Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[CRITICAL — Must Fix Before Release]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[Fixes Applied]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[H4 Docker Network `agentshroud-isolated` Not Actually Isolated]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[H5 `dashboardws-token` Returns Master Auth Token to Browser]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[H6 Session Manager Path Traversal via Crafted User ID]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[H7 Error Messages Disclose Internal Details]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[HIGH — Should Fix Before Release]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[L4 CSP Allows `unsafe-inline` for Scripts and Styles]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[L5 WebSocket Token in Query String]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[L6 Auto-Refresh via JavaScript on Root Page]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[L7 Dead Code After Return in webhook_receiver.py]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[L8 `python-jose` Dependency Has Known CVEs]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[LOW — Informational]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[M4 Pi-hole Auth Token Passed in URL Query String]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[M5 LLM Proxy Endpoint `v1{path}` Has No Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[M6 Telegram API Proxy Passes Raw Bot Token Without Validation]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[M7 Dockerfile Uses `curl  sh` for Trivy Installation]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[M8 Unpinned Base Images and `@latest` Tags]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[MEDIUM — Fix Soon]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[Prior Assessment (v0.8.0) — Status]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[Summary_39]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[Test Results]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[blue-team-assessment-v0.8.0-final]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +42,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_386
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2073]]
-
-## Top bridge nodes
-- [[AgentShroud v1.0.0 Fortress Release Announcement]] - degree 7, connects to 1 community

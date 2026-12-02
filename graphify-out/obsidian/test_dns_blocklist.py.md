@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "DNSBlocklist"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/Community_73
 ---
 
 # test_dns_blocklist.py
@@ -22,4 +22,4 @@ tags:
 - [[asyncio_75]] - `imports` [EXTRACTED]
 - [[dns_blocklist.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/Community_73

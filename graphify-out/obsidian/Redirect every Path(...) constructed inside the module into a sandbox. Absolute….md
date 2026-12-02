@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "rationale"
-community: "fs"
+community: "Community 1414"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fs
+  - community/Community_1414
 ---
 
 # Redirect every Path(...) constructed inside the module into a sandbox. Absolute…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fs()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fs
+#graphify/rationale #graphify/EXTRACTED #community/Community_1414

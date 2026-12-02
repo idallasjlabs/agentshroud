@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "code"
-community: "DockerEngine"
+community: "Community 106"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_106
 ---
 
 # ContainerInfo
 
 ## Connections
-- [[dot-ps()]] - `references` [EXTRACTED]
-- [[dot-ps()_1]] - `references` [EXTRACTED]
-- [[dot-ps()_2]] - `references` [EXTRACTED]
-- [[dot-ps()_3]] - `references` [EXTRACTED]
-- [[dot-test_defaults()_1]] - `calls` [EXTRACTED]
-- [[dot-test_with_data()]] - `calls` [EXTRACTED]
+- [[.ps()]] - `references` [EXTRACTED]
+- [[.ps()_1]] - `references` [EXTRACTED]
+- [[.ps()_2]] - `references` [EXTRACTED]
+- [[.ps()_3]] - `references` [EXTRACTED]
+- [[.test_defaults()_1]] - `calls` [EXTRACTED]
+- [[.test_with_data()]] - `calls` [EXTRACTED]
 - [[AppleContainerEngine]] - `uses` [INFERRED]
 - [[DockerEngine]] - `uses` [INFERRED]
 - [[Lightweight container metadata returned by psinspect.]] - `rationale_for` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[podman_engine.py_2]] - `imports` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/Community_106

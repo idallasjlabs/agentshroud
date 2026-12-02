@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 43"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_43
 ---
 
 # test_extract_text_concatenates_text_parts()
 
 ## Connections
-- [[dot-extract_text_for_pii_scan()]] - `calls` [EXTRACTED]
+- [[.extract_text_for_pii_scan()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_43

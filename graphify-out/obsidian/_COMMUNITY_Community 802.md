@@ -1,38 +1,29 @@
 ---
 type: community
-members: 25
+members: 16
 ---
 
 # Community 802
 
-**Members:** 25 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Agent Interaction Protocol_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Architecture Context_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Critical Rules_15]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D0 — Planning & Scoping_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D1 — Team & Expertise Identification_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D2 — Problem Description (Data Collection & Characterization)_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D3 — Interim Containment Assessment_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D5 — Permanent Corrective Action Definition_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D6 — Implementation Verification_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D7 — Systemic Prevention_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D8 — Documentation & Recognition_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[How to Collaborate with the AWS Agent_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[How to Interact with the Human Investigator_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_54]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Learning System and XML Configuration Parsing_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Overview_6]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 1 Collect the Error Event Data_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 2 Collect ALL Data in the Time Window_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 3 Collect Alarms and Events_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 4 Build the IS  IS NOT Matrix_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 5 Establish Baseline_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[The 8D Investigation Process_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[eightd-root-cause-analysis_3]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[._log_verification_result()]] - code - gateway/security/killswitch_monitor.py
+- [[._send_verification_alert()]] - code - gateway/security/killswitch_monitor.py
+- [[._test_docker_available()]] - code - gateway/security/killswitch_monitor.py
+- [[._test_killswitch_mode()]] - code - gateway/security/killswitch_monitor.py
+- [[._test_script_exists()]] - code - gateway/security/killswitch_monitor.py
+- [[._test_script_permissions()]] - code - gateway/security/killswitch_monitor.py
+- [[._test_script_syntax()]] - code - gateway/security/killswitch_monitor.py
+- [[.verify_killswitch()]] - code - gateway/security/killswitch_monitor.py
+- [[Log verification result to file.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Send alert for verification failure.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Test a specific kill switch mode. Args mode The kill switch mode to test…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Test if Docker is available.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Test if the kill switch script exists.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Test if the kill switch script has correct permissions.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Test if the kill switch script has valid syntax.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Verify that the kill switch mechanism works without actually killing. Args…]] - rationale - gateway/security/killswitch_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,3 +31,14 @@ members: 25
 TABLE source_file, type FROM #community/Community_802
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 458]]
+- 8 edges to [[_COMMUNITY_Community 423]]
+
+## Top bridge nodes
+- [[.verify_killswitch()]] - degree 10, connects to 2 communities
+- [[._log_verification_result()]] - degree 4, connects to 2 communities
+- [[._send_verification_alert()]] - degree 4, connects to 2 communities
+- [[._test_docker_available()]] - degree 4, connects to 2 communities
+- [[._test_killswitch_mode()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ux.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
+community: "Community 288"
 location: "L164"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_288
 ---
 
 # Form UX
@@ -17,4 +17,4 @@ tags:
 - [[Progressive Form Pattern (for multi-step workflows)_2]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_288

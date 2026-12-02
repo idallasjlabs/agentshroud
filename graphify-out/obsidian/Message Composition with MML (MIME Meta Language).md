@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/himalaya/references/message-composition.md"
 type: "document"
-community: "Message Composition with MML (MIME Meta Language)"
+community: "Community 629"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Message_Composition_with_MML_MIME_Meta_Language
+  - community/Community_629
 ---
 
 # Message Composition with MML (MIME Meta Language)
@@ -21,4 +21,4 @@ tags:
 - [[Tips_4]] - `contains` [EXTRACTED]
 - [[message-composition]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language
+#graphify/document #graphify/EXTRACTED #community/Community_629

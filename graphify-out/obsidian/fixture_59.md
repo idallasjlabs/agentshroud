@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "SSHProxy"
+community: "Community 18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/Community_18
 ---
 
 # fixture
@@ -14,4 +14,4 @@ tags:
 - [[client()_10]] - `references` [EXTRACTED]
 - [[sync_client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/Community_18

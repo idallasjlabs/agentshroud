@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 136"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_136
 ---
 
 # ProxyAction
 
 ## Connections
-- [[Enum_35]] - `inherits` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[TestDomainDenylist]] - `uses` [INFERRED]
 - [[TestPassthroughMode_1]] - `uses` [INFERRED]
 - [[TestWebProxySecurityIntegration]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/Community_136

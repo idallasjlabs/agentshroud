@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "rationale"
-community: "EncryptedStore"
+community: "Community 100"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EncryptedStore
+  - community/Community_100
 ---
 
 # Encrypt data using AES-256-GCM. Args: data: String, bytes, or dict (JSON-…
 
 ## Connections
-- [[dot-encrypt()]] - `rationale_for` [EXTRACTED]
+- [[.encrypt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_100

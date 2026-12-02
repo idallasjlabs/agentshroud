@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "rationale"
-community: "test_e2e_proxy.py"
+community: "Community 17"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/Community_17
 ---
 
 # Check if the OpenClaw backend is healthy.
 
 ## Connections
-- [[dot-health_check()_3]] - `rationale_for` [EXTRACTED]
+- [[.health_check()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_17

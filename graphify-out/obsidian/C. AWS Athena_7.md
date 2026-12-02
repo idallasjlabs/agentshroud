@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
+source_file: ".opencode/agents/i-qa.md"
 type: "document"
-community: "Community 468"
-location: "L101"
+community: "Community 628"
+location: "L105"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_468
+  - community/Community_628
 ---
 
 # C. AWS Athena
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_468
+#graphify/document #graphify/EXTRACTED #community/Community_628

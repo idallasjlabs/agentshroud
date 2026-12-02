@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h"
 type: "code"
-community: "freertos/FreeRTOS.h stub (playback state test)"
+community: "Community 2320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/freertos/FreeRTOSh_stub_playback_state_test
+  - community/Community_2320
 ---
 
 # freertos/task.h stub (playback state test)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[freertosFreeRTOS.h stub (playback state test)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/freertos/FreeRTOSh_stub_playback_state_test
+#graphify/code #graphify/EXTRACTED #community/Community_2320

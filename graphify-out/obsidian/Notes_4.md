@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md"
 type: "document"
-community: "Post-fable-5 Task Delegation"
+community: "Community 1855"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Post-fable-5_Task_Delegation
+  - community/Community_1855
 ---
 
 # Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-fable-5 Task Delegation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Post-fable-5_Task_Delegation
+#graphify/document #graphify/EXTRACTED #community/Community_1855

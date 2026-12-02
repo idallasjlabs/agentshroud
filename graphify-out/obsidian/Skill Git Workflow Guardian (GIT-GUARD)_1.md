@@ -1,18 +1,18 @@
 ---
 source_file: ".cursor/agents/i-gg.md"
 type: "document"
-community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+community: "Community 1290"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
+  - community/Community_1290
 ---
 
 # Skill: Git Workflow Guardian (GIT-GUARD)
 
 ## Connections
-- [[dot-cursoragentsi-gg]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-gg]] - `contains` [EXTRACTED]
 - [[Branch Naming_1]] - `contains` [EXTRACTED]
 - [[Commit Messages  (Conventional Commits)_1]] - `contains` [EXTRACTED]
 - [[Emergency Hotfix_8]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[REFUSE These_1]] - `contains` [EXTRACTED]
 - [[Role_80]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD
+#graphify/document #graphify/EXTRACTED #community/Community_1290

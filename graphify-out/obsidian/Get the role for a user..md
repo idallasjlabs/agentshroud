@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Community 5"
 location: "L260"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Community_5
 ---
 
 # Get the role for a user.
 
 ## Connections
-- [[dot-get_user_role()_2]] - `rationale_for` [EXTRACTED]
+- [[.get_user_role()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

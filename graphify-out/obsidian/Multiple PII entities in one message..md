@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPIIDetection"
+community: "Community 166"
 location: "L119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/Community_166
 ---
 
 # Multiple PII entities in one message.
 
 ## Connections
-- [[dot-test_multiple_pii_single_message()]] - `rationale_for` [EXTRACTED]
+- [[.test_multiple_pii_single_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_166

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "rationale"
-community: "TrustManager"
+community: "Community 10"
 location: "L486"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_10
 ---
 
 # Peer agent not registered in TrustManager should be auto-registered.
 
 ## Connections
-- [[dot-test_propagation_registers_unregistered_peer_agent()]] - `rationale_for` [EXTRACTED]
+- [[.test_propagation_registers_unregistered_peer_agent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

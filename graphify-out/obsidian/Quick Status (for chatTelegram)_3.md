@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-pm.agent.md"
+source_file: ".cursor/agents/i-pm.md"
 type: "document"
-community: "Community 1019"
-location: "L114"
+community: "Community 645"
+location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1019
+  - community/Community_645
 ---
 
 # Quick Status (for chat/Telegram)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1019
+#graphify/document #graphify/EXTRACTED #community/Community_645

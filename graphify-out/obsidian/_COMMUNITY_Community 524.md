@@ -1,31 +1,36 @@
 ---
 type: community
-members: 18
+members: 23
 ---
 
 # Community 524
 
-**Members:** 18 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[AgentShroud Schema Documentation]] - document - docs/data/schema-documentation.md
-- [[Approval Queue Schema]] - document - docs/data/schema-documentation.md
-- [[Audit Chain State]] - document - docs/data/schema-documentation.md
-- [[Configuration File Schemas]] - document - docs/data/schema-documentation.md
-- [[Database Connection Configuration]] - document - docs/data/schema-documentation.md
-- [[Docker Secrets Structure]] - document - docs/data/schema-documentation.md
-- [[Egress Configuration (egress-config.yml)]] - document - docs/data/schema-documentation.md
-- [[In-Memory Data Structures]] - document - docs/data/schema-documentation.md
-- [[MCP Configuration (mcp-config.yml)]] - document - docs/data/schema-documentation.md
-- [[Main Configuration (agentshroud.yaml)]] - document - docs/data/schema-documentation.md
-- [[Rate Limiter State]] - document - docs/data/schema-documentation.md
-- [[SQLite Database Schema]] - document - docs/data/schema-documentation.md
-- [[Secret Content Examples]] - document - docs/data/schema-documentation.md
-- [[Secret Definitions (docker-compose.yml)]] - document - docs/data/schema-documentation.md
-- [[Secret File Structure]] - document - docs/data/schema-documentation.md
-- [[Secret Rotation Script]] - document - docs/data/schema-documentation.md
-- [[Trust Level Cache]] - document - docs/data/schema-documentation.md
-- [[schema-documentation]] - document - docs/data/schema-documentation.md
+- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_4]] - code - .pi/mcp.json
+- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_4]] - code - .pi/mcp.json
+- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_4]] - code - .pi/mcp.json
+- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_4]] - code - .pi/mcp.json
+- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_4]] - code - .pi/mcp.json
+- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_4]] - code - .pi/mcp.json
+- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_4]] - code - .pi/mcp.json
+- [[.pimcp.json]] - code - .pi/mcp.json
+- [[opthomebrewbinnpx_4]] - code - .pi/mcp.json
+- [[PATH_10]] - code - .pi/mcp.json
+- [[atlassian-agentshroud_5]] - code - .pi/mcp.json
+- [[atlassian-idallasj_5]] - code - .pi/mcp.json
+- [[autoOpenFile_5]] - code - .pi/mcp.json
+- [[devonthink_5]] - code - .pi/mcp.json
+- [[github_5]] - code - .pi/mcp.json
+- [[github-agentshroud_5]] - code - .pi/mcp.json
+- [[github-idallasj_5]] - code - .pi/mcp.json
+- [[home-assistant_5]] - code - .pi/mcp.json
+- [[outputPath_5]] - code - .pi/mcp.json
+- [[safari_5]] - code - .pi/mcp.json
+- [[safari-mcp_4]] - code - .pi/mcp.json
+- [[xmind_5]] - code - .pi/mcp.json
+- [[xmind-generator-mcp_4]] - code - .pi/mcp.json
 
 ## Live Query (requires Dataview plugin)
 

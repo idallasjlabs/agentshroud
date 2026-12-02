@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "TestGroupRoleResolver"
+community: "Community 665"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestGroupRoleResolver
+  - community/Community_665
 ---
 
 # Read-only user resolves to GroupRole.READ_ONLY.
 
 ## Connections
-- [[dot-test_readonly_user_resolves_to_readonly_role()]] - `rationale_for` [EXTRACTED]
+- [[.test_readonly_user_resolves_to_readonly_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestGroupRoleResolver
+#graphify/rationale #graphify/EXTRACTED #community/Community_665

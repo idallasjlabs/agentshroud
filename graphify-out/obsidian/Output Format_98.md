@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
+source_file: ".cursor/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Community 812"
-location: "L26"
+community: "Community 644"
+location: "L157"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/Community_644
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_10]] - `contains` [EXTRACTED]
-- [[show_notes_7]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_812
+#graphify/document #graphify/EXTRACTED #community/Community_644

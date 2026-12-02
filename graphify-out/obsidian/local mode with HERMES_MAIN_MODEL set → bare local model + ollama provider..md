@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_model_resolver.py"
 type: "rationale"
-community: "test_hermes_model_resolver.py"
+community: "Community 104"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_hermes_model_resolverpy
+  - community/Community_104
 ---
 
 # local mode with HERMES_MAIN_MODEL set → bare local model + ollama provider.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_local_mode_uses_hermes_main_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_hermes_model_resolverpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_104

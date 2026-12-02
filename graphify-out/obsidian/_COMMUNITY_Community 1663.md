@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Community 1663
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Emergency Hotfix_9]] - document - .omp/agents/i-mc.md
-- [[GSDE&G Development Master Checklist_4]] - document - .omp/agents/i-mc.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Phase 3 · QA  → `qaSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_4]] - document - .omp/agents/i-mc.md
-- [[Quick Commands_4]] - document - .omp/agents/i-mc.md
-- [[Skill Index_4]] - document - .omp/agents/i-mc.md
-- [[i-mc_2]] - document - .omp/agents/i-mc.md
+- [[additionalProperties_4]] - code - config/inbound-edge/schema.json
+- [[enum_3]] - code - config/inbound-edge/schema.json
+- [[maxProperties]] - code - config/inbound-edge/schema.json
+- [[tools_1]] - code - config/inbound-edge/schema.json
+- [[type_28]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +20,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_1663
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 784]]
+
+## Top bridge nodes
+- [[tools_1]] - degree 4, connects to 1 community

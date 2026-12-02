@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 1192
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[._state()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_findings_and_denials_penalised()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_heavy_findings_clamp_to_red_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_stats_exception_defaults_to_zero_denials()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_unknown_bot_clean_score()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComputeBotScorecard]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[ADR-004-api-keys-never-in-agent-container]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[ADR-004 API Keys Never in Agent Container]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Consequences_8]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Context_12]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Decision_11]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Implementation]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Mitigation_4]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Negative Consequences_7]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Positive Consequences_7]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Status_11]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1192
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 516]]
-
-## Top bridge nodes
-- [[TestComputeBotScorecard]] - degree 6, connects to 1 community
-- [[._state()]] - degree 5, connects to 1 community

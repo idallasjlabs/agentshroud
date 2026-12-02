@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1230
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Data Validation (DATA-VAL)_2]] - document - docker/config/openclaw/skills/i-data/README.md
-- [[Purpose_83]] - document - docker/config/openclaw/skills/i-data/README.md
-- [[README_88]] - document - docker/config/openclaw/skills/i-data/README.md
-- [[Related Skills_104]] - document - docker/config/openclaw/skills/i-data/README.md
-- [[Usage_108]] - document - docker/config/openclaw/skills/i-data/README.md
+- [[Cross-Turn Correlation Capability]] - concept - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[EgressFilter.check()]] - code - gateway/security/egress_filter.py
+- [[OpenAI Agent Message-Board Coordination Attack]] - concept - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[PromptArmor Atlassian Rovo Content-Borne Injection Disclosure]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[RovoBlast Attack (Atlassian Rovo AI)]] - concept - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[UK AISI Rogue Agent Actions Findings]] - concept - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[Varonis RovoBlast How One Click Triggered Atlassian's AI Assistant to Leak Data]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[context_guard.py Provenance Tagging (ContextSegment)]] - code - gateway/security/context_guard.py
+- [[egress_filter.py_is_private_ip SSRF Encoding-Bypass Bug]] - rationale - gateway/security/egress_filter.py
+- [[multi_turn_tracker.py  SubagentMonitor]] - code - gateway/security/multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1230
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Data Validation (DATA-VAL)_2]] - degree 5, connects to 1 community

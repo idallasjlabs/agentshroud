@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_2
 ---
 
 # asyncio
@@ -22,4 +22,4 @@ tags:
 - [[test_query_with_time_filters()]] - `references` [EXTRACTED]
 - [[test_record_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_2

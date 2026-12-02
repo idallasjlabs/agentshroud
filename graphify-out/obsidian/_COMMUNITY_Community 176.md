@@ -1,54 +1,53 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # Community 176
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.__init__()_51]] - code - gateway/proxy/slack_socket_client.py
-- [[._connect_and_handle()]] - code - gateway/proxy/slack_socket_client.py
-- [[._get_wss_url()]] - code - gateway/proxy/slack_socket_client.py
-- [[.run()_4]] - code - gateway/proxy/slack_socket_client.py
-- [[.stop()_4]] - code - gateway/proxy/slack_socket_client.py
-- [[.test_capped_at_cap_for_large_attempts()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_events_api_envelope_dispatches_handle_event()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_first_attempt_uses_base()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_get_wss_url_raises_on_api_error()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_get_wss_url_returns_url_on_success()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_grows_exponentially_with_attempt()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_hello_message_not_dispatched()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_jitter_stays_within_half_to_full_ceiling()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_run_resets_backoff_after_successful_connect()]] - code - gateway/tests/test_slack_socket_client.py
-- [[.test_stop_sets_running_false()]] - code - gateway/tests/test_slack_socket_client.py
-- [[A successful WSS connection resets the attempt counter to 0.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Attempt 0 waits at most the base interval (1s default).]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Backoff never exceeds the cap, even for huge attempt counts.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Call apps.connections.open to get a fresh WSS URL.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Capped exponential backoff with jitter for reconnect attempts.      Returns a wa]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Jitter scales the wait between 50% and 100% of the ceiling.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Main reconnect loop. Runs until stop() is called.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Maintains a persistent Socket Mode WebSocket connection to Slack.      Call run(]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Open the WebSocket and process events until Slack requests disconnect.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[Signal the run loop to exit.]] - rationale - gateway/proxy/slack_socket_client.py
-- [[SlackSocketClient]] - code - gateway/proxy/slack_socket_client.py
-- [[SlackSocketClient_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[TestComputeBackoff]] - code - gateway/tests/test_slack_socket_client.py
-- [[TestSlackSocketClient]] - code - gateway/tests/test_slack_socket_client.py
-- [[Unit tests for SlackSocketClient.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[Unit tests for the reconnect backoff calculation.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[With jitter pinned to max, backoff doubles per attempt until the cap.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_get_wss_url returns the WSS URL from apps.connections.open.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[_make_client()]] - code - gateway/tests/test_slack_socket_client.py
-- [[compute_backoff()]] - code - gateway/proxy/slack_socket_client.py
-- [[events_api envelopes call proxy.handle_event with the payload.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[hello messages are silently consumed without calling handle_event.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[slack_socket_client.py]] - code - gateway/proxy/slack_socket_client.py
-- [[stop() signals the run loop to exit.]] - rationale - gateway/tests/test_slack_socket_client.py
-- [[test_slack_socket_client.py]] - code - gateway/tests/test_slack_socket_client.py
+- [[.__init__()_96]] - code - gateway/security/data_exfil_volume_guard.py
+- [[._size()]] - code - gateway/security/data_exfil_volume_guard.py
+- [[.get_stats()_8]] - code - gateway/security/data_exfil_volume_guard.py
+- [[.observe()]] - code - gateway/security/data_exfil_volume_guard.py
+- [[.reset_session()]] - code - gateway/security/data_exfil_volume_guard.py
+- [[A blocked (undelivered) response must not consume the session budget, otherwise…]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
+- [[Clear cumulative + baseline state for a session (e.g. on new session).]] - rationale - gateway/security/data_exfil_volume_guard.py
+- [[Configuration for class`DataExfilVolumeGuard`.]] - rationale - gateway/security/data_exfil_volume_guard.py
+- [[Cumulative + adaptive outbound-volume anomaly detector, per session.]] - rationale - gateway/security/data_exfil_volume_guard.py
+- [[DataExfilVolumeConfig]] - code - gateway/security/data_exfil_volume_guard.py
+- [[DataExfilVolumeGuard]] - code - gateway/security/data_exfil_volume_guard.py
+- [[If the guard raises, non-owner outbound is blocked (fail-closed).]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
+- [[Observe one outbound response and decide allowblock. A blocked response is NOT…]] - rationale - gateway/security/data_exfil_volume_guard.py
+- [[Structured verdict returned by meth`DataExfilVolumeGuard.observe`.]] - rationale - gateway/security/data_exfil_volume_guard.py
+- [[Tests for DataExfilVolumeGuard — SCRUM-68 WS-B.1 deep-hardening module.…]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
+- [[The rolling baseline deque is trimmed to adaptive_window; old samples drop.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
+- [[Tiny baselines must not turn ordinary small growth into spikes.]] - rationale - gateway/tests/test_data_exfil_volume_guard.py
+- [[VolumeVerdict]] - code - gateway/security/data_exfil_volume_guard.py
+- [[_SessionState]] - code - gateway/security/data_exfil_volume_guard.py
+- [[_make_pipeline()_3]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[asyncio_44]] - code
+- [[data_exfil_volume_guard.py]] - code - gateway/security/data_exfil_volume_guard.py
+- [[test_accepts_str_and_bytes()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_adaptive_floor_prevents_noise_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_adaptive_needs_min_samples()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_adaptive_spike_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_adaptive_window_bounds_baseline_memory()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_blocked_response_does_not_add_to_cumulative()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_cumulative_cap_blocks_when_crossed()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_cumulative_is_per_session()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_data_exfil_volume_guard.py]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_disabled_never_blocks()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_get_stats()_2]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_pipeline_allows_small_response()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_pipeline_blocks_and_downstream_not_reached()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_pipeline_fail_closed_for_non_owner_on_error()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_pipeline_no_guard_is_unchanged()_1]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_reset_session_clears_state()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_single_response_over_cap_blocks()]] - code - gateway/tests/test_data_exfil_volume_guard.py
+- [[test_under_single_cap_allows()]] - code - gateway/tests/test_data_exfil_volume_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,13 +57,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 381]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[SlackSocketClient]] - degree 13, connects to 1 community
-- [[_make_client()]] - degree 10, connects to 1 community
-- [[._get_wss_url()]] - degree 4, connects to 1 community
-- [[.test_events_api_envelope_dispatches_handle_event()]] - degree 4, connects to 1 community
-- [[.test_hello_message_not_dispatched()]] - degree 4, connects to 1 community
+- [[DataExfilVolumeGuard]] - degree 25, connects to 2 communities
+- [[DataExfilVolumeConfig]] - degree 21, connects to 2 communities
+- [[_make_pipeline()_3]] - degree 6, connects to 2 communities
+- [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
+- [[test_data_exfil_volume_guard.py]] - degree 23, connects to 1 community

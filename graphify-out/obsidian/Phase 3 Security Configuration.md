@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "1.4 Implementation Plan"
+community: "Community 1199"
 location: "L222"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/14_Implementation_Plan
+  - community/Community_1199
 ---
 
 # Phase 3: Security Configuration
@@ -15,4 +15,4 @@ tags:
 - [[1.4 Implementation Plan]] - `contains` [EXTRACTED]
 - [[Implementation Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/14_Implementation_Plan
+#graphify/document #graphify/EXTRACTED #community/Community_1199

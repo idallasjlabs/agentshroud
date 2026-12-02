@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "generate_compose"
+community: "Community 801"
 location: "L569"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_compose
+  - community/Community_801
 ---
 
 # TestComposeGenerator
 
 ## Connections
-- [[dot-test_apple_script_custom_services()]] - `method` [EXTRACTED]
-- [[dot-test_compose_depends_on()]] - `method` [EXTRACTED]
-- [[dot-test_compose_has_security_opts()]] - `method` [EXTRACTED]
-- [[dot-test_compose_healthcheck()]] - `method` [EXTRACTED]
-- [[dot-test_generate_apple_script()]] - `method` [EXTRACTED]
-- [[dot-test_generate_custom_services()]] - `method` [EXTRACTED]
-- [[dot-test_generate_docker_compose()]] - `method` [EXTRACTED]
-- [[dot-test_generate_podman_compose()]] - `method` [EXTRACTED]
+- [[.test_apple_script_custom_services()]] - `method` [EXTRACTED]
+- [[.test_compose_depends_on()]] - `method` [EXTRACTED]
+- [[.test_compose_has_security_opts()]] - `method` [EXTRACTED]
+- [[.test_compose_healthcheck()]] - `method` [EXTRACTED]
+- [[.test_generate_apple_script()]] - `method` [EXTRACTED]
+- [[.test_generate_custom_services()]] - `method` [EXTRACTED]
+- [[.test_generate_docker_compose()]] - `method` [EXTRACTED]
+- [[.test_generate_podman_compose()]] - `method` [EXTRACTED]
 - [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_compose
+#graphify/code #graphify/EXTRACTED #community/Community_801

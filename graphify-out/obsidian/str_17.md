@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "WebContentScanner"
+community: "Community 274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/Community_274
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FindingSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/Community_274

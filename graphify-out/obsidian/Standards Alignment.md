@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "5. Governance & Risk Doctrine"
+community: "Community 1907"
 location: "L184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/5_Governance__Risk_Doctrine
+  - community/Community_1907
 ---
 
 # Standards Alignment
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[5. Governance & Risk Doctrine]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/5_Governance__Risk_Doctrine
+#graphify/document #graphify/EXTRACTED #community/Community_1907

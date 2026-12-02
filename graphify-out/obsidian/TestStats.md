@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 97"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_97
 ---
 
 # TestStats
 
 ## Connections
-- [[dot-test_injection_stats()]] - `method` [EXTRACTED]
-- [[dot-test_stats_tracked()]] - `method` [EXTRACTED]
+- [[.test_injection_stats()]] - `method` [EXTRACTED]
+- [[.test_stats_tracked()]] - `method` [EXTRACTED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/Community_97

@@ -1,24 +1,20 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 10"
-location: "L2211"
+community: "Community 1"
+location: "L913"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_1
 ---
 
 # list_agents()
 
 ## Connections
-- [[One registry of every agent AgentShroud proxies or watches (SCRUM-216).      ``d]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[_deployment_state()]] - `calls` [EXTRACTED]
-- [[_edge_service()]] - `calls` [EXTRACTED]
-- [[_hosted_edge_rows()]] - `calls` [EXTRACTED]
-- [[_unhooked_hosted_rows()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[List all configured agent targets with health status Authentication required.]] - `rationale_for` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_1

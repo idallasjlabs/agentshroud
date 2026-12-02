@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "rationale"
-community: "_coerce_to_ws_event"
+community: "Community 47"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/Community_47
 ---
 
 # SOC unified WebSocket stream — /ws/soc. Replaces the 5 separate /ws/* endpoints…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[websocket.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_jira_dev_ticket.py"
 type: "code"
-community: "test_jira_dev_ticket.py"
+community: "Community 123"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_jira_dev_ticketpy
+  - community/Community_123
 ---
 
 # test_run_transition_fails_when_no_matching_transition()
 
 ## Connections
 - [[test_jira_dev_ticket.py]] - `contains` [EXTRACTED]
-- [[transport()_5]] - `contains` [EXTRACTED]
 - [[transport()]] - `indirect_call` [INFERRED]
+- [[transport()_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/Community_123

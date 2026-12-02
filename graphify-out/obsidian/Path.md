@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "FalcoAlertWatcher"
+community: "Community 905"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_905
 ---
 
-# Path
+# path
 
 ## Connections
-- [[dot-__init__()_2]] - `references` [EXTRACTED]
-- [[read_alerts()]] - `references` [EXTRACTED]
+- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_905

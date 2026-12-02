@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_integration.py"
 type: "rationale"
-community: "test_integration.py"
+community: "Community 1027"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_integrationpy
+  - community/Community_1027
 ---
 
 # Integration tests for the full gateway stack
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_integration.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1027

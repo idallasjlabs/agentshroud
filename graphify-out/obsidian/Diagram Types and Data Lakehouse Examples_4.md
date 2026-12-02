@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ti.md"
+source_file: ".cursor/agents/i-ti.md"
 type: "document"
-community: "Community 895"
-location: "L66"
+community: "Community 534"
+location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_895
+  - community/Community_534
 ---
 
 # Diagram Types and Data Lakehouse Examples
@@ -21,4 +21,4 @@ tags:
 - [[Skill Technical Illustrator (TI)_4]] - `contains` [EXTRACTED]
 - [[State Diagram — Job or process lifecycle_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_895
+#graphify/document #graphify/EXTRACTED #community/Community_534

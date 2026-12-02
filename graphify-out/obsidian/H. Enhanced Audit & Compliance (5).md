@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/v0.8.0-wiring-audit.md"
 type: "document"
-community: "Community 797"
+community: "Community 416"
 location: "L246"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_797
+  - community/Community_416
 ---
 
 # H. Enhanced Audit & Compliance (5)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Updated v0.8.0 Feature List with Wiring Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_797
+#graphify/document #graphify/EXTRACTED #community/Community_416

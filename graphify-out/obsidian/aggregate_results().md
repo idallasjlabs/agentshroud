@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Any"
+community: "Community 515"
 location: "L880"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/Community_515
 ---
 
 # aggregate_results()
 
 ## Connections
-- [[dot-test_overall_clean_when_all_clean()]] - `calls` [EXTRACTED]
-- [[dot-test_overall_critical_when_any_critical()]] - `calls` [EXTRACTED]
-- [[dot-test_overall_not_configured_when_all_not_run()]] - `calls` [EXTRACTED]
-- [[dot-test_overall_warning_when_high_only()]] - `calls` [EXTRACTED]
-- [[dot-test_scanners_dict_has_all_tools()]] - `calls` [EXTRACTED]
-- [[dot-test_timestamp_present()]] - `calls` [EXTRACTED]
-- [[dot-test_totals_sum_across_scanners()]] - `calls` [EXTRACTED]
+- [[.test_overall_clean_when_all_clean()]] - `calls` [EXTRACTED]
+- [[.test_overall_critical_when_any_critical()]] - `calls` [EXTRACTED]
+- [[.test_overall_not_configured_when_all_not_run()]] - `calls` [EXTRACTED]
+- [[.test_overall_warning_when_high_only()]] - `calls` [EXTRACTED]
+- [[.test_scanners_dict_has_all_tools()]] - `calls` [EXTRACTED]
+- [[.test_timestamp_present()]] - `calls` [EXTRACTED]
+- [[.test_totals_sum_across_scanners()]] - `calls` [EXTRACTED]
 - [[Aggregate results from all security scanners into a unified dict. Returns Dict…]] - `rationale_for` [EXTRACTED]
 - [[Any_65]] - `references` [EXTRACTED]
 - [[get_clamav_summary()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/Community_515

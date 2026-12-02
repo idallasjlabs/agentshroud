@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1137
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[How to Apply]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[If It Stops Working After a VPN Reconnect]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Network Architecture (unchanged)]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Primary gVisor networking mode]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Problem_1]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Related Files]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Root Cause_1]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Secondary Python IPv6 fallback (misleading error)]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Secondary transparent HTTPS proxy]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Settings Changed]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Verification]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[With VPN connected]] - document - docker/DOCKER-VPN-NETWORKING.md
+- [[Changed_3]] - document - CHANGELOG.md
+- [[Changed_4]] - document - CHANGELOG.md
+- [[Changed_5]] - document - CHANGELOG.md
+- [[Fixed_6]] - document - CHANGELOG.md
+- [[Fixed_7]] - document - CHANGELOG.md
+- [[Security_4]] - document - CHANGELOG.md
+- [[Summary_14]] - document - CHANGELOG.md
+- [[Summary_15]] - document - CHANGELOG.md
+- [[1.2.2 — releasev1.2.2 (2026-06-28)]] - document - CHANGELOG.md
+- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - document - CHANGELOG.md
+- [[Unreleased]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 465]]
+- 3 edges to [[_COMMUNITY_Community 532]]
+- 3 edges to [[_COMMUNITY_Community 838]]
+- 3 edges to [[_COMMUNITY_Community 839]]
+- 2 edges to [[_COMMUNITY_Community 986]]
+- 2 edges to [[_COMMUNITY_Community 912]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
+- 1 edge to [[_COMMUNITY_Community 1063]]
+- 1 edge to [[_COMMUNITY_Community 1457]]
+- 1 edge to [[_COMMUNITY_Community 688]]
 
 ## Top bridge nodes
-- [[Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility]] - degree 9, connects to 1 community
+- [[Changed_4]] - degree 10, connects to 6 communities
+- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - degree 9, connects to 4 communities
+- [[1.2.2 — releasev1.2.2 (2026-06-28)]] - degree 7, connects to 3 communities
+- [[Unreleased]] - degree 4, connects to 3 communities

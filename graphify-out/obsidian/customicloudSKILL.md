@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "iCloud Services"
+community: "Community 415"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_415
 ---
 
 # custom/icloud/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[iCloud Services_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_415

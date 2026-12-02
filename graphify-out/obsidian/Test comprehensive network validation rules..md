@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_network_validator.py"
 type: "rationale"
-community: "NetworkValidator"
+community: "Community 57"
 location: "L223"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/Community_57
 ---
 
 # Test comprehensive network validation rules.
 
 ## Connections
-- [[dot-test_network_validation_comprehensive_rules()]] - `rationale_for` [EXTRACTED]
+- [[.test_network_validation_comprehensive_rules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator
+#graphify/rationale #graphify/EXTRACTED #community/Community_57

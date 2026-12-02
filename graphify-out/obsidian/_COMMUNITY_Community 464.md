@@ -1,33 +1,38 @@
 ---
 type: community
-members: 20
+members: 25
 ---
 
 # Community 464
 
-**Members:** 20 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[background.js]] - code - browser-extension/background.js
-- [[clipPage()]] - code - browser-extension/background.js
-- [[extractPageContent()]] - code - browser-extension/background.js
-- [[forwardUrl()]] - code - browser-extension/background.js
-- [[getActiveTab()]] - code - browser-extension/background.js
-- [[icon48.png — solid blue (2b6cff) placeholder icon, no logotext]] - image - browser-extension/icons/icon48.png
-- [[loadConfig()]] - code - browser-extension/background.js
-- [[notify()]] - code - browser-extension/background.js
-- [[options.js]] - code - browser-extension/options.js
-- [[popup.html (toolbar popup UI)]] - code - browser-extension/popup.html
-- [[popup.js]] - code - browser-extension/popup.js
-- [[reportResult()]] - code - browser-extension/background.js
-- [[restore()]] - code - browser-extension/options.js
-- [[save()]] - code - browser-extension/options.js
-- [[savedEl]] - code - browser-extension/options.js
-- [[send()]] - code - browser-extension/popup.js
-- [[setStatus()]] - code - browser-extension/popup.js
-- [[statusEl]] - code - browser-extension/popup.js
-- [[tokenEl]] - code - browser-extension/options.js
-- [[urlEl]] - code - browser-extension/options.js
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - document - .github/agents/i-eightd.agent.md
+- [[Agent Interaction Protocol_5]] - document - .github/agents/i-eightd.agent.md
+- [[Architecture Context_5]] - document - .github/agents/i-eightd.agent.md
+- [[Critical Rules_16]] - document - .github/agents/i-eightd.agent.md
+- [[D0 — Planning & Scoping_5]] - document - .github/agents/i-eightd.agent.md
+- [[D1 — Team & Expertise Identification_5]] - document - .github/agents/i-eightd.agent.md
+- [[D2 — Problem Description (Data Collection & Characterization)_5]] - document - .github/agents/i-eightd.agent.md
+- [[D3 — Interim Containment Assessment_5]] - document - .github/agents/i-eightd.agent.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_5]] - document - .github/agents/i-eightd.agent.md
+- [[D5 — Permanent Corrective Action Definition_5]] - document - .github/agents/i-eightd.agent.md
+- [[D6 — Implementation Verification_5]] - document - .github/agents/i-eightd.agent.md
+- [[D7 — Systemic Prevention_5]] - document - .github/agents/i-eightd.agent.md
+- [[D8 — Documentation & Recognition_5]] - document - .github/agents/i-eightd.agent.md
+- [[How to Collaborate with the AWS Agent_5]] - document - .github/agents/i-eightd.agent.md
+- [[How to Interact with the Human Investigator_5]] - document - .github/agents/i-eightd.agent.md
+- [[Input Requirements_59]] - document - .github/agents/i-eightd.agent.md
+- [[Learning System and XML Configuration Parsing_3]] - document - .github/agents/i-eightd.agent.md
+- [[Overview_23]] - document - .github/agents/i-eightd.agent.md
+- [[Step 1 Collect the Error Event Data_5]] - document - .github/agents/i-eightd.agent.md
+- [[Step 2 Collect ALL Data in the Time Window_5]] - document - .github/agents/i-eightd.agent.md
+- [[Step 3 Collect Alarms and Events_5]] - document - .github/agents/i-eightd.agent.md
+- [[Step 4 Build the IS  IS NOT Matrix_5]] - document - .github/agents/i-eightd.agent.md
+- [[Step 5 Establish Baseline_5]] - document - .github/agents/i-eightd.agent.md
+- [[The 8D Investigation Process_5]] - document - .github/agents/i-eightd.agent.md
+- [[i-eightd.agent]] - document - .github/agents/i-eightd.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +40,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_464
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 440]]
-- 1 edge to [[_COMMUNITY_Community 587]]
-
-## Top bridge nodes
-- [[background.js]] - degree 11, connects to 2 communities

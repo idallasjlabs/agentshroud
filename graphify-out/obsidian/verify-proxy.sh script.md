@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/verify-proxy.sh"
 type: "code"
-community: "verify-proxy.sh"
+community: "Community 630"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify-proxysh
+  - community/Community_630
 ---
 
 # verify-proxy.sh script
@@ -19,4 +19,4 @@ tags:
 - [[run_quick()]] - `calls` [EXTRACTED]
 - [[verify-proxy.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify-proxysh
+#graphify/code #graphify/EXTRACTED #community/Community_630

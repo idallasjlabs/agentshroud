@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 492
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Any_88]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[ModelCost]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[aggregate_costs()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[build_json_all()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[build_json_current()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[date]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[eprint()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[filter_by_days()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[latest_day_cost()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[load_payload()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[main()_32]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[model_usage.py]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[parse_daily_entries()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[parse_date()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[pick_current_model()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[render_text_all()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[render_text_current()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[run_codexbar_cost()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[usd()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
+- [[._make_proxy()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_bot_id_falls_back_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_bot_id_returns_contextvar_when_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_send_token_returns_contextvar_inside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_active_send_token_returns_default_outside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_proxy_request_contextvar_visible_inside_impl()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_proxy_request_resets_contextvar_after_return()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_send_telegram_text_falls_back_to_default_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_send_telegram_text_uses_inbound_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[After proxy_request returns, _inbound_bot_token is reset to its prior value.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Outside a proxy_request call, _active_bot_id() returns 'openclaw'.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Outside a proxy_request call, _active_send_token() returns self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestMultiBotContextvarRouting]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Tests for per-request bot token routing via contextvars. Regression suite for…]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[The contextvar set by proxy_request is visible throughout _proxy_request_impl.…]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[When _inbound_bot_id is set, _active_bot_id() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[When _inbound_bot_token is set, _active_send_token() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Without contextvar, _send_telegram_text uses self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[_send_telegram_text uses the inbound contextvar token, not self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[fake_urlopen()_80]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[fake_urlopen()_81]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[impl_capture()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[run()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[run()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,8 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 709]]
 
 ## Top bridge nodes
-- [[load_payload()]] - degree 5, connects to 1 community
-- [[run_codexbar_cost()]] - degree 4, connects to 1 community
+- [[TestMultiBotContextvarRouting]] - degree 12, connects to 2 communities
+- [[run()_5]] - degree 2, connects to 1 community

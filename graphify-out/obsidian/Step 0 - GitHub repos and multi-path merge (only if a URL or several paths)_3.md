@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/graphify.agent.md"
+source_file: ".agents/agents/graphify.md"
 type: "document"
-community: "Community 922"
-location: "L64"
+community: "Community 556"
+location: "L61"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_922
+  - community/Community_556
 ---
 
 # Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_922
+#graphify/document #graphify/EXTRACTED #community/Community_556

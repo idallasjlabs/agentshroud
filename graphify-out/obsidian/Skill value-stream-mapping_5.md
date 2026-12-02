@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-value-stream-mapping.md"
+source_file: ".github/agents/i-value-stream-mapping.agent.md"
 type: "document"
-community: "Community 2304"
-location: "L7"
+community: "Community 2277"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2304
+  - community/Community_2277
 ---
 
 # Skill: value-stream-mapping
 
 ## Connections
-- [[i-value-stream-mapping_3]] - `contains` [EXTRACTED]
+- [[i-value-stream-mapping.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2304
+#graphify/document #graphify/EXTRACTED #community/Community_2277

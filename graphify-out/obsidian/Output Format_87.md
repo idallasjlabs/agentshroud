@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
+source_file: "docker/config/hermes/skills/i-sec/SKILL.md"
 type: "document"
-community: "Community 1150"
-location: "L36"
+community: "Community 992"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1150
+  - community/Community_992
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_6]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1150
+#graphify/document #graphify/EXTRACTED #community/Community_992

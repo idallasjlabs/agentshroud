@@ -1,42 +1,31 @@
 ---
 type: community
-members: 29
+members: 18
 ---
 
 # Community 726
 
-**Members:** 29 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Fatal glibc error Cannot allocate TLS block]] - document - docs/runbooks/RUNBOOK.md
-- [[ARM64 Seccomp Profile Requirement]] - rationale - docs/operations/raspberry-pi.md
-- [[AgentShroud Deployment & Troubleshooting Runbook]] - document - docs/runbooks/RUNBOOK.md
-- [[Architecture Notes_1]] - document - docs/runbooks/RUNBOOK.md
-- [[Check Gateway Health]] - document - docs/runbooks/RUNBOOK.md
-- [[Colima Troubleshooting Procedures]] - concept - docs/runbooks/RUNBOOK.md
-- [[Colima won't start]] - document - docs/runbooks/RUNBOOK.md
-- [[Configuration Reference]] - document - docs/setup/setup-guide.md
-- [[Container starts but unhealthy]] - document - docs/runbooks/RUNBOOK.md
-- [[Deploy Latest Code (Any Host)]] - document - docs/runbooks/RUNBOOK.md
-- [[Deploy to Production]] - document - docs/runbooks/RUNBOOK.md
-- [[Docker says Cannot connect to Docker daemon]] - document - docs/runbooks/RUNBOOK.md
-- [[Example Configurations_1]] - document - docs/setup/setup-guide.md
-- [[Glibc TLS Block Allocation Fix (Container Rebuild)]] - rationale - docs/runbooks/RUNBOOK.md
-- [[Glibc TLS Incompatibility (Trillian)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Infrastructure_19]] - document - docs/runbooks/RUNBOOK.md
-- [[Multi-Host Infrastructure (MarvinTrillianPi)]] - concept - docs/runbooks/RUNBOOK.md
-- [[Quick Restart (No Rebuild)]] - document - docs/runbooks/RUNBOOK.md
-- [[RUNBOOK]] - document - docs/runbooks/RUNBOOK.md
-- [[Run Tests on Any Host]] - document - docs/runbooks/RUNBOOK.md
-- [[Seccomp Profile Conflict (x86_64)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Secrets Setup Script (dockersecretssetup-secrets.sh)]] - concept - docs/operations/raspberry-pi.md
-- [[Tests failing after deploy]] - document - docs/runbooks/RUNBOOK.md
-- [[Troubleshooting_42]] - document - docs/runbooks/RUNBOOK.md
-- [[agentshroud.yaml - Main Configuration]] - document - docs/setup/setup-guide.md
-- [[agentshroud.yaml Configuration File]] - concept - docs/operations/raspberry-pi.md
-- [[egress-config.yml - Egress Filtering]] - document - docs/setup/setup-guide.md
-- [[mcp-config.yml - MCP Server Registry]] - document - docs/setup/setup-guide.md
-- [[raspberry-pi]] - document - docs/operations/raspberry-pi.md
+- [[1. Container Isolation]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[2. Capability Dropping]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[2. Network Isolation]] - document - docs/security/container-policy.md
+- [[2.1 Docker Networks]] - document - docs/security/container-policy.md
+- [[2.2 Exposed Ports]] - document - docs/security/container-policy.md
+- [[2.3 Tailscale Network]] - document - docs/security/container-policy.md
+- [[3. Resource Limits]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[4. Network Isolation]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[5. Audit Ledger]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[5. Network Isolation]] - document - docs/security/security-architecture.md
+- [[6. Approval Queue]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[6. DNS Filter]] - document - docs/security/security-architecture.md
+- [[7. Secrets Management]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[7. TLS Termination and Inspection]] - document - docs/security/security-architecture.md
+- [[8. Bot Identity Separation]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[8. Network Rate Limiter]] - document - docs/security/security-architecture.md
+- [[Layer 2 Network Security (4 Modules)]] - document - docs/security/security-architecture.md
+- [[Security Controls_2]] - document - docs/security/SECURITY_ARCHITECTURE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,17 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 764]]
-- 2 edges to [[_COMMUNITY_Community 559]]
-- 2 edges to [[_COMMUNITY_Community 702]]
-- 1 edge to [[_COMMUNITY_Community 654]]
-- 1 edge to [[_COMMUNITY_Community 451]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 350]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 352]]
+- 1 edge to [[_COMMUNITY_Community 598]]
 
 ## Top bridge nodes
-- [[raspberry-pi]] - degree 8, connects to 4 communities
-- [[RUNBOOK]] - degree 7, connects to 3 communities
-- [[Configuration Reference]] - degree 6, connects to 1 community
-- [[Glibc TLS Incompatibility (Trillian)]] - degree 2, connects to 1 community
-- [[Seccomp Profile Conflict (x86_64)]] - degree 2, connects to 1 community
+- [[Security Controls_2]] - degree 10, connects to 1 community
+- [[2. Network Isolation]] - degree 6, connects to 1 community
+- [[Layer 2 Network Security (4 Modules)]] - degree 6, connects to 1 community

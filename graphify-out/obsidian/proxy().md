@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 80"
 location: "L80"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_mcp_proxypy
+  - community/Community_80
 ---
 
 # proxy()
@@ -19,4 +19,4 @@ tags:
 - [[fixture_39]] - `references` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_mcp_proxypy
+#graphify/code #graphify/INFERRED #community/Community_80

@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-pca.md"
 type: "document"
-community: "Output Sections (ALL required)"
+community: "Community 785"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Community_785
 ---
 
 # Output Sections (ALL required)
@@ -23,4 +23,4 @@ tags:
 - [[9. Current Production Status Reviewed_1]] - `contains` [EXTRACTED]
 - [[Skill Pre-Change Analysis (PCA)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Community_785

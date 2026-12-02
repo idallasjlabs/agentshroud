@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 678
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Configuration  Environment Variables_22]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Function Details_39]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Key Classes  Functions_42]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Priority Mapping]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Purpose_160]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Related_46]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Responsibilities_44]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Threat Model_15]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[categorize_alerts(alerts)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[falco_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[falco_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[generate_summary(alerts)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[is_agentshroud_rule(rule_name)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[parse_alert(raw)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[read_alerts(alert_dir, since, agentshroud_only)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[.opencodeagentsi-bs]] - document - .opencode/agents/i-bs.md
+- [[Anti-Patterns to Flag_63]] - document - .opencode/agents/i-bs.md
+- [[Brand Audit Checklist_7]] - document - .opencode/agents/i-bs.md
+- [[Brand System Components_7]] - document - .opencode/agents/i-bs.md
+- [[Color Token Definition_7]] - document - .opencode/agents/i-bs.md
+- [[Core Discipline Audit → Define → Apply → Enforce_7]] - document - .opencode/agents/i-bs.md
+- [[Deck  Slide Master Rules_7]] - document - .opencode/agents/i-bs.md
+- [[Dependencies_49]] - document - .opencode/agents/i-bs.md
+- [[Diagram Theme Block (Mermaid)_7]] - document - .opencode/agents/i-bs.md
+- [[File & Directory Conventions_7]] - document - .opencode/agents/i-bs.md
+- [[HTML  CSS Brand Variables_7]] - document - .opencode/agents/i-bs.md
+- [[Patterns by Output Type_7]] - document - .opencode/agents/i-bs.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_7]] - document - .opencode/agents/i-bs.md
+- [[Role_268]] - document - .opencode/agents/i-bs.md
+- [[Rules_66]] - document - .opencode/agents/i-bs.md
+- [[Skill Branding Specialist (BS)_7]] - document - .opencode/agents/i-bs.md
+- [[Typography Scale_7]] - document - .opencode/agents/i-bs.md
+- [[Validate contrast ratio_7]] - document - .opencode/agents/i-bs.md
+- [[Voice & Tone Guide_7]] - document - .opencode/agents/i-bs.md
 
 ## Live Query (requires Dataview plugin)
 

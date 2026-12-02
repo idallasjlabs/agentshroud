@@ -1,38 +1,39 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 430
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[1. Observatory Mode (Global Monitor-Only Switch)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[2. Prompt Injection Hardening]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[2a. Fix ContextGuard Enforcement Bug (~4h)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[2b. Expand PromptGuard Patterns (~8h)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[2c. Input Normalization Layer (~6h)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[2d. Cross-Turn Correlation (~8h)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[2e. Tool Result Sanitization (~4h)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[3. Interactive Egress Firewall (Little Snitch for Agents)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[4. ML-Based Injection Classifier (Stretch)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[5. Output Canary System]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[6. Enhanced Audit & Compliance]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[A. Steve Hay — ALL Tiers (14 features, 23 requirements)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[B. Wire ALL Modules Into Request Path]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[C. Bug Fixes]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[D. Interactive Egress Firewall (Little Snitch for Agents)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[E. Observatory Mode (Global MonitorEnforce Switch)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[F. Prompt Injection Hardening]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Features_2]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[G. Encrypted Container-to-Container Communication]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[H. Pi-hole as Default Stack Component]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[I. Enhanced Audit & Compliance]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[J. Phase 8.5 E2E Verification]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[K. Merge Pending PRs  Code Cleanup]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[M. Misc Quick Wins]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[.__init__()_224]] - code - gateway/proxy/a2a_proxy.py
+- [[.__init__()_229]] - code - gateway/tests/test_a2a_integration.py
+- [[._handle()_1]] - code - gateway/tests/test_a2a_integration.py
+- [[.close()_22]] - code - gateway/proxy/a2a_proxy.py
+- [[.forward()_2]] - code - gateway/proxy/a2a_proxy.py
+- [[A2APeerTestDouble]] - code - gateway/tests/test_a2a_integration.py
+- [[HermesA2AForwarder]] - code - gateway/proxy/a2a_proxy.py
+- [[Minimal JSON-RPC 2.0 responder standing in for a real A2A peer. Explicitly NOT…]] - rationale - gateway/tests/test_a2a_integration.py
+- [[Negative control for the SSRF suite above — a genuinely public callback URL…]] - rationale - gateway/tests/test_a2a_integration.py
+- [[Real HTTP forwarder to Hermes's internal A2A JSON-RPC listener. Matches the…]] - rationale - gateway/proxy/a2a_proxy.py
+- [[Request_10]] - code
+- [[Response_1]] - code
+- [[SCRUM-129 Phase 5 — real-HTTP integration tests for the A2A governance module,…]] - rationale - gateway/tests/test_a2a_integration.py
+- [[_jsonrpc()]] - code - gateway/tests/test_a2a_integration.py
+- [[alice legitimately creates a task; bob (a distinct, also-allowlisted peer)…]] - rationale - gateway/tests/test_a2a_integration.py
+- [[asyncio_87]] - code
+- [[fixture_142]] - code
+- [[parametrize_32]] - code
+- [[test_a2a_integration.py]] - code - gateway/tests/test_a2a_integration.py
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - code - gateway/tests/test_a2a_integration.py
+- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - code - gateway/tests/test_a2a_integration.py
+- [[test_double_peer()]] - code - gateway/tests/test_a2a_integration.py
+- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - code - gateway/tests/test_a2a_integration.py
+- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - code - gateway/tests/test_a2a_integration.py
+- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - code - gateway/tests/test_a2a_integration.py
+- [[trust_manager()_5]] - code - gateway/tests/test_a2a_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,11 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 560]]
-- 2 edges to [[_COMMUNITY_Community 406]]
-- 1 edge to [[_COMMUNITY_Community 797]]
+- 18 edges to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 180]]
 
 ## Top bridge nodes
-- [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - degree 17, connects to 1 community
-- [[Features_2]] - degree 8, connects to 1 community
-- [[6. Enhanced Audit & Compliance]] - degree 3, connects to 1 community
+- [[test_a2a_integration.py]] - degree 20, connects to 4 communities
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - degree 9, connects to 2 communities
+- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - degree 9, connects to 2 communities
+- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - degree 9, connects to 2 communities
+- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - degree 8, connects to 2 communities

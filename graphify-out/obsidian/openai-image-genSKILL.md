@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/openai-image-gen/SKILL.md"
 type: "document"
-community: "Model-Specific Parameters"
+community: "Community 1444"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model-Specific_Parameters
+  - community/Community_1444
 ---
 
 # openai-image-gen/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OpenAI Image Gen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model-Specific_Parameters
+#graphify/document #graphify/EXTRACTED #community/Community_1444

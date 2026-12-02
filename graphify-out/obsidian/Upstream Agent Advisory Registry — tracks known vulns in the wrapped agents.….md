@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "rationale"
-community: "list_cve_agents"
+community: "Community 64"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_64
 ---
 
 # Upstream Agent Advisory Registry — tracks known vulns in the wrapped agents.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[agent_cve_registry.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/list_cve_agents
+#graphify/rationale #graphify/EXTRACTED #community/Community_64

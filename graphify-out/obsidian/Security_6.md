@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Changed"
-location: "L702"
+community: "Community 162"
+location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changed
+  - community/Community_162
 ---
 
 # Security
 
 ## Connections
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
+- [[Best Practices]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changed
+#graphify/document #graphify/EXTRACTED #community/Community_162

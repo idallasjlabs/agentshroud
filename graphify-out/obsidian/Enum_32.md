@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "prompt_guard.py"
+community: "Community 137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/Community_137
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_137

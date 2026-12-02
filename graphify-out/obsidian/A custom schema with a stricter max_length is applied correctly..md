@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_output_schema.py"
 type: "rationale"
-community: "OutputSchemaEnforcer"
+community: "Community 231"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_231
 ---
 
 # A custom schema with a stricter max_length is applied correctly.
 
 ## Connections
-- [[dot-test_custom_schema_enforced()]] - `rationale_for` [EXTRACTED]
+- [[.test_custom_schema_enforced()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_231

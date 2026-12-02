@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 1539
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_42]] - document - .opencode/agents/i-sec.md
-- [[Core Principle_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 1 Application Security_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 2 Container Security_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 3 Network Security_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 4 Data Flow Security_5]] - document - .opencode/agents/i-sec.md
-- [[Output Format_78]] - document - .opencode/agents/i-sec.md
-- [[Review Layers_5]] - document - .opencode/agents/i-sec.md
-- [[Role_209]] - document - .opencode/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model_5]] - document - .opencode/agents/i-sec.md
-- [[Skill Security Review (SEC)_5]] - document - .opencode/agents/i-sec.md
-- [[Verification Commands_5]] - document - .opencode/agents/i-sec.md
-- [[i-sec_3]] - document - .opencode/agents/i-sec.md
+- [[.agentsskillsi-pcaSKILL]] - document - .agents/skills/i-pca/SKILL.md
+- [[Closing Gate_7]] - document - .agents/skills/i-pca/SKILL.md
+- [[Output Format Rules_7]] - document - .agents/skills/i-pca/SKILL.md
+- [[Persisted Artifact Mode (opt-in repos only)_5]] - document - .agents/skills/i-pca/SKILL.md
+- [[Role_276]] - document - .agents/skills/i-pca/SKILL.md
+- [[Skill Pre-Change Analysis (PCA)_7]] - document - .agents/skills/i-pca/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +21,10 @@ members: 13
 TABLE source_file, type FROM #community/Community_1539
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 1197]]
+
+## Top bridge nodes
+- [[Skill Pre-Change Analysis (PCA)_7]] - degree 7, connects to 2 communities

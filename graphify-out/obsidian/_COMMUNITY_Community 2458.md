@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Colima VM default-route auto-heal (step 2)]] - rationale - docker/scripts/colima-health-check.sh
+- [[Secret Backend Cascade (macOS Keychain → 1Password CLI → homedir file)]] - concept - docker/tests/test-op-auth.sh
 
 ## Live Query (requires Dataview plugin)
 

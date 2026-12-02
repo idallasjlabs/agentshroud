@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[PostgreSQL ~.pgpass password management]] - concept - .llm_settings/docs/SECURITY_GUIDE.md
-- [[direnv-based environment variable management]] - concept - .llm_settings/docs/SECURITY_GUIDE.md
+- [[Skill gitops_4]] - document - .github/agents/i-gitops.agent.md
+- [[i-gitops.agent]] - document - .github/agents/i-gitops.agent.md
 
 ## Live Query (requires Dataview plugin)
 

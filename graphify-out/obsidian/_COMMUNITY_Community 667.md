@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 667
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Configuration  Environment Variables_6]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[ConnectionPool.get_or_create(server_name, config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Function Details_12]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Key Classes  Functions_15]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.check_approval_required(tool_call)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.process_tool_call(tool_call, execute)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Purpose_133]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Related_18]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Responsibilities_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[StdioConnection.send_request(method, params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[mcp_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[mcp_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[.test_clean_fresh_and_stale_reports()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_clean_no_report_three()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_critical_high_medium_branches()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_empty_dir_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_failures_score_two()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_fresh_clean_is_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_fresh_file_returns_true()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_not_run_no_binary()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_old_file_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_oscap_binary_present_not_run()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_stale_report_caps_at_one()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_stat_error_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_two_day_old_clean_is_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Path_56]] - code
+- [[Set a file's mtime to `hours` hours in the past.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComplianceAuditing]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestIsFresh_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestVulnerabilityManagement]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[_age()]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +34,15 @@ members: 15
 TABLE source_file, type FROM #community/Community_667
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 183]]
+- 4 edges to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 1750]]
+
+## Top bridge nodes
+- [[_age()]] - degree 7, connects to 2 communities
+- [[TestComplianceAuditing]] - degree 6, connects to 1 community
+- [[TestIsFresh_1]] - degree 5, connects to 1 community
+- [[TestVulnerabilityManagement]] - degree 5, connects to 1 community
+- [[.test_clean_fresh_and_stale_reports()]] - degree 3, connects to 1 community

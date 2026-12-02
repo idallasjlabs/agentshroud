@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "14. Decision-Making Hierarchy"
+community: "Community 1905"
 location: "L455"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/14_Decision-Making_Hierarchy
+  - community/Community_1905
 ---
 
 # When to Act
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[14. Decision-Making Hierarchy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/14_Decision-Making_Hierarchy
+#graphify/document #graphify/EXTRACTED #community/Community_1905

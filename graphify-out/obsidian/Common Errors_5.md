@@ -1,17 +1,18 @@
 ---
-source_file: ".opencode/agents/i-mcpm.md"
+source_file: ".agents/skills/i-mcpm/SKILL.md"
 type: "document"
-community: "Community 1941"
-location: "L141"
+community: "Community 333"
+location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1941
+  - community/Community_333
 ---
 
 # Common Errors
 
 ## Connections
+- [[10. Troubleshooting]] - `contains` [EXTRACTED]
 - [[MCP Troubleshooting_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1941
+#graphify/document #graphify/EXTRACTED #community/Community_333

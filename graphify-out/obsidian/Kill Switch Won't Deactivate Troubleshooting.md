@@ -1,16 +1,16 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "concept"
-community: "Known Log Messages"
+community: "Community 241"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Known_Log_Messages
+  - community/Community_241
 ---
 
 # Kill Switch Won't Deactivate Troubleshooting
 
 ## Connections
-- [[troubleshooting_46]] - `references` [EXTRACTED]
+- [[troubleshooting]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Known_Log_Messages
+#graphify/concept #graphify/EXTRACTED #community/Community_241

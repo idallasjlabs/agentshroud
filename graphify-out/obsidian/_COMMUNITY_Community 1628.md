@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1628
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Favicon 256x256 (AgentShroud logo mark)]] - image - branding/favicons/favicon-256x256.png
+- [[Athena — Knowledge Distiller_6]] - document - .agents/skills/athena/README.md
+- [[Purpose_95]] - document - .agents/skills/athena/README.md
+- [[Related Skills_25]] - document - .agents/skills/athena/README.md
+- [[Usage_34]] - document - .agents/skills/athena/README.md
+- [[athenaREADME]] - document - .agents/skills/athena/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,20 +1,20 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: ".cursor/agents/aws.md"
 type: "document"
-community: "Community 272"
-location: "L192"
+community: "Community 259"
+location: "L193"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_259
 ---
 
 # Deliverables
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
-- [[Reports (`.reports`)_4]] - `contains` [EXTRACTED]
-- [[Script Templates_4]] - `contains` [EXTRACTED]
-- [[Scripts (`.scripts`)_4]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
+- [[Reports (`.reports`)_3]] - `contains` [EXTRACTED]
+- [[Script Templates_3]] - `contains` [EXTRACTED]
+- [[Scripts (`.scripts`)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_272
+#graphify/document #graphify/EXTRACTED #community/Community_259

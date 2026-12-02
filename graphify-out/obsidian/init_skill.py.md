@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/init_skill.py"
 type: "code"
-community: "init_skill.py"
+community: "Community 1127"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/init_skillpy
+  - community/Community_1127
 ---
 
 # init_skill.py
@@ -21,4 +21,4 @@ tags:
 - [[parse_resources()]] - `contains` [EXTRACTED]
 - [[title_case_skill_name()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/init_skillpy
+#graphify/code #graphify/EXTRACTED #community/Community_1127

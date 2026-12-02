@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "_wrap_response"
+community: "Community 11"
 location: "L6845"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/Community_11
 ---
 
 # Rate-limit notice must reflect configured collaborator limit.
 
 ## Connections
-- [[dot-test_rate_limit_notice_mentions_configured_limit()]] - `rationale_for` [EXTRACTED]
+- [[.test_rate_limit_notice_mentions_configured_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_wrap_response
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

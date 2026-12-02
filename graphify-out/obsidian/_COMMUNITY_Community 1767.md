@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1767
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[remote_log.h (WS-mirrored diagnostic log declaration)]] - code - firmware/voice-terminal/main/remote_log.h
+- [[Browser Skill README (OpenClaw)]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[Browser — Secure Browser Automation SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[SecureBrowser Security Configuration (config.yaml, OpenClaw)]] - code - docker/config/openclaw/skills/i-browser/config.yaml
+- [[browse.py — SecureBrowser CLI (OpenClaw)]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[browser-fetch package.json]] - code - docker/config/openclaw/skills/i-browser/package.json
 
 ## Live Query (requires Dataview plugin)
 

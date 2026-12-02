@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 900
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[author_3]] - code - skills/custom/browser-fetch/package.json
-- [[description_5]] - code - skills/custom/browser-fetch/package.json
-- [[keywords_3]] - code - skills/custom/browser-fetch/package.json
-- [[license_4]] - code - skills/custom/browser-fetch/package.json
-- [[main_3]] - code - skills/custom/browser-fetch/package.json
-- [[name_5]] - code - skills/custom/browser-fetch/package.json
-- [[package.json_4]] - code - skills/custom/browser-fetch/package.json
-- [[scripts_4]] - code - skills/custom/browser-fetch/package.json
-- [[test_4]] - code - skills/custom/browser-fetch/package.json
-- [[version_7]] - code - skills/custom/browser-fetch/package.json
+- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
+- [[author]] - code - skills/custom/browser-fetch/skill.json
+- [[dependencies]] - code - skills/custom/browser-fetch/skill.json
+- [[description]] - code - skills/custom/browser-fetch/skill.json
+- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
+- [[keywords]] - code - skills/custom/browser-fetch/skill.json
+- [[name]] - code - skills/custom/browser-fetch/skill.json
+- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
+- [[playwright]] - code - skills/custom/browser-fetch/skill.json
+- [[playwright_1]] - concept - skills/custom/browser-fetch/skill.json
+- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
+- [[security]] - code - skills/custom/browser-fetch/skill.json
+- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
+- [[tools]] - code - skills/custom/browser-fetch/skill.json
+- [[version]] - code - skills/custom/browser-fetch/skill.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-cicd/SKILL.md"
+source_file: ".opencode/agents/i-cicd.md"
 type: "document"
-community: "Community 1093"
-location: "L30"
+community: "Community 1522"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1093
+  - community/Community_1522
 ---
 
 # Deployment Matrix  (Direct to Prod)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1093
+#graphify/document #graphify/EXTRACTED #community/Community_1522

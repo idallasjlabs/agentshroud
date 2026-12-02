@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/config_integrity.py"
 type: "rationale"
-community: "ConfigIntegrityMonitor"
+community: "Community 187"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ConfigIntegrityMonitor
+  - community/Community_187
 ---
 
 # Computes and verifies SHA256 hashes of monitored bot config files. At gateway…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ConfigIntegrityMonitor]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ConfigIntegrityMonitor
+#graphify/rationale #graphify/EXTRACTED #community/Community_187

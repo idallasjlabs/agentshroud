@@ -1,64 +1,58 @@
 ---
 type: community
-members: 51
+members: 45
 ---
 
 # Community 131
 
-**Members:** 51 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[.test_custom_prefix()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_default_prefix()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_log_dir_created_if_missing()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_affected_packages()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_counts_by_severity()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_empty_output()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_has_timestamp()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_no_results_key()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_scanner_name()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_top_cves_limited()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_top_cves_ordered_by_severity()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_total_vulnerabilities()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_unknown_severity()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_report_content_persisted()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_binary_not_found()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_empty_stdout_is_error_not_clean()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_image_scan_type()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_nonzero_exit_code_is_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_parse_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_success()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_timeout()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_whitespace_only_stdout_is_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_clean()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_critical()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_top_cves_ids()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_warning_high_only()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
-- [[A 0-byteempty stdout means the scan failed to produce output --         it must]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Any_70]] - code - gateway/security/trivy_report.py
-- [[Custom report_prefix is used verbatim.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Default report_prefix produces a 'trivy-' filename.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Generate a summary dict suitable for the health report.      Args         alert_1]] - rationale - gateway/security/wazuh_client.py
-- [[Generate a summary dict suitable for the health report.      Args         repor_1]] - rationale - gateway/security/trivy_report.py
-- [[Parse raw Trivy JSON output into a structured summary.      Args         raw R]] - rationale - gateway/security/trivy_report.py
-- [[Path_21]] - code - gateway/security/trivy_report.py
-- [[Run a Trivy scan and return parsed results.      Args         target Scan targ]] - rationale - gateway/security/trivy_report.py
-- [[Save a Trivy report to the log directory.      Args         report Parsed repo]] - rationale - gateway/security/trivy_report.py
-- [[Saved file is valid JSON containing the report keys.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[TestTrivyParser]] - code - gateway/tests/test_security_toolchain.py
-- [[TestTrivyRun]] - code - gateway/tests/test_security_toolchain.py
-- [[TestTrivySaveReport]] - code - gateway/tests/test_security_toolchain.py
-- [[TestTrivySummary_1]] - code - gateway/tests/test_security_toolchain.py
-- [[generate_summary()_2]] - code - gateway/security/trivy_report.py
-- [[parse_trivy_output()]] - code - gateway/security/trivy_report.py
-- [[returncode 0 = clean, 1 = vulns found (both expected); anything         else mea]] - rationale - gateway/tests/test_security_toolchain.py
-- [[run_trivy_scan()_1]] - code - gateway/security/trivy_report.py
-- [[save_report creates the log directory if it does not exist.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[save_report()_1]] - code - gateway/security/trivy_report.py
-- [[scan_type='image' is passed correctly to the trivy binary.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[trivy_report.py]] - code - gateway/security/trivy_report.py
+- [[.__init__()_83]] - code - gateway/ssh_proxy/proxy.py
+- [[.is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
+- [[.test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_backtick_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_home_tilde_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_is_auto_approved_no()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_is_auto_approved_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_is_auto_approved_yes()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_pipe_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_relative_path_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_validate_auto_approve_exact_only()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_allowed()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_backslash_n_injection()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_carriage_return_injection()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_denied()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_dollar_brace_injection()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_dollar_var_injection()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_global_denied()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_injection_blocked_and()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_injection_blocked_backticks()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_injection_blocked_dollar_paren()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_injection_blocked_or()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_injection_blocked_pipe()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_injection_blocked_semicolon()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_newline_injection()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_command_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_validate_empty_command()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.validate_command()]] - code - gateway/ssh_proxy/proxy.py
+- [[.validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
+- [[.validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
+- [[Auto-approve must be exact match, not prefix (Finding 3)]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[Check if a command is auto-approved (no human approval needed). Auto-approve…]] - rationale - gateway/ssh_proxy/proxy.py
+- [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
+- [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
+- [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
+- [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
+- [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
+- [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Validate a command against allowdeny lists and injection patterns. Returns…]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Validate a remote working-directory path. Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Validate a structured sshwrite_file request (host, path, content). Returns…]] - rationale - gateway/ssh_proxy/proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,17 +62,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 102]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Community 368]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 1200]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 22 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 211]]
+- 7 edges to [[_COMMUNITY_Community 348]]
+- 5 edges to [[_COMMUNITY_Community 1604]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 460]]
+- 2 edges to [[_COMMUNITY_Community 1506]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 1023]]
 
 ## Top bridge nodes
-- [[run_trivy_scan()_1]] - degree 18, connects to 4 communities
-- [[generate_summary()_2]] - degree 10, connects to 4 communities
-- [[trivy_report.py]] - degree 8, connects to 4 communities
-- [[save_report()_1]] - degree 11, connects to 3 communities
-- [[TestTrivyParser]] - degree 12, connects to 2 communities
+- [[SSHProxy]] - degree 90, connects to 10 communities
+- [[TestValidateCommand]] - degree 14, connects to 1 community
+- [[TestSSHValidateCwd]] - degree 9, connects to 1 community
+- [[TestInjectionNewline]] - degree 9, connects to 1 community
+- [[TestIsAutoApproved]] - degree 5, connects to 1 community

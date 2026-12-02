@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/report_store.py"
 type: "rationale"
-community: "ReportStore"
+community: "Community 1578"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/Community_1578
 ---
 
 # Persist a report (sync sanitizer path); return its id. Sanitizes ALL free-text…
 
 ## Connections
-- [[dot-save()]] - `rationale_for` [EXTRACTED]
+- [[.save()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ReportStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_1578

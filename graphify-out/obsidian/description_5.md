@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/package.json"
+source_file: "browser-extension/manifest.json"
 type: "code"
-community: "browser/package.json"
-location: "L4"
+community: "Community 562"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser/packagejson
+  - community/Community_562
 ---
 
 # description
 
 ## Connections
-- [[browserpackage.json]] - `contains` [EXTRACTED]
+- [[browser-extensionmanifest.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser/packagejson
+#graphify/code #graphify/EXTRACTED #community/Community_562

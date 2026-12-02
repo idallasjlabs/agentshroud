@@ -1,22 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md"
+source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
 type: "document"
-community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
-location: "L160"
+community: "Community 281"
+location: "L166"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+  - community/Community_281
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_3]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_3]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_3]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_3]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_3]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - `contains` [EXTRACTED]
+- [[AWS Token expired (SSO)_4]] - `contains` [EXTRACTED]
+- [[AWS Unable to locate credentials_4]] - `contains` [EXTRACTED]
+- [[Atlassian OAuth flow failed_4]] - `contains` [EXTRACTED]
+- [[GitHub Bad credentials_4]] - `contains` [EXTRACTED]
+- [[GitHub Docker image not found_4]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+#graphify/document #graphify/EXTRACTED #community/Community_281

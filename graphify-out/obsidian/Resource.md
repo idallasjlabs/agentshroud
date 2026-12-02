@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # Resource
 
 ## Connections
-- [[dot-_analyze_request_for_rbac()]] - `references` [EXTRACTED]
-- [[dot-_build_permission_matrix()]] - `references` [EXTRACTED]
-- [[dot-check_permission()_1]] - `references` [EXTRACTED]
-- [[dot-require()]] - `references` [EXTRACTED]
+- [[._analyze_request_for_rbac()]] - `references` [EXTRACTED]
+- [[._build_permission_matrix()]] - `references` [EXTRACTED]
+- [[.check_permission()_1]] - `references` [EXTRACTED]
+- [[.require()]] - `references` [EXTRACTED]
 - [[Enum]] - `inherits` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[Resources that can be accessed in the system.]] - `rationale_for` [EXTRACTED]
@@ -115,4 +115,4 @@ tags:
 - [[upgrade_hermes()]] - `uses` [INFERRED]
 - [[verify_audit_chain()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/soc/routerpy
+#graphify/code #graphify/INFERRED #community/Community_8

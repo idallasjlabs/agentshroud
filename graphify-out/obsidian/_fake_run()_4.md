@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: ".test_gives_up_and_marks_sent_after_max_retries"
+community: "Community 584"
 location: "L1263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/Community_584
 ---
 
 # _fake_run()
 
 ## Connections
-- [[dot-test_no_skip_dirs_flag_when_omitted()]] - `contains` [EXTRACTED]
+- [[.test_no_skip_dirs_flag_when_omitted()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/code #graphify/EXTRACTED #community/Community_584

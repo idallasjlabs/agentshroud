@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "Community 56"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/Community_56
 ---
 
 # TestDNSAllowlist
 
 ## Connections
-- [[dot-test_allowlist_blocks_unlisted_in_enforce()]] - `method` [EXTRACTED]
-- [[dot-test_allowlist_permits_listed_domain()]] - `method` [EXTRACTED]
-- [[dot-test_allowlist_permits_subdomain()]] - `method` [EXTRACTED]
-- [[dot-test_no_allowlist_allows_all()]] - `method` [EXTRACTED]
+- [[.test_allowlist_blocks_unlisted_in_enforce()]] - `method` [EXTRACTED]
+- [[.test_allowlist_permits_listed_domain()]] - `method` [EXTRACTED]
+- [[.test_allowlist_permits_subdomain()]] - `method` [EXTRACTED]
+- [[.test_no_allowlist_allows_all()]] - `method` [EXTRACTED]
 - [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 2055
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[C1 Hardcoded Owner User ID in middleware.py94]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
-- [[C2 Hardcoded Owner User ID in webhook_receiver.py45]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
-- [[C3 Bot Tokens Partially Exposed in Chat History]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
-- [[CRITICAL — Must Fix Before Release_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[extract_fn()]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[test_sunday_upgrade_session_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[test_sunday_upgrade_session_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2055
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 414]]
-
-## Top bridge nodes
-- [[CRITICAL — Must Fix Before Release_1]] - degree 4, connects to 1 community

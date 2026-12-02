@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/__init__.py"
 type: "rationale"
-community: "inbound_edge/__init__.py"
+community: "Community 2180"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/inbound_edge/__init__py
+  - community/Community_2180
 ---
 
 # Inbound MCP Edge — the one governed boundary hosted personal AI agents may…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[inbound_edge__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/inbound_edge/__init__py
+#graphify/rationale #graphify/EXTRACTED #community/Community_2180

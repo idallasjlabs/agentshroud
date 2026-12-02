@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/socrates.md"
+source_file: ".omp/agents/i-odev.md"
 type: "document"
-community: "Community 1102"
+community: "Community 497"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1102
+  - community/Community_497
 ---
 
 # Role
 
 ## Connections
-- [[Socrates — Dialogue Architect_6]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1102
+#graphify/document #graphify/EXTRACTED #community/Community_497

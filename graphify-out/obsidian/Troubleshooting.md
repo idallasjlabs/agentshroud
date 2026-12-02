@@ -1,20 +1,21 @@
 ---
-source_file: "docs/setup/PAIRING_INSTRUCTIONS.md"
+source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "OpenClaw Control UI Pairing Instructions"
-location: "L53"
+community: "Community 241"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Control_UI_Pairing_Instructions
+  - community/Community_241
 ---
 
-# Troubleshooting
+# troubleshooting.md
 
 ## Connections
-- [[Cannot save token]] - `contains` [EXTRACTED]
-- [[OpenClaw Control UI Pairing Instructions]] - `contains` [EXTRACTED]
-- [[Still shows pairing required]] - `contains` [EXTRACTED]
-- [[Token field not visible]] - `contains` [EXTRACTED]
+- [[Kill Switch Won't Deactivate Troubleshooting]] - `references` [EXTRACTED]
+- [[Known Log Messages]] - `references` [EXTRACTED]
+- [[PII Sanitizer Blocking Legitimate Content]] - `references` [EXTRACTED]
+- [[RUNBOOK]] - `conceptually_related_to` [INFERRED]
+- [[Troubleshooting Runbook — AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Control_UI_Pairing_Instructions
+#graphify/document #graphify/EXTRACTED #community/Community_241

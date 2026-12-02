@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_check_benchmark_regression.py"
 type: "code"
-community: "test_check_benchmark_regression.py"
+community: "Community 583"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_check_benchmark_regressionpy
+  - community/Community_583
 ---
 
 # _run()
@@ -27,4 +27,4 @@ tags:
 - [[test_regression_just_under_threshold_exits_zero()]] - `calls` [EXTRACTED]
 - [[test_within_threshold_exits_zero()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/Community_583

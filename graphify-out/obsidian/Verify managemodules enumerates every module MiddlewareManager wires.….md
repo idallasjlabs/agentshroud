@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "Community 71"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_71
 ---
 
 # Verify /manage/modules enumerates every module MiddlewareManager wires.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestManageModulesEndpointAccuracy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_71

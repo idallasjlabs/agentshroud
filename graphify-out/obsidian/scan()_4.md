@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestConcurrency"
+community: "Community 6"
 location: "L239"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestConcurrency
+  - community/Community_6
 ---
 
 # scan()
 
 ## Connections
-- [[dot-test_prompt_guard_concurrent_scans()]] - `indirect_call` [INFERRED]
+- [[.test_prompt_guard_concurrent_scans()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestConcurrency
+#graphify/code #graphify/INFERRED #community/Community_6

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-observability/SKILL.md"
+source_file: ".omp/agents/i-observability.md"
 type: "document"
-community: "Community 1466"
-location: "L5"
+community: "Community 2291"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1466
+  - community/Community_2291
 ---
 
 # Skill: observability
 
 ## Connections
-- [[SKILL_111]] - `contains` [EXTRACTED]
+- [[.ompagentsi-observability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1466
+#graphify/document #graphify/EXTRACTED #community/Community_2291

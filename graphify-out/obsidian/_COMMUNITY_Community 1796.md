@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1796
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Origin-Aware Authorization (refuse owner elevation over unverified origin)]] - rationale - gateway/security/tool_acl.py
+- [[.agentsagentsi-release-gate]] - document - .agents/agents/i-release-gate.md
+- [[Playbook_3]] - document - .agents/agents/i-release-gate.md
+- [[Testing types owned (priority order)_3]] - document - .agents/agents/i-release-gate.md
+- [[i-release-gate — Release gate and operational readiness (release  post-deploy)]] - document - .agents/agents/i-release-gate.md
 
 ## Live Query (requires Dataview plugin)
 

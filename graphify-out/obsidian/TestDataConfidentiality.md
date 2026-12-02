@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "Community 220"
 location: "L736"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/Community_220
 ---
 
 # TestDataConfidentiality
 
 ## Connections
-- [[dot-test_baseline_only()]] - `method` [EXTRACTED]
-- [[dot-test_full_stack()]] - `method` [EXTRACTED]
+- [[.test_baseline_only()]] - `method` [EXTRACTED]
+- [[.test_full_stack()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_220

@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "code"
-community: "chat"
+community: "Community 63"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chat
+  - community/Community_63
 ---
 
 # ChatResponse
@@ -16,4 +16,4 @@ tags:
 - [[chat()]] - `calls` [EXTRACTED]
 - [[chatbotmain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chat
+#graphify/code #graphify/EXTRACTED #community/Community_63

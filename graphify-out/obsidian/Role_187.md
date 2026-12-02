@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1921"
-location: "L9"
+community: "Community 151"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1921
+  - community/Community_151
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1921
+#graphify/document #graphify/EXTRACTED #community/Community_151

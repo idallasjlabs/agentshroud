@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "SecurityPipeline"
+community: "Community 7"
 location: "L1700"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/Community_7
 ---
 
 # Set global observatory mode for all security modules. Args: mode: "monitor" or…
 
 ## Connections
-- [[dot-set_global_mode()]] - `rationale_for` [EXTRACTED]
+- [[.set_global_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

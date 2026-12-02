@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 75"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # When group_chat_id is None, only the owner receives a notification.
 
 ## Connections
-- [[dot-test_dm_approval_routes_only_to_owner()]] - `rationale_for` [EXTRACTED]
+- [[.test_dm_approval_routes_only_to_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

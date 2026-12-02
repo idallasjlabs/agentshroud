@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2092
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Part A - Structural extraction for code files]] - document - .agents/skills/graphify/references/extraction.md
-- [[Part B - Semantic extraction (parallel subagents)]] - document - .agents/skills/graphify/references/extraction.md
-- [[Part C - Merge AST + semantic into final extraction]] - document - .agents/skills/graphify/references/extraction.md
-- [[extraction]] - document - .agents/skills/graphify/references/extraction.md
-- [[graphify Step 3 - Parts A, B and C]] - document - .agents/skills/graphify/references/extraction.md
+- [[Container Architecture (gateway + bot hardening)]] - concept - docs/architecture/agentic-os.md
+- [[asb CLI — Deployment Tool]] - code - docs/architecture/agentic-os.md
 
 ## Live Query (requires Dataview plugin)
 

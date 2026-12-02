@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "Community 30"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_30
 ---
 
 # PIIScanner
 
 ## Connections
-- [[dot-__init__()_63]] - `calls` [EXTRACTED]
-- [[dot-scan()]] - `method` [EXTRACTED]
-- [[dot-test_api_key_pattern_detected()]] - `calls` [EXTRACTED]
-- [[dot-test_credit_card_detected()]] - `calls` [EXTRACTED]
-- [[dot-test_email_detected()]] - `calls` [EXTRACTED]
-- [[dot-test_no_pii_clean()]] - `calls` [EXTRACTED]
-- [[dot-test_ssn_detected()]] - `calls` [EXTRACTED]
+- [[.__init__()_62]] - `calls` [EXTRACTED]
+- [[.scan()]] - `method` [EXTRACTED]
+- [[.test_api_key_pattern_detected()]] - `calls` [EXTRACTED]
+- [[.test_credit_card_detected()]] - `calls` [EXTRACTED]
+- [[.test_email_detected()]] - `calls` [EXTRACTED]
+- [[.test_no_pii_clean()]] - `calls` [EXTRACTED]
+- [[.test_ssn_detected()]] - `calls` [EXTRACTED]
 - [[TestPIIScanning]] - `uses` [INFERRED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 - [[test_file_sandbox.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/Community_30

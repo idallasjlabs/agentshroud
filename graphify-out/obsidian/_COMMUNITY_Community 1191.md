@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 1191
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Container Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Container Won't Stop (Stuck in Stopping)]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Exit Code Reference]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[OOM Kill (Exit Code 137)]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Port Already in Use_2]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Read-Only Filesystem Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Related Notes_56]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[`no-new-privileges` Security Denial]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Attaching files (`--file`)]] - document - skills/openclaw/oracle/SKILL.md
+- [[Commands (preferred)]] - document - skills/openclaw/oracle/SKILL.md
+- [[Engines (API vs browser)]] - document - skills/openclaw/oracle/SKILL.md
+- [[Golden path]] - document - skills/openclaw/oracle/SKILL.md
+- [[Main use case (browser, GPT‑5.2 Pro)]] - document - skills/openclaw/oracle/SKILL.md
+- [[Prompt template (high signal)]] - document - skills/openclaw/oracle/SKILL.md
+- [[Safety]] - document - skills/openclaw/oracle/SKILL.md
+- [[Sessions + slugs]] - document - skills/openclaw/oracle/SKILL.md
+- [[openclaworacleSKILL]] - document - skills/openclaw/oracle/SKILL.md
+- [[oracle — best use]] - document - skills/openclaw/oracle/SKILL.md
+- [[“Exhaustive prompt” restoration pattern]] - document - skills/openclaw/oracle/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +26,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1191
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 334]]
-
-## Top bridge nodes
-- [[Container Errors_1]] - degree 8, connects to 1 community

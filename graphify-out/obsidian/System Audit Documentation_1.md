@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-sad/README.md"
 type: "document"
-community: "System Audit Documentation"
+community: "Community 1707"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Audit_Documentation
+  - community/Community_1707
 ---
 
 # System Audit Documentation
@@ -17,4 +17,4 @@ tags:
 - [[Usage_87]] - `contains` [EXTRACTED]
 - [[openclawskillsi-sadREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1707

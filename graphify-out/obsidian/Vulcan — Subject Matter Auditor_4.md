@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
+community: "Community 1337"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Community_1337
 ---
 
 # Vulcan — Subject Matter Auditor
@@ -21,4 +21,4 @@ tags:
 - [[User Prompt Template_13]] - `contains` [EXTRACTED]
 - [[i-vulcan.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_1337

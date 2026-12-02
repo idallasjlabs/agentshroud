@@ -1,17 +1,16 @@
 ---
 source_file: "CHEATSHEET.md"
 type: "concept"
-community: "Quickstart"
+community: "Community 606"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Quickstart
+  - community/Community_606
 ---
 
 # asb Wrapper Script
 
 ## Connections
 - [[AgentShroud Operations Cheat Sheet]] - `references` [EXTRACTED]
-- [[Quickstart]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Quickstart
+#graphify/concept #graphify/EXTRACTED #community/Community_606

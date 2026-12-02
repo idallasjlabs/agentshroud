@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kanban_2]] - document - .cursor/agents/i-kanban.md
-- [[i-kanban_1]] - document - .cursor/agents/i-kanban.md
+- [[verify.sh]] - code - gateway/verify.sh
+- [[verify.sh script]] - code - gateway/verify.sh
 
 ## Live Query (requires Dataview plugin)
 

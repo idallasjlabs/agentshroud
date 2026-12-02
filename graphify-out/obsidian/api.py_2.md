@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # api.py
@@ -46,7 +46,7 @@ tags:
 - [[detect_runtime()]] - `imports` [EXTRACTED]
 - [[execute_killswitch()]] - `contains` [EXTRACTED]
 - [[export_config()]] - `contains` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_competitive_intel()]] - `contains` [EXTRACTED]
 - [[get_competitive_intel_history()]] - `contains` [EXTRACTED]
 - [[get_config()]] - `contains` [EXTRACTED]
@@ -72,7 +72,6 @@ tags:
 - [[rollback_openclaw()]] - `contains` [EXTRACTED]
 - [[runtime__init__.py]] - `imports_from` [EXTRACTED]
 - [[runtimeconfig.py]] - `imports_from` [EXTRACTED]
-- [[secrets.py]] - `imports` [EXTRACTED]
 - [[security.py_2]] - `imports_from` [EXTRACTED]
 - [[security_report()]] - `contains` [EXTRACTED]
 - [[set_mode()]] - `contains` [EXTRACTED]
@@ -95,4 +94,4 @@ tags:
 - [[ws_logs()]] - `contains` [EXTRACTED]
 - [[ws_updates()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

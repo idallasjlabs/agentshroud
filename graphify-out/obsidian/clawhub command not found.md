@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "🆘 Troubleshooting"
+community: "Community 1770"
 location: "L366"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_Troubleshooting
+  - community/Community_1770
 ---
 
 # "clawhub: command not found"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🆘 Troubleshooting]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_Troubleshooting
+#graphify/document #graphify/EXTRACTED #community/Community_1770

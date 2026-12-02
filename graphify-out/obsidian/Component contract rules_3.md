@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ui.agent.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
-community: "Community 599"
-location: "L367"
+community: "Community 373"
+location: "L364"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_599
+  - community/Community_373
 ---
 
 # Component contract rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[React  Next.js Component Architecture_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_599
+#graphify/document #graphify/EXTRACTED #community/Community_373

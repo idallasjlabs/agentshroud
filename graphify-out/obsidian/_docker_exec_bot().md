@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L2996"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # _docker_exec_bot()
@@ -20,4 +20,4 @@ tags:
 - [[test_docker_exec_bot_success_and_frame_parsing()]] - `calls` [EXTRACTED]
 - [[upgrade_bot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_9

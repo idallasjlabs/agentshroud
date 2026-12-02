@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1901
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[apply-patches.js Behavioral Smoke Test Suite (Node.js)]] - code - tests/startup_smoke/test_apply_patches.js
+- [[1. test-augmenter]] - document - .github/COPILOT_CLI_SETUP.md
+- [[2. validation-runner]] - document - .github/COPILOT_CLI_SETUP.md
+- [[3. safe-refactor]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Custom Agents]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1901
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Custom Agents]] - degree 4, connects to 1 community

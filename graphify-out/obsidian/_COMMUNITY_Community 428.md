@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 428
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[CLI]] - document - skills/openclaw/voice-call/SKILL.md
-- [[Config]] - document - skills/openclaw/summarize/SKILL.md
-- [[Model + keys]] - document - skills/openclaw/summarize/SKILL.md
-- [[OpenClaw Skill Metadata Schema (frontmatter convention)]] - concept - skills/openclaw/skill-creator/scripts/quick_validate.py
-- [[Quick start_3]] - document - skills/openclaw/summarize/SKILL.md
-- [[SKILL_240]] - document - skills/openclaw/songsee/SKILL.md
-- [[SKILL_241]] - document - skills/openclaw/spotify-player/SKILL.md
-- [[SKILL_242]] - document - skills/openclaw/summarize/SKILL.md
-- [[SKILL_243]] - document - skills/openclaw/things-mac/SKILL.md
-- [[SKILL_247]] - document - skills/openclaw/voice-call/SKILL.md
-- [[SKILL_248]] - document - skills/openclaw/wacli/SKILL.md
-- [[SKILL_250]] - document - skills/openclaw/xurl/SKILL.md
-- [[Summarize]] - document - skills/openclaw/summarize/SKILL.md
-- [[Things 3 CLI]] - document - skills/openclaw/things-mac/SKILL.md
-- [[Tool]] - document - skills/openclaw/voice-call/SKILL.md
-- [[Useful flags_1]] - document - skills/openclaw/summarize/SKILL.md
-- [[Voice Call]] - document - skills/openclaw/voice-call/SKILL.md
-- [[When to use (trigger phrases)]] - document - skills/openclaw/summarize/SKILL.md
-- [[YouTube summary vs transcript]] - document - skills/openclaw/summarize/SKILL.md
-- [[songsee]] - document - skills/openclaw/songsee/SKILL.md
-- [[spogo  spotify_player]] - document - skills/openclaw/spotify-player/SKILL.md
-- [[wacli]] - document - skills/openclaw/wacli/SKILL.md
+- [[After Filing]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[AgentShroud Mission Statement (Timestamped)]] - rationale - docs/project/legal/PRIOR-USE.md
+- [[AgentShroud™ — Trademark Prior Use Record]] - document - docs/project/legal/PRIOR-USE.md
+- [[Application Fields]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Asset Creation Timeline]] - document - docs/project/legal/PRIOR-USE.md
+- [[Class 009 — Downloadable Software (Optional — add $250)]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Class 042 — Scientific and Technological Services (Primary)]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Filing Basis]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Filing Instructions (TEAS Plus)]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[First Use in Commerce]] - document - docs/project/legal/PRIOR-USE.md
+- [[First Use in Commerce (Feb 20, 2026)]] - concept - docs/project/legal/PRIOR-USE.md
+- [[GitHub Repository Evidence]] - document - docs/project/legal/PRIOR-USE.md
+- [[How to Supplement This Record]] - document - docs/project/legal/PRIOR-USE.md
+- [[International Classification]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Mark]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Mission Statement (Timestamped Record)]] - document - docs/project/legal/PRIOR-USE.md
+- [[Next Steps Federal Registration]] - document - docs/project/legal/PRIOR-USE.md
+- [[Notes_9]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[Owner_3]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[PRIOR-USE]] - document - docs/project/legal/PRIOR-USE.md
+- [[Specimen]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[TEAS Plus Filing Process]] - concept - docs/project/legal/USPTO-APPLICATION.md
+- [[USPTO Class 009 Filing (Downloadable Software)]] - concept - docs/project/legal/USPTO-APPLICATION.md
+- [[USPTO Class 042 Filing (ScientificTechnological Services)]] - concept - docs/project/legal/USPTO-APPLICATION.md
+- [[USPTO Trademark Application — AgentShroud™]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[USPTO-APPLICATION]] - document - docs/project/legal/USPTO-APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +41,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_428
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 564]]
-- 1 edge to [[_COMMUNITY_Community 573]]
-- 1 edge to [[_COMMUNITY_Community 1064]]
-- 1 edge to [[_COMMUNITY_Community 796]]
-- 1 edge to [[_COMMUNITY_Community 1117]]
-- 1 edge to [[_COMMUNITY_Community 852]]
-- 1 edge to [[_COMMUNITY_Community 416]]
-
-## Top bridge nodes
-- [[OpenClaw Skill Metadata Schema (frontmatter convention)]] - degree 13, connects to 6 communities
-- [[SKILL_250]] - degree 3, connects to 1 community

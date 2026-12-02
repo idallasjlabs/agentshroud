@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2397
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_custom_patterns()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test adding custom filter patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[MCP Server home-assistant]] - code - .mcp.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2397
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-
-## Top bridge nodes
-- [[.test_custom_patterns()]] - degree 3, connects to 2 communities

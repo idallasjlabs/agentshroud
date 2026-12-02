@@ -1,76 +1,68 @@
 ---
 type: community
-members: 63
+members: 55
 ---
 
 # Community 97
 
-**Members:** 63 nodes
+**Members:** 55 nodes
 
 ## Members
-- [[.__init__()_120]] - code - gateway/security/privacy_policy.py
-- [[._get_role_value()]] - code - gateway/security/privacy_policy.py
-- [[._user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
-- [[.contains_private_data()]] - code - gateway/security/privacy_policy.py
-- [[.default()]] - code - gateway/security/privacy_policy.py
-- [[.filter_response()_1]] - code - gateway/security/privacy_policy.py
-- [[.from_dict()_9]] - code - gateway/security/privacy_policy.py
-- [[.from_dict()_10]] - code - gateway/security/privacy_policy.py
-- [[.is_service_allowed()]] - code - gateway/security/privacy_policy.py
-- [[.should_alert()]] - code - gateway/security/privacy_policy.py
-- [[.should_audit()]] - code - gateway/security/privacy_policy.py
-- [[.test_admin_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_audit_disabled_globally()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_clean_response_not_modified()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_allowed_shared_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_api_key_redacted()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_email_content_redacted()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_contains_private_data_clean_text()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_contains_private_data_detects_email()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_default_policy_marks_gmail_private()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_extra_pattern_redacted()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_extra_redact_patterns_loaded()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_from_dict_adds_new_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_from_dict_overrides_existing()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_from_dict_unknown_privacy_defaults_to_private()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_group_member_allowed_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_invalid_extra_pattern_does_not_crash()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_non_group_member_blocked_from_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_owner_can_access_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_owner_response_not_filtered()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_alert_non_owner()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_audit_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_not_alert_owner()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
-- [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
-- [[Parse from a YAMLdict representation.          Example YAML             privac]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy Policy Enforcement Tests]] - code - gateway/tests/test_privacy_policy.py
-- [[Privacy classification for a service.]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy policy configuration.      Loaded from agentshroud.yaml `privacy` secti]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy policy for a single service.]] - rationale - gateway/security/privacy_policy.py
-- [[PrivacyPolicy]] - code - gateway/security/privacy_policy.py
-- [[PrivacyPolicyEnforcer]] - code - gateway/security/privacy_policy.py
-- [[RBACConfig_2]] - code - gateway/tests/test_privacy_policy.py
-- [[Return True if an access attempt to this service should be logged.]] - rationale - gateway/security/privacy_policy.py
-- [[Return True if text appears to contain admin-private data.]] - rationale - gateway/security/privacy_policy.py
-- [[Return True if the owner should be alerted about this access attempt.]] - rationale - gateway/security/privacy_policy.py
-- [[Return True if user_id may access the named service.]] - rationale - gateway/security/privacy_policy.py
-- [[Return a default policy with all known private services locked down.]] - rationale - gateway/security/privacy_policy.py
-- [[ServicePolicy]] - code - gateway/security/privacy_policy.py
-- [[ServicePrivacy]] - code - gateway/security/privacy_policy.py
-- [[Strip admin-private content from a response before delivering to user.]] - rationale - gateway/security/privacy_policy.py
-- [[TestAuditAndAlert]] - code - gateway/tests/test_privacy_policy.py
-- [[TestPrivacyPolicyParsing]] - code - gateway/tests/test_privacy_policy.py
-- [[TestResponseFiltering]] - code - gateway/tests/test_privacy_policy.py
-- [[TestServiceAccessControl]] - code - gateway/tests/test_privacy_policy.py
-- [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
-- [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
-- [[enforcer()_2]] - code - gateway/tests/test_privacy_policy.py
-- [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
-- [[rbac()_3]] - code - gateway/tests/test_privacy_policy.py
-- [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
+- [[.allowlist_config()]] - code - gateway/tests/test_web_proxy.py
+- [[.allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_aws_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_clean_comment_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denylist_mode_still_works()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_hidden_div()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_html_comment()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_invisible_text()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_meta_tag()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_pii_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_pii_in_url_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_private_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_single_zwc_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_suspicious_content_type_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_unlisted_domain_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_deeper_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_zero_width_chars_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
+- [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
+- [[Single zero-width chars are normal (e.g., word joiners).]] - rationale - gateway/tests/test_web_proxy.py
+- [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
+- [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
+- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
+- [[TestHiddenContent]] - code - gateway/tests/test_web_proxy.py
+- [[TestPIIDetection]] - code - gateway/tests/test_web_proxy.py
+- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
+- [[TestStats]] - code - gateway/tests/test_web_proxy.py
+- [[TestZeroWidthAttacks]] - code - gateway/tests/test_web_proxy.py
+- [[Tests for Web Proxy — comprehensive security tests. Covers URL…]] - rationale - gateway/tests/test_web_proxy.py
+- [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
+- [[config()_4]] - code - gateway/tests/test_web_proxy.py
+- [[fixture_111]] - code
+- [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
+- [[proxy()_2]] - code - gateway/tests/test_web_proxy.py
+- [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,15 +72,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 18 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 1114]]
+- 1 edge to [[_COMMUNITY_Community 1511]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[PrivacyPolicyEnforcer]] - degree 27, connects to 2 communities
-- [[TestResponseFiltering]] - degree 15, connects to 2 communities
-- [[test_privacy_policy.py]] - degree 14, connects to 2 communities
-- [[TestServiceAccessControl]] - degree 14, connects to 2 communities
-- [[PrivacyPolicy]] - degree 13, connects to 2 communities
+- [[test_web_proxy.py]] - degree 31, connects to 7 communities
+- [[TestAllowlistMode]] - degree 13, connects to 1 community
+- [[passthrough_proxy()_1]] - degree 4, connects to 1 community
+- [[audit_chain()]] - degree 3, connects to 1 community
+- [[config()_4]] - degree 3, connects to 1 community

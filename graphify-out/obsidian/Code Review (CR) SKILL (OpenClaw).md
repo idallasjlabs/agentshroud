@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-cr/SKILL.md"
 type: "document"
-community: "GIT-GUARD Skill Definition"
+community: "Community 908"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GIT-GUARD_Skill_Definition
+  - community/Community_908
 ---
 
 # Code Review (CR) SKILL (OpenClaw)
@@ -18,4 +18,4 @@ tags:
 - [[GIT-GUARD Skill Definition]] - `references` [EXTRACTED]
 - [[GSDE&G Development Master Checklist Skill]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GIT-GUARD_Skill_Definition
+#graphify/document #graphify/EXTRACTED #community/Community_908

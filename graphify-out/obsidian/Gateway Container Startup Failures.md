@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Startup Errors.md"
 type: "document"
-community: "Gateway Container Startup Failures"
+community: "Community 937"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gateway_Container_Startup_Failures
+  - community/Community_937
 ---
 
 # Gateway Container Startup Failures
@@ -19,4 +19,4 @@ tags:
 - [[`ValueError Invalid YAML structure`]] - `contains` [EXTRACTED]
 - [[spaCy Model Not Loading]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gateway_Container_Startup_Failures
+#graphify/document #graphify/EXTRACTED #community/Community_937

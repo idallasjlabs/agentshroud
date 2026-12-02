@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPIIDetection"
+community: "Community 166"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/Community_166
 ---
 
 # PII at message start and end.
 
 ## Connections
-- [[dot-test_pii_boundary_handling()]] - `rationale_for` [EXTRACTED]
+- [[.test_pii_boundary_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_166

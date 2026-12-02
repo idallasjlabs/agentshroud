@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1928
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[1. Schema Validation]] - document - .agents/agents/i-data.md
-- [[2. Partition Coverage]] - document - .agents/agents/i-data.md
-- [[3. Data Quality Checks]] - document - .agents/agents/i-data.md
-- [[4. Cross-Site Comparison]] - document - .agents/agents/i-data.md
-- [[Critical Cost Control]] - document - .agents/agents/i-data.md
-- [[Role_13]] - document - .agents/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)]] - document - .agents/agents/i-data.md
-- [[Test Data Validation Pattern]] - document - .agents/agents/i-data.md
-- [[Validation Layers]] - document - .agents/agents/i-data.md
-- [[i-data]] - document - .agents/agents/i-data.md
+- [[.opencodeagentsi-test-architect]] - document - .opencode/agents/i-test-architect.md
+- [[Playbook_38]] - document - .opencode/agents/i-test-architect.md
+- [[Testing types owned (priority order)_38]] - document - .opencode/agents/i-test-architect.md
+- [[i-test-architect — Test architect (planning)_4]] - document - .opencode/agents/i-test-architect.md
 
 ## Live Query (requires Dataview plugin)
 

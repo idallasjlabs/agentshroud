@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 375
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[graphify_11]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[For --update and --cluster-only_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[For graphify add and --watch_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[For graphify query_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[For the commit hook and native CLAUDE.md integration_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Honesty Rules_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Interpreter guard for subcommands_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Part A - Structural extraction for code files_2]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Part B - Semantic extraction (parallel subagents)_2]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Part C - Merge AST + semantic into final extraction_2]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[SKILL_137]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 1 - Ensure graphify is installed_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 2 - Detect files_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 2.5 - Video and audio (only if video files detected)_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 3 - Extract entities and relationships_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 4 - Build graph, cluster, analyze, generate outputs_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 5 - Label communities_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Step 9 - Save manifest, update cost tracker, clean up, and report_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Usage_97]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[What You Must Do When Invoked_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[What graphify is for_7]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Guardrails_11]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Invocation_5]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Jira ticket — every development batch gets one]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Mode A — Single task]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Mode B — Comprehensive review sweep_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Reviewers and fixer available to you]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Role_133]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Skill Hermes Dev Workflow (HDEV)]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 1 — One branch + worktree for the whole sweep_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 1 — Sync and confirm clean state]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 10 — Notify the owner]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 11 — Merge (only on explicit owner instruction)]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 12 — Clean up]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 2 — Create a branch + worktree]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 2 — Work through directories one at a time_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 2b — Create the Jira ticket]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 3 — After the last directory (or a natural stopping point)_2]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 3 — Write and edit code]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 4 — Test and lint]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 5 — Multi-LLM review]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 6 — Build and validate containers]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 7 — Update documentation and website]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 8 — Update the knowledge graph]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 9 — Push and open the PR]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Step 9b — Update the Jira ticket with the PR link]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[Tools you have for this workflow]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
+- [[hermesskillsi-hdevSKILL]] - document - docker/config/hermes/skills/i-hdev/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

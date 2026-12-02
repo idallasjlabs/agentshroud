@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/dashboard/proxy_status.py"
 type: "code"
-community: "ProxyDashboard"
+community: "Community 134"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/Community_134
 ---
 
 # proxy_status.py
@@ -16,4 +16,4 @@ tags:
 - [[ProxyStatusReport]] - `contains` [EXTRACTED]
 - [[test_proxy_dashboard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/Community_134

@@ -1,70 +1,81 @@
 ---
 type: community
-members: 57
+members: 68
 ---
 
 # Community 65
 
-**Members:** 57 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_bot_agent_ids_are_namespace_separated_from_user_ids()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_duckduckgo_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_failover_search_engines_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_get_user_memory_openclaw_and_hermes_are_separate_paths()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hc_ping_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hermes_dashboard_forwarder_bind_address_is_documented()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hermes_memory_write_does_not_appear_in_openclaw_memory()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hermes_registered_with_standard_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hermes_violation_does_not_affect_openclaw_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_nousresearch_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_openclaw_memory_write_does_not_appear_in_hermes_memory()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_openclaw_violation_does_not_affect_hermes_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_path_traversal_rejected_for_crafted_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_path_traversal_rejected_for_crafted_user_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_run_standalone_sets_matching_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_shared_memory_manager_get_user_memory_accepts_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_user_session_paths_contain_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[AI-security researchcompetitive-intel domains must be allowlisted.          The]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[BT-H1 SharedMemoryManager.get_user_memory must accept a bot_id parameter.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[BT-H3 The filesystem paths for openclaw and hermes sessions differ.          Re]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[BT-H4 (reverse) Writing to Hermes workspace does not bleed into OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[BT-H4 Writing to the openclaw workspace must not leak into the hermes workspace]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[BT-M1 The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0.      Thi]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[BT-M1 Verify the forwarder bind address — currently 0.0.0.0 (accepted risk).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Finding BT-H1BT-H2BT-H3 SharedMemoryManager must not collapse bot workspaces.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Finding RT-N1RT-N2 TrustManager uses shared in-memory DB keyed by agent_id.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes base image is from nousresearch.com — must be in egress allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes ddgs-based web search requires duckduckgo.com.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes heartbeat uses hc-ping.com for dead-man's switch.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor     hermes-a]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[PR190 failover search engines must be allowlisted.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[RT-N1 (reverse) Hermes violation must not demote OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[RT-N1 Recording a violation against openclaw MUST NOT change hermes trust.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[RT-N2 Bot agent IDs ('openclaw', 'hermes') are separate from user IDs.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[RT-N3 After seeding, hermes trust level is STANDARD (matching lifespan.py).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust.      Verifies the seeding]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Session directory path must embed bot_id so filesystem confirms isolation.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Session manager must reject bot_id with path traversal characters.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Session manager must reject user_id with path traversal characters.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[TestBotIdIsolationInSharedMemory]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestCrossBotTrustPivot]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestHermesDashboardBridgeReachability]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestHermesEgressAllowlist]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestHermesTrustSeeding]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[TestSessionPathSeparation]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[Verifies per-bot session path layout is correctly separated.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[run-standalone.sh is the actual deploy path for Hermes (docker run, not]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[session_manager()_3]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[trust_manager()_5]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.__init__()_26]] - code - gateway/security/group_workspace.py
+- [[._is_owner()_1]] - code - gateway/security/group_workspace.py
+- [[._require_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.append_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.can_access()]] - code - gateway/security/group_workspace.py
+- [[.dm_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.group_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[.read_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[.read_group_memory()]] - code - gateway/security/group_workspace.py
+- [[.resolve_workspace()]] - code - gateway/security/group_workspace.py
+- [[.test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
+- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
+- [[PermissionError]] - code
+- [[Raised when a user is not permitted to access a group workspace. Subclasses…]] - rationale - gateway/security/group_workspace.py
+- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Resolve and access-control shared group workspaces. Args teams_config…]] - rationale - gateway/security/group_workspace.py
+- [[Resolve the workspacecontext for an inbound message, fail-closed. Returns…]] - rationale - gateway/security/group_workspace.py
+- [[Resolved workspacecontext identity for a single inbound message. Attributes…]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id may access the workspace for ``group_chat_id``. A DM…]] - rationale - gateway/security/group_workspace.py
+- [[TDD — SCRUM-67 WS-A Group workspace manager. Enforces that a Telegram GROUP…]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
+- [[WorkspaceContext]] - code - gateway/security/group_workspace.py
+- [[fixture_22]] - code
+- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[session_manager()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[teams()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,13 +85,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 11]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 1305]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 1167]]
 
 ## Top bridge nodes
-- [[test_security_regressions_v1_2.py]] - degree 15, connects to 3 communities
-- [[TestHermesEgressAllowlist]] - degree 11, connects to 3 communities
-- [[TestBotIdIsolationInSharedMemory]] - degree 10, connects to 3 communities
-- [[TestCrossBotTrustPivot]] - degree 9, connects to 3 communities
-- [[TestSessionPathSeparation]] - degree 9, connects to 3 communities
+- [[test_group_workspace_manager.py]] - degree 25, connects to 6 communities
+- [[GroupWorkspaceManager]] - degree 30, connects to 3 communities
+- [[GroupAccessDenied]] - degree 8, connects to 1 community
+- [[TestDefensiveGuards]] - degree 7, connects to 1 community
+- [[fixture_22]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/falco_monitor.py.md"
 type: "document"
-community: "falco_monitor.py"
+community: "Community 868"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/falco_monitorpy
+  - community/Community_868
 ---
 
 # falco_monitor.py
@@ -22,4 +22,4 @@ tags:
 - [[Threat Model_10]] - `contains` [EXTRACTED]
 - [[falco_monitor.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/falco_monitorpy
+#graphify/document #graphify/EXTRACTED #community/Community_868

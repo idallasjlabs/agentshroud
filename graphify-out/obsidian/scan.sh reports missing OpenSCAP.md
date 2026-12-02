@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "AgentShroud Security Scripts Reference"
+community: "Community 539"
 location: "L289"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Scripts_Reference
+  - community/Community_539
 ---
 
 # scan.sh reports missing OpenSCAP
 
 ## Connections
-- [[Troubleshooting_58]] - `contains` [EXTRACTED]
+- [[Troubleshooting_56]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Scripts_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_539

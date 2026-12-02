@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "rationale"
-community: "test_llm_proxy.py"
+community: "Community 36"
 location: "L503"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/Community_36
 ---
 
 # Streaming Anthropic request triggers inject_headers before httpx connects.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_credential_injector_called_in_streaming_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/anthropic_openai_translator.py"
 type: "code"
-community: "test_anthropic_openai_translator.py"
+community: "Community 79"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_anthropic_openai_translatorpy
+  - community/Community_79
 ---
 
 # openai_to_anthropic_response()
 
 ## Connections
-- [[dot-_failover_request()]] - `calls` [EXTRACTED]
+- [[._failover_request()]] - `calls` [EXTRACTED]
 - [[Translate an Ollama OpenAI-compat response to Anthropic Messages API format.…]] - `rationale_for` [EXTRACTED]
 - [[_random_msg_id()_1]] - `calls` [EXTRACTED]
 - [[anthropic_openai_translator.py]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[test_translator_preserves_original_model()]] - `calls` [EXTRACTED]
 - [[test_translator_tool_calls_to_tool_use()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/Community_79

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
 type: "document"
-community: "dns_filter.py"
+community: "Community 796"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/dns_filterpy
+  - community/Community_796
 ---
 
 # Function Details
@@ -17,4 +17,4 @@ tags:
 - [[EntropyCalculator.shannon_entropy(s)]] - `contains` [EXTRACTED]
 - [[dns_filter.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/dns_filterpy
+#graphify/document #graphify/EXTRACTED #community/Community_796

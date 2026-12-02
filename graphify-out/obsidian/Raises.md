@@ -1,28 +1,20 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 41"
-location: "L192"
+community: "Community 24"
+location: "L193"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_41
+  - graphify/EXTRACTED
+  - community/Community_24
 ---
 
 # Raises
 
 ## Connections
 - [[.__getattr__()]] - `method` [EXTRACTED]
-- [[.__init__()_172]] - `method` [EXTRACTED]
-- [[EdgeGuard]] - `uses` [INFERRED]
-- [[EdgeSettings]] - `uses` [INFERRED]
-- [[GatewayBackedProvider]] - `uses` [INFERRED]
-- [[GatewayClient_1]] - `uses` [INFERRED]
-- [[GatewayError]] - `uses` [INFERRED]
-- [[OAuthFailure]] - `uses` [INFERRED]
-- [[PIIConfig]] - `uses` [INFERRED]
-- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[.__init__()_138]] - `method` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 - [[test_rpc_error_mapping()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,13 +1,13 @@
 ---
 source_file: "CHANGELOG.md"
 type: "rationale"
-community: "Build-config pinning — sdkconfig.defaults pins TCP_MSS/stack/WDT/TCP buffers"
+community: "Community 2381"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Build-config_pinning__sdkconfigdefaults_pins_TCP_MSS/stack/WDT/TCP_buffers
+  - community/Community_2381
 ---
 
 # Build-config pinning — sdkconfig.defaults pins TCP_MSS/stack/WDT/TCP buffers
 
-#graphify/rationale #graphify/EXTRACTED #community/Build-config_pinning__sdkconfigdefaults_pins_TCP_MSS/stack/WDT/TCP_buffers
+#graphify/rationale #graphify/EXTRACTED #community/Community_2381

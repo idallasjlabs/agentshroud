@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md"
-type: "document"
-community: "OPENCLAW_SANDBOX_MODE"
-location: "L11"
+source_file: "docker/config/openclaw/skills/i-browser/package.json"
+type: "code"
+community: "Community 1210"
+location: "L4"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/OPENCLAW_SANDBOX_MODE
+  - community/Community_1210
 ---
 
-# Description
+# description
 
 ## Connections
-- [[OPENCLAW_SANDBOX_MODE_1]] - `contains` [EXTRACTED]
+- [[openclawskillsi-browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OPENCLAW_SANDBOX_MODE
+#graphify/code #graphify/EXTRACTED #community/Community_1210

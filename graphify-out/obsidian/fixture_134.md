@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_linked"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_linked
+  - community/Community_3
 ---
 
 # fixture
 
 ## Connections
-- [[dot-denials()]] - `references` [EXTRACTED]
+- [[.denials()]] - `references` [EXTRACTED]
 - [[svc()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_linked
+#graphify/code #graphify/EXTRACTED #community/Community_3

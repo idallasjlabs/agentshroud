@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "_Instr"
+community: "Community 1662"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_Instr
+  - community/Community_1662
 ---
 
 # cls
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_Instr]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_Instr
+#graphify/code #graphify/EXTRACTED #community/Community_1662

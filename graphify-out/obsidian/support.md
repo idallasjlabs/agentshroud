@@ -1,18 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
-type: "code"
-community: "properties"
-location: "L12"
+source_file: "skills/custom/securebrowser/README.md"
+type: "document"
+community: "Community 150"
+location: "L385"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/properties
+  - community/Community_150
 ---
 
-# support
+# Support
 
 ## Connections
-- [[enum_3]] - `contains` [EXTRACTED]
-- [[properties]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/properties
+#graphify/document #graphify/EXTRACTED #community/Community_150

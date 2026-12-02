@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AgentShroud Infrastructure (own images reported in full)]] - concept - docs/index.html
+- [[Stale Repository-Context Description in COPILOT_CLI_SETUP]] - rationale - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

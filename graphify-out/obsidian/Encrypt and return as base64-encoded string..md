@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "rationale"
-community: "EncryptedStore"
+community: "Community 100"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EncryptedStore
+  - community/Community_100
 ---
 
 # Encrypt and return as base64-encoded string.
 
 ## Connections
-- [[dot-encrypt_b64()]] - `rationale_for` [EXTRACTED]
+- [[.encrypt_b64()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_100

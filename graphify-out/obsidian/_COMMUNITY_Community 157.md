@@ -1,50 +1,55 @@
 ---
 type: community
-members: 37
+members: 42
 ---
 
 # Community 157
 
-**Members:** 37 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[1. What Needs to WRITE]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[2. What Needs to PERSIST]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[3. What's System-Level]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Current Configuration Status]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Current Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Current Recommendation]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Currently Documented]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Development Mode Script]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Development Workflow_1]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Development Workflow Read-Only Filesystem Strategy]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Emergency Rollback]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature 1Password Integration]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature Gateway (FastAPI)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature Kill Switch (Phase 3B)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature OpenSCAP Scanning (Phase 3A)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature SSH Proxy (Phase 4)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature SecureBrowser (Playwright)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Feature iCloudGmail Services]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[For Each New Feature, Document]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Functional Testing (Read-Only Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[If Any Test Fails]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Lockdown Procedure]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Planned Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Potentially Needed (Discovered During Testing)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Pre-Lockdown Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Read-Only Compatibility Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 1 Add Feature (read_only false)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 2 Document Write Paths]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 3 Test Read-Only Compatibility]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 4 Add Missing Mounts]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 5 Verify OS Immutability]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Step 6 Revert to Development if Needed]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Summary_40]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Testing Procedure Read-Only Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[The Challenge]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[What's Currently Writable (Development Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
-- [[Write Paths Inventory]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[.test_already_ingested_helper_swallows_read_error()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_ingest_records_even_when_disk_write_fails()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_per_agent_check_error_is_isolated_not_fatal()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_runs_ingest_records_then_skips_next_iteration()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_skips_ingest_when_marked_done_after_wake()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_skips_when_already_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_undelivered_new_advisory_retries_not_marked_ingested()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_undelivered_new_cves_retries_not_marked_checked()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_zero_new_cves_marks_checked_immediately()]] - code - gateway/tests/test_daily_cve_report.py
+- [[A disk-write failure on the sentinel is swallowed; in-memory guard set.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A raised per-agent check error is ISOLATED — the ingest still completes. Per-…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[After sleeping, if the day is now marked done, the loop skips ingest.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[First iteration ingests + records; second sees dedup and skips.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[If already ingested today, the loop bumps to tomorrow and never ingests.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Nothing to deliver is a legitimate 'done', not a failure to retry.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[TestGhsaIngestScheduler]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestGhsaIngestSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestUpstreamCveCheckSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
+- [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[_boom()_20]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_all_agents()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_all_agents()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_ingest()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_ingest()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_ingest()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_ingest()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep()_6]] - code - gateway/tests/test_daily_cve_report.py
+- [[_sleep_then_cancel()]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_6]] - code - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,7 +59,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1315]]
+- 8 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 434]]
+- 3 edges to [[_COMMUNITY_Community 584]]
+- 1 edge to [[_COMMUNITY_Community 711]]
 
 ## Top bridge nodes
-- [[Development Workflow Read-Only Filesystem Strategy]] - degree 14, connects to 1 community
+- [[.test_runs_ingest_records_then_skips_next_iteration()]] - degree 7, connects to 2 communities
+- [[_sleep()_2]] - degree 10, connects to 1 community
+- [[.test_ingest_records_even_when_disk_write_fails()]] - degree 8, connects to 1 community
+- [[.test_skips_ingest_when_marked_done_after_wake()]] - degree 8, connects to 1 community
+- [[.test_zero_new_cves_marks_checked_immediately()]] - degree 8, connects to 1 community

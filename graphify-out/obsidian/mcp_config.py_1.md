@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "mcp_config.py"
+community: "Community 1003"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_configpy
+  - community/Community_1003
 ---
 
 # mcp_config.py
@@ -23,4 +23,4 @@ tags:
 - [[Responsibilities_34]] - `contains` [EXTRACTED]
 - [[mcp_config.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_1003

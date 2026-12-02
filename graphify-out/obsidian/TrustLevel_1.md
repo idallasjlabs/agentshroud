@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "Community 58"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustLevel
+  - community/Community_58
 ---
 
 # TrustLevel
 
 ## Connections
-- [[dot-__init__()_220]] - `references` [EXTRACTED]
-- [[dot-_force_demotion()]] - `calls` [EXTRACTED]
-- [[dot-_promotion_allowed()]] - `references` [EXTRACTED]
-- [[dot-_score_to_level()]] - `calls` [EXTRACTED]
-- [[dot-_update_score()]] - `calls` [EXTRACTED]
-- [[dot-get_trust()]] - `calls` [EXTRACTED]
-- [[dot-record_failure()]] - `references` [EXTRACTED]
-- [[dot-record_success()]] - `references` [EXTRACTED]
-- [[dot-record_violation()]] - `references` [EXTRACTED]
-- [[dot-register_agent()]] - `references` [EXTRACTED]
+- [[.__init__()_218]] - `references` [EXTRACTED]
+- [[._force_demotion()]] - `calls` [EXTRACTED]
+- [[._promotion_allowed()]] - `references` [EXTRACTED]
+- [[._score_to_level()]] - `calls` [EXTRACTED]
+- [[._update_score()]] - `calls` [EXTRACTED]
+- [[.get_trust()]] - `calls` [EXTRACTED]
+- [[.record_failure()]] - `references` [EXTRACTED]
+- [[.record_success()]] - `references` [EXTRACTED]
+- [[.record_violation()]] - `references` [EXTRACTED]
+- [[.register_agent()]] - `references` [EXTRACTED]
 - [[IntEnum_5]] - `inherits` [EXTRACTED]
 - [[TestActionGating]] - `uses` [INFERRED]
 - [[TestAgentRegistration]] - `uses` [INFERRED]
@@ -54,4 +54,4 @@ tags:
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustLevel
+#graphify/code #graphify/INFERRED #community/Community_58

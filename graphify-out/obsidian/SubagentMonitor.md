@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "SubagentMonitor"
+community: "Community 74"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/Community_74
 ---
 
 # SubagentMonitor
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_68]] - `method` [EXTRACTED]
-- [[dot-_log_event()]] - `method` [EXTRACTED]
-- [[dot-check_tool_usage()]] - `method` [EXTRACTED]
-- [[dot-deregister()]] - `method` [EXTRACTED]
-- [[dot-get_active()]] - `method` [EXTRACTED]
-- [[dot-get_audit_log()_4]] - `method` [EXTRACTED]
-- [[dot-get_flagged_events()]] - `method` [EXTRACTED]
-- [[dot-kill_agent()]] - `method` [EXTRACTED]
-- [[dot-kill_all()]] - `method` [EXTRACTED]
-- [[dot-register_spawn()]] - `method` [EXTRACTED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_67]] - `method` [EXTRACTED]
+- [[._log_event()]] - `method` [EXTRACTED]
+- [[.check_tool_usage()]] - `method` [EXTRACTED]
+- [[.deregister()]] - `method` [EXTRACTED]
+- [[.get_active()]] - `method` [EXTRACTED]
+- [[.get_audit_log()_3]] - `method` [EXTRACTED]
+- [[.get_flagged_events()]] - `method` [EXTRACTED]
+- [[.kill_agent()]] - `method` [EXTRACTED]
+- [[.kill_all()]] - `method` [EXTRACTED]
+- [[.register_spawn()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestAuth_1]] - `uses` [INFERRED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
@@ -33,4 +33,4 @@ tags:
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_74

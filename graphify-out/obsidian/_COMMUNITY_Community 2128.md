@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2128
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_12]] - document - .cursor/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_12]] - document - .cursor/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)_1]] - document - .cursor/agents/i-security-scanner.md
-- [[i-security-scanner_1]] - document - .cursor/agents/i-security-scanner.md
+- [[i-hermes README — Podcast Production Orchestrator]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[i-hermes SKILL — Reference Verifier]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

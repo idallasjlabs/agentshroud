@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1252
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[SECTION 9 IMPORTANT NOTES]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[TEAS Plus vs. TEAS Standard]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[The TM Symbol]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Trademark vs. Patent]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Why Standard Character Mark First]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[1. GitHub MCP_3]] - document - .github/agents/i-mcpm.agent.md
+- [[2. Atlassian MCP (Jira + Confluence)_3]] - document - .github/agents/i-mcpm.agent.md
+- [[3. AWS API MCP_3]] - document - .github/agents/i-mcpm.agent.md
+- [[Authentication Issues_2]] - document - .github/agents/i-mcpm.agent.md
+- [[Available MCP Servers_3]] - document - .github/agents/i-mcpm.agent.md
+- [[Common Errors_2]] - document - .github/agents/i-mcpm.agent.md
+- [[MCP Troubleshooting_2]] - document - .github/agents/i-mcpm.agent.md
+- [[Role_71]] - document - .github/agents/i-mcpm.agent.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - document - .github/agents/i-mcpm.agent.md
+- [[i-mcpm.agent]] - document - .github/agents/i-mcpm.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1252
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 704]]
-
-## Top bridge nodes
-- [[SECTION 9 IMPORTANT NOTES]] - degree 5, connects to 1 community

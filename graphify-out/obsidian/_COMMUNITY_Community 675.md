@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 675
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[BrowserSecurityGuard.analyze_content(content)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.analyze_screenshot(image_data)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.can_enter_credentials(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.check_url_reputation(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Function Details_28]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Key Classes  Functions_31]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Purpose_149]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Related_35]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Responsibilities_33]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Social Engineering Patterns]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Threat Model_4]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[URL Reputation Signals]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[browser_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[browser_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[.ompagentsi-bs]] - document - .omp/agents/i-bs.md
+- [[Anti-Patterns to Flag_62]] - document - .omp/agents/i-bs.md
+- [[Brand Audit Checklist_6]] - document - .omp/agents/i-bs.md
+- [[Brand System Components_6]] - document - .omp/agents/i-bs.md
+- [[Color Token Definition_6]] - document - .omp/agents/i-bs.md
+- [[Core Discipline Audit → Define → Apply → Enforce_6]] - document - .omp/agents/i-bs.md
+- [[Deck  Slide Master Rules_6]] - document - .omp/agents/i-bs.md
+- [[Dependencies_48]] - document - .omp/agents/i-bs.md
+- [[Diagram Theme Block (Mermaid)_6]] - document - .omp/agents/i-bs.md
+- [[File & Directory Conventions_6]] - document - .omp/agents/i-bs.md
+- [[HTML  CSS Brand Variables_6]] - document - .omp/agents/i-bs.md
+- [[Patterns by Output Type_6]] - document - .omp/agents/i-bs.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - document - .omp/agents/i-bs.md
+- [[Role_263]] - document - .omp/agents/i-bs.md
+- [[Rules_65]] - document - .omp/agents/i-bs.md
+- [[Skill Branding Specialist (BS)_6]] - document - .omp/agents/i-bs.md
+- [[Typography Scale_6]] - document - .omp/agents/i-bs.md
+- [[Validate contrast ratio_6]] - document - .omp/agents/i-bs.md
+- [[Voice & Tone Guide_6]] - document - .omp/agents/i-bs.md
 
 ## Live Query (requires Dataview plugin)
 

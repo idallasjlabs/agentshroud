@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
+source_file: "docs/diagrams/README.md"
 type: "document"
-community: "Community 863"
-location: "L53"
+community: "Community 1728"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_863
+  - community/Community_1728
 ---
 
 # diagrams/README.md
 
 ## Connections
-- [[Output Format_88]] - `contains` [EXTRACTED]
+- [[AgentShroud — Diagram Library]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_863
+#graphify/document #graphify/EXTRACTED #community/Community_1728

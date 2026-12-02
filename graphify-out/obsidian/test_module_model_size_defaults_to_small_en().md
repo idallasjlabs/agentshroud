@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_stt_model_ab.py"
 type: "code"
-community: "test_voice_stt_model_ab.py"
+community: "Community 142"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_stt_model_abpy
+  - community/Community_142
 ---
 
 # test_module_model_size_defaults_to_small_en()
@@ -16,4 +16,4 @@ tags:
 - [[_resolve_model_size()]] - `calls` [EXTRACTED]
 - [[test_voice_stt_model_ab.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy
+#graphify/code #graphify/EXTRACTED #community/Community_142

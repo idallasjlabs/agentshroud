@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "Community 250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - community/Community_250
 ---
 
 # asyncio
@@ -35,4 +35,4 @@ tags:
 - [[test_soc_scanners_recent_returns_history()]] - `references` [EXTRACTED]
 - [[test_soc_scanners_recent_status_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/EXTRACTED #community/Community_250

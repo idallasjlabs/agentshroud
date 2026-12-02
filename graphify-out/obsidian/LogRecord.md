@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_DropInvalidHTTPRequestFilter"
+community: "Community 14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_DropInvalidHTTPRequestFilter
+  - community/Community_14
 ---
 
 # LogRecord
 
 ## Connections
-- [[dot-filter()]] - `references` [EXTRACTED]
+- [[.filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_DropInvalidHTTPRequestFilter
+#graphify/code #graphify/EXTRACTED #community/Community_14

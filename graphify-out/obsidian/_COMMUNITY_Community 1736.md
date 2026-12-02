@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1736
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Gateway OpenAPI Spec v1.2.1]] - document - docs/api/openapi.json
+- [[AgentShroud Egress Control Configuration]] - document - examples/egress-config.yml
+- [[AgentShroud MCP Proxy Configuration]] - document - examples/mcp-config.yml
+- [[Default Monitor-Mode Egress Rationale]] - rationale - examples/egress-config.yml
+- [[Default-Allow Web Proxy Design Rationale]] - rationale - examples/web-proxy-config.yml
+- [[MCP Proxy Default-Allow Philosophy]] - rationale - examples/mcp-config.yml
 
 ## Live Query (requires Dataview plugin)
 

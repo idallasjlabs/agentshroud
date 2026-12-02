@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "Community 25"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/Community_25
 ---
 
 # TestCredentialProtection
 
 ## Connections
-- [[dot-test_http_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_https_allowed()_1]] - `method` [EXTRACTED]
-- [[dot-test_ip_blocked_for_credentials()]] - `method` [EXTRACTED]
-- [[dot-test_localhost_allowed()]] - `method` [EXTRACTED]
-- [[dot-test_suspicious_domain_blocked()]] - `method` [EXTRACTED]
+- [[.test_http_blocked()]] - `method` [EXTRACTED]
+- [[.test_https_allowed()_1]] - `method` [EXTRACTED]
+- [[.test_ip_blocked_for_credentials()]] - `method` [EXTRACTED]
+- [[.test_localhost_allowed()]] - `method` [EXTRACTED]
+- [[.test_suspicious_domain_blocked()]] - `method` [EXTRACTED]
 - [[CredentialEntryBlocked]] - `uses` [INFERRED]
 - [[test_browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/Community_25

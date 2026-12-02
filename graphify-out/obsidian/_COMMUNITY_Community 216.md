@@ -1,47 +1,49 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # Community 216
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.__init__()_79]] - code - gateway/security/context_integrity.py
-- [[.get_segment_provenance()]] - code - gateway/security/context_guard.py
-- [[.record_segment()]] - code - gateway/security/context_guard.py
-- [[.score_context()]] - code - gateway/security/context_integrity.py
-- [[.tag_segment()]] - code - gateway/security/context_guard.py
-- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Any_45]] - code - gateway/security/context_integrity.py
-- [[Compute a 0.0–1.0 integrity score for the given context segments.          Args]] - rationale - gateway/security/context_integrity.py
-- [[ContextIntegrityScorer]] - code - gateway/security/context_integrity.py
-- [[ContextSegment]] - code - gateway/security/context_guard.py
-- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[IntegrityScore]] - code - gateway/security/context_integrity.py
-- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Return ordered list of provenance records for the session.]] - rationale - gateway/security/context_guard.py
-- [[Rolling context integrity score for a session.]] - rationale - gateway/security/context_integrity.py
-- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Scores the integrity of a session's context.      Usage          scorer = Cont]] - rationale - gateway/security/context_integrity.py
-- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
-- [[Tagged provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[TestContextIntegrityScorer]] - code - gateway/tests/test_context_integrity.py
-- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
-- [[context_integrity.py]] - code - gateway/security/context_integrity.py
-- [[guard()_1]] - code - gateway/tests/test_context_integrity.py
-- [[scorer()]] - code - gateway/tests/test_context_integrity.py
-- [[test_context_integrity.py]] - code - gateway/tests/test_context_integrity.py
+- [[Access Denied_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Token expired (SSO)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Unable to locate credentials_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[.opencodeagentsi-mcpm-aws-profile]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[AWS Profile Basics_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[AWS SSO Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Best Practices_10]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Check Current Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Configuration Files_9]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Configure New Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Default Profile vs Named Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Initial SSO Setup_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[List Available Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Login to SSO_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[MCP Not Using Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[MCP-Specific_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Method 1 Set Environment Variable (Session)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Method 2 Set Permanently (Shell Config)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Method 3 Configure in .mcp.json_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Multi-Account AWS Access_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Option 1 Interactive Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Option 2 Manual Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Organization_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Quick Reference_11]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Related Skills_93]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Role_143]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Scenario Development → Production_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Security_20]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Switch AWS Profile for MCP_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Troubleshooting_26]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Use SSO Profile with MCP_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Using AssumeRole for Cross-Account Access_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[View Configured Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[What is an AWS Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[When to Invoke_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,20 +51,3 @@ members: 34
 TABLE source_file, type FROM #community/Community_216
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 1289]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-
-## Top bridge nodes
-- [[ContextSegment]] - degree 15, connects to 3 communities
-- [[ContextIntegrityScorer]] - degree 13, connects to 3 communities
-- [[TestContextIntegrityScorer]] - degree 12, connects to 2 communities
-- [[IntegrityScore]] - degree 9, connects to 2 communities
-- [[context_integrity.py]] - degree 5, connects to 2 communities

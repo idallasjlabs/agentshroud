@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "soc/router.py"
+community: "Community 8"
 location: "L928"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # Analyze request to determine RBAC action, resource, and tool tier.
 
 ## Connections
-- [[dot-_analyze_request_for_rbac()]] - `rationale_for` [EXTRACTED]
+- [[._analyze_request_for_rbac()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/routerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

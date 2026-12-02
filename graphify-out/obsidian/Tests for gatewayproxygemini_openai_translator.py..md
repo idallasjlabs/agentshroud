@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gemini_openai_translator.py"
 type: "rationale"
-community: "test_gemini_openai_translator.py"
+community: "Community 120"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_gemini_openai_translatorpy
+  - community/Community_120
 ---
 
 # Tests for gateway/proxy/gemini_openai_translator.py.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_gemini_openai_translator.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_gemini_openai_translatorpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_120

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/mcporter/SKILL.md"
 type: "document"
-community: "mcporter/SKILL.md"
+community: "Community 2355"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcporter/SKILLmd
+  - community/Community_2355
 ---
 
 # mcporter/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mcporter]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcporter/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2355

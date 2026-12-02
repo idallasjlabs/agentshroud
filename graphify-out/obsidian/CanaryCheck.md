@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "code"
-community: "run_canary"
+community: "Community 17"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/Community_17
 ---
 
 # CanaryCheck
@@ -16,4 +16,4 @@ tags:
 - [[canary.py_2]] - `contains` [EXTRACTED]
 - [[run_canary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_canary
+#graphify/code #graphify/EXTRACTED #community/Community_17

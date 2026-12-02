@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "OutputCanary"
+community: "Community 85"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/Community_85
 ---
 
 # Create an invisible version of the canary using various techniques. Args:…
 
 ## Connections
-- [[dot-_create_invisible_canary()]] - `rationale_for` [EXTRACTED]
+- [[._create_invisible_canary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/Community_85

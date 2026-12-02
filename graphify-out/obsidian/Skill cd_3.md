@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-cd.agent.md"
+source_file: ".cursor/agents/i-cd.md"
 type: "document"
-community: "Community 2231"
-location: "L11"
+community: "Community 2102"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2231
+  - community/Community_2102
 ---
 
 # Skill: cd
 
 ## Connections
-- [[i-cd.agent]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-cd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2231
+#graphify/document #graphify/EXTRACTED #community/Community_2102

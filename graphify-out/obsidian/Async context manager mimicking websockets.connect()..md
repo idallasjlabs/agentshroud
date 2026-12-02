@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "rationale"
-community: "_run_asgi"
+community: "Community 1092"
 location: "L741"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/Community_1092
 ---
 
 # Async context manager mimicking websockets.connect().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeWSConnect]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_run_asgi
+#graphify/rationale #graphify/EXTRACTED #community/Community_1092

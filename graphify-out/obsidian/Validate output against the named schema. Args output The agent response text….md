@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "rationale"
-community: "OutputSchemaEnforcer"
+community: "Community 231"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_231
 ---
 
 # Validate output against the named schema. Args: output: The agent response text…
 
 ## Connections
-- [[dot-validate()_3]] - `rationale_for` [EXTRACTED]
+- [[.validate()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_231

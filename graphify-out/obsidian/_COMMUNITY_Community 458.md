@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 458
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.script_content()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_creates_incident_record()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_disconnect_exports_ledger()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_freeze_pauses_containers()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_has_confirmation_prompt()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_has_usage_function()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_invalid_mode_shows_usage()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_paranoid_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_paranoid_env_kill_switch_action()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_recommended_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_script_exists()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_script_is_executable()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_sets_strict_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_supports_disconnect_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_supports_freeze_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[.test_supports_shutdown_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[Kill switch configuration in example configs.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[TestKillSwitchConfig]] - code - gateway/tests/test_killswitch_modes.py
-- [[TestKillSwitchScript]] - code - gateway/tests/test_killswitch_modes.py
-- [[Verify the kill switch script structure and modes.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[test_killswitch_modes.py]] - code - gateway/tests/test_killswitch_modes.py
+- [[._clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
+- [[.test_all_pass_when_script_valid()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_clean_old_metrics_drops_stale_entries()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_docker_unavailable_is_fail()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_dry_run_exercises_enabled_modes()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_excessive_requests_flagged()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_excessive_tokens_flagged()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_excessive_tool_calls_flagged_and_alerted()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_fail_when_script_missing_triggers_alert()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_failure_increments_and_alerts_at_threshold()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_get_status_reports_verification_due()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_get_system_stats_handles_psutil_error()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_healthy_resets_miss_counter()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_no_anomaly_when_within_limits()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_slow_when_response_exceeds_timeout()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_system_resource_cpu_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.test_system_resource_memory_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[KillSwitchMonitor]] - code - gateway/security/killswitch_monitor.py
+- [[Monitor and verify kill switch functionality. Provides automated verification…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
+- [[TestAnomalyDetection]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[TestHeartbeat]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[TestStatusAndStats]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[TestVerifyKillswitch]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[_fake_stats()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +40,22 @@ members: 21
 TABLE source_file, type FROM #community/Community_458
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 17 edges to [[_COMMUNITY_Community 209]]
+- 13 edges to [[_COMMUNITY_Community 423]]
+- 8 edges to [[_COMMUNITY_Community 802]]
+- 2 edges to [[_COMMUNITY_Community 1104]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+
+## Top bridge nodes
+- [[KillSwitchMonitor]] - degree 62, connects to 10 communities
+- [[_fake_stats()]] - degree 10, connects to 1 community
+- [[TestAnomalyDetection]] - degree 8, connects to 1 community
+- [[TestVerifyKillswitch]] - degree 6, connects to 1 community
+- [[TestHeartbeat]] - degree 5, connects to 1 community

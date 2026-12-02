@@ -1,14 +1,14 @@
 ---
 source_file: ".pre-commit-config.yaml"
 type: "code"
-community: "pre-commit gitleaks hook (v8.18.1)"
+community: "Community 2815"
 location: "16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pre-commit_gitleaks_hook_v8181
+  - community/Community_2815
 ---
 
 # pre-commit gitleaks hook (v8.18.1)
 
-#graphify/code #graphify/EXTRACTED #community/pre-commit_gitleaks_hook_v8181
+#graphify/code #graphify/EXTRACTED #community/Community_2815

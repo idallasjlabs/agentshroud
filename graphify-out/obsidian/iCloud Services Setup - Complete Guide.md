@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
 type: "document"
-community: "iCloud Services Setup - Complete Guide"
+community: "Community 298"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services_Setup_-_Complete_Guide
+  - community/Community_298
 ---
 
 # iCloud Services Setup - Complete Guide
@@ -24,4 +24,4 @@ tags:
 - [[🔐 Important App-Specific Passwords]] - `contains` [EXTRACTED]
 - [[🚀 Complete Setup Script]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_298

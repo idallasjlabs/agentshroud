@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Performance Considerations"
+community: "Community 1559"
 location: "L1587"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Performance_Considerations
+  - community/Community_1559
 ---
 
 # Performance Considerations
@@ -19,4 +19,4 @@ tags:
 - [[Network_1]] - `contains` [EXTRACTED]
 - [[Temperature Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Performance_Considerations
+#graphify/document #graphify/EXTRACTED #community/Community_1559

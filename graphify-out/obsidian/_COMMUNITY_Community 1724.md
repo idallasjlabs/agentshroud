@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1724
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Obsidian Vault Export (opt-in --obsidian)]] - concept - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Collaborator System (multi-user agentic workspace)]] - concept - docs/agentshroud-knowledge.md
+- [[Dashboard Overview (request volume, security events, audit trail)]] - concept - docs/user-guide.md
+- [[Kill Switch (freezeshutdowndisconnect)]] - concept - docs/user-guide.md
+- [[OpenClaw — primary integration target agent]] - concept - docs/agentshroud-knowledge.md
+- [[SOC Command Center — Five Pillars]] - concept - docs/agentshroud-knowledge.md
 
 ## Live Query (requires Dataview plugin)
 

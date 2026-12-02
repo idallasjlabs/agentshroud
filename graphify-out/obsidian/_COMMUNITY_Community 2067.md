@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2067
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Browser — Secure Browser Automation_1]] - document - .agents/skills/browser/README.md
-- [[Purpose_4]] - document - .agents/skills/browser/README.md
-- [[README_4]] - document - .agents/skills/browser/README.md
-- [[Related Skills_7]] - document - .agents/skills/browser/README.md
-- [[Usage_7]] - document - .agents/skills/browser/README.md
+- [[.agentsagentsi-observability]] - document - .agents/agents/i-observability.md
+- [[Skill observability_1]] - document - .agents/agents/i-observability.md
 
 ## Live Query (requires Dataview plugin)
 

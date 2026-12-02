@@ -1,26 +1,25 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: ".github/agents/i-icloud.agent.md"
 type: "document"
-community: "Community 316"
-location: "L6"
+community: "Community 404"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/Community_404
 ---
 
 # iCloud Services
 
 ## Connections
-- [[Calendar Operations_6]] - `contains` [EXTRACTED]
-- [[Configuration_6]] - `contains` [EXTRACTED]
-- [[Contact Operations_6]] - `contains` [EXTRACTED]
-- [[Mail Operations_6]] - `contains` [EXTRACTED]
-- [[Notes Operations_6]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_99]] - `contains` [EXTRACTED]
-- [[Security_21]] - `contains` [EXTRACTED]
-- [[Setup_6]] - `contains` [EXTRACTED]
-- [[Troubleshooting_29]] - `contains` [EXTRACTED]
+- [[Calendar Operations_5]] - `contains` [EXTRACTED]
+- [[Configuration_17]] - `contains` [EXTRACTED]
+- [[Contact Operations_5]] - `contains` [EXTRACTED]
+- [[Mail Operations_5]] - `contains` [EXTRACTED]
+- [[Notes Operations_5]] - `contains` [EXTRACTED]
+- [[Security_24]] - `contains` [EXTRACTED]
+- [[Setup_7]] - `contains` [EXTRACTED]
+- [[Troubleshooting_49]] - `contains` [EXTRACTED]
+- [[i-icloud.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_316
+#graphify/document #graphify/EXTRACTED #community/Community_404

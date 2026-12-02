@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1974
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_19]] - document - .agents/skills/vulcan/SKILL.md
-- [[Output Format_28]] - document - .agents/skills/vulcan/SKILL.md
-- [[Persona_15]] - document - .agents/skills/vulcan/SKILL.md
-- [[Quality Checklist_17]] - document - .agents/skills/vulcan/SKILL.md
-- [[Role_75]] - document - .agents/skills/vulcan/SKILL.md
-- [[SKILL_73]] - document - .agents/skills/vulcan/SKILL.md
-- [[System Prompt_15]] - document - .agents/skills/vulcan/SKILL.md
-- [[User Prompt Template_7]] - document - .agents/skills/vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_2]] - document - .agents/skills/vulcan/SKILL.md
+- [[Trillian Host Compose Override]] - document - docker/docker-compose.agentshroud-bot.trillian.yml
+- [[upgrade.sh]] - code - docker/upgrade.sh
+- [[upgrade.sh script]] - code - docker/upgrade.sh
 
 ## Live Query (requires Dataview plugin)
 

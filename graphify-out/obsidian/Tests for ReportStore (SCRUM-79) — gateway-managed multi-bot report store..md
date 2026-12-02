@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_report_store.py"
 type: "rationale"
-community: "test_report_store.py"
+community: "Community 1491"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_report_storepy
+  - community/Community_1491
 ---
 
 # Tests for ReportStore (SCRUM-79) — gateway-managed multi-bot report store.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_report_store.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_report_storepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1491

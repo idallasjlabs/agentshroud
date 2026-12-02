@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "chat"
+community: "Community 63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chat
+  - community/Community_63
 ---
 
 # Request
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[chat()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chat
+#graphify/code #graphify/EXTRACTED #community/Community_63

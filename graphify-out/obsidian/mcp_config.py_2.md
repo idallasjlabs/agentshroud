@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # mcp_config.py
 
 ## Connections
-- [[Enum_16]] - `imports_from` [EXTRACTED]
+- [[Enum_13]] - `imports_from` [EXTRACTED]
 - [[MCPProxyConfig]] - `contains` [EXTRACTED]
 - [[MCPServerConfig]] - `contains` [EXTRACTED]
 - [[MCPToolConfig]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_21

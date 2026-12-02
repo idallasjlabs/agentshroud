@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: ".github/agents/i-odev.agent.md"
 type: "document"
-community: "Community 880"
-location: "L209"
+community: "Community 495"
+location: "L213"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_880
+  - community/Community_495
 ---
 
 # Step 6 — Build and validate containers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_880
+#graphify/document #graphify/EXTRACTED #community/Community_495

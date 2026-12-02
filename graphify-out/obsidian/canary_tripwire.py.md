@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "CanaryTripwire"
+community: "Community 175"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/Community_175
 ---
 
 # canary_tripwire.py
@@ -21,4 +21,4 @@ tags:
 - [[test_edge_e2e_sdk.py]] - `imports_from` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/Community_175

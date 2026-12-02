@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_consent_framework.py"
 type: "code"
-community: "ServerConfig"
+community: "Community 575"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/Community_575
 ---
 
 # TestConsentDecision
 
 ## Connections
-- [[dot-test_decision_approved()]] - `method` [EXTRACTED]
-- [[dot-test_decision_denied()]] - `method` [EXTRACTED]
-- [[dot-test_decision_has_timestamp()]] - `method` [EXTRACTED]
+- [[.test_decision_approved()]] - `method` [EXTRACTED]
+- [[.test_decision_denied()]] - `method` [EXTRACTED]
+- [[.test_decision_has_timestamp()]] - `method` [EXTRACTED]
 - [[ConsentDecision]] - `uses` [INFERRED]
 - [[test_consent_framework.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_575

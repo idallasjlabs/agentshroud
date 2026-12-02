@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Summary"
+community: "Community 912"
 location: "L1028"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summary
+  - community/Community_912
 ---
 
 # Fixed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summary
+#graphify/document #graphify/EXTRACTED #community/Community_912

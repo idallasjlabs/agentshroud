@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
 type: "document"
-community: "10. Security Supply Chain Analysis"
+community: "Community 642"
 location: "L187"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/10_Security_Supply_Chain_Analysis
+  - community/Community_642
 ---
 
 # Long-Term Strategic Items
@@ -15,4 +15,4 @@ tags:
 - [[6. Recommendations]] - `contains` [EXTRACTED]
 - [[Recommendation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/10_Security_Supply_Chain_Analysis
+#graphify/document #graphify/EXTRACTED #community/Community_642

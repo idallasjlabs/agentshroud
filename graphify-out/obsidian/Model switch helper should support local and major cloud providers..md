@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "TestConfigValidation"
+community: "Community 14"
 location: "L567"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestConfigValidation
+  - community/Community_14
 ---
 
 # Model switch helper should support local and major cloud providers.
 
 ## Connections
-- [[dot-test_switch_model_script_exists_with_supported_targets()]] - `rationale_for` [EXTRACTED]
+- [[.test_switch_model_script_exists_with_supported_targets()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

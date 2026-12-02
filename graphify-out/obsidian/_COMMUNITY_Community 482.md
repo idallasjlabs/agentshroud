@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 482
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Auto-Restart_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Crash Diagnosis]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Crash Recovery_2]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Data Recovery]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Immediate Assessment]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Ledger Database_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[OOM Kill (Exit Code 137)_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 1 Simple Restart (most common fix)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 2 Full Stop and Start]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 3 Rebuild and Restart]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 4 Volume-Safe Reset]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 5 Nuclear Reset (DATA LOSS WARNING)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Pending Approvals]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Post-Recovery Verification]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Python Exception (Exit Code 1)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Recovery Procedures]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Recurring Crashes]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Related Notes_65]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Segfault (Exit Code 139)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[AgentShroud v0.8.0 Watchtower Release Plan]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[AgentShroud v0.9.0 Deep Hardening Release Notes]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[AgentShroud v0.9.0 Multi-Runtime & Multi-Platform Release Plan]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[Approval Queue_2]] - concept - docs/project/glossary.md
+- [[Audit Trail_1]] - concept - docs/project/glossary.md
+- [[CVE-2026-22708 (Prompt Injection bypass)]] - concept - docs/project/glossary.md
+- [[CVE-2026-25253 (DNS Tunneling)]] - concept - docs/project/glossary.md
+- [[Container Runtime]] - concept - docs/project/glossary.md
+- [[DNS Tunneling]] - concept - docs/project/glossary.md
+- [[EgressFilter_1]] - concept - docker/config/hermes/SOUL.md
+- [[Enforce Mode]] - concept - docs/project/glossary.md
+- [[HERMES_SETUP]] - document - docs/setup/HERMES_SETUP.md
+- [[Hash Chain]] - concept - docs/project/glossary.md
+- [[Hermes Agent (OpenAI-compatible LLM endpoint)]] - concept - docs/setup/HERMES_SETUP.md
+- [[Marvin (proddev host)]] - concept - docs/runbooks/colima-docker-guide.md
+- [[Monitor Mode_1]] - concept - docs/project/glossary.md
+- [[NFKC Normalization]] - concept - docs/project/glossary.md
+- [[PII (Personally Identifiable Information)]] - concept - docs/project/glossary.md
+- [[Prompt Injection]] - concept - docs/project/glossary.md
+- [[Raspberry Pi (host, arm64, low-resource)]] - concept - docs/runbooks/colima-docker-guide.md
+- [[STPA-Sec (Systems-Theoretic Process Analysis for Security)]] - concept - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Steven Hay (Security Advisor)]] - concept - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Trillian (host, x86_64)]] - concept - docs/runbooks/colima-docker-guide.md
+- [[colima-docker-guide]] - document - docs/runbooks/colima-docker-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 334]]
+- 5 edges to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 647]]
+- 1 edge to [[_COMMUNITY_Community 555]]
+- 1 edge to [[_COMMUNITY_Community 787]]
 
 ## Top bridge nodes
-- [[Crash Recovery_2]] - degree 9, connects to 1 community
+- [[Prompt Injection]] - degree 5, connects to 2 communities
+- [[HERMES_SETUP]] - degree 6, connects to 1 community
+- [[colima-docker-guide]] - degree 3, connects to 1 community
+- [[EgressFilter_1]] - degree 2, connects to 1 community
+- [[CVE-2026-22708 (Prompt Injection bypass)]] - degree 2, connects to 1 community

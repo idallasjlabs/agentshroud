@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1288
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[11. Competitive Security Comparison Matrix]] - document - docs/papers/agentshroud-whitepaper.md
-- [[11.1 Complete 26-Module Security Matrix]] - document - docs/papers/agentshroud-whitepaper.md
-- [[11.2 Unique AgentShroud Modules (No Competitor Implementation)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[11.3 Competitor Analysis Details]] - document - docs/papers/agentshroud-whitepaper.md
-- [[11.4 Security Coverage Gap Analysis]] - document - docs/papers/agentshroud-whitepaper.md
-- [[11.5 Security Score Evolution]] - document - docs/papers/agentshroud-whitepaper.md
-- [[11.6 Industry Implications]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Any_45]] - code
+- [[Classification logic for scriptscheck-soak-status.sh. Separated from the shell…]] - rationale - scripts/soak_status.py
+- [[OpenClaw isHeartbeatContentEffectivelyEmpty benign skip]] - concept - scripts/soak_status.py
+- [[Return (soaked, message) for the given cron job list. soaked=True only if at…]] - rationale - scripts/soak_status.py
+- [[_is_benign_skip]] - code - scripts/soak_status.py
+- [[_is_benign_skip()]] - code - scripts/soak_status.py
+- [[classify()_1]] - code - scripts/soak_status.py
+- [[main()_18]] - code - scripts/soak_status.py
+- [[soak_status.py]] - code - scripts/soak_status.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[11. Competitive Security Comparison Matrix]] - degree 7, connects to 1 community
+- [[main()_18]] - degree 3, connects to 1 community

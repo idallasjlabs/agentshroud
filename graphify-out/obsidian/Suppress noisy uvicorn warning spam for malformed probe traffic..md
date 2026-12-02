@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "rationale"
-community: "_DropInvalidHTTPRequestFilter"
+community: "Community 14"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_DropInvalidHTTPRequestFilter
+  - community/Community_14
 ---
 
 # Suppress noisy uvicorn warning spam for malformed probe traffic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_DropInvalidHTTPRequestFilter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_DropInvalidHTTPRequestFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

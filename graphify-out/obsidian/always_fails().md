@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 48"
 location: "L176"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/discover_upstream_versionspy
+  - community/Community_48
 ---
 
 # always_fails()
 
 ## Connections
-- [[dot-test_gives_up_after_attempts_and_reraises_last_error()]] - `indirect_call` [INFERRED]
+- [[.test_gives_up_after_attempts_and_reraises_last_error()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy
+#graphify/code #graphify/INFERRED #community/Community_48

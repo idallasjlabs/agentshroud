@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "Community 106"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_106
 ---
 
 # Stop a running container.
 
 ## Connections
-- [[dot-stop()_7]] - `rationale_for` [EXTRACTED]
+- [[.stop()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_106

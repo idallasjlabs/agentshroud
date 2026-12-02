@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L293"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # chat.postMessage without channel/text → nothing recorded, no lookups.
 
 ## Connections
-- [[dot-test_missing_channel_or_text_skips_tracking()]] - `rationale_for` [EXTRACTED]
+- [[.test_missing_channel_or_text_skips_tracking()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

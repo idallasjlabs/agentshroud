@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1900
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[__init__.py_14]] - code - gateway/tests/__init__.py
+- [[1. Add Test Coverage]] - document - .github/COPILOT_CLI_SETUP.md
+- [[2. Run Validation Suite]] - document - .github/COPILOT_CLI_SETUP.md
+- [[3. Safe Refactor]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Common Workflows_1]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1900
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Common Workflows_1]] - degree 4, connects to 1 community

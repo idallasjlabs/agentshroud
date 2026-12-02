@@ -1,23 +1,36 @@
 ---
 type: community
-members: 10
+members: 23
 ---
 
 # Community 521
 
-**Members:** 10 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Architecture_2]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Design Philosophy]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Egress Pipeline (Agent → Internet)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[F. Infrastructure]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Inbound Pipeline (User → Agent)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Infrastructure_12]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Multi-Platform Support]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Outbound Pipeline (Agent → User)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Security Modules]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[The Security Pipeline]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[.githubmcp.json]] - code - .github/mcp.json
+- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_1]] - code - .github/mcp.json
+- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_1]] - code - .github/mcp.json
+- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_1]] - code - .github/mcp.json
+- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_1]] - code - .github/mcp.json
+- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_1]] - code - .github/mcp.json
+- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_1]] - code - .github/mcp.json
+- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_1]] - code - .github/mcp.json
+- [[opthomebrewbinnpx_1]] - code - .github/mcp.json
+- [[PATH_7]] - code - .github/mcp.json
+- [[atlassian-agentshroud_2]] - code - .github/mcp.json
+- [[atlassian-idallasj_2]] - code - .github/mcp.json
+- [[autoOpenFile_2]] - code - .github/mcp.json
+- [[devonthink_2]] - code - .github/mcp.json
+- [[github_2]] - code - .github/mcp.json
+- [[github-agentshroud_2]] - code - .github/mcp.json
+- [[github-idallasj_2]] - code - .github/mcp.json
+- [[home-assistant_2]] - code - .github/mcp.json
+- [[outputPath_2]] - code - .github/mcp.json
+- [[safari_2]] - code - .github/mcp.json
+- [[safari-mcp_1]] - code - .github/mcp.json
+- [[xmind_2]] - code - .github/mcp.json
+- [[xmind-generator-mcp_1]] - code - .github/mcp.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +38,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_521
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 490]]
-- 1 edge to [[_COMMUNITY_Community 560]]
-
-## Top bridge nodes
-- [[Architecture_2]] - degree 7, connects to 1 community
-- [[F. Infrastructure]] - degree 2, connects to 1 community

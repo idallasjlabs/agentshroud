@@ -1,56 +1,54 @@
 ---
 type: community
-members: 43
+members: 41
 ---
 
 # Community 163
 
-**Members:** 43 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[.__init__()_8]] - code - gateway/dashboard/proxy_status.py
-- [[.get_display()]] - code - gateway/dashboard/proxy_status.py
-- [[.get_report()]] - code - gateway/dashboard/proxy_status.py
-- [[.record_message_proxied()]] - code - gateway/dashboard/proxy_status.py
-- [[.record_pii_redaction()]] - code - gateway/dashboard/proxy_status.py
-- [[.set_mode()]] - code - gateway/dashboard/proxy_status.py
-- [[.to_display()]] - code - gateway/dashboard/proxy_status.py
-- [[.update_audit_status()]] - code - gateway/dashboard/proxy_status.py
-- [[.update_canary()]] - code - gateway/dashboard/proxy_status.py
-- [[.update_direct_access()]] - code - gateway/dashboard/proxy_status.py
-- [[Collects status from all security components and generates reports.]] - rationale - gateway/dashboard/proxy_status.py
-- [[Complete proxy status report for the dashboard.]] - rationale - gateway/dashboard/proxy_status.py
-- [[Dashboard display should include all required fields.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should count PII redactions.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should default to unprotected mode.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should reflect proxy mode.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should reflect sidecar mode with warning.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should show audit chain status.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should show broken audit chain.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should show failed canary.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should track canary results.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should track direct access status.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should track proxied messages.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Dashboard should track uptime.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[ProxyDashboard]] - code - gateway/dashboard/proxy_status.py
-- [[ProxyStatusReport]] - code - gateway/dashboard/proxy_status.py
-- [[ProxyStatusReport.to_display should produce readable strings.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[Return human-readable dashboard strings.]] - rationale - gateway/dashboard/proxy_status.py
-- [[proxy_status.py]] - code - gateway/dashboard/proxy_status.py
-- [[test_dashboard_audit_broken()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_audit_status()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_canary_failed()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_canary_status()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_default_unprotected()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_direct_access()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_display_all_fields()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_message_tracking()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_pii_counting()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_set_proxy_mode()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_set_sidecar_mode()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_dashboard_uptime()]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_proxy_dashboard.py]] - code - gateway/tests/test_proxy_dashboard.py
-- [[test_status_report_to_display()]] - code - gateway/tests/test_proxy_dashboard.py
+- [[1. Authentication Events (AUTH)]] - document - docs/security/audit-specification.md
+- [[2. Authorization Events (AUTHZ)]] - document - docs/security/audit-specification.md
+- [[3. Security Events (SEC)]] - document - docs/security/audit-specification.md
+- [[4. Data Events (DATA)]] - document - docs/security/audit-specification.md
+- [[5. System Events (SYS)]] - document - docs/security/audit-specification.md
+- [[A.12.4 Logging and Monitoring]] - document - docs/security/audit-specification.md
+- [[Advanced Search Query]] - document - docs/security/audit-specification.md
+- [[AgentShroud Audit Specification]] - document - docs/security/audit-specification.md
+- [[Archival Process]] - document - docs/security/audit-specification.md
+- [[Audit Event Types and Schema]] - document - docs/security/audit-specification.md
+- [[Audit System Performance Metrics]] - document - docs/security/audit-specification.md
+- [[Basic Event Query]] - document - docs/security/audit-specification.md
+- [[Block Structure]] - document - docs/security/audit-specification.md
+- [[Chain Architecture]] - document - docs/security/audit-specification.md
+- [[Chain Verification Query]] - document - docs/security/audit-specification.md
+- [[Compliance Mapping]] - document - docs/security/audit-specification.md
+- [[Core Event Categories]] - document - docs/security/audit-specification.md
+- [[Functional Requirements Coverage]] - document - docs/security/audit-specification.md
+- [[GDPR Article 30 Record Keeping]] - document - docs/security/audit-specification.md
+- [[Genesis Block Specification]] - document - docs/security/audit-specification.md
+- [[Hash Calculation Algorithm]] - document - docs/security/audit-specification.md
+- [[Hash Chain Structure_1]] - document - docs/security/audit-specification.md
+- [[IEC 62443 Industrial Security Framework]] - document - docs/security/audit-specification.md
+- [[ISO 27001 Control Objectives]] - document - docs/security/audit-specification.md
+- [[Internal Controls Documentation]] - document - docs/security/audit-specification.md
+- [[Overview_10]] - document - docs/security/audit-specification.md
+- [[Performance and Scalability]] - document - docs/security/audit-specification.md
+- [[Processing Activities Register]] - document - docs/security/audit-specification.md
+- [[Query API Specification]] - document - docs/security/audit-specification.md
+- [[Query Capabilities]] - document - docs/security/audit-specification.md
+- [[Query Response Format]] - document - docs/security/audit-specification.md
+- [[Real-Time Event Streaming]] - document - docs/security/audit-specification.md
+- [[Retention Policies]] - document - docs/security/audit-specification.md
+- [[SOX Compliance (Section 404)]] - document - docs/security/audit-specification.md
+- [[Security Levels Mapping]] - document - docs/security/audit-specification.md
+- [[Tier 1 Critical Security Events (7 Years)]] - document - docs/security/audit-specification.md
+- [[Tier 2 Operational Events (3 Years)]] - document - docs/security/audit-specification.md
+- [[Tier 3 Debug and Diagnostic Events (1 Year)]] - document - docs/security/audit-specification.md
+- [[Tier 4 High-Volume Events (90 Days)]] - document - docs/security/audit-specification.md
+- [[Tier-Based Retention Strategy]] - document - docs/security/audit-specification.md
+- [[audit-specification]] - document - docs/security/audit-specification.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,12 +56,3 @@ members: 43
 TABLE source_file, type FROM #community/Community_163
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-
-## Top bridge nodes
-- [[proxy_status.py]] - degree 4, connects to 2 communities
-- [[ProxyDashboard]] - degree 26, connects to 1 community

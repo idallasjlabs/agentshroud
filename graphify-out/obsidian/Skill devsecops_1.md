@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-devsecops/SKILL.md"
 type: "document"
-community: "hermes/skills/i-devsecops/SKILL.md"
+community: "Community 2127"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-devsecops/SKILLmd
+  - community/Community_2127
 ---
 
 # Skill: devsecops
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermesskillsi-devsecopsSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-devsecops/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2127

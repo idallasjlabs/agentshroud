@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 684"
 location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_684
 ---
 
 # HOST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Speaker Definitions_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_684

@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "rationale"
-community: "AgentShroud Changelog"
+community: "Community 616"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Changelog
+  - community/Community_616
 ---
 
 # Tailscale Funnel Exposure (supersedes on-device client)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Voice Gateway Service (STTTTS on marvin)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Changelog
+#graphify/rationale #graphify/EXTRACTED #community/Community_616

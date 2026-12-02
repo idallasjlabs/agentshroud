@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "rationale"
-community: "A2AProxy"
+community: "Community 43"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_43
 ---
 
 # Records what it was asked to forward; returns a canned response.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_StubForwarder_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

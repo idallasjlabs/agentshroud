@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/__init__.py"
 type: "rationale"
-community: "skills/__init__.py"
+community: "Community 2192"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/skills/__init__py
+  - community/Community_2192
 ---
 
 # AgentShroud skills package — manifest sync for skills/agents/MCP configs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[skills__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/skills/__init__py
+#graphify/rationale #graphify/EXTRACTED #community/Community_2192

@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "GroupRoleResolver"
+community: "Community 944"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/Community_944
 ---
 
 # GroupRole
 
 ## Connections
-- [[dot-can_use_high_risk()]] - `method` [EXTRACTED]
-- [[dot-get_all_roles()]] - `calls` [EXTRACTED]
-- [[dot-get_role()]] - `calls` [EXTRACTED]
-- [[dot-rank()]] - `method` [EXTRACTED]
-- [[dot-set_role()]] - `references` [EXTRACTED]
-- [[Enum_29]] - `inherits` [EXTRACTED]
+- [[.can_use_high_risk()]] - `method` [EXTRACTED]
+- [[.get_all_roles()]] - `calls` [EXTRACTED]
+- [[.get_role()]] - `calls` [EXTRACTED]
+- [[.rank()]] - `method` [EXTRACTED]
+- [[.set_role()]] - `references` [EXTRACTED]
+- [[Enum_25]] - `inherits` [EXTRACTED]
 - [[Per-group roles for Telegram group workspace members. Hierarchy (highest to…]] - `rationale_for` [EXTRACTED]
 - [[TestGroupRoleProperties]] - `uses` [INFERRED]
 - [[TestGroupRoleResolver]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[test_group_rbac.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/Community_944

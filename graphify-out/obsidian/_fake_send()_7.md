@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "asyncio"
+community: "Community 50"
 location: "L1752"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_50
 ---
 
 # _fake_send()
 
 ## Connections
-- [[dot-test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - `contains` [EXTRACTED]
+- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_50

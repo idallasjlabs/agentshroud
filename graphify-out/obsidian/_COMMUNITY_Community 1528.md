@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1528
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[hermes-cron-dedup.sh]] - code - docker/scripts/hermes-cron-dedup.sh
-- [[hermes-cron-dedup.sh script]] - code - docker/scripts/hermes-cron-dedup.sh
+- [[act()]] - code - scripts/launchd/install.sh
+- [[install.sh script]] - code - scripts/launchd/install.sh
+- [[install_agent()]] - code - scripts/launchd/install.sh
+- [[install_dev_crontab()]] - code - scripts/launchd/install.sh
+- [[launchdinstall.sh]] - code - scripts/launchd/install.sh
+- [[plist_label()]] - code - scripts/launchd/install.sh
+- [[say()]] - code - scripts/launchd/install.sh
 
 ## Live Query (requires Dataview plugin)
 

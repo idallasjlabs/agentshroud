@@ -1,18 +1,16 @@
 ---
-source_file: ".cursor/mcp.json"
+source_file: ""
 type: "code"
-community: ".cursor/mcp.json"
-location: "L1"
+community: "Community 57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cursor/mcpjson
+  - community/Community_57
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[safari_1]] - `requires_env` [EXTRACTED]
-- [[xmind_1]] - `requires_env` [EXTRACTED]
+- [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_57

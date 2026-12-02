@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # Any
@@ -21,4 +21,4 @@ tags:
 - [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
 - [[auth_ws_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

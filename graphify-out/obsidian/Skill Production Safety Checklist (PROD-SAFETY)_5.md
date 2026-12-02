@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ps.md"
+source_file: ".github/agents/i-ps.agent.md"
 type: "document"
-community: "Community 956"
-location: "L7"
+community: "Community 592"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/Community_592
 ---
 
 # Skill: Production Safety Checklist (PROD-SAFETY)
@@ -16,7 +16,7 @@ tags:
 - [[Invoke Before_5]] - `contains` [EXTRACTED]
 - [[Post-Deployment Verification_5]] - `contains` [EXTRACTED]
 - [[Pre-Deployment Checklist_5]] - `contains` [EXTRACTED]
-- [[Role_207]] - `contains` [EXTRACTED]
-- [[i-ps_3]] - `contains` [EXTRACTED]
+- [[Role_240]] - `contains` [EXTRACTED]
+- [[i-ps.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/Community_592

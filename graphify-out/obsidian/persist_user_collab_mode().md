@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "Community 13"
 location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/Community_13
 ---
 
 # persist_user_collab_mode()
 
 ## Connections
-- [[dot-test_persist_user_collab_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_persist_user_collab_mode_update()]] - `calls` [EXTRACTED]
+- [[.test_persist_user_collab_mode()]] - `calls` [EXTRACTED]
+- [[.test_persist_user_collab_mode_update()]] - `calls` [EXTRACTED]
 - [[Persist a per-user collab mode override set via the SOC dashboard. Stored under…]] - `rationale_for` [EXTRACTED]
 - [[_load_overrides()]] - `calls` [EXTRACTED]
 - [[_save_overrides()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_group_config.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/Community_13

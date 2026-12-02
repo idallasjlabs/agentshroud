@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 413
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Auto-Detection]] - document - docs/setup/setup-guide.md
-- [[Dashboard Access_1]] - document - docs/setup/setup-guide.md
-- [[Default Configuration]] - document - docs/setup/setup-guide.md
-- [[Development (local testing)]] - document - docs/setup/setup-guide.md
-- [[Health Check]] - document - docs/setup/setup-guide.md
-- [[Option A Docker (Most Common)]] - document - docs/setup/setup-guide.md
-- [[Option A macOS Keychain (Default — no software required)]] - document - docs/setup/setup-guide.md
-- [[Option B Linux (secret-tool  GNOME Keyring — Default on Linux)]] - document - docs/setup/setup-guide.md
-- [[Option B Podman (Red HatEnterprise)]] - document - docs/setup/setup-guide.md
-- [[Option C 1Password Service Account (Optional — Teams  Shared Credentials)]] - document - docs/setup/setup-guide.md
-- [[Option C Apple Containers (macOS 26+)]] - document - docs/setup/setup-guide.md
-- [[Option D Docker Secrets (Swarm Mode)]] - document - docs/setup/setup-guide.md
-- [[Option E Environment Variables (Development Only)]] - document - docs/setup/setup-guide.md
-- [[Production (background daemon)]] - document - docs/setup/setup-guide.md
-- [[Production with Restart Policy]] - document - docs/setup/setup-guide.md
-- [[Proxy Mode (Default)]] - document - docs/setup/setup-guide.md
-- [[Sidecar Mode]] - document - docs/setup/setup-guide.md
-- [[Step 1 Clone the Repository]] - document - docs/setup/setup-guide.md
-- [[Step 2 Choose Your Container Runtime]] - document - docs/setup/setup-guide.md
-- [[Step 3 Configure Secrets Management]] - document - docs/setup/setup-guide.md
-- [[Step 4 Choose Security Mode]] - document - docs/setup/setup-guide.md
-- [[Step 5 Configure Ports]] - document - docs/setup/setup-guide.md
-- [[Step 6 Deploy AgentShroud]] - document - docs/setup/setup-guide.md
-- [[Step 7 Verify Installation]] - document - docs/setup/setup-guide.md
-- [[Step-by-Step Installation]] - document - docs/setup/setup-guide.md
-- [[Test a Message]] - document - docs/setup/setup-guide.md
+- [[1. Summary]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[1. Summary line_8]] - document - reports/upgrade-2026-09-17.md
+- [[10. Jira — unavailable this run]] - document - reports/upgrade-2026-09-17.md
+- [[11. Verification evidence]] - document - reports/upgrade-2026-09-17.md
+- [[12. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-17.md
+- [[13. Rollback instructions]] - document - reports/upgrade-2026-09-17.md
+- [[14. Time spent]] - document - reports/upgrade-2026-09-17.md
+- [[2. Environment mapping_8]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[2. Environment mapping (discovered, not assumed)]] - document - reports/upgrade-2026-09-17.md
+- [[3. Dev handoff check (gating decision)]] - document - reports/upgrade-2026-09-17.md
+- [[3. Upgrade table_4]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[4. Preflight (prod, read-only)]] - document - reports/upgrade-2026-09-17.md
+- [[4. Security findings_6]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[5. Inventory — wrapped agents (mandatory script, cited)]] - document - reports/upgrade-2026-09-17.md
+- [[5. Verification evidence_7]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[6. Breaking changes  manual follow-ups_4]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[6. Preflighthygiene (git)]] - document - reports/upgrade-2026-09-17.md
+- [[7. Rollback instructions_5]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[8. Security findings table]] - document - reports/upgrade-2026-09-17.md
+- [[8. Time spent_5]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[9. Upgrade table]] - document - reports/upgrade-2026-09-17.md
+- [[AgentShroud Weekly Upgrade Report — 2026-08-30]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[Appendix first-pass abort evidence (0734–0826 ET, superseded)]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[Run history]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[Sunday Upgrade Report — 2026-09-17 (on-demand run, prod account)]] - document - reports/upgrade-2026-09-17.md
+- [[Sunday Upgrade Report — 2026-09-17 (prod, on-demand)]] - document - reports/upgrade-2026-09-17.md
+- [[upgrade-2026-08-30-20260830-2009]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,8 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 350]]
+- 4 edges to [[_COMMUNITY_Community 1188]]
+- 4 edges to [[_COMMUNITY_Community 506]]
+- 1 edge to [[_COMMUNITY_Community 503]]
+- 1 edge to [[_COMMUNITY_Community 681]]
 
 ## Top bridge nodes
-- [[Step-by-Step Installation]] - degree 8, connects to 1 community
-- [[Step 5 Configure Ports]] - degree 4, connects to 1 community
+- [[AgentShroud Weekly Upgrade Report — 2026-08-30]] - degree 19, connects to 2 communities
+- [[11. Verification evidence]] - degree 5, connects to 2 communities
+- [[Sunday Upgrade Report — 2026-09-17 (on-demand run, prod account)]] - degree 15, connects to 1 community
+- [[Sunday Upgrade Report — 2026-09-17 (prod, on-demand)]] - degree 15, connects to 1 community
+- [[13. Rollback instructions]] - degree 4, connects to 1 community

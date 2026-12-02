@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1837
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[calendar.js (iCloud CalDAV skill)]] - code - skills/custom/icloud/scripts/calendar.js
+- [[Active Projects]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[Key Facts_1]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[Pending Tasks]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[context]] - document - docker/config/openclaw/workspace/memory/context.md
 
 ## Live Query (requires Dataview plugin)
 

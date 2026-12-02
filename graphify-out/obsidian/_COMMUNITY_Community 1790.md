@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1790
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_expired_session_rejected()]] - code - gateway/tests/test_session_security.py
-- [[.test_unknown_session_rejected()]] - code - gateway/tests/test_session_security.py
-- [[.test_valid_session_accepted()]] - code - gateway/tests/test_session_security.py
-- [[.test_wrong_ip_rejected()]] - code - gateway/tests/test_session_security.py
-- [[.test_wrong_user_agent_rejected()]] - code - gateway/tests/test_session_security.py
-- [[TestSessionValidation]] - code - gateway/tests/test_session_security.py
+- [[cleanup()]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[err()_1]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[log()_7]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[test_sunday_upgrade_head_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[test_sunday_upgrade_head_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +20,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1790
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 477]]
-
-## Top bridge nodes
-- [[TestSessionValidation]] - degree 12, connects to 2 communities
-- [[.test_expired_session_rejected()]] - degree 2, connects to 1 community

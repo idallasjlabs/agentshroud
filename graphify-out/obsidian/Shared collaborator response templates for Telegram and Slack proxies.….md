@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "rationale"
-community: "telegram_proxy.py"
+community: "Community 13"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Community_13
 ---
 
 # Shared collaborator response templates for Telegram and Slack proxies.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[collaborator_responses.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

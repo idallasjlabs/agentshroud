@@ -1,34 +1,27 @@
 ---
 type: community
-members: 21
+members: 14
 ---
 
 # Community 953
 
-**Members:** 21 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Change Documentation_4]] - document - .omp/agents/i-ps.md
-- [[2. Testing Evidence_4]] - document - .omp/agents/i-ps.md
-- [[3. Backups & Rollback_4]] - document - .omp/agents/i-ps.md
-- [[4. Blast Radius_9]] - document - .omp/agents/i-ps.md
-- [[5. Observability_4]] - document - .omp/agents/i-ps.md
-- [[6. Security_4]] - document - .omp/agents/i-ps.md
-- [[7. Communication_4]] - document - .omp/agents/i-ps.md
-- [[8. Service Control Commands_4]] - document - .omp/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_4]] - document - .omp/agents/i-ps.md
-- [[If Something Goes Wrong_4]] - document - .omp/agents/i-ps.md
-- [[Immediate (0–15 min)_4]] - document - .omp/agents/i-ps.md
-- [[Invoke Before_4]] - document - .omp/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_4]] - document - .omp/agents/i-ps.md
-- [[Post-Deployment Verification_4]] - document - .omp/agents/i-ps.md
-- [[Pre-Deployment Checklist_4]] - document - .omp/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_4]] - document - .omp/agents/i-ps.md
-- [[Role_171]] - document - .omp/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_4]] - document - .omp/agents/i-ps.md
-- [[Sign-Off_4]] - document - .omp/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_4]] - document - .omp/agents/i-ps.md
-- [[i-ps_2]] - document - .omp/agents/i-ps.md
+- [[.test_downgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
+- [[.test_downgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
+- [[.test_full_workflow()]] - code - gateway/tests/test_version_routes.py
+- [[.test_get_available()]] - code - gateway/tests/test_version_routes.py
+- [[.test_get_current_version()]] - code - gateway/tests/test_version_routes.py
+- [[.test_get_history_empty()]] - code - gateway/tests/test_version_routes.py
+- [[.test_review_version()]] - code - gateway/tests/test_version_routes.py
+- [[.test_rollback_no_history()]] - code - gateway/tests/test_version_routes.py
+- [[.test_rollback_requires_approval()]] - code - gateway/tests/test_version_routes.py
+- [[.test_upgrade_dry_run()]] - code - gateway/tests/test_version_routes.py
+- [[.test_upgrade_invalid_version()]] - code - gateway/tests/test_version_routes.py
+- [[.test_upgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
+- [[.test_upgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
+- [[TestVersionRoutes]] - code - gateway/tests/test_version_routes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +29,9 @@ members: 21
 TABLE source_file, type FROM #community/Community_953
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[TestVersionRoutes]] - degree 14, connects to 1 community

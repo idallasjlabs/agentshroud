@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "start-agentshroud.sh"
+community: "Community 655"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/start-agentshroudsh
+  - community/Community_655
 ---
 
 # start-agentshroud.sh
@@ -31,4 +31,4 @@ tags:
 - [[op_proxy_read_with_retry()]] - `defines` [EXTRACTED]
 - [[start-agentshroud.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/start-agentshroudsh
+#graphify/code #graphify/EXTRACTED #community/Community_655

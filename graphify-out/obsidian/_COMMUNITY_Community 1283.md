@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1283
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Cloud & FinOps_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Content & Communication_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Core Development_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Data Operations_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Investigation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[MCP Tools_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Safety_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Reference_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[SecureClaw (Project-Specific)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Skills by Category_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[System Utilities_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow_9]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[BRAND]] - document - BRAND.md
+- [[CONTRIBUTING]] - document - CONTRIBUTING.md
+- [[Contact_1]] - document - docs/project/legal/TRADEMARK.md
+- [[SECURITY]] - document - SECURITY.md
+- [[Standard Footer]] - document - docs/project/legal/TRADEMARK.md
+- [[TRADEMARK]] - document - docs/project/legal/TRADEMARK.md
+- [[Trademark Details]] - document - docs/project/legal/TRADEMARK.md
+- [[Trademark Notice_2]] - document - docs/project/legal/TRADEMARK.md
+- [[Usage Guidelines_1]] - document - docs/project/legal/TRADEMARK.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 913]]
+- 1 edge to [[_COMMUNITY_Community 910]]
+- 1 edge to [[_COMMUNITY_Community 1289]]
 
 ## Top bridge nodes
-- [[Skills by Category_1]] - degree 12, connects to 1 community
+- [[CONTRIBUTING]] - degree 3, connects to 1 community
+- [[BRAND]] - degree 2, connects to 1 community
+- [[SECURITY]] - degree 2, connects to 1 community

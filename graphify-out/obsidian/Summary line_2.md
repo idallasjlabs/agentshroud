@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-25.md"
 type: "document"
-community: "Final report"
+community: "Community 1190"
 location: "L305"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Final_report
+  - community/Community_1190
 ---
 
 # Summary line
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Final report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Final_report
+#graphify/document #graphify/EXTRACTED #community/Community_1190

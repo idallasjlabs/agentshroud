@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1055
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Attack Teardowns How AgentShroud Stops RovoBlast and Cross-Turn Coordination Attacks]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[Honest gap]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[Part 1 — RovoBlast how AgentShroud's pipeline would have stopped it]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[Part 2 — Cross-turn correlation the differentiator, made concrete]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[What actually happened]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[What this document does NOT cover (explicitly out of scope here)]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[Where AgentShroud's pipeline breaks each stage]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
-- [[attack-teardowns-rovoblast-cross-turn]] - document - docs/papers/attack-teardowns-rovoblast-cross-turn.md
+- [[Build Stages]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Dockerfile — Gateway]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Dockerfile.gateway vault note]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Dockerfile.gateway]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Environment Variables Set]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Image Labels (OCI)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Pre-installed Tools]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Related Notes_15]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Runtime Command]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Security Hardening_2]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Stage 1 Builder (`python3.13-slim AS builder`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Stage 2 Runtime (`python3.13-slim`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +27,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1055
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 777]]
+
+## Top bridge nodes
+- [[Dockerfile — Gateway]] - degree 9, connects to 1 community

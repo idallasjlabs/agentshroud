@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1009
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Anti-Patterns to Flag]] - document - .agents/agents/i-bs.md
-- [[Brand Audit Checklist]] - document - .agents/agents/i-bs.md
-- [[Brand System Components]] - document - .agents/agents/i-bs.md
-- [[Color Token Definition]] - document - .agents/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce]] - document - .agents/agents/i-bs.md
-- [[Deck  Slide Master Rules]] - document - .agents/agents/i-bs.md
-- [[Dependencies]] - document - .agents/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)]] - document - .agents/agents/i-bs.md
-- [[File & Directory Conventions]] - document - .agents/agents/i-bs.md
-- [[HTML  CSS Brand Variables]] - document - .agents/agents/i-bs.md
-- [[Patterns by Output Type]] - document - .agents/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - document - .agents/agents/i-bs.md
-- [[Role_9]] - document - .agents/agents/i-bs.md
-- [[Rules]] - document - .agents/agents/i-bs.md
-- [[Skill Branding Specialist (BS)]] - document - .agents/agents/i-bs.md
-- [[Typography Scale]] - document - .agents/agents/i-bs.md
-- [[Validate contrast ratio]] - document - .agents/agents/i-bs.md
-- [[Voice & Tone Guide]] - document - .agents/agents/i-bs.md
-- [[i-bs]] - document - .agents/agents/i-bs.md
+- [[Approval Queue Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Connectivity Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Container Stability Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Debugging Commands]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Egress  Network Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[PII  Sanitization Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Prompt Injection Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Quick Diagnosis Flow]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Related Notes_12]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Security Module Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Startup Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Troubleshooting Matrix_1]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Troubleshooting Matrix]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,9 @@ members: 19
 TABLE source_file, type FROM #community/Community_1009
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Troubleshooting Matrix]] - degree 2, connects to 1 community

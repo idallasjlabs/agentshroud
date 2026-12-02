@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/atlas.md"
+source_file: ".agents/agents/atlas.md"
 type: "document"
-community: "Community 1186"
-location: "L123"
+community: "Community 732"
+location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1186
+  - community/Community_732
 ---
 
 # Coverage Types
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1186
+#graphify/document #graphify/EXTRACTED #community/Community_732

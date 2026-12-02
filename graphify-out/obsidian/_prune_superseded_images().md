@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "asb"
+community: "Community 968"
 location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asb
+  - community/Community_968
 ---
 
 # _prune_superseded_images()
@@ -15,4 +15,4 @@ tags:
 - [[_prune_docker()]] - `calls` [EXTRACTED]
 - [[asb]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asb
+#graphify/code #graphify/EXTRACTED #community/Community_968

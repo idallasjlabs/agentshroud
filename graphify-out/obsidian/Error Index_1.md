@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Error Index.md"
 type: "document"
-community: "Error Index"
+community: "Community 1228"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Error_Index
+  - community/Community_1228
 ---
 
 # Error Index
@@ -23,4 +23,4 @@ tags:
 - [[Related Notes_29]] - `contains` [EXTRACTED]
 - [[Startup Errors_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Error_Index
+#graphify/document #graphify/EXTRACTED #community/Community_1228

@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "rationale"
-community: "SCRUM-154: hung WebSocket client must not wedge the approval lock"
+community: "Community 2826"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SCRUM-154_hung_WebSocket_client_must_not_wedge_the_approval_lock
+  - community/Community_2826
 ---
 
 # SCRUM-154: hung WebSocket client must not wedge the approval lock
 
-#graphify/rationale #graphify/EXTRACTED #community/SCRUM-154_hung_WebSocket_client_must_not_wedge_the_approval_lock
+#graphify/rationale #graphify/EXTRACTED #community/Community_2826

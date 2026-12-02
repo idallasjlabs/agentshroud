@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "A2AProxy"
+community: "Community 180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_180
 ---
 
 # asyncio
@@ -15,4 +15,4 @@ tags:
 - [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `references` [EXTRACTED]
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_180

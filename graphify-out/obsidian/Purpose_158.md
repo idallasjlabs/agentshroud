@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-tdd/README.md"
 type: "document"
-community: "Test-Driven Development README"
+community: "Community 637"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Test-Driven_Development_README
+  - community/Community_637
 ---
 
 # Purpose
@@ -15,4 +15,4 @@ tags:
 - [[Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
 - [[Test-Driven Development README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README
+#graphify/document #graphify/EXTRACTED #community/Community_637

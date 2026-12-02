@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "NetworkValidator"
+community: "Community 57"
 location: "L534"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/Community_57
 ---
 
 # Get comprehensive network security report.
 
 ## Connections
-- [[dot-get_security_report()]] - `rationale_for` [EXTRACTED]
+- [[.get_security_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator
+#graphify/rationale #graphify/EXTRACTED #community/Community_57

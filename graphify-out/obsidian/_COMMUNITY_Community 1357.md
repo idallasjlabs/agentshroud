@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 1357
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AgentShroud — Vault Home]] - document - docs/vault/00 - START HERE/Home.md
-- [[Configuration & Infrastructure]] - document - docs/vault/00 - START HERE/Home.md
-- [[Diagrams]] - document - docs/vault/00 - START HERE/Home.md
-- [[Module Index]] - document - docs/vault/00 - START HERE/Home.md
-- [[Navigate This Vault]] - document - docs/vault/00 - START HERE/Home.md
-- [[Operations_1]] - document - docs/vault/00 - START HERE/Home.md
+- [[AGENTS]] - document - AGENTS.md
+- [[AGENTS.md — Codex CLI Guidance]] - document - AGENTS.md
+- [[Codex Configuration (.codexconfig.toml)]] - document - AGENTS.md
+- [[Codex Safe Refactor Role]] - concept - AGENTS.md
+- [[Codex Test Augmenter Role]] - concept - AGENTS.md
+- [[Codex Validation Runner Role]] - concept - AGENTS.md
+- [[Data Lakehouse Platform (GSDL)]] - concept - AGENTS.md
+- [[Guidance for ChatGPT Codex CLI when working in this repository.]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 971]]
+- 1 edge to [[_COMMUNITY_Community 1537]]
 
 ## Top bridge nodes
-- [[AgentShroud — Vault Home]] - degree 6, connects to 1 community
+- [[AGENTS.md — Codex CLI Guidance]] - degree 9, connects to 2 communities

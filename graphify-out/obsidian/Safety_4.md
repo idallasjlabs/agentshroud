@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pr.md"
+source_file: ".github/agents/i-pr.agent.md"
 type: "document"
-community: "Community 1960"
-location: "L36"
+community: "Community 1336"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1960
+  - community/Community_1336
 ---
 
 # Safety
 
 ## Connections
-- [[Content Requirements_4]] - `contains` [EXTRACTED]
+- [[Content Requirements_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1960
+#graphify/document #graphify/EXTRACTED #community/Community_1336

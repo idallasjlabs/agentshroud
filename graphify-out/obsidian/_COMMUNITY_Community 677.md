@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 677
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Alert Actions]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Configuration  Environment Variables_21]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Default Thresholds]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[EgressMonitor.check_anomalies(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[EgressMonitor.daily_summary(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[EgressMonitor.get_events(agent_id, channel)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[EgressMonitor.record(event)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Function Details_36]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Key Classes  Functions_39]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Purpose_157]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Related_43]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Responsibilities_41]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[egress_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
-- [[egress_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[.ompagentsi-pm]] - document - .omp/agents/i-pm.md
+- [[Assigning Work_6]] - document - .omp/agents/i-pm.md
+- [[CHANGELOG.md Updates_6]] - document - .omp/agents/i-pm.md
+- [[Continuity Files_6]] - document - .omp/agents/i-pm.md
+- [[Definition of Done (from CLAUDE.md)_6]] - document - .omp/agents/i-pm.md
+- [[Escalation_6]] - document - .omp/agents/i-pm.md
+- [[Known Risks_6]] - document - .omp/agents/i-pm.md
+- [[Project Roadmap_6]] - document - .omp/agents/i-pm.md
+- [[Quick Status (for chatTelegram)_6]] - document - .omp/agents/i-pm.md
+- [[README.md Updates_6]] - document - .omp/agents/i-pm.md
+- [[Risk Management_6]] - document - .omp/agents/i-pm.md
+- [[Role_266]] - document - .omp/agents/i-pm.md
+- [[Skill Project Management (PM)_6]] - document - .omp/agents/i-pm.md
+- [[Status Reporting_6]] - document - .omp/agents/i-pm.md
+- [[Task Coordination_6]] - document - .omp/agents/i-pm.md
+- [[Tracking Format_6]] - document - .omp/agents/i-pm.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_6]] - document - .omp/agents/i-pm.md
+- [[`session-notesCONTINUE.md` (always current)_6]] - document - .omp/agents/i-pm.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_6]] - document - .omp/agents/i-pm.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "LLMProxy"
+community: "Community 20"
 location: "L1729"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/Community_20
 ---
 
 # Scan request data for PII and injection across different provider formats.
 
 ## Connections
-- [[dot-_scan_request_data()]] - `rationale_for` [EXTRACTED]
+- [[._scan_request_data()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/LLMProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_20

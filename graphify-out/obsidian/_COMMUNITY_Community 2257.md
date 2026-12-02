@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill observability_2]] - document - .cursor/agents/i-observability.md
-- [[i-observability_1]] - document - .cursor/agents/i-observability.md
+- [[AgentShroud Web Management Portal.]] - rationale - gateway/web/__init__.py
+- [[web__init__.py]] - code - gateway/web/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

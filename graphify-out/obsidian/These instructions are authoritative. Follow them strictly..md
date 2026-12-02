@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "copilot-instructions.md"
+community: "Community 1514"
 location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/copilot-instructionsmd
+  - community/Community_1514
 ---
 
 # These instructions are authoritative. Follow them strictly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[copilot-instructions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/copilot-instructionsmd
+#graphify/document #graphify/EXTRACTED #community/Community_1514

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOutboundPipelineIntegration"
+community: "Community 52"
 location: "L830"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/Community_52
 ---
 
 # Timeout rewrites should apply to urlencoded Telegram payloads too.
 
 ## Connections
-- [[dot-test_timeout_error_is_sanitized_for_form_payload()]] - `rationale_for` [EXTRACTED]
+- [[.test_timeout_error_is_sanitized_for_form_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/rationale #graphify/EXTRACTED #community/Community_52

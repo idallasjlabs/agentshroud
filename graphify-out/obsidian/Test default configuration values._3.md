@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "TestEgressFilterConfig"
+community: "Community 619"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEgressFilterConfig
+  - community/Community_619
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[dot-test_default_config()_5]] - `rationale_for` [EXTRACTED]
+- [[.test_default_config()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEgressFilterConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_619

@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1579
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Session Prompt Generator]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[SubagentMonitor._log_event]] - code - gateway/security/subagent_monitor.py
+- [[SubagentMonitor.check_tool_usage]] - code - gateway/security/subagent_monitor.py
+- [[SubagentMonitor.deregister]] - code - gateway/security/subagent_monitor.py
+- [[SubagentMonitor.kill_agent]] - code - gateway/security/subagent_monitor.py
+- [[SubagentMonitor.kill_all]] - code - gateway/security/subagent_monitor.py
+- [[SubagentMonitor.register_spawn]] - code - gateway/security/subagent_monitor.py
 
 ## Live Query (requires Dataview plugin)
 

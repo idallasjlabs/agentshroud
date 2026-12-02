@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1088
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Migration Path (SSH → Distributed Node)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Step 1 Verify Option 1 Working]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Step 2 Install OpenClaw on Pi]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Step 3 Pair Nodes]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Step 4 Test Basic Communication]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Step 5 Migrate Workflows]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Step 6 Deprecate SSH (Optional)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Additional Patches]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Behavior]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patch 1 Main Agent as Default]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patch 2 Telegram Binding]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patch 3 Telegram Bot Token (if $TELEGRAM_BOT_TOKEN is set)]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Patches Applied]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Purpose_59]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Related Notes_17]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Usage_20]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Why Required]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[apply-patches.js_1]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[apply-patches.js]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 463]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Migration Path (SSH → Distributed Node)]] - degree 7, connects to 1 community
+- [[apply-patches.js]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "AgentRegistry"
+community: "Community 38"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/Community_38
 ---
 
 # Register a group-{chat_id} identity in AgentRegistry.
 
 ## Connections
-- [[dot-test_register_group_agent_identity()]] - `rationale_for` [EXTRACTED]
+- [[.test_register_group_agent_identity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

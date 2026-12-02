@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/slack/SKILL.md"
 type: "document"
-community: "Actions"
+community: "Community 728"
 location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Actions
+  - community/Community_728
 ---
 
 # Actions
@@ -26,4 +26,4 @@ tags:
 - [[Slack Actions]] - `contains` [EXTRACTED]
 - [[Unpin a message]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Actions
+#graphify/document #graphify/EXTRACTED #community/Community_728

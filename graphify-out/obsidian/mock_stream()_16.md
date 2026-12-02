@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "mock_stream"
+community: "Community 124"
 location: "L1353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/Community_124
 ---
 
 # mock_stream()
@@ -16,4 +16,4 @@ tags:
 - [[_sse_body()]] - `calls` [EXTRACTED]
 - [[test_ws_sentence_chunked_tts_calls_synthesize_per_sentence()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/Community_124

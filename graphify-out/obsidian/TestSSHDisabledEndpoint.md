@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 2"
 location: "L308"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PromptGuard
+  - community/Community_2
 ---
 
 # TestSSHDisabledEndpoint
 
 ## Connections
-- [[dot-disabled_client()]] - `method` [EXTRACTED]
-- [[dot-test_ssh_exec_disabled_returns_503()]] - `method` [EXTRACTED]
+- [[.disabled_client()]] - `method` [EXTRACTED]
+- [[.test_ssh_exec_disabled_returns_503()]] - `method` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[DataLedger]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[Test that SSH disabled returns 503 (Finding 12)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PromptGuard
+#graphify/code #graphify/INFERRED #community/Community_2

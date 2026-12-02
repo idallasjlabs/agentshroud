@@ -1,21 +1,21 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
+community: "Community 59"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # ReqwestTransport
 
 ## Connections
-- [[dot-new()_2]] - `method` [EXTRACTED]
-- [[dot-request()_4]] - `method` [EXTRACTED]
+- [[.new()_2]] - `method` [EXTRACTED]
+- [[.request()_4]] - `method` [EXTRACTED]
 - [[Client]] - `references` [EXTRACTED]
 - [[HttpTransport]] - `implements` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

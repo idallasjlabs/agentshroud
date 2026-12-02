@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1649
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Telegram Avatar]] - image - branding/social/telegram-avatar-512x512.png
+- [[Purpose_112]] - document - .agents/skills/sad/README.md
+- [[Related Skills_42]] - document - .agents/skills/sad/README.md
+- [[System Audit Documentation]] - document - .agents/skills/sad/README.md
+- [[Usage_52]] - document - .agents/skills/sad/README.md
+- [[sadREADME]] - document - .agents/skills/sad/README.md
 
 ## Live Query (requires Dataview plugin)
 

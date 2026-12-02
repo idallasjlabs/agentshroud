@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 0"
 location: "L125"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_0
 ---
 
 # Test PIISanitizer accepts and stores mode parameter.
 
 ## Connections
-- [[dot-test_pii_sanitizer_mode_param()]] - `rationale_for` [EXTRACTED]
+- [[.test_pii_sanitizer_mode_param()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

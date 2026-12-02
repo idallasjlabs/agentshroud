@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1529
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[patch-slack-sdk.sh]] - code - docker/scripts/patch-slack-sdk.sh
-- [[patch-slack-sdk.sh script]] - code - docker/scripts/patch-slack-sdk.sh
+- [[error()]] - code - scripts/security-scan.sh
+- [[info()]] - code - scripts/security-scan.sh
+- [[require_tool()]] - code - scripts/security-scan.sh
+- [[scriptssecurity-scan.sh]] - code - scripts/security-scan.sh
+- [[security-scan.sh script]] - code - scripts/security-scan.sh
+- [[success()]] - code - scripts/security-scan.sh
+- [[warn()_1]] - code - scripts/security-scan.sh
 
 ## Live Query (requires Dataview plugin)
 

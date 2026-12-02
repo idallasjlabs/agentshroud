@@ -1,18 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 1671"
-location: "L27"
+community: "Community 252"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1671
+  - community/Community_252
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
-- [[show_notes_5]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1671
+#graphify/document #graphify/EXTRACTED #community/Community_252

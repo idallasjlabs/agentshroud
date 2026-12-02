@@ -1,11 +1,11 @@
 ---
 source_file: "AGENTS.md"
 type: "rationale"
-community: "Claude Code — Primary development agent"
+community: "Community 1537"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Claude_Code__Primary_development_agent
+  - community/Community_1537
 ---
 
 # Codex Prime Directive: Not Primary Developer
@@ -14,4 +14,4 @@ tags:
 - [[AGENTS.md — Codex CLI Guidance]] - `references` [EXTRACTED]
 - [[Claude Code — Primary development agent]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Claude_Code__Primary_development_agent
+#graphify/rationale #graphify/EXTRACTED #community/Community_1537

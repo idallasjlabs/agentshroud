@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[llm_openai_chat_alias]] - code - gateway/ingest_api/main.py
+- [[dashboard_bridge.py (Hermes)]] - code - docker/bots/hermes/dashboard_bridge.py
 
 ## Live Query (requires Dataview plugin)
 

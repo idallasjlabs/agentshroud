@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2081"
+community: "Community 1766"
 location: "L373"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2081
+  - community/Community_1766
 ---
 
 # Data Engineering
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2081
+#graphify/document #graphify/EXTRACTED #community/Community_1766

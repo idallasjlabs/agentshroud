@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "Community 32"
 location: "L115"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/HTTPConnectProxy
+  - community/Community_32
 ---
 
 # _open_conn()
@@ -17,4 +17,4 @@ tags:
 - [[test_keepalive_set_on_both_tunnel_ends()]] - `indirect_call` [INFERRED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/HTTPConnectProxy
+#graphify/code #graphify/INFERRED #community/Community_32

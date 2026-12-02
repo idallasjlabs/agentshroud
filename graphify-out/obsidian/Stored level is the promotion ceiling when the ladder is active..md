@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "rationale"
-community: "ProgressiveTrustConfig"
+community: "Community 58"
 location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/Community_58
 ---
 
 # Stored level is the promotion ceiling when the ladder is active.
 
 ## Connections
-- [[dot-test_get_trust_respects_stored_ceiling()]] - `rationale_for` [EXTRACTED]
+- [[.test_get_trust_respects_stored_ceiling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_58

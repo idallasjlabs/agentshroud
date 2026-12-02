@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1190
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[_RETRY_TEST()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_SPACE()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_bounce()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_enforce_for()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_guard_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_hc()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_head_check()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_lock_try()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_mk()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_render_build()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_up_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_ver_verdict()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_wait_result()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[check()_10]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[hc_run()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[test_colima_and_sdk_patch_fallback_resolution.sh]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-25.md
+- [[Environment mapping (discovered this session)]] - document - reports/upgrade-2026-09-25.md
+- [[Final report]] - document - reports/upgrade-2026-09-25.md
+- [[Rollback instructions (dev)]] - document - reports/upgrade-2026-09-25.md
+- [[Security findings]] - document - reports/upgrade-2026-09-25.md
+- [[Summary line_2]] - document - reports/upgrade-2026-09-25.md
+- [[Time spent]] - document - reports/upgrade-2026-09-25.md
+- [[Updated summary line]] - document - reports/upgrade-2026-09-25.md
+- [[Upgrade table]] - document - reports/upgrade-2026-09-25.md
+- [[Verification evidence]] - document - reports/upgrade-2026-09-25.md
+- [[§0c Follow-up session — 1100 ET, closing the §3§4§5 gaps]] - document - reports/upgrade-2026-09-25.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,9 @@ members: 17
 TABLE source_file, type FROM #community/Community_1190
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 108]]
+
+## Top bridge nodes
+- [[Final report]] - degree 10, connects to 1 community

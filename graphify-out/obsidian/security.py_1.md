@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
 type: "document"
-community: "security.py"
+community: "Community 933"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/securitypy
+  - community/Community_933
 ---
 
 # security.py
@@ -21,4 +21,4 @@ tags:
 - [[Security Feature Registry]] - `contains` [EXTRACTED]
 - [[security.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/securitypy
+#graphify/document #graphify/EXTRACTED #community/Community_933

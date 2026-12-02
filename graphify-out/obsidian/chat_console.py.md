@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/chat_console.py"
 type: "code"
-community: "chat_console.py"
+community: "Community 1129"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chat_consolepy
+  - community/Community_1129
 ---
 
 # chat_console.py
@@ -20,4 +20,4 @@ tags:
 - [[print_help()]] - `contains` [EXTRACTED]
 - [[send_message()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chat_consolepy
+#graphify/code #graphify/EXTRACTED #community/Community_1129

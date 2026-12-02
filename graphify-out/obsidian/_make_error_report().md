@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_daily_cve_report.py"
+community: "Community 754"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_daily_cve_reportpy
+  - community/Community_754
 ---
 
 # _make_error_report()
 
 ## Connections
-- [[dot-test_error_report_shows_error_message()]] - `calls` [EXTRACTED]
-- [[dot-test_trivy_error_still_sends_error_report()]] - `calls` [EXTRACTED]
+- [[.test_error_report_shows_error_message()]] - `calls` [EXTRACTED]
+- [[.test_trivy_error_still_sends_error_report()]] - `calls` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/Community_754

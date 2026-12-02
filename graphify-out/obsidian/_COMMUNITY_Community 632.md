@@ -1,28 +1,33 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 632
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Check A — Substantive change on the losing side_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Check B — Tied to a real ticket_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Check C — Still broken at HEAD (not self-healed)_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Guardrails_6]] - document - .agents/skills/i-ab/SKILL.md
-- [[Invocation Forms_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Jira  PR Comment Format_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Role_44]] - document - .agents/skills/i-ab/SKILL.md
-- [[SKILL_9]] - document - .agents/skills/i-ab/SKILL.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Step 1 — Verify the script exists_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Step 2 — Determine the target_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Step 3 — Run the audit script_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Step 4 — Triage each finding_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Step 5 — Classify findings_1]] - document - .agents/skills/i-ab/SKILL.md
-- [[Step 6 — Output the report_1]] - document - .agents/skills/i-ab/SKILL.md
+- [[.create_skill()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[.setUp()_2]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[.tearDown()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[.test_allows_nested_regular_files()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[.test_packages_normal_files()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[.test_rejects_symlink_directory()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[.test_rejects_symlink_to_external_file()]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[Basic validation of a skill]] - rationale - skills/openclaw/skill-creator/scripts/quick_validate.py
+- [[Package a skill folder into a .skill file. Args skill_path Path to the skill…]] - rationale - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[Quick validation script for skills - minimal version]] - rationale - skills/openclaw/skill-creator/scripts/quick_validate.py
+- [[Regression tests for skill packaging security behavior.]] - rationale - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[Skill Packager - Creates a distributable .skill file of a skill folder Usage…]] - rationale - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[TestCase]] - code
+- [[TestPackageSkillSecurity]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[main()_31]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[package_skill()]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[package_skill.py]] - code - skills/openclaw/skill-creator/scripts/package_skill.py
+- [[quick_validate.py]] - code - skills/openclaw/skill-creator/scripts/quick_validate.py
+- [[test_package_skill.py]] - code - skills/openclaw/skill-creator/scripts/test_package_skill.py
+- [[validate_skill()]] - code - skills/openclaw/skill-creator/scripts/quick_validate.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +35,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_632
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-
-## Top bridge nodes
-- [[Skill Audit Branch (AB) — Merge Regression Detection_1]] - degree 12, connects to 1 community

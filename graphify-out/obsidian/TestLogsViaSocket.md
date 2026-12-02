@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "_patch_http_connection"
+community: "Community 15"
 location: "L696"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_http_connection
+  - community/Community_15
 ---
 
 # TestLogsViaSocket
 
 ## Connections
-- [[dot-test_exception_returns_empty()]] - `method` [EXTRACTED]
-- [[dot-test_non_200_returns_empty()]] - `method` [EXTRACTED]
-- [[dot-test_parses_multiplexed_frames()]] - `method` [EXTRACTED]
-- [[dot-test_tail_limit_applied()]] - `method` [EXTRACTED]
+- [[.test_exception_returns_empty()]] - `method` [EXTRACTED]
+- [[.test_non_200_returns_empty()]] - `method` [EXTRACTED]
+- [[.test_parses_multiplexed_frames()]] - `method` [EXTRACTED]
+- [[.test_tail_limit_applied()]] - `method` [EXTRACTED]
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_http_connection
+#graphify/code #graphify/EXTRACTED #community/Community_15

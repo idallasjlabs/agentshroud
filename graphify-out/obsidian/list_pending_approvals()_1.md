@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "make_event"
+community: "Community 1"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_1
 ---
 
 # list_pending_approvals()
@@ -18,4 +18,4 @@ tags:
 - [[approval.py]] - `contains` [EXTRACTED]
 - [[get_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_1

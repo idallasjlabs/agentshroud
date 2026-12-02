@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "daily_cve_report.py"
+community: "Community 342"
 location: "L360"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/Community_342
 ---
 
 # Send a message via Telegram Bot API. Returns True on success. ``text`` is…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_send_telegram()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_342

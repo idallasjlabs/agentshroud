@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 2043
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[._hash_content()]] - code - gateway/ingest_api/ledger.py
-- [[.record()]] - code - gateway/ingest_api/ledger.py
-- [[Create a new ledger entry          Args             source Source identifier (]] - rationale - gateway/ingest_api/ledger.py
-- [[SHA-256 hash of content string          Args             content Text to hash]] - rationale - gateway/ingest_api/ledger.py
+- [[Quick start_4]] - document - skills/openclaw/nano-pdf/SKILL.md
+- [[nano-pdf]] - document - skills/openclaw/nano-pdf/SKILL.md
+- [[nano-pdfSKILL]] - document - skills/openclaw/nano-pdf/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,12 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2043
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 254]]
-
-## Top bridge nodes
-- [[.record()]] - degree 5, connects to 3 communities
-- [[._hash_content()]] - degree 3, connects to 1 community

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2193
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Role & Restrictions]] - document - .github/COPILOT_CLI_SETUP.md
-- [[What Copilot CLI CAN Do (in this repo)]] - document - .github/COPILOT_CLI_SETUP.md
-- [[What Copilot CLI CANNOT Do (in this repo)]] - document - .github/COPILOT_CLI_SETUP.md
+- [[AgentShroud SOC — Shared Command Layer (SCL) for v0.9.0. Provides the socv1…]] - rationale - gateway/soc/__init__.py
+- [[soc__init__.py]] - code - gateway/soc/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_2193
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1992]]
-
-## Top bridge nodes
-- [[Role & Restrictions]] - degree 3, connects to 1 community

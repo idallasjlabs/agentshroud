@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sre_4]] - document - .omp/agents/i-sre.md
-- [[i-sre_2]] - document - .omp/agents/i-sre.md
+- [[.ompagentsi-ci]] - document - .omp/agents/i-ci.md
+- [[Skill ci_5]] - document - .omp/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

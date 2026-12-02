@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[SKILL_42]] - document - .agents/skills/i-prod-safety/SKILL.md
-- [[Skill Production Safety (PROD-SAFETY)_1]] - document - .agents/skills/i-prod-safety/SKILL.md
+- [[Skill devsecops_4]] - document - .github/agents/i-devsecops.agent.md
+- [[i-devsecops.agent]] - document - .github/agents/i-devsecops.agent.md
 
 ## Live Query (requires Dataview plugin)
 

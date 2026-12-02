@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "main.rs"
+community: "Community 59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # Display
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CollabMode]] - `implements` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

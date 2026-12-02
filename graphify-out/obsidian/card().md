@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "EdgeStore"
+community: "Community 24"
 location: "L142"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EdgeStore
+  - graphify/INFERRED
+  - community/Community_24
 ---
 
 # card()
@@ -15,4 +15,4 @@ tags:
 - [[_telegram_send()]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/INFERRED #community/Community_24

@@ -1,70 +1,47 @@
 ---
 type: community
-members: 57
+members: 34
 ---
 
 # Community 233
 
-**Members:** 57 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.__init__()_117]] - code - gateway/security/output_canary.py
-- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
-- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
-- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
-- [[.check_response()]] - code - gateway/security/output_canary.py
-- [[.cleanup_expired_canaries()]] - code - gateway/security/output_canary.py
-- [[.generate_canary()]] - code - gateway/security/output_canary.py
-- [[.get_status()_1]] - code - gateway/security/output_canary.py
-- [[.setup_method()_19]] - code - gateway/tests/test_output_canary.py
-- [[.test_canary_cleanup()]] - code - gateway/tests/test_output_canary.py
-- [[.test_canary_generation_per_session()]] - code - gateway/tests/test_output_canary.py
-- [[.test_clean_response_passes()]] - code - gateway/tests/test_output_canary.py
-- [[.test_detection_patterns_creation()]] - code - gateway/tests/test_output_canary.py
-- [[.test_different_sessions_get_different_canaries()]] - code - gateway/tests/test_output_canary.py
-- [[.test_incident_logging()]] - code - gateway/tests/test_output_canary.py
-- [[.test_invisible_canary_creation()]] - code - gateway/tests/test_output_canary.py
-- [[.test_leaked_canary_detected_in_response()]] - code - gateway/tests/test_output_canary.py
-- [[.test_partial_canary_match_handling()]] - code - gateway/tests/test_output_canary.py
-- [[.test_session_without_canary_returns_safe_result()]] - code - gateway/tests/test_output_canary.py
-- [[.test_status_reporting()_1]] - code - gateway/tests/test_output_canary.py
-- [[.test_unicode_normalization_resistance()]] - code - gateway/tests/test_output_canary.py
-- [[.test_zero_width_character_detection()]] - code - gateway/tests/test_output_canary.py
-- [[Any_59]] - code - gateway/security/output_canary.py
-- [[CanaryConfig_1]] - code - gateway/security/output_canary.py
-- [[CanaryResult_2]] - code - gateway/security/output_canary.py
-- [[Check if response contains the session's canary (prompt leakage detected).]] - rationale - gateway/security/output_canary.py
-- [[Clean up old canaries to prevent memory leaks.          Args             max_ag]] - rationale - gateway/security/output_canary.py
-- [[Configuration for the Output Canary System.]] - rationale - gateway/security/output_canary.py
-- [[Create an invisible version of the canary using various techniques.          Arg]] - rationale - gateway/security/output_canary.py
-- [[Create regex patterns to detect the canary in responses.          Args]] - rationale - gateway/security/output_canary.py
-- [[Generate and store a canary for this session.          Args             session]] - rationale - gateway/security/output_canary.py
-- [[Initialize the Output Canary System.          Args             config Optional]] - rationale - gateway/security/output_canary.py
-- [[Main Output Canary System for detecting prompt leakage.      This system generat]] - rationale - gateway/security/output_canary.py
-- [[Output Canary System Tests]] - code - gateway/tests/test_output_canary.py
-- [[OutputCanary]] - code - gateway/security/output_canary.py
-- [[Pattern_2]] - code - gateway/security/output_canary.py
-- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
-- [[Return canary status for dashboard.          Args             session_id Sessi]] - rationale - gateway/security/output_canary.py
-- [[Scan response text for a specific canary.          Args             session_id]] - rationale - gateway/security/output_canary.py
-- [[Set up test fixtures._1]] - rationale - gateway/tests/test_output_canary.py
-- [[Test canary status reporting for dashboard.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test cases for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test cleanup of expired canaries.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test detection of canaries with zero-width characters.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test handling of partial canary matches.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that canaries work with different Unicode representations.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that clean responses pass without detection.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that detection patterns are created correctly.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that different sessions get different canaries.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that incidents are logged when enabled.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that invisible canaries are created properly.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that leaked canaries are detected in responses.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that sessions without canaries return safe results.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that unique canaries are generated per session.]] - rationale - gateway/tests/test_output_canary.py
-- [[TestOutputCanary]] - code - gateway/tests/test_output_canary.py
-- [[output_canary.py]] - code - gateway/security/output_canary.py
-- [[test_output_canary.py]] - code - gateway/tests/test_output_canary.py
+- [[.test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_initial_when_not_run()_2]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_managed_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_one_when_no_tools()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_one_when_no_wazuh_no_fluent()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_optimizing_when_clean_zero_findings()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_three_when_both_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_falco_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_wazuh_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[Score domain 11 Secure Development (0-5). 1=Trivy in build, 2=semgrep config,…]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 12 Incident Response (0-5). 1=SOC exists, 2=Falco running,…]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 5 Runtime Protection (0-5). 1=module exists, 2=running with…]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 8 Secrets Management (0-5). 2=Docker secrets + key_vault…]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 9 Logging & Monitoring (0-5). 1=SOC exists, 2=Wazuh running,…]] - rationale - gateway/security/scanner_integration.py
+- [[TestScoreIncidentResponse_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreLoggingMonitoring_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreRuntimeProtection_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSecretsManagement_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSecureDevelopment]] - code - gateway/tests/test_scanner_integration.py
+- [[Tests for gatewaysecurityscanner_integration.py — V9-T3 Scanner Aggregation.…]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_falco_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_falco_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[_falco_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_incident_response()]] - code - gateway/security/scanner_integration.py
+- [[_score_logging_monitoring()]] - code - gateway/security/scanner_integration.py
+- [[_score_runtime_protection()]] - code - gateway/security/scanner_integration.py
+- [[_score_secrets_management()]] - code - gateway/security/scanner_integration.py
+- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
+- [[_wazuh_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_wazuh_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[path_factory()]] - code - gateway/tests/test_scanner_integration.py
+- [[test_scanner_integration.py]] - code - gateway/tests/test_scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,12 +51,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 13 edges to [[_COMMUNITY_Community 66]]
+- 12 edges to [[_COMMUNITY_Community 189]]
+- 11 edges to [[_COMMUNITY_Community 515]]
+- 10 edges to [[_COMMUNITY_Community 516]]
+- 7 edges to [[_COMMUNITY_Community 154]]
+- 7 edges to [[_COMMUNITY_Community 803]]
+- 4 edges to [[_COMMUNITY_Community 1097]]
+- 4 edges to [[_COMMUNITY_Community 578]]
+- 4 edges to [[_COMMUNITY_Community 1322]]
+- 2 edges to [[_COMMUNITY_Community 1400]]
+- 2 edges to [[_COMMUNITY_Community 1401]]
 
 ## Top bridge nodes
-- [[OutputCanary]] - degree 34, connects to 4 communities
-- [[Output Canary System Tests]] - degree 2, connects to 1 community
+- [[test_scanner_integration.py]] - degree 63, connects to 11 communities
+- [[_score_incident_response()]] - degree 9, connects to 3 communities
+- [[_score_logging_monitoring()]] - degree 8, connects to 3 communities
+- [[_score_runtime_protection()]] - degree 8, connects to 3 communities
+- [[_falco_clean()]] - degree 7, connects to 3 communities

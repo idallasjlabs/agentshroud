@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "EnvelopeSigner"
+community: "Community 122"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/Community_122
 ---
 
 # EnvelopeSigner
 
 ## Connections
-- [[dot-__init__()_206]] - `references` [EXTRACTED]
-- [[dot-__init__()_209]] - `method` [EXTRACTED]
-- [[dot-_compute_signature()]] - `method` [EXTRACTED]
-- [[dot-sign()]] - `method` [EXTRACTED]
-- [[dot-test_different_keys_fail_verification()]] - `calls` [EXTRACTED]
-- [[dot-test_different_signers_same_key_verify()]] - `calls` [EXTRACTED]
-- [[dot-test_outbound_response_is_signed_and_verifiable()]] - `calls` [EXTRACTED]
-- [[dot-verify()]] - `method` [EXTRACTED]
-- [[dot-wrap_system_prompt()]] - `method` [EXTRACTED]
-- [[dot-wrap_tool_result()]] - `method` [EXTRACTED]
+- [[.__init__()_205]] - `references` [EXTRACTED]
+- [[.__init__()_208]] - `method` [EXTRACTED]
+- [[._compute_signature()]] - `method` [EXTRACTED]
+- [[.sign()]] - `method` [EXTRACTED]
+- [[.test_different_keys_fail_verification()]] - `calls` [EXTRACTED]
+- [[.test_different_signers_same_key_verify()]] - `calls` [EXTRACTED]
+- [[.test_outbound_response_is_signed_and_verifiable()]] - `calls` [EXTRACTED]
+- [[.verify()]] - `method` [EXTRACTED]
+- [[.wrap_system_prompt()]] - `method` [EXTRACTED]
+- [[.wrap_tool_result()]] - `method` [EXTRACTED]
 - [[HermesDelegate]] - `uses` [INFERRED]
 - [[Signs and verifies InstructionEnvelopes. Usage signer = EnvelopeSigner() env…]] - `rationale_for` [EXTRACTED]
 - [[TestEnvelopeSigner]] - `uses` [INFERRED]
@@ -47,4 +47,4 @@ tags:
 - [[unwrap_untrusted()]] - `references` [EXTRACTED]
 - [[wrap_untrusted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/Community_122

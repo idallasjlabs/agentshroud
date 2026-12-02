@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2184
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_67]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[README_72]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[Related Skills_88]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[Usage_90]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[.verify_chain()_2]] - code - gateway/proxy/pipeline.py
+- [[Verify the integrity of the retained hash-chain window. When the bounded window…]] - rationale - gateway/proxy/pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - degree 5, connects to 1 community
+- [[.verify_chain()_2]] - degree 2, connects to 1 community

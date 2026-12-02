@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2097
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CVE Triage — Gaps & Development Plan (OpenClaw)]] - document - docs/security/cve-triage-gaps.md
-- [[Gap detail (development plan)]] - document - docs/security/cve-triage-gaps.md
-- [[Gap themes]] - document - docs/security/cve-triage-gaps.md
-- [[Resulting status breakdown]] - document - docs/security/cve-triage-gaps.md
-- [[cve-triage-gaps]] - document - docs/security/cve-triage-gaps.md
+- [[Jira Weekly Review]] - document - docker/config/hermes/cron/prompts/jira-weekly-review.txt
+- [[SCRUM-81 (Jira weekly review ticket)]] - concept - docker/config/hermes/cron/prompts/jira-weekly-review.txt
 
 ## Live Query (requires Dataview plugin)
 

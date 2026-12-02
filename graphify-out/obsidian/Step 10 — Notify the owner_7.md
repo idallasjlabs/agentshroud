@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-odev.agent.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Community 832"
-location: "L314"
+community: "Community 473"
+location: "L311"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_832
+  - community/Community_473
 ---
 
 # Step 10 — Notify the owner
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_832
+#graphify/document #graphify/EXTRACTED #community/Community_473

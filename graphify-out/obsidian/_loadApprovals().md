@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 917"
+community: "Community 42"
 location: "L1576"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_917
+  - community/Community_42
 ---
 
 # _loadApprovals()
 
 ## Connections
+- [[_ago()]] - `calls` [EXTRACTED]
 - [[_esc()_1]] - `calls` [EXTRACTED]
 - [[_get()]] - `calls` [EXTRACTED]
 - [[_setText()]] - `calls` [EXTRACTED]
-- [[soc.js]] - `contains` [EXTRACTED]
+- [[soc.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_917
+#graphify/code #graphify/EXTRACTED #community/Community_42

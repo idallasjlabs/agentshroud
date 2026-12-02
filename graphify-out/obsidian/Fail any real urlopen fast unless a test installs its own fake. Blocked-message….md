@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "test_telegram_proxy_inbound.py"
+community: "Community 323"
 location: "L47"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_inboundpy
+  - community/Community_323
 ---
 
 # Fail any real urlopen fast unless a test installs its own fake. Blocked-message…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_no_real_telegram_network()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_323

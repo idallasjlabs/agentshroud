@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/cron/prompts/collaborator-daily-digest.txt"
 type: "document"
-community: "Report Delivery Format Instructions"
+community: "Community 536"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Report_Delivery_Format_Instructions
+  - community/Community_536
 ---
 
 # Collaborator Daily Digest Cron Prompt
@@ -15,4 +15,4 @@ tags:
 - [[Contributor Log Read Path (gateway-data primary, memory fallback)]] - `shares_data_with` [EXTRACTED]
 - [[Report Delivery Format Instructions]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Report_Delivery_Format_Instructions
+#graphify/document #graphify/EXTRACTED #community/Community_536

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_api_contract_fuzz.py"
+community: "Community 1164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_api_contract_fuzzpy
+  - community/Community_1164
 ---
 
 # parametrize
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[test_endpoint_survives_adversarial_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/Community_1164

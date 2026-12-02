@@ -1,18 +1,18 @@
 ---
 source_file: ".agents/agents/i-sec.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
+community: "Community 972"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Community_972
 ---
 
 # Skill: Security Review (SEC)
 
 ## Connections
-- [[dot-agentsagentsi-sec]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-sec]] - `contains` [EXTRACTED]
 - [[Anti-Patterns to Flag]] - `contains` [EXTRACTED]
 - [[Core Principle]] - `contains` [EXTRACTED]
 - [[Output Format_11]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[SecureClaw-Specific Threat Model]] - `contains` [EXTRACTED]
 - [[Verification Commands]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Community_972

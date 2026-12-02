@@ -1,18 +1,18 @@
 ---
 source_file: "skills/openclaw/nano-pdf/SKILL.md"
 type: "document"
-community: "nano-pdf"
+community: "Community 2043"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/nano-pdf
+  - community/Community_2043
 ---
 
 # nano-pdf
 
 ## Connections
-- [[Quick start_7]] - `contains` [EXTRACTED]
+- [[Quick start_4]] - `contains` [EXTRACTED]
 - [[nano-pdfSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/nano-pdf
+#graphify/document #graphify/EXTRACTED #community/Community_2043

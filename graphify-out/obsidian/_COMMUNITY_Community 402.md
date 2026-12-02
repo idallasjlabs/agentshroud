@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 402
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_1]] - code - .github/mcp.json
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_1]] - code - .github/mcp.json
-- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_1]] - code - .github/mcp.json
-- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_1]] - code - .github/mcp.json
-- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_1]] - code - .github/mcp.json
-- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_1]] - code - .github/mcp.json
-- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_1]] - code - .github/mcp.json
-- [[opthomebrewbinnpx_1]] - code - .github/mcp.json
-- [[PATH_1]] - code - .github/mcp.json
-- [[atlassian-agentshroud_1]] - code - .github/mcp.json
-- [[atlassian-idallasj_1]] - code - .github/mcp.json
-- [[autoOpenFile_1]] - code - .github/mcp.json
-- [[devonthink_1]] - code - .github/mcp.json
-- [[github_1]] - code - .github/mcp.json
-- [[github-agentshroud_1]] - code - .github/mcp.json
-- [[github-idallasj_1]] - code - .github/mcp.json
-- [[home-assistant_1]] - code - .github/mcp.json
-- [[mcp.json_1]] - code - .github/mcp.json
-- [[outputPath_1]] - code - .github/mcp.json
-- [[safari_1]] - code - .github/mcp.json
-- [[safari-mcp_1]] - code - .github/mcp.json
-- [[xmind_1]] - code - .github/mcp.json
-- [[xmind-generator-mcp_1]] - code - .github/mcp.json
+- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_no_pipeline_falls_back_to_direct_sanitizer()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_outbound_blocked_replaces_text()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_allows_owner_through()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_inbound_called_with_skip_context_guard()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_outbound_called_for_send_message()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_send_message_draft_also_runs_outbound_filtering()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[Build a TelegramAPIProxy with mocked RBAC and rate limiter. RBACConfig and…]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[Integration tests SecurityPipeline wired into TelegramAPIProxy message paths.…]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineBlocked]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_proxy()_3]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_update()_2]] - code - gateway/tests/test_telegram_pipeline.py
+- [[asyncio_68]] - code
+- [[fake_forward()_3]] - code - gateway/tests/test_telegram_pipeline.py
+- [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +42,17 @@ members: 23
 TABLE source_file, type FROM #community/Community_402
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 512]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+
+## Top bridge nodes
+- [[test_telegram_pipeline.py]] - degree 18, connects to 4 communities
+- [[_make_pipeline_result()]] - degree 9, connects to 2 communities
+- [[_make_proxy()_3]] - degree 12, connects to 1 community
+- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - degree 7, connects to 1 community
+- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - degree 7, connects to 1 community

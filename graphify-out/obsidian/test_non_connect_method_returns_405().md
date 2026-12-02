@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_http_proxy.py"
+community: "Community 69"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/Community_69
 ---
 
 # test_non_connect_method_returns_405()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_81]] - `references` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_69

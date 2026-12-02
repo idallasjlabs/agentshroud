@@ -1,30 +1,30 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 94"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/WebProxy
+  - community/Community_94
 ---
 
 # WebProxy
 
 ## Connections
-- [[dot-__init__()_158]] - `references` [EXTRACTED]
-- [[dot-__init__()_57]] - `method` [EXTRACTED]
-- [[dot-_audit()]] - `method` [EXTRACTED]
-- [[dot-allowlist_proxy()]] - `calls` [EXTRACTED]
-- [[dot-check_request()]] - `method` [EXTRACTED]
-- [[dot-get_stats()]] - `method` [EXTRACTED]
-- [[dot-scan_response()_1]] - `method` [EXTRACTED]
-- [[dot-setUp()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_denylist()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
-- [[dot-test_different_domains_independent()]] - `calls` [EXTRACTED]
-- [[dot-test_no_audit_chain_no_crash()]] - `calls` [EXTRACTED]
-- [[dot-test_rate_limit_blocks_excess()]] - `calls` [EXTRACTED]
+- [[.__init__()_157]] - `references` [EXTRACTED]
+- [[.__init__()_56]] - `method` [EXTRACTED]
+- [[._audit()]] - `method` [EXTRACTED]
+- [[.allowlist_proxy()]] - `calls` [EXTRACTED]
+- [[.check_request()]] - `method` [EXTRACTED]
+- [[.get_stats()]] - `method` [EXTRACTED]
+- [[.scan_response()_1]] - `method` [EXTRACTED]
+- [[.setUp()]] - `calls` [EXTRACTED]
+- [[.test_custom_denylist()]] - `calls` [EXTRACTED]
+- [[.test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
+- [[.test_different_domains_independent()]] - `calls` [EXTRACTED]
+- [[.test_no_audit_chain_no_crash()]] - `calls` [EXTRACTED]
+- [[.test_rate_limit_blocks_excess()]] - `calls` [EXTRACTED]
 - [[BrowserSecurityGuard]] - `uses` [INFERRED]
 - [[DNSFilter]] - `uses` [INFERRED]
 - [[DNSFilterConfig]] - `uses` [INFERRED]
@@ -64,4 +64,4 @@ tags:
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/WebProxy
+#graphify/code #graphify/INFERRED #community/Community_94

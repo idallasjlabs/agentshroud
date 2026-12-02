@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2418
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Legacy 'Protected by AgentShroud' wording should normalize to canonical protecte]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[AgentShroud Logo — GlowLight Variant]] - image - branding/agentshroud-logo-light-bg.png
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2418
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 845]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 626]]
-
-## Top bridge nodes
-- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - degree 4, connects to 3 communities

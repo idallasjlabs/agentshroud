@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "docs/README.md"
+community: "Community 508"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docs/READMEmd
+  - community/Community_508
 ---
 
 # TELEGRAM_SETUP.md
@@ -17,4 +17,4 @@ tags:
 - [[Telegram Bot Setup for OpenClaw]] - `contains` [EXTRACTED]
 - [[docsREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docs/READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_508

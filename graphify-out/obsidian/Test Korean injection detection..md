@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "rationale"
-community: "TestMultilingualInjection"
+community: "Community 210"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultilingualInjection
+  - community/Community_210
 ---
 
 # Test Korean injection detection.
 
 ## Connections
-- [[dot-test_tier1_korean_injection()]] - `rationale_for` [EXTRACTED]
+- [[.test_tier1_korean_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultilingualInjection
+#graphify/rationale #graphify/EXTRACTED #community/Community_210

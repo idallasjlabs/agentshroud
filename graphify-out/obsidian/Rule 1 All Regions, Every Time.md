@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
 type: "document"
-community: "AWS Cloud Management & FinOps Agent"
+community: "Community 264"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/Community_264
 ---
 
 # Rule 1: All Regions, Every Time
 
 ## Connections
-- [[Operating Rules (Non-Negotiable)_7]] - `contains` [EXTRACTED]
+- [[Operating Rules (Non-Negotiable)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_264

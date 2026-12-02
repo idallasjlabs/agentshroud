@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1472
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_139]] - document - docker/config/openclaw/skills/i-agile/SKILL.md
-- [[Skill agile_7]] - document - docker/config/openclaw/skills/i-agile/SKILL.md
+- [[AgentShroud Post-v1.0.0 Roadmap]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Apple Platform Integration]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Apple Watch Support]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Control Center Widget (iPhone + macOS)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Implementation Notes]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Push Notifications (iPhone + Mac + Apple Watch)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[ROADMAP-POST-v1.0]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
 
 ## Live Query (requires Dataview plugin)
 

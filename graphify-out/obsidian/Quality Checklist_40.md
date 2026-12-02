@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/hermes.md"
+source_file: "docker/config/openclaw/skills/i-oracle/SKILL.md"
 type: "document"
-community: "Community 1995"
-location: "L72"
+community: "Community 1379"
+location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1995
+  - community/Community_1379
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1995
+#graphify/document #graphify/EXTRACTED #community/Community_1379

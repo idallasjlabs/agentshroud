@@ -1,62 +1,93 @@
 ---
 type: community
-members: 49
+members: 80
 ---
 
 # Community 47
 
-**Members:** 49 nodes
+**Members:** 80 nodes
 
 ## Members
-- [[.__init__()_176]] - code - gateway/tests/test_forward_stream.py
-- [[.process_inbound()_5]] - code - gateway/tests/test_forward_stream.py
-- [[.process_outbound()_5]] - code - gateway/tests/test_forward_stream.py
-- [[.process_outbound()_6]] - code - gateway/tests/test_forward_stream.py
-- [[2-sentence sliding window over `sentences` each window (previous +     current,]] - rationale - gateway/ingest_api/routes/forward.py
-- [[AgentTarget_2]] - code - gateway/ingest_api/routes/forward.py
-- [[Buffer streamed text deltas and yield each complete sentence as soon as     its]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Build a mock app_state whose router streams `sentences_out` as raw     text delt]] - rationale - gateway/tests/test_forward_stream.py
-- [[Mock pipeline that blocks any window containing the word 'secret'.]] - rationale - gateway/tests/test_forward_stream.py
-- [[Mock pipeline whose process_outbound returns the window text unchanged     — ver]] - rationale - gateway/tests/test_forward_stream.py
-- [[Resolve the outbound trust level for `request`, shared by the blocking     and s]] - rationale - gateway/ingest_api/routes/forward.py
-- [[Sliding-window sentinel-joined security filter for streaming voice pipeline]] - concept - gateway/tests/test_forward_stream.py
-- [[_BlockingPipeline]] - code - gateway/tests/test_forward_stream.py
-- [[_PassthroughPipeline]] - code - gateway/tests/test_forward_stream.py
-- [[_aiter()]] - code - gateway/tests/test_forward_stream.py
-- [[_filtered_sentence_stream()]] - code - gateway/ingest_api/routes/forward.py
-- [[_make_stream_app_state()]] - code - gateway/tests/test_forward_stream.py
-- [[_parse_sse_events()]] - code - gateway/tests/test_forward_stream.py
-- [[_post_stream()]] - code - gateway/tests/test_forward_stream.py
-- [[_request()]] - code - gateway/tests/test_forward_stream.py
-- [[_resolve_user_trust_level()]] - code - gateway/ingest_api/routes/forward.py
-- [[_sentences_from_deltas()]] - code - gateway/ingest_api/routes/forward.py
-- [[_target()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_redaction_applies_to_released_sentence()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_releases_sentences_in_order()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_single_sentence_flushed_alone()]] - code - gateway/tests/test_forward_stream.py
-- [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream.py]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_503_when_no_pipeline_configured()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_drops_credential_bearing_sentence()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_emits_sentence_events_then_done()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_forward_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_ledger_failure_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_records_ledger_entry_with_full_assembled_text()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_rejects_non_openai_compat_target()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_returns_early_response_when_queued_for_approval()]] - code - gateway/tests/test_forward_stream.py
-- [[test_forward_stream_unexpected_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_no_trust_info_for_target_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_no_trust_manager_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_non_owner_user_id_does_not_upgrade()]] - code - gateway/tests/test_forward_stream.py
-- [[test_resolve_trust_level_owner_user_id_upgrades_to_full()]] - code - gateway/tests/test_forward_stream.py
-- [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
-- [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - code - gateway/tests/test_forward_stream.py
-- [[test_sentences_from_deltas_single_delta_full_sentence()]] - code - gateway/tests/test_forward_stream.py
-- [[test_sentences_from_deltas_splits_on_boundaries()]] - code - gateway/tests/test_forward_stream.py
+- [[.__init__()_176]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[._event_fan_out()]] - code - gateway/soc/websocket.py
+- [[._handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
+- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
+- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
+- [[._send_event()]] - code - gateway/soc/websocket.py
+- [[.run()_4]] - code - gateway/soc/websocket.py
+- [[.subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_command_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_command_message_updates_subscription()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_construction()]] - code - gateway/tests/test_soc_models.py
+- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_honours_edge_subscription()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_import()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_keepalive_breaks_on_construction_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_severity_enum_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_string_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[Any_41]] - code
+- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
+- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
+- [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
+- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
+- [[SOC unified WebSocket stream — wssoc. Replaces the 5 separate ws endpoints…]] - rationale - gateway/soc/websocket.py
+- [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
+- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
+- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestEdgeEventOverWebSocket]] - code - gateway/tests/test_soc_edge.py
+- [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestMapSeverity]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
+- [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
+- [[Tests for gatewaysocwebsocket.py — SOCWebSocketHandler unit tests.]] - rationale - gateway/tests/test_soc_websocket.py
+- [[WSEvent]] - code - gateway/soc/models.py
+- [[WSEventType]] - code - gateway/soc/models.py
+- [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
+- [[_on_event()]] - code - gateway/soc/websocket.py
+- [[_send()_1]] - code - gateway/tests/test_soc_edge.py
+- [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[boom()_5]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[fragile()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[parametrize_13]] - code
+- [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
+- [[websocket.py]] - code - gateway/soc/websocket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,16 +97,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 2154]]
-- 8 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 325]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 5]]
+- 10 edges to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 101]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[test_forward_stream.py]] - degree 41, connects to 3 communities
-- [[_make_stream_app_state()]] - degree 14, connects to 2 communities
-- [[_PassthroughPipeline]] - degree 12, connects to 2 communities
-- [[_BlockingPipeline]] - degree 8, connects to 2 communities
-- [[test_forward_stream_ledger_failure_still_emits_done_event()]] - degree 6, connects to 2 communities
+- [[websocket.py]] - degree 18, connects to 6 communities
+- [[_coerce_to_ws_event()]] - degree 26, connects to 4 communities
+- [[SOCWebSocketHandler]] - degree 24, connects to 3 communities
+- [[WSEventType]] - degree 15, connects to 3 communities
+- [[WSEvent]] - degree 15, connects to 2 communities

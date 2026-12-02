@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1076
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Dialogue Adaptations_3]] - document - .github/agents/i-socrates.agent.md
-- [[Dialogue Techniques_3]] - document - .github/agents/i-socrates.agent.md
-- [[EXPERT_3]] - document - .github/agents/i-socrates.agent.md
-- [[ElevenLabs v3 Audio Tags_3]] - document - .github/agents/i-socrates.agent.md
-- [[Episode Closing (Mandatory for OKE)_3]] - document - .github/agents/i-socrates.agent.md
-- [[Expert Persona_3]] - document - .github/agents/i-socrates.agent.md
-- [[HOST_3]] - document - .github/agents/i-socrates.agent.md
-- [[Input Requirements_38]] - document - .github/agents/i-socrates.agent.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_3]] - document - .github/agents/i-socrates.agent.md
-- [[Output Format_55]] - document - .github/agents/i-socrates.agent.md
-- [[Persona_30]] - document - .github/agents/i-socrates.agent.md
-- [[Quality Checklist_34]] - document - .github/agents/i-socrates.agent.md
-- [[Role_141]] - document - .github/agents/i-socrates.agent.md
-- [[Socrates — Dialogue Architect_4]] - document - .github/agents/i-socrates.agent.md
-- [[Speaker Definitions_3]] - document - .github/agents/i-socrates.agent.md
-- [[System Prompt_30]] - document - .github/agents/i-socrates.agent.md
-- [[User Prompt Template_14]] - document - .github/agents/i-socrates.agent.md
-- [[i-socrates.agent]] - document - .github/agents/i-socrates.agent.md
+- [[1. Owner & Governance Context]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[2. Project]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[3. Prime Directive]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[4. Development Rules (TDD)]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[5. Language & Tooling Standards]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[6. Runtime Environment (CRITICAL)]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[7. SSH Development Workflow]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[8. Agent Orchestration]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[9. Repository Guardrails]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[9. Skill Lookup]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[DEVELOPER]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[DEVELOPER.md — Development Context for AgentShroud]] - document - docker/config/openclaw/workspace/DEVELOPER.md
 
 ## Live Query (requires Dataview plugin)
 

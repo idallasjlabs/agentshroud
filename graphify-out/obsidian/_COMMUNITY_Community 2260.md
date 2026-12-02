@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sdlc_2]] - document - .cursor/agents/i-sdlc.md
-- [[i-sdlc_1]] - document - .cursor/agents/i-sdlc.md
+- [[Skill agile_5]] - document - .github/agents/i-agile.agent.md
+- [[i-agile.agent]] - document - .github/agents/i-agile.agent.md
 
 ## Live Query (requires Dataview plugin)
 

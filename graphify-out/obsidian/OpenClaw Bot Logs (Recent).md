@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/VERIFICATION_RESULTS.md"
 type: "document"
-community: "Phase 3A/3B Implementation Verification Results"
+community: "Community 451"
 location: "L105"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_3A/3B_Implementation_Verification_Results
+  - community/Community_451
 ---
 
 # OpenClaw Bot Logs (Recent)
 
 ## Connections
-- [[Container Status_1]] - `contains` [EXTRACTED]
+- [[Container Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_3A/3B_Implementation_Verification_Results
+#graphify/document #graphify/EXTRACTED #community/Community_451

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Important Notes"
+community: "Community 1475"
 location: "L1621"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Important_Notes
+  - community/Community_1475
 ---
 
 # Important Notes
@@ -20,4 +20,4 @@ tags:
 - [[Power Supply]] - `contains` [EXTRACTED]
 - [[Security Hardening Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Important_Notes
+#graphify/document #graphify/EXTRACTED #community/Community_1475

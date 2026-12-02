@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_req"
+community: "Community 249"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/Community_249
 ---
 
 # TestContextGuard
 
 ## Connections
-- [[dot-test_critical_attack_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_guard_exception_fails_closed()]] - `method` [EXTRACTED]
-- [[dot-test_low_severity_not_blocking()]] - `method` [EXTRACTED]
-- [[dot-test_owner_bypass()_2]] - `method` [EXTRACTED]
-- [[dot-test_repetition_attack_not_blocking()]] - `method` [EXTRACTED]
+- [[.test_critical_attack_blocked()]] - `method` [EXTRACTED]
+- [[.test_guard_exception_fails_closed()]] - `method` [EXTRACTED]
+- [[.test_low_severity_not_blocking()]] - `method` [EXTRACTED]
+- [[.test_owner_bypass()_2]] - `method` [EXTRACTED]
+- [[.test_repetition_attack_not_blocking()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/Community_249

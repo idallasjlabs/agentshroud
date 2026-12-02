@@ -1,29 +1,37 @@
 ---
 type: community
-members: 16
+members: 24
 ---
 
 # Community 502
 
-**Members:** 16 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[APPLE-SERVICES-SETUP]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[BOT_DEVELOPMENT_TEAM_RPI_SETUP]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Bot Identity Separation (Separate Accounts)]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
-- [[Current Setup (CORRECT)]] - document - docs/setup/IMESSAGE_FIX.md
-- [[GOOGLE-CALENDAR-QUICK-SETUP]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
-- [[GOOGLE-SERVICES-SETUP]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[ICLOUD-SERVICES-SETUP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[IMESSAGE_FIX]] - document - docs/setup/IMESSAGE_FIX.md
-- [[Next Steps_5]] - document - docs/setup/IMESSAGE_FIX.md
-- [[Option 1 Grant Automation Permission (REQUIRED)]] - document - docs/setup/IMESSAGE_FIX.md
-- [[Option 2 Check if Messages.app is Signed In]] - document - docs/setup/IMESSAGE_FIX.md
-- [[Status_10]] - document - docs/setup/IMESSAGE_FIX.md
-- [[The Fix]] - document - docs/setup/IMESSAGE_FIX.md
-- [[The Problem_1]] - document - docs/setup/IMESSAGE_FIX.md
-- [[Verification_18]] - document - docs/setup/IMESSAGE_FIX.md
-- [[iMessage Integration Fix - Using imsg + imessage-exporter]] - document - docs/setup/IMESSAGE_FIX.md
+- [[Export HermesOpenClaw's own persisted Telegram conversation history to JSONL.…]] - rationale - scripts/export-bot-conversations.py
+- [[Export full Telegram chat history with a contactbot to JSONL. Requirements…]] - rationale - scripts/export-telegram-history.py
+- [[OpenClaw message content is a list of blocks (texttool_usetool_result...);…]] - rationale - scripts/export-bot-conversations.py
+- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…_1]] - rationale - scripts/export-bot-conversations.py
+- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…_2]] - rationale - scripts/export-telegram-history.py
+- [[Path_52]] - code
+- [[Path_53]] - code
+- [[Read a file out of a container via `exec cat` rather than `docker cp` — on this…]] - rationale - scripts/export-bot-conversations.py
+- [[Why exec cat replaced docker cp for reading container files]] - rationale - scripts/export-bot-conversations.py
+- [[_docker_read_file()]] - code - scripts/export-bot-conversations.py
+- [[_extract_text()]] - code - scripts/export-bot-conversations.py
+- [[_parse_since()_1]] - code - scripts/export-bot-conversations.py
+- [[_parse_since()_2]] - code - scripts/export-telegram-history.py
+- [[_require_env()]] - code - scripts/export-telegram-history.py
+- [[_serialize()]] - code - scripts/export-telegram-history.py
+- [[datetime_6]] - code
+- [[datetime_7]] - code
+- [[export()]] - code - scripts/export-telegram-history.py
+- [[export-bot-conversations.py]] - code - scripts/export-bot-conversations.py
+- [[export-telegram-history.py]] - code - scripts/export-telegram-history.py
+- [[export_hermes()]] - code - scripts/export-bot-conversations.py
+- [[export_openclaw()]] - code - scripts/export-bot-conversations.py
+- [[main()_35]] - code - scripts/export-bot-conversations.py
+- [[main()_36]] - code - scripts/export-telegram-history.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 364]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Community 1016]]
-- 1 edge to [[_COMMUNITY_Community 348]]
-- 1 edge to [[_COMMUNITY_Community 571]]
-- 1 edge to [[_COMMUNITY_Community 285]]
-- 1 edge to [[_COMMUNITY_Community 349]]
+- 2 edges to [[_COMMUNITY_Community 1186]]
+- 1 edge to [[_COMMUNITY_Community 258]]
 
 ## Top bridge nodes
-- [[BOT_DEVELOPMENT_TEAM_RPI_SETUP]] - degree 4, connects to 2 communities
-- [[APPLE-SERVICES-SETUP]] - degree 4, connects to 1 community
-- [[GOOGLE-SERVICES-SETUP]] - degree 3, connects to 1 community
-- [[ICLOUD-SERVICES-SETUP]] - degree 3, connects to 1 community
-- [[GOOGLE-CALENDAR-QUICK-SETUP]] - degree 2, connects to 1 community
+- [[export_openclaw()]] - degree 7, connects to 1 community
+- [[_parse_since()_1]] - degree 6, connects to 1 community
+- [[_parse_since()_2]] - degree 6, connects to 1 community

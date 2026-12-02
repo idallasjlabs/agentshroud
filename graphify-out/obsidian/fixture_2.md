@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "Community 1324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_1324
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_1324

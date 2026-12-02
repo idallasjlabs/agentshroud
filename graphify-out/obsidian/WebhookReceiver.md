@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 432"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_432
 ---
 
 # WebhookReceiver
 
 ## Connections
-- [[dot-__init__()_87]] - `method` [EXTRACTED]
-- [[dot-_can_create_directory()]] - `method` [EXTRACTED]
-- [[dot-_extract_message()]] - `method` [EXTRACTED]
-- [[dot-_extract_user_id()_1]] - `method` [EXTRACTED]
-- [[dot-_extract_username()]] - `method` [EXTRACTED]
-- [[dot-_prepare_session_payload()]] - `method` [EXTRACTED]
-- [[dot-_replace_message()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_5]] - `method` [EXTRACTED]
-- [[dot-process_webhook()]] - `method` [EXTRACTED]
-- [[dot-test_webhook_conversation_logging()]] - `calls` [EXTRACTED]
-- [[dot-test_webhook_session_context_injection()]] - `calls` [EXTRACTED]
-- [[dot-test_webhook_user_id_extraction()]] - `calls` [EXTRACTED]
+- [[.__init__()_86]] - `method` [EXTRACTED]
+- [[._can_create_directory()]] - `method` [EXTRACTED]
+- [[._extract_message()]] - `method` [EXTRACTED]
+- [[._extract_user_id()_1]] - `method` [EXTRACTED]
+- [[._extract_username()]] - `method` [EXTRACTED]
+- [[._prepare_session_payload()]] - `method` [EXTRACTED]
+- [[._replace_message()]] - `method` [EXTRACTED]
+- [[.get_stats()_5]] - `method` [EXTRACTED]
+- [[.process_webhook()]] - `method` [EXTRACTED]
+- [[.test_webhook_conversation_logging()]] - `calls` [EXTRACTED]
+- [[.test_webhook_session_context_injection()]] - `calls` [EXTRACTED]
+- [[.test_webhook_user_id_extraction()]] - `calls` [EXTRACTED]
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[Receives webhooks and routes them through the security pipeline. In production,…]] - `rationale_for` [EXTRACTED]
 - [[TestWebhookReceiverIntegration]] - `uses` [INFERRED]
@@ -43,4 +43,4 @@ tags:
 - [[test_webhook_strips_pii()]] - `uses` [INFERRED]
 - [[webhook_receiver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_432

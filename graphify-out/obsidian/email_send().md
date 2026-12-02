@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "ForwardRequest"
+community: "Community 14"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_14
 ---
 
 # email_send()
@@ -24,4 +24,4 @@ tags:
 - [[forward.py]] - `contains` [EXTRACTED]
 - [[post_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_14

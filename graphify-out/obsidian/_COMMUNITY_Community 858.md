@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 858
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ADR-007-zero-config-security]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[ADR-007 Zero-Config Security (docker-compose up = fully secured)]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Auto-Configuration Features]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Configuration Hierarchy]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Consequences_6]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Context_7]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Decision_8]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Mitigation_3]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Negative Consequences_5]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Positive Consequences_5]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Status_6]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
+- [[API Endpoints (`gatewayingest_apimain.py`)]] - document - docs/ssh-capability.md
+- [[Approval-Required Commands]] - document - docs/ssh-capability.md
+- [[Architecture_10]] - document - docs/ssh-capability.md
+- [[Auto-Approved Commands]] - document - docs/ssh-capability.md
+- [[Components_1]] - document - docs/ssh-capability.md
+- [[Denied Commands]] - document - docs/ssh-capability.md
+- [[Overview_26]] - document - docs/ssh-capability.md
+- [[Request Flow]] - document - docs/ssh-capability.md
+- [[RequestResponse Models (`gatewayingest_apimodels.py`)]] - document - docs/ssh-capability.md
+- [[SSH Capability Architecture Document]] - document - docs/ssh-capability.md
+- [[SSH Capability — Architecture Document]] - document - docs/ssh-capability.md
+- [[SSHProxy Controlled Remote Command Execution via Gateway API]] - concept - docs/ssh-capability.md
+- [[Security Layers]] - document - docs/ssh-capability.md
+- [[`SSHConfig`  `SSHHostConfig` (`gatewayingest_apissh_config.py`)]] - document - docs/ssh-capability.md
+- [[`SSHProxy` (`gatewayssh_proxyproxy.py`)]] - document - docs/ssh-capability.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +30,9 @@ members: 11
 TABLE source_file, type FROM #community/Community_858
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1084]]
+
+## Top bridge nodes
+- [[SSHProxy Controlled Remote Command Execution via Gateway API]] - degree 2, connects to 1 community

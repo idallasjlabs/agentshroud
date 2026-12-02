@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill cd_4]] - document - .omp/agents/i-cd.md
-- [[i-cd_2]] - document - .omp/agents/i-cd.md
+- [[Skill Production Safety (PROD-SAFETY)_3]] - document - .github/agents/i-prod-safety.agent.md
+- [[i-prod-safety.agent]] - document - .github/agents/i-prod-safety.agent.md
 
 ## Live Query (requires Dataview plugin)
 

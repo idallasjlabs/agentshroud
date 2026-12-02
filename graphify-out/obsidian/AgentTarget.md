@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # AgentTarget
 
 ## Connections
-- [[dot-_build_forward_payload()]] - `references` [EXTRACTED]
-- [[dot-forward_to_agent()]] - `references` [EXTRACTED]
-- [[dot-forward_to_agent_stream()]] - `references` [EXTRACTED]
-- [[dot-health_check()_4]] - `references` [EXTRACTED]
-- [[dot-list_targets()]] - `references` [EXTRACTED]
-- [[dot-resolve_target()]] - `references` [EXTRACTED]
-- [[dot-test_agent_id_propagated_for_hermes()]] - `calls` [EXTRACTED]
-- [[dot-test_agent_id_propagated_for_openclaw()]] - `calls` [EXTRACTED]
-- [[dot-test_blocked_outbound_replaced_with_policy_notice()]] - `calls` [EXTRACTED]
-- [[dot-test_default_not_used_in_pipeline()]] - `calls` [EXTRACTED]
+- [[._build_forward_payload()]] - `references` [EXTRACTED]
+- [[.forward_to_agent()]] - `references` [EXTRACTED]
+- [[.forward_to_agent_stream()]] - `references` [EXTRACTED]
+- [[.health_check()_4]] - `references` [EXTRACTED]
+- [[.list_targets()]] - `references` [EXTRACTED]
+- [[.resolve_target()]] - `references` [EXTRACTED]
+- [[.test_agent_id_propagated_for_hermes()]] - `calls` [EXTRACTED]
+- [[.test_agent_id_propagated_for_openclaw()]] - `calls` [EXTRACTED]
+- [[.test_blocked_outbound_replaced_with_policy_notice()]] - `calls` [EXTRACTED]
+- [[.test_default_not_used_in_pipeline()]] - `calls` [EXTRACTED]
 - [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[Downstream agent target]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
@@ -66,4 +66,4 @@ tags:
 - [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `uses` [INFERRED]
 - [[test_stream_yields_content_deltas_in_order()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

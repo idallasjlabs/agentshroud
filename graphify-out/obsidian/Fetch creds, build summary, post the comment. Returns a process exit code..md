@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "rationale"
-community: "jira_weekly_review.py"
+community: "Community 296"
 location: "L282"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/jira_weekly_reviewpy
+  - community/Community_296
 ---
 
 # Fetch creds, build summary, post the comment. Returns a process exit code.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/jira_weekly_reviewpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_296

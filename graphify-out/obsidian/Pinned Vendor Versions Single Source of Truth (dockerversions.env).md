@@ -1,11 +1,11 @@
 ---
 source_file: ".github/workflows/update-cve-page.yml"
 type: "rationale"
-community: "AgentShroud™ Security Policy"
+community: "Community 913"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Policy
+  - community/Community_913
 ---
 
 # Pinned Vendor Versions Single Source of Truth (docker/versions.env)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Daily CVE Sync + Page Update Workflow]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Policy
+#graphify/rationale #graphify/EXTRACTED #community/Community_913

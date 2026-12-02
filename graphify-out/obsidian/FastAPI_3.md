@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "FastAPI"
+community: "Community 1735"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FastAPI
+  - community/Community_1735
 ---
 
 # FastAPI
@@ -16,6 +16,6 @@ tags:
 - [[Purpose_93]] - `contains` [EXTRACTED]
 - [[Related Notes_66]] - `contains` [EXTRACTED]
 - [[Where Used_4]] - `contains` [EXTRACTED]
-- [[fastapi_4]] - `contains` [EXTRACTED]
+- [[fastapi]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FastAPI
+#graphify/document #graphify/EXTRACTED #community/Community_1735

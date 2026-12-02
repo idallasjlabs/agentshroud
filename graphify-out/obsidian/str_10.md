@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "SubagentMonitor"
+community: "Community 74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/Community_74
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SubagentEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_74

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 2"
 location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_2
 ---
 
 # TestConfigurationLoading
 
 ## Connections
-- [[dot-test_config_with_tool_result_pii()]] - `method` [EXTRACTED]
+- [[.test_config_with_tool_result_pii()]] - `method` [EXTRACTED]
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[Test configuration loading and validation]] - `rationale_for` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_2

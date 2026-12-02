@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "AuditEvent"
+community: "Community 541"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditEvent
+  - community/Community_541
 ---
 
 # Generate a unique event ID based on timestamp + random.
 
 ## Connections
-- [[dot-_generate_event_id()]] - `rationale_for` [EXTRACTED]
+- [[._generate_event_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditEvent
+#graphify/rationale #graphify/EXTRACTED #community/Community_541

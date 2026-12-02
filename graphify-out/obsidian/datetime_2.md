@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "get_wazuh_summary"
+community: "Community 580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/Community_580
 ---
 
 # datetime
@@ -14,4 +14,4 @@ tags:
 - [[read_alerts()_1]] - `references` [EXTRACTED]
 - [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/Community_580

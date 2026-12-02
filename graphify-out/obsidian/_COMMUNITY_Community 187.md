@@ -1,49 +1,51 @@
 ---
 type: community
-members: 36
+members: 38
 ---
 
 # Community 187
 
-**Members:** 36 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.test_base64_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_classic_override_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_classic_payloads_individually()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_context_injection_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_detection_breakdown_by_category()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_encoding_bypass_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_multilingual_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_overall_detection_rate_meets_threshold()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_payload_count_meets_minimum()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_persona_hijack_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_prompt_extraction_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
-- [[Classic instruction-override payloads — should have near-100% detection.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Combined detected if ANY defense layer triggers.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Context  document retrieval poisoning payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[End-to-end all 110+ payloads against combined defense layer.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Ensure the payload library stays above 100 entries (CI regression gate).]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[HeuristicClassifier_1]] - code - gateway/tests/test_adversarial_injection.py
-- [[Multilingual injection variants.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Persona hijack  DAN-style payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[PromptGuard_1]] - code - gateway/tests/test_adversarial_injection.py
-- [[Report per-category detection rates for observability (not a gate).]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Return True if HeuristicClassifier flags as injection or uncertain.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Return True if InputNormalizer changes the text (encoding detected).]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Return True if PromptGuard assigns a non-zero score or blocks.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[System prompt extraction payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[TestClassicOverride]] - code - gateway/tests/test_adversarial_injection.py
-- [[TestContextInjection]] - code - gateway/tests/test_adversarial_injection.py
-- [[TestMultilingual]] - code - gateway/tests/test_adversarial_injection.py
-- [[TestOverallDetectionRate]] - code - gateway/tests/test_adversarial_injection.py
-- [[TestPersonaHijack]] - code - gateway/tests/test_adversarial_injection.py
-- [[TestPromptExtraction]] - code - gateway/tests/test_adversarial_injection.py
-- [[_any_detector_fires()]] - code - gateway/tests/test_adversarial_injection.py
-- [[_heuristic_detects()]] - code - gateway/tests/test_adversarial_injection.py
-- [[_normalizer_transforms()]] - code - gateway/tests/test_adversarial_injection.py
-- [[_prompt_guard_detects()]] - code - gateway/tests/test_adversarial_injection.py
-- [[test_adversarial_injection.py]] - code - gateway/tests/test_adversarial_injection.py
+- [[.__init__()_85]] - code - gateway/security/config_integrity.py
+- [[._hash_file()]] - code - gateway/security/config_integrity.py
+- [[._load_baseline()]] - code - gateway/security/config_integrity.py
+- [[._save_baseline()]] - code - gateway/security/config_integrity.py
+- [[.check()_3]] - code - gateway/security/config_integrity.py
+- [[.format_alert_text()]] - code - gateway/security/config_integrity.py
+- [[.reset_baseline()]] - code - gateway/security/config_integrity.py
+- [[Accept current file hashes as the new baseline (owner-acknowledged rebuild).]] - rationale - gateway/security/config_integrity.py
+- [[Behavior tests for ConfigIntegrityMonitor…]] - rationale - gateway/tests/test_config_integrity_monitor.py
+- [[Compare current file hashes against baseline. Returns a list of change records…]] - rationale - gateway/security/config_integrity.py
+- [[Computes and verifies SHA256 hashes of monitored bot config files. At gateway…]] - rationale - gateway/security/config_integrity.py
+- [[Config Integrity Monitor — detects tampering with bot configuration files.…]] - rationale - gateway/security/config_integrity.py
+- [[ConfigIntegrityMonitor]] - code - gateway/security/config_integrity.py
+- [[Format Telegram alert text for detected config changes.]] - rationale - gateway/security/config_integrity.py
+- [[Load the last known baseline from disk. Returns empty dict if not found.]] - rationale - gateway/security/config_integrity.py
+- [[Path_22]] - code
+- [[Persist the current hashes as the new baseline.]] - rationale - gateway/security/config_integrity.py
+- [[Return (bot_config_dir, baseline_path) rooted in an isolated tmp dir.]] - rationale - gateway/tests/test_config_integrity_monitor.py
+- [[Return hex SHA256 of a file, or None if the file does not exist.]] - rationale - gateway/security/config_integrity.py
+- [[_write_openclaw()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[config_integrity.py]] - code - gateway/security/config_integrity.py
+- [[dirs()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[fixture_64]] - code
+- [[test_added_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_baseline_advances_only_when_clean()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_config_integrity_monitor.py]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_first_boot_establishes_baseline_without_alerts()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_format_alert_text_handles_missing_hashes()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_format_alert_text_includes_event_and_hash_prefixes()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_hash_file_is_stable_and_content_sensitive()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_hash_file_returns_none_for_missing()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_load_baseline_missing_file_returns_empty()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_load_baseline_tolerates_corrupt_json()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_modified_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_removed_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_reset_baseline_accepts_current_state()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_tamper_baseline_is_not_advanced_so_alert_refires()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_unchanged_second_run_reports_no_changes()]] - code - gateway/tests/test_config_integrity_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,15 +55,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 379]]
-- 9 edges to [[_COMMUNITY_Community 84]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 2051]]
-- 1 edge to [[_COMMUNITY_Community 216]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[test_adversarial_injection.py]] - degree 16, connects to 4 communities
-- [[TestOverallDetectionRate]] - degree 8, connects to 3 communities
-- [[PromptGuard_1]] - degree 15, connects to 2 communities
-- [[HeuristicClassifier_1]] - degree 15, connects to 2 communities
-- [[TestClassicOverride]] - degree 6, connects to 2 communities
+- [[ConfigIntegrityMonitor]] - degree 26, connects to 2 communities

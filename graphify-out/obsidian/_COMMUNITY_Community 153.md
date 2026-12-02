@@ -1,45 +1,55 @@
 ---
 type: community
-members: 32
+members: 42
 ---
 
 # Community 153
 
-**Members:** 32 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[1. Changes in This Diff]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[1. Changes in This Diff (Summary)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[1. Prior Review Verification]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[2. New Blue Team Changes Since Round 1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[3. Code Quality]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[3. Round 2 Findings]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[3a. IEEE Paper]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[3b. Restore Script Simplification]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[3c. Deleted Files]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[4. Test Coverage Assessment]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[4. Test Results Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[5. Errors & Warnings Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[5. Errors & Warnings Summary_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[5. Summary]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[6. Verdict]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[6. Verdict_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[6. Verdict_2]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[7. Fix Log]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[7. Post-Fix Verification]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[Action Items Before Merge]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[AgentShroud Phase Review — 2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[AgentShroud Phase Review — 2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[AgentShroud Phase Review — 2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[AgentShroud Phase Review — 2026-03-05 (Round 2)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[E1 Tailscale sidecar on internal-only network cannot reach control plane]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[Fix Status]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[Summary_30]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[phase-review-2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[phase-review-2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[phase-review-2026-03-05-r2]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[phase-review-2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🔴 ERRORS (must fix)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[.__call__()_4]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.__init__()_89]] - code - gateway/security/rate_limit_guard.py
+- [[.__init__()_90]] - code - gateway/tests/test_rate_limit_guard.py
+- [[._burst_limit()]] - code - gateway/security/rate_limit_guard.py
+- [[._sustained_limit()]] - code - gateway/security/rate_limit_guard.py
+- [[.advance()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.check()_4]] - code - gateway/security/rate_limit_guard.py
+- [[.get_stats()_6]] - code - gateway/security/rate_limit_guard.py
+- [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - rationale - gateway/security/rate_limit_guard.py
+- [[Build a SecurityPipeline with only the guards needed to exercise the…]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[Configuration for class`RateLimitGuard`. All windows are per (agent_id, tool)…]] - rationale - gateway/security/rate_limit_guard.py
+- [[FakeClock]] - code - gateway/tests/test_rate_limit_guard.py
+- [[No injected clock the guard falls back to time.monotonic and still works.]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[RateLimitConfig]] - code - gateway/security/rate_limit_guard.py
+- [[RateLimitDecision]] - code - gateway/security/rate_limit_guard.py
+- [[RateLimitGuard]] - code - gateway/security/rate_limit_guard.py
+- [[Record one request for (agent_id, tool) and decide allowblock. Fail-closed on…]] - rationale - gateway/security/rate_limit_guard.py
+- [[Structured verdict returned by meth`RateLimitGuard.check`.]] - rationale - gateway/security/rate_limit_guard.py
+- [[Tests for RateLimitGuard — SCRUM-68 WS-B.1 deep-hardening module. Adaptive per-…]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[__getitem__()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[_make_pipeline()_2]] - code - gateway/tests/test_rate_limit_guard.py
+- [[asyncio_35]] - code
+- [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[fixture_70]] - code
+- [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
+- [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_default_clock_is_monotonic()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_disabled_never_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_fail_closed_on_internal_error()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_limits_are_per_agent()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_limits_are_per_tool()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_per_tool_override()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_blocks_and_downstream_not_reached()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_disabled_guard_passthrough()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_no_guard_is_unchanged()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_rate_limit_guard.py]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_stats_counts_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_sustained_limit_blocks_on_overflow()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_under_limit_allows()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_window_slides_and_allows_again()]] - code - gateway/tests/test_rate_limit_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,26 +59,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 780]]
-- 5 edges to [[_COMMUNITY_Community 1182]]
-- 5 edges to [[_COMMUNITY_Community 1183]]
-- 5 edges to [[_COMMUNITY_Community 1115]]
-- 4 edges to [[_COMMUNITY_Community 723]]
-- 2 edges to [[_COMMUNITY_Community 357]]
-- 2 edges to [[_COMMUNITY_Community 840]]
-- 1 edge to [[_COMMUNITY_Community 1114]]
-- 1 edge to [[_COMMUNITY_Community 2045]]
-- 1 edge to [[_COMMUNITY_Community 987]]
-- 1 edge to [[_COMMUNITY_Community 1090]]
-- 1 edge to [[_COMMUNITY_Community 2052]]
-- 1 edge to [[_COMMUNITY_Community 781]]
-- 1 edge to [[_COMMUNITY_Community 331]]
-- 1 edge to [[_COMMUNITY_Community 672]]
-- 1 edge to [[_COMMUNITY_Community 1561]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[AgentShroud Phase Review — 2026-02-23]] - degree 49, connects to 14 communities
-- [[AgentShroud Phase Review — 2026-03-05]] - degree 8, connects to 2 communities
-- [[3. Round 2 Findings]] - degree 5, connects to 2 communities
-- [[AgentShroud Phase Review — 2026-03-05 (Round 2)]] - degree 8, connects to 1 community
-- [[AgentShroud Phase Review — 2026-03-04]] - degree 7, connects to 1 community
+- [[RateLimitGuard]] - degree 24, connects to 2 communities
+- [[RateLimitConfig]] - degree 20, connects to 2 communities
+- [[_make_pipeline()_2]] - degree 6, connects to 2 communities
+- [[test_pipeline_no_guard_is_unchanged()]] - degree 5, connects to 2 communities
+- [[test_rate_limit_guard.py]] - degree 23, connects to 1 community

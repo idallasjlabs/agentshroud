@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/release-check.sh"
 type: "code"
-community: "release-check.sh"
+community: "Community 2339"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/release-checksh
+  - community/Community_2339
 ---
 
 # release-check.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[release-check.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/release-checksh
+#graphify/code #graphify/EXTRACTED #community/Community_2339

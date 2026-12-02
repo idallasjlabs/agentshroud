@@ -1,12 +1,12 @@
 ---
 source_file: "docs/flows/README.md"
 type: "document"
-community: "Flows Documentation"
+community: "Community 1851"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Flows_Documentation
+  - community/Community_1851
 ---
 
 # Current Status
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Flows Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Flows_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1851

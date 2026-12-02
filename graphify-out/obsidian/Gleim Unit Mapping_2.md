@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/atlas.md"
+source_file: ".opencode/agents/atlas.md"
 type: "document"
-community: "Community 1179"
-location: "L119"
+community: "Community 765"
+location: "L118"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1179
+  - community/Community_765
 ---
 
 # Gleim Unit Mapping
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1179
+#graphify/document #graphify/EXTRACTED #community/Community_765

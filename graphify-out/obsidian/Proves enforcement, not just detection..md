@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "WebContentScanner"
+community: "Community 274"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/Community_274
 ---
 
 # Proves enforcement, not just detection.
 
 ## Connections
-- [[dot-test_web_proxy_blocks_on_dangerous_xml()]] - `rationale_for` [EXTRACTED]
+- [[.test_web_proxy_blocks_on_dangerous_xml()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebContentScanner
+#graphify/rationale #graphify/EXTRACTED #community/Community_274

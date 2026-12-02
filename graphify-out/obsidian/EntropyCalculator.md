@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "Community 56"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/Community_56
 ---
 
 # EntropyCalculator
 
 ## Connections
-- [[dot-shannon_entropy()]] - `method` [EXTRACTED]
+- [[.shannon_entropy()]] - `method` [EXTRACTED]
 - [[TestEntropyCalculator]] - `uses` [INFERRED]
 - [[TestExfiltrationDetection]] - `uses` [INFERRED]
 - [[TestNetworkSecurity]] - `uses` [INFERRED]
@@ -20,4 +20,4 @@ tags:
 - [[test_dns_filter.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/Community_56

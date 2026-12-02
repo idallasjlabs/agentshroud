@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "Community 432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_432
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_41]] - `references` [EXTRACTED]
-- [[dot-archive_file()]] - `references` [EXTRACTED]
-- [[dot-validate_memory_write()]] - `references` [EXTRACTED]
+- [[._can_create_directory()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/Community_432

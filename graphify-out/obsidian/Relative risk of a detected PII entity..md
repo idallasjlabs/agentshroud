@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "PIIHit"
+community: "Community 943"
 location: "L70"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIHit
+  - community/Community_943
 ---
 
 # Relative risk of a detected PII entity.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PIIHitSeverity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIHit
+#graphify/rationale #graphify/EXTRACTED #community/Community_943

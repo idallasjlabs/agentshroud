@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/voice-call/SKILL.md"
 type: "document"
-community: "Voice Call"
+community: "Community 1942"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Voice_Call
+  - community/Community_1942
 ---
 
 # Tool
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Voice Call]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Voice_Call
+#graphify/document #graphify/EXTRACTED #community/Community_1942

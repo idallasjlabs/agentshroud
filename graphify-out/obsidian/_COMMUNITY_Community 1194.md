@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 1194
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_five_scanned_and_fresh()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_scanned_workspace_stale()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_when_not_run()_2]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_with_infections()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_running_clean_no_files_count()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreMalwareDefense_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.agentsagentsi-mcpm]] - document - .agents/agents/i-mcpm.md
+- [[1. GitHub MCP_1]] - document - .agents/agents/i-mcpm.md
+- [[2. Atlassian MCP (Jira + Confluence)_1]] - document - .agents/agents/i-mcpm.md
+- [[3. AWS API MCP_1]] - document - .agents/agents/i-mcpm.md
+- [[Authentication Issues]] - document - .agents/agents/i-mcpm.md
+- [[Available MCP Servers_1]] - document - .agents/agents/i-mcpm.md
+- [[Common Errors]] - document - .agents/agents/i-mcpm.md
+- [[MCP Troubleshooting]] - document - .agents/agents/i-mcpm.md
+- [[Role_64]] - document - .agents/agents/i-mcpm.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - document - .agents/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1194
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 687]]
-- 1 edge to [[_COMMUNITY_Community 686]]
-- 1 edge to [[_COMMUNITY_Community 999]]
-
-## Top bridge nodes
-- [[TestScoreMalwareDefense_1]] - degree 6, connects to 1 community
-- [[.test_one_when_not_run()_2]] - degree 2, connects to 1 community
-- [[.test_four_scanned_workspace_stale()]] - degree 2, connects to 1 community
-- [[.test_five_scanned_and_fresh()]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 4"
 location: "L374"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_4
 ---
 
 # Collaborator /start should reset blocked multi-turn tracker session.
 
 ## Connections
-- [[dot-test_start_resets_multi_turn_tracker_for_collaborator()]] - `rationale_for` [EXTRACTED]
+- [[.test_start_resets_multi_turn_tracker_for_collaborator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_4

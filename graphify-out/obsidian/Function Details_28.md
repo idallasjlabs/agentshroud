@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
 type: "document"
-community: "canary.py"
+community: "Community 934"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/canarypy
+  - community/Community_934
 ---
 
 # Function Details
@@ -16,4 +16,4 @@ tags:
 - [[canary.py_1]] - `contains` [EXTRACTED]
 - [[run_canary(pipeline, forwarder)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/canarypy
+#graphify/document #graphify/EXTRACTED #community/Community_934

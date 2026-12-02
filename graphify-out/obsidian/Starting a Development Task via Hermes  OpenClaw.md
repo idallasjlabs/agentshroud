@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/hermes-openclaw-dev-workflow.md"
 type: "document"
-community: "Starting a Development Task via Hermes / OpenClaw"
+community: "Community 1304"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Starting_a_Development_Task_via_Hermes_/_OpenClaw
+  - community/Community_1304
 ---
 
 # Starting a Development Task via Hermes / OpenClaw
@@ -21,4 +21,4 @@ tags:
 - [[What is not currently automated (the 4 gaps)]] - `contains` [EXTRACTED]
 - [[hermes-openclaw-dev-workflow]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Starting_a_Development_Task_via_Hermes_/_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Community_1304

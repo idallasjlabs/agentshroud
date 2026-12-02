@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-cd.md"
 type: "document"
-community: ".agents/agents/i-cd.md"
+community: "Community 2059"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-cdmd
+  - community/Community_2059
 ---
 
 # Skill: cd
 
 ## Connections
-- [[dot-agentsagentsi-cd]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-cd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-cdmd
+#graphify/document #graphify/EXTRACTED #community/Community_2059

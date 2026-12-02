@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2156
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_25]] - document - .omp/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_25]] - document - .omp/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_3]] - document - .omp/agents/i-data-ai-ot.md
-- [[i-data-ai-ot_2]] - document - .omp/agents/i-data-ai-ot.md
+- [[Auto-start a stopped Colima VM (step 1a)]] - rationale - docker/scripts/colima-health-check.sh
+- [[Dead docker.sock forward repair (step 1a-bis)]] - rationale - docker/scripts/colima-health-check.sh
 
 ## Live Query (requires Dataview plugin)
 

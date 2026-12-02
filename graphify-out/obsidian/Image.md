@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "generate_branding_assets.py"
+community: "Community 573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_branding_assetspy
+  - community/Community_573
 ---
 
 # Image
@@ -14,4 +14,4 @@ tags:
 - [[icon_on_canvas()]] - `references` [EXTRACTED]
 - [[save()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy
+#graphify/code #graphify/EXTRACTED #community/Community_573

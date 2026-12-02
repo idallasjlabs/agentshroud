@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "URLAnalyzer"
+community: "Community 1094"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/Community_1094
 ---
 
 # Resolve hostname to IP. Returns None on failure. NOTE: DNS rebinding attacks…
 
 ## Connections
-- [[dot-_resolve_host()]] - `rationale_for` [EXTRACTED]
+- [[._resolve_host()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/rationale #graphify/EXTRACTED #community/Community_1094

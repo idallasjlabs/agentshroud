@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/soc/templates/soc.html"
 type: "document"
-community: "soc.html — unified SOC web dashboard SPA template"
+community: "Community 2718"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/sochtml__unified_SOC_web_dashboard_SPA_template
+  - community/Community_2718
 ---
 
 # soc.html — unified SOC web dashboard SPA template
 
-#graphify/document #graphify/EXTRACTED #community/sochtml__unified_SOC_web_dashboard_SPA_template
+#graphify/document #graphify/EXTRACTED #community/Community_2718

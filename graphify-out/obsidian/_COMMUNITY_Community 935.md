@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 935
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud Threat Model (STRIDE Analysis)]] - document - docs/security/threat-model.md
-- [[Assets Under Protection]] - document - docs/security/threat-model.md
-- [[Executive Summary_12]] - document - docs/security/threat-model.md
-- [[Mitigation Coverage Matrix]] - document - docs/security/threat-model.md
-- [[System Components in Scope]] - document - docs/security/threat-model.md
-- [[Threat Feeds]] - document - docs/security/threat-model.md
-- [[Threat Intelligence Integration]] - document - docs/security/threat-model.md
-- [[Threat Modeling Scope]] - document - docs/security/threat-model.md
-- [[Threat Scoring Matrix]] - document - docs/security/threat-model.md
-- [[threat-model]] - document - docs/security/threat-model.md
+- [[Configuration  Environment Variables_17]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Function Details_29]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Key Classes  Functions_31]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[LogSanitizer._sanitize_text(text)]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[LogSanitizer.filter(record)]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Pattern Taxonomy]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Purpose_39]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Related_31]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Responsibilities_31]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Threat Model_13]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[get_sanitizer_stats()]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[install_log_sanitizer()_1]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[log_sanitizer.py_1]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[log_sanitizer.py]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +29,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_935
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1065]]
-- 1 edge to [[_COMMUNITY_Community 992]]
-
-## Top bridge nodes
-- [[AgentShroud Threat Model (STRIDE Analysis)]] - degree 7, connects to 2 communities

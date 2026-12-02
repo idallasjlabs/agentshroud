@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2335
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_with_fresh_log()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_without_logs()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestFluentBitSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[pre-commit-hook.sh]] - code - scripts/pre-commit-hook.sh
+- [[pre-commit-hook.sh script]] - code - scripts/pre-commit-hook.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,11 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2335
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-
-## Top bridge nodes
-- [[TestFluentBitSummary]] - degree 4, connects to 1 community
-- [[.test_running_with_fresh_log()]] - degree 2, connects to 1 community

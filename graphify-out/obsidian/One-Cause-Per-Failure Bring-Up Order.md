@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "rationale"
-community: "AgentShroud Changelog"
+community: "Community 616"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Changelog
+  - community/Community_616
 ---
 
 # One-Cause-Per-Failure Bring-Up Order
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Governed Voice Path (device to gateway to Hermes)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Changelog
+#graphify/rationale #graphify/EXTRACTED #community/Community_616

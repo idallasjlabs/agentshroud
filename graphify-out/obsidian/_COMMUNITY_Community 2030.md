@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2030
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Dependency Graph_1]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Dependency Graph]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Gateway Module Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Gateway Startup Initialization Order]] - concept - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Key Initialization Order (main.py lifespan)]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Python Package Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Related Notes_70]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[12. Quality Threshold Definition]] - document - .github/copilot-instructions.md
+- [[Definition of Done (DoD)]] - document - .github/copilot-instructions.md
+- [[Validation Hierarchy (Priority Order)]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 1117]]
 
 ## Top bridge nodes
-- [[Dependency Graph]] - degree 3, connects to 1 community
+- [[12. Quality Threshold Definition]] - degree 3, connects to 1 community

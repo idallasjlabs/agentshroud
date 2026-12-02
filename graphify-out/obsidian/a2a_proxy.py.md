@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/Community_43
 ---
 
 # a2a_proxy.py
@@ -26,4 +26,4 @@ tags:
 - [[test_a2a_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/Community_43

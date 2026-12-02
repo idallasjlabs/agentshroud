@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1830
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Feature Request Issue Template]] - document - .github/ISSUE_TEMPLATE/feature_request.yml
+- [[.cursoragentsi-unit-tdd]] - document - .cursor/agents/i-unit-tdd.md
+- [[Playbook_15]] - document - .cursor/agents/i-unit-tdd.md
+- [[Testing types owned (priority order)_15]] - document - .cursor/agents/i-unit-tdd.md
+- [[i-unit-tdd — Unit-level TDD owner (implement)_1]] - document - .cursor/agents/i-unit-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

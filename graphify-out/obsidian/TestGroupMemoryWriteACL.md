@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "TestGroupMemoryWriteACL"
+community: "Community 1031"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestGroupMemoryWriteACL
+  - community/Community_1031
 ---
 
 # TestGroupMemoryWriteACL
 
 ## Connections
-- [[dot-test_cross_group_member_write_is_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_legacy_no_rbac_write_still_appends()]] - `method` [EXTRACTED]
-- [[dot-test_member_write_succeeds()]] - `method` [EXTRACTED]
-- [[dot-test_non_member_write_is_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_owner_write_succeeds()]] - `method` [EXTRACTED]
-- [[dot-test_unknown_group_write_is_blocked()]] - `method` [EXTRACTED]
+- [[.test_cross_group_member_write_is_blocked()]] - `method` [EXTRACTED]
+- [[.test_legacy_no_rbac_write_still_appends()]] - `method` [EXTRACTED]
+- [[.test_member_write_succeeds()]] - `method` [EXTRACTED]
+- [[.test_non_member_write_is_blocked()]] - `method` [EXTRACTED]
+- [[.test_owner_write_succeeds()]] - `method` [EXTRACTED]
+- [[.test_unknown_group_write_is_blocked()]] - `method` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryWriteACL
+#graphify/code #graphify/EXTRACTED #community/Community_1031

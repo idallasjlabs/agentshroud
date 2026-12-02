@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "patch"
+community: "Community 275"
 location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/Community_275
 ---
 
 # TestInstallerAPI
 
 ## Connections
-- [[dot-client()_1]] - `method` [EXTRACTED]
-- [[dot-test_install()]] - `method` [EXTRACTED]
-- [[dot-test_installer_page()]] - `method` [EXTRACTED]
-- [[dot-test_prerequisites()]] - `method` [EXTRACTED]
-- [[dot-test_runtimes()]] - `method` [EXTRACTED]
+- [[.client()_1]] - `method` [EXTRACTED]
+- [[.test_install()]] - `method` [EXTRACTED]
+- [[.test_installer_page()]] - `method` [EXTRACTED]
+- [[.test_prerequisites()]] - `method` [EXTRACTED]
+- [[.test_runtimes()]] - `method` [EXTRACTED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/Community_275

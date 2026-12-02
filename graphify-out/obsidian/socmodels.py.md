@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_49
 ---
 
 # soc/models.py
@@ -17,7 +17,7 @@ tags:
 - [[ContributorRecord]] - `contains` [EXTRACTED]
 - [[EgressRequest_1]] - `contains` [EXTRACTED]
 - [[EgressStatus]] - `contains` [EXTRACTED]
-- [[Enum_37]] - `imports_from` [EXTRACTED]
+- [[Enum_33]] - `imports_from` [EXTRACTED]
 - [[HealthStatus]] - `contains` [EXTRACTED]
 - [[Platform]] - `contains` [EXTRACTED]
 - [[ResourceUsage_1]] - `contains` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[test_soc_websocket.py]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_49

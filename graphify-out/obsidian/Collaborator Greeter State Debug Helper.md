@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/verify-greeter-state.sh"
 type: "code"
-community: "Collaborator Greeter State Debug Helper"
+community: "Community 2858"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Collaborator_Greeter_State_Debug_Helper
+  - community/Community_2858
 ---
 
 # Collaborator Greeter State Debug Helper
 
-#graphify/code #graphify/EXTRACTED #community/Collaborator_Greeter_State_Debug_Helper
+#graphify/code #graphify/EXTRACTED #community/Community_2858

@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # MultiAgentRouter
 
 ## Connections
-- [[dot-__init__()_143]] - `method` [EXTRACTED]
-- [[dot-_build_forward_payload()]] - `method` [EXTRACTED]
-- [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-forward_to_agent()]] - `method` [EXTRACTED]
-- [[dot-forward_to_agent_stream()]] - `method` [EXTRACTED]
-- [[dot-health_check()_4]] - `method` [EXTRACTED]
-- [[dot-list_targets()]] - `method` [EXTRACTED]
-- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
-- [[dot-register_bots()]] - `method` [EXTRACTED]
-- [[dot-resolve_target()]] - `method` [EXTRACTED]
+- [[.__init__()_142]] - `method` [EXTRACTED]
+- [[._build_forward_payload()]] - `method` [EXTRACTED]
+- [[.disabled_client()]] - `calls` [EXTRACTED]
+- [[.forward_to_agent()]] - `method` [EXTRACTED]
+- [[.forward_to_agent_stream()]] - `method` [EXTRACTED]
+- [[.health_check()_4]] - `method` [EXTRACTED]
+- [[.list_targets()]] - `method` [EXTRACTED]
+- [[.no_approval_client()]] - `calls` [EXTRACTED]
+- [[.register_bots()]] - `method` [EXTRACTED]
+- [[.resolve_target()]] - `method` [EXTRACTED]
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[AppState]] - `uses` [INFERRED]
 - [[ForwardRequest]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

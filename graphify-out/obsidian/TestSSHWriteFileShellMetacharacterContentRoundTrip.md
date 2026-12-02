@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "SSHProxy"
+community: "Community 1506"
 location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/Community_1506
 ---
 
 # TestSSHWriteFileShellMetacharacterContentRoundTrip
 
 ## Connections
-- [[dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - `method` [EXTRACTED]
+- [[.test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - `method` [EXTRACTED]
 - [[Gap coverage prove the 'content is DATA, not a shell string' design goal…]] - `rationale_for` [EXTRACTED]
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/Community_1506

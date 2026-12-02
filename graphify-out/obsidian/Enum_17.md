@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "Community 128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/Community_128
 ---
 
 # Enum
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
-- [[egress_monitor.py_2]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_2]] - `inherits` [EXTRACTED]
+- [[hermesskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/Community_128

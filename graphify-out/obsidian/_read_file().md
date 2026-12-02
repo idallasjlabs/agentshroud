@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "test_docs_accuracy.py"
+community: "Community 278"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/Community_278
 ---
 
 # _read_file()
 
 ## Connections
-- [[dot-contributing()]] - `calls` [EXTRACTED]
-- [[dot-readme()]] - `calls` [EXTRACTED]
-- [[dot-security_md()]] - `calls` [EXTRACTED]
-- [[dot-test_readme_p1_count_matches_middleware_manager()]] - `calls` [EXTRACTED]
+- [[.contributing()]] - `calls` [EXTRACTED]
+- [[.readme()]] - `calls` [EXTRACTED]
+- [[.security_md()]] - `calls` [EXTRACTED]
+- [[.test_readme_p1_count_matches_middleware_manager()]] - `calls` [EXTRACTED]
 - [[test_docs_accuracy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/Community_278

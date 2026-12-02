@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1069
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.setup_method()_4]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_allowlist_skip()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_comments_skipped()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_deduplication()_1]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_empty_text()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_multi_line_parsing()]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestLoadFromText]] - code - gateway/tests/test_dns_blocklist.py
-- [[load_from_text() — multi-line parsing, dedup, allowlist skip.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[Competitive Intelligence Protocol_1]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[Competitive Intelligence Protocol_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[IDENTITY.md - Who I Am_1]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[IDENTITY.md - Who I Am_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Owner_1]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Owner_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Responsibilities_1]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Responsibilities_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Role_1]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Role_2]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[hermesagentsopenclaw-identity]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[openclawagentsopenclaw-identity]] - document - docker/config/openclaw/agents/openclaw-identity.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 647]]
 
 ## Top bridge nodes
-- [[TestLoadFromText]] - degree 9, connects to 1 community
-- [[.setup_method()_4]] - degree 2, connects to 1 community
+- [[Competitive Intelligence Protocol_2]] - degree 3, connects to 1 community

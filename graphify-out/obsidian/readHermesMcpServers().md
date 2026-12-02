@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "test_wire_llm_settings.js"
+community: "Community 905"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_wire_llm_settingsjs
+  - community/Community_905
 ---
 
 # readHermesMcpServers()
@@ -15,4 +15,4 @@ tags:
 - [[read()]] - `calls` [EXTRACTED]
 - [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_wire_llm_settingsjs
+#graphify/code #graphify/EXTRACTED #community/Community_905

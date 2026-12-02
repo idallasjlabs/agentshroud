@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1392
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Diagram 08 Entity Relationship Diagram]] - image - docs/diagrams/images/diagram-08-erd.svg
-- [[Diagram 09 Data Lineage]] - image - docs/diagrams/images/diagram-09-data-lineage.svg
-- [[Diagram 10 Data Dictionary (Mindmap)]] - image - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[Fallback Behavior]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[First-Boot Performance]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Model]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Purpose_80]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Related Notes_48]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[Where Used_2]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[spaCy]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[spacy]] - document - docs/vault/05 - Dependencies/spacy.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "code"
-community: "installer.py"
+community: "Community 22"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Community_22
 ---
 
 # warn_missing_features()
 
 ## Connections
-- [[dot-test_warn_missing()]] - `calls` [EXTRACTED]
+- [[.test_warn_missing()]] - `calls` [EXTRACTED]
 - [[Return warning messages for missing security features.]] - `rationale_for` [EXTRACTED]
 - [[_validate_runtime()]] - `calls` [EXTRACTED]
 - [[api.py_2]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[security_report()]] - `calls` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/Community_22

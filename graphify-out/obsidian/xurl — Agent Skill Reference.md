@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "xurl — Agent Skill Reference"
+community: "Community 252"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/xurl__Agent_Skill_Reference
+  - community/Community_252
 ---
 
 # xurl — Agent Skill Reference
@@ -18,11 +18,11 @@ tags:
 - [[Global Flags]] - `contains` [EXTRACTED]
 - [[Installation_2]] - `contains` [EXTRACTED]
 - [[Notes_7]] - `contains` [EXTRACTED]
-- [[Output Format_72]] - `contains` [EXTRACTED]
-- [[Prerequisites_8]] - `contains` [EXTRACTED]
+- [[Output Format_71]] - `contains` [EXTRACTED]
+- [[Prerequisites_7]] - `contains` [EXTRACTED]
 - [[Quick Reference_12]] - `contains` [EXTRACTED]
 - [[Raw API Access]] - `contains` [EXTRACTED]
 - [[Streaming]] - `contains` [EXTRACTED]
 - [[xurlSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_252

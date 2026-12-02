@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "DataExfilVolumeGuard"
+community: "Community 176"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - community/Community_176
 ---
 
 # DataExfilVolumeGuard
 
 ## Connections
-- [[dot-__init__()_97]] - `method` [EXTRACTED]
-- [[dot-_size()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_8]] - `method` [EXTRACTED]
-- [[dot-observe()]] - `method` [EXTRACTED]
-- [[dot-reset_session()]] - `method` [EXTRACTED]
+- [[.__init__()_96]] - `method` [EXTRACTED]
+- [[._size()]] - `method` [EXTRACTED]
+- [[.get_stats()_8]] - `method` [EXTRACTED]
+- [[.observe()]] - `method` [EXTRACTED]
+- [[.reset_session()]] - `method` [EXTRACTED]
 - [[Cumulative + adaptive outbound-volume anomaly detector, per session.]] - `rationale_for` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
@@ -38,4 +38,4 @@ tags:
 - [[test_single_response_over_cap_blocks()]] - `calls` [EXTRACTED]
 - [[test_under_single_cap_allows()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/EXTRACTED #community/Community_176

@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1081
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Dialogue Adaptations_2]] - document - .cursor/agents/socrates.md
-- [[Dialogue Techniques_2]] - document - .cursor/agents/socrates.md
-- [[EXPERT_2]] - document - .cursor/agents/socrates.md
-- [[ElevenLabs v3 Audio Tags_2]] - document - .cursor/agents/socrates.md
-- [[Episode Closing (Mandatory for OKE)_2]] - document - .cursor/agents/socrates.md
-- [[Expert Persona_2]] - document - .cursor/agents/socrates.md
-- [[HOST_2]] - document - .cursor/agents/socrates.md
-- [[Input Requirements_28]] - document - .cursor/agents/socrates.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - document - .cursor/agents/socrates.md
-- [[Output Format_41]] - document - .cursor/agents/socrates.md
-- [[Persona_22]] - document - .cursor/agents/socrates.md
-- [[Quality Checklist_25]] - document - .cursor/agents/socrates.md
-- [[Role_110]] - document - .cursor/agents/socrates.md
-- [[Socrates — Dialogue Architect_3]] - document - .cursor/agents/socrates.md
-- [[Speaker Definitions_2]] - document - .cursor/agents/socrates.md
-- [[System Prompt_22]] - document - .cursor/agents/socrates.md
-- [[User Prompt Template_10]] - document - .cursor/agents/socrates.md
-- [[socrates_1]] - document - .cursor/agents/socrates.md
+- [[01-plan]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[1. Architecture decision a thin edge in front of a gateway that enforces policy]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[10. Open questions (decisions I need)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[2. Command Center (owner addendum 2026-11-09)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[3. Prerequisite fixes the edge depends on (separate commits, RED first)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[4. Modules and files]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[5. Request pipeline order (FR5)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[6. Test plan (RED first; each threat has a test that fails when its control is removed)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[7. Commit sequence (branch `featinbound-mcp-edge`; no push or PR until you ask)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[8. System-wide impact]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[9. Corrections to the brief's threat IDs (verified against ATLAS 2026.10 and OWASP ASI 2026)]] - document - docs/inbound-mcp-edge/01-plan.md
+- [[Inbound MCP Edge — Plan (awaiting owner approval)]] - document - docs/inbound-mcp-edge/01-plan.md
 
 ## Live Query (requires Dataview plugin)
 

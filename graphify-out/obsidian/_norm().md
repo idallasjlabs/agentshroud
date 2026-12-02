@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # _norm()
 
 ## Connections
-- [[dot-__post_init__()_7]] - `calls` [EXTRACTED]
-- [[dot-enforce()]] - `calls` [EXTRACTED]
-- [[dot-evaluate()]] - `calls` [EXTRACTED]
+- [[.__post_init__()_7]] - `calls` [EXTRACTED]
+- [[.enforce()]] - `calls` [EXTRACTED]
+- [[.evaluate()]] - `calls` [EXTRACTED]
 - [[Normalize a servertool reference for robust, evasion-resistant matching.…]] - `rationale_for` [EXTRACTED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

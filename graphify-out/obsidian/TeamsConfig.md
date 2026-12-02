@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "Community 13"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/Community_13
 ---
 
 # TeamsConfig
 
 ## Connections
-- [[dot-get_all_member_ids()]] - `method` [EXTRACTED]
-- [[dot-get_group_safe_response_prefix()]] - `method` [EXTRACTED]
-- [[dot-get_user_collab_mode()]] - `method` [EXTRACTED]
-- [[dot-get_user_groups()]] - `method` [EXTRACTED]
-- [[dot-get_user_projects()]] - `method` [EXTRACTED]
-- [[dot-is_group_admin()]] - `method` [EXTRACTED]
-- [[dot-model_post_init()]] - `method` [EXTRACTED]
-- [[dot-test_group_keyed_by_raw_chat_id()]] - `calls` [EXTRACTED]
+- [[.get_all_member_ids()]] - `method` [EXTRACTED]
+- [[.get_group_safe_response_prefix()]] - `method` [EXTRACTED]
+- [[.get_user_collab_mode()]] - `method` [EXTRACTED]
+- [[.get_user_groups()]] - `method` [EXTRACTED]
+- [[.get_user_projects()]] - `method` [EXTRACTED]
+- [[.is_group_admin()]] - `method` [EXTRACTED]
+- [[.model_post_init()]] - `method` [EXTRACTED]
+- [[.test_group_keyed_by_raw_chat_id()]] - `calls` [EXTRACTED]
 - [[BaseModel_1]] - `inherits` [EXTRACTED]
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[TestDefensiveGuards]] - `uses` [INFERRED]
@@ -38,8 +38,8 @@ tags:
 - [[rbac()_3]] - `uses` [INFERRED]
 - [[rbac()_4]] - `uses` [INFERRED]
 - [[rbac_config.py]] - `imports` [EXTRACTED]
-- [[teams()]] - `uses` [INFERRED]
 - [[teams()_2]] - `uses` [INFERRED]
+- [[teams()]] - `uses` [INFERRED]
 - [[teams()_3]] - `uses` [INFERRED]
 - [[teams()_4]] - `uses` [INFERRED]
 - [[teams()_1]] - `uses` [INFERRED]
@@ -53,4 +53,4 @@ tags:
 - [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 906
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Schema Validation_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[2. Partition Coverage_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[3. Data Quality Checks_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[4. Cross-Site Comparison_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[Critical Cost Control_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[Role_229]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[SKILL_92]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[Skill Data Validation (DATA-VAL)_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[Test Data Validation Pattern_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[Validation Layers_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[.agentsagentsapollo]] - document - .agents/agents/apollo.md
+- [[API Call Structure]] - document - .agents/agents/apollo.md
+- [[Apollo — Audio Systems Producer]] - document - .agents/agents/apollo.md
+- [[Audio Quality Settings]] - document - .agents/agents/apollo.md
+- [[Error Handling_1]] - document - .agents/agents/apollo.md
+- [[Input Requirements_4]] - document - .agents/agents/apollo.md
+- [[Output]] - document - .agents/agents/apollo.md
+- [[Primary API Text-to-Dialogue]] - document - .agents/agents/apollo.md
+- [[Quality Checklist_4]] - document - .agents/agents/apollo.md
+- [[Quick Mode Create Podcast API]] - document - .agents/agents/apollo.md
+- [[Role_26]] - document - .agents/agents/apollo.md
+- [[Script Parsing]] - document - .agents/agents/apollo.md
+- [[Technical Specification]] - document - .agents/agents/apollo.md
+- [[Voice Configuration]] - document - .agents/agents/apollo.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +29,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_906
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Skill Data Validation (DATA-VAL)_6]] - degree 6, connects to 1 community

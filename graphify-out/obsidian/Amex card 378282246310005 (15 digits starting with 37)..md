@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPIIDetection"
+community: "Community 166"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/Community_166
 ---
 
 # Amex card: 378282246310005 (15 digits starting with 37).
 
 ## Connections
-- [[dot-test_credit_card_amex()]] - `rationale_for` [EXTRACTED]
+- [[.test_credit_card_amex()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_166

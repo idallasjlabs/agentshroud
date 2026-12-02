@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
 type: "document"
-community: "canary.py"
+community: "Community 934"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/canarypy
+  - community/Community_934
 ---
 
 # canary.py.md
@@ -15,4 +15,4 @@ tags:
 - [[Data Flow]] - `references` [EXTRACTED]
 - [[canary.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/canarypy
+#graphify/document #graphify/EXTRACTED #community/Community_934

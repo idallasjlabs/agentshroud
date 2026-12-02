@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-odev/SKILL.md"
+source_file: ".omp/agents/i-odev.md"
 type: "document"
-community: "Community 319"
-location: "L292"
+community: "Community 497"
+location: "L293"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_319
+  - community/Community_497
 ---
 
 # Step 9 — Push and open the PR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_13]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_319
+#graphify/document #graphify/EXTRACTED #community/Community_497

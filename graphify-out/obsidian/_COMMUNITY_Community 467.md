@@ -1,33 +1,38 @@
 ---
 type: community
-members: 20
+members: 25
 ---
 
 # Community 467
 
-**Members:** 20 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[A. AWS Glue Jobs_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[B. AWS Step Functions_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[C. AWS Athena_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[F. IAM Policies_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[G. Tailscale  Network_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[General Rules_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H. Service Control for Production Testing_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.1 Pause Glue Jobs Before Testing_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.2 Pause Step Functions Before Testing_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.3 Database Tables for Test Data_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.4 Cleanup Verification Checklist_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Objective_13]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Output Format_93]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Role_246]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[SKILL_119]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Skill Quality Assurance (QA)_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Testing Hierarchy_6]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[.opencodeagentseightd-root-cause-analysis]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Agent Interaction Protocol_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Architecture Context_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Critical Rules_18]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D0 — Planning & Scoping_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D1 — Team & Expertise Identification_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D2 — Problem Description (Data Collection & Characterization)_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D3 — Interim Containment Assessment_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D5 — Permanent Corrective Action Definition_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D6 — Implementation Verification_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D7 — Systemic Prevention_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[D8 — Documentation & Recognition_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[How to Collaborate with the AWS Agent_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[How to Interact with the Human Investigator_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_61]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Learning System and XML Configuration Parsing_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Overview_25]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 1 Collect the Error Event Data_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 2 Collect ALL Data in the Time Window_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 3 Collect Alarms and Events_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 4 Build the IS  IS NOT Matrix_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Step 5 Establish Baseline_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[The 8D Investigation Process_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,9 +40,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_467
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Skill Quality Assurance (QA)_6]] - degree 7, connects to 1 community

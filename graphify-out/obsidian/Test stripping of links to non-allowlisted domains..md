@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "TestToolResultSanitizer"
+community: "Community 324"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolResultSanitizer
+  - community/Community_324
 ---
 
 # Test stripping of links to non-allowlisted domains.
 
 ## Connections
-- [[dot-test_external_domain_stripping()]] - `rationale_for` [EXTRACTED]
+- [[.test_external_domain_stripping()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_324

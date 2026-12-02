@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 640"
+community: "Community 1199"
 location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_640
+  - community/Community_1199
 ---
 
 # Implementation Plan
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 Skill Development]] - `contains` [EXTRACTED]
 - [[Phase 5 Distributed Workflows]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_640
+#graphify/document #graphify/EXTRACTED #community/Community_1199

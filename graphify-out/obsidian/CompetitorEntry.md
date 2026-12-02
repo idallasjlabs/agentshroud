@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "IntelReportStore"
+community: "Community 229"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/Community_229
 ---
 
 # CompetitorEntry
 
 ## Connections
-- [[dot-test_full_valid_report()]] - `calls` [EXTRACTED]
-- [[dot-test_negative_security_score_rejected()]] - `calls` [EXTRACTED]
-- [[dot-test_report_roundtrips_via_json()]] - `calls` [EXTRACTED]
-- [[dot-test_security_score_above_max_rejected()]] - `calls` [EXTRACTED]
-- [[dot-verify_entry()]] - `references` [EXTRACTED]
+- [[.test_full_valid_report()]] - `calls` [EXTRACTED]
+- [[.test_negative_security_score_rejected()]] - `calls` [EXTRACTED]
+- [[.test_report_roundtrips_via_json()]] - `calls` [EXTRACTED]
+- [[.test_security_score_above_max_rejected()]] - `calls` [EXTRACTED]
+- [[.verify_entry()]] - `references` [EXTRACTED]
 - [[A single competitor record in a competitive intel report.]] - `rationale_for` [EXTRACTED]
 - [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[CitationVerifier]] - `uses` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[intel_report.py]] - `contains` [EXTRACTED]
 - [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/Community_229

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "_run_asgi"
+community: "Community 1092"
 location: "L4782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/Community_1092
 ---
 
 # _upstream_to_bot()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[slack_ws_relay()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_asgi
+#graphify/code #graphify/EXTRACTED #community/Community_1092

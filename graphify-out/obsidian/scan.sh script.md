@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/scan.sh"
 type: "code"
-community: "scan.sh"
+community: "Community 2168"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scansh
+  - community/Community_2168
 ---
 
 # scan.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[scan.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scansh
+#graphify/code #graphify/EXTRACTED #community/Community_2168

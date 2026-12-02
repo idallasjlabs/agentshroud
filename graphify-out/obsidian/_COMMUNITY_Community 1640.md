@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1640
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Logo on Brand Blue Background]] - image - branding/logos/variants/logo-on-brand-blue-1024x1024.png
+- [[.agentsskillsi-mcREADME]] - document - .agents/skills/i-mc/README.md
+- [[GSDE&G Development Master Checklist (MC)]] - document - .agents/skills/i-mc/README.md
+- [[Purpose_105]] - document - .agents/skills/i-mc/README.md
+- [[Related Skills_35]] - document - .agents/skills/i-mc/README.md
+- [[Usage_45]] - document - .agents/skills/i-mc/README.md
 
 ## Live Query (requires Dataview plugin)
 

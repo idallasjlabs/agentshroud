@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: ".verify_export_integrity"
+community: "Community 1575"
 location: "L266"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/verify_export_integrity
+  - community/Community_1575
 ---
 
 # Verify the integrity of an exported audit log. Args: export_content: The…
 
 ## Connections
-- [[dot-verify_export_integrity()]] - `rationale_for` [EXTRACTED]
+- [[.verify_export_integrity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/verify_export_integrity
+#graphify/rationale #graphify/EXTRACTED #community/Community_1575

@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1523
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[deploy-gateway.sh]] - code - scripts/deploy-gateway.sh
-- [[deploy-gateway.sh script]] - code - scripts/deploy-gateway.sh
+- [[.opencodeagentsi-cr]] - document - .opencode/agents/i-cr.md
+- [[Feedback Guidelines_6]] - document - .opencode/agents/i-cr.md
+- [[Output Format_69]] - document - .opencode/agents/i-cr.md
+- [[Production-Specific Review Checks_6]] - document - .opencode/agents/i-cr.md
+- [[Review Principles_6]] - document - .opencode/agents/i-cr.md
+- [[Role_127]] - document - .opencode/agents/i-cr.md
+- [[Skill Code Review (CR)_6]] - document - .opencode/agents/i-cr.md
 
 ## Live Query (requires Dataview plugin)
 

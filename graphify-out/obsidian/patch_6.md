@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: ".test_logging"
+community: "Community 2023"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_logging
+  - community/Community_2023
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_logging()]] - `references` [EXTRACTED]
+- [[.test_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_logging
+#graphify/code #graphify/EXTRACTED #community/Community_2023

@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 479
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_187]] - code - gateway/tests/test_key_rotation.py
-- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
-- [[.validate()_2]] - code - gateway/tests/test_key_rotation.py
-- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
-- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
+- [[.cursoragentsmac-app-discovery]] - document - .cursor/agents/mac-app-discovery.md
+- [[1. System Profiler (most comprehensive single source)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[10. Spotlight Catch-All_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[2. Applications Folders (catch drag-and-drop installs)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[3. Homebrew (formulae + casks)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[4. Mac App Store (via `mas` CLI)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[5. Setapp Detection_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[6. Package Receipts (direct .pkg installs)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[7. CLI Tools & Utilities (non-.app installs)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[8. Launch Agents & Daemons (background services)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[9. Browser Extensions (optional but useful)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Discovery Strategy_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Error Handling_14]] - document - .cursor/agents/mac-app-discovery.md
+- [[Future Extensions (for collaborative sharing)_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Mac App Discovery Skill_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Performance Notes_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Phase 1 — Raw Collection_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Phase 2 — Deduplication & Normalization_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Phase 3 — Categorization_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Phase 4 — Enrichment_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Phase 5 — Output Generation_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[When to Use This Skill_4]] - document - .cursor/agents/mac-app-discovery.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +39,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_479
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 122]]
-- 5 edges to [[_COMMUNITY_Community 271]]
-- 4 edges to [[_COMMUNITY_Community 198]]
-- 2 edges to [[_COMMUNITY_Community 261]]
-- 2 edges to [[_COMMUNITY_Community 1991]]
-
-## Top bridge nodes
-- [[MockValidator]] - degree 14, connects to 5 communities
-- [[TestKeyRotationWorkflow]] - degree 14, connects to 5 communities
-- [[.setup_manager_with_credential()]] - degree 6, connects to 3 communities
-- [[.test_check_and_rotate_due_credentials()]] - degree 6, connects to 3 communities
-- [[.test_register_validator()]] - degree 3, connects to 1 community

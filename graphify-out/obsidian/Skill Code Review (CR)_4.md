@@ -1,22 +1,22 @@
 ---
-source_file: ".omp/agents/i-cr.md"
+source_file: ".github/agents/i-cr.agent.md"
 type: "document"
-community: "Community 2026"
-location: "L9"
+community: "Community 1513"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2026
+  - community/Community_1513
 ---
 
 # Skill: Code Review (CR)
 
 ## Connections
 - [[Feedback Guidelines_4]] - `contains` [EXTRACTED]
-- [[Output Format_61]] - `contains` [EXTRACTED]
+- [[Output Format_67]] - `contains` [EXTRACTED]
 - [[Production-Specific Review Checks_4]] - `contains` [EXTRACTED]
 - [[Review Principles_4]] - `contains` [EXTRACTED]
-- [[Role_156]] - `contains` [EXTRACTED]
-- [[i-cr_2]] - `contains` [EXTRACTED]
+- [[Role_123]] - `contains` [EXTRACTED]
+- [[i-cr.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2026
+#graphify/document #graphify/EXTRACTED #community/Community_1513

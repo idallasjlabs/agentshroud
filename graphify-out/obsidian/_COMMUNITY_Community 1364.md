@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 1364
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Gateway container (8 CRITICAL CVEs)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[Hermes container — Not scanned]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[OpenClaw container (17 CRITICAL CVEs)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[§5 — Trivy Container Scan Results]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[AgentShroud Blue — 1583f0]] - concept - branding/QUICK-REFERENCE.md
+- [[AgentShroud Email Banner (600x150)]] - image - branding/email/email-banner-600x150.png
+- [[AgentShroud Logo — Dark Background Variant]] - image - branding/agentshroud-logo-dark-bg.png
+- [[AgentShroud MerchandiseStationery Mockup]] - image - branding/agentshroud-mockup.png
+- [[AgentShroud Primary Logo]] - image - branding/logo.png
+- [[INDEX]] - document - branding/INDEX.md
+- [[QUICK-REFERENCE]] - document - branding/QUICK-REFERENCE.md
+- [[brandingREADME]] - document - branding/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1004]]
+- 1 edge to [[_COMMUNITY_Community 911]]
+- 1 edge to [[_COMMUNITY_Community 1062]]
+- 1 edge to [[_COMMUNITY_Community 985]]
+- 1 edge to [[_COMMUNITY_Community 782]]
 
 ## Top bridge nodes
-- [[§5 — Trivy Container Scan Results]] - degree 4, connects to 1 community
+- [[INDEX]] - degree 4, connects to 2 communities
+- [[brandingREADME]] - degree 5, connects to 1 community
+- [[QUICK-REFERENCE]] - degree 4, connects to 1 community

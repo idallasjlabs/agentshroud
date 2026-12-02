@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2144"
+community: "Community 1909"
 location: "L246"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2144
+  - community/Community_1909
 ---
 
 # Preferred Formats
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[7. Output Formatting Contract]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2144
+#graphify/document #graphify/EXTRACTED #community/Community_1909

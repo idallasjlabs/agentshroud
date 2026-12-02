@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/email_service.py"
 type: "code"
-community: "GatewayEmailService"
+community: "Community 207"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # GatewayEmailService
 
 ## Connections
-- [[dot-__init__()_66]] - `method` [EXTRACTED]
-- [[dot-build_message()]] - `method` [EXTRACTED]
-- [[dot-send()]] - `method` [EXTRACTED]
-- [[dot-sender()]] - `method` [EXTRACTED]
+- [[.__init__()_65]] - `method` [EXTRACTED]
+- [[.build_message()]] - `method` [EXTRACTED]
+- [[.send()]] - `method` [EXTRACTED]
+- [[.sender()]] - `method` [EXTRACTED]
 - [[Sends owner-comms email over an injectable SMTP transport.]] - `rationale_for` [EXTRACTED]
 - [[TestSend]] - `uses` [INFERRED]
 - [[_service()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[test_gateway_email_service.py]] - `imports` [EXTRACTED]
 - [[test_sender_property()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/Community_207

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Network Topology.md"
 type: "document"
-community: "Network Topology"
+community: "Community 1355"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Network_Topology
+  - community/Community_1355
 ---
 
 # Network Topology
@@ -19,4 +19,4 @@ tags:
 - [[Related Notes_67]] - `contains` [EXTRACTED]
 - [[Traffic Routing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Network_Topology
+#graphify/document #graphify/EXTRACTED #community/Community_1355

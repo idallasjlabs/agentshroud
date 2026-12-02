@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1370
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Audit Branch (Merge Regression Detection)]] - document - .agents/skills/i-ab/SKILL.md
-- [[GSDL-715 (Merge Regression Ticket)]] - concept - .agents/skills/i-ab/SKILL.md
-- [[i-crpr — Production-Ready PR Skill]] - document - .agents/skills/i-crpr/SKILL.md
+- [[06-operations]] - document - docs/diagrams/06-operations.md
+- [[18. Runbook  Decision Tree — On-Call Logic]] - document - docs/diagrams/06-operations.md
+- [[19. Incident Response Flow — Severity & Escalation]] - document - docs/diagrams/06-operations.md
+- [[20. Monitoring & Observability Map]] - document - docs/diagrams/06-operations.md
+- [[AgentShroud — Operations & Reliability Diagrams]] - document - docs/diagrams/06-operations.md
+- [[Incident Response Flow — Severity & Escalation]] - concept - docs/diagrams/06-operations.md
+- [[Monitoring & Observability Map]] - concept - docs/diagrams/06-operations.md
+- [[Runbook  Decision Tree — On-Call Logic]] - concept - docs/diagrams/06-operations.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +23,10 @@ members: 3
 TABLE source_file, type FROM #community/Community_1370
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 236]]
+
+## Top bridge nodes
+- [[Incident Response Flow — Severity & Escalation]] - degree 3, connects to 1 community
+- [[Runbook  Decision Tree — On-Call Logic]] - degree 3, connects to 1 community

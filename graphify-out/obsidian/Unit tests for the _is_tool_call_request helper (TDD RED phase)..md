@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "rationale"
-community: "test_file_sandbox_message_gate.py"
+community: "Community 302"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_302
 ---
 
 # Unit tests for the _is_tool_call_request helper (TDD RED phase).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIsToolCallRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_302

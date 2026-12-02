@@ -1,81 +1,73 @@
 ---
 type: community
-members: 68
+members: 60
 ---
 
 # Community 83
 
-**Members:** 68 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[.by_name()]] - code - gateway/skills/manifest.py
-- [[.client()_7]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_build_excludes_manifest_json_itself()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_build_includes_all_files()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_build_is_sorted_deterministically()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_by_name_lookup()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_deploy_copies_files_to_dest()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_deploy_is_idempotent()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_deploy_overwrites_changed_content()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_deploy_to_multiple_destinations()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_deploy_writes_manifest_json()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_drift_detected_on_hash_mismatch()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_drift_detected_on_missing_file()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_dry_run_does_not_mutate_existing_dest()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_dry_run_writes_nothing_to_empty_dest()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_from_empty_source_raises()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_hash_changes_when_content_changes()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_hash_is_sha256_of_content()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_manifest_json_in_source_is_excluded()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_missing_source_raises()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_no_drift_returns_empty_list()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_plan_classifies_create_when_dest_absent()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_plan_classifies_skip_when_hash_matches()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_plan_classifies_update_when_content_differs()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_plan_is_deterministic()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_plan_is_pure_writes_nothing()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_plan_maps_canonical_to_each_bot_destination()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_planned_action_is_immutable()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_real_deploy_returns_actions_too()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_reload_requires_auth()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_reload_returns_500_on_source_missing()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_returns_all_drifted_items()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_serialise_contains_version_and_timestamp()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[.to_dict()_13]] - code - gateway/skills/manifest.py
-- [[.to_dict()_14]] - code - gateway/skills/manifest.py
-- [[.to_json()]] - code - gateway/skills/manifest.py
-- [[A single item in the skills manifest.]] - rationale - gateway/skills/manifest.py
-- [[An empty source directory must raise ValueError.]] - rationale - gateway/tests/test_skills_manifest_sync.py
-- [[Compute the deploy plan without mutating the filesystem.      Pure with respect]] - rationale - gateway/skills/manifest.py
-- [[Copy all files in manifest from source to each per-bot destination.      Beh]] - rationale - gateway/skills/manifest.py
-- [[In-memory representation of the skillsagentsMCP manifest.]] - rationale - gateway/skills/manifest.py
-- [[ManifestEntry]] - code - gateway/skills/manifest.py
-- [[One unit of work in a deploy plan (canonical entry - per-bot path).      ``acti]] - rationale - gateway/skills/manifest.py
-- [[Path_43]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[PlannedAction]] - code - gateway/skills/manifest.py
-- [[Return names of entries that are missing or hash-mismatched in dest.      Retu]] - rationale - gateway/skills/manifest.py
-- [[SkillsManifest]] - code - gateway/skills/manifest.py
-- [[TestClient_1]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestDeployDryRun]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestDeployManifest]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestManifestEntry]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestPlanDeploy]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestSkillsManifest]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestSkillsReloadEndpoint]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[TestValidateManifest]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[The plan is a pure function it maps canonical source entries to each     per-bo]] - rationale - gateway/tests/test_skills_manifest_sync.py
-- [[Write {relative_path content} under root.]] - rationale - gateway/tests/test_skills_manifest_sync.py
-- [[_sha256()_1]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[_write_tree()_1]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[deploy_manifest()]] - code - gateway/skills/manifest.py
-- [[gatewayskillsmanifest.py (SkillsManifest)]] - code - gateway/skills/manifest.py
-- [[manifest.json must never appear as an entry even when present in source.]] - rationale - gateway/tests/test_skills_manifest_sync.py
-- [[manifest.py]] - code - gateway/skills/manifest.py
-- [[plan_deploy()]] - code - gateway/skills/manifest.py
-- [[test_skills_manifest_sync.py]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[validate_manifest()]] - code - gateway/skills/manifest.py
+- [[8D Root Cause Analysis_2]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[AWS Cloud Management & FinOps_2]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[Branding Specialist (BS)_2]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Data Validation (DATA-VAL)_2]] - document - docker/config/hermes/skills/i-data/README.md
+- [[Git Workflow Guardian (GIT-GUARD)_2]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[Hermes — Podcast Production Orchestrator_2]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[Purpose_177]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[Purpose_178]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Purpose_179]] - document - docker/config/hermes/skills/i-data/README.md
+- [[Purpose_180]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[Purpose_181]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[Purpose_182]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[Purpose_183]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[Purpose_185]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[Purpose_186]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Purpose_187]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[Purpose_188]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[Purpose_189]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[Red Team Adversarial Tester (SEC-OFFENSE)_2]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Related Skills_119]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[Related Skills_120]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Related Skills_121]] - document - docker/config/hermes/skills/i-data/README.md
+- [[Related Skills_122]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[Related Skills_123]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[Related Skills_124]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[Related Skills_125]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[Related Skills_127]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[Related Skills_128]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Related Skills_129]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[Related Skills_130]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[Related Skills_131]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[Security Review (SEC)_2]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[System Audit Vault_2]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[Technical Writer (TW)_2]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[Usage_135]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[Usage_136]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Usage_137]] - document - docker/config/hermes/skills/i-data/README.md
+- [[Usage_138]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[Usage_139]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[Usage_140]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[Usage_141]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[Usage_143]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[Usage_144]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Usage_145]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[Usage_146]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[Usage_147]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[Vulcan — Subject Matter Auditor_9]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[hermesskillsi-awsREADME]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[hermesskillsi-bsREADME]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[hermesskillsi-dataREADME]] - document - docker/config/hermes/skills/i-data/README.md
+- [[hermesskillsi-eightdREADME]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[hermesskillsi-ggREADME]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[hermesskillsi-hermesREADME]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[hermesskillsi-macREADME]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[hermesskillsi-savREADME]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[hermesskillsi-sec-offenseREADME]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[hermesskillsi-secREADME]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[hermesskillsi-twREADME]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[hermesskillsi-vulcanREADME]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[macOS System Administrator (MAC)_2]] - document - docker/config/hermes/skills/i-mac/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,16 +77,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 489]]
-- 4 edges to [[_COMMUNITY_Community 924]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 2072]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 641]]
+- 1 edge to [[_COMMUNITY_Community 1681]]
+- 1 edge to [[_COMMUNITY_Community 694]]
+- 1 edge to [[_COMMUNITY_Community 849]]
+- 1 edge to [[_COMMUNITY_Community 1666]]
+- 1 edge to [[_COMMUNITY_Community 685]]
+- 1 edge to [[_COMMUNITY_Community 637]]
+- 1 edge to [[_COMMUNITY_Community 977]]
+- 1 edge to [[_COMMUNITY_Community 1546]]
+- 1 edge to [[_COMMUNITY_Community 1680]]
 
 ## Top bridge nodes
-- [[SkillsManifest]] - degree 25, connects to 4 communities
-- [[deploy_manifest()]] - degree 25, connects to 3 communities
-- [[test_skills_manifest_sync.py]] - degree 18, connects to 2 communities
-- [[ManifestEntry]] - degree 15, connects to 1 community
-- [[plan_deploy()]] - degree 13, connects to 1 community
+- [[hermesskillsi-bsREADME]] - degree 23, connects to 10 communities

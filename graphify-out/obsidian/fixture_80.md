@@ -1,20 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/models.py"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # fixture
 
 ## Connections
-- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
-- [[dot-default_config()]] - `references` [EXTRACTED]
-- [[dot-mock_config()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
-- [[dot-tool_config()]] - `references` [EXTRACTED]
+- [[._close_middleware_after()]] - `references` [EXTRACTED]
+- [[.default_config()]] - `references` [EXTRACTED]
+- [[.mock_config()]] - `references` [EXTRACTED]
+- [[.sanitizer()_3]] - `references` [EXTRACTED]
+- [[.tool_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_0

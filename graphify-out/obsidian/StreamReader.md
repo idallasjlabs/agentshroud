@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "_handle"
+community: "Community 1462"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/Community_1462
 ---
 
 # StreamReader
@@ -14,4 +14,4 @@ tags:
 - [[_handle()_2]] - `references` [EXTRACTED]
 - [[_pump()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/Community_1462

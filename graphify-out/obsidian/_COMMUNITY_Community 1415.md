@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1415
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Hermes — Reference Verifier Skill]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Podcast Production Pipeline (multi-agent)]] - concept - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[i-hermes README (Podcast Production Orchestrator)]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[._patch_all()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_all_clean()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_all_not_run_is_not_configured()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_critical_dominates()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_high_means_warning()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Any_7]] - code
+- [[TestAggregateResults]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[_stub_summary()]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +23,10 @@ members: 3
 TABLE source_file, type FROM #community/Community_1415
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 220]]
+
+## Top bridge nodes
+- [[TestAggregateResults]] - degree 6, connects to 1 community
+- [[_stub_summary()]] - degree 3, connects to 1 community

@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # Community 688
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Any_89]] - code - voice_gateway/tts.py
-- [[Frequencies well below the Nyquist (≤3 kHz) must pass through with minimal     a]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Kaiser-windowed sinc anti-aliasing filter suppresses content above the output]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Resample raw S16LE mono PCM from src_rate Hz to dst_rate Hz.      For downsa]] - rationale - voice_gateway/tts.py
-- [[Return text suitable for TTS synthesis on the ESP32 voice interface.      Two]] - rationale - voice_gateway/tts.py
-- [[Split an agent reply into ordered sentence-sized TTS chunks.      Applies normal]] - rationale - voice_gateway/tts.py
-- [[Synthesize text to raw S16LE PCM mono audio bytes at TARGET_SAMPLE_RATE.]] - rationale - voice_gateway/tts.py
-- [[_get_pipeline()]] - code - voice_gateway/tts.py
-- [[_resample_s16le_mono()]] - code - voice_gateway/tts.py
-- [[normalize_for_speech()]] - code - voice_gateway/tts.py
-- [[split_for_speech()]] - code - voice_gateway/tts.py
-- [[synthesize()]] - code - voice_gateway/tts.py
-- [[test_resample_antialias_attenuates_above_nyquist()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_resample_passband_preserved()]] - code - gateway/tests/test_voice_gateway.py
-- [[tts.py]] - code - voice_gateway/tts.py
+- [[Added_11]] - document - CHANGELOG.md
+- [[Added — Tranche 1 True Collaboration Architecture]] - document - CHANGELOG.md
+- [[Added — Tranche 2 Private Service Data Isolation]] - document - CHANGELOG.md
+- [[Added — Tranche 3 Security Tools (IEC 62443 Alignment)]] - document - CHANGELOG.md
+- [[Container Security Scorecard — Baseline Scores]] - document - CHANGELOG.md
+- [[Deferred to post-v1.0.0]] - document - CHANGELOG.md
+- [[Fixed_9]] - document - CHANGELOG.md
+- [[Fixed_10]] - document - CHANGELOG.md
+- [[Summary_23]] - document - CHANGELOG.md
+- [[Summary_24]] - document - CHANGELOG.md
+- [[Summary_25]] - document - CHANGELOG.md
+- [[Tests]] - document - CHANGELOG.md
+- [[Tests_1]] - document - CHANGELOG.md
+- [[Tests_2]] - document - CHANGELOG.md
+- [[Tranche Status]] - document - CHANGELOG.md
+- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - document - CHANGELOG.md
+- [[1.2.1 — releasev1.2.1-quality-sweep (2026-06-27)]] - document - CHANGELOG.md
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 3 — 2026-03-15)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 847]]
-- 1 edge to [[_COMMUNITY_Community 1006]]
+- 3 edges to [[_COMMUNITY_Community 986]]
+- 3 edges to [[_COMMUNITY_Community 838]]
+- 2 edges to [[_COMMUNITY_Community 532]]
+- 2 edges to [[_COMMUNITY_Community 839]]
+- 1 edge to [[_COMMUNITY_Community 1137]]
+- 1 edge to [[_COMMUNITY_Community 1457]]
 
 ## Top bridge nodes
-- [[tts.py]] - degree 7, connects to 2 communities
-- [[normalize_for_speech()]] - degree 6, connects to 2 communities
-- [[split_for_speech()]] - degree 5, connects to 2 communities
-- [[_resample_s16le_mono()]] - degree 6, connects to 1 community
-- [[synthesize()]] - degree 6, connects to 1 community
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 3 — 2026-03-15)]] - degree 10, connects to 5 communities
+- [[1.2.1 — releasev1.2.1-quality-sweep (2026-06-27)]] - degree 8, connects to 4 communities
+- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - degree 10, connects to 2 communities
+- [[Tests_1]] - degree 4, connects to 1 community

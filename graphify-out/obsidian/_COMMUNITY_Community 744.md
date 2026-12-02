@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 744
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_10]] - document - .agents/skills/i-sec/SKILL.md
-- [[Core Principle_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 1 Application Security_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 2 Container Security_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 3 Network Security_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 4 Data Flow Security_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Output Format_21]] - document - .agents/skills/i-sec/SKILL.md
-- [[Review Layers_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Role_65]] - document - .agents/skills/i-sec/SKILL.md
-- [[SKILL_50]] - document - .agents/skills/i-sec/SKILL.md
-- [[SecureClaw-Specific Threat Model_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Skill Security Review (SEC)_1]] - document - .agents/skills/i-sec/SKILL.md
-- [[Verification Commands_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Config Keys Read]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Environment Variables Used]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Extended v0.8.0 Modules]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[FileSandbox Configuration (hardcoded in __init__)]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Imports From  Exports To]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Key Classes  Functions]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Known Issues  Notes]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Memory Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[P1 Core Guards]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Purpose]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Related]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Responsibilities]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Security Modules Initialized]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Tool Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[middleware.py_1]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[middleware.py]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[process_request Flow]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Skill Security Review (SEC)_1]] - degree 9, connects to 1 community
+- [[middleware.py]] - degree 2, connects to 1 community

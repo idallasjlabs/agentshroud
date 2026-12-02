@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "EnvelopeSigner"
+community: "Community 322"
 location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EnvelopeSigner
+  - community/Community_322
 ---
 
 # handler()
@@ -17,4 +17,4 @@ tags:
 - [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `indirect_call` [INFERRED]
 - [[test_pke_status_summary_and_per_feed()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/EnvelopeSigner
+#graphify/code #graphify/INFERRED #community/Community_322

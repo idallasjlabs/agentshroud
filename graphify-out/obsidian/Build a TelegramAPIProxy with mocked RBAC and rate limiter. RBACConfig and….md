@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "rationale"
-community: "test_telegram_pipeline.py"
+community: "Community 402"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_telegram_pipelinepy
+  - community/Community_402
 ---
 
 # Build a TelegramAPIProxy with mocked RBAC and rate limiter. RBACConfig and…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_proxy()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_telegram_pipelinepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_402

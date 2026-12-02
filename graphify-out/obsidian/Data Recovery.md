@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "Crash Recovery"
+community: "Community 660"
 location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/Community_660
 ---
 
 # Data Recovery
@@ -16,4 +16,4 @@ tags:
 - [[Ledger Database_1]] - `contains` [EXTRACTED]
 - [[Pending Approvals]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_660

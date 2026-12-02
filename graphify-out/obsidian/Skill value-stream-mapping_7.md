@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-value-stream-mapping/SKILL.md"
+source_file: ".opencode/agents/i-value-stream-mapping.md"
 type: "document"
-community: "Community 1478"
-location: "L5"
+community: "Community 2318"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1478
+  - community/Community_2318
 ---
 
 # Skill: value-stream-mapping
 
 ## Connections
-- [[SKILL_198]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-value-stream-mapping]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1478
+#graphify/document #graphify/EXTRACTED #community/Community_2318

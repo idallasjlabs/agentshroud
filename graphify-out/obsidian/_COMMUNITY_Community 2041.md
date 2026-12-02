@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2041
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[deployment-mode.sh]] - code - scripts/lib/deployment-mode.sh
-- [[deployment-mode.sh script]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_mode_resolve()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_profile_flags()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_runs_edge()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_runs_local_agents()]] - code - scripts/lib/deployment-mode.sh
-- [[deployment_up_flags()]] - code - scripts/lib/deployment-mode.sh
+- [[OTA Promotion Gate Rationale (2026-07-27 incident)]] - rationale - scripts/promote-firmware.sh
+- [[promote-firmware.sh]] - code - scripts/promote-firmware.sh
+- [[promote-firmware.sh script]] - code - scripts/promote-firmware.sh
 
 ## Live Query (requires Dataview plugin)
 

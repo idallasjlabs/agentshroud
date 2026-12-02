@@ -1,20 +1,20 @@
 ---
 source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "OpenSCAP"
+community: "Community 417"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenSCAP
+  - community/Community_417
 ---
 
 # OpenClaw Integration (Primary Target)
 
 ## Connections
 - [[Architecture Overview_3]] - `contains` [EXTRACTED]
-- [[Configuration_21]] - `contains` [EXTRACTED]
+- [[Configuration_20]] - `contains` [EXTRACTED]
 - [[Integration Guide]] - `contains` [EXTRACTED]
 - [[Integration Testing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenSCAP
+#graphify/document #graphify/EXTRACTED #community/Community_417

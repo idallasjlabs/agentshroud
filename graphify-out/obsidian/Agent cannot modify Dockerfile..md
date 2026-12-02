@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestConfigurationProtection"
+community: "Community 41"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestConfigurationProtection
+  - community/Community_41
 ---
 
 # Agent cannot modify Dockerfile.
 
 ## Connections
-- [[dot-test_dockerfile_write_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_dockerfile_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestConfigurationProtection
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

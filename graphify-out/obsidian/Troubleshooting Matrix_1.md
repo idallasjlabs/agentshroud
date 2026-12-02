@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md"
 type: "document"
-community: "Community 334"
+community: "Community 1009"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/Community_1009
 ---
 
 # Troubleshooting Matrix
@@ -20,9 +20,9 @@ tags:
 - [[PII  Sanitization Issues]] - `contains` [EXTRACTED]
 - [[Prompt Injection Issues]] - `contains` [EXTRACTED]
 - [[Quick Diagnosis Flow]] - `contains` [EXTRACTED]
-- [[Related Notes_64]] - `contains` [EXTRACTED]
+- [[Related Notes_12]] - `contains` [EXTRACTED]
 - [[Security Module Issues]] - `contains` [EXTRACTED]
 - [[Startup Issues]] - `contains` [EXTRACTED]
 - [[Troubleshooting Matrix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_334
+#graphify/document #graphify/EXTRACTED #community/Community_1009

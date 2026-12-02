@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1634
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[App Icon 16x16 (AgentShroud logo mark)]] - image - branding/icons/app/icon-16x16.png
+- [[Part A - Structural extraction for code files]] - document - .agents/skills/graphify/references/extraction.md
+- [[Part B - Semantic extraction (parallel subagents)]] - document - .agents/skills/graphify/references/extraction.md
+- [[Part C - Merge AST + semantic into final extraction]] - document - .agents/skills/graphify/references/extraction.md
+- [[extraction]] - document - .agents/skills/graphify/references/extraction.md
+- [[graphify Step 3 - Parts A, B and C]] - document - .agents/skills/graphify/references/extraction.md
 
 ## Live Query (requires Dataview plugin)
 

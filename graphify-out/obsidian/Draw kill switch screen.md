@@ -1,17 +1,17 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "rationale"
-community: "ControlCenter"
+community: "Community 364"
 location: "L230"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/Community_364
 ---
 
 # Draw kill switch screen
 
 ## Connections
-- [[dot-draw_kill_switch()]] - `rationale_for` [EXTRACTED]
+- [[.draw_kill_switch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ControlCenter
+#graphify/rationale #graphify/EXTRACTED #community/Community_364

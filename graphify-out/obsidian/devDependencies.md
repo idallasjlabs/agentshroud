@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/package.json"
 type: "code"
-community: "browser-extension/package.json"
+community: "Community 837"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser-extension/packagejson
+  - community/Community_837
 ---
 
 # devDependencies
@@ -15,4 +15,4 @@ tags:
 - [[browser-extensionpackage.json]] - `contains` [EXTRACTED]
 - [[jest]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser-extension/packagejson
+#graphify/code #graphify/EXTRACTED #community/Community_837

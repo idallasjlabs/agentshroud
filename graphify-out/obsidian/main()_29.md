@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_playback_state/test_playback_state.c"
 type: "code"
-community: "test_playback_state.c"
+community: "Community 320"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_playback_statec
+  - community/Community_320
 ---
 
 # main()
@@ -25,4 +25,4 @@ tags:
 - [[test_resume_offset_rewinds_8kb()]] - `calls` [EXTRACTED]
 - [[test_track_sent_ok_is_monotonic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_playback_statec
+#graphify/code #graphify/EXTRACTED #community/Community_320

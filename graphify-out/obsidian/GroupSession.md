@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 107"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_107
 ---
 
 # GroupSession
 
 ## Connections
-- [[dot-get_or_create_group_session()]] - `calls` [EXTRACTED]
+- [[.get_or_create_group_session()]] - `calls` [EXTRACTED]
 - [[Represents a shared workspace + memory for a group.]] - `rationale_for` [EXTRACTED]
 - [[session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_107

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "concept"
-community: "TELEGRAM_ISSUES.md"
+community: "Community 658"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/TELEGRAM_ISSUESmd
+  - graphify/INFERRED
+  - community/Community_658
 ---
 
 # Multi-Host Infrastructure (Marvin/Trillian/Pi)
 
 ## Connections
-- [[RUNBOOK_1]] - `references` [EXTRACTED]
+- [[RUNBOOK]] - `references` [EXTRACTED]
 - [[raspberry-pi]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/TELEGRAM_ISSUESmd
+#graphify/concept #graphify/INFERRED #community/Community_658

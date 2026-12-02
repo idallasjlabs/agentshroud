@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/mac-app-discovery.md"
+source_file: ".github/agents/i-mac.agent.md"
 type: "document"
-community: "Community 883"
-location: "L24"
+community: "Community 494"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_883
+  - community/Community_494
 ---
 
 # Discovery Strategy
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 — Enrichment_5]] - `contains` [EXTRACTED]
 - [[Phase 5 — Output Generation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_883
+#graphify/document #graphify/EXTRACTED #community/Community_494

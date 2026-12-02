@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
+community: "Community 59"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # Commands
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AddResource]] - `references` [EXTRACTED]
 - [[ApprovalAction]] - `references` [EXTRACTED]
-- [[Cli_1]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
 - [[GetResource]] - `references` [EXTRACTED]
 - [[Option]] - `references` [EXTRACTED]
 - [[ServiceTarget]] - `references` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[String]] - `references` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

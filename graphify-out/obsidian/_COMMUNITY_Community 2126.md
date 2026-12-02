@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2126
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_10]] - document - .cursor/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_10]] - document - .cursor/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_1]] - document - .cursor/agents/i-integration-qa.md
-- [[i-integration-qa_1]] - document - .cursor/agents/i-integration-qa.md
+- [[i-daedalus README — Concept Illustrator]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[i-daedalus SKILL — Concept Illustrator]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

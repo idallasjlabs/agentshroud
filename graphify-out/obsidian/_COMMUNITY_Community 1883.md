@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1883
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[asb rollback]] - code - scripts/asb
+- [[.test_five_with_icc_disabled_and_validator()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_with_icc_disabled()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_baseline()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1883
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1174]]
+
+## Top bridge nodes
+- [[TestScoreNetworkSegmentation]] - degree 4, connects to 1 community

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1842
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Gemini CLI (SECONDARY agent configuration)]] - concept - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[_json_escape()]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[_read_token_file()]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[agentshroud-ssh-exec.sh]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[agentshroud-ssh-exec.sh script]] - code - docker/scripts/agentshroud-ssh-exec.sh
 
 ## Live Query (requires Dataview plugin)
 

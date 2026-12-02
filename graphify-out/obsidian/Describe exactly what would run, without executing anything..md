@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "multi_host_test.py"
+community: "Community 878"
 location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/Community_878
 ---
 
 # Describe exactly what would run, without executing anything.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_dry_run_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_878

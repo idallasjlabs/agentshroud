@@ -1,11 +1,11 @@
 ---
 source_file: "dashboard/README.md"
 type: "concept"
-community: "dashboard/README.md"
+community: "Community 480"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/dashboard/READMEmd
+  - community/Community_480
 ---
 
 # NetworkInspector Component (Outbound Request Monitor)
@@ -14,4 +14,4 @@ tags:
 - [[DOCKER-VPN-NETWORKING]] - `semantically_similar_to` [INFERRED]
 - [[dashboardREADME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/dashboard/READMEmd
+#graphify/concept #graphify/EXTRACTED #community/Community_480

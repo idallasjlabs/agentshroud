@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[i-security-reviewer_2]] - document - .omp/agents/i-security-reviewer.md
-- [[security-reviewer_3]] - document - .omp/agents/i-security-reviewer.md
+- [[.ompagentsi-chaos-engineering]] - document - .omp/agents/i-chaos-engineering.md
+- [[Skill chaos-engineering_6]] - document - .omp/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,19 @@
 ---
-source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
+source_file: ".opencode/agents/i-mc.md"
 type: "document"
-community: "Community 811"
-location: "L5"
+community: "Community 1121"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_811
+  - community/Community_1121
 ---
 
 # GSDE&G Development Master Checklist
 
 ## Connections
-- [[Emergency Hotfix_13]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-mc]] - `contains` [EXTRACTED]
+- [[Emergency Hotfix_6]] - `contains` [EXTRACTED]
 - [[Phase 1 · Plan & Branch  → `ggSKILL.md`_6]] - `contains` [EXTRACTED]
 - [[Phase 2 · TDD  → `tddSKILL.md`_6]] - `contains` [EXTRACTED]
 - [[Phase 3 · QA  → `qaSKILL.md`_6]] - `contains` [EXTRACTED]
@@ -21,8 +22,6 @@ tags:
 - [[Phase 6 · CI  → `cicdSKILL.md`_6]] - `contains` [EXTRACTED]
 - [[Phase 7 · Deploy  → `psSKILL.md`_6]] - `contains` [EXTRACTED]
 - [[Quick Commands_6]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_104]] - `contains` [EXTRACTED]
 - [[Skill Index_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_811
+#graphify/document #graphify/EXTRACTED #community/Community_1121

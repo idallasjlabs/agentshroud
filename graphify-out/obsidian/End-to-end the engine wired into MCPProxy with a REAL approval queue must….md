@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "rationale"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L506"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # End-to-end: the engine wired into MCPProxy with a REAL approval queue must…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

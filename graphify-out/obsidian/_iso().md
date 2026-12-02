@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "Community 2048"
+community: "Community 0"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2048
+  - community/Community_0
 ---
 
 # _iso()
 
 ## Connections
-- [[.request()_2]] - `calls` [EXTRACTED]
+- [[.request()_1]] - `calls` [EXTRACTED]
 - [[approvals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2048
+#graphify/code #graphify/EXTRACTED #community/Community_0

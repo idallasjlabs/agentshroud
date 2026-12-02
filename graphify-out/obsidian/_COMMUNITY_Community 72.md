@@ -1,89 +1,77 @@
 ---
 type: community
-members: 76
+members: 64
 ---
 
 # Community 72
 
-**Members:** 76 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[.__init__()_58]] - code - gateway/proxy/web_proxy.py
-- [[.__init__()_85]] - code - gateway/security/dns_filter.py
-- [[._cleanup_rate_window()]] - code - gateway/security/dns_filter.py
-- [[._detect_tunneling()]] - code - gateway/security/dns_filter.py
-- [[._domain_in_allowlist()]] - code - gateway/security/dns_filter.py
-- [[._is_private_ip()_1]] - code - gateway/security/dns_filter.py
-- [[.check()_4]] - code - gateway/security/dns_filter.py
-- [[.dns_filter()]] - code - gateway/tests/test_dns_filter.py
-- [[.get_audit_log()_3]] - code - gateway/security/dns_filter.py
-- [[.get_flagged_queries()]] - code - gateway/security/dns_filter.py
-- [[.resolve_and_cache()]] - code - gateway/security/dns_filter.py
-- [[.shannon_entropy()]] - code - gateway/security/dns_filter.py
-- [[.test_allowlist_blocks_unlisted_in_enforce()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_allowlist_permits_listed_domain()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_allowlist_permits_subdomain()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_base64_in_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_burst_queries_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_common_services_allowed()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_default_allows_all_domains()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_default_mode_is_enforce()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_empty_string()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_enforce_mode_blocks_tunneling()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_flagged_queries_in_log()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_generous_defaults()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_hex_encoded_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_high_entropy_string()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_high_entropy_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_log_contains_timestamp()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_log_contains_verdict()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_long_but_legitimate_domain()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_low_entropy_string()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_monitor_mode_never_blocks()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_multiple_long_labels_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_no_allowlist_allows_all()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_normal_domain_allowed()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_normal_rate_not_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_private_ip_detection()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_public_ip_not_private()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_queries_logged()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_resolve_and_cache_empty_domain_graceful()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_stable_resolution_passes()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_strict_has_allowlist()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_subdomain_allowed()]] - code - gateway/tests/test_dns_filter.py
-- [[.test_very_long_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
-- [[DNSFilter]] - code - gateway/security/dns_filter.py
-- [[DNSFilterConfig]] - code - gateway/security/dns_filter.py
-- [[DNSQuery]] - code - gateway/security/dns_filter.py
-- [[DNSVerdict]] - code - gateway/security/dns_filter.py
-- [[Default mode is enforce after v0.8.0 enforcement hardening.]] - rationale - gateway/tests/test_dns_filter.py
-- [[Even suspicious queries pass in monitor mode.]] - rationale - gateway/tests/test_dns_filter.py
-- [[Known private ranges should be detected.]] - rationale - gateway/tests/test_dns_filter.py
-- [[Public IPs should not be flagged as private.]] - rationale - gateway/tests/test_dns_filter.py
-- [[Resolve domain to an IP and cache it for 5 minutes.]] - rationale - gateway/security/dns_filter.py
-- [[Resolving a domain that fails should return empty string gracefully.]] - rationale - gateway/tests/test_dns_filter.py
-- [[Return True if the IP address is in a private  loopback range.]] - rationale - gateway/security/dns_filter.py
-- [[Seeding the same IP twice should not flag rebinding.]] - rationale - gateway/tests/test_dns_filter.py
-- [[TestAuditLogging]] - code - gateway/tests/test_dns_filter.py
-- [[TestDNSAllowlist]] - code - gateway/tests/test_dns_filter.py
-- [[TestDNSFilterConfig]] - code - gateway/tests/test_dns_filter.py
-- [[TestDNSRebinding]] - code - gateway/tests/test_dns_filter.py
-- [[TestDNSTunnelingDetection]] - code - gateway/tests/test_dns_filter.py
-- [[TestEntropyCalculator]] - code - gateway/tests/test_dns_filter.py
-- [[TestNormalDNSResolution]] - code - gateway/tests/test_dns_filter.py
-- [[TestRateLimiting]] - code - gateway/tests/test_dns_filter.py
-- [[TunnelingPattern]] - code - gateway/security/dns_filter.py
-- [[URLAnalyzer_1]] - code - gateway/proxy/web_proxy.py
-- [[WebContentScanner_1]] - code - gateway/proxy/web_proxy.py
-- [[WebProxyConfig_1]] - code - gateway/proxy/web_proxy.py
-- [[default_config()_1]] - code - gateway/tests/test_dns_filter.py
-- [[dns_filter()]] - code - gateway/tests/test_dns_filter.py
-- [[dns_filter.py]] - code - gateway/security/dns_filter.py
-- [[monitor_config()]] - code - gateway/tests/test_dns_filter.py
-- [[monitor_filter()]] - code - gateway/tests/test_dns_filter.py
-- [[strict_config()]] - code - gateway/tests/test_dns_filter.py
-- [[strict_filter()]] - code - gateway/tests/test_dns_filter.py
-- [[test_dns_filter.py]] - code - gateway/tests/test_dns_filter.py
+- [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
+- [[Add a user to a group.]] - rationale - gateway/cli/main.py
+- [[Aggregate health report.]] - rationale - gateway/cli/main.py
+- [[Any_82]] - code
+- [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
+- [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
+- [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
+- [[Get container logs for a service.]] - rationale - gateway/cli/main.py
+- [[Inbound MCP Edge status, killunkill, enrollment.]] - rationale - gateway/cli/main.py
+- [[List all contributors with roles and groups.]] - rationale - gateway/cli/main.py
+- [[List all service containers with status.]] - rationale - gateway/cli/main.py
+- [[Open a one-time enrollment window; prints the code once.]] - rationale - gateway/cli/main.py
+- [[Print a write result; a refusal or an unconfirmed no-op never exits 0.]] - rationale - gateway/cli/main.py
+- [[Query recent security events.]] - rationale - gateway/cli/main.py
+- [[Restart a service container.]] - rationale - gateway/cli/main.py
+- [[Revoke a vendor, client or token (takes effect on the next request).]] - rationale - gateway/cli/main.py
+- [[Set collaboration mode for a group.]] - rationale - gateway/cli/main.py
+- [[Set configuration values.]] - rationale - gateway/cli/main.py
+- [[Show SOC correlation summary.]] - rationale - gateway/cli/main.py
+- [[Show current risk score and level.]] - rationale - gateway/cli/main.py
+- [[Show edge state, per-vendor counters, kills and recent calls.]] - rationale - gateway/cli/main.py
+- [[Show pending egress approval requests.]] - rationale - gateway/cli/main.py
+- [[Stop a service container.]] - rationale - gateway/cli/main.py
+- [[Stream real-time events or logs via WebSocket.]] - rationale - gateway/cli/main.py
+- [[Trigger a security scan.]] - rationale - gateway/cli/main.py
+- [[_edge_result()]] - code - gateway/cli/main.py
+- [[_edge_target()]] - code - gateway/cli/main.py
+- [[_edge_target_options()]] - code - gateway/cli/main.py
+- [[add()_1]] - code - gateway/cli/main.py
+- [[add_collaborator()_1]] - code - gateway/cli/main.py
+- [[add_group_member()_1]] - code - gateway/cli/main.py
+- [[agentshroud-soc — Python CLI for the AgentShroud SOC Shared Command Layer.…]] - rationale - gateway/cli/main.py
+- [[approve()_3]] - code - gateway/cli/main.py
+- [[argument]] - code
+- [[climain.py]] - code - gateway/cli/main.py
+- [[command_9]] - code
+- [[deny()_3]] - code - gateway/cli/main.py
+- [[edge()_2]] - code - gateway/cli/main.py
+- [[edge_enroll()_1]] - code - gateway/cli/main.py
+- [[edge_kill()_1]] - code - gateway/cli/main.py
+- [[edge_status()]] - code - gateway/cli/main.py
+- [[edge_unkill()_1]] - code - gateway/cli/main.py
+- [[freeze()]] - code - gateway/cli/main.py
+- [[get()]] - code - gateway/cli/main.py
+- [[get_correlation()]] - code - gateway/cli/main.py
+- [[get_egress_pending()_1]] - code - gateway/cli/main.py
+- [[get_events()]] - code - gateway/cli/main.py
+- [[get_groups()]] - code - gateway/cli/main.py
+- [[get_health()_1]] - code - gateway/cli/main.py
+- [[get_logs()_2]] - code - gateway/cli/main.py
+- [[get_risk()]] - code - gateway/cli/main.py
+- [[get_services()]] - code - gateway/cli/main.py
+- [[get_users()]] - code - gateway/cli/main.py
+- [[group]] - code
+- [[option]] - code
+- [[pass_context]] - code
+- [[restart()]] - code - gateway/cli/main.py
+- [[restart_service()_3]] - code - gateway/cli/main.py
+- [[scan()_3]] - code - gateway/cli/main.py
+- [[set()]] - code - gateway/cli/main.py
+- [[set_mode()_1]] - code - gateway/cli/main.py
+- [[stop()]] - code - gateway/cli/main.py
+- [[stop_service()_3]] - code - gateway/cli/main.py
+- [[tail()_1]] - code - gateway/cli/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,26 +81,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 5 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 1000]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 452]]
+- 24 edges to [[_COMMUNITY_Community 270]]
+- 22 edges to [[_COMMUNITY_Community 938]]
+- 7 edges to [[_COMMUNITY_Community 206]]
+- 4 edges to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[DNSFilterConfig]] - degree 49, connects to 7 communities
-- [[.__init__()_58]] - degree 12, connects to 5 communities
-- [[dns_filter.py]] - degree 10, connects to 4 communities
-- [[DNSFilter]] - degree 36, connects to 3 communities
-- [[WebProxyConfig_1]] - degree 4, connects to 3 communities
+- [[climain.py]] - degree 43, connects to 4 communities
+- [[restart_service()_3]] - degree 8, connects to 2 communities
+- [[stop_service()_3]] - degree 8, connects to 2 communities
+- [[tail()_1]] - degree 8, connects to 2 communities
+- [[add_collaborator()_1]] - degree 7, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "Community 106"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_106
 ---
 
 # Tear down services from a compose file.
 
 ## Connections
-- [[dot-compose_down()_1]] - `rationale_for` [EXTRACTED]
+- [[.compose_down()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_106

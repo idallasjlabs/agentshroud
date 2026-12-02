@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 1355
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[API Call Structure_3]] - document - .github/agents/i-apollo.agent.md
-- [[Apollo — Audio Systems Producer_4]] - document - .github/agents/i-apollo.agent.md
-- [[Audio Quality Settings_3]] - document - .github/agents/i-apollo.agent.md
-- [[Error Handling_6]] - document - .github/agents/i-apollo.agent.md
-- [[Input Requirements_30]] - document - .github/agents/i-apollo.agent.md
-- [[Output_6]] - document - .github/agents/i-apollo.agent.md
-- [[Primary API Text-to-Dialogue_3]] - document - .github/agents/i-apollo.agent.md
-- [[Quality Checklist_27]] - document - .github/agents/i-apollo.agent.md
-- [[Quick Mode Create Podcast API_3]] - document - .github/agents/i-apollo.agent.md
-- [[Role_113]] - document - .github/agents/i-apollo.agent.md
-- [[Script Parsing_3]] - document - .github/agents/i-apollo.agent.md
-- [[Technical Specification_3]] - document - .github/agents/i-apollo.agent.md
-- [[Voice Configuration_3]] - document - .github/agents/i-apollo.agent.md
-- [[i-apollo.agent]] - document - .github/agents/i-apollo.agent.md
+- [[Bot Network Isolation Design]] - rationale - docs/vault/09 - Diagrams/Network Topology.md
+- [[Container Network Diagram]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[Hostname Resolution]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[Network Security Notes]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[Network Topology_2]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[Network Topology_1]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[Related Notes_67]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[Traffic Routing]] - document - docs/vault/09 - Diagrams/Network Topology.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-production.agent.md"
 type: "document"
-community: "Community 1168"
+community: "Community 762"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1168
+  - community/Community_762
 ---
 
 # i-production.agent.md
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_3]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1168
+#graphify/document #graphify/EXTRACTED #community/Community_762

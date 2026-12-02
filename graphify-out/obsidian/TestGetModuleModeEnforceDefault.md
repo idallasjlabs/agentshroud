@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 2"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_2
 ---
 
 # TestGetModuleModeEnforceDefault
 
 ## Connections
-- [[dot-test_get_module_mode_no_env_override()]] - `method` [EXTRACTED]
-- [[dot-test_global_monitor_override_downgrades_all()]] - `method` [EXTRACTED]
+- [[.test_get_module_mode_no_env_override()]] - `method` [EXTRACTED]
+- [[.test_global_monitor_override_downgrades_all()]] - `method` [EXTRACTED]
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[Verify get_module_mode returns enforce when no override is set.]] - `rationale_for` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_2

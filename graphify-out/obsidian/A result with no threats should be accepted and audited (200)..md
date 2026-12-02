@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "Community 115"
 location: "L73"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/Community_115
 ---
 
 # A result with no threats should be accepted and audited (200).
 
 ## Connections
-- [[dot-test_clean_result_accepted()]] - `rationale_for` [EXTRACTED]
+- [[.test_clean_result_accepted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_115

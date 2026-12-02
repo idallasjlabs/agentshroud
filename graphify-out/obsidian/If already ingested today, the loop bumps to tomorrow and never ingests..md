@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "_sleep"
+community: "Community 157"
 location: "L1540"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_sleep
+  - community/Community_157
 ---
 
 # If already ingested today, the loop bumps to tomorrow and never ingests.
 
 ## Connections
-- [[dot-test_skips_when_already_ingested_today()]] - `rationale_for` [EXTRACTED]
+- [[.test_skips_when_already_ingested_today()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_sleep
+#graphify/rationale #graphify/EXTRACTED #community/Community_157

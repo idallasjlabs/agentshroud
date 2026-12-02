@@ -1,48 +1,59 @@
 ---
 type: community
-members: 35
+members: 46
 ---
 
 # Community 121
 
-**Members:** 35 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.test_allows_file_named_environ_elsewhere()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_allows_plain_command()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_allows_unrelated_file()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_base64_padding_is_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_cat_proc_environ_pattern()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_env_command()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_exact_proc_self_environ()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_indirect_var_expansion()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_printenv()_1]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_wildcard_proc_pid_environ()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_clean_output_unchanged_and_no_leakage()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_clear_resets_leakages()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_critical_leakage_yields_critical_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_empty_command_is_allowed()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_export_writes_valid_json_report()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_long_alphanumeric_is_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_many_medium_yields_medium_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_multiple_high_yields_high_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_named_var_with_short_value_uses_redacted_marker()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_no_activity_is_low_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_plain_word_is_not_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_scrubs_credential_looking_value_for_unknown_var()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_scrubs_named_credential_env_var()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_scrubs_openai_key_pattern()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_short_value_is_not_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_summary_aggregates_by_severity_and_method()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_unparseable_text_is_allowed()]] - code - gateway/tests/test_env_guard_class.py
-- [[TestCheckCommandExecution]] - code - gateway/tests/test_env_guard_class.py
-- [[TestCheckFileAccess]] - code - gateway/tests/test_env_guard_class.py
-- [[TestLooksLikeCredential]] - code - gateway/tests/test_env_guard_class.py
-- [[TestMonitorEnvironmentAccess]] - code - gateway/tests/test_env_guard_class.py
-- [[TestScrubCommandOutput]] - code - gateway/tests/test_env_guard_class.py
-- [[TestSummaryAndExport]] - code - gateway/tests/test_env_guard_class.py
-- [[guard()_2]] - code - gateway/tests/test_env_guard_class.py
-- [[test_env_guard_class.py]] - code - gateway/tests/test_env_guard_class.py
+- [[.__init__()_44]] - code - gateway/proxy/telegram_replay.py
+- [[._conn_ok()]] - code - gateway/proxy/telegram_replay.py
+- [[._init_db()]] - code - gateway/proxy/telegram_replay.py
+- [[.cleanup_if_due()]] - code - gateway/proxy/telegram_replay.py
+- [[.close()_1]] - code - gateway/proxy/telegram_replay.py
+- [[.mark_delivered()]] - code - gateway/proxy/telegram_replay.py
+- [[.pull_undelivered()]] - code - gateway/proxy/telegram_replay.py
+- [[.record_inbound()]] - code - gateway/proxy/telegram_replay.py
+- [[Any_20]] - code
+- [[Close the SQLite connection (idempotent).]] - rationale - gateway/proxy/telegram_replay.py
+- [[Exception during cleanup execute must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Exception during execute in mark_delivered must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Exception during execute in pull_undelivered must return empty list.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Exception during executemany (valid conn, SQL error) must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Mark all updates with update_id  offset as delivered (normal getUpdates ack).]] - rationale - gateway/proxy/telegram_replay.py
+- [[Periodically prune rows older than retention window.]] - rationale - gateway/proxy/telegram_replay.py
+- [[Persist inbound updates so they can be replayed after a crash.]] - rationale - gateway/proxy/telegram_replay.py
+- [[Return undelivered updates older than grace window (avoids replay storms).]] - rationale - gateway/proxy/telegram_replay.py
+- [[SQLite-backed Telegram update store, safe for concurrent asyncio callers.]] - rationale - gateway/proxy/telegram_replay.py
+- [[Telegram update replay buffer — SQLite WAL, bot-agnostic. Records every…]] - rationale - gateway/proxy/telegram_replay.py
+- [[Tests for UpdateReplayBuffer (gatewayproxytelegram_replay.py).]] - rationale - gateway/tests/test_telegram_replay.py
+- [[UpdateReplayBuffer]] - code - gateway/proxy/telegram_replay.py
+- [[_cleanup_call_count_for_next_cleanup()]] - code - gateway/tests/test_telegram_replay.py
+- [[_update()]] - code - gateway/tests/test_telegram_replay.py
+- [[buf()]] - code - gateway/tests/test_telegram_replay.py
+- [[fixture_34]] - code
+- [[telegram_replay.py]] - code - gateway/proxy/telegram_replay.py
+- [[test_cleanup_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_cleanup_drops_old_rows()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_cleanup_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_cleanup_interval_guard()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_duplicate_record_is_ignored()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_grace_window_excludes_recent()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_mark_delivered_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_mark_delivered_excludes_from_pull()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_mark_delivered_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_multibot_isolation()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_pull_undelivered_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_pull_undelivered_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_pull_undelivered_handles_corrupt_payload()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_inbound_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_inbound_executemany_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_inbound_skips_updates_without_update_id()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_then_pull_returns_undelivered()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_sqlite_failure_does_not_raise()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_telegram_replay.py]] - code - gateway/tests/test_telegram_replay.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,11 +63,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[TestCheckCommandExecution]] - degree 9, connects to 1 community
-- [[test_env_guard_class.py]] - degree 8, connects to 1 community
-- [[TestScrubCommandOutput]] - degree 7, connects to 1 community
-- [[TestCheckFileAccess]] - degree 6, connects to 1 community
-- [[TestLooksLikeCredential]] - degree 6, connects to 1 community
+- [[UpdateReplayBuffer]] - degree 14, connects to 1 community
+- [[telegram_replay.py]] - degree 4, connects to 1 community

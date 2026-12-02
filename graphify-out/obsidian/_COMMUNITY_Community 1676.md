@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1676
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cron Daily Competitive Analysis Email]] - document - docker/bots/openclaw/config/cron/jobs.json
+- [[Oracle — Feedback Analyst_9]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Purpose_126]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Related Skills_56]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[Usage_66]] - document - docker/config/hermes/skills/i-oracle/README.md
+- [[hermesskillsi-oracleREADME]] - document - docker/config/hermes/skills/i-oracle/README.md
 
 ## Live Query (requires Dataview plugin)
 

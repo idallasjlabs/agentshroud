@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 719
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Configuration  Environment Variables_5]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Function Details_11]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Key Classes  Functions_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_agent_server_access(agent_id, server_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_all(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_rate_limit(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_tool_permission(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.get_trust_level(agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.set_trust_level(agent_id, level)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Purpose_132]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Related_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Responsibilities_16]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Trust Level Reference]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[mcp_permissions.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[mcp_permissions.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Phase 1 — Parse Arguments]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Phase 2 — Fetch Issues]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Phase 3 — Present & Confirm]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Phase 4 — Pre-flight Checks]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Phase 5 — Spawn Sub-agents (Parallel)]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Phase 6 — PR Review Handler]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Results Collection]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Spawn configuration per sub-agent]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Step 6.1 — Discover PRs to Monitor]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Step 6.2 — Fetch All Review Sources]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Step 6.3 — Analyze Comments for Actionability]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Step 6.4 — Present Review Comments]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Step 6.5 — Spawn Review Fix Sub-agents (Parallel)]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Step 6.6 — Review Results]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Sub-agent Task Prompt]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Timeout Handling]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[Watch Mode (if --watch is active)]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents]] - document - skills/openclaw/gh-issues/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +33,9 @@ members: 16
 TABLE source_file, type FROM #community/Community_719
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1179]]
+
+## Top bridge nodes
+- [[gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents]] - degree 9, connects to 1 community

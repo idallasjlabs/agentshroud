@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ab.md"
+source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
-community: "Community 1318"
-location: "L228"
+community: "Community 831"
+location: "L227"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1318
+  - community/Community_831
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_4]] - `contains` [EXTRACTED]
+- [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1318
+#graphify/document #graphify/EXTRACTED #community/Community_831

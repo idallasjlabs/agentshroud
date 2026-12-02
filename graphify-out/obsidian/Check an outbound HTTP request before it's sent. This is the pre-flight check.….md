@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "WebProxyResult"
+community: "Community 1016"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/Community_1016
 ---
 
 # Check an outbound HTTP request before it's sent. This is the pre-flight check.…
 
 ## Connections
-- [[dot-check_request()]] - `rationale_for` [EXTRACTED]
+- [[.check_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_1016

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "Community 89"
 location: "L125"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - graphify/INFERRED
+  - community/Community_89
 ---
 
 # _tcp_check()
@@ -15,4 +15,4 @@ tags:
 - [[_check_host()]] - `indirect_call` [INFERRED]
 - [[dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/INFERRED #community/Community_89

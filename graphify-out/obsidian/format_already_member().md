@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "code"
-community: "telegram_proxy.py"
+community: "Community 13"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Community_13
 ---
 
 # format_already_member()
 
 ## Connections
-- [[dot-test_already_member()]] - `calls` [EXTRACTED]
+- [[.test_already_member()]] - `calls` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_13

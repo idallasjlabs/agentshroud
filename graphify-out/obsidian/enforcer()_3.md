@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "Community 5"
 location: "L46"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - graphify/INFERRED
+  - community/Community_5
 ---
 
 # enforcer()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_123]] - `references` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/Community_5

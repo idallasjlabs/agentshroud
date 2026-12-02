@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 627
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AgentShroud Security Assessment — v0.8.0]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[CRITICAL-1 `history.env` committed to git with live Telegram credentials]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[CRITICAL-2 No request body size limits on API models]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[Critical Findings_1]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[Executive Summary_5]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[HIGH-1 ML injection classifier is entirely a stub]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[HIGH-2 Approval queue Telegram notifications unimplemented]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[HIGH-3 Credential generation in key rotation is a placeholder]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[HIGH-4 In-memory audit chain not persisted]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[High-Priority Gaps]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[Low-Priority  Informational]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[Medium-Priority Gaps]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[Remediation Status (Post-v0.8.0)]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[Scorecard Are We Achieving Our Goal]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[What's Working Well_1]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
-- [[security-assessment-v0.8.0]] - document - docs/planning/v0.8/security-assessment-v0.8.0.md
+- [[.ompagentsi-qa]] - document - .omp/agents/i-qa.md
+- [[A. AWS Glue Jobs_6]] - document - .omp/agents/i-qa.md
+- [[B. AWS Step Functions_6]] - document - .omp/agents/i-qa.md
+- [[C. AWS Athena_6]] - document - .omp/agents/i-qa.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_6]] - document - .omp/agents/i-qa.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_6]] - document - .omp/agents/i-qa.md
+- [[F. IAM Policies_6]] - document - .omp/agents/i-qa.md
+- [[G. Tailscale  Network_6]] - document - .omp/agents/i-qa.md
+- [[General Rules_6]] - document - .omp/agents/i-qa.md
+- [[H. Service Control for Production Testing_6]] - document - .omp/agents/i-qa.md
+- [[H.1 Pause Glue Jobs Before Testing_6]] - document - .omp/agents/i-qa.md
+- [[H.2 Pause Step Functions Before Testing_6]] - document - .omp/agents/i-qa.md
+- [[H.3 Database Tables for Test Data_6]] - document - .omp/agents/i-qa.md
+- [[H.4 Cleanup Verification Checklist_6]] - document - .omp/agents/i-qa.md
+- [[Objective_12]] - document - .omp/agents/i-qa.md
+- [[Output Format_95]] - document - .omp/agents/i-qa.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_6]] - document - .omp/agents/i-qa.md
+- [[Role_248]] - document - .omp/agents/i-qa.md
+- [[Skill Quality Assurance (QA)_6]] - document - .omp/agents/i-qa.md
+- [[Testing Hierarchy_6]] - document - .omp/agents/i-qa.md
 
 ## Live Query (requires Dataview plugin)
 

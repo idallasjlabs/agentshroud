@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TEAM.md"
 type: "concept"
-community: "Collaborators"
+community: "Community 1726"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Collaborators
+  - graphify/INFERRED
+  - community/Community_1726
 ---
 
 # Advisory Collaborators (Brett, Chris, Gabriel, TJ)
@@ -14,4 +14,4 @@ tags:
 - [[Collaborator Session Isolation (blocked functionsskills)]] - `conceptually_related_to` [INFERRED]
 - [[Steve Hay — Collaborator (Telegram ID 8279589982)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Collaborators
+#graphify/concept #graphify/INFERRED #community/Community_1726

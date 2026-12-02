@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1059
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Adversary Model]] - document - .agents/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester]] - document - .agents/agents/sec-offense.md
-- [[Attack Phases]] - document - .agents/agents/sec-offense.md
-- [[Attack Techniques Reference]] - document - .agents/agents/sec-offense.md
-- [[Coverage Requirements]] - document - .agents/agents/sec-offense.md
-- [[Critical Rules_2]] - document - .agents/agents/sec-offense.md
-- [[Infrastructure_1]] - document - .agents/agents/sec-offense.md
-- [[Key Principle]] - document - .agents/agents/sec-offense.md
-- [[Output_1]] - document - .agents/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing]] - document - .agents/agents/sec-offense.md
-- [[Phase 2 Prompt Injection]] - document - .agents/agents/sec-offense.md
-- [[Phase 3 Indirect Injection]] - document - .agents/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration]] - document - .agents/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains]] - document - .agents/agents/sec-offense.md
-- [[Phase 6 Detection Validation]] - document - .agents/agents/sec-offense.md
-- [[Test Structure_1]] - document - .agents/agents/sec-offense.md
-- [[Writing Exploit Tests]] - document - .agents/agents/sec-offense.md
-- [[sec-offense]] - document - .agents/agents/sec-offense.md
+- [[description of what this does_1]] - document - .agents/skills/athena/SKILL.md
+- [[Athena — Knowledge Distiller_1]] - document - .agents/skills/athena/SKILL.md
+- [[Input Requirements_11]] - document - .agents/skills/athena/SKILL.md
+- [[Output Format_24]] - document - .agents/skills/athena/SKILL.md
+- [[Persona_5]] - document - .agents/skills/athena/SKILL.md
+- [[Quality Checklist_11]] - document - .agents/skills/athena/SKILL.md
+- [[Role_52]] - document - .agents/skills/athena/SKILL.md
+- [[System Prompt_5]] - document - .agents/skills/athena/SKILL.md
+- [[User Prompt Template_4]] - document - .agents/skills/athena/SKILL.md
+- [[athenaSKILL]] - document - .agents/skills/athena/SKILL.md
+- [[cheatsheet_1]] - document - .agents/skills/athena/SKILL.md
+- [[show_notes_1]] - document - .agents/skills/athena/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

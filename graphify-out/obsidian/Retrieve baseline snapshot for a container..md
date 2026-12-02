@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "drift_detector.py"
+community: "Community 95"
 location: "L110"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/Community_95
 ---
 
 # Retrieve baseline snapshot for a container.
 
 ## Connections
-- [[dot-get_baseline()]] - `rationale_for` [EXTRACTED]
+- [[.get_baseline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_95

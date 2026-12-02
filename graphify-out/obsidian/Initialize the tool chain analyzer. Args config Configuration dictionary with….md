@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "ChainPattern"
+community: "Community 1022"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ChainPattern
+  - community/Community_1022
 ---
 
 # Initialize the tool chain analyzer. Args: config: Configuration dictionary with…
 
 ## Connections
-- [[dot-__init__()_60]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_59]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ChainPattern
+#graphify/rationale #graphify/EXTRACTED #community/Community_1022

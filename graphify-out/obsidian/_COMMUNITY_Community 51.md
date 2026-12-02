@@ -1,110 +1,91 @@
 ---
 type: community
-members: 97
+members: 78
 ---
 
 # Community 51
 
-**Members:** 97 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_dict_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_id_augments_result_with_image_scan()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_id_calls_compute_bot_scorecard()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bot_id_returns_per_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_backward_compat_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_no_config_returns_synthetic_entry()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_returns_correct_structure()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_returns_default_true_on_default_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_clean_image_score_100()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_config_none_returns_empty_dict()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_domains_has_vuln_and_egress()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_egress_filter_exception_defaults_denials_zero()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_activity_by_bot_id_in_source()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_egress_log_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_events_by_exact_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_history_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_pending_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_filters_services_by_bot_image()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_combined_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_critical_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_egress_denials_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_high_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_formula_medium_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_known_bot_returns_cve_summary()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_missing_bot_returns_empty_image()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_calls_global_scorecard()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_defaults_to_openclaw()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_omits_bot_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_events()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_pending()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_all_services()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_full_history()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_bot_id_returns_global_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_no_scan_data_defaults_zeros()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_result_structure_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_default_when_config_is_none()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_default_when_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_registered_bots()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_risk_level_red_below_50()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_risk_level_yellow_50_to_79()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_score_clamped_to_hundred()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_score_clamped_to_zero()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_security_events_filters_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_security_events_nonexistent_bot_returns_empty_not_404()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_unknown_bot_id_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_unknown_bot_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[Backward-compat config attr absent → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Backward-compat no bots section → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Bot not in config → image='', scan skipped, score based on egress only.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Bot with no image scan data should default criticalhighmedium to 0.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Build an SCLCaller with OWNER role — no FastAPI dependency resolution.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Container Security Scorecard — 12-domain maturity assessment.      Standards bas]] - rationale - gateway/soc/router.py
-- [[Container name → health, or its status when not running.      Empty when the con]] - rationale - gateway/soc/router.py
-- [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
-- [[Per-bot scorecard scoped to a single bot's image scan and egress stats.      Sco]] - rationale - gateway/security/scanner_integration.py
-- [[Return egress decision history (approvedenytimeout) (CC-40).]] - rationale - gateway/soc/router.py
-- [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
-- [[Return the tracked advisory registry for the wrapped AI agent.      When bot_id]] - rationale - gateway/soc/router.py
-- [[SCLCaller_2]] - code - gateway/tests/test_soc_bots.py
-- [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
-- [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestComputeBotScorecard_1]] - code - gateway/tests/test_soc_bots.py
-- [[TestConfigBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressHistoryBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressLogBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressPendingBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestListBots]] - code - gateway/tests/test_soc_bots.py
-- [[TestScannersBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestServicesBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[Unified scanner aggregation Trivy, Falco, ClamAV, Wazuh, OpenSCAP.      Returns]] - rationale - gateway/soc/router.py
-- [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
-- [[When app_state.config is None, return empty dict (backward-compat).]] - rationale - gateway/tests/test_soc_bots.py
-- [[When bot_id is given, services whose image matches the bot's image are returned.]] - rationale - gateway/tests/test_soc_bots.py
-- [[_local_agent_health()]] - code - gateway/soc/router.py
-- [[_make_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
-- [[get_agent_cves()]] - code - gateway/soc/router.py
-- [[get_config()]] - code - gateway/soc/router.py
-- [[get_egress_history()]] - code - gateway/soc/router.py
-- [[get_egress_log()]] - code - gateway/soc/router.py
-- [[get_egress_pending()_1]] - code - gateway/soc/router.py
-- [[get_scanner_results()]] - code - gateway/soc/router.py
-- [[get_security_events()]] - code - gateway/soc/router.py
-- [[get_security_scorecard()]] - code - gateway/soc/router.py
-- [[list_bots()]] - code - gateway/soc/router.py
-- [[list_services()]] - code - gateway/soc/router.py
-- [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
+- [[.block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.filter_xml_blocks()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.sanitize()_3]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Anthropic-format tool_use response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Cloud mode Anthropic tool_use responses are unmodified (baseline parity).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Exception during secondary dispatch increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Full round-trip each model ref is normalized and dispatched to the correct…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Hermes sends OpenAI-compat requests; local qwen3 model routes to LM Studio.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Hermes's dashboard chat streams, so the streaming path must apply the shim too.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[If no secondary is configured and primary hits OOM, 503 is returned.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[In cloud mode, Hermes Claude model routes to Anthropic endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[OOM (503 backend_unavailable from primary local) triggers secondary local…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[OpenAI-format tool_calls response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Secondary failover for Anthropic-format (v1messages) path translates and…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Secondary model returning non-200 increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[The shim must not leak onto backends that accept these fields (LM Studio).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Unknown path (not v1messages, not is_openai) returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[When AGENTSHROUD_LOCAL_FAILOVER_ON_OOM=0, OOM passes through without retry.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeSanitizer_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_anthropic_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_anthropic_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_7]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_8]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_9]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_10]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_11]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_12]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_13]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_14]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_15]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_16]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_17]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_18]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_19]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_20]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_21]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_22]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_23]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_24]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_fake_forward()_25]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_get_local_model strips the provider prefix for a Fieldflare ref, same as it…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_get_local_secondary_model reads AGENTSHROUD_LOCAL_SECONDARY_MODEL_REF.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_get_local_secondary_model returns None if env var is unset.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_make_proxy()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_openai_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_openai_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[asyncio_83]] - code
+- [[deepseek-r1 is routed to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[failover_local_secondary_succeeded stat increments on successful secondary…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[mlx-communitydeepseek-r1 full ID routes to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[ollama prefix is stripped during proxy_messages dispatch and normalization…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[p99 timeout (TimeoutError on primary local) triggers secondary local model.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[parametrize_28]] - code
+- [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_deepseek_r1_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_get_local_model_reads_fieldflare_ref()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_get_local_secondary_model_reads_env()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_get_local_secondary_model_returns_none_when_unset()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_hermes_openai_path_local_model_routed_correctly()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_mode_openai_tool_call_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_oom_failover_disabled_does_not_retry()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_oom_no_secondary_falls_through_to_503()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_oom_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_p99_timeout_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_secondary_failover_anthropic_path()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_secondary_failover_exception_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_secondary_failover_secondary_non_200_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_secondary_failover_unknown_path_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_mlx_community_deepseek_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_model_ref_round_trip()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_non_fieldflare_local_route_keeps_fields()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_stats_local_secondary_failover_succeeded_incremented()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -114,22 +95,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 10]]
-- 16 edges to [[_COMMUNITY_Community 6]]
-- 15 edges to [[_COMMUNITY_Community 194]]
-- 9 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 614]]
-- 4 edges to [[_COMMUNITY_Community 890]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 33 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 271]]
+- 1 edge to [[_COMMUNITY_Community 1592]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 38, connects to 6 communities
-- [[compute_bot_scorecard()]] - degree 23, connects to 4 communities
-- [[TestComputeBotScorecard_1]] - degree 20, connects to 2 communities
-- [[TestBotSelectorFrontend]] - degree 12, connects to 2 communities
-- [[get_security_events()]] - degree 10, connects to 2 communities
+- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 6, connects to 3 communities
+- [[test_local_oom_triggers_secondary_failover()]] - degree 8, connects to 2 communities
+- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - degree 7, connects to 2 communities
+- [[test_non_fieldflare_local_route_keeps_fields()]] - degree 7, connects to 2 communities
+- [[_make_proxy()_4]] - degree 27, connects to 1 community

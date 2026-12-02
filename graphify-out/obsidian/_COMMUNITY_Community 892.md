@@ -1,35 +1,28 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Community 892
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ASCII Art (fallback — no renderer available)_3]] - document - .github/agents/i-ti.agent.md
-- [[Anti-Patterns to Flag_28]] - document - .github/agents/i-ti.agent.md
-- [[Architecture (C4  block) — System boundaries and components_3]] - document - .github/agents/i-ti.agent.md
-- [[Brand Theme Block (Mermaid)_3]] - document - .github/agents/i-ti.agent.md
-- [[Core Discipline Understand → Diagram → Validate → Export_3]] - document - .github/agents/i-ti.agent.md
-- [[Data Flow — How data moves and transforms_3]] - document - .github/agents/i-ti.agent.md
-- [[Dependencies_20]] - document - .github/agents/i-ti.agent.md
-- [[Diagram Types and Data Lakehouse Examples_3]] - document - .github/agents/i-ti.agent.md
-- [[ER Diagram — Table relationships and control schema_3]] - document - .github/agents/i-ti.agent.md
-- [[File and Directory Conventions_3]] - document - .github/agents/i-ti.agent.md
-- [[Gantt — Daily pipeline schedule_3]] - document - .github/agents/i-ti.agent.md
-- [[Online renderer_3]] - document - .github/agents/i-ti.agent.md
-- [[Render locally with mmdc_3]] - document - .github/agents/i-ti.agent.md
-- [[Rendering and Export_3]] - document - .github/agents/i-ti.agent.md
-- [[Role_143]] - document - .github/agents/i-ti.agent.md
-- [[Rules_28]] - document - .github/agents/i-ti.agent.md
-- [[Sequence — Order of operations between systems_3]] - document - .github/agents/i-ti.agent.md
-- [[Skill Technical Illustrator (TI)_3]] - document - .github/agents/i-ti.agent.md
-- [[State Diagram — Job or process lifecycle_3]] - document - .github/agents/i-ti.agent.md
-- [[Validate syntax without exporting_3]] - document - .github/agents/i-ti.agent.md
-- [[Validation Checklist_10]] - document - .github/agents/i-ti.agent.md
-- [[i-ti.agent]] - document - .github/agents/i-ti.agent.md
+- [[.ompagentssad]] - document - .omp/agents/sad.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_6]] - document - .omp/agents/sad.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_6]] - document - .omp/agents/sad.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_6]] - document - .omp/agents/sad.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_6]] - document - .omp/agents/sad.md
+- [[SECTION 13 — QUICK REFERENCE CARD_6]] - document - .omp/agents/sad.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_6]] - document - .omp/agents/sad.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_6]] - document - .omp/agents/sad.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_6]] - document - .omp/agents/sad.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_6]] - document - .omp/agents/sad.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_6]] - document - .omp/agents/sad.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_6]] - document - .omp/agents/sad.md
+- [[SECTION 8 — DATA FLOW_6]] - document - .omp/agents/sad.md
+- [[SECTION 9 — ERROR CATALOG_6]] - document - .omp/agents/sad.md
+- [[System Audit & Documentation_6]] - document - .omp/agents/sad.md
 
 ## Live Query (requires Dataview plugin)
 

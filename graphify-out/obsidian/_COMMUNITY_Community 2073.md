@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2073
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[25-Domain Prompt Injection Defense Framework]] - concept - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Enforce-by-Default Security Philosophy (ADR-009)]] - rationale - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[v0.8.0 25-Domain Prompt Injection Defense Assessment]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[.agentsagentsi-value-stream-mapping]] - document - .agents/agents/i-value-stream-mapping.md
+- [[Skill value-stream-mapping_2]] - document - .agents/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_2073
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1948]]
-- 1 edge to [[_COMMUNITY_Community 1119]]
-- 1 edge to [[_COMMUNITY_Community 386]]
-
-## Top bridge nodes
-- [[v0.8.0 25-Domain Prompt Injection Defense Assessment]] - degree 5, connects to 3 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Community 276"
-location: "L283"
+community: "Community 312"
+location: "L285"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_312
 ---
 
 # "URL not in allowlist"
 
 ## Connections
-- [[Troubleshooting_28]] - `contains` [EXTRACTED]
+- [[Troubleshooting_40]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Community_312

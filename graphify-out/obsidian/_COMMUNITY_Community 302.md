@@ -1,42 +1,44 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 302
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.__aenter__()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__aexit__()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__aiter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__anext__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__init__()_163]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.__init__()_164]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.send()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_authorized_request_proxied_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_generic_exception_and_failing_close_swallowed()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_lifespan_startup_shutdown()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_relay_with_trusted_origin()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_sec_websocket_protocol_token_authenticates()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_skip_basic_auth_bypasses_gate()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_token_query_param_authenticates_ws()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_unauthorized_returns_401()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_unauthorized_ws_closed_4401()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_upstream_failure_returns_502()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_upstream_ws_exception_closes_gracefully()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Async context manager mimicking websockets.connect().]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Drive the canvas ASGI app with scripted receive events; collect sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Fake upstream WebSocket yields scripted messages, records sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasHTTP]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasLifespan]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasWebSocket]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_FakeUpstreamWS]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_FakeWSConnect]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_http_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_run_asgi()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_ws_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_empty_tool_calls_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_empty_tool_results_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_non_owner_cross_path_plain_message_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_owner_message_mentioning_other_users_file_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_owner_plain_message_with_path_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_chat_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_config_yaml_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_etc_passwd_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_memory_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_call_with_unauthorized_path_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_calls_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_results_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_type_field_message_not_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_type_field_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[FileSandbox must NOT block plain chat messages that mention file-like words.]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[MiddlewareManager with real session_manager, all other deps mocked. Uses…]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[Owner (8096968754) must not be blocked by content-pattern scanning. They should…]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[TDD — FileSandbox message-gating and owner bypass. Root cause of the BLOCKED BY…]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestFileSandboxSkippedForPlainMessages]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestIsToolCallRequest]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestOwnerBypassContentPatternChecks]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[Unit tests for the _is_tool_call_request helper (TDD RED phase).]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[_plain_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_call_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_result_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[asyncio_60]] - code
+- [[fixture_107]] - code
+- [[manager()_2]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[session_manager()_4]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[temp_workspace()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[test_file_sandbox_message_gate.py]] - code - gateway/tests/test_file_sandbox_message_gate.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,14 +48,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 452]]
-- 6 edges to [[_COMMUNITY_Community 590]]
-- 5 edges to [[_COMMUNITY_Community 158]]
-- 3 edges to [[_COMMUNITY_Community 789]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[_FakeUpstreamWS]] - degree 12, connects to 3 communities
-- [[_FakeWSConnect]] - degree 9, connects to 3 communities
-- [[TestCanvasWebSocket]] - degree 9, connects to 3 communities
-- [[TestCanvasHTTP]] - degree 7, connects to 3 communities
-- [[TestCanvasLifespan]] - degree 4, connects to 3 communities
+- [[test_file_sandbox_message_gate.py]] - degree 15, connects to 3 communities
+- [[TestFileSandboxSkippedForPlainMessages]] - degree 7, connects to 1 community
+- [[manager()_2]] - degree 4, connects to 1 community
+- [[session_manager()_4]] - degree 3, connects to 1 community

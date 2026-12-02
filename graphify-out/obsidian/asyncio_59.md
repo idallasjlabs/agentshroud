@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # asyncio
@@ -20,4 +20,4 @@ tags:
 - [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `references` [EXTRACTED]
 - [[test_stream_yields_content_deltas_in_order()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

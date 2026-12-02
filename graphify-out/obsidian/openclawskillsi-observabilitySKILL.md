@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-observability/SKILL.md"
 type: "document"
-community: "openclaw/skills/i-observability/SKILL.md"
+community: "Community 2149"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-observability/SKILLmd
+  - community/Community_2149
 ---
 
 # openclaw/skills/i-observability/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill observability_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-observability/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2149

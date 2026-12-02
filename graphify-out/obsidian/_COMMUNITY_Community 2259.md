@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill scrum_2]] - document - .cursor/agents/i-scrum.md
-- [[i-scrum_1]] - document - .cursor/agents/i-scrum.md
+- [[installapiruntimes endpoint]] - concept - gateway/web/templates/installer.html
+- [[loadRuntimes()]] - code - gateway/web/templates/installer.html
 
 ## Live Query (requires Dataview plugin)
 

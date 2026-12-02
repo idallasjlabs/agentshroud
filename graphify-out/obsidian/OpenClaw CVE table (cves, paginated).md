@@ -1,13 +1,13 @@
 ---
 source_file: "docs/index.html"
 type: "concept"
-community: "OpenClaw CVE table (#cves, paginated)"
+community: "Community 2597"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenClaw_CVE_table_cves_paginated
+  - community/Community_2597
 ---
 
 # OpenClaw CVE table (#cves, paginated)
 
-#graphify/concept #graphify/EXTRACTED #community/OpenClaw_CVE_table_cves_paginated
+#graphify/concept #graphify/EXTRACTED #community/Community_2597

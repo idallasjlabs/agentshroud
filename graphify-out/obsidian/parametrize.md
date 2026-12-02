@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_run"
+community: "Community 590"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/Community_590
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
-- [[dot-test_pulse_off_passes()]] - `references` [EXTRACTED]
+- [[.test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
+- [[.test_pulse_off_passes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/Community_590

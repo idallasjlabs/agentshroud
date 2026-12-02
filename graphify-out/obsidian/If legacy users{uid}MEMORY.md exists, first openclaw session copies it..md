@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "TestMultiBotIsolation"
+community: "Community 716"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/Community_716
 ---
 
 # If legacy users/{uid}/MEMORY.md exists, first openclaw session copies it.
 
 ## Connections
-- [[dot-test_lazy_migration_copies_legacy_memory()]] - `rationale_for` [EXTRACTED]
+- [[.test_lazy_migration_copies_legacy_memory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/rationale #graphify/EXTRACTED #community/Community_716

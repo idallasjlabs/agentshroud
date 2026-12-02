@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_wazuh_watchdog.py"
 type: "code"
-community: "_run_4b"
+community: "Community 349"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/Community_349
 ---
 
 # test_wazuh_watchdog.py
@@ -21,4 +21,4 @@ tags:
 - [[_step_4b()]] - `contains` [EXTRACTED]
 - [[wazuh-manager daemon watchdog (dockerwazuhservices.dwazuh-watchdogrun). The…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_4b
+#graphify/code #graphify/EXTRACTED #community/Community_349

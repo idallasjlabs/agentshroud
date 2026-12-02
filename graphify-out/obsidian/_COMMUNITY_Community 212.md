@@ -1,35 +1,49 @@
 ---
 type: community
-members: 22
+members: 36
 ---
 
 # Community 212
 
-**Members:** 22 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[AgentShroud Branded Report Template]] - code - docker/config/openclaw/cron/templates/report-template.html
-- [[AgentShroud Weekly Summary (Hermes Prompt)]] - document - docker/config/hermes/cron/prompts/agentshroud-weekly-summary.txt
-- [[Brand colors reference]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Canonical storage]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Collaborator Daily Digest Cron Prompt]] - document - docker/config/openclaw/cron/prompts/collaborator-daily-digest.txt
-- [[Collaborator Report (Evening) Cron Prompt]] - document - docker/config/openclaw/cron/prompts/collaborator-report-evening.txt
-- [[Collaborator Report (Morning) Cron Prompt]] - document - docker/config/openclaw/cron/prompts/collaborator-report-morning.txt
-- [[Collaborator Report - Evening Job]] - document - docker/config/openclaw/cron/prompts/collaborator-report-evening.txt
-- [[Contributor Log Read Path (gateway-data primary, memory fallback)]] - concept - docker/config/openclaw/cron/prompts/collaborator-report-morning.txt
-- [[Dual-Surface Report Delivery (Email HTML  Telegram Markdown)]] - rationale - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[HTML version (for email)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[How to build it]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Markdown version (for Telegram + archival)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Quick checklist]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Report Delivery Format Instructions]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Rules_58]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Sending via email]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Source Verification Policy]] - rationale - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Source Verification Policy (MANDATORY)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Telegram delivery rules (from AGENTS.md)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Verification checklist (run before saving any report)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[html-report-instructions]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
+- [[.test_proxy_request_allows_delayed_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_allows_distinct_system_notices()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_allows_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_sends_no_reply_wait_message_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_duplicate_delayed_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_duplicate_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_duplicate_startup_notice_without_system_flag()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_duplicate_system_startup_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_starting_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_startup_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Delayed-starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Delayed-starting dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Delayed-starting notices should also be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Different system notices should both be forwarded.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[First NO_REPLY payload should send safe wait guidance to Telegram.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Repeated NO_REPLY payloads should still return deterministic non-empty replies.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting notice dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting notices should be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Startup notice dedupe should still apply when sender forgets system header.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Startup notice dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[System startup notice should be deduplicated in a short cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_2]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_5]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_7]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_8]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_9]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_10]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_mock_forward()_11]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 371]]
+- 12 edges to [[_COMMUNITY_Community 35]]
+- 12 edges to [[_COMMUNITY_Community 52]]
+- 12 edges to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[Report Delivery Format Instructions]] - degree 14, connects to 1 community
-- [[AgentShroud Branded Report Template]] - degree 2, connects to 1 community
+- [[.test_proxy_request_allows_delayed_starting_then_online_sequence()]] - degree 6, connects to 3 communities
+- [[.test_proxy_request_allows_distinct_system_notices()]] - degree 6, connects to 3 communities
+- [[.test_proxy_request_allows_starting_then_online_sequence()]] - degree 6, connects to 3 communities
+- [[.test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - degree 6, connects to 3 communities
+- [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - degree 6, connects to 3 communities

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "AuditStore"
+community: "Community 392"
 location: "L323"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/Community_392
 ---
 
 # Verify the integrity of the hash chain. The first examined row's prev_hash must…
 
 ## Connections
-- [[dot-verify_hash_chain()]] - `rationale_for` [EXTRACTED]
+- [[.verify_hash_chain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_392

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "make_proxy"
+community: "Community 112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/Community_112
 ---
 
 # Exception
 
 ## Connections
-- [[dot-__init__()_24]] - `references` [EXTRACTED]
+- [[.__init__()_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/Community_112

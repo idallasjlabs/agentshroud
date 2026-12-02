@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_form_outbound_pipeline_sanitized_text_applied"
+community: "Community 1994"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_form_outbound_pipeline_sanitized_text_applied
+  - community/Community_1994
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_form_outbound_pipeline_sanitized_text_applied()]] - `contains` [EXTRACTED]
+- [[.test_form_outbound_pipeline_sanitized_text_applied()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_form_outbound_pipeline_sanitized_text_applied
+#graphify/code #graphify/EXTRACTED #community/Community_1994

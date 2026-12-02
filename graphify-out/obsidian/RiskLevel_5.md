@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 49"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_49
 ---
 
 # RiskLevel
 
 ## Connections
-- [[Enum_37]] - `inherits` [EXTRACTED]
+- [[Enum_33]] - `inherits` [EXTRACTED]
 - [[TestEgressRequest]] - `uses` [INFERRED]
 - [[TestEgressRequestModel]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[test_soc_egress.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_49

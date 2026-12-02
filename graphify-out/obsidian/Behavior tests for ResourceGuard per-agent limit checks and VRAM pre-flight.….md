@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "rationale"
-community: "ResourceGuard"
+community: "Community 344"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_344
 ---
 
 # Behavior tests for ResourceGuard per-agent limit checks and VRAM pre-flight.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resource_guard_limits.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_344

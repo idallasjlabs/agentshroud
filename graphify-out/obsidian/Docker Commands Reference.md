@@ -1,18 +1,18 @@
 ---
 source_file: "examples/docker-commands.md"
 type: "document"
-community: "Docker Commands Reference"
+community: "Community 871"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Docker_Commands_Reference
+  - community/Community_871
 ---
 
 # Docker Commands Reference
 
 ## Connections
-- [[Container management_1]] - `contains` [EXTRACTED]
+- [[Container management]] - `contains` [EXTRACTED]
 - [[Container status]] - `contains` [EXTRACTED]
 - [[Debugging read-only filesystem errors]] - `contains` [EXTRACTED]
 - [[Exec into containers]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[Writing files to containers]] - `contains` [EXTRACTED]
 - [[docker-commands]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Docker_Commands_Reference
+#graphify/document #graphify/EXTRACTED #community/Community_871

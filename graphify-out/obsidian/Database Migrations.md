@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/updating.md"
 type: "document"
-community: "Updating AgentShroud"
+community: "Community 656"
 location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Updating_AgentShroud
+  - community/Community_656
 ---
 
 # Database Migrations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Updating AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Updating_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_656

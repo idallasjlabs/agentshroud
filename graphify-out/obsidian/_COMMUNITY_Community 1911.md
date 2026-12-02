@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1911
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Voice Gateway FastAPI Server]] - code - voice_gateway/server.py
+- [[i-atlas SKILL.md (Curriculum Architect, referenced dependency)]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
+- [[i-socrates SKILL.md (Dialogue Architect, referenced dependency)]] - document - docker/config/hermes/skills/i-socrates/SKILL.md
+- [[i-vulcan README]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[i-vulcan SKILL.md (Subject Matter Auditor, podcast QA gate)]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

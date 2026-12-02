@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-sre/SKILL.md"
 type: "document"
-community: "i-sre SKILL.md (SRE practices skill, minimal stub)"
+community: "Community 2775"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-sre_SKILLmd_SRE_practices_skill_minimal_stub
+  - community/Community_2775
 ---
 
 # i-sre SKILL.md (SRE practices skill, minimal stub)
 
-#graphify/document #graphify/EXTRACTED #community/i-sre_SKILLmd_SRE_practices_skill_minimal_stub
+#graphify/document #graphify/EXTRACTED #community/Community_2775

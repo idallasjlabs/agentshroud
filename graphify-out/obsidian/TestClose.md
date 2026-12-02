@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "AsyncMock"
+community: "Community 27"
 location: "L983"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # TestClose
 
 ## Connections
-- [[dot-test_close_stops_resource_guard()]] - `method` [EXTRACTED]
-- [[dot-test_close_swallows_stop_errors()]] - `method` [EXTRACTED]
-- [[dot-test_close_with_no_resource_guard()]] - `method` [EXTRACTED]
+- [[.test_close_stops_resource_guard()]] - `method` [EXTRACTED]
+- [[.test_close_swallows_stop_errors()]] - `method` [EXTRACTED]
+- [[.test_close_with_no_resource_guard()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/Community_27

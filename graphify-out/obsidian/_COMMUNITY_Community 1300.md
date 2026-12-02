@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1300
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Canvas Upstream Hostname Regression (v1.1.0 container rename)]] - rationale - gateway/tests/test_canvas_proxy.py
-- [[test_canvas_proxy.py]] - code - gateway/tests/test_canvas_proxy.py
-- [[test_default_upstream_is_current_container_name()]] - code - gateway/tests/test_canvas_proxy.py
-- [[test_env_override_takes_precedence()]] - code - gateway/tests/test_canvas_proxy.py
+- [[Input Requirements_25]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Output Format_40]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Persona_19]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Quality Checklist_25]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Role_84]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[System Prompt_19]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[User Prompt Template_12]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Vulcan — Subject Matter Auditor_3]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[openclawskillsi-vulcanSKILL]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

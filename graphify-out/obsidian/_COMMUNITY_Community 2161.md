@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2161
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_30]] - document - .omp/agents/i-test-architect.md
-- [[Testing types owned (priority order)_30]] - document - .omp/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)_3]] - document - .omp/agents/i-test-architect.md
-- [[i-test-architect_2]] - document - .omp/agents/i-test-architect.md
+- [[hermes-cron-dedup.sh]] - code - docker/scripts/hermes-cron-dedup.sh
+- [[hermes-cron-dedup.sh script]] - code - docker/scripts/hermes-cron-dedup.sh
 
 ## Live Query (requires Dataview plugin)
 

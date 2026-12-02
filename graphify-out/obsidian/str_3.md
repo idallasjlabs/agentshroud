@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_host_test.py"
+community: "Community 878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/Community_878
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[HostStatus]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_878

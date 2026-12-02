@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Collaborator workspace SOUL.md (Isaiah persona)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[ClamAV (malware detection)]] - concept - gateway/security/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

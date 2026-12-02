@@ -1,18 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "All Environment Variables"
-location: "L105"
+community: "Community 509"
+location: "L446"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/All_Environment_Variables
+  - community/Community_509
 ---
 
 # Security Notes
 
 ## Connections
-- [[4. Environment Variables]] - `contains` [EXTRACTED]
-- [[All Environment Variables_1]] - `contains` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/All_Environment_Variables
+#graphify/document #graphify/EXTRACTED #community/Community_509

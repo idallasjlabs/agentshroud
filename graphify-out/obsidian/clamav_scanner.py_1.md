@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "clamav_scanner.py"
+community: "Community 746"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/clamav_scannerpy
+  - community/Community_746
 ---
 
 # clamav_scanner.py
@@ -24,4 +24,4 @@ tags:
 - [[Threat Model]] - `contains` [EXTRACTED]
 - [[clamav_scanner.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/clamav_scannerpy
+#graphify/document #graphify/EXTRACTED #community/Community_746

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Web & Dashboard/installer.py.md"
 type: "document"
-community: "installer.py"
+community: "Community 1477"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Community_1477
 ---
 
 # installer.py
@@ -19,4 +19,4 @@ tags:
 - [[When Used]] - `contains` [EXTRACTED]
 - [[installer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/installerpy
+#graphify/document #graphify/EXTRACTED #community/Community_1477

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "PassthroughPipeline"
+community: "Community 45"
 location: "L4853"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/Community_45
 ---
 
 # Non-slash healthcheck command with punctuation should still be local-handled.
 
 ## Connections
-- [[dot-test_healthcheck_word_with_punctuation_is_handled_locally()]] - `rationale_for` [EXTRACTED]
+- [[.test_healthcheck_word_with_punctuation_is_handled_locally()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_45

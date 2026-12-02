@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/aws.md"
+source_file: ".cursor/agents/aws.md"
 type: "document"
-community: "Community 278"
-location: "L9"
+community: "Community 259"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_259
 ---
 
 # Identity
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_5]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_278
+#graphify/document #graphify/EXTRACTED #community/Community_259

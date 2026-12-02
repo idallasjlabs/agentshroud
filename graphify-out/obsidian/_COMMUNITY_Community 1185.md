@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1185
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Follow-up (within 48 hours)_4]] - document - .omp/agents/i-production.md
-- [[Glue Job Rollback_4]] - document - .omp/agents/i-production.md
-- [[Immediate (within 2 hours)_4]] - document - .omp/agents/i-production.md
-- [[Incident Response Workflow_4]] - document - .omp/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_4]] - document - .omp/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_4]] - document - .omp/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_4]] - document - .omp/agents/i-production.md
-- [[Post-Incident_4]] - document - .omp/agents/i-production.md
-- [[Post-Mortem Template_4]] - document - .omp/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_4]] - document - .omp/agents/i-production.md
-- [[Role_170]] - document - .omp/agents/i-production.md
-- [[S3 Data Rollback_4]] - document - .omp/agents/i-production.md
-- [[Severity Matrix_4]] - document - .omp/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_4]] - document - .omp/agents/i-production.md
-- [[Step Function Rollback_4]] - document - .omp/agents/i-production.md
-- [[Zabbix Rollback_4]] - document - .omp/agents/i-production.md
-- [[i-production_2]] - document - .omp/agents/i-production.md
+- [[Context_11]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Deliverable & branch]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[HEXSTRIKE_PROXY_PLAN]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Known integration gaps to document (not fix in this planning branch)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Out of scope (explicitly)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Plan Proxying HexStrike AI MCP Agents via AgentShroud]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Policy levers to configure (per engagement)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Proposed architecture]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[The core tension (and its resolution)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Verification (of the planning deliverable, once implementation begins)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[What already exists (no build needed)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "PassthroughPipeline"
+community: "Community 11"
 location: "L606"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/Community_11
 ---
 
 # Owner /whoami@bot should be normalized and handled locally.
 
 ## Connections
-- [[dot-test_owner_whoami_with_bot_mention_uses_local_notice()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_whoami_with_bot_mention_uses_local_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

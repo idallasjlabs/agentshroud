@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-25.md"
 type: "rationale"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/Community_108
 ---
 
 # Soak status: boot-proof is not work-proof
@@ -16,4 +16,4 @@ tags:
 - [[upgrade-2026-09-25]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-27]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/rationale #graphify/EXTRACTED #community/Community_108

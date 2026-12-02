@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 312"
 location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_312
 ---
 
 # Usage
@@ -20,4 +20,4 @@ tags:
 - [[Navigate to URL_5]] - `contains` [EXTRACTED]
 - [[Take Screenshot_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_312

@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-production.md"
 type: "document"
-community: "Phase 3: MITIGATE (Rollback First!)"
+community: "Community 764"
 location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_3_MITIGATE_Rollback_First
+  - community/Community_764
 ---
 
 # Phase 3: MITIGATE (Rollback First!)
@@ -19,4 +19,4 @@ tags:
 - [[Step Function Rollback_1]] - `contains` [EXTRACTED]
 - [[Zabbix Rollback_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First
+#graphify/document #graphify/EXTRACTED #community/Community_764

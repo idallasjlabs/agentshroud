@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Step 3: Configure Secrets Management"
+community: "Community 1562"
 location: "L243"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step_3_Configure_Secrets_Management
+  - community/Community_1562
 ---
 
 # Option E: Environment Variables (Development Only)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 3 Configure Secrets Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step_3_Configure_Secrets_Management
+#graphify/document #graphify/EXTRACTED #community/Community_1562

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 384"
-location: "L125"
+community: "Community 303"
+location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_303
 ---
 
 # User Flow Diagrams
@@ -16,4 +16,4 @@ tags:
 - [[Site Alarm Acknowledgment Flow_5]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_303

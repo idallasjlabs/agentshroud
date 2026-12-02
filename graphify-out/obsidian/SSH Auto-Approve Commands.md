@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ssh-configuration.md"
 type: "concept"
-community: "SSH Proxy Threat Model (6 threats)"
+community: "Community 1217"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SSH_Proxy_Threat_Model_6_threats
+  - community/Community_1217
 ---
 
 # SSH Auto-Approve Commands
@@ -14,4 +14,4 @@ tags:
 - [[Approval Request Workflow (user-facing)]] - `semantically_similar_to` [INFERRED]
 - [[SSH Proxy Config Schema (agentshroud.yaml ssh section)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SSH_Proxy_Threat_Model_6_threats
+#graphify/concept #graphify/EXTRACTED #community/Community_1217

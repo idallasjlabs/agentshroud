@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-crpr/SKILL.md"
 type: "document"
-community: "i-gg SKILL — Git Workflow Guardian (GIT-GUARD)"
+community: "Community 1463"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-gg_SKILL__Git_Workflow_Guardian_GIT-GUARD
+  - community/Community_1463
 ---
 
 # i-crpr: Create PR with Pre-Flight Audit (CRPR)
@@ -15,4 +15,4 @@ tags:
 - [[i-pr PR description skill]] - `references` [EXTRACTED]
 - [[i-gg SKILL — Git Workflow Guardian (GIT-GUARD)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/i-gg_SKILL__Git_Workflow_Guardian_GIT-GUARD
+#graphify/document #graphify/EXTRACTED #community/Community_1463

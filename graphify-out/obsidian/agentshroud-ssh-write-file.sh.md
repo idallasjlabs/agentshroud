@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/agentshroud-ssh-write-file.sh"
 type: "code"
-community: "agentshroud-ssh-write-file.sh"
+community: "Community 1843"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agentshroud-ssh-write-filesh
+  - community/Community_1843
 ---
 
 # agentshroud-ssh-write-file.sh
@@ -16,4 +16,4 @@ tags:
 - [[_read_token_file()_1]] - `defines` [EXTRACTED]
 - [[agentshroud-ssh-write-file.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agentshroud-ssh-write-filesh
+#graphify/code #graphify/EXTRACTED #community/Community_1843

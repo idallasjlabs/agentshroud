@@ -1,91 +1,215 @@
 ---
 type: community
-members: 78
+members: 202
 ---
 
 # Community 9
 
-**Members:** 78 nodes
+**Members:** 202 nodes
 
 ## Members
-- [[.__init__()_40]] - code - gateway/proxy/mcp_audit.py
-- [[.__init__()_47]] - code - gateway/proxy/pipeline.py
-- [[.__init__()_66]] - code - gateway/security/alert_dispatcher.py
-- [[.__init__()_105]] - code - gateway/security/killswitch_monitor.py
-- [[._check_request_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[._check_system_resources()]] - code - gateway/security/killswitch_monitor.py
-- [[._check_token_usage()]] - code - gateway/security/killswitch_monitor.py
-- [[._check_tool_call_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[._clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
-- [[._count_recent_events()]] - code - gateway/security/killswitch_monitor.py
-- [[._get_system_stats()]] - code - gateway/security/killswitch_monitor.py
-- [[._log_heartbeat_result()]] - code - gateway/security/killswitch_monitor.py
-- [[._log_verification_result()]] - code - gateway/security/killswitch_monitor.py
-- [[._send_anomaly_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[._send_heartbeat_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[._send_verification_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_docker_available()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_killswitch_mode()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_script_exists()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_script_permissions()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_script_syntax()]] - code - gateway/security/killswitch_monitor.py
-- [[.anomaly_detection()]] - code - gateway/security/killswitch_monitor.py
-- [[.get_status()]] - code - gateway/security/killswitch_monitor.py
-- [[.heartbeat_check()]] - code - gateway/security/killswitch_monitor.py
-- [[.test_all_pass_when_script_valid()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_clean_old_metrics_drops_stale_entries()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_docker_unavailable_is_fail()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_dry_run_exercises_enabled_modes()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_excessive_requests_flagged()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_excessive_tokens_flagged()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_excessive_tool_calls_flagged_and_alerted()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_fail_when_script_missing_triggers_alert()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_failure_increments_and_alerts_at_threshold()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_get_status_reports_verification_due()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_get_system_stats_handles_psutil_error()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_healthy_resets_miss_counter()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_no_anomaly_when_within_limits()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_slow_when_response_exceeds_timeout()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_system_resource_cpu_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_system_resource_memory_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.verify_killswitch()]] - code - gateway/security/killswitch_monitor.py
-- [[Any_52]] - code - gateway/security/killswitch_monitor.py
-- [[Check if request rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if system resource usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if the agent is responding within expected parameters.          Returns]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if token usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if tool call rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Count events in the last N seconds.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Detect unusual patterns that might indicate rogue behavior.          Args]] - rationale - gateway/security/killswitch_monitor.py
-- [[Get current kill switch monitor status.          Returns             Dict conta]] - rationale - gateway/security/killswitch_monitor.py
-- [[Get current system statistics.]] - rationale - gateway/security/killswitch_monitor.py
-- [[KillSwitchConfig_1]] - code - gateway/security/killswitch_monitor.py
-- [[KillSwitchMonitor]] - code - gateway/security/killswitch_monitor.py
-- [[Log heartbeat result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Log verification result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Monitor and verify kill switch functionality.      Provides automated verificati]] - rationale - gateway/security/killswitch_monitor.py
-- [[Path_7]] - code - gateway/security/alert_dispatcher.py
-- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for anomaly detection.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for heartbeat failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for verification failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test a specific kill switch mode.          Args             mode The kill swit]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if Docker is available.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script exists.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has correct permissions.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has valid syntax.]] - rationale - gateway/security/killswitch_monitor.py
-- [[TestAnomalyDetection_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[TestHeartbeat]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[TestStatusAndStats]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[TestVerifyKillswitch]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[Verify that the kill switch mechanism works without actually killing.          A]] - rationale - gateway/security/killswitch_monitor.py
-- [[_fake_stats()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[config()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[deque]] - code - gateway/security/killswitch_monitor.py
-- [[dispatcher()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[killswitch_config.py (KillSwitchConfig)]] - code - gateway/security/killswitch_config.py
-- [[killswitch_monitor.py (KillSwitchMonitor)]] - code - gateway/security/killswitch_monitor.py
-- [[test_killswitch_monitor_behavior.py]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[.__init__()_32]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_33]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_34]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_35]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_36]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.get_recent_entries()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.is_group_admin()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.is_owner()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.model_dump()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.model_dump()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.require()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[Bug 1 fix 'ok' must reflect whether the removal actually took effect, not be…]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[Coverage tests for gatewaysocrouter.py — SCL REST endpoints. Strategy a…]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[FakeAuditStore]] - code - gateway/tests/test_soc_router_coverage.py
+- [[FakeCaller]] - code - gateway/tests/test_soc_router_coverage.py
+- [[FakeGroup]] - code - gateway/tests/test_soc_router_coverage.py
+- [[Launch security-scan.sh for the given scanner and discard the handle (fire-and-…]] - rationale - gateway/soc/router.py
+- [[Mirrors EnhancedApprovalQueue's public surface…]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[Mock container engine + two configured bots for the shared kill switch.]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or…]] - rationale - gateway/soc/router.py
+- [[Run a command inside the agentshroud-openclaw container via the Docker socket.…]] - rationale - gateway/soc/router.py
+- [[SOC agent-cves surfaces auto-registered under_review advisories honestly.]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[Stands in for SCLCaller RBAC require() is a no-op, owner is switchable.]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[_FakeDecideQueue]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_Svc]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_4]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_5]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_6]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_10]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__truediv__()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_3]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_4]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_5]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_6]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_7]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_8]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_9]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_10]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_11]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_12]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_13]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_14]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_docker_exec_bot()]] - code - gateway/soc/router.py
+- [[_fake_ssh()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_fetch_latest_release()]] - code - gateway/soc/router.py
+- [[_file_hash()]] - code - gateway/soc/router.py
+- [[_launch_scan_background()]] - code - gateway/soc/router.py
+- [[_make_service_manager()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_no_engine()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_pending_item()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_unix_call()]] - code - gateway/soc/router.py
+- [[client()_5]] - code - gateway/tests/test_soc_router_coverage.py
+- [[connect()]] - code - gateway/soc/router.py
+- [[exists()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[fake_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[fixture_28]] - code
+- [[get_group_memory()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[get_logs()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[holder()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[ks_engine()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[list_services()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[parametrize_5]] - code
+- [[parent()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[restart_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[start_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[state()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[stop_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_add_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_add_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_agent_cves_known_and_unknown()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_agent_cves_registry_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_agent_cves_reports_under_review()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_approve_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_body_optional()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_deny_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_mfa_required_is_403()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_missing_queue_is_503()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_pending_no_queue_is_empty()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_pending_queue_error_is_not_empty_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_pending_uses_get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_unexpected_error_is_500()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_approvals_unknown_id_is_404()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_export_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_verify_chain_raises()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_verify_chain_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_audit_verify_chain_valid()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_dev_mode_omits_secure_flag()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_no_configured_token()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_success_sets_secure_cookie()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_login_wrong_token()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_auth_ws_token()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_collaborator_activity_filters()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_collaborator_activity_no_tracker()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_collaborator_activity_pairing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_command_center_has_approvals_tab()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_config_integrity_acknowledge()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_correlation_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_correlation_unavailable_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_correlation_via_engine()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_create_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_create_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_cve_report_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_dashboard_fallback_when_template_missing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_dashboard_serves_template_with_cache_busting()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_delete_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_docker_exec_bot_create_failures()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_docker_exec_bot_socket_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_docker_exec_bot_success_and_frame_parsing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_deny()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_deny_missing_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_history_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_history_revoke_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_log_filters_egress_events()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_rule_override_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_egress_rule_remove_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_emergency_block_confirmed()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_emergency_block_filter_raises_still_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_emergency_block_requires_confirmation()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_fetch_latest_release_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_fetch_latest_release_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_file_hash_existing_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_config_variants()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_group()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_modules_modes()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_modules_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_get_updates_variants()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_group_memory_clear()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_group_memory_clear_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_group_memory_read()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_health_healthy_and_degraded()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_disconnect_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_disconnect_owner_gate()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_disconnect_stops_and_removes_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_engine_unavailable_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_failure_is_audited_as_failed()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_freeze_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_freeze_pauses_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_freeze_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_shutdown_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_shutdown_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_killswitch_shutdown_runs_compose_down()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_launch_scan_background_exec_failure()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_launch_scan_background_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_bots_default_and_configured()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_delegations()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_groups_empty_and_populated()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_list_services_and_bot_filter()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_llm_failover_stats()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_log_audit_survives_app_state_failure()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_pause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_privacy_policies()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_remove_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_rename_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_revoke_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_revoke_collaborator_ok_reflects_actual_result()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_revoke_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_defaults_low_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_level_label_boundaries()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_summary()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_summary_fallback_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_risk_via_engine_critical()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_rollback_gateway_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_sbom_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scan_results()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scanners_aggregate()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scanners_aggregate_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scanners_recent()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_scorecard_global_bot_and_error()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_alerts_dispatcher_raises()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_alerts_no_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_alerts_with_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_events_no_store()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_security_events_with_filters()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_logs()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_restart()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_start()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_stop_confirmation_then_stop()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_service_update()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_services_rebuild()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_group_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_log_level()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_module_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_collab_mode()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_role_invalid()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_role_non_owner_denied()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_set_user_role_owner_success()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_soc_router_coverage.py]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_ssh_compose_no_host()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_tool_acl()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_trivy_summary()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_unpause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_update_display_name()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_upgrade_hermes_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_upgrade_hermes_restarts_the_real_container_name()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_websocket_route_dispatch()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[update_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[update_service()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[update_service() must be called with the real container name (agentshroud-…]] - rationale - gateway/tests/test_soc_router_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,21 +219,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 92]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 1002]]
-- 1 edge to [[_COMMUNITY_Community 2177]]
+- 25 edges to [[_COMMUNITY_Community 27]]
+- 14 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 1020]]
+- 1 edge to [[_COMMUNITY_Community 1582]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[KillSwitchMonitor]] - degree 80, connects to 6 communities
-- [[deque]] - degree 8, connects to 3 communities
-- [[Any_52]] - degree 21, connects to 1 community
-- [[test_killswitch_monitor_behavior.py]] - degree 11, connects to 1 community
-- [[TestAnomalyDetection_1]] - degree 9, connects to 1 community
+- [[test_soc_router_coverage.py]] - degree 175, connects to 9 communities
+- [[FakeCaller]] - degree 11, connects to 1 community
+- [[_docker_exec_bot()]] - degree 7, connects to 1 community
+- [[_fetch_latest_release()]] - degree 5, connects to 1 community
+- [[_launch_scan_background()]] - degree 5, connects to 1 community

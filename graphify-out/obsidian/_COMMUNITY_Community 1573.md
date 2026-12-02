@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1573
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[BDD Skill (stub)]] - document - .agents/skills/i-bdd/SKILL.md
+- [[1. Agent Trust Levels]] - document - docs/flows/state-diagrams.md
+- [[2. Kill Switch States]] - document - docs/flows/state-diagrams.md
+- [[3. Approval Queue States]] - document - docs/flows/state-diagrams.md
+- [[4. Gateway Operational Modes]] - document - docs/flows/state-diagrams.md
+- [[AgentShroud State Diagrams]] - document - docs/flows/state-diagrams.md
+- [[state-diagrams]] - document - docs/flows/state-diagrams.md
 
 ## Live Query (requires Dataview plugin)
 

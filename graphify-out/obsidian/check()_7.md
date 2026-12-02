@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_mcp_reconciliation.sh"
 type: "code"
-community: "test_hermes_mcp_reconciliation.sh"
+community: "Community 1787"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_mcp_reconciliationsh
+  - community/Community_1787
 ---
 
 # check()
@@ -15,4 +15,4 @@ tags:
 - [[test_hermes_mcp_reconciliation.sh]] - `defines` [EXTRACTED]
 - [[test_hermes_mcp_reconciliation.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_mcp_reconciliationsh
+#graphify/code #graphify/EXTRACTED #community/Community_1787

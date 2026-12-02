@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-11-15.md"
 type: "document"
-community: "Community 417"
+community: "Community 251"
 location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_417
+  - community/Community_251
 ---
 
 # Conduit push plugin — stays 0.58.0, upstream 0.177.3 (HEAD 7aaaea559a)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3b. Not updated this run — plan for the week_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_417
+#graphify/document #graphify/EXTRACTED #community/Community_251

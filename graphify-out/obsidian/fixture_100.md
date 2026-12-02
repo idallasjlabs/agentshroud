@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "archive_old_events"
+community: "Community 146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/Community_146
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[now()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/Community_146

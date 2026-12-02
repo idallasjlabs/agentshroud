@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
 type: "document"
-community: "mcp_audit.py"
+community: "Community 860"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_auditpy
+  - community/Community_860
 ---
 
 # Function Details
@@ -20,4 +20,4 @@ tags:
 - [[Query Methods]] - `contains` [EXTRACTED]
 - [[mcp_audit.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_auditpy
+#graphify/document #graphify/EXTRACTED #community/Community_860

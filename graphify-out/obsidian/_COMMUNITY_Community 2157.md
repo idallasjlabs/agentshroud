@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2157
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_26]] - document - .omp/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_26]] - document - .omp/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_3]] - document - .omp/agents/i-integration-qa.md
-- [[i-integration-qa_2]] - document - .omp/agents/i-integration-qa.md
+- [[devices.sh]] - code - docker/scripts/devices.sh
+- [[devices.sh script]] - code - docker/scripts/devices.sh
 
 ## Live Query (requires Dataview plugin)
 

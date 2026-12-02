@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-session-prompt.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
+community: "Community 973"
 location: "L131"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_973
 ---
 
 # Step 6 — Confirm
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflow Survey → Draft → Inject → Confirm]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_973

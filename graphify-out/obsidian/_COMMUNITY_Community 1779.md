@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1779
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[esp_log.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/esp_log.h
+- [[_python()]] - code - scripts/sync-llm-settings.sh
+- [[_sha256()_3]] - code - scripts/sync-llm-settings.sh
+- [[_write_manifest()]] - code - scripts/sync-llm-settings.sh
+- [[sync-llm-settings.sh]] - code - scripts/sync-llm-settings.sh
+- [[sync-llm-settings.sh script]] - code - scripts/sync-llm-settings.sh
 
 ## Live Query (requires Dataview plugin)
 

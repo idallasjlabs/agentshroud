@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 784
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Configuration  Environment Variables_15]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Environment Variables_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Function Details_21]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Purpose_142]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Related_28]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Responsibilities_26]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.effective_rootless (property)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.from_env()]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[config.py_3]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[config.py_2]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[connection]] - code - config/inbound-edge/schema.json
+- [[display_name]] - code - config/inbound-edge/schema.json
+- [[enabled]] - code - config/inbound-edge/schema.json
+- [[enum]] - code - config/inbound-edge/schema.json
+- [[enum_1]] - code - config/inbound-edge/schema.json
+- [[maxLength]] - code - config/inbound-edge/schema.json
+- [[minLength]] - code - config/inbound-edge/schema.json
+- [[monitor_ack]] - code - config/inbound-edge/schema.json
+- [[pattern]] - code - config/inbound-edge/schema.json
+- [[properties]] - code - config/inbound-edge/schema.json
+- [[support]] - code - config/inbound-edge/schema.json
+- [[type]] - code - config/inbound-edge/schema.json
+- [[type_1]] - code - config/inbound-edge/schema.json
+- [[type_2]] - code - config/inbound-edge/schema.json
+- [[type_3]] - code - config/inbound-edge/schema.json
+- [[vendor]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +31,16 @@ members: 13
 TABLE source_file, type FROM #community/Community_784
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 1202]]
+- 2 edges to [[_COMMUNITY_Community 1140]]
+- 1 edge to [[_COMMUNITY_Community 1458]]
+- 1 edge to [[_COMMUNITY_Community 914]]
+- 1 edge to [[_COMMUNITY_Community 915]]
+- 1 edge to [[_COMMUNITY_Community 736]]
+- 1 edge to [[_COMMUNITY_Community 1820]]
+- 1 edge to [[_COMMUNITY_Community 1663]]
+
+## Top bridge nodes
+- [[properties]] - degree 16, connects to 8 communities

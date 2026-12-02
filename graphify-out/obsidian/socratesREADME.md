@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/socrates/README.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 1653"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_1653
 ---
 
 # socrates/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Socrates — Dialogue Architect_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_1653

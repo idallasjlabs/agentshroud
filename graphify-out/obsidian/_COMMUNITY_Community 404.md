@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 404
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
-- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_3]] - code - .omp/mcp.json
-- [[opthomebrewbinnpx_3]] - code - .omp/mcp.json
-- [[PATH_3]] - code - .omp/mcp.json
-- [[atlassian-agentshroud_3]] - code - .omp/mcp.json
-- [[atlassian-idallasj_3]] - code - .omp/mcp.json
-- [[autoOpenFile_3]] - code - .omp/mcp.json
-- [[devonthink_3]] - code - .omp/mcp.json
-- [[github_3]] - code - .omp/mcp.json
-- [[github-agentshroud_3]] - code - .omp/mcp.json
-- [[github-idallasj_3]] - code - .omp/mcp.json
-- [[home-assistant_3]] - code - .omp/mcp.json
-- [[mcp.json_2]] - code - .omp/mcp.json
-- [[outputPath_3]] - code - .omp/mcp.json
-- [[safari_3]] - code - .omp/mcp.json
-- [[safari-mcp_3]] - code - .omp/mcp.json
-- [[xmind_3]] - code - .omp/mcp.json
-- [[xmind-generator-mcp_3]] - code - .omp/mcp.json
+- [[401 Unauthorized_6]] - document - .github/agents/i-icloud.agent.md
+- [[CalendarContacts not found_5]] - document - .github/agents/i-icloud.agent.md
+- [[Connection timeout_6]] - document - .github/agents/i-icloud.agent.md
+- [[Add Contact_5]] - document - .github/agents/i-icloud.agent.md
+- [[Calendar Operations_5]] - document - .github/agents/i-icloud.agent.md
+- [[Configuration_17]] - document - .github/agents/i-icloud.agent.md
+- [[Contact Operations_5]] - document - .github/agents/i-icloud.agent.md
+- [[Create Event_5]] - document - .github/agents/i-icloud.agent.md
+- [[Create Note_5]] - document - .github/agents/i-icloud.agent.md
+- [[Delete Event_5]] - document - .github/agents/i-icloud.agent.md
+- [[List Contacts_5]] - document - .github/agents/i-icloud.agent.md
+- [[List Events_5]] - document - .github/agents/i-icloud.agent.md
+- [[List Messages_5]] - document - .github/agents/i-icloud.agent.md
+- [[List Notes_5]] - document - .github/agents/i-icloud.agent.md
+- [[Mail Operations_5]] - document - .github/agents/i-icloud.agent.md
+- [[Notes Operations_5]] - document - .github/agents/i-icloud.agent.md
+- [[Search Contacts_5]] - document - .github/agents/i-icloud.agent.md
+- [[Search Mail_5]] - document - .github/agents/i-icloud.agent.md
+- [[Search Notes_5]] - document - .github/agents/i-icloud.agent.md
+- [[Security_24]] - document - .github/agents/i-icloud.agent.md
+- [[Send Email_5]] - document - .github/agents/i-icloud.agent.md
+- [[Setup_7]] - document - .github/agents/i-icloud.agent.md
+- [[Troubleshooting_49]] - document - .github/agents/i-icloud.agent.md
+- [[Update Contact_5]] - document - .github/agents/i-icloud.agent.md
+- [[Update Event_5]] - document - .github/agents/i-icloud.agent.md
+- [[i-icloud.agent]] - document - .github/agents/i-icloud.agent.md
+- [[iCloud Services_6]] - document - .github/agents/i-icloud.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "_coerce_to_ws_event"
+community: "Community 47"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/Community_47
 ---
 
 # TestMapSeverity
 
 ## Connections
-- [[dot-test_severity_enum_passthrough()]] - `method` [EXTRACTED]
-- [[dot-test_string_mapping()]] - `method` [EXTRACTED]
+- [[.test_severity_enum_passthrough()]] - `method` [EXTRACTED]
+- [[.test_string_mapping()]] - `method` [EXTRACTED]
 - [[Severity]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/Community_47

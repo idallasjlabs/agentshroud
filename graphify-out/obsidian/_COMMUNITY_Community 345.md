@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 345
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[A]] - document - docs/project/glossary.md
-- [[AgentShroud Project Terminology]] - document - docs/project/glossary.md
-- [[B]] - document - docs/project/glossary.md
-- [[C]] - document - docs/project/glossary.md
-- [[D]] - document - docs/project/glossary.md
-- [[E]] - document - docs/project/glossary.md
-- [[F]] - document - docs/project/glossary.md
-- [[Glossary]] - document - docs/project/glossary.md
-- [[H]] - document - docs/project/glossary.md
-- [[I]] - document - docs/project/glossary.md
-- [[K]] - document - docs/project/glossary.md
-- [[M]] - document - docs/project/glossary.md
-- [[N]] - document - docs/project/glossary.md
-- [[O]] - document - docs/project/glossary.md
-- [[Operational Terms]] - document - docs/project/glossary.md
-- [[P]] - document - docs/project/glossary.md
-- [[R]] - document - docs/project/glossary.md
-- [[S]] - document - docs/project/glossary.md
-- [[Security Terms]] - document - docs/project/glossary.md
-- [[T_1]] - document - docs/project/glossary.md
-- [[Technical Abbreviations]] - document - docs/project/glossary.md
-- [[U]] - document - docs/project/glossary.md
-- [[V]] - document - docs/project/glossary.md
-- [[W]] - document - docs/project/glossary.md
-- [[Z]] - document - docs/project/glossary.md
-- [[glossary]] - document - docs/project/glossary.md
+- [[.__aiter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__anext__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__init__()_160]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.close()_13]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.send()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_authorized_request_proxied_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_generic_exception_and_failing_close_swallowed()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_relay_with_trusted_origin()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_sec_websocket_protocol_token_authenticates()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_skip_basic_auth_bypasses_gate()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_query_param_authenticates_ws()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_unauthorized_returns_401()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_unauthorized_ws_closed_4401()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_upstream_failure_returns_502()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_upstream_ws_exception_closes_gracefully()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Drive the canvas ASGI app with scripted receive events; collect sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[Fake upstream WebSocket yields scripted messages, records sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasHTTP]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasWebSocket]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_FakeUpstreamWS]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_http_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_run_asgi()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_ws_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[broken_connect()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[failing_connect()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[receive()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[receive()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[send()_4]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[send()_5]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,3 +44,16 @@ members: 26
 TABLE source_file, type FROM #community/Community_345
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 336]]
+- 3 edges to [[_COMMUNITY_Community 1092]]
+- 3 edges to [[_COMMUNITY_Community 1026]]
+- 1 edge to [[_COMMUNITY_Community 540]]
+
+## Top bridge nodes
+- [[_run_asgi()]] - degree 16, connects to 2 communities
+- [[_FakeUpstreamWS]] - degree 10, connects to 1 community
+- [[TestCanvasWebSocket]] - degree 7, connects to 1 community
+- [[_ws_scope()]] - degree 7, connects to 1 community
+- [[TestCanvasHTTP]] - degree 5, connects to 1 community

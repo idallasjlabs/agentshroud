@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "rationale"
-community: "plan_remediation"
+community: "Community 86"
 location: "L236"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # Bump the pin, run the gated upgrade, revert the pin if it does not hold.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[apply_remediation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/plan_remediation
+#graphify/rationale #graphify/EXTRACTED #community/Community_86

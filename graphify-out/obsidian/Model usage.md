@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/model-usage/SKILL.md"
 type: "document"
-community: "Model usage"
+community: "Community 1442"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_usage
+  - community/Community_1442
 ---
 
 # Model usage
@@ -16,8 +16,8 @@ tags:
 - [[Inputs]] - `contains` [EXTRACTED]
 - [[Output_6]] - `contains` [EXTRACTED]
 - [[Overview_6]] - `contains` [EXTRACTED]
-- [[Quick start_1]] - `contains` [EXTRACTED]
+- [[Quick start]] - `contains` [EXTRACTED]
 - [[References_2]] - `contains` [EXTRACTED]
 - [[model-usageSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_usage
+#graphify/document #graphify/EXTRACTED #community/Community_1442

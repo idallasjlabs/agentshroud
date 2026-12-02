@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "TestOutputCanary"
+community: "Community 85"
 location: "L130"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutputCanary
+  - community/Community_85
 ---
 
 # Test that sessions without canaries return safe results.
 
 ## Connections
-- [[dot-test_session_without_canary_returns_safe_result()]] - `rationale_for` [EXTRACTED]
+- [[.test_session_without_canary_returns_safe_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/Community_85

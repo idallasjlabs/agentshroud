@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Proxy Mode"
+community: "Community 2605"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Proxy_Mode
+  - community/Community_2605
 ---
 
 # Proxy Mode
 
-#graphify/concept #graphify/EXTRACTED #community/Proxy_Mode
+#graphify/concept #graphify/EXTRACTED #community/Community_2605

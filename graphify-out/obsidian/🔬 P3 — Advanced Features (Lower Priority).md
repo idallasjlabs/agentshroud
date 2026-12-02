@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-final.md"
 type: "document"
-community: "AgentShroud Phase Review — 2026-02-24-final"
+community: "Community 317"
 location: "L169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_Review__2026-02-24-final
+  - community/Community_317
 ---
 
 # 🔬 **P3 — Advanced Features (Lower Priority)**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. Remaining Work — Prioritized by Security Value]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_Review__2026-02-24-final
+#graphify/document #graphify/EXTRACTED #community/Community_317

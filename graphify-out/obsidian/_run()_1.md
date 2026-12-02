@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "multi_host_test.py"
+community: "Community 878"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/Community_878
 ---
 
 # _run()
@@ -15,4 +15,4 @@ tags:
 - [[build_ssh_argv()]] - `calls` [EXTRACTED]
 - [[ssh_runner()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_878

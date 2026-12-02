@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-icloud/scripts/calendar.js"
 type: "code"
-community: "iCloud Services Skill"
+community: "Community 1921"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iCloud_Services_Skill
+  - community/Community_1921
 ---
 
 # calendar.js (iCloud CalDAV script)
@@ -14,4 +14,4 @@ tags:
 - [[1Password item Apple ID - therealidallasj]] - `references` [EXTRACTED]
 - [[iCloud Services Skill]] - `implements` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iCloud_Services_Skill
+#graphify/code #graphify/EXTRACTED #community/Community_1921

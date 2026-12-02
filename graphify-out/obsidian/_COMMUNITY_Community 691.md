@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 691
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[AgentShroud Seccomp Profile (default-deny syscall allowlist)]] - document - docker/seccomp/agentshroud-seccomp.json
-- [[AgentShroud Security Verification (13-check driver)]] - code - docker/scripts/verify-security.sh
-- [[OpenClaw Volume Architecture (persistent volumes vs tmpfs)]] - concept - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
-- [[Phase 3 Container Security Hardening Baseline]] - concept - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Phase 3 Success Criteria]] - concept - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Read-Only Root FS Constraint — what breaks without proper mounts]] - rationale - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
-- [[SecureClaw Security Review (SEC)]] - document - .agents/skills/i-sec/SKILL.md
-- [[Security Review (SEC) README]] - document - .agents/skills/i-sec/README.md
-- [[check_fail()_1]] - code - docker/scripts/verify-security.sh
-- [[check_pass()_1]] - code - docker/scripts/verify-security.sh
-- [[check_warn()]] - code - docker/scripts/verify-security.sh
-- [[toggle-readonly.sh mode switcher]] - code - docker/scripts/toggle-readonly.sh
-- [[verify-security.sh]] - code - docker/scripts/verify-security.sh
-- [[verify-security.sh script]] - code - docker/scripts/verify-security.sh
+- [[AgentShroud Data Dictionary]] - document - docs/data/data-dictionary.md
+- [[ApprovalRequest_1]] - document - docs/data/data-dictionary.md
+- [[AuditEntry]] - document - docs/data/data-dictionary.md
+- [[Core Audit Entities]] - document - docs/data/data-dictionary.md
+- [[DNSQuery_1]] - document - docs/data/data-dictionary.md
+- [[Data Classification]] - document - docs/data/data-dictionary.md
+- [[Data Retention Policies]] - document - docs/data/data-dictionary.md
+- [[InspectionResult_1]] - document - docs/data/data-dictionary.md
+- [[MCPAuditEntry_1]] - document - docs/data/data-dictionary.md
+- [[Network Security Entities]] - document - docs/data/data-dictionary.md
+- [[RateLimitBucket]] - document - docs/data/data-dictionary.md
+- [[Relationship Diagram]] - document - docs/data/data-dictionary.md
+- [[Runtime State Entities]] - document - docs/data/data-dictionary.md
+- [[Security Management Entities]] - document - docs/data/data-dictionary.md
+- [[SessionState]] - document - docs/data/data-dictionary.md
+- [[TrustLevel_2]] - document - docs/data/data-dictionary.md
+- [[URLAnalysisResult_1]] - document - docs/data/data-dictionary.md
+- [[data-dictionary]] - document - docs/data/data-dictionary.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +33,11 @@ members: 14
 TABLE source_file, type FROM #community/Community_691
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 786]]
+- 1 edge to [[_COMMUNITY_Community 506]]
+
+## Top bridge nodes
+- [[AgentShroud Data Dictionary]] - degree 9, connects to 1 community
+- [[Network Security Entities]] - degree 5, connects to 1 community

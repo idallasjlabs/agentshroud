@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSessionManager"
+community: "Community 455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_455
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_88]] - `references` [EXTRACTED]
+- [[.__init__()_139]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_455

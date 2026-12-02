@@ -1,12 +1,12 @@
 ---
 source_file: "docs/api/README.md"
 type: "document"
-community: "API Documentation"
+community: "Community 1810"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/API_Documentation
+  - community/Community_1810
 ---
 
 # API Documentation
@@ -16,4 +16,4 @@ tags:
 - [[Planned Documents]] - `contains` [EXTRACTED]
 - [[apiREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/API_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1810

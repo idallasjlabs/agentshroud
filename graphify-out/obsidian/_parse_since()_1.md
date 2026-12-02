@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "export-bot-conversations.py"
+community: "Community 502"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/Community_502
 ---
 
 # _parse_since()
@@ -17,6 +17,6 @@ tags:
 - [[_parse_since()_2]] - `semantically_similar_to` [INFERRED]
 - [[datetime_6]] - `references` [EXTRACTED]
 - [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[main()_36]] - `calls` [EXTRACTED]
+- [[main()_35]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/Community_502

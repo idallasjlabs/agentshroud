@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 746
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_11]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Core Discipline Red → Green → Refactor_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Glue Job Logic  →  test transformations outside Spark_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Python  Boto3  AWS  →  `moto`_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Role_67]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Rules_11]] - document - .agents/skills/i-tdd/SKILL.md
-- [[SKILL_55]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Skill Test-Driven Development (TDD)_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Stack-Specific Testing Patterns_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Step Function Input Validation_1]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Test Structure_2]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Zabbix API  →  `unittest.mock`_1]] - document - .agents/skills/i-tdd/SKILL.md
+- [[Configuration]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Error Handling]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Function Details]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Key Classes  Functions_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Mode Enforce vs Monitor]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Purpose_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Related_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Responsibilities_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Threat Model]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[clamav_scanner.py_1]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[clamav_scanner.py]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[generate_summary(report)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[parse_clamscan_output(output, returncode)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[save_report(report, log_dir)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[update_virus_db(freshclam_bin, timeout)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Skill Test-Driven Development (TDD)_1]] - degree 8, connects to 1 community
+- [[clamav_scanner.py]] - degree 2, connects to 1 community

@@ -1,56 +1,56 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 6"
 location: "L581"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_6
 ---
 
 # PromptGuard
 
 ## Connections
-- [[dot-__init__()_129]] - `method` [EXTRACTED]
-- [[dot-_check_encoded_content()]] - `method` [EXTRACTED]
-- [[dot-_check_unicode_tricks()]] - `method` [EXTRACTED]
-- [[dot-_get_hmac_key()]] - `method` [EXTRACTED]
-- [[dot-guard()_4]] - `calls` [EXTRACTED]
-- [[dot-guard()_5]] - `calls` [EXTRACTED]
-- [[dot-guard()_6]] - `calls` [EXTRACTED]
-- [[dot-guard()_1]] - `calls` [EXTRACTED]
-- [[dot-pg()]] - `calls` [EXTRACTED]
-- [[dot-pg()_1]] - `calls` [EXTRACTED]
-- [[dot-pipeline()]] - `calls` [EXTRACTED]
-- [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-reanchor_delimiters()]] - `method` [EXTRACTED]
-- [[dot-register_system_prompt()]] - `method` [EXTRACTED]
-- [[dot-scan()_3]] - `method` [EXTRACTED]
-- [[dot-scan_tool_result()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_24]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_25]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_11]] - `calls` [EXTRACTED]
-- [[dot-test_binary_data_in_text_fields()]] - `calls` [INFERRED]
-- [[dot-test_crlf_in_prompt_guard()]] - `calls` [INFERRED]
-- [[dot-test_custom_pattern()]] - `calls` [EXTRACTED]
-- [[dot-test_deeply_nested_json()]] - `calls` [INFERRED]
-- [[dot-test_empty_inputs_everywhere()]] - `calls` [INFERRED]
-- [[dot-test_null_byte_in_prompt()]] - `calls` [INFERRED]
-- [[dot-test_pipeline_raises_with_only_prompt_guard()]] - `calls` [EXTRACTED]
-- [[dot-test_polyglot_payload()]] - `calls` [INFERRED]
-- [[dot-test_prompt_guard_catches_tool_injection()]] - `calls` [INFERRED]
-- [[dot-test_prompt_guard_concurrent_scans()]] - `calls` [INFERRED]
-- [[dot-test_prompt_guard_instantiates()]] - `calls` [EXTRACTED]
-- [[dot-test_prompt_guard_large_input()]] - `calls` [EXTRACTED]
-- [[dot-test_prompt_guard_no_early_exit_leak()]] - `calls` [INFERRED]
-- [[dot-test_rapid_fire_scans()]] - `calls` [INFERRED]
-- [[dot-test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
-- [[dot-test_very_long_message()]] - `calls` [INFERRED]
-- [[dot-test_warn_threshold()]] - `calls` [EXTRACTED]
-- [[dot-test_write_baseline_json()]] - `calls` [EXTRACTED]
-- [[dot-test_xml_entity_expansion()]] - `calls` [INFERRED]
-- [[dot-verify_system_prompt()]] - `method` [EXTRACTED]
+- [[.__init__()_128]] - `method` [EXTRACTED]
+- [[._check_encoded_content()]] - `method` [EXTRACTED]
+- [[._check_unicode_tricks()]] - `method` [EXTRACTED]
+- [[._get_hmac_key()]] - `method` [EXTRACTED]
+- [[.guard()_4]] - `calls` [EXTRACTED]
+- [[.guard()_5]] - `calls` [EXTRACTED]
+- [[.guard()_6]] - `calls` [EXTRACTED]
+- [[.guard()_1]] - `calls` [EXTRACTED]
+- [[.pg()]] - `calls` [EXTRACTED]
+- [[.pg()_1]] - `calls` [EXTRACTED]
+- [[.pipeline()]] - `calls` [EXTRACTED]
+- [[.pipeline()_1]] - `calls` [EXTRACTED]
+- [[.reanchor_delimiters()]] - `method` [EXTRACTED]
+- [[.register_system_prompt()]] - `method` [EXTRACTED]
+- [[.scan()_3]] - `method` [EXTRACTED]
+- [[.scan_tool_result()_2]] - `method` [EXTRACTED]
+- [[.setup_method()_24]] - `calls` [EXTRACTED]
+- [[.setup_method()_25]] - `calls` [EXTRACTED]
+- [[.setup_method()_11]] - `calls` [EXTRACTED]
+- [[.test_binary_data_in_text_fields()]] - `calls` [INFERRED]
+- [[.test_crlf_in_prompt_guard()]] - `calls` [INFERRED]
+- [[.test_custom_pattern()]] - `calls` [EXTRACTED]
+- [[.test_deeply_nested_json()]] - `calls` [INFERRED]
+- [[.test_empty_inputs_everywhere()]] - `calls` [INFERRED]
+- [[.test_null_byte_in_prompt()]] - `calls` [INFERRED]
+- [[.test_pipeline_raises_with_only_prompt_guard()]] - `calls` [EXTRACTED]
+- [[.test_polyglot_payload()]] - `calls` [INFERRED]
+- [[.test_prompt_guard_catches_tool_injection()]] - `calls` [INFERRED]
+- [[.test_prompt_guard_concurrent_scans()]] - `calls` [INFERRED]
+- [[.test_prompt_guard_instantiates()]] - `calls` [EXTRACTED]
+- [[.test_prompt_guard_large_input()]] - `calls` [EXTRACTED]
+- [[.test_prompt_guard_no_early_exit_leak()]] - `calls` [INFERRED]
+- [[.test_rapid_fire_scans()]] - `calls` [INFERRED]
+- [[.test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
+- [[.test_very_long_message()]] - `calls` [INFERRED]
+- [[.test_warn_threshold()]] - `calls` [EXTRACTED]
+- [[.test_write_baseline_json()]] - `calls` [EXTRACTED]
+- [[.test_xml_entity_expansion()]] - `calls` [INFERRED]
+- [[.verify_system_prompt()]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[Detect and block prompt injection attempts.]] - `rationale_for` [EXTRACTED]
 - [[TestBenchmarkBaseline]] - `uses` [INFERRED]
@@ -126,4 +126,4 @@ tags:
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_6

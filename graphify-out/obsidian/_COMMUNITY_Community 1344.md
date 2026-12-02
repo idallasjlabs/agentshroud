@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1344
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_bot_and_title_length_capped()]] - code - gateway/tests/test_report_store.py
-- [[.test_content_size_cap()]] - code - gateway/tests/test_report_store.py
-- [[.test_corrupt_metadata_skipped_in_list()]] - code - gateway/tests/test_report_store.py
-- [[.test_get_rejects_path_traversal()]] - code - gateway/tests/test_report_store.py
-- [[.test_pii_redacted_on_save()]] - code - gateway/tests/test_report_store.py
-- [[.test_report_id_is_path_safe()]] - code - gateway/tests/test_report_store.py
-- [[TestSecurity]] - code - gateway/tests/test_report_store.py
+- [[4. Defense-in-Depth Container Security]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.1 Build-Time Image Scanning (Trivy)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.2 Runtime Malware Detection (ClamAV)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.3 Runtime Syscall Monitoring (Falco)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.4 Host Integrity Monitoring (Wazuh)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.5 Compliance Scanning (OpenSCAP)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.6 Daily Security Health Report]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.7 Zero-Configuration Security]] - document - docs/papers/agentshroud-whitepaper.md
+- [[4.8 Container Security — Competitive Comparison]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 371]]
 
 ## Top bridge nodes
-- [[TestSecurity]] - degree 8, connects to 1 community
-- [[.test_pii_redacted_on_save()]] - degree 2, connects to 1 community
-- [[.test_content_size_cap()]] - degree 2, connects to 1 community
+- [[4. Defense-in-Depth Container Security]] - degree 9, connects to 1 community

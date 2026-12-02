@@ -1,18 +1,18 @@
 ---
 source_file: ".cursor/agents/i-ab.md"
 type: "document"
-community: "Skill: Audit Branch (AB) — Merge Regression Detection"
+community: "Community 840"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+  - community/Community_840
 ---
 
 # Skill: Audit Branch (AB) — Merge Regression Detection
 
 ## Connections
-- [[dot-cursoragentsi-ab]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-ab]] - `contains` [EXTRACTED]
 - [[Guardrails_2]] - `contains` [EXTRACTED]
 - [[Invocation Forms_1]] - `contains` [EXTRACTED]
 - [[Jira  PR Comment Format_1]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Step 5 — Classify findings_1]] - `contains` [EXTRACTED]
 - [[Step 6 — Output the report_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+#graphify/document #graphify/EXTRACTED #community/Community_840

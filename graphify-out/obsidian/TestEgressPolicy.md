@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressPolicy"
+community: "Community 110"
 location: "L402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/Community_110
 ---
 
 # TestEgressPolicy
 
 ## Connections
-- [[dot-test_matches_domain_exact()]] - `method` [EXTRACTED]
-- [[dot-test_matches_domain_wildcard()]] - `method` [EXTRACTED]
-- [[dot-test_matches_ip_cidr()]] - `method` [EXTRACTED]
-- [[dot-test_matches_ip_invalid()]] - `method` [EXTRACTED]
-- [[dot-test_matches_ip_single()]] - `method` [EXTRACTED]
-- [[dot-test_matches_port()]] - `method` [EXTRACTED]
-- [[dot-test_matches_port_empty_allows_all()]] - `method` [EXTRACTED]
+- [[.test_matches_domain_exact()]] - `method` [EXTRACTED]
+- [[.test_matches_domain_wildcard()]] - `method` [EXTRACTED]
+- [[.test_matches_ip_cidr()]] - `method` [EXTRACTED]
+- [[.test_matches_ip_invalid()]] - `method` [EXTRACTED]
+- [[.test_matches_ip_single()]] - `method` [EXTRACTED]
+- [[.test_matches_port()]] - `method` [EXTRACTED]
+- [[.test_matches_port_empty_allows_all()]] - `method` [EXTRACTED]
 - [[EgressPolicy]] - `uses` [INFERRED]
 - [[Unit tests for EgressPolicy matching methods.]] - `rationale_for` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressPolicy
+#graphify/code #graphify/EXTRACTED #community/Community_110

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill architecture-review_5]] - document - .opencode/agents/i-architecture-review.md
-- [[i-architecture-review_3]] - document - .opencode/agents/i-architecture-review.md
+- [[.ompagentsi-incident-response]] - document - .omp/agents/i-incident-response.md
+- [[Skill incident-response_6]] - document - .omp/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 432"
 location: "L258"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_432
 ---
 
 # Prepare payload with session context injection.
 
 ## Connections
-- [[dot-_prepare_session_payload()]] - `rationale_for` [EXTRACTED]
+- [[._prepare_session_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_432

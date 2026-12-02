@@ -1,19 +1,32 @@
 ---
 type: community
-members: 6
+members: 19
 ---
 
 # Community 672
 
-**Members:** 6 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[I1 Missing trailing newlines in route files]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I2 Duplicated constants between `main.py` and `routesforward.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I3 `managednsblocklist` reads pihole password inline]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I4 `AppState` class missing dynamically-set attributes]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I5 Inline import on hot path in LLM proxy]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[🟢 INFO (nice to have)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[1. Check MCP Configuration_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[2. Test GitHub MCP Server_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[3. Test Atlassian MCP Server_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[4. Test AWS API MCP Server_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Common Issues & Fixes_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Diagnostic Capabilities_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Diagnostic Workflow_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Issue AWS credentials not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Issue Atlassian OAuth token expired_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Issue Docker not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Issue GitHub MCP authentication failed_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Issue npx not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Issue uvx not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Output Format_100]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Related Skills_132]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Role_260]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[When to Invoke_21]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[i-mcpm-doctor.agent]] - document - .github/agents/i-mcpm-doctor.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +34,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_672
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 153]]
-
-## Top bridge nodes
-- [[🟢 INFO (nice to have)]] - degree 6, connects to 1 community

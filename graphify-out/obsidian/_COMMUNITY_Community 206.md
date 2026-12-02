@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 206
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.__call__()_13]] - code - gateway/tests/test_rate_limit_guard.py
-- [[.__init__()_124]] - code - gateway/security/rate_limit_guard.py
-- [[.__init__()_201]] - code - gateway/tests/test_rate_limit_guard.py
-- [[._burst_limit()]] - code - gateway/security/rate_limit_guard.py
-- [[._sustained_limit()]] - code - gateway/security/rate_limit_guard.py
-- [[.advance()_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[.check()_6]] - code - gateway/security/rate_limit_guard.py
-- [[.get_stats()_19]] - code - gateway/security/rate_limit_guard.py
-- [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - rationale - gateway/security/rate_limit_guard.py
-- [[Build a SecurityPipeline with only the guards needed to exercise the     RateLim]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[Configuration for class`RateLimitGuard`.      All windows are per (agent_id, t]] - rationale - gateway/security/rate_limit_guard.py
-- [[FakeClock_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[No injected clock the guard falls back to time.monotonic and still works.]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[RateLimitConfig]] - code - gateway/security/rate_limit_guard.py
-- [[RateLimitDecision]] - code - gateway/security/rate_limit_guard.py
-- [[RateLimitGuard]] - code - gateway/security/rate_limit_guard.py
-- [[Record one request for (agent_id, tool) and decide allowblock.          Fail-cl]] - rationale - gateway/security/rate_limit_guard.py
-- [[Structured verdict returned by meth`RateLimitGuard.check`.]] - rationale - gateway/security/rate_limit_guard.py
-- [[_make_pipeline()_3]] - code - gateway/tests/test_rate_limit_guard.py
-- [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
-- [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_default_clock_is_monotonic()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_disabled_never_blocks()_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_fail_closed_on_internal_error()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_limits_are_per_agent()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_limits_are_per_tool()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_per_tool_override()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_pipeline_blocks_and_downstream_not_reached()_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_pipeline_disabled_guard_passthrough()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_pipeline_no_guard_is_unchanged()_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_rate_limit_guard.py]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_stats_counts_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_sustained_limit_blocks_on_overflow()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_under_limit_allows()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_window_slides_and_allows_again()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.__aenter__()_4]] - code - gateway/tests/test_cli_coverage.py
+- [[.__aexit__()_4]] - code - gateway/tests/test_cli_coverage.py
+- [[.__aiter__()]] - code - gateway/tests/test_cli_coverage.py
+- [[.__anext__()]] - code - gateway/tests/test_cli_coverage.py
+- [[.__call__()_6]] - code - gateway/tests/test_cli_coverage.py
+- [[.__init__()_118]] - code - gateway/tests/test_cli_coverage.py
+- [[.__init__()_119]] - code - gateway/tests/test_cli_coverage.py
+- [[.send()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_ws_events_stream()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_ws_missing_websockets_package()]] - code - gateway/tests/test_cli_coverage.py
+- [[Async-iterable WebSocket double.]] - rationale - gateway/tests/test_cli_coverage.py
+- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
+- [[HTTP client for the AgentShroud SCL REST API (socv1).]] - rationale - gateway/cli/client.py
+- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
+- [[TestTailWS]] - code - gateway/tests/test_cli_coverage.py
+- [[Unit tests for the SOC CLI gatewayclimain.py + gatewaycliclient.py. All…]] - rationale - gateway/tests/test_cli_coverage.py
+- [[_FakeConnect]] - code - gateway/tests/test_cli_coverage.py
+- [[_FakeWS]] - code - gateway/tests/test_cli_coverage.py
+- [[_default_format()]] - code - gateway/cli/main.py
+- [[_install_fake_websockets()]] - code - gateway/tests/test_cli_coverage.py
+- [[_is_tty()]] - code - gateway/cli/main.py
+- [[_tail_ws()]] - code - gateway/cli/main.py
+- [[`asb edge ...` runs the SOC CLI inside the gateway container, passing only a…]] - rationale - gateway/tests/test_cli_coverage.py
+- [[client.py]] - code - gateway/cli/client.py
+- [[client_from_env()]] - code - gateway/cli/client.py
+- [[main()_19]] - code - gateway/cli/main.py
+- [[test_asb_edge_delegates_to_cli_in_gateway_without_secret_in_argv()]] - code - gateway/tests/test_cli_coverage.py
+- [[test_cli_coverage.py]] - code - gateway/tests/test_cli_coverage.py
+- [[test_main_entrypoint_runs_cli_group()]] - code - gateway/tests/test_cli_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,13 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 37]]
+- 11 edges to [[_COMMUNITY_Community 103]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 938]]
+- 4 edges to [[_COMMUNITY_Community 622]]
+- 3 edges to [[_COMMUNITY_Community 270]]
 
 ## Top bridge nodes
-- [[_make_pipeline()_3]] - degree 6, connects to 2 communities
-- [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
-- [[RateLimitGuard]] - degree 25, connects to 1 community
-- [[test_rate_limit_guard.py]] - degree 22, connects to 1 community
-- [[RateLimitConfig]] - degree 21, connects to 1 community
+- [[test_cli_coverage.py]] - degree 31, connects to 5 communities
+- [[_default_format()]] - degree 6, connects to 2 communities
+- [[client.py]] - degree 5, connects to 2 communities
+- [[main()_19]] - degree 3, connects to 2 communities
+- [[client_from_env()]] - degree 8, connects to 1 community

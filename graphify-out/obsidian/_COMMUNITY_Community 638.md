@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 638
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Apple Reminders CLI (remindctl)]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Clawdbot cron tool as reminder alternative]] - rationale - skills/openclaw/apple-reminders/SKILL.md
-- [[Common Commands]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[CompleteDelete]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Create Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Date Formats]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Example Clarifying User Intent]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Manage Lists]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Output Formats]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[SKILL_206]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Setup_10]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[View Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When NOT to Use]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When to Use_1]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[remindctl CLI]] - concept - skills/openclaw/apple-reminders/SKILL.md
+- [[.agentsskillsi-bsSKILL]] - document - .agents/skills/i-bs/SKILL.md
+- [[Anti-Patterns to Flag_28]] - document - .agents/skills/i-bs/SKILL.md
+- [[Brand Audit Checklist]] - document - .agents/skills/i-bs/SKILL.md
+- [[Brand System Components]] - document - .agents/skills/i-bs/SKILL.md
+- [[Color Token Definition]] - document - .agents/skills/i-bs/SKILL.md
+- [[Core Discipline Audit → Define → Apply → Enforce]] - document - .agents/skills/i-bs/SKILL.md
+- [[Deck  Slide Master Rules]] - document - .agents/skills/i-bs/SKILL.md
+- [[Dependencies_19]] - document - .agents/skills/i-bs/SKILL.md
+- [[Diagram Theme Block (Mermaid)]] - document - .agents/skills/i-bs/SKILL.md
+- [[File & Directory Conventions]] - document - .agents/skills/i-bs/SKILL.md
+- [[HTML  CSS Brand Variables]] - document - .agents/skills/i-bs/SKILL.md
+- [[Patterns by Output Type]] - document - .agents/skills/i-bs/SKILL.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - document - .agents/skills/i-bs/SKILL.md
+- [[Role_165]] - document - .agents/skills/i-bs/SKILL.md
+- [[Rules_30]] - document - .agents/skills/i-bs/SKILL.md
+- [[Skill Branding Specialist (BS)]] - document - .agents/skills/i-bs/SKILL.md
+- [[Typography Scale]] - document - .agents/skills/i-bs/SKILL.md
+- [[Validate contrast ratio]] - document - .agents/skills/i-bs/SKILL.md
+- [[Voice & Tone Guide]] - document - .agents/skills/i-bs/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +34,11 @@ members: 15
 TABLE source_file, type FROM #community/Community_638
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 98]]
+
+## Top bridge nodes
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - degree 10, connects to 1 community
+- [[Skill Branding Specialist (BS)]] - degree 8, connects to 1 community
+- [[Validate contrast ratio]] - degree 2, connects to 1 community

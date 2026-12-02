@@ -1,51 +1,29 @@
 ---
 type: community
-members: 38
+members: 16
 ---
 
 # Community 777
 
-**Members:** 38 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[FR7 Resource Availability]] - concept - docs/compliance/iec-62443-matrix.md
-- [[OpenClaw message content is a list of blocks (texttool_usetool_result...);]] - rationale - scripts/export-bot-conversations.py
-- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or     'YYYY-MM-DD]] - rationale - scripts/export-bot-conversations.py
-- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or     'YYYY-MM-DD_1]] - rationale - scripts/export-email-reports.py
-- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or     'YYYY-MM-DD_2]] - rationale - scripts/export-telegram-history.py
-- [[Path_50]] - code - scripts/export-bot-conversations.py
-- [[Path_51]] - code - scripts/export-email-reports.py
-- [[Path_52]] - code - scripts/export-telegram-history.py
-- [[Read a file out of a container via `exec cat` rather than `docker cp` —     on t]] - rationale - scripts/export-bot-conversations.py
-- [[Why exec cat replaced docker cp for reading container files]] - rationale - scripts/export-bot-conversations.py
-- [[Why report .md source files stand in for a missing sent-mail ledger]] - rationale - scripts/export-email-reports.py
-- [[_docker_read_file()]] - code - scripts/export-bot-conversations.py
-- [[_extract_text()]] - code - scripts/export-bot-conversations.py
-- [[_list_report_files()]] - code - scripts/export-email-reports.py
-- [[_parse_since()]] - code - scripts/export-bot-conversations.py
-- [[_parse_since()_1]] - code - scripts/export-email-reports.py
-- [[_parse_since()_2]] - code - scripts/export-telegram-history.py
-- [[_report_date()]] - code - scripts/export-email-reports.py
-- [[_require_env()]] - code - scripts/export-telegram-history.py
-- [[_serialize()]] - code - scripts/export-telegram-history.py
-- [[agentshroud-openclaw bot container]] - concept - scripts/backup-bot-memory.sh
-- [[backup-bot-memory.sh]] - code - scripts/backup-bot-memory.sh
-- [[backup-bot-memory.sh script]] - code - scripts/backup-bot-memory.sh
-- [[datetime_7]] - code - scripts/export-bot-conversations.py
-- [[datetime_8]] - code - scripts/export-email-reports.py
-- [[datetime_9]] - code - scripts/export-telegram-history.py
-- [[disaster-recovery-backup.sh]] - code - scripts/disaster-recovery-backup.sh
-- [[disaster-recovery-backup.sh script]] - code - scripts/disaster-recovery-backup.sh
-- [[export()]] - code - scripts/export-telegram-history.py
-- [[export-bot-conversations.py]] - code - scripts/export-bot-conversations.py
-- [[export-email-reports.py]] - code - scripts/export-email-reports.py
-- [[export-telegram-history.py]] - code - scripts/export-telegram-history.py
-- [[export_bot()]] - code - scripts/export-email-reports.py
-- [[export_hermes()]] - code - scripts/export-bot-conversations.py
-- [[export_openclaw()]] - code - scripts/export-bot-conversations.py
-- [[main()_20]] - code - scripts/export-bot-conversations.py
-- [[main()_21]] - code - scripts/export-email-reports.py
-- [[main()_22]] - code - scripts/export-telegram-history.py
+- [[4. Environment Variables]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[All Environment Variables_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[All Environment Variables (reference)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[All Environment Variables]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Bot Container (`agentshroud-bot`)_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Derived (set at runtime by `config.py`)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Environment Variable Index]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Gateway Container (`agentshroud-gateway`)_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Loaded at Startup via 1Password op-proxy]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Optional  Runtime]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Related Notes_71]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Required]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Required Secrets (as Docker secret files)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Security Notes_6]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Set in `docker-compose.yml`]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Summary_41]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,8 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 1055]]
+- 1 edge to [[_COMMUNITY_Community 307]]
+- 1 edge to [[_COMMUNITY_Community 970]]
 
 ## Top bridge nodes
-- [[FR7 Resource Availability]] - degree 3, connects to 2 communities
+- [[All Environment Variables (reference)]] - degree 3, connects to 2 communities
+- [[4. Environment Variables]] - degree 7, connects to 1 community

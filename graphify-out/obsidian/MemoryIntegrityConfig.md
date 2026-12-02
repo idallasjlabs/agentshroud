@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "middleware.py"
+community: "Community 343"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_343
 ---
 
 # MemoryIntegrityConfig
 
 ## Connections
-- [[dot-__init__()_40]] - `references` [EXTRACTED]
-- [[dot-setup_method()_13]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_2]] - `calls` [EXTRACTED]
+- [[.__init__()_40]] - `references` [EXTRACTED]
+- [[.setup_method()_13]] - `calls` [EXTRACTED]
+- [[.test_default_config()_2]] - `calls` [EXTRACTED]
 - [[Configuration for memory file integrity monitoring.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityConfig]] - `uses` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[memory_integrity.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/Community_343

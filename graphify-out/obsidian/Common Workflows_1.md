@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Common Workflows"
+community: "Community 1900"
 location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Common_Workflows
+  - community/Community_1900
 ---
 
 # Common Workflows
@@ -17,4 +17,4 @@ tags:
 - [[3. Safe Refactor]] - `contains` [EXTRACTED]
 - [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Common_Workflows
+#graphify/document #graphify/EXTRACTED #community/Community_1900

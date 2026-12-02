@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-data.md"
+source_file: ".opencode/agents/i-ui.md"
 type: "document"
-community: "Community 1940"
+community: "Community 411"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1940
+  - community/Community_411
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_5]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1940
+#graphify/document #graphify/EXTRACTED #community/Community_411

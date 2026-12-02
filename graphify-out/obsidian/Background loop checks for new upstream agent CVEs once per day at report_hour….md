@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "daily_cve_report.py"
+community: "Community 342"
 location: "L873"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/Community_342
 ---
 
 # Background loop: checks for new upstream agent CVEs once per day at report_hour…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[upstream_cve_check_scheduler()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_342

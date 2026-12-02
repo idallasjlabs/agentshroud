@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "TestTelegramWebhook"
+community: "Community 1025"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestTelegramWebhook
+  - community/Community_1025
 ---
 
 # Endpoint returns 401 without auth override.
 
 ## Connections
-- [[dot-test_requires_auth()]] - `rationale_for` [EXTRACTED]
+- [[.test_requires_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestTelegramWebhook
+#graphify/rationale #graphify/EXTRACTED #community/Community_1025

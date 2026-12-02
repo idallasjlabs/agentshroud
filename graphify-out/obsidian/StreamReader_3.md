@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "HTTPConnectProxy"
+community: "Community 32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/Community_32
 ---
 
 # StreamReader
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_make_stream()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/Community_32

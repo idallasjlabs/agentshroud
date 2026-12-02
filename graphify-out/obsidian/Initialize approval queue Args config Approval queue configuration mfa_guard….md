@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "Community 2"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_2
 ---
 
 # Initialize approval queue Args: config: Approval queue configuration mfa_guard:…
 
 ## Connections
-- [[dot-__init__()_221]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_219]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "AlertDispatcher"
+community: "Community 135"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/Community_135
 ---
 
 # POST alert to /api/alerts with bounded retry + backoff. Returns True on first…
 
 ## Connections
-- [[dot-_send_notification()]] - `rationale_for` [EXTRACTED]
+- [[._send_notification()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/rationale #graphify/EXTRACTED #community/Community_135

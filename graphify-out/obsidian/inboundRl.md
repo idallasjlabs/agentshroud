@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/mcp-proxy-wrapper.js"
 type: "code"
-community: "mcp-proxy-wrapper.js"
+community: "Community 924"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp-proxy-wrapperjs
+  - community/Community_924
 ---
 
 # inboundRl
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mcp-proxy-wrapper.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs
+#graphify/code #graphify/EXTRACTED #community/Community_924

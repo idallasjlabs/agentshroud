@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
 type: "document"
-community: "auth.py"
+community: "Community 788"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/authpy
+  - community/Community_788
 ---
 
 # auth.py
@@ -24,4 +24,4 @@ tags:
 - [[Responsibilities_6]] - `contains` [EXTRACTED]
 - [[auth.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/authpy
+#graphify/document #graphify/EXTRACTED #community/Community_788

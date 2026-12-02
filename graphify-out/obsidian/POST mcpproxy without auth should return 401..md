@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "Community 115"
 location: "L77"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/Community_115
 ---
 
 # POST /mcp/proxy without auth should return 401.
 
 ## Connections
-- [[dot-test_requires_auth()_1]] - `rationale_for` [EXTRACTED]
+- [[.test_requires_auth()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_115

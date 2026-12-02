@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1702
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Chaos Engineering Skill_1]] - document - docker/config/hermes/skills/i-chaos-engineering/SKILL.md
+- [[Project Management (PM)_1]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[Purpose_142]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[Related Skills_72]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[Usage_82]] - document - docker/config/openclaw/skills/i-pm/README.md
+- [[openclawskillsi-pmREADME]] - document - docker/config/openclaw/skills/i-pm/README.md
 
 ## Live Query (requires Dataview plugin)
 

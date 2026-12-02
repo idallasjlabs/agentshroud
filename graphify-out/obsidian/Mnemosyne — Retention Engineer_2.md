@@ -1,18 +1,18 @@
 ---
 source_file: ".cursor/agents/mnemosyne.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
+community: "Community 1368"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_1368
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[dot-cursoragentsmnemosyne]] - `contains` [EXTRACTED]
+- [[.cursoragentsmnemosyne]] - `contains` [EXTRACTED]
 - [[Input Requirements_36]] - `contains` [EXTRACTED]
 - [[Output Format_51]] - `contains` [EXTRACTED]
 - [[Persona_30]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[Role_101]] - `contains` [EXTRACTED]
 - [[System Prompt_30]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_1368

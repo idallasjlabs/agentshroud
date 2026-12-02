@@ -1,14 +1,14 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "code"
-community: "Test Group Config"
+community: "Community 2734"
 location: "1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Test_Group_Config
+  - community/Community_2734
 ---
 
 # Test Group Config
 
-#graphify/code #graphify/EXTRACTED #community/Test_Group_Config
+#graphify/code #graphify/EXTRACTED #community/Community_2734

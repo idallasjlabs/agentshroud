@@ -1,18 +1,18 @@
 ---
 source_file: ".omp/agents/atlas.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
+community: "Community 763"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_763
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[dot-ompagentsatlas]] - `contains` [EXTRACTED]
+- [[.ompagentsatlas]] - `contains` [EXTRACTED]
 - [[Input Requirements_1]] - `contains` [EXTRACTED]
 - [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
 - [[Output Format_1]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[User Prompt Template_1]] - `contains` [EXTRACTED]
 - [[User Prompt Template — OKE Channel_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_763

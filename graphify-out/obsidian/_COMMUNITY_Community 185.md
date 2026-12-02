@@ -1,53 +1,52 @@
 ---
 type: community
-members: 40
+members: 39
 ---
 
 # Community 185
 
-**Members:** 40 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[.test_all_clean()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_empty_summaries()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_error_status_gets_50()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_format_report_string()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_generate_report()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_grade_a()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_grade_b()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_grade_c()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_grade_d()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_grade_f()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_history_persistence()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_mixed_severities()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_one_critical()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_partial_tools()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_perfect_score()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_score_floor()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_trend_empty_db()]] - code - gateway/tests/test_security_toolchain.py
-- [[Any_49]] - code - gateway/security/health_report.py
-- [[Calculate score for a single tool (0-100).      Args         summary Tool summ]] - rationale - gateway/security/health_report.py
-- [[Calculate weighted overall security score.      Args         summaries Dict ma]] - rationale - gateway/security/health_report.py
-- [[Connection_1]] - code - gateway/security/health_report.py
-- [[Convert score to letter grade.      Args         score Numeric score (0-100).]] - rationale - gateway/security/health_report.py
-- [[Format a health report as a human-readable string.      Args         report Fu]] - rationale - gateway/security/health_report.py
-- [[Generate a full health report.      Args         summaries Dict mapping tool n]] - rationale - gateway/security/health_report.py
-- [[Get score trend for the last N days.      Args         days Number of days to]] - rationale - gateway/security/health_report.py
-- [[Initialize the SQLite database for history tracking.      Args         db_path]] - rationale - gateway/security/health_report.py
-- [[Path_15]] - code - gateway/security/health_report.py
-- [[Save a health report to history.      Args         score Overall score.]] - rationale - gateway/security/health_report.py
-- [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
-- [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
-- [[TestHealthScoring]] - code - gateway/tests/test_security_toolchain.py
-- [[calculate_overall_score()]] - code - gateway/security/health_report.py
-- [[calculate_tool_score()]] - code - gateway/security/health_report.py
-- [[format_report()]] - code - gateway/security/health_report.py
-- [[generate_report()]] - code - gateway/security/health_report.py
-- [[get_trend()]] - code - gateway/security/health_report.py
-- [[health_report.py]] - code - gateway/security/health_report.py
-- [[init_db()]] - code - gateway/security/health_report.py
-- [[save_to_history()]] - code - gateway/security/health_report.py
-- [[score_to_grade()]] - code - gateway/security/health_report.py
+- [[.finding-scratch.md Overwrite-Per-Query Protocol]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Apple Silicon Local-LLM Stack (oMLX, MLX-LM, MLX-VLM, vLLM-MLX, Ollama, Turbo Fieldfare)]] - concept - docker/config/hermes/cron/prompts/newsletter-local-inference-engines.txt
+- [[Autonomous Cron Agent Persona (no narration)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Cron Daily Competitive Landscape Update]] - document - docker/bots/openclaw/config/cron/jobs.json
+- [[Dated Job-Log Snapshot Copy (optdataworkspacejob-logs)]] - concept - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Distributed Mac Inference Topic (exo, MLX Thunderbolt, prima.cpp, llama.cpp RPC)]] - concept - docker/config/hermes/cron/prompts/newsletter-mac-clustering.txt
+- [[Hermes Cron Jobs Reference & Recreation Guide]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Hermes Cron Jobs — Reference & Recreation Guide]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[How to recreate a job_1]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Job index_1]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Minimal GitHub API Polling (2 calls, last 1-2 comments only)]] - rationale - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[MoE Expert SSD Offload  Streaming Technique]] - concept - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
+- [[Pre-Written Dated Report Header (agent must not compute the date)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Prompt Daily Component Health Digest]] - document - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Prompt Newsletter — Chat Front-Ends & Search Infra]] - document - docker/config/hermes/cron/prompts/newsletter-chat-front-ends-search-infra.txt
+- [[Prompt Newsletter — Coding-Agent CLIs]] - document - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Prompt Newsletter — Local Inference Engines]] - document - docker/config/hermes/cron/prompts/newsletter-local-inference-engines.txt
+- [[Prompt Newsletter — Mac Clustering]] - document - docker/config/hermes/cron/prompts/newsletter-mac-clustering.txt
+- [[Prompt Newsletter — MoE Streaming & SSD Offload]] - document - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
+- [[Prompt Newsletter — Model Version Tracker]] - document - docker/config/hermes/cron/prompts/newsletter-model-version-tracker.txt
+- [[Prompt Newsletter — Personal AI Assistants]] - document - docker/config/hermes/cron/prompts/newsletter-personal-ai-assistants.txt
+- [[Prompt OMLX MoE Streaming Health Check]] - document - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[Prompt Today in AI (12-Query Sweep)]] - document - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Prompt Turbo Fieldfare Fix Watch]] - document - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[Provider-Must-Be-Custom Rule]] - rationale - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Script-Output-Only Constraint (no tools, no recomputation)]] - rationale - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Search-Snippets-Only Rule (web_extractfetchbrowse unconfigured)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Stale Trivy Scan Disclosure Requirement]] - rationale - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Streaming Probe Metrics (time-to-first-token, stall detection, total latency)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[Strict Sequential 4-Query Search Protocol]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[TL;DR Cross-Query Synthesis Step]] - concept - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Tracked Open-Weight Model Families (Qwen, DeepSeek, Gemma, gpt-oss, GLM)]] - concept - docker/config/hermes/cron/prompts/newsletter-model-version-tracker.txt
+- [[Tracked Personal Agent Platforms (OpenClaw, IronClaw, Hermes, Grok Bot)]] - concept - docker/config/hermes/cron/prompts/newsletter-personal-ai-assistants.txt
+- [[Turbo Fieldfare Issue 84 (decoder_consume malformed tool-call bug)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[append_finding.py Finding-Append Script]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[append_trend_log.py Trend-Log Append Script]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[hermescronJOBS-REFERENCE]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[oMLX Chat Completions Endpoint (host.docker.internal8000v1)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[trend-log.md Rolling One-Line Summary Log]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,17 +56,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 102]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 532]]
-- 1 edge to [[_COMMUNITY_Community 777]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 1144]]
+- 4 edges to [[_COMMUNITY_Community 739]]
+- 2 edges to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 1138]]
+- 1 edge to [[_COMMUNITY_Community 916]]
 
 ## Top bridge nodes
-- [[health_report.py]] - degree 18, connects to 7 communities
-- [[TestHealthScoring]] - degree 12, connects to 2 communities
-- [[TestHealthReport]] - degree 6, connects to 2 communities
-- [[TestHealthOverallScore]] - degree 5, connects to 2 communities
-- [[generate_report()]] - degree 12, connects to 1 community
+- [[Hermes Cron Jobs Reference & Recreation Guide]] - degree 21, connects to 5 communities
+- [[Prompt Daily Component Health Digest]] - degree 7, connects to 3 communities
+- [[Strict Sequential 4-Query Search Protocol]] - degree 12, connects to 1 community
+- [[Hermes Cron Jobs — Reference & Recreation Guide]] - degree 4, connects to 1 community
+- [[trend-log.md Rolling One-Line Summary Log]] - degree 2, connects to 1 community

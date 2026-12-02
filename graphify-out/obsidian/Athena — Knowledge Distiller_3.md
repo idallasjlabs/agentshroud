@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1115"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1115
 ---
 
 # Athena — Knowledge Distiller
@@ -18,4 +18,4 @@ tags:
 - [[Role_54]] - `contains` [EXTRACTED]
 - [[i-athena.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1115

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1635
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[App Icon 256x256 (AgentShroud logo mark)]] - image - branding/icons/app/icon-256x256.png
+- [[Hermes — Podcast Production Orchestrator_1]] - document - .agents/skills/hermes/README.md
+- [[Purpose_101]] - document - .agents/skills/hermes/README.md
+- [[Related Skills_31]] - document - .agents/skills/hermes/README.md
+- [[Usage_41]] - document - .agents/skills/hermes/README.md
+- [[hermesREADME]] - document - .agents/skills/hermes/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "ResourceGuard"
+community: "Community 2191"
 location: "L452"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_2191
 ---
 
 # Stop background monitoring.
 
 ## Connections
-- [[dot-stop_monitoring()]] - `rationale_for` [EXTRACTED]
+- [[.stop_monitoring()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_2191

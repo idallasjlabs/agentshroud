@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_docs_accuracy.py"
+community: "Community 7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/Community_7
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_module_has_implementation()]] - `references` [EXTRACTED]
+- [[.test_module_has_implementation()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Step-by-Step Deployment"
+community: "Community 145"
 location: "L369"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step-by-Step_Deployment
+  - community/Community_145
 ---
 
 # Monitoring Setup
@@ -16,4 +16,4 @@ tags:
 - [[Grafana Dashboard Configuration]] - `contains` [EXTRACTED]
 - [[Prometheus Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment
+#graphify/document #graphify/EXTRACTED #community/Community_145

@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1957
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Constraints_2]] - document - .cursor/agents/i-pr.md
-- [[Content Requirements_2]] - document - .cursor/agents/i-pr.md
-- [[Header_2]] - document - .cursor/agents/i-pr.md
-- [[Objective_4]] - document - .cursor/agents/i-pr.md
-- [[Role_97]] - document - .cursor/agents/i-pr.md
-- [[Safety_2]] - document - .cursor/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_2]] - document - .cursor/agents/i-pr.md
-- [[Technical Detail_2]] - document - .cursor/agents/i-pr.md
-- [[i-pr_1]] - document - .cursor/agents/i-pr.md
+- [[Claude Code (PRIMARY agent)]] - concept - docs/architecture/agentic-os.md
+- [[Codex CLI (TERTIARY agent)]] - concept - docs/architecture/agentic-os.md
+- [[Gemini CLI (SECONDARY agent)]] - concept - docs/architecture/agentic-os.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "run"
+community: "Community 191"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_191
 ---
 
 # Test getting protection statistics.
 
 ## Connections
-- [[dot-test_protection_stats()]] - `rationale_for` [EXTRACTED]
+- [[.test_protection_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_191

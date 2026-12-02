@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_jira_dev_ticket.py"
 type: "rationale"
-community: "test_jira_dev_ticket.py"
+community: "Community 123"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_jira_dev_ticketpy
+  - community/Community_123
 ---
 
 # Tests for the generalized Jira dev-ticket helper (create / comment /…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_jira_dev_ticket.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_jira_dev_ticketpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_123

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "rationale"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # Tests for the A2A (Agent-to-Agent) security policy engine (SCRUM-129).…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_a2a_policy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

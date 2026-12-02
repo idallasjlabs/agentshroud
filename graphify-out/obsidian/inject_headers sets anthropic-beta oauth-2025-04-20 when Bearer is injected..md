@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "rationale"
-community: "TestOAuthInjection"
+community: "Community 805"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOAuthInjection
+  - community/Community_805
 ---
 
 # inject_headers sets anthropic-beta: oauth-2025-04-20 when Bearer is injected.
 
 ## Connections
-- [[dot-test_adds_oauth_beta_header_when_injecting()]] - `rationale_for` [EXTRACTED]
+- [[.test_adds_oauth_beta_header_when_injecting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOAuthInjection
+#graphify/rationale #graphify/EXTRACTED #community/Community_805

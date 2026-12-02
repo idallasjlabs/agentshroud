@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
 type: "document"
-community: "Community 239"
+community: "Community 281"
 location: "L155"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_281
 ---
 
 # If Using SSO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. AWS API MCP Authentication Reset_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_239
+#graphify/document #graphify/EXTRACTED #community/Community_281

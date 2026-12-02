@@ -1,18 +1,22 @@
 ---
-source_file: "docs/reference/QUICK_REFERENCE.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Community 764"
-location: "L80"
+community: "Community 325"
+location: "L286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_764
+  - community/Community_325
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Quick Reference Card]] - `contains` [EXTRACTED]
-- [[Quick Reference Commands]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_6]] - `contains` [EXTRACTED]
+- [[Browser timeout_7]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_7]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_6]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_7]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_764
+#graphify/document #graphify/EXTRACTED #community/Community_325

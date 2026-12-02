@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/agentshroud-ssh-exec.sh"
 type: "code"
-community: "agentshroud-ssh-exec.sh"
+community: "Community 1842"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agentshroud-ssh-execsh
+  - community/Community_1842
 ---
 
 # agentshroud-ssh-exec.sh script
@@ -15,4 +15,4 @@ tags:
 - [[_read_token_file()]] - `calls` [EXTRACTED]
 - [[agentshroud-ssh-exec.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agentshroud-ssh-execsh
+#graphify/code #graphify/EXTRACTED #community/Community_1842

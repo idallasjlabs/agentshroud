@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/llm_quota_detector.py"
 type: "code"
-community: "is_quota_exhausted"
+community: "Community 245"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/is_quota_exhausted
+  - community/Community_245
 ---
 
 # is_rate_limited_post_retry()
 
 ## Connections
-- [[dot-proxy_messages()]] - `calls` [EXTRACTED]
+- [[.proxy_messages()]] - `calls` [EXTRACTED]
 - [[Return (True, anthropic_rate_limitopenai_rate_limit...) for a persistent…]] - `rationale_for` [EXTRACTED]
 - [[llm_proxy.py]] - `imports` [EXTRACTED]
 - [[llm_quota_detector.py]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[test_detector_skips_non_429()]] - `calls` [EXTRACTED]
 - [[test_rate_limit_failover.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted
+#graphify/code #graphify/EXTRACTED #community/Community_245

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "ToolResultSanitizerConfig"
+community: "Community 621"
 location: "L331"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizerConfig
+  - community/Community_621
 ---
 
 # Test sanitizing a realistic web scraping result.
 
 ## Connections
-- [[dot-test_realistic_web_scraping_result()]] - `rationale_for` [EXTRACTED]
+- [[.test_realistic_web_scraping_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizerConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_621

@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 820
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Config Keys Read_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Environment Variables Used_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Imports From  Exports To_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Key Classes  Functions_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Known Issues  Notes_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Purpose_118]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Related_9]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Responsibilities_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[SSHConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[SSHHostConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[ssh_config.py_2]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[ssh_config.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[0. Concurrency finding (read this first)]] - document - reports/upgrade-2026-09-23.md
+- [[1. Preflight  environment mapping]] - document - reports/upgrade-2026-09-23.md
+- [[10. Security findings — unresolved from prior sessions, not newly regressed]] - document - reports/upgrade-2026-09-23.md
+- [[11. Breaking changes  manual follow-ups (for Isaiah)]] - document - reports/upgrade-2026-09-23.md
+- [[12. Rollback instructions]] - document - reports/upgrade-2026-09-23.md
+- [[13. Time spent]] - document - reports/upgrade-2026-09-23.md
+- [[2. Inventory  upstream discovery (mechanical, read-only)]] - document - reports/upgrade-2026-09-23.md
+- [[3. Colima socket-forward death — recurred live, during this session]] - document - reports/upgrade-2026-09-23.md
+- [[4. Jira tracking (§6) — blocked again, same failure mode as 2026-09-22]] - document - reports/upgrade-2026-09-23.md
+- [[5. CVE mitigation triage (§2b, Arm 2) — re-run this session]] - document - reports/upgrade-2026-09-23.md
+- [[6. GatewayDockerfile tool pins (inventory, §1) — confirmed current, one stale-build finding]] - document - reports/upgrade-2026-09-23.md
+- [[7. THE central finding running dev images predate this week's version bumps]] - document - reports/upgrade-2026-09-23.md
+- [[8. Second apply attempt — real progress, then timememory exhaustion]] - document - reports/upgrade-2026-09-23.md
+- [[9. Final state verification (both stacks — dev only ran here)]] - document - reports/upgrade-2026-09-23.md
+- [[AgentShroud Sunday Upgrade — 2026-09-23 (DEV run)]] - document - reports/upgrade-2026-09-23.md
+- [[Summary line ABORTED (90-minute time budget reached; host memory exhaustion blocked the rebuild)]] - document - reports/upgrade-2026-09-23.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +31,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_820
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 108]]
+
+## Top bridge nodes
+- [[AgentShroud Sunday Upgrade — 2026-09-23 (DEV run)]] - degree 16, connects to 1 community

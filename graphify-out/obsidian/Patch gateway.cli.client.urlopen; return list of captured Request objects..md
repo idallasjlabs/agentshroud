@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "rationale"
-community: "_patch_urlopen"
+community: "Community 622"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/Community_622
 ---
 
 # Patch gateway.cli.client.urlopen; return list of captured Request objects.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_patch_urlopen()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/rationale #graphify/EXTRACTED #community/Community_622

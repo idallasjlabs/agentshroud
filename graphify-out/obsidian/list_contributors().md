@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_benchmark_regression.py"
+community: "Community 156"
 location: "L905"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - graphify/INFERRED
+  - community/Community_156
 ---
 
 # list_contributors()
@@ -15,4 +15,4 @@ tags:
 - [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
 - [[record()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/INFERRED #community/Community_156

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "document"
-community: "SecurityFinding"
+community: "Community 506"
 location: "L184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/Community_506
 ---
 
 # SecurityFinding
@@ -28,4 +28,4 @@ tags:
 - [[Sunday Upgrade Report — 2026-09-17 (prod, on-demand)]] - `contains` [EXTRACTED]
 - [[Wazuh  SOC_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecurityFinding
+#graphify/document #graphify/EXTRACTED #community/Community_506

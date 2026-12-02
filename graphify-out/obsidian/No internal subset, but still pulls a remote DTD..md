@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "WebContentScanner"
+community: "Community 274"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/Community_274
 ---
 
 # No internal subset, but still pulls a remote DTD.
 
 ## Connections
-- [[dot-test_external_dtd_reference_detected()]] - `rationale_for` [EXTRACTED]
+- [[.test_external_dtd_reference_detected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebContentScanner
+#graphify/rationale #graphify/EXTRACTED #community/Community_274

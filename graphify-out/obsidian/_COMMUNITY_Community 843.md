@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[About Skills]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Anatomy of a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Assets (`assets`)]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Bundled Resources (optional)]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Concise is Key]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Core Principles]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Progressive Disclosure Design Principle]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Progressive Disclosure Patterns]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[References (`references`)]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[SKILL.md (required)]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Scripts (`scripts`)]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Set Appropriate Degrees of Freedom]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[Skill Creator]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[What Skills Provide]] - document - skills/openclaw/skill-creator/SKILL.md
-- [[What to Not Include in a Skill]] - document - skills/openclaw/skill-creator/SKILL.md
+- [[.cursoragentssec-defense]] - document - .cursor/agents/sec-defense.md
+- [[AgentShroud Blue Team Security Auditor_2]] - document - .cursor/agents/sec-defense.md
+- [[Audit Procedure_2]] - document - .cursor/agents/sec-defense.md
+- [[Critical Rules_2]] - document - .cursor/agents/sec-defense.md
+- [[Heat Map Legend_2]] - document - .cursor/agents/sec-defense.md
+- [[Infrastructure_2]] - document - .cursor/agents/sec-defense.md
+- [[Loss Categories_2]] - document - .cursor/agents/sec-defense.md
+- [[Methodology_2]] - document - .cursor/agents/sec-defense.md
+- [[Output Format_6]] - document - .cursor/agents/sec-defense.md
+- [[Phase 1 Code-Level Module Audit_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 2 Heat Map Reconstruction_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 3 Integration Gap Analysis_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 4 Configuration Audit_2]] - document - .cursor/agents/sec-defense.md
+- [[Phase 5 Steve Hay's Specific Probes_2]] - document - .cursor/agents/sec-defense.md
+- [[Unsafe Control Actions (UCAs)_2]] - document - .cursor/agents/sec-defense.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +30,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_843
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 564]]
-- 1 edge to [[_COMMUNITY_Community 572]]
-
-## Top bridge nodes
-- [[Skill Creator]] - degree 4, connects to 2 communities

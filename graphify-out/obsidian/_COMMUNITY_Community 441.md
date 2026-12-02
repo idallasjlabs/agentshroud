@@ -1,42 +1,39 @@
 ---
 type: community
-members: 29
+members: 26
 ---
 
 # Community 441
 
-**Members:** 29 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[1. Clone]] - document - README.md
-- [[2. Store credentials]] - document - README.md
-- [[3. Start the stack]] - document - README.md
-- [[4. Verify]] - document - README.md
-- [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - document - README.md
-- [[AgentShroud Operations Cheat Sheet]] - document - CHEATSHEET.md
-- [[CHEATSHEET]] - document - CHEATSHEET.md
-- [[Colima VM]] - document - CHEATSHEET.md
-- [[Container Basics]] - document - CHEATSHEET.md
-- [[Hermes Agent Management]] - document - CHEATSHEET.md
-- [[Hermes Bot]] - concept - README.md
-- [[Hermes Control Interface (HCI)]] - concept - CHEATSHEET.md
-- [[Host IPs (extra_hosts)]] - document - CHEATSHEET.md
-- [[Key Paths]] - document - CHEATSHEET.md
-- [[Kill Switch (Emergency)]] - document - CHEATSHEET.md
-- [[Network Diagnostics]] - document - CHEATSHEET.md
-- [[OpenClaw (Bot) Management]] - document - CHEATSHEET.md
-- [[Prerequisites]] - document - README.md
-- [[Quickstart]] - document - README.md
-- [[SOC API]] - concept - CHEATSHEET.md
-- [[SOC API — Common Queries]] - document - CHEATSHEET.md
-- [[Secrets]] - document - CHEATSHEET.md
-- [[Security Scanners]] - document - CHEATSHEET.md
-- [[Telegram Bot Commands (Owner)]] - document - CHEATSHEET.md
-- [[Tests_5]] - document - CHEATSHEET.md
-- [[Upgrades & Rollbacks]] - document - CHEATSHEET.md
-- [[Web Management UI]] - document - CHEATSHEET.md
-- [[`asb` reference]] - document - README.md
-- [[asb Wrapper Script]] - concept - CHEATSHEET.md
+- [[A]] - document - docs/project/glossary.md
+- [[AgentShroud Project Terminology]] - document - docs/project/glossary.md
+- [[B]] - document - docs/project/glossary.md
+- [[C]] - document - docs/project/glossary.md
+- [[D]] - document - docs/project/glossary.md
+- [[E]] - document - docs/project/glossary.md
+- [[F]] - document - docs/project/glossary.md
+- [[Glossary]] - document - docs/project/glossary.md
+- [[H]] - document - docs/project/glossary.md
+- [[I]] - document - docs/project/glossary.md
+- [[K]] - document - docs/project/glossary.md
+- [[M]] - document - docs/project/glossary.md
+- [[N]] - document - docs/project/glossary.md
+- [[O]] - document - docs/project/glossary.md
+- [[Operational Terms]] - document - docs/project/glossary.md
+- [[P]] - document - docs/project/glossary.md
+- [[R]] - document - docs/project/glossary.md
+- [[S]] - document - docs/project/glossary.md
+- [[Security Terms]] - document - docs/project/glossary.md
+- [[T]] - document - docs/project/glossary.md
+- [[Technical Abbreviations]] - document - docs/project/glossary.md
+- [[U]] - document - docs/project/glossary.md
+- [[V]] - document - docs/project/glossary.md
+- [[W]] - document - docs/project/glossary.md
+- [[Z]] - document - docs/project/glossary.md
+- [[glossary]] - document - docs/project/glossary.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,12 +41,3 @@ members: 29
 TABLE source_file, type FROM #community/Community_441
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 1260]]
-
-## Top bridge nodes
-- [[AgentShroud Operations Cheat Sheet]] - degree 20, connects to 1 community
-- [[Quickstart]] - degree 10, connects to 1 community
-- [[Hermes Bot]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "rationale"
-community: "installer.py"
+community: "Community 22"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Community_22
 ---
 
 # A security feature with runtime support info.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SecurityFeature]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/installerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_22

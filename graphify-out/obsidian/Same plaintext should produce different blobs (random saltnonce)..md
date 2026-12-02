@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "EncryptedStore"
+community: "Community 100"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EncryptedStore
+  - community/Community_100
 ---
 
 # Same plaintext should produce different blobs (random salt/nonce).
 
 ## Connections
-- [[dot-test_different_encryptions_differ()]] - `rationale_for` [EXTRACTED]
+- [[.test_different_encryptions_differ()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_100

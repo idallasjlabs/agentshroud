@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-kanban.agent.md"
 type: "document"
-community: "Community 2238"
+community: "Community 2270"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2238
+  - community/Community_2270
 ---
 
 # i-kanban.agent.md
 
 ## Connections
-- [[Skill kanban_3]] - `contains` [EXTRACTED]
+- [[Skill kanban_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2238
+#graphify/document #graphify/EXTRACTED #community/Community_2270

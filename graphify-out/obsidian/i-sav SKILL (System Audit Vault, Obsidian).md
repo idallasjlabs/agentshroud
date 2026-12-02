@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-sav/SKILL.md"
 type: "document"
-community: "Architecture Overview.md"
+community: "Community 307"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_307
 ---
 
 # i-sav SKILL (System Audit Vault, Obsidian)
@@ -18,4 +18,4 @@ tags:
 - [[Startup Sequence_1]] - `references` [EXTRACTED]
 - [[i-sav README (System Audit Vault)]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_307

@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # Community 687
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.test_five_optimal()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_five_sbom_and_trivy_clean()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_sbom_and_trivy_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_with_zero_highs()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_when_only_sbom_exists()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_sbom_has_packages_no_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_with_sbom_trivy_no_criticals_but_has_highs()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_empty_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_zero_when_nothing_present()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_zero_without_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[Return a mock Path that exists and whose glob() returns named mock files.]] - rationale - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreImageIntegrity_1]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreSupplyChain_1]] - code - gateway/tests/test_scorecard_scoring.py
-- [[_mock_dir_with_files()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[_mock_missing_dir()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Dialogue Adaptations_2]] - document - .agents/skills/socrates/SKILL.md
+- [[Dialogue Techniques_2]] - document - .agents/skills/socrates/SKILL.md
+- [[EXPERT_2]] - document - .agents/skills/socrates/SKILL.md
+- [[ElevenLabs v3 Audio Tags_2]] - document - .agents/skills/socrates/SKILL.md
+- [[Episode Closing (Mandatory for OKE)_2]] - document - .agents/skills/socrates/SKILL.md
+- [[Expert Persona_2]] - document - .agents/skills/socrates/SKILL.md
+- [[HOST_2]] - document - .agents/skills/socrates/SKILL.md
+- [[Input Requirements_70]] - document - .agents/skills/socrates/SKILL.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - document - .agents/skills/socrates/SKILL.md
+- [[Output Format_104]] - document - .agents/skills/socrates/SKILL.md
+- [[Persona_54]] - document - .agents/skills/socrates/SKILL.md
+- [[Quality Checklist_62]] - document - .agents/skills/socrates/SKILL.md
+- [[Role_272]] - document - .agents/skills/socrates/SKILL.md
+- [[Socrates — Dialogue Architect_5]] - document - .agents/skills/socrates/SKILL.md
+- [[Speaker Definitions_2]] - document - .agents/skills/socrates/SKILL.md
+- [[System Prompt_54]] - document - .agents/skills/socrates/SKILL.md
+- [[User Prompt Template_22]] - document - .agents/skills/socrates/SKILL.md
+- [[socratesSKILL]] - document - .agents/skills/socrates/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +33,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_687
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 686]]
-- 3 edges to [[_COMMUNITY_Community 999]]
-- 2 edges to [[_COMMUNITY_Community 1129]]
-- 2 edges to [[_COMMUNITY_Community 1194]]
-- 1 edge to [[_COMMUNITY_Community 1195]]
-
-## Top bridge nodes
-- [[_mock_dir_with_files()]] - degree 13, connects to 5 communities
-- [[_mock_missing_dir()]] - degree 6, connects to 3 communities
-- [[TestScoreImageIntegrity_1]] - degree 7, connects to 2 communities
-- [[TestScoreSupplyChain_1]] - degree 6, connects to 1 community
-- [[.test_five_optimal()]] - degree 2, connects to 1 community

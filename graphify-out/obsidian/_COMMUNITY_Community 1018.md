@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1018
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Codex CLI (codex exec  Codex -p)]] - concept - .agents/skills/i-hdev/SKILL.md
-- [[Gemini CLI (--skip-trust)]] - concept - .agents/skills/i-hdev/SKILL.md
-- [[Hermes Dev Workflow (HDEV) Skill]] - document - .agents/skills/i-hdev/SKILL.md
-- [[LM Studio local model (Qwen3-14B)]] - concept - .agents/skills/i-hdev/SKILL.md
-- [[agentshroud-ssh-exec.sh (gateway SSH wrapper)]] - code - .agents/skills/i-hdev/SKILL.md
-- [[agentshroud-ssh-write-file.sh (gateway SSH wrapper)]] - code - .agents/skills/i-hdev/SKILL.md
-- [[omlx local model (DeepSeek-R1-0528-Qwen3-8B)]] - concept - .agents/skills/i-hdev/SKILL.md
-- [[scriptssmoke.sh (static startup smoke suite)]] - code - scripts/smoke.sh
+- [[._require_owner()]] - code - gateway/security/delegation.py
+- [[._revoke_by_user_privilege()]] - code - gateway/security/delegation.py
+- [[._save()]] - code - gateway/security/delegation.py
+- [[.cleanup_expired()]] - code - gateway/security/delegation.py
+- [[.delegate()]] - code - gateway/security/delegation.py
+- [[.revoke()]] - code - gateway/security/delegation.py
+- [[.revoke_all_for_user()]] - code - gateway/security/delegation.py
+- [[Create a time-bounded delegation. Args owner_id Must match configured…]] - rationale - gateway/security/delegation.py
+- [[DelegationManager]] - code - gateway/security/delegation.py
+- [[Manages owner-away privilege delegations. Thread-safe via file locking for…]] - rationale - gateway/security/delegation.py
+- [[Remove expired delegations, persist result. Returns count removed.]] - rationale - gateway/security/delegation.py
+- [[Revoke all delegations for a specific user. Returns count removed.]] - rationale - gateway/security/delegation.py
+- [[Revoke an active delegation. Returns True if a matching active delegation was…]] - rationale - gateway/security/delegation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 391]]
-- 1 edge to [[_COMMUNITY_Community 336]]
+- 4 edges to [[_COMMUNITY_Community 1158]]
+- 4 edges to [[_COMMUNITY_Community 1490]]
+- 3 edges to [[_COMMUNITY_Community 1320]]
+- 2 edges to [[_COMMUNITY_Community 1321]]
+- 2 edges to [[_COMMUNITY_Community 1100]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[Hermes Dev Workflow (HDEV) Skill]] - degree 9, connects to 1 community
-- [[LM Studio local model (Qwen3-14B)]] - degree 3, connects to 1 community
+- [[DelegationManager]] - degree 19, connects to 6 communities
+- [[.delegate()]] - degree 8, connects to 3 communities
+- [[._require_owner()]] - degree 5, connects to 1 community
+- [[.revoke()]] - degree 5, connects to 1 community
+- [[._revoke_by_user_privilege()]] - degree 5, connects to 1 community

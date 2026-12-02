@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/agents/_README.txt"
 type: "document"
-community: "hermes/SOUL.md"
+community: "Community 647"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/hermes/SOULmd
+  - community/Community_647
 ---
 
 # Agents Folder README
@@ -15,4 +15,4 @@ tags:
 - [[OpenClawAgentShroud Bot Identity]] - `references` [INFERRED]
 - [[Security Reviewer Agent]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/hermes/SOULmd
+#graphify/document #graphify/INFERRED #community/Community_647

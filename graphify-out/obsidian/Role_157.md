@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-crpr.md"
+source_file: ".cursor/agents/i-ux.md"
 type: "document"
-community: "Community 1319"
-location: "L9"
+community: "Community 293"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1319
+  - community/Community_293
 ---
 
 # Role
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_4]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1319
+#graphify/document #graphify/EXTRACTED #community/Community_293

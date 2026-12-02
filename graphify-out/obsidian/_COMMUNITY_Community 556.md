@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 556
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AgentTarget_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Config Keys Read_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[EmailSendRequest_2]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Environment Variables Used_5]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[ForwardRequest_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[ForwardResponse_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Imports From  Exports To_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Key Classes  Functions_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Known Issues  Notes_5]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Model Details]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Purpose_115]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[RedactionDetail_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Related_6]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Responsibilities_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[SSHExecRequest  SSHExecResponse]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[models.py_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[models.py_2]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[.agentsagentsgraphify]] - document - .agents/agents/graphify.md
+- [[graphify_3]] - document - .agents/agents/graphify.md
+- [[For --update and --cluster-only_3]] - document - .agents/agents/graphify.md
+- [[For graphify add and --watch_3]] - document - .agents/agents/graphify.md
+- [[For graphify query_3]] - document - .agents/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration_3]] - document - .agents/agents/graphify.md
+- [[Honesty Rules_3]] - document - .agents/agents/graphify.md
+- [[Interpreter guard for subcommands_3]] - document - .agents/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_3]] - document - .agents/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed_3]] - document - .agents/agents/graphify.md
+- [[Step 2 - Detect files_3]] - document - .agents/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)_3]] - document - .agents/agents/graphify.md
+- [[Step 3 - Extract entities and relationships_3]] - document - .agents/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_3]] - document - .agents/agents/graphify.md
+- [[Step 5 - Label communities_3]] - document - .agents/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_3]] - document - .agents/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_3]] - document - .agents/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_3]] - document - .agents/agents/graphify.md
+- [[Usage_127]] - document - .agents/agents/graphify.md
+- [[What You Must Do When Invoked_3]] - document - .agents/agents/graphify.md
+- [[What graphify is for_3]] - document - .agents/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 

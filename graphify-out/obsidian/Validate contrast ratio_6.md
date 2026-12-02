@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-bs/SKILL.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 495"
-location: "L89"
+community: "Community 675"
+location: "L91"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_495
+  - community/Community_675
 ---
 
 # Validate contrast ratio
 
 ## Connections
-- [[SKILL_84]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
+- [[.ompagentsi-bs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_495
+#graphify/document #graphify/EXTRACTED #community/Community_675

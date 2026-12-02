@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-session-prompt.md"
 type: "document"
-community: "Community 1536"
+community: "Community 1042"
 location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1536
+  - community/Community_1042
 ---
 
 # Step 5 — Inject into All Three LLMs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflow Survey → Draft → Inject → Confirm_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1536
+#graphify/document #graphify/EXTRACTED #community/Community_1042

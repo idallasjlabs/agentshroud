@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "test_sync_cve_registry_ghsa.py"
+community: "Community 1420"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sync_cve_registry_ghsapy
+  - community/Community_1420
 ---
 
 # test_sync_cve_registry_ghsa.py
@@ -27,4 +27,4 @@ tags:
 - [[_exec_registry()]] - `contains` [EXTRACTED]
 - [[_sync()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sync_cve_registry_ghsapy
+#graphify/code #graphify/EXTRACTED #community/Community_1420

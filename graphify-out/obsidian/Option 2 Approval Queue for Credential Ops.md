@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "rationale"
-community: "Credential Security Policy"
+community: "Community 421"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Credential_Security_Policy
+  - community/Community_421
 ---
 
 # Option 2: Approval Queue for Credential Ops
@@ -15,4 +15,4 @@ tags:
 - [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Implementation Strategy]] - `contains` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Credential_Security_Policy
+#graphify/rationale #graphify/EXTRACTED #community/Community_421

@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 318
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_49]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Brainstorming Session Map_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Core Discipline Frame → Structure → Generate → Validate_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Curriculum Design (with `i-atlas`)_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Decision Tree Map_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Dependencies_37]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Example FODL Pipeline Overview_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Export and Sharing Conventions_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Hierarchy Design — Outline First_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Invocation Pattern_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Knowledge Map (PKE  OKE integration)_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[MCP Tool markmap-mcp-server_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[MCP Tool xmind-generator-mcp_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Markdown-to-Mindmap Conversion_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Markmap Generation via MCP_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Markmap Invocation Pattern_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Markmap Source Format_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Outline Template_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Project Planning Map_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Role_237]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Rules_51]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[SKILL_109]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Skill Mindmap Architect (MM)_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Use Case Patterns_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[Validation Checklist_18]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[When to Use Mindmaps vs Other Formats_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
-- [[XMind Generation via MCP_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[GO — Continue Development]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[1. Accomplishments This Phase (Feb 25 – Mar 3)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[2. Security Value Audit_2]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[3. Brutally Honest Self-Assessment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[4. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[5. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[6. Go  No-Go Recommendation]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[AgentShroud Phase Review — 2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we adding real value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we covering known attack vectors]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we scanning for emerging threats]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Conditions for Continued Investment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Critical Risks]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Deferred Items That Matter]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Delivered]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Deprioritized (complexity without proportional value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Design Decisions That Could Backfire]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Have we implemented real security]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Is the investment still justified]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Next Milestone That Validates the Investment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[PARTIAL PROTECTION (real logic, but gaps or dependencies)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[REAL PROTECTION (functional enforcement, would stop actual attacks)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[SECURITY THEATER RISK (looks good, limited real value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Should we continue or cut losses]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 1 Critical (directly increases real security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 2 Important (hardens existing security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 3 Nice to Have (adds value but not critical)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What This Means]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What Would Change This to NO-GO]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[phase-review-2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +45,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_318
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Skill Mindmap Architect (MM)_6]] - degree 15, connects to 1 community

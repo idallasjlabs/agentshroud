@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: ".test_events_api_envelope_dispatches_handle_event"
+community: "Community 68"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/Community_68
 ---
 
 # Slack API Proxy — secures outbound bot → Slack traffic. Outbound: Bot Slack API…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[slack_proxy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/rationale #graphify/EXTRACTED #community/Community_68

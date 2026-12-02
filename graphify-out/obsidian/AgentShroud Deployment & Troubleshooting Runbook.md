@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "AgentShroud Deployment & Troubleshooting Runbook"
+community: "Community 658"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Deployment__Troubleshooting_Runbook
+  - community/Community_658
 ---
 
 # AgentShroud Deployment & Troubleshooting Runbook
@@ -18,8 +18,8 @@ tags:
 - [[Deploy to Production]] - `contains` [EXTRACTED]
 - [[Infrastructure_14]] - `contains` [EXTRACTED]
 - [[Quick Restart (No Rebuild)]] - `contains` [EXTRACTED]
-- [[RUNBOOK_1]] - `contains` [EXTRACTED]
+- [[RUNBOOK]] - `contains` [EXTRACTED]
 - [[Run Tests on Any Host]] - `contains` [EXTRACTED]
-- [[Troubleshooting_56]] - `contains` [EXTRACTED]
+- [[Troubleshooting_54]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook
+#graphify/document #graphify/EXTRACTED #community/Community_658

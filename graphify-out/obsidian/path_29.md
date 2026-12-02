@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/browse.js"
+source_file: ""
 type: "code"
-community: "browser/browse.js"
-location: "L8"
+community: "Community 349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser/browsejs
+  - community/Community_349
 ---
 
-# path
+# Path
 
 ## Connections
-- [[browserbrowse.js]] - `contains` [EXTRACTED]
+- [[_run()_6]] - `references` [EXTRACTED]
+- [[_run_4b()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser/browsejs
+#graphify/code #graphify/EXTRACTED #community/Community_349

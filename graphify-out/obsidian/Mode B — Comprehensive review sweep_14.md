@@ -1,20 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
+source_file: ".omp/agents/i-hdev.md"
 type: "document"
-community: "Community 315"
-location: "L354"
+community: "Community 496"
+location: "L355"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_496
 ---
 
 # Mode B — Comprehensive review sweep
 
 ## Connections
 - [[Skill Hermes Dev Workflow (HDEV)_6]] - `contains` [EXTRACTED]
-- [[Step 1 — One branch + worktree for the whole sweep_2]] - `contains` [EXTRACTED]
-- [[Step 2 — Work through directories one at a time_2]] - `contains` [EXTRACTED]
-- [[Step 3 — After the last directory (or a natural stopping point)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_315
+#graphify/document #graphify/EXTRACTED #community/Community_496

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/networks.md"
 type: "document"
-community: "Docker Networks"
+community: "Community 1487"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Docker_Networks
+  - community/Community_1487
 ---
 
 # agentshroud-internal
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Docker Networks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Docker_Networks
+#graphify/document #graphify/EXTRACTED #community/Community_1487

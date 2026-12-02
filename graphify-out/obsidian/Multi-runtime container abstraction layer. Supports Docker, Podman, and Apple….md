@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "rationale"
-community: "DockerEngine"
+community: "Community 106"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/Community_106
 ---
 
 # Multi-runtime container abstraction layer. Supports Docker, Podman, and Apple…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[runtime__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_106

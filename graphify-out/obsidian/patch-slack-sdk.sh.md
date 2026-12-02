@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/patch-slack-sdk.sh"
 type: "code"
-community: "patch-slack-sdk.sh"
+community: "Community 2164"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch-slack-sdksh
+  - community/Community_2164
 ---
 
 # patch-slack-sdk.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[patch-slack-sdk.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch-slack-sdksh
+#graphify/code #graphify/EXTRACTED #community/Community_2164

@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 2000
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_57]] - document - .opencode/agents/oracle.md
-- [[Oracle — Feedback Analyst_6]] - document - .opencode/agents/oracle.md
-- [[Output Format_80]] - document - .opencode/agents/oracle.md
-- [[Persona_45]] - document - .opencode/agents/oracle.md
-- [[Quality Checklist_51]] - document - .opencode/agents/oracle.md
-- [[Role_217]] - document - .opencode/agents/oracle.md
-- [[System Prompt_45]] - document - .opencode/agents/oracle.md
-- [[oracle_3]] - document - .opencode/agents/oracle.md
+- [[.test_raw_web_fetch_json_approval_queue_is_cooldown_deduped()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Repeated identical web_fetch leaks should not spam approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_38]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,11 @@ members: 8
 TABLE source_file, type FROM #community/Community_2000
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_approval_queue_is_cooldown_deduped()]] - degree 5, connects to 3 communities

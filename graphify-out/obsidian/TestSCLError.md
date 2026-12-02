@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 49"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/Community_49
 ---
 
 # TestSCLError
 
 ## Connections
-- [[dot-test_confirmation_required()]] - `method` [EXTRACTED]
-- [[dot-test_error_model()]] - `method` [EXTRACTED]
+- [[.test_confirmation_required()]] - `method` [EXTRACTED]
+- [[.test_error_model()]] - `method` [EXTRACTED]
 - [[SCLConfirmationRequired]] - `uses` [INFERRED]
 - [[SCLError]] - `uses` [INFERRED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_49

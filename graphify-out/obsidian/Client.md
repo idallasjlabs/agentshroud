@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "main.rs"
+community: "Community 59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # Client
 
 ## Connections
 - [[ReqwestTransport]] - `references` [EXTRACTED]
-- [[SclClient_1]] - `references` [EXTRACTED]
+- [[SclClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

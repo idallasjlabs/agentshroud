@@ -1,11 +1,11 @@
 ---
 source_file: "branding/email/email-banner-600x150.png"
 type: "image"
-community: "AgentShroud Primary Logo"
+community: "Community 1364"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/AgentShroud_Primary_Logo
+  - community/Community_1364
 ---
 
 # AgentShroud Email Banner (600x150)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Primary Logo]] - `conceptually_related_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/AgentShroud_Primary_Logo
+#graphify/image #graphify/INFERRED #community/Community_1364

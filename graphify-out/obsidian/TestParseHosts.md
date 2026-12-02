@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "parse_hosts"
+community: "Community 1169"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_hosts
+  - community/Community_1169
 ---
 
 # TestParseHosts
 
 ## Connections
-- [[dot-test_comma_separated()]] - `method` [EXTRACTED]
-- [[dot-test_custom_default()]] - `method` [EXTRACTED]
-- [[dot-test_dedup_preserves_first_order()]] - `method` [EXTRACTED]
-- [[dot-test_empty_string_returns_defaults()]] - `method` [EXTRACTED]
-- [[dot-test_mixed_separators_and_stripping()]] - `method` [EXTRACTED]
-- [[dot-test_none_returns_defaults()]] - `method` [EXTRACTED]
-- [[dot-test_only_separators_falls_back_to_default()]] - `method` [EXTRACTED]
-- [[dot-test_whitespace_separated()]] - `method` [EXTRACTED]
+- [[.test_comma_separated()]] - `method` [EXTRACTED]
+- [[.test_custom_default()]] - `method` [EXTRACTED]
+- [[.test_dedup_preserves_first_order()]] - `method` [EXTRACTED]
+- [[.test_empty_string_returns_defaults()]] - `method` [EXTRACTED]
+- [[.test_mixed_separators_and_stripping()]] - `method` [EXTRACTED]
+- [[.test_none_returns_defaults()]] - `method` [EXTRACTED]
+- [[.test_only_separators_falls_back_to_default()]] - `method` [EXTRACTED]
+- [[.test_whitespace_separated()]] - `method` [EXTRACTED]
 - [[test_multi_host_test.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_hosts
+#graphify/code #graphify/EXTRACTED #community/Community_1169

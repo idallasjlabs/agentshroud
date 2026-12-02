@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "code"
-community: "health_check"
+community: "Community 63"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/health_check
+  - community/Community_63
 ---
 
 # health_check()
@@ -17,4 +17,4 @@ tags:
 - [[chatbotmain.py]] - `contains` [EXTRACTED]
 - [[get_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/health_check
+#graphify/code #graphify/EXTRACTED #community/Community_63

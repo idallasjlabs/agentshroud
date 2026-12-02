@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1253
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AgentShroud Egress Control Configuration]] - document - examples/egress-config.yml
-- [[AgentShroud MCP Proxy Configuration]] - document - examples/mcp-config.yml
-- [[Default Monitor-Mode Egress Rationale]] - rationale - examples/egress-config.yml
-- [[Default-Allow Web Proxy Design Rationale]] - rationale - examples/web-proxy-config.yml
-- [[MCP Proxy Default-Allow Philosophy]] - rationale - examples/mcp-config.yml
+- [[AgentShroud™ Communication Templates]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Claude Code (primary developer)]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[For Agents and Bots]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Gemini CLI  ChatGPT Codex (secondary agents)]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[OpenClaw Bot (agentshroud-bot)]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Option 1 — Clean & Professional]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Option 2 — Compact]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Option 3 — Full Collaborator Notice]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Option 4 — Documentation Footer]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[Usage Rules]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,11 @@ members: 5
 TABLE source_file, type FROM #community/Community_1253
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1729]]
+- 1 edge to [[_COMMUNITY_Community 1537]]
+
+## Top bridge nodes
+- [[AgentShroud™ Communication Templates]] - degree 7, connects to 1 community
+- [[For Agents and Bots]] - degree 5, connects to 1 community

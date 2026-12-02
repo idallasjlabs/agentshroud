@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 537
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Configuration_18]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[ContainerSnapshot.config_hash()]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Database Schema_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Drift Categories and Severity]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.acknowledge_alert(alert_id)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.check_drift(current)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.get_alerts(container_id, unacknowledged_only, limit)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[DriftDetector.set_baseline(snapshot)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Environment Variables_10]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Function Details_33]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Key Classes  Functions_36]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Mode Enforce vs Monitor_5]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Purpose_154]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Related_40]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Responsibilities_38]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[Threat Model_9]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[drift_detector.py_2]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[drift_detector.py_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[ASCII Art (fallback — no renderer available)_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Anti-Patterns to Flag_20]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Architecture (C4  block) — System boundaries and components_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Brand Theme Block (Mermaid)_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Core Discipline Understand → Diagram → Validate → Export_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Data Flow — How data moves and transforms_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Dependencies_11]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Diagram Types and Data Lakehouse Examples_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[ER Diagram — Table relationships and control schema_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[File and Directory Conventions_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Gantt — Daily pipeline schedule_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Online renderer_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Render locally with mmdc_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Rendering and Export_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Role_149]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Rules_22]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Sequence — Order of operations between systems_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Skill Technical Illustrator (TI)_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[State Diagram — Job or process lifecycle_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Validate syntax without exporting_1]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[Validation Checklist_5]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[hermesskillsi-tiSKILL]] - document - docker/config/hermes/skills/i-ti/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +37,9 @@ members: 18
 TABLE source_file, type FROM #community/Community_537
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[Skill Technical Illustrator (TI)_1]] - degree 12, connects to 1 community

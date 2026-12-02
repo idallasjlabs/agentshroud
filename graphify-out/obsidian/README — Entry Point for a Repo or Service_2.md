@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
+community: "Community 418"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_418
 ---
 
 # README — Entry Point for a Repo or Service
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Document-Type Patterns_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_418

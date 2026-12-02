@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
+community: "Community 255"
 location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+  - community/Community_255
 ---
 
 # When Authentication Expires
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[2. Atlassian MCP Authentication Reset]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+#graphify/document #graphify/EXTRACTED #community/Community_255

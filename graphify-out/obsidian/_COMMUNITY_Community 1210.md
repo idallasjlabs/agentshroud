@@ -1,37 +1,23 @@
 ---
 type: community
-members: 24
+members: 10
 ---
 
 # Community 1210
 
-**Members:** 24 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AGENTSHROUD_MODE_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[AGENTSHROUD_MODE]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Affected Modules]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Behavior_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Combination with Other Settings]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Description_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Description_7]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Description_8]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Effect]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[OPENCLAW_DISABLE_HOST_FILESYSTEM_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[OPENCLAW_DISABLE_HOST_FILESYSTEM]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[OPENCLAW_SANDBOX_MODE_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[OPENCLAW_SANDBOX_MODE]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Production Setting]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Related Notes_29]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Related Notes_35]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Related Notes_36]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Set In_3]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Set In_4]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Startup Warnings]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Usage_142]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Value_4]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Values_2]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md
-- [[Values_4]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
+- [[author_3]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[description_3]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[keywords_3]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[license_2]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[main_2]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[name_3]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[openclawskillsi-browserpackage.json]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[scripts_2]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[test_2]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[version_3]] - code - docker/config/openclaw/skills/i-browser/package.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,15 +25,3 @@ members: 24
 TABLE source_file, type FROM #community/Community_1210
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-
-## Top bridge nodes
-- [[AGENTSHROUD_MODE]] - degree 6, connects to 4 communities
-- [[OPENCLAW_SANDBOX_MODE]] - degree 4, connects to 1 community
-- [[OPENCLAW_DISABLE_HOST_FILESYSTEM]] - degree 3, connects to 1 community

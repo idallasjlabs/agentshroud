@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 50"
 location: "L1341"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_50
 ---
 
 # Message sent via Telegram includes a Container Image Scans section.
 
 ## Connections
-- [[dot-test_image_scan_summary_appended_to_message()]] - `rationale_for` [EXTRACTED]
+- [[.test_image_scan_summary_appended_to_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_50

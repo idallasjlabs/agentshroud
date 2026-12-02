@@ -1,22 +1,20 @@
 ---
-source_file: ".opencode/agents/i-mcpm-auth-reset.md"
+source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
-location: "L162"
+community: "Community 597"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+  - community/Community_597
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_6]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_6]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_6]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_6]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_6]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - `contains` [EXTRACTED]
+- [[Container Won't Start_2]] - `contains` [EXTRACTED]
+- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - `contains` [EXTRACTED]
+- [[Out-of-Memory (OOM) Kills]] - `contains` [EXTRACTED]
+- [[Slow Builds_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+#graphify/document #graphify/EXTRACTED #community/Community_597

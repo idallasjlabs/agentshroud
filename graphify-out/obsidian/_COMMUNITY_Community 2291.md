@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill chaos-engineering_5]] - document - .opencode/agents/i-chaos-engineering.md
-- [[i-chaos-engineering_3]] - document - .opencode/agents/i-chaos-engineering.md
+- [[.ompagentsi-observability]] - document - .omp/agents/i-observability.md
+- [[Skill observability_6]] - document - .omp/agents/i-observability.md
 
 ## Live Query (requires Dataview plugin)
 

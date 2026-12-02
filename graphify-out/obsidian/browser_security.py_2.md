@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
 type: "document"
-community: "browser_security.py"
+community: "Community 903"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/browser_securitypy
+  - community/Community_903
 ---
 
 # browser_security.py
@@ -18,8 +18,8 @@ tags:
 - [[Related_46]] - `contains` [EXTRACTED]
 - [[Responsibilities_49]] - `contains` [EXTRACTED]
 - [[Social Engineering Patterns]] - `contains` [EXTRACTED]
-- [[Threat Model_20]] - `contains` [EXTRACTED]
+- [[Threat Model_19]] - `contains` [EXTRACTED]
 - [[URL Reputation Signals]] - `contains` [EXTRACTED]
 - [[browser_security.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/browser_securitypy
+#graphify/document #graphify/EXTRACTED #community/Community_903

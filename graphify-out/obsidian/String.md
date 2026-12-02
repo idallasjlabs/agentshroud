@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "main.rs"
+community: "Community 59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/Community_59
 ---
 
 # String
@@ -13,13 +13,13 @@ tags:
 ## Connections
 - [[AddResource]] - `references` [EXTRACTED]
 - [[ApprovalAction]] - `references` [EXTRACTED]
-- [[Cli_1]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
 - [[Commands_3]] - `references` [EXTRACTED]
 - [[FakeTransport]] - `references` [EXTRACTED]
 - [[GatewayClient_1]] - `references` [EXTRACTED]
 - [[GetResource]] - `references` [EXTRACTED]
 - [[HttpResponse]] - `references` [EXTRACTED]
-- [[SclClient_1]] - `references` [EXTRACTED]
+- [[SclClient]] - `references` [EXTRACTED]
 - [[ServiceTarget]] - `references` [EXTRACTED]
 - [[SetTarget]] - `references` [EXTRACTED]
 - [[anthropic_openai_sse_translator.py]] - `imports` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[wakeword.c]] - `imports` [EXTRACTED]
 - [[ws_client.c]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-unit-tdd.md"
 type: "document"
-community: "Community 2110"
+community: "Community 1800"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2110
+  - community/Community_1800
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-unit-tdd — Unit-level TDD owner (implement)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2110
+#graphify/document #graphify/EXTRACTED #community/Community_1800

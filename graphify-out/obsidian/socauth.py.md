@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_5
 ---
 
 # soc/auth.py
@@ -24,14 +24,13 @@ tags:
 - [[_resolve_caller()]] - `contains` [EXTRACTED]
 - [[_verify_bearer()]] - `contains` [EXTRACTED]
 - [[_verify_session_token()]] - `contains` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_caller()]] - `contains` [EXTRACTED]
 - [[issue_session_token()]] - `contains` [EXTRACTED]
 - [[issue_ws_token()]] - `contains` [EXTRACTED]
 - [[rbac.py]] - `imports_from` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[redeem_ws_token()]] - `contains` [EXTRACTED]
-- [[secrets.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_auth.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports_from` [EXTRACTED]
@@ -40,4 +39,4 @@ tags:
 - [[test_soc_router_coverage.py]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_5

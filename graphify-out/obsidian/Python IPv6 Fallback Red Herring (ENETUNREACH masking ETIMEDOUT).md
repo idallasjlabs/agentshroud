@@ -1,11 +1,11 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "concept"
-community: "dashboard/README.md"
+community: "Community 480"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/dashboard/READMEmd
+  - community/Community_480
 ---
 
 # Python IPv6 Fallback Red Herring (ENETUNREACH masking ETIMEDOUT)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DOCKER-VPN-NETWORKING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/dashboard/READMEmd
+#graphify/concept #graphify/EXTRACTED #community/Community_480

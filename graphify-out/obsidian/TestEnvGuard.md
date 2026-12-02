@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_req"
+community: "Community 249"
 location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/Community_249
 ---
 
 # TestEnvGuard
 
 ## Connections
-- [[dot-test_command_indicator_allowed_when_check_passes()]] - `method` [EXTRACTED]
-- [[dot-test_command_indicator_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_env_guard_exception_fails_closed()]] - `method` [EXTRACTED]
-- [[dot-test_plain_message_skips_check()]] - `method` [EXTRACTED]
+- [[.test_command_indicator_allowed_when_check_passes()]] - `method` [EXTRACTED]
+- [[.test_command_indicator_blocked()]] - `method` [EXTRACTED]
+- [[.test_env_guard_exception_fails_closed()]] - `method` [EXTRACTED]
+- [[.test_plain_message_skips_check()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/Community_249

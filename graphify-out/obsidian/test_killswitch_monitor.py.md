@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "code"
-community: "KillSwitchConfig"
+community: "Community 209"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/Community_209
 ---
 
 # test_killswitch_monitor.py
@@ -19,4 +19,4 @@ tags:
 - [[killswitch_config.py]] - `imports_from` [EXTRACTED]
 - [[killswitch_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/Community_209

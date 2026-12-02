@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_dashboard_bridge.py"
 type: "code"
-community: "_run_asgi"
+community: "Community 1092"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_run_asgi
+  - community/Community_1092
 ---
 
 # upstream()
@@ -17,4 +17,4 @@ tags:
 - [[scenario()]] - `indirect_call` [INFERRED]
 - [[slack_ws_relay()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_run_asgi
+#graphify/code #graphify/INFERRED #community/Community_1092

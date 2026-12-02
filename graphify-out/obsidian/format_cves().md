@@ -1,22 +1,22 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: ".new"
+community: "Community 447"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/new
+  - community/Community_447
 ---
 
 # format_cves()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [EXTRACTED]
-- [[dot-new()]] - `calls` [EXTRACTED]
+- [[.get()_4]] - `calls` [EXTRACTED]
+- [[.new()]] - `calls` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
 - [[Value_5]] - `references` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[run_cves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/new
+#graphify/code #graphify/EXTRACTED #community/Community_447

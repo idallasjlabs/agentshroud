@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_approval_store.py"
+community: "Community 664"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_approval_storepy
+  - community/Community_664
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[store()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_approval_storepy
+#graphify/code #graphify/EXTRACTED #community/Community_664

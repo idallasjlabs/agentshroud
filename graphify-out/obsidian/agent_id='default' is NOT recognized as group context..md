@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 75"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # agent_id='default' is NOT recognized as group context.
 
 ## Connections
-- [[dot-test_is_group_context_false_for_default()]] - `rationale_for` [EXTRACTED]
+- [[.test_is_group_context_false_for_default()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

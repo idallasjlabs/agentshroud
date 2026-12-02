@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 75"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # Owner DM message text must reference the originating group chat_id.
 
 ## Connections
-- [[dot-test_owner_dm_references_group_chat_id()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_dm_references_group_chat_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

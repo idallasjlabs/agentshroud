@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/04-security.md"
 type: "document"
-community: "IEC 62443 Compliance Matrix — AgentShroud"
+community: "Community 258"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IEC_62443_Compliance_Matrix__AgentShroud
+  - community/Community_258
 ---
 
 # 04-security.md
@@ -17,4 +17,4 @@ tags:
 - [[Network Security Diagram — Egress Controls]] - `conceptually_related_to` [EXTRACTED]
 - [[Trust Boundary Diagram]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_258

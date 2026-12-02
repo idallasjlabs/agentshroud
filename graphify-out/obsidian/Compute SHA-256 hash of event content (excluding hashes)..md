@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "AuditEvent"
+community: "Community 541"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditEvent
+  - community/Community_541
 ---
 
 # Compute SHA-256 hash of event content (excluding hashes).
 
 ## Connections
-- [[dot-compute_content_hash()]] - `rationale_for` [EXTRACTED]
+- [[.compute_content_hash()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditEvent
+#graphify/rationale #graphify/EXTRACTED #community/Community_541

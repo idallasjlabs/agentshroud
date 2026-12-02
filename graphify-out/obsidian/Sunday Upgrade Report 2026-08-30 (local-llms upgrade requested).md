@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-08-30-20260830-2010.md"
 type: "document"
-community: "check-vendor-compat.sh"
+community: "Community 1286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Community_1286
 ---
 
 # Sunday Upgrade Report 2026-08-30 (local-llms upgrade requested)
@@ -15,4 +15,4 @@ tags:
 - [[Sunday Upgrade Report 2026-08-30 (final)]] - `conceptually_related_to` [EXTRACTED]
 - [[op-to-keychain.sh]] - `conceptually_related_to` [AMBIGUOUS]
 
-#graphify/document #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/document #graphify/EXTRACTED #community/Community_1286

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1816
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[SharedMemoryManager Group Memory ReadWrite Tests]] - code - gateway/tests/test_shared_memory.py
+- [[camsnap]] - document - skills/openclaw/camsnap/SKILL.md
+- [[camsnap CLI]] - concept - skills/openclaw/camsnap/SKILL.md
+- [[camsnapSKILL]] - document - skills/openclaw/camsnap/SKILL.md
+- [[ffmpeg dependency]] - concept - skills/openclaw/camsnap/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

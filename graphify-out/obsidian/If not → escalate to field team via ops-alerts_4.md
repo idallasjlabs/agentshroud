@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 751"
-location: "L116"
+community: "Community 425"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_751
+  - community/Community_425
 ---
 
 # If not → escalate to field team via #ops-alerts
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[API  Function Reference_4]] - `contains` [EXTRACTED]
 - [[Architecture Decision Record (ADR)_4]] - `contains` [EXTRACTED]
-- [[i-tw_2]] - `contains` [EXTRACTED]
+- [[openclawskillsi-twSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_751
+#graphify/document #graphify/EXTRACTED #community/Community_425

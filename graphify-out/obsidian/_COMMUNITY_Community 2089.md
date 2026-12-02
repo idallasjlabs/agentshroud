@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2089
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[bad()]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[ok()_2]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[run_install()]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[test_launchd_install.sh]] - code - tests/startup_smoke/test_launchd_install.sh
-- [[test_launchd_install.sh script]] - code - tests/startup_smoke/test_launchd_install.sh
+- [[.agentsskillsi-scrumSKILL]] - document - .agents/skills/i-scrum/SKILL.md
+- [[Skill scrum]] - document - .agents/skills/i-scrum/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

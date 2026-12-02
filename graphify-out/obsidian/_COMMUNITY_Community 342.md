@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 342
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[Alert Prioritization Display_2]] - document - .cursor/agents/i-ux.md
-- [[Anti-Patterns to Flag_23]] - document - .cursor/agents/i-ux.md
-- [[CLI  TUI UX_2]] - document - .cursor/agents/i-ux.md
-- [[CLI UX Rules_2]] - document - .cursor/agents/i-ux.md
-- [[Confirmation Patterns_2]] - document - .cursor/agents/i-ux.md
-- [[Content Organization Patterns_2]] - document - .cursor/agents/i-ux.md
-- [[Contextual Actions_2]] - document - .cursor/agents/i-ux.md
-- [[Core Discipline Discover → Define → Design → Validate_2]] - document - .cursor/agents/i-ux.md
-- [[Dashboard UX_2]] - document - .cursor/agents/i-ux.md
-- [[Data Density Rules_2]] - document - .cursor/agents/i-ux.md
-- [[Dependencies_17]] - document - .cursor/agents/i-ux.md
-- [[Drill-Down Pattern_2]] - document - .cursor/agents/i-ux.md
-- [[Error Message Patterns_2]] - document - .cursor/agents/i-ux.md
-- [[Feedback Loops (response time standards)_2]] - document - .cursor/agents/i-ux.md
-- [[Field Design Rules_2]] - document - .cursor/agents/i-ux.md
-- [[Form UX_2]] - document - .cursor/agents/i-ux.md
-- [[Generic Task Flow Template_2]] - document - .cursor/agents/i-ux.md
-- [[Information Architecture_2]] - document - .cursor/agents/i-ux.md
-- [[Interaction Design Patterns_2]] - document - .cursor/agents/i-ux.md
-- [[Navigation Hierarchy Rules_2]] - document - .cursor/agents/i-ux.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_2]] - document - .cursor/agents/i-ux.md
-- [[Progressive Disclosure_2]] - document - .cursor/agents/i-ux.md
-- [[Progressive Form Pattern (for multi-step workflows)_2]] - document - .cursor/agents/i-ux.md
-- [[Role_107]] - document - .cursor/agents/i-ux.md
-- [[Rules_23]] - document - .cursor/agents/i-ux.md
-- [[Site Alarm Acknowledgment Flow_2]] - document - .cursor/agents/i-ux.md
-- [[Skill UX Expert (UX)_2]] - document - .cursor/agents/i-ux.md
-- [[Usability Audit Checklist_2]] - document - .cursor/agents/i-ux.md
-- [[User Flow Diagrams_2]] - document - .cursor/agents/i-ux.md
-- [[Wayfinding_2]] - document - .cursor/agents/i-ux.md
-- [[i-ux_1]] - document - .cursor/agents/i-ux.md
+- [[.test_returns_false_when_file_missing()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_sent_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_true_when_sent_today()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Any_51]] - code
+- [[Background loop checks for new upstream agent CVEs once per day at report_hour…]] - rationale - gateway/security/daily_cve_report.py
+- [[Background loop pull the GHSA feed as source of truth once per day. This is a…]] - rationale - gateway/security/daily_cve_report.py
+- [[Background loop sends one CVE report per day at ``report_hour`` UTC. Runs…]] - rationale - gateway/security/daily_cve_report.py
+- [[Check if a Trivy report was already sent today (disk-based, secondary to…]] - rationale - gateway/security/daily_cve_report.py
+- [[Check if the GHSA ingest already ran today (disk-based, secondary guard).]] - rationale - gateway/security/daily_cve_report.py
+- [[Check if the upstream CVE watch already ran today (disk-based).]] - rationale - gateway/security/daily_cve_report.py
+- [[Daily CVE Report — container vulnerability digest + upstream agent CVE watch.…]] - rationale - gateway/security/daily_cve_report.py
+- [[Fetch one agent's upstream CVEs, alert via Telegram, honestly. Runs a single…]] - rationale - gateway/security/daily_cve_report.py
+- [[Per-agent GHSA ids already alerted. Unreadable state means alert again, never…]] - rationale - gateway/security/daily_cve_report.py
+- [[Run the upstream CVE check for EVERY registered agent, independently. Iterates…]] - rationale - gateway/security/daily_cve_report.py
+- [[Send a message via Telegram Bot API. Returns True on success. ``text`` is…]] - rationale - gateway/security/daily_cve_report.py
+- [[TestAlreadySentToday]] - code - gateway/tests/test_daily_cve_report.py
+- [[_already_checked_upstream_today()]] - code - gateway/security/daily_cve_report.py
+- [[_already_ingested_ghsa_today()]] - code - gateway/security/daily_cve_report.py
+- [[_already_sent_today()]] - code - gateway/security/daily_cve_report.py
+- [[_load_alerted_ghsa()]] - code - gateway/security/daily_cve_report.py
+- [[_save_alerted_ghsa()]] - code - gateway/security/daily_cve_report.py
+- [[_send_telegram()]] - code - gateway/security/daily_cve_report.py
+- [[cve_report_scheduler()]] - code - gateway/security/daily_cve_report.py
+- [[daily_cve_report.py]] - code - gateway/security/daily_cve_report.py
+- [[datetime_3]] - code
+- [[ghsa_ingest_scheduler()]] - code - gateway/security/daily_cve_report.py
+- [[run_upstream_cve_check()]] - code - gateway/security/daily_cve_report.py
+- [[run_upstream_cve_check_all_agents()]] - code - gateway/security/daily_cve_report.py
+- [[upstream_cve_check_scheduler()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,3 +44,23 @@ members: 31
 TABLE source_file, type FROM #community/Community_342
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 434]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 755]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Community 754]]
+- 2 edges to [[_COMMUNITY_Community 576]]
+- 2 edges to [[_COMMUNITY_Community 711]]
+- 1 edge to [[_COMMUNITY_Community 875]]
+- 1 edge to [[_COMMUNITY_Community 277]]
+
+## Top bridge nodes
+- [[daily_cve_report.py]] - degree 28, connects to 11 communities
+- [[Any_51]] - degree 6, connects to 4 communities
+- [[run_upstream_cve_check()]] - degree 10, connects to 3 communities
+- [[cve_report_scheduler()]] - degree 5, connects to 2 communities
+- [[run_upstream_cve_check_all_agents()]] - degree 7, connects to 1 community

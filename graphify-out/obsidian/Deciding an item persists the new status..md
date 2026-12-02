@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "rationale"
-community: "test_approval_store.py"
+community: "Community 664"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_approval_storepy
+  - community/Community_664
 ---
 
 # Deciding an item persists the new status.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_decide_persists()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_approval_storepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_664

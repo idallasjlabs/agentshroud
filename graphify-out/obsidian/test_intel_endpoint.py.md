@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "test_intel_endpoint.py"
+community: "Community 393"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/Community_393
 ---
 
 # test_intel_endpoint.py
@@ -25,8 +25,8 @@ tags:
 - [[api.py_2]] - `imports_from` [EXTRACTED]
 - [[citation_verifier.py]] - `imports_from` [EXTRACTED]
 - [[client()_17]] - `contains` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `imports` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/Community_393

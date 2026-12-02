@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/installer.html"
 type: "concept"
-community: "loadRuntimes"
+community: "Community 2259"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/loadRuntimes
+  - community/Community_2259
 ---
 
 # /install/api/runtimes endpoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[loadRuntimes()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/loadRuntimes
+#graphify/concept #graphify/EXTRACTED #community/Community_2259

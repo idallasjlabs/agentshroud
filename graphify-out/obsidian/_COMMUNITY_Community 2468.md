@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Mitigation status badges (crithighmedlowokpartial)]] - concept - docs/index.html
+- [[CVE-2026-31045 — indirect prompt injection via tool results]] - concept - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "i-daedalus README — Concept Illustrator"
+community: "Community 2126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-daedalus_README__Concept_Illustrator
+  - community/Community_2126
 ---
 
 # i-daedalus SKILL — Concept Illustrator
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-daedalus README — Concept Illustrator]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/i-daedalus_README__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_2126

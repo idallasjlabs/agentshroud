@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 241
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.__init__()_76]] - code - gateway/security/config_integrity.py
-- [[._hash_file()]] - code - gateway/security/config_integrity.py
-- [[._load_baseline()]] - code - gateway/security/config_integrity.py
-- [[._save_baseline()]] - code - gateway/security/config_integrity.py
-- [[.check()_2]] - code - gateway/security/config_integrity.py
-- [[.format_alert_text()]] - code - gateway/security/config_integrity.py
-- [[.reset_baseline()]] - code - gateway/security/config_integrity.py
-- [[Accept current file hashes as the new baseline (owner-acknowledged rebuild).]] - rationale - gateway/security/config_integrity.py
-- [[Compare current file hashes against baseline.          Returns a list of change]] - rationale - gateway/security/config_integrity.py
-- [[Computes and verifies SHA256 hashes of monitored bot config files.      At gatew]] - rationale - gateway/security/config_integrity.py
-- [[ConfigIntegrityMonitor]] - code - gateway/security/config_integrity.py
-- [[Format Telegram alert text for detected config changes.]] - rationale - gateway/security/config_integrity.py
-- [[Load the last known baseline from disk. Returns empty dict if not found.]] - rationale - gateway/security/config_integrity.py
-- [[Path_12]] - code - gateway/security/config_integrity.py
-- [[Persist the current hashes as the new baseline.]] - rationale - gateway/security/config_integrity.py
-- [[Return (bot_config_dir, baseline_path) rooted in an isolated tmp dir.]] - rationale - gateway/tests/test_config_integrity_monitor.py
-- [[Return hex SHA256 of a file, or None if the file does not exist.]] - rationale - gateway/security/config_integrity.py
-- [[_write_openclaw()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[dirs()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_added_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_baseline_advances_only_when_clean()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_config_integrity_monitor.py]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_first_boot_establishes_baseline_without_alerts()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_format_alert_text_handles_missing_hashes()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_format_alert_text_includes_event_and_hash_prefixes()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_hash_file_is_stable_and_content_sensitive()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_hash_file_returns_none_for_missing()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_load_baseline_missing_file_returns_empty()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_load_baseline_tolerates_corrupt_json()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_modified_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_removed_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_reset_baseline_accepts_current_state()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_tamper_baseline_is_not_advanced_so_alert_refires()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[test_unchanged_second_run_reports_no_changes()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[Bot Not Responding to Telegram Messages]] - document - docs/runbooks/troubleshooting.md
+- [[ClamAV `SelfCheck Database status OK.`]] - document - docs/runbooks/troubleshooting.md
+- [[ClamAV `Socket for clamd not found yet, retrying (N1800)...`]] - document - docs/runbooks/troubleshooting.md
+- [[ClamAV `WARNING Can't query current.cvd.clamav.net`  `ERROR Database update process failed`]] - document - docs/runbooks/troubleshooting.md
+- [[Common Issues_2]] - document - docs/runbooks/troubleshooting.md
+- [[Container Keeps Restarting]] - document - docs/runbooks/troubleshooting.md
+- [[ContextGuard False Positive Collaborator Block]] - rationale - docs/project/TELEGRAM_ISSUES.md
+- [[Dashboard Not Loading]] - document - docs/runbooks/troubleshooting.md
+- [[Diagnostic Commands]] - document - docs/runbooks/troubleshooting.md
+- [[Gateway `CONNECT tunnel established wss-primary.slack.com443`]] - document - docs/runbooks/troubleshooting.md
+- [[Gateway `GET status - 200 (0.000s)` every 30 seconds]] - document - docs/runbooks/troubleshooting.md
+- [[Gateway `POST telegram-apibotgetUpdates - 200 (30–32s)`]] - document - docs/runbooks/troubleshooting.md
+- [[Gateway duplicate access log lines for every request]] - document - docs/runbooks/troubleshooting.md
+- [[Getting Help]] - document - docs/runbooks/troubleshooting.md
+- [[Kill Switch Won't Deactivate]] - document - docs/runbooks/troubleshooting.md
+- [[Kill Switch Won't Deactivate Troubleshooting]] - concept - docs/runbooks/troubleshooting.md
+- [[Known Log Messages]] - document - docs/runbooks/troubleshooting.md
+- [[PII Sanitizer Blocking Legitimate Content]] - document - docs/runbooks/troubleshooting.md
+- [[SSH Command Approval Stuck]] - document - docs/runbooks/troubleshooting.md
+- [[Tailscale Serve Not Working]] - document - docs/runbooks/troubleshooting.md
+- [[Tests Failing_1]] - document - docs/runbooks/troubleshooting.md
+- [[Troubleshooting Runbook — AgentShroud]] - document - docs/runbooks/troubleshooting.md
+- [[`POST apialerts - 404 (Nms)` (resolved in v0.9.0)]] - document - docs/runbooks/troubleshooting.md
+- [[`ERROR socket-modeSocketModeClientN Failed to retrieve a new WSS URL`]] - document - docs/runbooks/troubleshooting.md
+- [[`WARN bolt-app http request failed connect ECONNREFUSED 10.254.110.28181`]] - document - docs/runbooks/troubleshooting.md
+- [[`WARN bolt-app http request failed getaddrinfo ENOTFOUND gateway`]] - document - docs/runbooks/troubleshooting.md
+- [[`WARN socket-modeSlackWebSocketN A pong wasn't received from the server before the timeout of 5000ms!`]] - document - docs/runbooks/troubleshooting.md
+- [[`agentembedded embedded run agent end isError=true error=Ollama API stream ended without a final response`]] - document - docs/runbooks/troubleshooting.md
+- [[`gateway ⚠️ Gateway is binding to a non-loopback address`]] - document - docs/runbooks/troubleshooting.md
+- [[`health-monitor slackdefault health-monitor restarting (reason stale-socket)`]] - document - docs/runbooks/troubleshooting.md
+- [[`openclaw Non-fatal unhandled rejection (continuing) Error A request error occurred`]] - document - docs/runbooks/troubleshooting.md
+- [[`telegram autoSelectFamily=false (config)`  `fetch fallback forcing autoSelectFamily=false + dnsResultOrder=ipv4first`]] - document - docs/runbooks/troubleshooting.md
+- [[troubleshooting]] - document - docs/runbooks/troubleshooting.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,8 +50,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 658]]
+- 1 edge to [[_COMMUNITY_Community 925]]
 
 ## Top bridge nodes
-- [[ConfigIntegrityMonitor]] - degree 26, connects to 2 communities
+- [[troubleshooting]] - degree 5, connects to 1 community
+- [[ContextGuard False Positive Collaborator Block]] - degree 2, connects to 1 community

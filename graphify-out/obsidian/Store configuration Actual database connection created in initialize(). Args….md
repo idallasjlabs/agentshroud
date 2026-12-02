@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 2"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_2
 ---
 
 # Store configuration Actual database connection created in initialize(). Args:…
 
 ## Connections
-- [[dot-__init__()_93]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_92]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

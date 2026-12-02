@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1793
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[MCPPolicyEngine.enforce()]] - code - gateway/security/mcp_policy.py
+- [[.agentsagentsi-code-reviewer]] - document - .agents/agents/i-code-reviewer.md
+- [[Playbook]] - document - .agents/agents/i-code-reviewer.md
+- [[Testing types owned (priority order)]] - document - .agents/agents/i-code-reviewer.md
+- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)]] - document - .agents/agents/i-code-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

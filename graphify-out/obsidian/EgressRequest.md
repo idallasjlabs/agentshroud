@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "Community 1020"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_1020
 ---
 
 # EgressRequest
 
 ## Connections
-- [[dot-request_approval()]] - `calls` [EXTRACTED]
-- [[dot-test_cleanup_expired_requests()]] - `calls` [EXTRACTED]
+- [[.request_approval()]] - `calls` [EXTRACTED]
+- [[.test_cleanup_expired_requests()]] - `calls` [EXTRACTED]
 - [[Represents a pending egress approval request.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/Community_1020

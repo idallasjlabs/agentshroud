@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_main_simple.py"
+community: "Community 1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/Community_1
 ---
 
 # exception_handler
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[global_exception_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/code #graphify/EXTRACTED #community/Community_1

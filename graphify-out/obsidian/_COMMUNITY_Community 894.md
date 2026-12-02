@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 894
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ADR-004-api-keys-never-in-agent-container]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[ADR-004 API Keys Never in Agent Container]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Consequences_3]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Context_4]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Decision_5]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Implementation]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Mitigation_1]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Negative Consequences_3]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Positive Consequences_3]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Status_3]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[.opencodeagentsi-ab]] - document - .opencode/agents/i-ab.md
+- [[Check A — Substantive change on the losing side_4]] - document - .opencode/agents/i-ab.md
+- [[Check B — Tied to a real ticket_4]] - document - .opencode/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)_4]] - document - .opencode/agents/i-ab.md
+- [[Guardrails_8]] - document - .opencode/agents/i-ab.md
+- [[Invocation Forms_4]] - document - .opencode/agents/i-ab.md
+- [[Jira  PR Comment Format_4]] - document - .opencode/agents/i-ab.md
+- [[Role_23]] - document - .opencode/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_4]] - document - .opencode/agents/i-ab.md
+- [[Step 1 — Verify the script exists_4]] - document - .opencode/agents/i-ab.md
+- [[Step 2 — Determine the target_4]] - document - .opencode/agents/i-ab.md
+- [[Step 3 — Run the audit script_4]] - document - .opencode/agents/i-ab.md
+- [[Step 4 — Triage each finding_4]] - document - .opencode/agents/i-ab.md
+- [[Step 5 — Classify findings_4]] - document - .opencode/agents/i-ab.md
+- [[Step 6 — Output the report_4]] - document - .opencode/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 

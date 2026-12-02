@@ -1,66 +1,65 @@
 ---
 type: community
-members: 53
+members: 52
 ---
 
 # Community 103
 
-**Members:** 53 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[.__init__()_219]] - code - gateway/tests/test_web_proxy_security.py
-- [[.__init__()_220]] - code - gateway/tests/test_web_proxy_security.py
-- [[.__init__()_221]] - code - gateway/tests/test_web_proxy_security.py
-- [[._audit()_1]] - code - gateway/proxy/web_proxy.py
-- [[.check()_1]] - code - gateway/proxy/web_proxy.py
-- [[.check_request()]] - code - gateway/proxy/web_proxy.py
-- [[.flagged()_2]] - code - gateway/proxy/web_proxy.py
-- [[.get_stats()_10]] - code - gateway/proxy/web_proxy.py
-- [[.scan_response()]] - code - gateway/proxy/web_proxy.py
-- [[.setUp()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_browser_security_blocks_high_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_browser_security_flags_medium_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_browser_security_skips_non_browser_user_agents()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_dns_filter_blocks_suspicious_domains()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_dns_filter_flags_but_allows_questionable_domains()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_egress_monitor_logs_responses()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_graceful_degradation_browser_security_error()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_graceful_degradation_dns_error()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_graceful_degradation_egress_error()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_multiple_security_modules_integration()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_oauth_security_error_handling()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.test_oauth_security_flags_auth_headers()]] - code - gateway/tests/test_web_proxy_security.py
-- [[.to_dict()_2]] - code - gateway/proxy/web_proxy.py
-- [[Any_33]] - code - gateway/proxy/web_proxy.py
-- [[Check an outbound HTTP request before it's sent.          This is the pre-flight]] - rationale - gateway/proxy/web_proxy.py
-- [[Check if request is within rate limit. Returns True if allowed.]] - rationale - gateway/proxy/web_proxy.py
-- [[Get proxy statistics._1]] - rationale - gateway/proxy/web_proxy.py
-- [[MockDNSVerdict]] - code - gateway/tests/test_web_proxy_security.py
-- [[MockEgressChannel]] - code - gateway/tests/test_web_proxy_security.py
-- [[MockEgressEvent]] - code - gateway/tests/test_web_proxy_security.py
-- [[MockThreatLevel]] - code - gateway/tests/test_web_proxy_security.py
-- [[MockURLResult]] - code - gateway/tests/test_web_proxy_security.py
-- [[ProxyAction]] - code - gateway/proxy/web_proxy.py
-- [[Record an audit entry in the hash chain.]] - rationale - gateway/proxy/web_proxy.py
-- [[Result of proxying a web request.]] - rationale - gateway/proxy/web_proxy.py
-- [[Scan a response body for prompt injection, PII, and hidden content.          Thi]] - rationale - gateway/proxy/web_proxy.py
-- [[Set up test fixtures._4]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that DNS filter blocks suspicious domains.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that DNS filter errors cause fail-closed behavior.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that DNS filter flags questionable domains but allows them through.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that OAuth security errors don't block requests.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that OAuth security flags requests with authorization headers.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that browser security blocks high-risk URLs for browser user agents.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that browser security checks are skipped for non-browser user agents.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that browser security errors cause fail-closed behavior.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that browser security flags medium-risk URLs.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that egress monitor logs all outbound connections.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that egress monitoring errors don't break response processing.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that multiple security modules work together correctly.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[Test that security modules are properly integrated into web proxy.]] - rationale - gateway/tests/test_web_proxy_security.py
-- [[TestWebProxySecurityIntegration]] - code - gateway/tests/test_web_proxy_security.py
-- [[WebProxyResult]] - code - gateway/proxy/web_proxy.py
-- [[test_web_proxy_security.py]] - code - gateway/tests/test_web_proxy_security.py
+- [[.test_add_collaborator()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_add_group_member()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_approve()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_default_format_is_json_when_not_tty()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_deny()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_enroll()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_enroll_ttl_bounded()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_freeze_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_freeze_success()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_get_events_passes_severity_and_limit()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_get_logs_echoes_lines()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_get_logs_non_dict_result_prints_nothing()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_get_services()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_kill_each_scope()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_kill_needs_exactly_one_target()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_kill_without_confirm_is_not_success()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_restart_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_restart_service_success()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_scan()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_scan_invalid_scanner_rejected()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_server_error_exits_nonzero()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_set_mode_invalid_choice_rejected()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_set_mode_valid_choice()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_simple_get_subcommands()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_status_disabled_table()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_status_json()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_status_table_lists_vendors_and_recent()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_stop_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_stop_service_success()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_import_error_prints_message()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_keyboard_interrupt_prints_disconnected()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_runs_stream_and_uses_client_token()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_token_falls_back_to_gateway_password_env()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_token_read_from_token_file()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_unkill()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_unreadable_token_file_is_an_error()]] - code - gateway/tests/test_cli_coverage.py
+- [[AgentShroud SOC CLI — Shared Command Layer.]] - rationale - gateway/cli/main.py
+- [[Replace SCLClient in main with a MagicMock factory; return the instance.]] - rationale - gateway/tests/test_cli_coverage.py
+- [[TestEdgeCommands]] - code - gateway/tests/test_cli_coverage.py
+- [[TestEgressAndAdminCommands]] - code - gateway/tests/test_cli_coverage.py
+- [[TestGetCommands]] - code - gateway/tests/test_cli_coverage.py
+- [[TestLifecycleCommands]] - code - gateway/tests/test_cli_coverage.py
+- [[TestTailCommand]] - code - gateway/tests/test_cli_coverage.py
+- [[_all_output()]] - code - gateway/tests/test_cli_coverage.py
+- [[_invoke()]] - code - gateway/tests/test_cli_coverage.py
+- [[_stub_client()]] - code - gateway/tests/test_cli_coverage.py
+- [[cli()]] - code - gateway/cli/main.py
+- [[fake_tail_ws()]] - code - gateway/tests/test_cli_coverage.py
+- [[interrupted()]] - code - gateway/tests/test_cli_coverage.py
+- [[missing_dep()]] - code - gateway/tests/test_cli_coverage.py
+- [[parametrize_8]] - code
+- [[stdout + stderr regardless of click version (mix_stderr removed in 8.2).]] - rationale - gateway/tests/test_cli_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,20 +69,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 120]]
-- 5 edges to [[_COMMUNITY_Community 140]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 1000]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 1427]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 11 edges to [[_COMMUNITY_Community 206]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 622]]
 
 ## Top bridge nodes
-- [[ProxyAction]] - degree 31, connects to 8 communities
-- [[WebProxyResult]] - degree 16, connects to 4 communities
-- [[Any_33]] - degree 6, connects to 3 communities
-- [[MockThreatLevel]] - degree 6, connects to 3 communities
-- [[MockEgressChannel]] - degree 6, connects to 3 communities
+- [[cli()]] - degree 17, connects to 3 communities
+- [[_stub_client()]] - degree 39, connects to 2 communities
+- [[TestGetCommands]] - degree 11, connects to 2 communities
+- [[_invoke()]] - degree 31, connects to 1 community
+- [[TestEdgeCommands]] - degree 11, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
 type: "document"
-community: "version_routes.py"
+community: "Community 791"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/Community_791
 ---
 
 # Function Details
@@ -18,4 +18,4 @@ tags:
 - [[upgrade_version(request)]] - `contains` [EXTRACTED]
 - [[version_routes.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/version_routespy
+#graphify/document #graphify/EXTRACTED #community/Community_791

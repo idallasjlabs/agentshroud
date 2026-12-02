@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/video-frames/scripts/frame.sh"
 type: "code"
-community: "frame.sh"
+community: "Community 2047"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/framesh
+  - community/Community_2047
 ---
 
 # usage()
@@ -15,4 +15,4 @@ tags:
 - [[frame.sh]] - `defines` [EXTRACTED]
 - [[frame.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/framesh
+#graphify/code #graphify/EXTRACTED #community/Community_2047

@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "patch"
+community: "Community 1492"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/Community_1492
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
-- [[dot-test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
-- [[dot-test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
+- [[.test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
+- [[.test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
+- [[.test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/Community_1492

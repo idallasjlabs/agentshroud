@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1024
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. EU AI Act — high-risk operational requirements]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[2. NIST AI RMF 1.0 mapping]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[3. NIST AI Agent Standards Initiative (2026) — identity & authorization themes]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[4. Honest gap list (with tracking)]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[5. Evidence trail — where an auditor looks]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[EU AI Act & NIST Alignment Matrix — AgentShroud™]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[Positioning]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[eu-ai-act-nist-matrix]] - document - docs/compliance/eu-ai-act-nist-matrix.md
+- [[.test_after_operations()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_blocked_on_invalid_version()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_dry_run()_1]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_empty_history()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_sequential_upgrades()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_successful_upgrade()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[Any_72]] - code
+- [[List all version history entries.]] - rationale - gateway/tools/agentshroud_manager.py
+- [[TestListVersions]] - code - gateway/tests/test_agentshroud_manager.py
+- [[TestUpgrade_1]] - code - gateway/tests/test_agentshroud_manager.py
+- [[Upgrade OpenClaw to a target version. Requires a prior security review and…]] - rationale - gateway/tools/agentshroud_manager.py
+- [[list_versions()]] - code - gateway/tools/agentshroud_manager.py
+- [[upgrade()]] - code - gateway/tools/agentshroud_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +28,19 @@ members: 8
 TABLE source_file, type FROM #community/Community_1024
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 1235]]
+- 5 edges to [[_COMMUNITY_Community 1323]]
+- 3 edges to [[_COMMUNITY_Community 1157]]
+- 2 edges to [[_COMMUNITY_Community 753]]
+- 2 edges to [[_COMMUNITY_Community 1583]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 1584]]
+
+## Top bridge nodes
+- [[upgrade()]] - degree 18, connects to 7 communities
+- [[list_versions()]] - degree 10, connects to 4 communities
+- [[Any_72]] - degree 6, connects to 4 communities
+- [[TestUpgrade_1]] - degree 5, connects to 1 community
+- [[TestListVersions]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # ingest_api/main.py
@@ -51,7 +51,6 @@ tags:
 - [[Session]] - `imports` [EXTRACTED]
 - [[SlackAPIProxy]] - `imports` [EXTRACTED]
 - [[TelegramAPIProxy]] - `imports` [EXTRACTED]
-- [[TokenValidator]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[UpdateReplayBuffer]] - `imports` [EXTRACTED]
 - [[_build_activity_entries_from_contributor_logs()]] - `imports` [EXTRACTED]
@@ -96,7 +95,7 @@ tags:
 - [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[falco_alerts()]] - `contains` [EXTRACTED]
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[full_security_report()]] - `contains` [EXTRACTED]
 - [[get_dns_stats()]] - `contains` [EXTRACTED]
@@ -208,4 +207,4 @@ tags:
 - [[wazuh_alerts()]] - `contains` [EXTRACTED]
 - [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

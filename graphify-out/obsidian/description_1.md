@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/GATEWAY_URL.md"
-type: "document"
-community: "ANTHROPIC_BASE_URL"
-location: "L11"
+source_file: ".agents/skills/browser/package.json"
+type: "code"
+community: "Community 1195"
+location: "L4"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ANTHROPIC_BASE_URL
+  - community/Community_1195
 ---
 
-# Description
+# description
 
 ## Connections
-- [[GATEWAY_URL_1]] - `contains` [EXTRACTED]
+- [[browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANTHROPIC_BASE_URL
+#graphify/code #graphify/EXTRACTED #community/Community_1195

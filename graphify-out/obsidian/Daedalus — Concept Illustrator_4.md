@@ -1,18 +1,18 @@
 ---
 source_file: ".cursor/agents/daedalus.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
+community: "Community 1141"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1141
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[dot-cursoragentsdaedalus]] - `contains` [EXTRACTED]
+- [[.cursoragentsdaedalus]] - `contains` [EXTRACTED]
 - [[Input Requirements_18]] - `contains` [EXTRACTED]
 - [[Output Format_32]] - `contains` [EXTRACTED]
 - [[Persona_12]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[Role_59]] - `contains` [EXTRACTED]
 - [[System Prompt_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1141

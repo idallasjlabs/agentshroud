@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_http_proxy.py"
+community: "Community 69"
 location: "L218"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - graphify/INFERRED
+  - community/Community_69
 ---
 
 # test_connect_system_bypass_domain_skips_policy_checks()
@@ -23,4 +23,4 @@ tags:
 - [[check_async()_64]] - `contains` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/INFERRED #community/Community_69

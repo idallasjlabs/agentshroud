@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 959
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Common Actions (Examples)]] - document - skills/openclaw/discord/SKILL.md
-- [[Discord (Via `message`)]] - document - skills/openclaw/discord/SKILL.md
-- [[Discord Components v2 preferred over legacy embeds]] - rationale - skills/openclaw/discord/SKILL.md
-- [[Guidelines]] - document - skills/openclaw/discord/SKILL.md
-- [[Musts]] - document - skills/openclaw/discord/SKILL.md
-- [[SKILL_214]] - document - skills/openclaw/discord/SKILL.md
-- [[Targets]] - document - skills/openclaw/discord/SKILL.md
-- [[Writing Style (Discord)]] - document - skills/openclaw/discord/SKILL.md
-- [[message tool (channel=discord)]] - concept - skills/openclaw/discord/SKILL.md
+- [[Phase 10 Community & GitHub Setup (10 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 11 Command Center — Web (11 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 12 One-Click Install (5 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 13 Final Hardening + Release (10 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 1 Security & Secrets (14 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 2 Repo Hygiene (10 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 3 Container & Runtime Hardening (11 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 4 Dependencies (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 5 Networking (5 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 6 Testing (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 7 Documentation (12 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 8 Operational Readiness (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 9 Legal & IP (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[v1.0.0 Fortress — Ship-Ready Public Release (116 items)]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +29,9 @@ members: 9
 TABLE source_file, type FROM #community/Community_959
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 350]]
+
+## Top bridge nodes
+- [[v1.0.0 Fortress — Ship-Ready Public Release (116 items)]] - degree 14, connects to 1 community

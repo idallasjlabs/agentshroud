@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/atlas.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
+community: "Community 765"
 location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_765
 ---
 
 # Quality Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Atlas — Curriculum Architect_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_765

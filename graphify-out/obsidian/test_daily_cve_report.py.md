@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_daily_cve_report.py"
+community: "Community 434"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_daily_cve_reportpy
+  - community/Community_434
 ---
 
 # test_daily_cve_report.py
@@ -48,4 +48,4 @@ tags:
 - [[run_and_send_cve_report()]] - `imports` [EXTRACTED]
 - [[trivy_report.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/Community_434

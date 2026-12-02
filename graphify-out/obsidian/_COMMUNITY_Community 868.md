@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 868
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ABSTRACT]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[BACKGROUND OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[CROSS-REFERENCE TO RELATED APPLICATIONS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[DETAILED DESCRIPTION — INTERCEPTION MECHANISMS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[DETAILED DESCRIPTION — SECURITY MODULE PIPELINE]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[DETAILED DESCRIPTION — SYSTEM ARCHITECTURE]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FOR POLICY-ENFORCED INTERCEPTION, INSPECTION, AND MEDIATION OF AUTONOMOUS AI AGENT COMMUNICATIONS WITH EXTERNAL SYSTEMS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIELD OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[INDUSTRIAL APPLICABILITY]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[NOVEL ASPECTS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SUMMARY OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[Configuration  Environment Variables_13]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Function Details_22]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Priority Mapping]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Purpose_25]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Related_24]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Responsibilities_24]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Threat Model_10]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[categorize_alerts(alerts)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[falco_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[falco_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[generate_summary(alerts)_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[is_agentshroud_rule(rule_name)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[parse_alert(raw)_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[read_alerts(alert_dir, since, agentshroud_only)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_868
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 867]]
-
-## Top bridge nodes
-- [[ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FOR POLICY-ENFORCED INTERCEPTION, INSPECTION, AND MEDIATION OF AUTONOMOUS AI AGENT COMMUNICATIONS WITH EXTERNAL SYSTEMS]] - degree 11, connects to 1 community

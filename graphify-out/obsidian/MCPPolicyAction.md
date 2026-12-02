@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # MCPPolicyAction
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
-- [[Enum_31]] - `inherits` [EXTRACTED]
+- [[.from_dict()_8]] - `calls` [EXTRACTED]
+- [[Enum_27]] - `inherits` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
 - [[The three terminal policy outcomes for an MCP tool call.]] - `rationale_for` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[test_server_and_tool_matching_is_case_insensitive()]] - `uses` [INFERRED]
 - [[test_unknown_server_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/MCPPolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_28

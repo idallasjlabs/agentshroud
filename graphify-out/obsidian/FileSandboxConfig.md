@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "Community 30"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_30
 ---
 
 # FileSandboxConfig
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_63]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `calls` [EXTRACTED]
-- [[dot-sandbox()]] - `calls` [EXTRACTED]
-- [[dot-test_default_mode_is_enforce()_4]] - `calls` [EXTRACTED]
-- [[dot-test_file_sandbox_instantiates()]] - `calls` [EXTRACTED]
-- [[dot-test_file_sandbox_mcp_write()]] - `calls` [INFERRED]
-- [[dot-test_file_sandbox_staging_detection()]] - `calls` [INFERRED]
-- [[dot-test_monitor_mode_allows_everything()]] - `calls` [EXTRACTED]
+- [[.__init__()_39]] - `calls` [EXTRACTED]
+- [[.__init__()_62]] - `references` [EXTRACTED]
+- [[.monitor_sandbox()]] - `calls` [EXTRACTED]
+- [[.sandbox()]] - `calls` [EXTRACTED]
+- [[.test_default_mode_is_enforce()_4]] - `calls` [EXTRACTED]
+- [[.test_file_sandbox_instantiates()]] - `calls` [EXTRACTED]
+- [[.test_file_sandbox_mcp_write()]] - `calls` [INFERRED]
+- [[.test_file_sandbox_staging_detection()]] - `calls` [INFERRED]
+- [[.test_monitor_mode_allows_everything()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestExfiltrationDetection]] - `uses` [INFERRED]
 - [[TestFileSandbox]] - `uses` [INFERRED]
@@ -44,4 +44,4 @@ tags:
 - [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/Community_30

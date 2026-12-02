@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/gemini_openai_translator.py"
 type: "code"
-community: "test_gemini_openai_translator.py"
+community: "Community 120"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_gemini_openai_translatorpy
+  - community/Community_120
 ---
 
 # openai_to_gemini_request()
 
 ## Connections
-- [[dot-proxy_messages()]] - `calls` [EXTRACTED]
+- [[.proxy_messages()]] - `calls` [EXTRACTED]
 - [[Translate an OpenAI chatcompletions request body to Gemini's generateContent…]] - `rationale_for` [EXTRACTED]
 - [[_openai_content_to_parts()]] - `calls` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[test_openai_to_gemini_no_system_message_omits_system_instruction()]] - `calls` [EXTRACTED]
 - [[test_openai_to_gemini_stop_sequences_normalized_to_list()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_gemini_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/Community_120

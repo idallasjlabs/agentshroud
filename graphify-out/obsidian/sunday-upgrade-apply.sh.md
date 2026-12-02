@@ -1,22 +1,21 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # sunday-upgrade-apply.sh
 
 ## Connections
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - `defines` [EXTRACTED]
-- [[Base docker-compose stack]] - `references` [EXTRACTED]
 - [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - `rationale_for` [EXTRACTED]
 - [[Exit 50 build failed and rollback failed (stack may be degraded)]] - `references` [EXTRACTED]
-- [[PATH_9]] - `defines` [EXTRACTED]
+- [[PATH_1]] - `defines` [EXTRACTED]
 - [[Refuse to build with uncommitted changes in build context]] - `rationale_for` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-14 (dev account)]] - `references` [EXTRACTED]
@@ -60,14 +59,11 @@ tags:
 - [[phase_preflight()]] - `defines` [EXTRACTED]
 - [[phase_scan()]] - `defines` [EXTRACTED]
 - [[phase_verify()]] - `defines` [EXTRACTED]
-- [[sunday-scan.sh]] - `imports_from` [INFERRED]
 - [[sunday-upgrade-apply.sh script]] - `contains` [EXTRACTED]
-- [[sunday-upgrade.sh]] - `references` [EXTRACTED]
-- [[sunday-upgrade.sh (remote-control launcher)]] - `conceptually_related_to` [INFERRED]
 - [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[upgrade-2026-10-18]] - `references` [EXTRACTED]
 - [[versions.env]] - `imports_from` [INFERRED]
 - [[warn()_2]] - `defines` [EXTRACTED]
 - [[write_handoff()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/code #graphify/EXTRACTED #community/Community_77

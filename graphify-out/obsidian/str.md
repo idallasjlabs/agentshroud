@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # str
@@ -14,4 +14,4 @@ tags:
 - [[Action]] - `inherits` [EXTRACTED]
 - [[Resource]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

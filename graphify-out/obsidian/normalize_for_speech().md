@@ -1,22 +1,22 @@
 ---
 source_file: "voice_gateway/tts.py"
 type: "code"
-community: "tts.py"
+community: "Community 760"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/Community_760
 ---
 
 # normalize_for_speech()
 
 ## Connections
-- [[dot-_n()]] - `calls` [EXTRACTED]
+- [[._n()]] - `calls` [EXTRACTED]
 - [[Return text suitable for TTS synthesis on the ESP32 voice interface. Two…]] - `rationale_for` [EXTRACTED]
 - [[split_for_speech()]] - `calls` [EXTRACTED]
 - [[synthesize()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ttspy
+#graphify/code #graphify/EXTRACTED #community/Community_760

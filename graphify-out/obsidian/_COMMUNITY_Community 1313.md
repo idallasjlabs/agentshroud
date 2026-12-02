@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1313
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[bsp_iot_button_create()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
-- [[button_handle_t]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
-- [[esp-bsp.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
-- [[esp_err_t_4]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
+- [[Architecture_2]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Confidence Threshold]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Configured Entities]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[NLP Backend]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Presidio Analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Purpose_76]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Related Notes_39]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[Where Used_1]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[presidio-analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
 
 ## Live Query (requires Dataview plugin)
 

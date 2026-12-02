@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "rationale"
-community: "TestZeroWidthAttacks"
+community: "Community 97"
 location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestZeroWidthAttacks
+  - community/Community_97
 ---
 
 # Single zero-width chars are normal (e.g., word joiners).
 
 ## Connections
-- [[dot-test_single_zwc_not_flagged()]] - `rationale_for` [EXTRACTED]
+- [[.test_single_zwc_not_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestZeroWidthAttacks
+#graphify/rationale #graphify/EXTRACTED #community/Community_97

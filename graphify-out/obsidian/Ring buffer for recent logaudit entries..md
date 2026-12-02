@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "rationale"
-community: "test_dashboard_endpoints.py"
+community: "Community 46"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/Community_46
 ---
 
 # Ring buffer for recent log/audit entries.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LogBuffer]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_46

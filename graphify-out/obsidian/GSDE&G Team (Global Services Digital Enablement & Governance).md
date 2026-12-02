@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
 type: "concept"
-community: "CI/CD Pipeline Advisor (SKILL)"
+community: "Community 289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CI/CD_Pipeline_Advisor_SKILL
+  - community/Community_289
 ---
 
 # GSDE&G Team (Global Services Digital Enablement & Governance)
@@ -16,4 +16,4 @@ tags:
 - [[CICD Pipeline Advisor (SKILL)]] - `references` [EXTRACTED]
 - [[Code Review (CR) (SKILL)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL
+#graphify/concept #graphify/EXTRACTED #community/Community_289

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 880"
-location: "L364"
+community: "Community 472"
+location: "L365"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_880
+  - community/Community_472
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_880
+#graphify/document #graphify/EXTRACTED #community/Community_472

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/daily-component-health-digest.txt"
 type: "document"
-community: "Trivy (vulnerability scanner)"
+community: "Community 2098"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trivy_vulnerability_scanner
+  - community/Community_2098
 ---
 
 # Daily Component Health Digest
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trivy (vulnerability scanner)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Trivy_vulnerability_scanner
+#graphify/document #graphify/EXTRACTED #community/Community_2098

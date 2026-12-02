@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "Community 92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_92
 ---
 
-# websocket
+# WebSocket
 
 ## Connections
-- [[approval_websocket()]] - `references` [EXTRACTED]
+- [[.__init__()_100]] - `references` [EXTRACTED]
+- [[ws_soc_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "Community 398"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/Community_398
 ---
 
 # FakeAuditStore
 
 ## Connections
-- [[dot-__init__()_166]] - `method` [EXTRACTED]
-- [[dot-log_event()]] - `method` [EXTRACTED]
-- [[dot-test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
-- [[dot-test_deny_is_persisted_to_audit_store()]] - `calls` [EXTRACTED]
+- [[.__init__()_165]] - `method` [EXTRACTED]
+- [[.log_event()]] - `method` [EXTRACTED]
+- [[.test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
+- [[.test_deny_is_persisted_to_audit_store()]] - `calls` [EXTRACTED]
 - [[TestAuditStorePersistence]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/Community_398

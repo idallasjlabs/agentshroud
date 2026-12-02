@@ -1,25 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeCallPipeline"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/Community_3
 ---
 
 # Any
 
 ## Connections
-- [[dot-_count_denial()]] - `references` [EXTRACTED]
-- [[dot-_p0()]] - `references` [EXTRACTED]
-- [[dot-_record()_1]] - `references` [EXTRACTED]
-- [[dot-_scrub()]] - `references` [EXTRACTED]
-- [[dot-call_tool()]] - `references` [EXTRACTED]
-- [[dot-list_tools()]] - `references` [EXTRACTED]
-- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
-- [[dot-run()_5]] - `references` [EXTRACTED]
+- [[._count_denial()]] - `references` [EXTRACTED]
+- [[._p0()]] - `references` [EXTRACTED]
+- [[._record()_1]] - `references` [EXTRACTED]
+- [[._scrub()]] - `references` [EXTRACTED]
+- [[.call_tool()]] - `references` [EXTRACTED]
+- [[.list_tools()]] - `references` [EXTRACTED]
+- [[.record_auth_denial()]] - `references` [EXTRACTED]
+- [[.run()_5]] - `references` [EXTRACTED]
 - [[_result()]] - `references` [EXTRACTED]
 - [[_string_leaves()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/Community_3

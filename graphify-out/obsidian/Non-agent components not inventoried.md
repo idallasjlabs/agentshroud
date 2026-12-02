@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-10-18.md"
 type: "concept"
-community: "upgrade-2026-10-12.md"
+community: "Community 113"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/upgrade-2026-10-12md
+  - community/Community_113
 ---
 
 # Non-agent components not inventoried
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[upgrade-2026-10-18]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/upgrade-2026-10-12md
+#graphify/concept #graphify/EXTRACTED #community/Community_113

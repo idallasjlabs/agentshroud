@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "Community 187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_187
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_40]] - `references` [EXTRACTED]
-- [[dot-_compute_file_hash()]] - `references` [EXTRACTED]
-- [[dot-_detect_modification_source()]] - `references` [EXTRACTED]
-- [[dot-scan_file()]] - `references` [EXTRACTED]
+- [[.__init__()_85]] - `references` [EXTRACTED]
+- [[._hash_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/Community_187

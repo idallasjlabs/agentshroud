@@ -1,15 +1,14 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "document"
-community: "AgentShroud Security Value Proposition - Revised"
-location: "L1"
+community: "Community 319"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Value_Proposition_-_Revised
+  - community/Community_319
 ---
 
-# AgentShroud Security Value Proposition - REVISED
+# AgentShroud Security Value Proposition - Revised
 
 ## Connections
 - [[Bottom Line (Corrected)]] - `contains` [EXTRACTED]
@@ -18,7 +17,8 @@ tags:
 - [[Immediate Next Steps (This Session)]] - `contains` [EXTRACTED]
 - [[Revised Assessment Nothing is Over-Engineered]] - `contains` [EXTRACTED]
 - [[Revised Threat Model]] - `contains` [EXTRACTED]
-- [[SECURITY_VALUE_PROPOSITION_REVISED]] - `contains` [EXTRACTED]
+- [[SECURITY_VALUE_PROPOSITION]] - `contains` [EXTRACTED]
 - [[What's Actually Over-Engineered (Revised Answer)]] - `contains` [EXTRACTED]
+- [[docsREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition_-_Revised
+#graphify/document #graphify/EXTRACTED #community/Community_319

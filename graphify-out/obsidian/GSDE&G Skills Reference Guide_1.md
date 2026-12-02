@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "GSDE&G Skills Reference Guide"
+community: "Community 2135"
 tags:
   - graphify/document
   - graphify/AMBIGUOUS
-  - community/GSDEG_Skills_Reference_Guide
+  - community/Community_2135
 ---
 
 # GSDE&G Skills Reference Guide
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-session-prompt SKILL (Session Prompt Generator)]] - `conceptually_related_to` [AMBIGUOUS]
 
-#graphify/document #graphify/AMBIGUOUS #community/GSDEG_Skills_Reference_Guide
+#graphify/document #graphify/AMBIGUOUS #community/Community_2135

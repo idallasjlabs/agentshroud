@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 588"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_588
 ---
 
 # Verify detection accuracy doesn't degrade at scale.
 
 ## Connections
-- [[dot-test_pii_detection_accuracy_at_scale()]] - `rationale_for` [EXTRACTED]
+- [[.test_pii_detection_accuracy_at_scale()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_588

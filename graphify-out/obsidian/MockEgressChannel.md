@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "Community 136"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/Community_136
 ---
 
 # MockEgressChannel
 
 ## Connections
-- [[Enum_27]] - `inherits` [EXTRACTED]
+- [[Enum_23]] - `inherits` [EXTRACTED]
 - [[test_web_proxy_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/Community_136

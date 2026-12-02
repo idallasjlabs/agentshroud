@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2169
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_38]] - document - .opencode/agents/i-test-architect.md
-- [[Testing types owned (priority order)_38]] - document - .opencode/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)_4]] - document - .opencode/agents/i-test-architect.md
-- [[i-test-architect_3]] - document - .opencode/agents/i-test-architect.md
+- [[set-model.sh]] - code - docker/scripts/set-model.sh
+- [[set-model.sh script]] - code - docker/scripts/set-model.sh
 
 ## Live Query (requires Dataview plugin)
 

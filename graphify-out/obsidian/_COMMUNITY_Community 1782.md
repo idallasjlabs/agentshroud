@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 1782
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_get_missing_returns_none()_1]] - code - gateway/tests/test_report_store.py
-- [[.test_list_filter_by_bot()]] - code - gateway/tests/test_report_store.py
-- [[.test_list_returns_metadata_without_content()]] - code - gateway/tests/test_report_store.py
-- [[.test_round_trip()]] - code - gateway/tests/test_report_store.py
-- [[.test_tags_preserved()]] - code - gateway/tests/test_report_store.py
-- [[TestSaveAndGet]] - code - gateway/tests/test_report_store.py
+- [[Layer 1 Pattern Matching]] - document - docs/security/security-architecture.md
+- [[Layer 2 Unicode Normalization]] - document - docs/security/security-architecture.md
+- [[Layer 3 Multi-Layer Decoding]] - document - docs/security/security-architecture.md
+- [[Multi-Layer Detection Strategy]] - document - docs/security/security-architecture.md
+- [[Prompt Injection Defense]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 171]]
 
 ## Top bridge nodes
-- [[TestSaveAndGet]] - degree 7, connects to 1 community
+- [[Prompt Injection Defense]] - degree 2, connects to 1 community

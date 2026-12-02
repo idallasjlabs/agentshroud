@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # Community 682
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[HERMES_INIT]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[OC_INIT]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[REPO]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[assert()_1]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[fs_6]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[os_1]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[path_6]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[read()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[readHermesMcpServers()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[runHermesInit()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[runOpenClawInit()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[stageDefaults()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[test_wire_llm_settings.js]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[writeStub()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[{ spawnSync }_1]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[11 Cron Jobs]] - document - docs/architecture/agentic-os.md
+- [[11. Automated Operations]] - document - docs/architecture/agentic-os.md
+- [[ADR-002 Default-Allow with Comprehensive Logging]] - concept - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Approval Queue (human-in-the-loop)]] - concept - docs/architecture/agentic-os.md
+- [[Blocked by default (private RFC1918 ranges)]] - image - docs/diagrams/images/diagram-05-network-topology.svg
+- [[Compliance Alignment (9 standards)]] - concept - docs/architecture/agentic-os.md
+- [[DNS Filter]] - concept - docs/architecture/system-architecture.md
+- [[Egress Monitor]] - concept - docs/architecture/system-architecture.md
+- [[Gateway ManagementControl-Plane API (v1.3.0)]] - document - docs/api/api-reference.md
+- [[InspectionResult (data entity)]] - concept - docs/data/data-dictionary.md
+- [[OpenClaw Integration Guide (v0.9.0)]] - document - docs/api/integration-guide.md
+- [[SOC Dashboard]] - document - docs/architecture/agentic-os.md
+- [[SecurityFinding (data entity)]] - concept - docs/data/data-dictionary.md
+- [[SecurityPipeline (75 modules, 7 layers)]] - concept - docs/architecture/agentic-os.md
+- [[URLAnalysisResult (data entity)]] - concept - docs/data/data-dictionary.md
+- [[egress-config.yml]] - code - docs/data/schema-documentation.md
+- [[gatewaysocrouter.py (SOC Shared Command Layer)]] - code - docs/api/api-reference.md
+- [[gatewaywebapi.py (Web control center)]] - code - docs/api/api-reference.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +33,14 @@ members: 15
 TABLE source_file, type FROM #community/Community_682
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 731]]
+- 1 edge to [[_COMMUNITY_Community 1281]]
+- 1 edge to [[_COMMUNITY_Community 778]]
+
+## Top bridge nodes
+- [[Gateway ManagementControl-Plane API (v1.3.0)]] - degree 6, connects to 2 communities
+- [[SecurityPipeline (75 modules, 7 layers)]] - degree 4, connects to 1 community
+- [[11. Automated Operations]] - degree 3, connects to 1 community

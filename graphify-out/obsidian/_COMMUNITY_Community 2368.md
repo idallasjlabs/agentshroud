@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2368
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.setup_method()_17]] - code - gateway/tests/test_outbound_filter.py
-- [[Set up test fixtures.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Upstream Hermes Gap 80534 — Peer Identity Resolved From SocketX-Forwarded-For Instead Of Bearer Token]] - concept - gateway/tests/test_a2a_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2368
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-
-## Top bridge nodes
-- [[.setup_method()_17]] - degree 3, connects to 2 communities

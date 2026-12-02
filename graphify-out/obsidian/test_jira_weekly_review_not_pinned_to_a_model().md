@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_cron_seed.py"
 type: "code"
-community: "test_hermes_cron_seed.py"
+community: "Community 462"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_cron_seedpy
+  - community/Community_462
 ---
 
 # test_jira_weekly_review_not_pinned_to_a_model()
@@ -16,4 +16,4 @@ tags:
 - [[jira-weekly-review is pure script execution (near-zero free-form generation) —…]] - `rationale_for` [EXTRACTED]
 - [[test_hermes_cron_seed.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_cron_seedpy
+#graphify/code #graphify/EXTRACTED #community/Community_462

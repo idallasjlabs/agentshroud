@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "PipelineAction"
+community: "Community 7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/Community_7
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[PipelineAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/Community_7

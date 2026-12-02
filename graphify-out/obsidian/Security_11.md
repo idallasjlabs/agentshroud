@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "skills/custom/browser-fetch/SKILL.md"
 type: "document"
-community: "[Unreleased] — feat/http-connect-proxy + feat/credential-isolation"
-location: "L971"
+community: "Community 1621"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+  - community/Community_1621
 ---
 
 # Security
 
 ## Connections
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[Browser Fetch Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+#graphify/document #graphify/EXTRACTED #community/Community_1621

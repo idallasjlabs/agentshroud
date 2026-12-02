@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 2"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_2
 ---
 
 # LedgerConfig
 
 ## Connections
-- [[dot-__init__()_93]] - `references` [EXTRACTED]
-- [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-ledger()]] - `calls` [EXTRACTED]
-- [[dot-ledger()_1]] - `calls` [EXTRACTED]
-- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[.__init__()_92]] - `references` [EXTRACTED]
+- [[.disabled_client()]] - `calls` [EXTRACTED]
+- [[.ledger()]] - `calls` [EXTRACTED]
+- [[.ledger()_1]] - `calls` [EXTRACTED]
+- [[.no_approval_client()]] - `calls` [EXTRACTED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[Data ledger configuration]] - `rationale_for` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
@@ -45,4 +45,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_2

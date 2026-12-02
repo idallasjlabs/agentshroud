@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "A2APeerTestDouble"
+community: "Community 430"
 location: "L85"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/A2APeerTestDouble
+  - graphify/INFERRED
+  - community/Community_430
 ---
 
 # trust_manager()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_142]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble
+#graphify/code #graphify/INFERRED #community/Community_430

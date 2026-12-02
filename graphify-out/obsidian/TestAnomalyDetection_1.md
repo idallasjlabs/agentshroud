@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "Community 25"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/Community_25
 ---
 
 # TestAnomalyDetection
 
 ## Connections
-- [[dot-test_high_volume_triggers_alert()]] - `method` [EXTRACTED]
-- [[dot-test_normal_volume_no_alert()]] - `method` [EXTRACTED]
-- [[dot-test_unusual_destination_flagged()]] - `method` [EXTRACTED]
+- [[.test_high_volume_triggers_alert()]] - `method` [EXTRACTED]
+- [[.test_normal_volume_no_alert()]] - `method` [EXTRACTED]
+- [[.test_unusual_destination_flagged()]] - `method` [EXTRACTED]
 - [[AlertSeverity]] - `uses` [INFERRED]
 - [[EgressChannel]] - `uses` [INFERRED]
 - [[EgressEvent]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/Community_25

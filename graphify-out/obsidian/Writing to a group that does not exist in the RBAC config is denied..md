@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "TestGroupMemoryWriteACL"
+community: "Community 1031"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestGroupMemoryWriteACL
+  - community/Community_1031
 ---
 
 # Writing to a group that does not exist in the RBAC config is denied.
 
 ## Connections
-- [[dot-test_unknown_group_write_is_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_unknown_group_write_is_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestGroupMemoryWriteACL
+#graphify/rationale #graphify/EXTRACTED #community/Community_1031

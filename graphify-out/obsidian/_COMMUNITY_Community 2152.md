@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2152
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_6]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[SKILL_56]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[Skill Test architecture (Plan stage)]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[Steps_7]] - document - .agents/skills/i-test-architect/SKILL.md
+- [[Skill sre_4]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
+- [[openclawskillsi-sreSKILL]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/browser-fetch/package.json"
 type: "code"
-community: "browser-fetch/package.json"
+community: "Community 1266"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser-fetch/packagejson
+  - community/Community_1266
 ---
 
 # scripts
@@ -15,4 +15,4 @@ tags:
 - [[browser-fetchpackage.json]] - `contains` [EXTRACTED]
 - [[test_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser-fetch/packagejson
+#graphify/code #graphify/EXTRACTED #community/Community_1266

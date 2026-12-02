@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[sec-scan.sh]] - code - scripts/testing/sec-scan.sh
-- [[sec-scan.sh script]] - code - scripts/testing/sec-scan.sh
+- [[.opencodeagentsi-kanban]] - document - .opencode/agents/i-kanban.md
+- [[Skill kanban_6]] - document - .opencode/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/init_skill.py"
 type: "rationale"
-community: "init_skill.py"
+community: "Community 1127"
 location: "L256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/init_skillpy
+  - community/Community_1127
 ---
 
 # Initialize a new skill directory with template SKILL.md. Args: skill_name: Name…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[init_skill()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/init_skillpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1127

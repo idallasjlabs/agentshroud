@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-cicd.md"
+source_file: ".agents/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 2025"
-location: "L9"
+community: "Community 559"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2025
+  - community/Community_559
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
+- [[Skill Production Safety Checklist (PROD-SAFETY)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2025
+#graphify/document #graphify/EXTRACTED #community/Community_559

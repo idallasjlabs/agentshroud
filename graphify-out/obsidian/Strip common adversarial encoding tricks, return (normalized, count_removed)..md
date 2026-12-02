@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "differential_pii_detector.py"
+community: "Community 873"
 location: "L139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/differential_pii_detectorpy
+  - community/Community_873
 ---
 
 # Strip common adversarial encoding tricks, return (normalized, count_removed).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_normalize_adversarial()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/differential_pii_detectorpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_873

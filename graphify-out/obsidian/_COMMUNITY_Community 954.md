@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 954
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_11]] - concept - docs/architecture/agentic-os.md
-- [[Athena — Knowledge Distiller_11]] - concept - docs/architecture/agentic-os.md
-- [[Atlas — Curriculum Architect_11]] - concept - docs/architecture/agentic-os.md
-- [[Daedalus — Concept Illustrator_11]] - concept - docs/architecture/agentic-os.md
-- [[Hermes — Reference Verifier (podcast agent)]] - concept - docs/architecture/agentic-os.md
-- [[Mnemosyne — Retention Engineer_11]] - concept - docs/architecture/agentic-os.md
-- [[Oracle — Feedback Analyst_11]] - concept - docs/architecture/agentic-os.md
-- [[Socrates — Dialogue Architect_11]] - concept - docs/architecture/agentic-os.md
-- [[Vulcan — Subject Matter Auditor_11]] - concept - docs/architecture/agentic-os.md
+- [[API Call Structure_3]] - document - .github/agents/i-apollo.agent.md
+- [[Apollo — Audio Systems Producer_3]] - document - .github/agents/i-apollo.agent.md
+- [[Audio Quality Settings_3]] - document - .github/agents/i-apollo.agent.md
+- [[Error Handling_4]] - document - .github/agents/i-apollo.agent.md
+- [[Input Requirements_7]] - document - .github/agents/i-apollo.agent.md
+- [[Output_3]] - document - .github/agents/i-apollo.agent.md
+- [[Primary API Text-to-Dialogue_3]] - document - .github/agents/i-apollo.agent.md
+- [[Quality Checklist_7]] - document - .github/agents/i-apollo.agent.md
+- [[Quick Mode Create Podcast API_3]] - document - .github/agents/i-apollo.agent.md
+- [[Role_31]] - document - .github/agents/i-apollo.agent.md
+- [[Script Parsing_3]] - document - .github/agents/i-apollo.agent.md
+- [[Technical Specification_3]] - document - .github/agents/i-apollo.agent.md
+- [[Voice Configuration_3]] - document - .github/agents/i-apollo.agent.md
+- [[i-apollo.agent]] - document - .github/agents/i-apollo.agent.md
 
 ## Live Query (requires Dataview plugin)
 

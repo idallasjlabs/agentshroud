@@ -1,31 +1,31 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "Community 10"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Community_10
 ---
 
 # TrustConfig
 
 ## Connections
-- [[dot-__init__()_220]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_8]] - `method` [EXTRACTED]
-- [[dot-_pipeline_with_trust()]] - `calls` [EXTRACTED]
-- [[dot-_shared_tm()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_points()]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_7]] - `calls` [EXTRACTED]
-- [[dot-test_empty_bot_list_does_not_raise()]] - `calls` [EXTRACTED]
-- [[dot-test_propagation_limited_to_max_depth()]] - `calls` [EXTRACTED]
-- [[dot-test_propagation_registers_unregistered_peer_agent()]] - `calls` [EXTRACTED]
-- [[dot-test_rate_limiting_prevents_rapid_escalation()]] - `calls` [EXTRACTED]
-- [[dot-test_single_bot_has_no_peers_and_does_not_raise()]] - `calls` [EXTRACTED]
-- [[dot-test_thresholds_populated()]] - `calls` [EXTRACTED]
-- [[dot-test_trust_escalation_attack()]] - `calls` [EXTRACTED]
-- [[dot-test_trust_level_progression()]] - `calls` [EXTRACTED]
+- [[.__init__()_218]] - `calls` [EXTRACTED]
+- [[.__post_init__()_8]] - `method` [EXTRACTED]
+- [[._pipeline_with_trust()]] - `calls` [EXTRACTED]
+- [[._shared_tm()]] - `calls` [EXTRACTED]
+- [[.test_custom_points()]] - `calls` [EXTRACTED]
+- [[.test_default_config()_7]] - `calls` [EXTRACTED]
+- [[.test_empty_bot_list_does_not_raise()]] - `calls` [EXTRACTED]
+- [[.test_propagation_limited_to_max_depth()]] - `calls` [EXTRACTED]
+- [[.test_propagation_registers_unregistered_peer_agent()]] - `calls` [EXTRACTED]
+- [[.test_rate_limiting_prevents_rapid_escalation()]] - `calls` [EXTRACTED]
+- [[.test_single_bot_has_no_peers_and_does_not_raise()]] - `calls` [EXTRACTED]
+- [[.test_thresholds_populated()]] - `calls` [EXTRACTED]
+- [[.test_trust_escalation_attack()]] - `calls` [EXTRACTED]
+- [[.test_trust_level_progression()]] - `calls` [EXTRACTED]
 - [[TestBuildFullMesh]] - `uses` [INFERRED]
 - [[TestConfig_1]] - `uses` [INFERRED]
 - [[TestGetIncidentsLimit]] - `uses` [INFERRED]
@@ -51,4 +51,4 @@ tags:
 - [[trust_manager()]] - `uses` [INFERRED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1296
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Check A — Substantive change on the losing side_2]] - document - .cursor/agents/i-ab.md
-- [[Check B — Tied to a real ticket_2]] - document - .cursor/agents/i-ab.md
-- [[Check C — Still broken at HEAD (not self-healed)_2]] - document - .cursor/agents/i-ab.md
-- [[Guardrails_12]] - document - .cursor/agents/i-ab.md
-- [[Invocation Forms_2]] - document - .cursor/agents/i-ab.md
-- [[Jira  PR Comment Format_2]] - document - .cursor/agents/i-ab.md
-- [[Role_81]] - document - .cursor/agents/i-ab.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_2]] - document - .cursor/agents/i-ab.md
-- [[Step 1 — Verify the script exists_2]] - document - .cursor/agents/i-ab.md
-- [[Step 2 — Determine the target_2]] - document - .cursor/agents/i-ab.md
-- [[Step 3 — Run the audit script_2]] - document - .cursor/agents/i-ab.md
-- [[Step 4 — Triage each finding_2]] - document - .cursor/agents/i-ab.md
-- [[Step 5 — Classify findings_2]] - document - .cursor/agents/i-ab.md
-- [[Step 6 — Output the report_2]] - document - .cursor/agents/i-ab.md
-- [[i-ab_1]] - document - .cursor/agents/i-ab.md
+- [[Constraints_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Content Requirements_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Header_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Objective_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Role_83]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Safety_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Skill Pull Request (PR) Generator_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Technical Detail_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[hermesskillsi-prSKILL]] - document - docker/config/hermes/skills/i-pr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

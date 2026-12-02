@@ -1,12 +1,12 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Security Architecture"
-location: "L280"
+community: "Community 353"
+location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/Community_353
 ---
 
 # What We Don't Protect Against
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Threat Model_16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_353

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "rationale"
-community: "EnvelopeSigner"
+community: "Community 322"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/Community_322
 ---
 
 # End-to-end through the real wiring: with the default URL, lab_search must not…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/rationale #graphify/EXTRACTED #community/Community_322

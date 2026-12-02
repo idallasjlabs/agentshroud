@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2187
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[10) CLAUDE CODE OPERATIONAL RULES]] - document - CLAUDE.md
-- [[MCP tools available]] - document - CLAUDE.md
-- [[Network-looking failures on marvin are NOT DNS until proven (owner rule, 2026-10-24)_1]] - document - CLAUDE.md
+- [[.is_high_risk_tool()]] - code - gateway/security/group_rbac.py
+- [[Return True if the tool is classified as high-risk. High-risk tools require…]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 695]]
+- 1 edge to [[_COMMUNITY_Community 395]]
 
 ## Top bridge nodes
-- [[10) CLAUDE CODE OPERATIONAL RULES]] - degree 3, connects to 1 community
+- [[.is_high_risk_tool()]] - degree 2, connects to 1 community

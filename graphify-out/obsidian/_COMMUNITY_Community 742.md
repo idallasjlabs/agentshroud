@@ -1,23 +1,30 @@
 ---
 type: community
-members: 10
+members: 17
 ---
 
 # Community 742
 
-**Members:** 10 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AWS API MCP server (official, recommended)]] - concept - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[AWS Athena MCP server]] - concept - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
-- [[Agent layer (skills, subagents, orchestration)]] - concept - .llm_settings/WORKFLOW.md
-- [[Autonomous remote dev workflows (hdev, odev)]] - concept - .llm_settings/docs/SKILLS_REFERENCE.md
-- [[Claude Code skill catalog (59 skills)]] - concept - .llm_settings/docs/SKILLS_REFERENCE.md
-- [[Configure each tool natively (no config copying)]] - rationale - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
-- [[Four-tool role hierarchy summary]] - concept - .llm_settings/docs/CONFIGURATION_SUMMARY.md
-- [[Nine-stage AI-augmented lifecycle]] - concept - .llm_settings/WORKFLOW.md
-- [[Podcast pipeline skills (atlas→socrates→…→oracle)]] - concept - .llm_settings/docs/SKILLS_REFERENCE.md
-- [[Tool comparison matrix (config format  agents  skills  hooks)]] - concept - .llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md
+- [[Follow-up (within 48 hours)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Glue Job Rollback_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Immediate (within 2 hours)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Incident Response Workflow_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Phase 1 ASSESS (Max 5 minutes)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Phase 2 COMMUNICATE (Concurrent with assess)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Phase 3 MITIGATE (Rollback First!)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Post-Incident_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Post-Mortem Template_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[RDS Rollback (Point-in-Time or Snapshot)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Role_150]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[S3 Data Rollback_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Severity Matrix_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Skill Incident Response (INCIDENT)_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Step Function Rollback_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[Zabbix Rollback_3]] - document - docker/config/openclaw/skills/i-production/SKILL.md
+- [[openclawskillsi-productionSKILL]] - document - docker/config/openclaw/skills/i-production/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +32,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_742
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 494]]
-- 1 edge to [[_COMMUNITY_Community 2180]]
-- 1 edge to [[_COMMUNITY_Community 2188]]
-- 1 edge to [[_COMMUNITY_Community 1942]]
-
-## Top bridge nodes
-- [[Claude Code skill catalog (59 skills)]] - degree 7, connects to 2 communities
-- [[AWS API MCP server (official, recommended)]] - degree 4, connects to 1 community
-- [[AWS Athena MCP server]] - degree 2, connects to 1 community

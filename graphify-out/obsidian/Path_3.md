@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "docker/config/hermes/skills/i-browser/browse.js"
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "Community 1545"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/Community_1545
 ---
 
-# Path
+# path
 
 ## Connections
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[hermesskillsi-browserbrowse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/Community_1545

@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Animation Guidelines"
+community: "Community 1456"
 location: "L259"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Animation_Guidelines
+  - community/Community_1456
 ---
 
 # Animation Guidelines
@@ -20,4 +20,4 @@ tags:
 - [[Status & Feedback Animations]] - `contains` [EXTRACTED]
 - [[Timing & Easing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Animation_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_1456

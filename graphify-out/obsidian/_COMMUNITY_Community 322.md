@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 322
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_57]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Brainstorming Session Map_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Core Discipline Frame → Structure → Generate → Validate_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Curriculum Design (with `i-atlas`)_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Decision Tree Map_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Dependencies_43]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Example FODL Pipeline Overview_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Export and Sharing Conventions_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Hierarchy Design — Outline First_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Invocation Pattern_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Knowledge Map (PKE  OKE integration)_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[MCP Tool markmap-mcp-server_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[MCP Tool xmind-generator-mcp_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markdown-to-Mindmap Conversion_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markmap Generation via MCP_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markmap Invocation Pattern_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markmap Source Format_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Outline Template_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Project Planning Map_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Role_273]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Rules_60]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[SKILL_172]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Skill Mindmap Architect (MM)_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Use Case Patterns_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Validation Checklist_21]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[When to Use Mindmaps vs Other Formats_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[XMind Generation via MCP_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[.__init__()_205]] - code - gateway/inbound_edge/facades.py
+- [[.__init__()_206]] - code - gateway/inbound_edge/facades.py
+- [[.__init__()_207]] - code - gateway/inbound_edge/facades.py
+- [[._age_hours()]] - code - gateway/inbound_edge/facades.py
+- [[._parse()]] - code - gateway/inbound_edge/facades.py
+- [[.run()_10]] - code - gateway/inbound_edge/facades.py
+- [[.run()_11]] - code - gateway/inbound_edge/facades.py
+- [[.run()_12]] - code - gateway/inbound_edge/facades.py
+- [[Any_80]] - code
+- [[End-to-end through the real wiring with the default URL, lab_search must not…]] - rationale - gateway/tests/test_edge_facades.py
+- [[HermesDelegate]] - code - gateway/inbound_edge/facades.py
+- [[LabSearch]] - code - gateway/inbound_edge/facades.py
+- [[PkeStatus]] - code - gateway/inbound_edge/facades.py
+- [[The signed descriptor says freshness per feed — a stale feed (e.g. a GitHub…]] - rationale - gateway/tests/test_edge_facades.py
+- [[datetime_8]] - code
+- [[facades.py]] - code - gateway/inbound_edge/facades.py
+- [[handler()_2]] - code - gateway/tests/test_edge_facades.py
+- [[handler()_3]] - code - gateway/tests/test_edge_facades.py
+- [[handler()_4]] - code - gateway/tests/test_edge_facades.py
+- [[handler()_5]] - code - gateway/tests/test_edge_facades.py
+- [[parametrize_25]] - code
+- [[test_delegate_wraps_task_as_untrusted_and_targets_restricted_profile()]] - code - gateway/tests/test_edge_facades.py
+- [[test_edge_facades.py]] - code - gateway/tests/test_edge_facades.py
+- [[test_lab_search_queries_fixed_endpoint_and_trims()]] - code - gateway/tests/test_edge_facades.py
+- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - code - gateway/tests/test_edge_facades.py
+- [[test_pke_status_freshness_is_none_without_dated_episodes()]] - code - gateway/tests/test_edge_facades.py
+- [[test_pke_status_reports_broken_feed_without_raising()]] - code - gateway/tests/test_edge_facades.py
+- [[test_pke_status_reports_freshness_the_descriptor_promises()]] - code - gateway/tests/test_edge_facades.py
+- [[test_pke_status_summary_and_per_feed()]] - code - gateway/tests/test_edge_facades.py
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - code - gateway/tests/test_edge_facades.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +47,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 11 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 321]]
+- 2 edges to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[Skill Mindmap Architect (MM)_7]] - degree 15, connects to 1 community
+- [[HermesDelegate]] - degree 10, connects to 4 communities
+- [[test_edge_facades.py]] - degree 17, connects to 3 communities
+- [[LabSearch]] - degree 10, connects to 3 communities
+- [[facades.py]] - degree 10, connects to 3 communities
+- [[PkeStatus]] - degree 12, connects to 2 communities

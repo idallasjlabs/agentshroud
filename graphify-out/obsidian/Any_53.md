@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "services.py"
+community: "Community 15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicespy
+  - community/Community_15
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_130]] - `references` [EXTRACTED]
-- [[dot-_describe_service()]] - `references` [EXTRACTED]
-- [[dot-_get_engine()]] - `references` [EXTRACTED]
+- [[.__init__()_129]] - `references` [EXTRACTED]
+- [[._describe_service()]] - `references` [EXTRACTED]
+- [[._get_engine()]] - `references` [EXTRACTED]
 - [[_inspect_via_socket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicespy
+#graphify/code #graphify/EXTRACTED #community/Community_15

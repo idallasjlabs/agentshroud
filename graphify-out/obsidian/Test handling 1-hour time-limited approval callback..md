@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_telegram_notify.py"
 type: "rationale"
-community: "TestEgressTelegramNotify"
+community: "Community 182"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEgressTelegramNotify
+  - community/Community_182
 ---
 
 # Test handling 1-hour time-limited approval callback.
 
 ## Connections
-- [[dot-test_handle_callback_approve_1h()]] - `rationale_for` [EXTRACTED]
+- [[.test_handle_callback_approve_1h()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify
+#graphify/rationale #graphify/EXTRACTED #community/Community_182

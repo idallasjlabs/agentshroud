@@ -1,16 +1,16 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "concept"
-community: "AgentShroud Typography Guidelines"
+community: "Community 985"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Typography_Guidelines
+  - community/Community_985
 ---
 
 # Inter Typeface (Primary)
 
 ## Connections
-- [[typography_1]] - `references` [EXTRACTED]
+- [[typography]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines
+#graphify/concept #graphify/EXTRACTED #community/Community_985

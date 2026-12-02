@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_wakeword_state/stubs/freertos/FreeRTOS.h"
+community: "Community 1572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_wakeword_state/stubs/freertos/FreeRTOSh
+  - community/Community_1572
 ---
 
 # TickType_t
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[xTaskGetTickCount()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_wakeword_state/stubs/freertos/FreeRTOSh
+#graphify/code #graphify/EXTRACTED #community/Community_1572

@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1156
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Assess severity]] - concept - docs/diagrams/images/diagram-19-incident-response.svg
-- [[Incident detected]] - concept - docs/diagrams/images/diagram-19-incident-response.svg
-- [[P1 — Critical (respond immediately; owner Isaiah Jefferson; kill switch  revoke  rotate)]] - concept - docs/diagrams/images/diagram-19-incident-response.svg
-- [[P2 — High (respond within 1 hour; restart containers, rebuild image)]] - concept - docs/diagrams/images/diagram-19-incident-response.svg
-- [[P3 — Medium (respond within 4 hours; review logs, apply config fix)]] - concept - docs/diagrams/images/diagram-19-incident-response.svg
-- [[P4 — Low (resolve in next session; fix branch + PR)]] - concept - docs/diagrams/images/diagram-19-incident-response.svg
+- [[Build Process]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Config Defaults (Baked In)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Directory Structure_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Dockerfile — Bot (OpenClaw)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Dockerfile.bot]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Image Labels (OCI)_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Pre-installed Tools_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Related Notes_22]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Scripts Copied to `usrlocalbin`]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Security Patches Applied at Build Time]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[TODO (from source)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +26,9 @@ members: 6
 TABLE source_file, type FROM #community/Community_1156
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Dockerfile.bot]] - degree 2, connects to 1 community

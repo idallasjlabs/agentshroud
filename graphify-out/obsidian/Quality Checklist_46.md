@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Community 1671"
-location: "L150"
+community: "Community 1431"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1671
+  - community/Community_1431
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1671
+#graphify/document #graphify/EXTRACTED #community/Community_1431

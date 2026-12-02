@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 430"
+community: "Community 468"
 location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/Community_468
 ---
 
 # I. Enhanced Audit & Compliance
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_430
+#graphify/document #graphify/EXTRACTED #community/Community_468

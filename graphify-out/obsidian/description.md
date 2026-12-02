@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md"
-type: "document"
-community: "ANTHROPIC_BASE_URL"
-location: "L11"
+source_file: "skills/custom/browser-fetch/skill.json"
+type: "code"
+community: "Community 900"
+location: "L4"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ANTHROPIC_BASE_URL
+  - community/Community_900
 ---
 
-# Description
+# description
 
 ## Connections
-- [[ANTHROPIC_BASE_URL_1]] - `contains` [EXTRACTED]
+- [[skill.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANTHROPIC_BASE_URL
+#graphify/code #graphify/EXTRACTED #community/Community_900

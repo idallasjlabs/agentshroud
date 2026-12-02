@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L336"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/soc/routerpy
+  - graphify/INFERRED
+  - community/Community_8
 ---
 
 # get_egress_rules()
@@ -21,4 +21,4 @@ tags:
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[source()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/INFERRED #community/Community_8

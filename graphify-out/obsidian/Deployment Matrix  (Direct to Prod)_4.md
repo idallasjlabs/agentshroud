@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-cicd.md"
+source_file: "docker/config/hermes/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 2025"
-location: "L32"
+community: "Community 289"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2025
+  - community/Community_289
 ---
 
 # Deployment Matrix  (Direct to Prod)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2025
+#graphify/document #graphify/EXTRACTED #community/Community_289

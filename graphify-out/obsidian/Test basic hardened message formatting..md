@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "DeceptionDetection"
+community: "Community 942"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DeceptionDetection
+  - community/Community_942
 ---
 
 # Test basic hardened message formatting.
 
 ## Connections
-- [[dot-test_format_hardened_message_basic()]] - `rationale_for` [EXTRACTED]
+- [[.test_format_hardened_message_basic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DeceptionDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_942

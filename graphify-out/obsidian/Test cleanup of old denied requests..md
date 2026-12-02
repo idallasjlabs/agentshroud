@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "patch"
+community: "Community 1492"
 location: "L366"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/patch
+  - community/Community_1492
 ---
 
 # Test cleanup of old denied requests.
 
 ## Connections
-- [[dot-test_cleanup_old_denied_requests()]] - `rationale_for` [EXTRACTED]
+- [[.test_cleanup_old_denied_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/patch
+#graphify/rationale #graphify/EXTRACTED #community/Community_1492

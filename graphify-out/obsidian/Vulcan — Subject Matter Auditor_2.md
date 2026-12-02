@@ -1,18 +1,18 @@
 ---
 source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
+community: "Community 1292"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Community_1292
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[dot-cursoragentsvulcan]] - `contains` [EXTRACTED]
+- [[.cursoragentsvulcan]] - `contains` [EXTRACTED]
 - [[Input Requirements_24]] - `contains` [EXTRACTED]
 - [[Output Format_39]] - `contains` [EXTRACTED]
 - [[Persona_18]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[System Prompt_18]] - `contains` [EXTRACTED]
 - [[User Prompt Template_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_1292

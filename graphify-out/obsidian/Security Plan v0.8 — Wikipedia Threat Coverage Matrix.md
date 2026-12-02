@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/v0.8/SECURITY_PLAN.md"
 type: "document"
-community: "Planning Docs Index (redteam, reviews, recovery, version buckets)"
+community: "Community 1201"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Planning_Docs_Index_redteam_reviews_recovery_version_buckets
+  - community/Community_1201
 ---
 
 # Security Plan v0.8 — Wikipedia Threat Coverage Matrix
@@ -15,4 +15,4 @@ tags:
 - [[OpenClaw Threat Model Prompt Injection, Data Exfiltration, Misconfigured Instance]] - `references` [EXTRACTED]
 - [[Security Hardening Plan Reset — Real Agent Containment v0.8]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Planning_Docs_Index_redteam_reviews_recovery_version_buckets
+#graphify/document #graphify/EXTRACTED #community/Community_1201

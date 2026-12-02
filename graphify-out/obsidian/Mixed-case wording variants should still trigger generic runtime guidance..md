@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: ".test_memory_provider_error_case_variant_is_rewritten_generic"
+community: "Community 2253"
 location: "L898"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_memory_provider_error_case_variant_is_rewritten_generic
+  - community/Community_2253
 ---
 
 # Mixed-case wording variants should still trigger generic runtime guidance.
 
 ## Connections
-- [[dot-test_memory_provider_error_case_variant_is_rewritten_generic()]] - `rationale_for` [EXTRACTED]
+- [[.test_memory_provider_error_case_variant_is_rewritten_generic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_memory_provider_error_case_variant_is_rewritten_generic
+#graphify/rationale #graphify/EXTRACTED #community/Community_2253

@@ -1,65 +1,54 @@
 ---
 type: community
-members: 52
+members: 41
 ---
 
 # Community 164
 
-**Members:** 52 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[API Key Security]] - document - docs/security/security-architecture.md
-- [[AgentShroud Security Architecture]] - document - docs/security/security-architecture.md
-- [[Approval Queue Workflow]] - document - docs/security/security-architecture.md
-- [[Architecture Diagram_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Audit Ledger (SQLite)]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
-- [[Audit Log Encryption]] - document - docs/security/security-architecture.md
-- [[Authentication and Authorization Framework]] - document - docs/security/security-architecture.md
-- [[CVE Mitigation Details]] - document - docs/security/security-architecture.md
-- [[CVE-2026-22708 AI Agent Container Escape via Prompt Injection]] - document - docs/security/security-architecture.md
-- [[CVE-2026-25253 PII Exfiltration via DNS Tunneling]] - document - docs/security/security-architecture.md
-- [[Contributing]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[DNS Filtering]] - concept - docs/project/glossary.md
-- [[Data Entry Points (All User-Controlled)]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Data Flow Control]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Defense-in-Depth]] - concept - docs/project/glossary.md
-- [[Defense-in-Depth Architecture]] - document - docs/security/security-architecture.md
-- [[Deployment Security]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Detection Locations]] - document - docs/security/security-architecture.md
-- [[Detection Patterns]] - document - docs/security/security-architecture.md
-- [[Docker Network Isolation (agentshroud-isolated)]] - concept - docs/security/SECURITY_ARCHITECTURE.md
-- [[Effectiveness Metrics]] - document - docs/security/security-architecture.md
-- [[Emergency Procedures_2]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Encryption and Cryptographic Controls]] - document - docs/security/security-architecture.md
-- [[Executive Summary_10]] - document - docs/security/security-architecture.md
-- [[For Open-Source Contributors]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Kill Switch Triggered]] - document - docs/operations/incident-response.md
-- [[Known Issues (Accepted Risks)]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Layer 1 Pattern Matching]] - document - docs/security/security-architecture.md
-- [[Layer 2 Unicode Normalization]] - document - docs/security/security-architecture.md
-- [[Layer 3 Multi-Layer Decoding]] - document - docs/security/security-architecture.md
-- [[Limitations & Residual Risks]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Memory Encryption]] - document - docs/security/security-architecture.md
-- [[Multi-Layer Detection Strategy]] - document - docs/security/security-architecture.md
-- [[P2 High Priority Incidents]] - document - docs/operations/incident-response.md
-- [[PII Detection System]] - document - docs/security/security-architecture.md
-- [[PII Leak Incident]] - document - docs/operations/incident-response.md
-- [[PII Sanitization at Gateway Boundary]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
-- [[Principle You Decide What The Agent Sees]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Project Goals_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Prompt Guard System (Module 25)]] - concept - docs/security/security-architecture.md
-- [[Prompt Injection Defense]] - document - docs/security/security-architecture.md
-- [[Prompt Injection Detected]] - document - docs/operations/incident-response.md
-- [[Quick Reference_11]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Recommended Production Setup]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Security Checklist]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Threat Model]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Transport Encryption]] - document - docs/security/security-architecture.md
-- [[Trust Level Progression]] - document - docs/security/security-architecture.md
-- [[What AgentShroud DOES NOT Protect Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[What AgentShroud Does]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[What We're Protecting Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[security-architecture]] - document - docs/security/security-architecture.md
+- [[_apply_agent_cb()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[_apply_state_cb()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[_build_ws_url()]] - code - firmware/voice-terminal/main/app_main.c
+- [[_find_canvas()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[_lvgl_flush_wait_yield()]] - code - firmware/voice-terminal/main/app_main.c
+- [[_on_tts_pcm()]] - code - firmware/voice-terminal/main/app_main.c
+- [[_on_ws_ctrl()]] - code - firmware/voice-terminal/main/app_main.c
+- [[_report_and_place_canvas()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[_state_to_emotion()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[app_main()]] - code - firmware/voice-terminal/main/app_main.c
+- [[app_main.c]] - code - firmware/voice-terminal/main/app_main.c
+- [[audio.c]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_capture_frame()]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_get_saved_volume()]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_init()]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_play()]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_preinit()]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_set_volume()]] - code - firmware/voice-terminal/main/audio.c
+- [[audio_volume_tick()]] - code - firmware/voice-terminal/main/audio.c
+- [[esp_err_t_4]] - code
+- [[esp_err_t_5]] - code
+- [[esp_event_base_t_1]] - code
+- [[face_emotion_t]] - code
+- [[lv_display_t]] - code
+- [[lv_obj_t]] - code
+- [[mainaudio.h]] - code - firmware/voice-terminal/main/audio.h
+- [[remote_log.h]] - code - firmware/voice-terminal/main/remote_log.h
+- [[ui_face.c]] - code - firmware/voice-terminal/main/ui_face.c
+- [[ui_face.h]] - code - firmware/voice-terminal/main/ui_face.h
+- [[ui_face_init()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[ui_face_set_agent()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[ui_face_set_state()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[ui_init()]] - code - firmware/voice-terminal/main/app_main.c
+- [[ui_state_t]] - code
+- [[ui_update()]] - code - firmware/voice-terminal/main/app_main.c
+- [[wakeword.h]] - code - firmware/voice-terminal/main/wakeword.h
+- [[wakeword_init()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wifi_event_handler()]] - code - firmware/voice-terminal/main/app_main.c
+- [[wifi_init()]] - code - firmware/voice-terminal/main/app_main.c
+- [[ws_client.h]] - code - firmware/voice-terminal/main/ws_client.h
+- [[ws_vg_state_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,15 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 398]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 502]]
-- 1 edge to [[_COMMUNITY_Community 1219]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 17 edges to [[_COMMUNITY_Community 173]]
+- 8 edges to [[_COMMUNITY_Community 320]]
+- 5 edges to [[_COMMUNITY_Community 618]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 1316]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[AgentShroud Security Architecture]] - degree 33, connects to 6 communities
-- [[P2 High Priority Incidents]] - degree 4, connects to 1 community
-- [[DNS Filtering]] - degree 2, connects to 1 community
+- [[app_main.c]] - degree 26, connects to 6 communities
+- [[ui_face.c]] - degree 15, connects to 2 communities
+- [[app_main()]] - degree 13, connects to 2 communities
+- [[ui_face_set_state()]] - degree 6, connects to 2 communities
+- [[remote_log.h]] - degree 4, connects to 2 communities

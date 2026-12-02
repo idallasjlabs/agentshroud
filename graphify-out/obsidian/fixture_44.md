@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "FileSandbox"
+community: "Community 30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_30
 ---
 
 # fixture
@@ -16,4 +16,4 @@ tags:
 - [[strict_config()_1]] - `references` [EXTRACTED]
 - [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/Community_30

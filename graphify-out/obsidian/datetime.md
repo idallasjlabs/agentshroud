@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "Community 177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_177
 ---
 
 # datetime
@@ -14,4 +14,4 @@ tags:
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_177

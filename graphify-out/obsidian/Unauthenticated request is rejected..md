@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "Community 115"
 location: "L115"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/Community_115
 ---
 
 # Unauthenticated request is rejected.
 
 ## Connections
-- [[dot-test_result_requires_auth()]] - `rationale_for` [EXTRACTED]
+- [[.test_result_requires_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_115

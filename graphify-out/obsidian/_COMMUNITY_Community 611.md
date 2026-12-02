@@ -1,26 +1,33 @@
 ---
 type: community
-members: 13
+members: 20
 ---
 
 # Community 611
 
-**Members:** 13 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[0. Session context]] - document - reports/upgrade-2026-09-14.md
-- [[1. Bugs found and fixed in the Sunday-upgrade tooling itself]] - document - reports/upgrade-2026-09-14.md
-- [[2. Baseline (captured before any change)]] - document - reports/upgrade-2026-09-14.md
-- [[3. Vendor version bumps]] - document - reports/upgrade-2026-09-14.md
-- [[4.1 OpenClaw 2026.9.4 — BLOCKED, root cause fully diagnosed]] - document - reports/upgrade-2026-09-14.md
-- [[4.2 Hermes v0.20.6 — BLOCKED after two real fixes landed]] - document - reports/upgrade-2026-09-14.md
-- [[5. CVE matrix updates]] - document - reports/upgrade-2026-09-14.md
-- [[6. Incident during apply exit 50, manual recovery required]] - document - reports/upgrade-2026-09-14.md
-- [[7. Apply  verify — final result PASS]] - document - reports/upgrade-2026-09-14.md
-- [[8. Post-rebuild CVE rescan]] - document - reports/upgrade-2026-09-14.md
-- [[AgentShroud Sunday Upgrade — 2026-09-14 (dev account, agentshroud-bot@marvin)]] - document - reports/upgrade-2026-09-14.md
-- [[Summary line_2]] - document - reports/upgrade-2026-09-14.md
-- [[upgrade-2026-09-14]] - document - reports/upgrade-2026-09-14.md
+- [[1. Code Audit]] - document - docs/claude-security-audit-prompt.md
+- [[2. Verify Open Findings]] - document - docs/claude-security-audit-prompt.md
+- [[3. Test Each Module]] - document - docs/claude-security-audit-prompt.md
+- [[4. Collaborator Isolation]] - document - docs/claude-security-audit-prompt.md
+- [[5. Update the Module Matrix]] - document - docs/claude-security-audit-prompt.md
+- [[Additional Security Components]] - document - docs/claude-security-audit-prompt.md
+- [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - document - docs/claude-security-audit-prompt.md
+- [[Architecture_8]] - document - docs/claude-security-audit-prompt.md
+- [[Collaborator Access Control Tests]] - document - docs/claude-security-audit-prompt.md
+- [[Context for Claude]] - document - docs/claude-security-audit-prompt.md
+- [[Fixed Findings]] - document - docs/claude-security-audit-prompt.md
+- [[Key Files to Review]] - document - docs/claude-security-audit-prompt.md
+- [[Known Findings (Blue Team Assessment + Steve Hay's Review)]] - document - docs/claude-security-audit-prompt.md
+- [[Open Findings]] - document - docs/claude-security-audit-prompt.md
+- [[Output Format_76]] - document - docs/claude-security-audit-prompt.md
+- [[Steve Hay's Specific Findings]] - document - docs/claude-security-audit-prompt.md
+- [[The 34 Security Modules]] - document - docs/claude-security-audit-prompt.md
+- [[What is AgentShroud_3]] - document - docs/claude-security-audit-prompt.md
+- [[Your Tasks]] - document - docs/claude-security-audit-prompt.md
+- [[claude-security-audit-prompt]] - document - docs/claude-security-audit-prompt.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +35,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_611
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 478]]
-
-## Top bridge nodes
-- [[AgentShroud Sunday Upgrade — 2026-09-14 (dev account, agentshroud-bot@marvin)]] - degree 11, connects to 1 community

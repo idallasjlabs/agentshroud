@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Community 1535
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_34]] - document - .omp/agents/i-sec.md
-- [[Core Principle_4]] - document - .omp/agents/i-sec.md
-- [[Layer 1 Application Security_4]] - document - .omp/agents/i-sec.md
-- [[Layer 2 Container Security_4]] - document - .omp/agents/i-sec.md
-- [[Layer 3 Network Security_4]] - document - .omp/agents/i-sec.md
-- [[Layer 4 Data Flow Security_4]] - document - .omp/agents/i-sec.md
-- [[Output Format_64]] - document - .omp/agents/i-sec.md
-- [[Review Layers_4]] - document - .omp/agents/i-sec.md
-- [[Role_173]] - document - .omp/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model_4]] - document - .omp/agents/i-sec.md
-- [[Skill Security Review (SEC)_4]] - document - .omp/agents/i-sec.md
-- [[Verification Commands_4]] - document - .omp/agents/i-sec.md
-- [[i-sec_2]] - document - .omp/agents/i-sec.md
+- [[4.1 Per-bot egress allowlist completeness]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[4.2 Per-bot trust seeding]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[4.3 Per-bot CVE triage cron health]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[4.4 Hermes SOUL.md information disclosure posture]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[4.5 Hermes dashboard TCP forwarder — binding address]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[4.6 Cross-bot session isolation (FINDING BT-H1 — FIXED IN THIS PR)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§4 — Hermes-Specific Section (NEW — first assessment)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +22,9 @@ members: 13
 TABLE source_file, type FROM #community/Community_1535
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1270]]
+
+## Top bridge nodes
+- [[§4 — Hermes-Specific Section (NEW — first assessment)]] - degree 7, connects to 1 community

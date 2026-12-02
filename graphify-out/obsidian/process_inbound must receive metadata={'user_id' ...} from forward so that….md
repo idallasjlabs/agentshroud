@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "rationale"
-community: "ForwardRequest"
+community: "Community 18"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_18
 ---
 
 # process_inbound must receive metadata={'user_id': ...} from /forward so that…
 
 ## Connections
-- [[dot-test_forward_passes_user_id_in_metadata_to_process_inbound()]] - `rationale_for` [EXTRACTED]
+- [[.test_forward_passes_user_id_in_metadata_to_process_inbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_18

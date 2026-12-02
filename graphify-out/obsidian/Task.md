@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "CronStateMonitor"
+community: "Community 84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/Community_84
 ---
 
 # Task
 
 ## Connections
-- [[dot-start()]] - `references` [EXTRACTED]
+- [[.start()]] - `references` [EXTRACTED]
 - [[app_main.c]] - `imports` [EXTRACTED]
 - [[wakeword.c]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_84

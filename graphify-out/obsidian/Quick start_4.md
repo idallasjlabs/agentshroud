@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/openai-whisper-api/SKILL.md"
+source_file: "skills/openclaw/nano-pdf/SKILL.md"
 type: "document"
-community: "OpenAI Whisper API (curl)"
-location: "L20"
+community: "Community 2043"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenAI_Whisper_API_curl
+  - community/Community_2043
 ---
 
 # Quick start
 
 ## Connections
-- [[OpenAI Whisper API (curl)]] - `contains` [EXTRACTED]
+- [[nano-pdf]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenAI_Whisper_API_curl
+#graphify/document #graphify/EXTRACTED #community/Community_2043

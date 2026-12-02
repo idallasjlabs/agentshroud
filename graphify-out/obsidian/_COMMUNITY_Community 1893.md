@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1893
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Apache License 2.0 (skill-creator)]] - document - skills/openclaw/skill-creator/license.txt
+- [[Playbook_17]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[Testing types owned (priority order)_17]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_2]] - document - .github/agents/i-data-ai-ot.agent.md
+- [[i-data-ai-ot.agent]] - document - .github/agents/i-data-ai-ot.agent.md
 
 ## Live Query (requires Dataview plugin)
 

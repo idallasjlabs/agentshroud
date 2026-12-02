@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2082
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_hermes_cron_ids_names()]] - code - docker/bots/hermes/init-config.sh
-- [[_seed_cron()]] - code - docker/bots/hermes/init-config.sh
-- [[_write_soul()]] - code - docker/bots/hermes/init-config.sh
-- [[init-config.sh]] - code - docker/bots/hermes/init-config.sh
-- [[init-config.sh script]] - code - docker/bots/hermes/init-config.sh
+- [[.agentsskillsi-kanbanSKILL]] - document - .agents/skills/i-kanban/SKILL.md
+- [[Skill kanban]] - document - .agents/skills/i-kanban/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

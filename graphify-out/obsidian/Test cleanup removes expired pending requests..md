@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_telegram_notify.py"
 type: "rationale"
-community: "TestEgressTelegramNotify"
+community: "Community 182"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEgressTelegramNotify
+  - community/Community_182
 ---
 
 # Test cleanup removes expired pending requests.
 
 ## Connections
-- [[dot-test_cleanup_expired_requests()_1]] - `rationale_for` [EXTRACTED]
+- [[.test_cleanup_expired_requests()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify
+#graphify/rationale #graphify/EXTRACTED #community/Community_182

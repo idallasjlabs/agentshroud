@@ -1,13 +1,13 @@
 ---
 source_file: "docker-compose.sidecar.yml"
 type: "document"
-community: "docker-compose.sidecar.yml — Sidecar Mode Deployment"
+community: "Community 2494"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docker-composesidecaryml__Sidecar_Mode_Deployment
+  - community/Community_2494
 ---
 
 # docker-compose.sidecar.yml — Sidecar Mode Deployment
 
-#graphify/document #graphify/EXTRACTED #community/docker-composesidecaryml__Sidecar_Mode_Deployment
+#graphify/document #graphify/EXTRACTED #community/Community_2494

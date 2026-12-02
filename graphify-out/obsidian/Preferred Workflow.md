@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)"
+community: "Community 2032"
 location: "L608"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_HOW_TO_WORK_IN_THIS_REPO_SDLC_EXPECTATIONS
+  - community/Community_2032
 ---
 
 # Preferred Workflow
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_HOW_TO_WORK_IN_THIS_REPO_SDLC_EXPECTATIONS
+#graphify/document #graphify/EXTRACTED #community/Community_2032

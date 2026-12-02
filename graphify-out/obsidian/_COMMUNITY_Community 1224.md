@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1224
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_9]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Purpose_74]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[README_79]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Related Skills_95]] - document - docker/config/openclaw/skills/i-apollo/README.md
-- [[Usage_98]] - document - docker/config/openclaw/skills/i-apollo/README.md
+- [[Alternate Compose Files]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Networks_1]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Related Notes_25]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Secrets Files]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Services]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Volumes_2]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[agentshroud (agentshroud-bot)]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[docker-compose.yml_1]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[docker-compose.yml]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[gateway (agentshroud-gateway)]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1224
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Apollo — Audio Systems Producer_9]] - degree 5, connects to 1 community

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2203
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[3. Viewing Audit Logs]] - document - docs/operations/runbook.md
-- [[Command-Line Access]] - document - docs/operations/runbook.md
-- [[Web Interface Access]] - document - docs/operations/runbook.md
+- [[.test_code_block_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that function_calls XML blocks are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[3. Viewing Audit Logs]] - degree 3, connects to 1 community
+- [[.test_code_block_filtering()]] - degree 2, connects to 1 community

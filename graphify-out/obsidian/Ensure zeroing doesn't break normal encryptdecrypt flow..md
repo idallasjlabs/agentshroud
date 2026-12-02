@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "EncryptedStore"
+community: "Community 100"
 location: "L783"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EncryptedStore
+  - community/Community_100
 ---
 
 # Ensure zeroing doesn't break normal encrypt/decrypt flow.
 
 ## Connections
-- [[dot-test_encrypt_decrypt_still_works_after_zeroing()]] - `rationale_for` [EXTRACTED]
+- [[.test_encrypt_decrypt_still_works_after_zeroing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_100

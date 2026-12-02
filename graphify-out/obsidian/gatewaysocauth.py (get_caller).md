@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "gateway/soc/auth.py (get_caller)"
+community: "Community 2715"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gateway/soc/authpy_get_caller
+  - community/Community_2715
 ---
 
 # gateway/soc/auth.py (get_caller)
 
-#graphify/code #graphify/EXTRACTED #community/gateway/soc/authpy_get_caller
+#graphify/code #graphify/EXTRACTED #community/Community_2715

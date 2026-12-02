@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/openclaw_triage.sh"
 type: "code"
-community: "openclaw_triage.sh"
+community: "Community 1776"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/openclaw_triagesh
+  - community/Community_1776
 ---
 
 # openclaw_triage.sh script
@@ -17,4 +17,4 @@ tags:
 - [[save_cmd()]] - `calls` [EXTRACTED]
 - [[save_shell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw_triagesh
+#graphify/code #graphify/EXTRACTED #community/Community_1776

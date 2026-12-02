@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "AsyncMock"
+community: "Community 27"
 location: "L486"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/AsyncMock
+  - graphify/INFERRED
+  - community/Community_27
 ---
 
 # test_egress_pending_queue_raises()
@@ -15,4 +15,4 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/INFERRED #community/Community_27

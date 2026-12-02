@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_anthropic_openai_translator.py"
 type: "code"
-community: "test_anthropic_openai_translator.py — Anthropic/OpenAI translator tests"
+community: "Community 2724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_anthropic_openai_translatorpy__Anthropic/OpenAI_translator_tests
+  - community/Community_2724
 ---
 
 # test_anthropic_openai_translator.py — Anthropic/OpenAI translator tests
 
-#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy__Anthropic/OpenAI_translator_tests
+#graphify/code #graphify/EXTRACTED #community/Community_2724

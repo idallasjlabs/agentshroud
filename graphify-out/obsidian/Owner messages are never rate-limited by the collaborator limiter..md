@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "RateLimiter"
+community: "Community 174"
 location: "L7915"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/Community_174
 ---
 
 # Owner messages are never rate-limited by the collaborator limiter.
 
 ## Connections
-- [[dot-test_owner_unaffected_by_collaborator_rate_limiter()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_unaffected_by_collaborator_rate_limiter()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RateLimiter
+#graphify/rationale #graphify/EXTRACTED #community/Community_174

@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec-defense/SKILL.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 646"
+community: "Community 334"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_646
+  - community/Community_334
 ---
 
 # AgentShroud Blue Team Security Auditor
 
 ## Connections
 - [[Audit Procedure_6]] - `contains` [EXTRACTED]
-- [[Critical Rules_19]] - `contains` [EXTRACTED]
-- [[Infrastructure_13]] - `contains` [EXTRACTED]
+- [[Critical Rules_8]] - `contains` [EXTRACTED]
+- [[Infrastructure_6]] - `contains` [EXTRACTED]
 - [[Methodology_6]] - `contains` [EXTRACTED]
-- [[Output Format_94]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[SKILL_124]] - `contains` [EXTRACTED]
+- [[Output Format_72]] - `contains` [EXTRACTED]
+- [[agentshroud-blueteamSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_646
+#graphify/document #graphify/EXTRACTED #community/Community_334

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "Community 57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/Community_57
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/Community_57

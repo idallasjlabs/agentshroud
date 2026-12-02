@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 7"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_7
 ---
 
 # replacer()
 
 ## Connections
-- [[dot-decode_hex()]] - `contains` [EXTRACTED]
+- [[.decode_hex()]] - `contains` [EXTRACTED]
 - [[DecodedLayer]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/Community_7

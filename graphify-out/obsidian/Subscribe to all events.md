@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "make_event"
+community: "Community 1"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_1
 ---
 
 # Subscribe to all events
 
 ## Connections
-- [[dot-subscribe()]] - `rationale_for` [EXTRACTED]
+- [[.subscribe()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/make_event
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

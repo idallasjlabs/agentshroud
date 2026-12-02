@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md"
 type: "document"
-community: "SSH Proxy Errors"
+community: "Community 1395"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSH_Proxy_Errors
+  - community/Community_1395
 ---
 
 # SSH Proxy Errors
@@ -20,4 +20,4 @@ tags:
 - [[SSH Proxy Errors]] - `contains` [EXTRACTED]
 - [[Session Duration Exceeded]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SSH_Proxy_Errors
+#graphify/document #graphify/EXTRACTED #community/Community_1395

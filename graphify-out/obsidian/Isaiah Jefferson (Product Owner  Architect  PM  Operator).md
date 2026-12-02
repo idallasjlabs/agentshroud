@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-21-team-structure.svg"
 type: "concept"
-community: "Claude Code (claude-sonnet-4-6) — Lead Engineer / Primary Developer"
+community: "Community 1303"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code_claude-sonnet-4-6__Lead_Engineer_/_Primary_Developer
+  - community/Community_1303
 ---
 
 # Isaiah Jefferson (Product Owner / Architect / PM / Operator)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Bot (@agentshroud_bot) — Autonomous Agent (Prod)]] - `calls` [EXTRACTED]
 - [[Claude Code (claude-sonnet-4-6) — Lead Engineer  Primary Developer]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code_claude-sonnet-4-6__Lead_Engineer_/_Primary_Developer
+#graphify/concept #graphify/EXTRACTED #community/Community_1303

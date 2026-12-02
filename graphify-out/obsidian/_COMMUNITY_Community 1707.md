@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1707
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[i-scrum SKILL]] - document - docker/config/hermes/skills/i-scrum/SKILL.md
+- [[Purpose_147]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[Related Skills_77]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[System Audit Documentation_1]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[Usage_87]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[openclawskillsi-sadREADME]] - document - docker/config/openclaw/skills/i-sad/README.md
 
 ## Live Query (requires Dataview plugin)
 

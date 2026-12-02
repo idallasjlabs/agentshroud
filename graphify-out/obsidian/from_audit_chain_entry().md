@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "Severity"
+community: "Community 101"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/Community_101
 ---
 
 # from_audit_chain_entry()
 
 ## Connections
-- [[dot-severity()]] - `indirect_call` [INFERRED]
+- [[.severity()]] - `indirect_call` [INFERRED]
 - [[Any_36]] - `references` [EXTRACTED]
 - [[Convert AuditEvent (from AuditStore) to SecurityEvent. AuditEvent fields…]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[event_adapter.py]] - `contains` [EXTRACTED]
 - [[timestamp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/Community_101

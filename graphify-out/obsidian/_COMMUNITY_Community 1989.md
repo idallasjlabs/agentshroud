@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1989
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[06-operations]] - document - docs/diagrams/06-operations.md
-- [[18. Runbook  Decision Tree — On-Call Logic]] - document - docs/diagrams/06-operations.md
-- [[19. Incident Response Flow — Severity & Escalation]] - document - docs/diagrams/06-operations.md
-- [[20. Monitoring & Observability Map]] - document - docs/diagrams/06-operations.md
-- [[AgentShroud — Operations & Reliability Diagrams]] - document - docs/diagrams/06-operations.md
-- [[Incident Response Flow — Severity & Escalation]] - concept - docs/diagrams/06-operations.md
-- [[Monitoring & Observability Map]] - concept - docs/diagrams/06-operations.md
-- [[Runbook  Decision Tree — On-Call Logic]] - concept - docs/diagrams/06-operations.md
+- [[._time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_performance()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that filtering performance is acceptable.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +20,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 393]]
-- 1 edge to [[_COMMUNITY_Community 466]]
+- 2 edges to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[06-operations]] - degree 5, connects to 1 community
-- [[Incident Response Flow — Severity & Escalation]] - degree 3, connects to 1 community
-- [[Runbook  Decision Tree — On-Call Logic]] - degree 3, connects to 1 community
+- [[.test_performance()]] - degree 3, connects to 1 community
+- [[._time_one_filter()]] - degree 2, connects to 1 community

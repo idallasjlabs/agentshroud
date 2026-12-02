@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 757
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_51]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Core Discipline Red → Green → Refactor_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Glue Job Logic  →  test transformations outside Spark_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Python  Boto3  AWS  →  `moto`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Role_250]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Rules_53]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[SKILL_130]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Skill Test-Driven Development (TDD)_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Stack-Specific Testing Patterns_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Step Function Input Validation_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Test Structure_13]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Zabbix API  →  `unittest.mock`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[.test_adds_connection_close_when_absent()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_forces_connection_close_on_plain_request()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_host_header_match_is_case_insensitive()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_output_after_client_half_close_reaches_client()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_preserves_other_headers_and_order()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_rewrites_host_header_to_target()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[.test_websocket_upgrade_keeps_connection_header_untouched()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[A WebSocket upgrade MUST keep Connection Upgrade (not close) or the handshake…]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
+- [[Forcing Connection close makes every request single-shot per TCP connection,…]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
+- [[TestDockerProxyRelayHalfClose]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[TestRewriteRequestHeaders]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[Tests for the Hermes dashboard bridge's HTTP header rewrite (2026-07 502400…]] - rationale - gateway/tests/test_hermes_dashboard_bridge.py
+- [[bridge_module()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[fixture_5]] - code
+- [[relay_module()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[scenario()]] - code - gateway/tests/test_hermes_dashboard_bridge.py
+- [[test_hermes_dashboard_bridge.py]] - code - gateway/tests/test_hermes_dashboard_bridge.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 1092]]
 
 ## Top bridge nodes
-- [[Skill Test-Driven Development (TDD)_6]] - degree 8, connects to 1 community
+- [[scenario()]] - degree 2, connects to 1 community

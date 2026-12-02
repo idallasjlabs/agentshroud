@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "Community 10"
+community: "Community 8"
 location: "L2266"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_8
 ---
 
 # Inbound MCP Edge state for the Command Center; ``enabled: false`` when off.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_edge_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

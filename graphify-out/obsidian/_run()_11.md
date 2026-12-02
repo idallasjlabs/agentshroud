@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 48"
 location: "L210"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/discover_upstream_versionspy
+  - community/Community_48
 ---
 
 # _run()
@@ -15,4 +15,4 @@ tags:
 - [[_call_with_deadline()]] - `indirect_call` [INFERRED]
 - [[fn()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy
+#graphify/code #graphify/INFERRED #community/Community_48

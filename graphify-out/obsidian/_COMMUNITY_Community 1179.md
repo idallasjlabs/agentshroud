@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1179
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_3]] - document - .cursor/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_2]] - document - .cursor/agents/atlas.md
-- [[Coverage Types_2]] - document - .cursor/agents/atlas.md
-- [[Episode Closing_2]] - document - .cursor/agents/atlas.md
-- [[Exam Weight Integration_2]] - document - .cursor/agents/atlas.md
-- [[Gleim Unit Mapping_2]] - document - .cursor/agents/atlas.md
-- [[Input Requirements_22]] - document - .cursor/agents/atlas.md
-- [[Mandatory Acronym Expansion_2]] - document - .cursor/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_2]] - document - .cursor/agents/atlas.md
-- [[Output Format_30]] - document - .cursor/agents/atlas.md
-- [[Persona_17]] - document - .cursor/agents/atlas.md
-- [[Quality Checklist_20]] - document - .cursor/agents/atlas.md
-- [[Role_78]] - document - .cursor/agents/atlas.md
-- [[System Prompt_17]] - document - .cursor/agents/atlas.md
-- [[User Prompt Template_9]] - document - .cursor/agents/atlas.md
-- [[User Prompt Template — OKE Channel_2]] - document - .cursor/agents/atlas.md
-- [[atlas_1]] - document - .cursor/agents/atlas.md
+- [[Conditional memory writes (memoryYYYY-MM-DD.md, MEMORY.md)]] - concept - skills/openclaw/healthcheck/SKILL.md
+- [[Stable-named cron scheduling for periodic audits]] - concept - skills/openclaw/healthcheck/SKILL.md
+- [[gh CLI (GitHub)]] - concept - skills/openclaw/github/SKILL.md
+- [[gh-issues Claims File (dedup tracking)]] - concept - skills/openclaw/gh-issues/SKILL.md
+- [[gh-issues Cursor File (cron sequential tracking)]] - concept - skills/openclaw/gh-issues/SKILL.md
+- [[gh-issues PR Review Handler (Phase 6)]] - concept - skills/openclaw/gh-issues/SKILL.md
+- [[gh-issues Sub-agent Spawn (Phase 5)]] - concept - skills/openclaw/gh-issues/SKILL.md
+- [[gh-issuesSKILL]] - document - skills/openclaw/gh-issues/SKILL.md
+- [[githubSKILL]] - document - skills/openclaw/github/SKILL.md
+- [[healthcheckSKILL]] - document - skills/openclaw/healthcheck/SKILL.md
+- [[openclaw security audit command family]] - concept - skills/openclaw/healthcheck/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,14 @@ members: 17
 TABLE source_file, type FROM #community/Community_1179
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 533]]
+- 1 edge to [[_COMMUNITY_Community 719]]
+- 1 edge to [[_COMMUNITY_Community 955]]
+- 1 edge to [[_COMMUNITY_Community 674]]
+
+## Top bridge nodes
+- [[gh-issuesSKILL]] - degree 7, connects to 2 communities
+- [[githubSKILL]] - degree 4, connects to 2 communities
+- [[healthcheckSKILL]] - degree 4, connects to 1 community

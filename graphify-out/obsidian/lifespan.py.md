@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_0
 ---
 
 # lifespan.py
@@ -129,13 +129,11 @@ tags:
 - [[preferred_scan_binary()]] - `imports` [EXTRACTED]
 - [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
 - [[proxy.py]] - `imports_from` [EXTRACTED]
-- [[read_secret()]] - `imports` [EXTRACTED]
 - [[resolve_config_path()]] - `imports` [EXTRACTED]
 - [[resolve_enforcement_mode()]] - `imports` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
 - [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
 - [[scan_bytes()]] - `imports` [EXTRACTED]
-- [[secrets.py]] - `imports_from` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[setup_resource_guard()]] - `imports` [EXTRACTED]
 - [[start_dns_forwarder()]] - `imports` [EXTRACTED]
@@ -150,4 +148,4 @@ tags:
 - [[web_config.py_2]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_0

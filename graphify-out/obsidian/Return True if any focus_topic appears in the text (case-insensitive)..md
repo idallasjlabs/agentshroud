@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "telegram_proxy.py"
+community: "Community 13"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Community_13
 ---
 
 # Return True if any focus_topic appears in the text (case-insensitive).
 
 ## Connections
-- [[dot-matches_topic()]] - `rationale_for` [EXTRACTED]
+- [[.matches_topic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/Community_13

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # test_forward_to_agent_unexpected_error()
@@ -16,8 +16,8 @@ tags:
 - [[ForwardError]] - `uses` [INFERRED]
 - [[Test forwarding handles unexpected exceptions]] - `rationale_for` [EXTRACTED]
 - [[asyncio_58]] - `references` [EXTRACTED]
-- [[mock_post()_9]] - `contains` [EXTRACTED]
 - [[mock_post()_8]] - `indirect_call` [INFERRED]
+- [[mock_post()_9]] - `contains` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

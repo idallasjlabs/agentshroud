@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestConcurrency"
+community: "Community 135"
 location: "L257"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestConcurrency
+  - community/Community_135
 ---
 
 # Concurrent alert dispatch shouldn't lose or corrupt alerts.
 
 ## Connections
-- [[dot-test_alert_dispatcher_concurrent_dispatch()]] - `rationale_for` [EXTRACTED]
+- [[.test_alert_dispatcher_concurrent_dispatch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestConcurrency
+#graphify/rationale #graphify/EXTRACTED #community/Community_135

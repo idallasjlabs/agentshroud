@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/deployment-mode.sh"
 type: "code"
-community: "Community 2041"
-location: "L49"
+community: "Community 902"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2041
+  - community/Community_902
 ---
 
 # deployment_up_flags()
@@ -15,4 +15,4 @@ tags:
 - [[deployment-mode.sh]] - `defines` [EXTRACTED]
 - [[deployment_runs_local_agents()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2041
+#graphify/code #graphify/EXTRACTED #community/Community_902

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: "AuditExporter"
+community: "Community 433"
 location: "L222"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditExporter
+  - community/Community_433
 ---
 
 # Export events in JSON-LD format with security ontology.
 
 ## Connections
-- [[dot-_export_jsonld()]] - `rationale_for` [EXTRACTED]
+- [[._export_jsonld()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditExporter
+#graphify/rationale #graphify/EXTRACTED #community/Community_433

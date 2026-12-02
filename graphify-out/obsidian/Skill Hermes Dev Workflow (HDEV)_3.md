@@ -1,25 +1,25 @@
 ---
-source_file: ".github/agents/i-hdev.agent.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 824"
-location: "L11"
+community: "Community 472"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/Community_472
 ---
 
 # Skill: Hermes Dev Workflow (HDEV)
 
 ## Connections
-- [[Guardrails_19]] - `contains` [EXTRACTED]
-- [[Invocation_11]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-hdev]] - `contains` [EXTRACTED]
+- [[Guardrails_30]] - `contains` [EXTRACTED]
+- [[Invocation_14]] - `contains` [EXTRACTED]
 - [[Jira ticket — every development batch gets one_6]] - `contains` [EXTRACTED]
 - [[Mode A — Single task_6]] - `contains` [EXTRACTED]
 - [[Mode B — Comprehensive review sweep_8]] - `contains` [EXTRACTED]
 - [[Reviewers and fixer available to you_6]] - `contains` [EXTRACTED]
-- [[Role_123]] - `contains` [EXTRACTED]
+- [[Role_209]] - `contains` [EXTRACTED]
 - [[Tools you have for this workflow_6]] - `contains` [EXTRACTED]
-- [[i-hdev.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/Community_472

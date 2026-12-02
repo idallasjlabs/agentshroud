@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 5"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_5
 ---
 
 # _get_rbac_manager()
 
 ## Connections
-- [[dot-test_get_rbac_manager_builds_real_manager()]] - `calls` [EXTRACTED]
+- [[.test_get_rbac_manager_builds_real_manager()]] - `calls` [EXTRACTED]
 - [[RBACConfig]] - `calls` [EXTRACTED]
 - [[RBACManager]] - `calls` [EXTRACTED]
 - [[_resolve_caller()]] - `calls` [EXTRACTED]
 - [[socauth.py]] - `contains` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_5

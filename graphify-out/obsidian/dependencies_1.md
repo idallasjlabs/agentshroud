@@ -1,18 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/skill.json"
-type: "code"
-community: "skill.json"
-location: "L40"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+type: "document"
+community: "Community 127"
+location: "L246"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/skilljson
+  - community/Community_127
 ---
 
-# dependencies
+# Dependencies
 
 ## Connections
-- [[playwright]] - `contains` [EXTRACTED]
-- [[skill.json]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skilljson
+#graphify/document #graphify/EXTRACTED #community/Community_127

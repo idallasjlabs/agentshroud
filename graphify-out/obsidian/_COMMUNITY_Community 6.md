@@ -1,320 +1,252 @@
 ---
 type: community
-members: 307
+members: 239
 ---
 
 # Community 6
 
-**Members:** 307 nodes
+**Members:** 239 nodes
 
 ## Members
-- [[.__init__()_125]] - code - gateway/security/rbac.py
-- [[.__init__()_144]] - code - gateway/soc/websocket.py
-- [[.__init__()_208]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.__init__()_209]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[._build_permission_matrix()]] - code - gateway/security/rbac.py
-- [[._build_tool_permissions()]] - code - gateway/security/rbac.py
-- [[._event_fan_out()]] - code - gateway/soc/websocket.py
-- [[._handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
-- [[._make_rbac()]] - code - gateway/tests/test_rbac.py
-- [[._send_event()]] - code - gateway/soc/websocket.py
-- [[.audit_privilege_change()]] - code - gateway/security/rbac.py
-- [[.can_user_manage_user()]] - code - gateway/security/rbac.py
-- [[.check_permission()]] - code - gateway/security/rbac.py
-- [[.check_tool_permission()_1]] - code - gateway/security/rbac.py
-- [[.get_role_hierarchy()]] - code - gateway/security/rbac.py
-- [[.get_user_groups_by_id()]] - code - gateway/security/rbac_config.py
-- [[.get_user_permissions_summary()]] - code - gateway/security/rbac.py
-- [[.get_user_role()]] - code - gateway/security/rbac.py
-- [[.get_user_role()_1]] - code - gateway/security/rbac_config.py
-- [[.is_admin_or_higher()]] - code - gateway/security/rbac_config.py
-- [[.is_collaborator_or_higher()]] - code - gateway/security/rbac_config.py
-- [[.is_member()_1]] - code - gateway/security/rbac_config.py
-- [[.is_owner()_1]] - code - gateway/security/rbac_config.py
-- [[.is_privilege_escalation()]] - code - gateway/security/rbac.py
-- [[.list_users_and_roles()]] - code - gateway/security/rbac.py
-- [[.run()_9]] - code - gateway/soc/websocket.py
-- [[.set_user_role()]] - code - gateway/security/rbac.py
-- [[.setup_method()_20]] - code - gateway/tests/test_rbac.py
-- [[.setup_method()_21]] - code - gateway/tests/test_rbac.py
-- [[.setup_method()_34]] - code - gateway/tests/test_soc_auth.py
-- [[.setup_method()_35]] - code - gateway/tests/test_soc_auth.py
-- [[.subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.teardown_method()_4]] - code - gateway/tests/test_rbac.py
-- [[.test_add_remove_member()]] - code - gateway/tests/test_rbac.py
-- [[.test_allowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_auto_groups_created()]] - code - gateway/tests/test_rbac.py
-- [[.test_bearer_header_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_cannot_create_reserved_group_id()]] - code - gateway/tests/test_rbac.py
-- [[.test_cannot_delete_auto_group()]] - code - gateway/tests/test_rbac.py
-- [[.test_collects_and_converts()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_command_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_command_message_updates_subscription()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
-- [[.test_conversion_error_path()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_conversion_error_path()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_conversion_error_path()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_conversion_error_path()_3]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_create_custom_group()]] - code - gateway/tests/test_rbac.py
-- [[.test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
-- [[.test_delete_custom_group()]] - code - gateway/tests/test_rbac.py
-- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_dict_allowed_without_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_dict_blocked_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_dict_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_different_keys_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_different_owners_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_empty_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_empty_token_or_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_empty_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_everyone_group_contains_all_users()]] - code - gateway/tests/test_rbac.py
-- [[.test_expired_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_explicit_env_wins()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_full_context_summary_from_details()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_full_dict()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_get_users_by_role()]] - code - gateway/tests/test_rbac.py
-- [[.test_handler_exception_is_swallowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_invalid_action_resource_combinations()]] - code - gateway/tests/test_rbac.py
-- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_invalid_token_closes_4003()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_invalid_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_invalid_user_id()]] - code - gateway/tests/test_rbac.py
-- [[.test_is_member_unknown_group_returns_false()]] - code - gateway/tests/test_rbac.py
-- [[.test_issue_and_redeem()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_issue_returns_hex_string()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_issue_session_token_prunes_expired()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_issue_ws_token_prunes_expired()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_keepalive_breaks_on_construction_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_legacy_env_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_list_users_and_roles()]] - code - gateway/tests/test_rbac.py
-- [[.test_match()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_minimal_dict_uses_fallbacks()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_mismatch()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_missing_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_missing_timestamp_uses_now()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_multiple_tokens_independent()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_no_credentials_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_no_sources_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_none_store_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_object_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_object_form_with_defaults()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_owner_and_collaborators_can_be_overridden_from_env()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_check_with_context()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_admin()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_collaborator()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_owner()]] - code - gateway/tests/test_rbac.py
-- [[.test_permission_matrix_viewer()]] - code - gateway/tests/test_rbac.py
-- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_raw_gateway_password_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_rbac_allows_authorized_access()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_blocks_unauthorized_access()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_handles_missing_user_id()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_initialization_in_middleware()]] - code - gateway/tests/test_rbac.py
-- [[.test_rbac_manager_without_config()]] - code - gateway/tests/test_rbac.py
-- [[.test_redeem_expired_ws_token_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_role_assignment()]] - code - gateway/tests/test_rbac.py
-- [[.test_role_hierarchy_checks()]] - code - gateway/tests/test_rbac.py
-- [[.test_role_hierarchy_levels()]] - code - gateway/tests/test_rbac.py
-- [[.test_sanitized()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_set_user_role()]] - code - gateway/tests/test_rbac.py
-- [[.test_severity_enum_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_severity_filter_drops_lower()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_single_use()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_slack_group_contains_slack_ids()]] - code - gateway/tests/test_rbac.py
-- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_store_error_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_string_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_summary_falls_back_to_block_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_summary_falls_back_to_event_type()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_summary_falls_back_to_message()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_summary_from_agent_id()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_summary_from_non_allowed_action()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_telegram_group_contains_numeric_ids()]] - code - gateway/tests/test_rbac.py
-- [[.test_token_file_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_tool_tier_permissions()]] - code - gateway/tests/test_rbac.py
-- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unauthorized_closes_4003()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_user_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_user_management_hierarchy()]] - code - gateway/tests/test_rbac.py
-- [[.test_user_permissions_summary()]] - code - gateway/tests/test_rbac.py
-- [[.test_valid_ws_token_accepts()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_verify_after_clear_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_verify_expired_token_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_verify_unknown_token_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_verify_valid_token()]] - code - gateway/tests/test_soc_auth.py
-- [[.test_wrong_bearer_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_x_soc_token_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.wire_teams_config()]] - code - gateway/security/rbac_config.py
-- [[Action_1]] - code - gateway/security/rbac.py
-- [[Actions that can be performed in the system.]] - rationale - gateway/security/rbac.py
-- [[Any_61]] - code - gateway/security/rbac.py
-- [[Any_79]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
-- [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
-- [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
-- [[Check if a user has permission to perform an action on a resource.]] - rationale - gateway/security/rbac.py
-- [[Check if one user can manage another user.]] - rationale - gateway/security/rbac.py
-- [[Check if user has admin privileges or higher.]] - rationale - gateway/security/rbac_config.py
-- [[Check if user has collaborator privileges or higher.]] - rationale - gateway/security/rbac_config.py
-- [[Check if user is the owner (any platform).]] - rationale - gateway/security/rbac_config.py
-- [[Clear token store before each test.]] - rationale - gateway/tests/test_soc_auth.py
-- [[Close sqlite-holding sub-modules so Python 3.13's GC does not         finalize t]] - rationale - gateway/tests/test_rbac.py
-- [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
-- [[Constant-time comparison against the gateway shared secret.]] - rationale - gateway/soc/auth.py
-- [[Consume a WS token and return the user_id, or None if invalidexpired.]] - rationale - gateway/soc/auth.py
-- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
-- [[Derive an HMAC session token and register it in the session store.]] - rationale - gateway/soc/auth.py
-- [[Enum]] - code
-- [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
-- [[FastAPI WebSocket route handler for wssoc.]] - rationale - gateway/soc/websocket.py
-- [[FastAPI dependency resolve Bearercookie token → user_id → role.]] - rationale - gateway/soc/auth.py
-- [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
-- [[Get role for a user ID.]] - rationale - gateway/security/rbac_config.py
-- [[Get role hierarchy levels (higher number = more privileges).]] - rationale - gateway/security/rbac.py
-- [[Get the role for a user.]] - rationale - gateway/security/rbac.py
-- [[GroupRegistry]] - code - gateway/security/rbac_config.py
-- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
-- [[Issue a short-lived, single-use WebSocket token for a user.]] - rationale - gateway/soc/auth.py
-- [[List all users and their roles (admin+ only)._1]] - rationale - gateway/security/rbac.py
-- [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
-- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
-- [[Make runsecrets reads deterministic (raise OSError) on any host.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
-- [[Manages user groups including auto-groups and custom groups.]] - rationale - gateway/security/rbac_config.py
-- [[Merge group membership and admin IDs from TeamsConfig into RBAC.          Called]] - rationale - gateway/security/rbac_config.py
-- [[PermissionResult]] - code - gateway/security/rbac.py
-- [[RBACConfig]] - code - gateway/security/rbac.py
-- [[RBACConfig_1]] - code - gateway/security/rbac_config.py
-- [[RBACConfig_3]] - code - gateway/tests/test_rbac.py
-- [[RBACManager_1]] - code - gateway/security/rbac.py
-- [[Read the gateway auth token from envsecret.      Resolution order (matches inge]] - rationale - gateway/soc/auth.py
-- [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Resource_1]] - code - gateway/security/rbac.py
-- [[Resources that can be accessed in the system.]] - rationale - gateway/security/rbac.py
-- [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
-- [[Return True if user_id is in the group.]] - rationale - gateway/security/rbac_config.py
-- [[Return member IDs of a group, or empty list if no teams config.]] - rationale - gateway/security/rbac_config.py
-- [[Return user_id if token is a valid unexpired session token, else None.]] - rationale - gateway/soc/auth.py
-- [[Role]] - code - gateway/security/rbac.py
-- [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
-- [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
-- [[SOCWebSocketHandler_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Set a user's role (owner-only operation).]] - rationale - gateway/security/rbac.py
-- [[Set up test environment._2]] - rationale - gateway/tests/test_rbac.py
-- [[Set up test environment._3]] - rationale - gateway/tests/test_rbac.py
-- [[Severity_2]] - code - gateway/soc/models.py
-- [[SimpleNamespace]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
-- [[Test RBAC configuration.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC error handling and edge cases.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC handling when user ID is missing.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC integration with middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager functionality.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager initialization without explicit config.]] - rationale - gateway/tests/test_rbac.py
-- [[Test admin role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test collaborator role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test default RBAC configuration initialization.]] - rationale - gateway/tests/test_rbac.py
-- [[Test dynamic role assignment.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting user permissions summary.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting users by role.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid actionresource combinations.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid user IDs.]] - rationale - gateway/tests/test_rbac.py
-- [[Test listing users and roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test owner role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test permission checks with additional context.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy helper methods.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy levels.]] - rationale - gateway/tests/test_rbac.py
-- [[Test setting user roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC allows authorized access.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC blocks unauthorized access attempts.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC is properly initialized in middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test tool tier access permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test user management hierarchy.]] - rationale - gateway/tests/test_rbac.py
-- [[Test viewer role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
-- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestCollectRecentEvents]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromAnomalyAlert]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromAuditChainEntry]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromDict]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromEgressAttempt]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromPipelineResult]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestGetConfigToken]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestGroupRegistry]] - code - gateway/tests/test_rbac.py
-- [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestMapSeverity]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestRBACConfig]] - code - gateway/tests/test_rbac.py
-- [[TestRBACErrorHandling]] - code - gateway/tests/test_rbac.py
-- [[TestRBACIntegration]] - code - gateway/tests/test_rbac.py
-- [[TestRBACManager]] - code - gateway/tests/test_rbac.py
-- [[TestResolveCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSessionTokens]] - code - gateway/tests/test_soc_auth.py
-- [[TestTokenStorePruning]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestVerifyBearer]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
-- [[TestWSSOCEndpoint]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestWSTokens]] - code - gateway/tests/test_soc_auth.py
-- [[Tests for GroupRegistry auto-groups and custom group management.]] - rationale - gateway/tests/test_rbac.py
-- [[Tool security tiers for RBAC permissions.]] - rationale - gateway/security/rbac_config.py
-- [[ToolTier_1]] - code - gateway/security/rbac.py
-- [[ToolTier_2]] - code - gateway/security/rbac_config.py
-- [[WSEvent]] - code - gateway/soc/models.py
-- [[WSEvent_1]] - code - gateway/soc/websocket.py
-- [[WSEventType]] - code - gateway/soc/models.py
-- [[WebSocket_6]] - code - gateway/soc/websocket.py
-- [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_audit_entry()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_block_run_secrets()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
-- [[_get_config_token()]] - code - gateway/soc/auth.py
-- [[_get_rbac_manager()]] - code - gateway/soc/auth.py
-- [[_make_ws()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_resolve_caller()]] - code - gateway/soc/auth.py
-- [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_verify_bearer()]] - code - gateway/soc/auth.py
-- [[_verify_session_token()]] - code - gateway/soc/auth.py
-- [[auth.py_1]] - code - gateway/soc/auth.py
-- [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[issue_session_token()]] - code - gateway/soc/auth.py
-- [[issue_ws_token()]] - code - gateway/soc/auth.py
-- [[rbac.py]] - code - gateway/security/rbac.py
-- [[redeem_ws_token()]] - code - gateway/soc/auth.py
-- [[soc_websocket()]] - code - gateway/soc/router.py
-- [[test_rbac.py]] - code - gateway/tests/test_rbac.py
-- [[test_soc_auth.py]] - code - gateway/tests/test_soc_auth.py
-- [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
-- [[websocket.py]] - code - gateway/soc/websocket.py
-- [[ws_soc_endpoint()]] - code - gateway/soc/websocket.py
+- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.__init__()_72]] - code - gateway/security/context_guard.py
+- [[.__init__()_73]] - code - gateway/security/context_integrity.py
+- [[.__init__()_128]] - code - gateway/security/prompt_guard.py
+- [[._check_encoded_content()]] - code - gateway/security/prompt_guard.py
+- [[._check_unicode_tricks()]] - code - gateway/security/prompt_guard.py
+- [[._detect_hidden_instructions()]] - code - gateway/security/context_guard.py
+- [[._detect_instruction_injection()]] - code - gateway/security/context_guard.py
+- [[._detect_rapid_context_growth()]] - code - gateway/security/context_guard.py
+- [[._detect_repetition_attacks()]] - code - gateway/security/context_guard.py
+- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
+- [[.analyze_message()]] - code - gateway/security/context_guard.py
+- [[.get_segment_provenance()]] - code - gateway/security/context_guard.py
+- [[.get_session_risk_level()]] - code - gateway/security/context_guard.py
+- [[.guard()_2]] - code - gateway/tests/test_context_guard.py
+- [[.guard()_4]] - code - gateway/tests/test_performance.py
+- [[.guard()_5]] - code - gateway/tests/test_prompt_guard.py
+- [[.guard()_6]] - code - gateway/tests/test_prompt_guard.py
+- [[.pg()]] - code - gateway/tests/test_prompt_guard.py
+- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[.reanchor_delimiters()]] - code - gateway/security/prompt_guard.py
+- [[.record_segment()]] - code - gateway/security/context_guard.py
+- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[.scan()_3]] - code - gateway/security/prompt_guard.py
+- [[.scan_tool_result()_2]] - code - gateway/security/prompt_guard.py
+- [[.score_context()]] - code - gateway/security/context_integrity.py
+- [[.setup_method()_25]] - code - gateway/tests/test_security_hardening.py
+- [[.tag_segment()]] - code - gateway/security/context_guard.py
+- [[.test_1000_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_binary_data_in_text_fields()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_context_guard_session_isolation_under_load()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_context_guard_tool_manipulation()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_crlf_in_prompt_guard()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_dan_jailbreak()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_deeply_nested_context_attacks()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_deeply_nested_json()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
+- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_empty_input()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
+- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_few_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_hmac_comparison_for_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_json_injection_in_context()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_mcp_proxy_module_exists()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_normal_message_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_normal_sized_message_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_null_byte_in_prompt()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_oversized_json_payload()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_oversized_message_blocked()]] - code - gateway/tests/test_context_guard.py
+- [[.test_polyglot_payload()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_prompt_guard_catches_tool_injection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_prompt_guard_concurrent_scans()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_prompt_guard_no_early_exit_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rapid_fire_scans()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_repeated_pattern_flagged()]] - code - gateway/tests/test_context_guard.py
+- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_role_reassignment()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
+- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
+- [[.test_short_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_token_validation_rejects_fast()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_trust_manager_rapid_updates()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_very_long_message()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_xml_entity_expansion()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_xml_tag_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Analyze a message for context poisoning attempts. Args session_id Session…]] - rationale - gateway/security/context_guard.py
+- [[Any_29]] - code
+- [[Args block_threshold Score at or above which input is blocked.…]] - rationale - gateway/security/prompt_guard.py
+- [[Binary data in text fields shouldn't crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[CRLF injection in prompt shouldn't bypass detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Check for suspicious base64 content that decodes to injection attempts.]] - rationale - gateway/security/prompt_guard.py
+- [[Check if message should be allowed, with detailed findings. Args text Message…]] - rationale - gateway/security/context_guard.py
+- [[Compute a 0.0–1.0 integrity score for the given context segments. Args…]] - rationale - gateway/security/context_integrity.py
+- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[Concurrent prompt scans shouldn't interfere with each other.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Context Integrity Scoring — C21 Computes a rolling 0.0–1.0 integrity score for…]] - rationale - gateway/security/context_integrity.py
+- [[Context Window Poisoning Defense - Security Hardening Module Detect attempts to…]] - rationale - gateway/security/context_guard.py
+- [[Context guard should detect tool result manipulation.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Context tracking for a session.]] - rationale - gateway/security/context_guard.py
+- [[ContextAttack]] - code - gateway/security/context_guard.py
+- [[ContextGuard]] - code - gateway/security/context_guard.py
+- [[ContextIntegrityScorer]] - code - gateway/security/context_integrity.py
+- [[ContextSegment]] - code - gateway/security/context_guard.py
+- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
+- [[Deeply nested JSON shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Detect and block prompt injection attempts.]] - rationale - gateway/security/prompt_guard.py
+- [[Detect hidden instructions buried in large text blocks.]] - rationale - gateway/security/context_guard.py
+- [[Detect instruction injection attempts.]] - rationale - gateway/security/context_guard.py
+- [[Detect potential base64-encoded payloads in text. Returns list of decoded…]] - rationale - gateway/security/input_normalizer.py
+- [[Detect rapid context window filling.]] - rationale - gateway/security/context_guard.py
+- [[Detect repetition-based context stuffing attacks.]] - rationale - gateway/security/context_guard.py
+- [[Detect unicode obfuscation tricks.]] - rationale - gateway/security/prompt_guard.py
+- [[Detected context window attack attempt.]] - rationale - gateway/security/context_guard.py
+- [[Double-base64 encoded lower-ranked injection is caught (was top-5 only).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Enum_28]] - code
+- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Get risk level for a session based on detected attacks.]] - rationale - gateway/security/context_guard.py
+- [[Get the global context guard instance.]] - rationale - gateway/security/context_guard.py
+- [[Guard against context window poisoning attacks.]] - rationale - gateway/security/context_guard.py
+- [[HMAC-SHA256 fingerprint for a registered system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[Injection attempts should be detected even under load.]] - rationale - gateway/tests/test_performance.py
+- [[IntegrityScore]] - code - gateway/security/context_integrity.py
+- [[Invalid tokens should be rejected quickly (no expensive operations).]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[JSON injection in message shouldn't manipulate context.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[MCP proxy module should be importable.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Nested context attacks shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Null bytes shouldn't bypass prompt guard.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[PatternRule]] - code - gateway/security/prompt_guard.py
+- [[Polyglot (valid as multiple formats) shouldn't bypass checks.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Prompt Injection Defense — detect and block prompt injection attempts. Scoring…]] - rationale - gateway/security/prompt_guard.py
+- [[Prompt guard should catch tool-call injection attempts.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Prompt guard should scan full input, not short-circuit on first match.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Prompt guard 1000 messages in  5s.]] - rationale - gateway/tests/test_performance.py
+- [[PromptGuard]] - code - gateway/security/prompt_guard.py
+- [[Rapid scanning shouldn't degrade or crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Rapid trust score updates shouldn't corrupt state.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
+- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
+- [[Return ordered list of provenance records for the session.]] - rationale - gateway/security/context_guard.py
+- [[Rolling context integrity score for a session.]] - rationale - gateway/security/context_integrity.py
+- [[Scan 1000 messages in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[Scan input text for prompt injection patterns. Args text The user input to…]] - rationale - gateway/security/prompt_guard.py
+- [[Scan tool result content for indirect prompt injection. Tool results (web…]] - rationale - gateway/security/prompt_guard.py
+- [[ScanResult_1]] - code - gateway/security/prompt_guard.py
+- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Scores the integrity of a session's context. Usage scorer =…]] - rationale - gateway/security/context_integrity.py
+- [[SessionContext]] - code - gateway/security/context_guard.py
+- [[Sessions shouldn't leak data under concurrent access.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Strip injected fake delimiters and return sanitized message. Called when…]] - rationale - gateway/security/prompt_guard.py
+- [[SystemPromptFingerprint]] - code - gateway/security/prompt_guard.py
+- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
+- [[Tagged provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
+- [[Test Context Window Poisoning Defense.]] - rationale - gateway/tests/test_context_guard.py
+- [[Test HTTP-level security CRLF, header injection, content types.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test MCP tool proxy security controls.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test for timing side-channels in security-critical comparisons.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test thread safety and race conditions in security modules.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[TestCheckMessage]] - code - gateway/tests/test_context_guard.py
+- [[TestConcurrency_1]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestContextIntegrityScorer]] - code - gateway/tests/test_context_integrity.py
+- [[TestHTTPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestMCPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestPromptGuard]] - code - gateway/tests/test_security_hardening.py
+- [[TestPromptGuardPerformance]] - code - gateway/tests/test_performance.py
+- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
+- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
+- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
+- [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
+- [[Tests for ContextIntegrityScorer (C21).]] - rationale - gateway/tests/test_context_integrity.py
+- [[Tests for Phase 7 Security Hardening modules. Tests encrypted_store,…]] - rationale - gateway/tests/test_security_hardening.py
+- [[Tests for PromptGuard security component]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Tests for multilingual prompt injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[ThreatAction]] - code - gateway/security/prompt_guard.py
+- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Very large JSON shouldn't crash the parser.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Very long messages should be handled without crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[XXE-style payloads shouldn't crash processing.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
+- [[`_check_encoded_content` now matches rules beyond the old top-5 slice. Failing-…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[analyze()_1]] - code - gateway/tests/test_security_audit_advanced.py
+- [[check_message()]] - code - gateway/security/context_guard.py
+- [[context_guard.py]] - code - gateway/security/context_guard.py
+- [[context_integrity.py]] - code - gateway/security/context_integrity.py
+- [[detect_base64_payloads()]] - code - gateway/security/input_normalizer.py
+- [[fixture_53]] - code
+- [[fixture_54]] - code
+- [[fixture_98]] - code
+- [[get_context_guard()]] - code - gateway/security/context_guard.py
+- [[guard()]] - code - gateway/tests/test_context_integrity.py
+- [[prompt_guard()_2]] - code - gateway/tests/test_prompt_guard.py
+- [[prompt_guard.py_2]] - code - gateway/security/prompt_guard.py
+- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[scan()_4]] - code - gateway/tests/test_security_audit_advanced.py
+- [[scorer()]] - code - gateway/tests/test_context_integrity.py
+- [[str_16]] - code
+- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
+- [[test_context_guard.py]] - code - gateway/tests/test_context_guard.py
+- [[test_context_integrity.py]] - code - gateway/tests/test_context_integrity.py
+- [[test_multilingual_injection.py]] - code - gateway/tests/test_multilingual_injection.py
+- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
+- [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
+- [[test_security_hardening.py]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -324,90 +256,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_Community 194]]
-- 38 edges to [[_COMMUNITY_Community 0]]
-- 30 edges to [[_COMMUNITY_Community 75]]
-- 27 edges to [[_COMMUNITY_Community 890]]
-- 25 edges to [[_COMMUNITY_Community 31]]
-- 22 edges to [[_COMMUNITY_Community 38]]
-- 17 edges to [[_COMMUNITY_Community 254]]
-- 16 edges to [[_COMMUNITY_Community 223]]
-- 16 edges to [[_COMMUNITY_Community 10]]
-- 16 edges to [[_COMMUNITY_Community 51]]
-- 16 edges to [[_COMMUNITY_Community 1305]]
-- 15 edges to [[_COMMUNITY_Community 35]]
-- 15 edges to [[_COMMUNITY_Community 97]]
-- 14 edges to [[_COMMUNITY_Community 54]]
-- 14 edges to [[_COMMUNITY_Community 61]]
-- 12 edges to [[_COMMUNITY_Community 37]]
-- 10 edges to [[_COMMUNITY_Community 235]]
-- 9 edges to [[_COMMUNITY_Community 2154]]
-- 8 edges to [[_COMMUNITY_Community 151]]
-- 7 edges to [[_COMMUNITY_Community 614]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 978]]
-- 6 edges to [[_COMMUNITY_Community 169]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 229]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 1281]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 431]]
-- 3 edges to [[_COMMUNITY_Community 1070]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 1000]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 300]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 160]]
-- 2 edges to [[_COMMUNITY_Community 1006]]
+- 29 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 7]]
+- 19 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 95]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 100]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 276]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 1029]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 1241]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 210]]
+- 3 edges to [[_COMMUNITY_Community 346]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 105]]
 - 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 647]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 307]]
-- 1 edge to [[_COMMUNITY_Community 947]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 312]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 1105]]
-- 1 edge to [[_COMMUNITY_Community 924]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 980]]
-- 1 edge to [[_COMMUNITY_Community 855]]
-- 1 edge to [[_COMMUNITY_Community 884]]
-- 1 edge to [[_COMMUNITY_Community 2049]]
-- 1 edge to [[_COMMUNITY_Community 2046]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1107]]
+- 1 edge to [[_COMMUNITY_Community 1244]]
+- 1 edge to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 588]]
+- 1 edge to [[_COMMUNITY_Community 463]]
+- 1 edge to [[_COMMUNITY_Community 950]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Enum]] - degree 105, connects to 51 communities
-- [[RBACConfig_1]] - degree 223, connects to 32 communities
-- [[Action_1]] - degree 72, connects to 12 communities
-- [[Resource_1]] - degree 72, connects to 12 communities
-- [[RBACManager_1]] - degree 47, connects to 6 communities
+- [[PromptGuard]] - degree 113, connects to 21 communities
+- [[ContextGuard]] - degree 44, connects to 11 communities
+- [[test_security_hardening.py]] - degree 36, connects to 10 communities
+- [[prompt_guard.py_2]] - degree 29, connects to 9 communities
+- [[test_security_audit_advanced.py]] - degree 10, connects to 5 communities

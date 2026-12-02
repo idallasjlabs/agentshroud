@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L222"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # History lookup returns ok=False → no inbound record; outbound still logged,…
 
 ## Connections
-- [[dot-test_history_error_records_outbound_without_correlation()]] - `rationale_for` [EXTRACTED]
+- [[.test_history_error_records_outbound_without_correlation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

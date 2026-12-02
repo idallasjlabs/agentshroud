@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: ".test_openclaw_patch_script_uses_multi_group_allowlist_var"
+community: "Community 14"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_openclaw_patch_script_uses_multi_group_allowlist_var
+  - community/Community_14
 ---
 
 # apply-patches.js must reference AGENTSHROUD_GROUP_CHAT_IDS (multi-group).…
 
 ## Connections
-- [[dot-test_openclaw_patch_script_uses_multi_group_allowlist_var()]] - `rationale_for` [EXTRACTED]
+- [[.test_openclaw_patch_script_uses_multi_group_allowlist_var()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_openclaw_patch_script_uses_multi_group_allowlist_var
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

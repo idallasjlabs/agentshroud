@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "AlertDispatcher"
+community: "Community 135"
 location: "L59"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/Community_135
 ---
 
 # Dispatch an alert based on severity. Args: alert: Alert dict with at least…
 
 ## Connections
-- [[dot-dispatch()]] - `rationale_for` [EXTRACTED]
+- [[.dispatch()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/rationale #graphify/EXTRACTED #community/Community_135

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_generate_cve_page.py"
 type: "code"
-community: "_make_cve"
+community: "Community 139"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_cve
+  - community/Community_139
 ---
 
 # fake_resolve()
 
 ## Connections
-- [[dot-test_generate_returns_false_when_no_change()]] - `contains` [EXTRACTED]
+- [[.test_generate_returns_false_when_no_change()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_cve
+#graphify/code #graphify/EXTRACTED #community/Community_139

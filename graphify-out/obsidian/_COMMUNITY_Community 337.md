@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 337
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[API  Function Reference_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Anti-Patterns to Flag_13]] - document - .agents/skills/i-tw/SKILL.md
-- [[Architecture Decision Record (ADR)_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Changelog Entry_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Core Discipline Understand → Structure → Write → Validate_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Dependencies_9]] - document - .agents/skills/i-tw/SKILL.md
-- [[Document Structure_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Document-Type Patterns_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Expected output_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Expected ok_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Expected INFO Re-queued 3 jobs_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Formatting_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[If not → escalate to field team via ops-alerts_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Query the control DB_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[README — Entry Point for a Repo or Service_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Role_69]] - document - .agents/skills/i-tw/SKILL.md
-- [[Rules_13]] - document - .agents/skills/i-tw/SKILL.md
-- [[Runbook — Operational Decision Tree_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[SKILL_58]] - document - .agents/skills/i-tw/SKILL.md
-- [[Skill Technical Writer (TW)_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Validation Checklist_5]] - document - .agents/skills/i-tw/SKILL.md
-- [[Voice & Tone_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[What Belongs Where_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[Writing Style Rules_1]] - document - .agents/skills/i-tw/SKILL.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding..._1]] - document - .agents/skills/i-tw/SKILL.md
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_1]] - document - .agents/skills/i-tw/SKILL.md
+- [[About the Creator]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[AgentShroud™ — Project Knowledge Base]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Architecture_9]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Architecture Review]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Current Status_11]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Design Philosophy_1]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Development Phases]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Documentation & Ideas]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Egress Pipeline (Agent → Internet)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Frequently Asked Questions]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[How He Works]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[How to Contribute]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Inbound Pipeline (User → Agent)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Infrastructure_7]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Multi-Platform Support]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Outbound Pipeline (Agent → User)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Red Team Testing (Most Valuable!)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Security Modules]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Technology Stack]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Conjecture]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Problem_1]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Security Pipeline]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Solution]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Thesis]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[What He Builds]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[What Is AgentShroud]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Why AgentShroud Exists]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[collaborator-workspacePUBLIC-INFO]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[v0.8.0 Focus Areas]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
 
 ## Live Query (requires Dataview plugin)
 

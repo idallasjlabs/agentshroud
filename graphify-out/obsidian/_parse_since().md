@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-email-reports.py"
 type: "code"
-community: "export-email-reports.py"
+community: "Community 1186"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/Community_1186
 ---
 
 # _parse_since()
@@ -19,4 +19,4 @@ tags:
 - [[export-email-reports.py]] - `contains` [EXTRACTED]
 - [[main()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/Community_1186

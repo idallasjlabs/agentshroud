@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2317
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_installed_not_running_is_clean_note()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_with_alerts_sets_timestamp()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_running_without_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestFalcoSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.opencodeagentsi-sre]] - document - .opencode/agents/i-sre.md
+- [[Skill sre_7]] - document - .opencode/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2317
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-
-## Top bridge nodes
-- [[TestFalcoSummary]] - degree 5, connects to 1 community
-- [[.test_installed_not_running_is_clean_note()]] - degree 2, connects to 1 community

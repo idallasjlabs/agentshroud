@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DNSFilterConfig"
+community: "Community 56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/Community_56
 ---
 
 # fixture
 
 ## Connections
-- [[dot-dns_filter()]] - `references` [EXTRACTED]
+- [[.dns_filter()]] - `references` [EXTRACTED]
 - [[default_config()_1]] - `references` [EXTRACTED]
 - [[dns_filter()]] - `references` [EXTRACTED]
 - [[monitor_config()]] - `references` [EXTRACTED]
@@ -19,4 +19,4 @@ tags:
 - [[strict_config()]] - `references` [EXTRACTED]
 - [[strict_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/Community_56

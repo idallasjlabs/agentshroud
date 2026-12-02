@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canvas_proxy.py"
 type: "code"
-community: "canvas_proxy.py"
+community: "Community 540"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/canvas_proxypy
+  - community/Community_540
 ---
 
 # test_canvas_proxy.py
@@ -17,4 +17,4 @@ tags:
 - [[test_default_upstream_is_current_container_name()]] - `contains` [EXTRACTED]
 - [[test_env_override_takes_precedence()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/canvas_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_540

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # FakeAuditStore
 
 ## Connections
-- [[dot-__init__()_32]] - `method` [EXTRACTED]
-- [[dot-get_recent_entries()]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `method` [EXTRACTED]
+- [[.get_recent_entries()]] - `method` [EXTRACTED]
 - [[test_egress_log_filters_egress_events()]] - `calls` [EXTRACTED]
 - [[test_security_events_with_filters()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_9

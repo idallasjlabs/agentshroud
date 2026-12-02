@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Community 1556
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[6. Security Pipeline]] - document - docs/architecture/agentic-os.md
-- [[7-Layer Defense Architecture]] - document - docs/architecture/agentic-os.md
-- [[Layer Reference]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[Module Count by Layer]] - document - docs/architecture/agentic-os.md
-- [[Monitor Mode]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[Overview_29]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[Proxy Layer]] - document - docs/architecture/agentic-os.md
-- [[Related Notes_73]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[Security Pipeline Flow_1]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[Security Pipeline Flow]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[Security Pipeline Layer Order]] - concept - docs/vault/09 - Diagrams/Security Pipeline Flow.md
-- [[`SecurityPipeline`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[1password_service_account Docker secret]] - concept - docs/diagrams/images/diagram-22-dependency-graph.svg
+- [[agentshroud-bot container (starts after gateway healthy)]] - concept - docs/diagrams/images/diagram-22-dependency-graph.svg
+- [[agentshroud-gateway container (starts first)]] - concept - docs/diagrams/images/diagram-22-dependency-graph.svg
+- [[docker-agentshroud image (FROM node22-bookworm-slim)]] - concept - docs/diagrams/images/diagram-22-dependency-graph.svg
+- [[docker-gateway image (FROM python3.11-slim, gatewayDockerfile)]] - concept - docs/diagrams/images/diagram-22-dependency-graph.svg
+- [[gateway_password.txt Docker secret]] - concept - docs/diagrams/images/diagram-22-dependency-graph.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,14 +21,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1556
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 1219]]
-- 1 edge to [[_COMMUNITY_Community 409]]
-- 1 edge to [[_COMMUNITY_Community 390]]
-
-## Top bridge nodes
-- [[`SecurityPipeline`]] - degree 11, connects to 3 communities
-- [[6. Security Pipeline]] - degree 4, connects to 1 community
-- [[Security Pipeline Flow]] - degree 4, connects to 1 community

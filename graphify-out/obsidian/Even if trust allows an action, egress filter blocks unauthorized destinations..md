@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "EgressAction"
+community: "Community 137"
 location: "L288"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/Community_137
 ---
 
 # Even if trust allows an action, egress filter blocks unauthorized destinations.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_blocks_unauthorized_after_trust_check()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressAction
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

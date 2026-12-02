@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/apple-notes/SKILL.md"
 type: "concept"
-community: "Bear Notes"
+community: "Community 1136"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bear_Notes
+  - community/Community_1136
 ---
 
 # memo CLI (antoniorodr/memo)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[apple-notesSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bear_Notes
+#graphify/concept #graphify/EXTRACTED #community/Community_1136

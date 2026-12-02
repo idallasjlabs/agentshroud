@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/gemini_openai_translator.py"
 type: "code"
-community: "test_gemini_openai_translator.py"
+community: "Community 120"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_gemini_openai_translatorpy
+  - community/Community_120
 ---
 
 # openai_to_gemini_response()
 
 ## Connections
-- [[dot-_failover_request()]] - `calls` [EXTRACTED]
+- [[._failover_request()]] - `calls` [EXTRACTED]
 - [[Translate an Ollama OpenAI-compat response to Gemini candidates format. The…]] - `rationale_for` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
 - [[llm_proxy.py]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[test_openai_response_length_maps_to_max_tokens()]] - `calls` [EXTRACTED]
 - [[test_openai_response_to_gemini_candidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_gemini_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/Community_120

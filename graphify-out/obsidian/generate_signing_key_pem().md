@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "Community 135"
-location: "L63"
+community: "Community 3"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_3
 ---
 
 # generate_signing_key_pem()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[.test_signed_by_another_key()]] - `calls` [EXTRACTED]
 - [[.test_wrong_audience()]] - `calls` [EXTRACTED]
-- [[edge()_1]] - `calls` [EXTRACTED]
+- [[edge()]] - `calls` [EXTRACTED]
 - [[edge_jwt.py]] - `contains` [EXTRACTED]
 - [[secrets_dir()_1]] - `calls` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_3

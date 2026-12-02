@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "rationale"
-community: "DelegationPrivilege"
+community: "Community 1100"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_1100
 ---
 
 # In-memory delegation manager (no disk I/O).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mgr()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/rationale #graphify/EXTRACTED #community/Community_1100

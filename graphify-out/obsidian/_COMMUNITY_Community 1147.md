@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1147
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Agentic OS Architecture Doc (91 security-dir files  75 wired)]] - document - docs/architecture/agentic-os.md
-- [[NO SECURITY THEATER Policy (CLAUDE.md §2)]] - concept - docs/testing/test-coverage-report.md
-- [[Red-Team Assessment Plan]] - document - docs/planning/redteam/plan.md
-- [[STPA-Sec Methodology (Nancy Leveson, MIT)]] - concept - docs/testing/test-coverage-report.md
-- [[Test Coverage Report (AgentShroud v1.3.0)]] - document - docs/testing/test-coverage-report.md
-- [[Test Plan (AgentShroud v0.9.0)]] - document - docs/testing/test-plan.md
+- [[00-discovery]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[1. Repo layout, build and test]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[2. Baseline measurements (run now)]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[3. Defense layers and reusable interfaces]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[4. Mechanisms the edge depends on]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[5. Hermes, local agents and networking]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[6. Pre-existing findings (not caused by this work)]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[7. External specs verified (2026-11-09)]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[8. Gaps this feature needs filled]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[9. Risks to existing services]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[Inbound MCP Edge — Phase 0 Discovery]] - document - docs/inbound-mcp-edge/00-discovery.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 563
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[06-outbound-info-filter]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Constraints_14]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Evidence_6]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Implement gateway-level outbound information filtering module]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Problem_9]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Relationship to chunk 00-information-disclosure]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Remediation_7]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Root Cause_7]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Severity_9]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 1 Create the Outbound Information Filter module]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 2 Define deny-list patterns]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 3 Implement the filter engine]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 4 Configure per-trust-level disclosure rules]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 5 Add response classification for high-density matches]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 6 Integrate with the PII Sanitizer pipeline]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Step 7 Add the module to gateway configuration]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Verification_8]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Accessibility_2]] - document - branding/colors/palette.md
+- [[AgentShroud Blue (Primary)]] - document - branding/colors/palette.md
+- [[AgentShroud Color Palette]] - document - branding/colors/palette.md
+- [[Applications]] - document - branding/colors/palette.md
+- [[Borders]] - document - branding/colors/palette.md
+- [[Color Combinations]] - document - branding/colors/palette.md
+- [[Dark Surface Hierarchy]] - document - branding/colors/palette.md
+- [[Dark Theme]] - document - branding/colors/palette.md
+- [[Deep Navy]] - document - branding/colors/palette.md
+- [[Ice Blue]] - document - branding/colors/palette.md
+- [[Light Mode]] - document - branding/colors/palette.md
+- [[Light Theme]] - document - branding/colors/palette.md
+- [[Neutral Colors]] - document - branding/colors/palette.md
+- [[Primary Colors]] - document - branding/colors/palette.md
+- [[Secondary Colors]] - document - branding/colors/palette.md
+- [[Semantic Colors]] - document - branding/colors/palette.md
+- [[Steel Blue]] - document - branding/colors/palette.md
+- [[Text]] - document - branding/colors/palette.md
+- [[Usage Guidelines_2]] - document - branding/colors/palette.md
+- [[Variations]] - document - branding/colors/palette.md
+- [[palette]] - document - branding/colors/palette.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +36,9 @@ members: 17
 TABLE source_file, type FROM #community/Community_563
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1201]]
+
+## Top bridge nodes
+- [[AgentShroud Color Palette]] - degree 8, connects to 1 community

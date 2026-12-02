@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1691
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[build_merge() avoids NetworkX round-trip (801)]] - rationale - docker/config/hermes/skills/graphify/references/update.md
+- [[Code Review (CR)_1]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Purpose_137]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Related Skills_67]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Usage_77]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[openclawskillsi-crREADME]] - document - docker/config/openclaw/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1691
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Code Review (CR)_1]] - degree 5, connects to 1 community

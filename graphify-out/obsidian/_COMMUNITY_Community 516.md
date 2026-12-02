@@ -1,41 +1,36 @@
 ---
 type: community
-members: 28
+members: 23
 ---
 
 # Community 516
 
-**Members:** 28 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[._build_modules()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_all_pillars_scores_five()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_all_scorers_optimizing_with_full_stack()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_all_scorers_zero_without_modules_or_state()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_bare_environment()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_baseline_only()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_baseline_only()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_stack()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_stack()_2]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_stack_with_review_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_import_failure_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_missing_rbac_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_rich_environment()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_true_and_false_against_real_app_state()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Redirect every Path(...) constructed inside the module into a sandbox.      Abso]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Replace _app_state_has with a controllable membership set.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Replace shutil.which with a controllable name → path mapping.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAccessControl_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAgenticScorers]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAppStateHas]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComputeScorecard_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestDataConfidentiality]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIncidentResponse]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestLoggingMonitoring]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[test_scanner_integration_coverage.py]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[tools()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_bot_id_filter_matches_bot_image()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_bot_id_filter_unknown_bot_returns_all()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_corrupt_report_file_is_skipped()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_critical_report_status_is_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_each_entry_has_image_key()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_ignores_non_image_prefixed_files()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_empty_list_when_dir_missing()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_empty_when_no_image_reports()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_one_entry_per_report_file()]] - code - gateway/tests/test_scanner_integration.py
+- [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Any_73]] - code
+- [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Path_31]] - code
+- [[Return per-image Trivy scan summaries from saved image reports. Reads reports…]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration.py
+- [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Write a fake image report file in the expected filename format.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_clean_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_critical_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_write_image_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[bot_id + config param restricts results to that bot's image.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[get_trivy_image_summaries()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,37 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 219]]
-- 4 edges to [[_COMMUNITY_Community 888]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 998]]
-- 2 edges to [[_COMMUNITY_Community 1044]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 2343]]
-- 1 edge to [[_COMMUNITY_Community 2315]]
-- 1 edge to [[_COMMUNITY_Community 2316]]
-- 1 edge to [[_COMMUNITY_Community 1192]]
-- 1 edge to [[_COMMUNITY_Community 2344]]
-- 1 edge to [[_COMMUNITY_Community 2317]]
-- 1 edge to [[_COMMUNITY_Community 2335]]
-- 1 edge to [[_COMMUNITY_Community 2318]]
-- 1 edge to [[_COMMUNITY_Community 2345]]
-- 1 edge to [[_COMMUNITY_Community 2319]]
-- 1 edge to [[_COMMUNITY_Community 2336]]
-- 1 edge to [[_COMMUNITY_Community 2346]]
-- 1 edge to [[_COMMUNITY_Community 2320]]
-- 1 edge to [[_COMMUNITY_Community 2119]]
-- 1 edge to [[_COMMUNITY_Community 2337]]
-- 1 edge to [[_COMMUNITY_Community 2347]]
-- 1 edge to [[_COMMUNITY_Community 2338]]
-- 1 edge to [[_COMMUNITY_Community 2321]]
-- 1 edge to [[_COMMUNITY_Community 2322]]
-- 1 edge to [[_COMMUNITY_Community 2339]]
-- 1 edge to [[_COMMUNITY_Community 2323]]
+- 10 edges to [[_COMMUNITY_Community 233]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 803]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 1322]]
+- 1 edge to [[_COMMUNITY_Community 515]]
 
 ## Top bridge nodes
-- [[test_scanner_integration_coverage.py]] - degree 50, connects to 27 communities
-- [[._build_modules()]] - degree 3, connects to 1 community
-- [[.test_all_pillars_scores_five()]] - degree 2, connects to 1 community
-- [[.test_full_stack()]] - degree 2, connects to 1 community
-- [[.test_full_stack_with_review_evidence()]] - degree 2, connects to 1 community
+- [[Any_73]] - degree 16, connects to 4 communities
+- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
+- [[_write_image_report()]] - degree 11, connects to 1 community
+- [[TestGetTrivyImageSummaries]] - degree 10, connects to 1 community
+- [[_clean_trivy_report()]] - degree 10, connects to 1 community

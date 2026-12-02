@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_bot_boot_live.sh"
+source_file: "tests/startup_smoke/test_bot_boot_static.sh"
 type: "code"
-community: "test_bot_boot_live.sh"
-location: "L29"
+community: "Community 2049"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_bot_boot_livesh
+  - community/Community_2049
 ---
 
 # check()
 
 ## Connections
-- [[test_bot_boot_live.sh]] - `defines` [EXTRACTED]
-- [[test_bot_boot_live.sh script]] - `calls` [EXTRACTED]
+- [[test_bot_boot_static.sh]] - `defines` [EXTRACTED]
+- [[test_bot_boot_static.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_bot_boot_livesh
+#graphify/code #graphify/EXTRACTED #community/Community_2049

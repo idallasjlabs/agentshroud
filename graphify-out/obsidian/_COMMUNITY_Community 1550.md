@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 1550
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[S3 apply-patches.js validates xoxb-xapp- Slack token prefixes]] - concept - tests/startup_smoke/test_bot_boot_static.sh
-- [[S7 apply-patches.js deletes stale channels.slack block when no tokens present]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[Competitive Intelligence Protocol]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[IDENTITY.md - Who I Am]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[My Owner]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[My Responsibilities]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[My Role]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[workspaceIDENTITY]] - document - docker/config/openclaw/workspace/IDENTITY.md
 
 ## Live Query (requires Dataview plugin)
 

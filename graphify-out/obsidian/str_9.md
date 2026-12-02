@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "Community 25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/Community_25
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EgressChannel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/Community_25

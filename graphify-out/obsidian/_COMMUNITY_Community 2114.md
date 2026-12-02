@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2114
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_19]] - document - .github/agents/i-release-gate.agent.md
-- [[Testing types owned (priority order)_19]] - document - .github/agents/i-release-gate.agent.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_2]] - document - .github/agents/i-release-gate.agent.md
-- [[i-release-gate.agent]] - document - .github/agents/i-release-gate.agent.md
+- [[.cursoragentsi-security-reviewer]] - document - .cursor/agents/i-security-reviewer.md
+- [[security-reviewer_3]] - document - .cursor/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

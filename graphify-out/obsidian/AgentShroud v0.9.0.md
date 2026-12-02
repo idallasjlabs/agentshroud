@@ -1,12 +1,12 @@
 ---
 source_file: "docs/testing/test-plan.md"
 type: "document"
-community: "AgentShroud v0.9.0"
+community: "Community 160"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_v090
+  - community/Community_160
 ---
 
 # AgentShroud v0.9.0
@@ -29,4 +29,4 @@ tags:
 - [[Test Coverage Report]] - `contains` [EXTRACTED]
 - [[Test Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_v090
+#graphify/document #graphify/EXTRACTED #community/Community_160

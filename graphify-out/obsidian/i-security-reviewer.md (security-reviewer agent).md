@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/agents/i-security-reviewer.md"
 type: "document"
-community: "i-security-reviewer.md (security-reviewer agent)"
+community: "Community 2793"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-security-reviewermd_security-reviewer_agent
+  - community/Community_2793
 ---
 
 # i-security-reviewer.md (security-reviewer agent)
 
-#graphify/document #graphify/EXTRACTED #community/i-security-reviewermd_security-reviewer_agent
+#graphify/document #graphify/EXTRACTED #community/Community_2793

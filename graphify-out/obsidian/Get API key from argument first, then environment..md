@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/nano-banana-pro/scripts/generate_image.py"
 type: "rationale"
-community: "generate_image.py"
+community: "Community 1784"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/generate_imagepy
+  - community/Community_1784
 ---
 
 # Get API key from argument first, then environment.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_api_key()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/generate_imagepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1784

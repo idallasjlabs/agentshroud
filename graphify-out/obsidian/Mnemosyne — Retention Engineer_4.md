@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-mnemosyne.agent.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
+community: "Community 1425"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Community_1425
 ---
 
 # Mnemosyne — Retention Engineer
@@ -20,4 +20,4 @@ tags:
 - [[System Prompt_36]] - `contains` [EXTRACTED]
 - [[i-mnemosyne.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Community_1425

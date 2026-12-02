@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 31"
 location: "L74"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/UserSessionManager
+  - graphify/INFERRED
+  - community/Community_31
 ---
 
 # rbac()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_69]] - `references` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/INFERRED #community/Community_31

@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 676
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Configuration  Environment Variables_20]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Default Allowlist]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Default Denylist Categories]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig._matches_any_pattern(domain, patterns)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.from_environment()]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.get_effective_allowlist(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.is_denylisted(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Function Details_34]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Key Classes  Functions_37]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Purpose_155]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Related_41]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Responsibilities_39]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Threat Model_10]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[egress_config.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[egress_config.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[.ompagentsi-mcpm-doctor]] - document - .omp/agents/i-mcpm-doctor.md
+- [[1. Check MCP Configuration_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue Docker not found_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue npx not found_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Issue uvx not found_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Output Format_101]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Related Skills_133]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Role_264]] - document - .omp/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - document - .omp/agents/i-mcpm-doctor.md
+- [[When to Invoke_22]] - document - .omp/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

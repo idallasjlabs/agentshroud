@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "._make_proxy"
+community: "Community 12"
 location: "L9099"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/Community_12
 ---
 
 # @agentshroud_hermes_bot message processed as openclaw yields ineligible for…
 
 ## Connections
-- [[dot-test_hermes_mention_ignored_when_processed_as_openclaw()]] - `rationale_for` [EXTRACTED]
+- [[.test_hermes_mention_ignored_when_processed_as_openclaw()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_proxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

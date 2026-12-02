@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[1. Health Check (Gateway)]] - document - docker/QUICKSTART.md
-- [[2. Get Auth Token (Gateway)]] - document - docker/QUICKSTART.md
-- [[3. Send Test Message]] - document - docker/QUICKSTART.md
-- [[4. Verify Isaiah's Personality]] - document - docker/QUICKSTART.md
-- [[API Key Error]] - document - docker/QUICKSTART.md
-- [[AgentShroud Phase 3 - Quick Start Guide]] - document - docker/QUICKSTART.md
-- [[Architecture Diagram]] - document - docker/QUICKSTART.md
-- [[Check File Permissions]] - document - docker/QUICKSTART.md
-- [[Check Status]] - document - docker/QUICKSTART.md
-- [[Container Won't Start]] - document - docker/QUICKSTART.md
-- [[Firmware setup (ESP32-S3-BOX-3)]] - document - docker/QUICKSTART.md
-- [[Gateway Returns 401 Unauthorized]] - document - docker/QUICKSTART.md
-- [[Graceful Shutdown]] - document - docker/QUICKSTART.md
-- [[Hermes Setup (full profile only)]] - document - docker/QUICKSTART.md
-- [[Launch the Stack]] - document - docker/QUICKSTART.md
-- [[Next Steps]] - document - docker/QUICKSTART.md
-- [[Nuclear Option (Reset Everything)]] - document - docker/QUICKSTART.md
-- [[OpenClaw Not Responding]] - document - docker/QUICKSTART.md
-- [[Prerequisites_1]] - document - docker/QUICKSTART.md
-- [[QUICKSTART]] - document - docker/QUICKSTART.md
-- [[Security Validation]] - document - docker/QUICKSTART.md
-- [[Server-side setup]] - document - docker/QUICKSTART.md
-- [[Setup (One-Time)]] - document - docker/QUICKSTART.md
-- [[Start Everything]] - document - docker/QUICKSTART.md
-- [[Step 1 Add Your API Key]] - document - docker/QUICKSTART.md
-- [[Stop the Stack]] - document - docker/QUICKSTART.md
-- [[Success Criteria]] - document - docker/QUICKSTART.md
-- [[Test the System]] - document - docker/QUICKSTART.md
-- [[Troubleshooting_25]] - document - docker/QUICKSTART.md
-- [[Verify]] - document - docker/QUICKSTART.md
-- [[Verify Isolation]] - document - docker/QUICKSTART.md
-- [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - document - docker/QUICKSTART.md
+- [[04-security]] - document - docs/diagrams/04-security.md
+- [[11. Trust Boundary Diagram]] - document - docs/diagrams/04-security.md
+- [[12. Credential Flow Diagram]] - document - docs/diagrams/04-security.md
+- [[13. Network Security Diagram — Egress Controls]] - document - docs/diagrams/04-security.md
+- [[AgentShroud — Security & Access Diagrams]] - document - docs/diagrams/04-security.md
+- [[Credential Flow Diagram (op-proxy)]] - concept - docs/diagrams/04-security.md
+- [[Current Assessment SL 2 (with SL 3 capabilities in FR 2, FR 3, FR 4, FR 6)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 1 Identification and Authentication Control (IAC)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 2 Use Control (UC)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 3 System Integrity (SI)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 4 Data Confidentiality (DC)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 5 Restricted Data Flow (RDF)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 6 Timely Response to Events (TRE)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR 7 Resource Availability (RA)]] - document - docs/compliance/iec-62443-matrix.md
+- [[FR1 Identification and Authentication Control]] - concept - docs/compliance/iec-62443-matrix.md
+- [[FR2 Use Control]] - concept - docs/compliance/iec-62443-matrix.md
+- [[FR3 System Integrity]] - concept - docs/compliance/iec-62443-matrix.md
+- [[FR4 Data Confidentiality]] - concept - docs/compliance/iec-62443-matrix.md
+- [[FR5 Restricted Data Flow]] - concept - docs/compliance/iec-62443-matrix.md
+- [[FR6 Timely Response to Events]] - concept - docs/compliance/iec-62443-matrix.md
+- [[FR7 Resource Availability]] - concept - docs/compliance/iec-62443-matrix.md
+- [[IEC 62443 Compliance Matrix — AgentShroud]] - document - docs/compliance/iec-62443-matrix.md
+- [[Key Components Referenced (v1.0.0)]] - document - docs/compliance/iec-62443-matrix.md
+- [[Network Security Diagram — Egress Controls]] - concept - docs/diagrams/04-security.md
+- [[Overview_4]] - document - docs/compliance/iec-62443-matrix.md
+- [[Summary_18]] - document - docs/compliance/iec-62443-matrix.md
+- [[agentshroud-openclaw bot container]] - concept - scripts/backup-bot-memory.sh
+- [[backup-bot-memory.sh]] - code - scripts/backup-bot-memory.sh
+- [[backup-bot-memory.sh script]] - code - scripts/backup-bot-memory.sh
+- [[disaster-recovery-backup.sh]] - code - scripts/disaster-recovery-backup.sh
+- [[disaster-recovery-backup.sh script]] - code - scripts/disaster-recovery-backup.sh
+- [[iec-62443-matrix]] - document - docs/compliance/iec-62443-matrix.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +47,17 @@ members: 32
 TABLE source_file, type FROM #community/Community_258
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 502]]
+- 1 edge to [[_COMMUNITY_Community 335]]
+- 1 edge to [[_COMMUNITY_Community 810]]
+- 1 edge to [[_COMMUNITY_Community 535]]
+
+## Top bridge nodes
+- [[FR2 Use Control]] - degree 3, connects to 2 communities
+- [[FR3 System Integrity]] - degree 3, connects to 2 communities
+- [[04-security]] - degree 4, connects to 1 community
+- [[FR4 Data Confidentiality]] - degree 4, connects to 1 community
+- [[agentshroud-openclaw bot container]] - degree 3, connects to 1 community

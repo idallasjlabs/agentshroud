@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1710
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CVE Triage Report Cron Prompt]] - document - docker/config/openclaw/cron/prompts/cve-triage-report.txt
+- [[Purpose_150]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[Related Skills_80]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[Usage_90]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[openclawskillsi-sec-offenseREADME]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
 
 ## Live Query (requires Dataview plugin)
 

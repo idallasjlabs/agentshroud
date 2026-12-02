@@ -1,21 +1,17 @@
 ---
-source_file: "docs/setup/SETUP_API_KEYS.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 897"
-location: "L257"
+community: "Community 291"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_897
+  - community/Community_291
 ---
 
 # Quick Reference
 
 ## Connections
-- [[API Keys Setup Guide]] - `contains` [EXTRACTED]
-- [[Change Default Model]] - `contains` [EXTRACTED]
-- [[Check Telegram Channel Status]] - `contains` [EXTRACTED]
-- [[List Available Models]] - `contains` [EXTRACTED]
-- [[View Configured Providers]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_897
+#graphify/document #graphify/EXTRACTED #community/Community_291

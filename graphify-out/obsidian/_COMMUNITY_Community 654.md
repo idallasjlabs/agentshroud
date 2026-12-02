@@ -1,42 +1,32 @@
 ---
 type: community
-members: 29
+members: 19
 ---
 
 # Community 654
 
-**Members:** 29 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[1. Dependency Updates]] - document - docs/runbooks/daily-operations.md
-- [[1. Service Health]] - document - docs/runbooks/daily-operations.md
-- [[2. Backup Verification]] - document - docs/runbooks/daily-operations.md
-- [[2. Tailscale Connectivity]] - document - docs/runbooks/daily-operations.md
-- [[3. Audit Ledger Review]] - document - docs/runbooks/daily-operations.md
-- [[3. Tailscale ACL Review]] - document - docs/runbooks/daily-operations.md
-- [[4. Log Review]] - document - docs/runbooks/daily-operations.md
-- [[4. Test Suite]] - document - docs/runbooks/daily-operations.md
-- [[5. Resource Usage]] - document - docs/runbooks/daily-operations.md
-- [[Backup & Restore Runbook — AgentShroud]] - document - docs/runbooks/backup-restore.md
-- [[Backup Procedure]] - document - docs/runbooks/backup-restore.md
-- [[Backup Retention]] - document - docs/runbooks/backup-restore.md
-- [[Daily Audit Ledger Review]] - concept - docs/runbooks/daily-operations.md
-- [[Daily Automated Backup]] - document - docs/runbooks/backup-restore.md
-- [[Daily Operations Runbook — AgentShroud]] - document - docs/runbooks/daily-operations.md
-- [[Dashboard Monitoring]] - document - docs/runbooks/daily-operations.md
-- [[Disaster Recovery (Full Rebuild)]] - document - docs/runbooks/backup-restore.md
-- [[Disaster Recovery Full Rebuild Procedure]] - concept - docs/runbooks/backup-restore.md
-- [[Manual Backup]] - document - docs/runbooks/backup-restore.md
-- [[Monthly Checklist (30 minutes)]] - document - docs/runbooks/daily-operations.md
-- [[Morning Checklist (5 minutes)]] - document - docs/runbooks/daily-operations.md
-- [[Off-Site Backup]] - document - docs/runbooks/backup-restore.md
-- [[Restore Procedure]] - document - docs/runbooks/backup-restore.md
-- [[Restore from Backup]] - document - docs/runbooks/backup-restore.md
-- [[Tamper-Evident Audit (SHA-256 Hash Chain)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Weekly Checklist (15 minutes)]] - document - docs/runbooks/daily-operations.md
-- [[What to Back Up]] - document - docs/runbooks/backup-restore.md
-- [[backup-restore]] - document - docs/runbooks/backup-restore.md
-- [[daily-operations]] - document - docs/runbooks/daily-operations.md
+- [[AgentShroud Docker Configuration]] - document - docker/README.md
+- [[Architecture_3]] - document - docker/README.md
+- [[Container Stack]] - document - docker/README.md
+- [[Cron Failure Alerting (SCRUM-61)]] - document - docker/README.md
+- [[MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)]] - concept - docker/README.md
+- [[MFA for High-Risk Approvals — IEC 62443 FR1 · SCRUM-93]] - document - docker/README.md
+- [[Multi-Bot Shared Report Store (SCRUM-79)]] - document - docker/README.md
+- [[Network DMZ — IEC 62443 FR5 (Restricted Data Flow) · SCRUM-93]] - document - docker/README.md
+- [[Network DMZ — IEC 62443 FR5 (SCRUM-93)]] - concept - docker/README.md
+- [[Next Steps (Phase 4+)]] - document - docker/README.md
+- [[Progressive-Trust Enforcement Mode (SCRUM-78)]] - document - docker/README.md
+- [[Quick Start]] - document - docker/README.md
+- [[Reference]] - document - docker/README.md
+- [[SOC Per-Module Enforcement Heat-Map (SCRUM-80)]] - document - docker/README.md
+- [[Security Features (Deferred to Phase 5+)]] - document - docker/README.md
+- [[Security Features (Implemented)]] - document - docker/README.md
+- [[Startup Warnings Reference]] - document - docker/README.md
+- [[Troubleshooting_8]] - document - docker/README.md
+- [[dockerREADME]] - document - docker/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,9 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 726]]
-- 1 edge to [[_COMMUNITY_Community 400]]
+- 1 edge to [[_COMMUNITY_Community 1380]]
+- 1 edge to [[_COMMUNITY_Community 923]]
+- 1 edge to [[_COMMUNITY_Community 1976]]
+- 1 edge to [[_COMMUNITY_Community 1841]]
+- 1 edge to [[_COMMUNITY_Community 1840]]
 
 ## Top bridge nodes
-- [[Tamper-Evident Audit (SHA-256 Hash Chain)]] - degree 2, connects to 1 community
-- [[Disaster Recovery Full Rebuild Procedure]] - degree 2, connects to 1 community
+- [[AgentShroud Docker Configuration]] - degree 19, connects to 4 communities
+- [[dockerREADME]] - degree 7, connects to 1 community

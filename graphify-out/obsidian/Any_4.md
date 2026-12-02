@@ -1,20 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "Community 177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_177
 ---
 
 # Any
 
 ## Connections
-- [[dot-_handle_critical()]] - `references` [EXTRACTED]
+- [[._handle_critical()]] - `references` [EXTRACTED]
 - [[categorize_alerts()]] - `references` [EXTRACTED]
 - [[generate_summary()]] - `references` [EXTRACTED]
 - [[parse_alert()]] - `references` [EXTRACTED]
 - [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_177

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "run"
+community: "Community 54"
 location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_54
 ---
 
 # Test the performance-optimized function calls only filter.
 
 ## Connections
-- [[dot-test_quick_function_calls_filter()]] - `rationale_for` [EXTRACTED]
+- [[.test_quick_function_calls_filter()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

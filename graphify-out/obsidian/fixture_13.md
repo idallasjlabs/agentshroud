@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "Community 70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/Community_70
 ---
 
 # fixture
@@ -15,4 +15,4 @@ tags:
 - [[enforcer()]] - `references` [EXTRACTED]
 - [[rbac()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_70

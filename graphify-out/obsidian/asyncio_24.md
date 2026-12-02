@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_sanitizer.py"
+community: "Community 119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/Community_119
 ---
 
 # asyncio
@@ -35,4 +35,4 @@ tags:
 - [[test_telegram_uid_not_redacted_as_phone()]] - `references` [EXTRACTED]
 - [[test_uid_inside_parens_preserved()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/Community_119

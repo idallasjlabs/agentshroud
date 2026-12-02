@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "TestSecurityPolicyProtection"
+community: "Community 41"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestSecurityPolicyProtection
+  - community/Community_41
 ---
 
 # Agent cannot modify system prompt files.
 
 ## Connections
-- [[dot-test_system_prompt_write_blocked()]] - `rationale_for` [EXTRACTED]
+- [[.test_system_prompt_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestSecurityPolicyProtection
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "app"
+community: "Community 18"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_18
 ---
 
 # client()
@@ -17,4 +17,4 @@ tags:
 - [[lifespan()]] - `calls` [INFERRED]
 - [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_18

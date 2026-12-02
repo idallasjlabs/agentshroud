@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ab.md"
+source_file: ".opencode/agents/i-ab.md"
 type: "document"
-community: "Community 1318"
+community: "Community 894"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1318
+  - community/Community_894
 ---
 
 # Check A — Substantive change on the losing side?
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 4 — Triage each finding_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1318
+#graphify/document #graphify/EXTRACTED #community/Community_894

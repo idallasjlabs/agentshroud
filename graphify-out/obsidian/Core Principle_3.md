@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-sec.agent.md"
 type: "document"
-community: "Community 1446"
+community: "Community 1036"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1446
+  - community/Community_1036
 ---
 
 # Core Principle
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Security Review (SEC)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1446
+#graphify/document #graphify/EXTRACTED #community/Community_1036

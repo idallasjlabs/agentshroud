@@ -1,13 +1,13 @@
 ---
 source_file: "docs/dev-notes/job-quality-matrix.md"
 type: "rationale"
-community: "Prod/Dev Env-Split Keep-List Defect"
+community: "Community 2586"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Prod/Dev_Env-Split_Keep-List_Defect
+  - community/Community_2586
 ---
 
 # Prod/Dev Env-Split Keep-List Defect
 
-#graphify/rationale #graphify/EXTRACTED #community/Prod/Dev_Env-Split_Keep-List_Defect
+#graphify/rationale #graphify/EXTRACTED #community/Community_2586

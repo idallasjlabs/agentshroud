@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "Community 944"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/Community_944
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GroupRole]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/Community_944

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_voice_gateway.py"
+community: "Community 29"
 location: "L1912"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_gatewaypy
+  - community/Community_29
 ---
 
 # _fail_llm()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy
+#graphify/code #graphify/INFERRED #community/Community_29

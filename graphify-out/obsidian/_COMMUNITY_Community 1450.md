@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1450
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.gitguardian.yaml — ggshield CLI secret scanning allowlist config]] - document - .gitguardian.yaml
-- [[GitGuardian ignored-paths + ignored-matches for synthetic test fixtures]] - concept - .gitguardian.yaml
+- [[.agentsagentsi-cr]] - document - .agents/agents/i-cr.md
+- [[Feedback Guidelines_2]] - document - .agents/agents/i-cr.md
+- [[Output Format_65]] - document - .agents/agents/i-cr.md
+- [[Production-Specific Review Checks_2]] - document - .agents/agents/i-cr.md
+- [[Review Principles_2]] - document - .agents/agents/i-cr.md
+- [[Role_117]] - document - .agents/agents/i-cr.md
+- [[Skill Code Review (CR)_2]] - document - .agents/agents/i-cr.md
 
 ## Live Query (requires Dataview plugin)
 

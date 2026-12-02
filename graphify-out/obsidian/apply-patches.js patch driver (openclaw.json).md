@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "apply-patches.js patch driver (openclaw.json)"
+community: "Community 2537"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apply-patchesjs_patch_driver_openclawjson
+  - community/Community_2537
 ---
 
 # apply-patches.js patch driver (openclaw.json)
 
-#graphify/code #graphify/EXTRACTED #community/apply-patchesjs_patch_driver_openclawjson
+#graphify/code #graphify/EXTRACTED #community/Community_2537

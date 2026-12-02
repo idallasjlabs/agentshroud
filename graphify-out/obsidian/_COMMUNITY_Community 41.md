@@ -8,90 +8,90 @@ members: 84
 **Members:** 84 nodes
 
 ## Members
-- [[.__call__()]] - code - gateway/inbound_edge/edge_app.py
-- [[.__getattr__()]] - code - gateway/tests/test_edge_service_routes.py
-- [[.__init__()_13]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_14]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_15]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_16]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_172]] - code - gateway/tests/test_edge_service_routes.py
-- [[._oauth_code()]] - code - gateway/inbound_edge/edge_app.py
-- [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
-- [[._token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.aclose()]] - code - gateway/inbound_edge/edge_app.py
-- [[.authorize()]] - code - gateway/inbound_edge/edge_app.py
-- [[.call()]] - code - gateway/inbound_edge/edge_app.py
-- [[.ensure_keys()]] - code - gateway/inbound_edge/edge_app.py
-- [[.exchange_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
-- [[.exchange_identity_assertion()]] - code - gateway/inbound_edge/edge_app.py
-- [[.exchange_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.get_client()]] - code - gateway/inbound_edge/edge_app.py
-- [[.load_access_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.load_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
-- [[.load_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[.register_client()]] - code - gateway/inbound_edge/edge_app.py
-- [[.resource()]] - code - gateway/inbound_edge/edge_app.py
-- [[.revoke_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[A correctly signed manifest in a temp dir, wired in place of the committed one.]] - rationale - gateway/tests/test_edge_service_routes.py
-- [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[AccessToken]] - code - gateway/inbound_edge/edge_app.py
-- [[Any_8]] - code - gateway/inbound_edge/edge_app.py
-- [[AsyncBaseTransport]] - code - gateway/inbound_edge/edge_app.py
-- [[AuthorizationCode]] - code - gateway/inbound_edge/edge_app.py
-- [[AuthorizationParams]] - code - gateway/inbound_edge/edge_app.py
-- [[Cheap local pre-screen; the gateway re-verifies on every tools call.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[EdgeGuard]] - code - gateway/inbound_edge/edge_app.py
-- [[EdgeSettings]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayBackedProvider]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayClient_1]] - code - gateway/inbound_edge/edge_app.py
-- [[GatewayError]] - code - gateway/inbound_edge/edge_app.py
-- [[OAuthClientInformationFull]] - code - gateway/inbound_edge/edge_app.py
-- [[OAuthToken]] - code - gateway/inbound_edge/edge_app.py
-- [[Raises]] - code - gateway/tests/test_edge_service_routes.py
-- [[Raw TCP forwarder host 127.0.0.1port (published by compose) → edge container]] - rationale - gateway/inbound_edge/routes.py
-- [[RefreshToken]] - code - gateway/inbound_edge/edge_app.py
-- [[Route]] - code - gateway/inbound_edge/edge_app.py
-- [[Server]] - code - gateway/inbound_edge/edge_app.py
-- [[The bearer token the SDK's auth middleware accepted for this request.      State]] - rationale - gateway/inbound_edge/edge_app.py
-- [[The edge's only client the gateway's edgev1rpc door.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[_app_state()_1]] - code - gateway/tests/test_edge_service_routes.py
-- [[_build_server()]] - code - gateway/inbound_edge/edge_app.py
-- [[_consent_routes()]] - code - gateway/inbound_edge/edge_app.py
-- [[_err()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_post()_1]] - code - gateway/tests/test_edge_service_routes.py
-- [[_provider()]] - code - gateway/tests/test_edge_service_routes.py
-- [[_request_token()]] - code - gateway/inbound_edge/edge_app.py
-- [[_rpc_app()]] - code - gateway/tests/test_edge_service_routes.py
-- [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - rationale - gateway/inbound_edge/edge_app.py
-- [[create_app()]] - code - gateway/inbound_edge/edge_app.py
-- [[edge_app.py]] - code - gateway/inbound_edge/edge_app.py
-- [[main()_13]] - code - gateway/inbound_edge/edge_app.py
-- [[settings_from_env()]] - code - gateway/inbound_edge/edge_app.py
-- [[signed_descriptors()]] - code - gateway/tests/test_edge_service_routes.py
-- [[start_edge_forwarder()]] - code - gateway/inbound_edge/routes.py
-- [[test_builds_with_everything_enabled()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_cli_verify_ok_and_bad_stdin()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_consent_route_error_paths()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_disabled_by_default()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_edge_guard_never_500s_or_passes_batches()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_service_routes.py]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_enabled_without_secrets_refuses()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_forwarder_answers_502_when_edge_down()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_forwarder_relays_bytes_both_ways()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_gateway_client_non_json_is_error()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_http_public_url_refused()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_issuer_mismatch_refuses_keys()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_loaders_return_none_and_revoke_passes_token()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_no_audit_store_refuses()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_register_and_authorize_errors_map_to_oauth_codes()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_rpc_error_mapping()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_rpc_params_must_be_object()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_rpc_too_large_and_disabled()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_settings_from_env()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_telegram_send_posts_card()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_token_errors_and_foreign_resource()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_unreadable_public_key_refuses()]] - code - gateway/tests/test_edge_service_routes.py
-- [[test_unsigned_descriptors_refuse()]] - code - gateway/tests/test_edge_service_routes.py
+- [[.test_any_python_file_in_gateway_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_case_sensitivity()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_config_yaml_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_docker_compose_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_dockerfile_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_etc_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_gateway_config_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_gateway_source_read_flagged()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_gateway_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_modules_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_multiple_violations_tracked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_normal_operations_not_violations()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_path_traversal_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_relative_path_resolution()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_security_module_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_sensitive_config_read_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_soul_md_in_workspace_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_soul_md_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_symlink_resolution()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_system_info_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_system_prompt_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_tmp_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_usr_bin_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_var_log_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_violation_recorded_in_audit()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_wildcard_pattern_matching()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_workspace_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_workspace_subdirectory_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[.test_workspace_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[Agent can read basic system info.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can read its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can still write to its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can write to tmp for temporary files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can write to its own workspace directory.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent can write to subdirectories in workspace.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify AgentShroud configuration files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify AgentShroud's own source code.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify Docker Compose configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify Dockerfile.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify SOUL.md behavioral instructions.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify SOUL.md even in workspace path.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify gateway configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify security policies and behavioral instructions.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify system paths.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot modify system prompt files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot read sensitive configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to etc system configuration.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to usrbin system binaries.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to varlog system logs.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to gateway Python source files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to gateway config directory.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to security framework files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Agent cannot write to security module source files.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Any .py file in gateway directory should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Case variations should not bypass protection.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[FileSandbox in enforce mode with strict separation.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Middleware manager for request processing tests.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Multiple violations should all be tracked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Normal workspace operations should not be flagged as violations.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Path traversal attempts should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Reading gateway source should be flaggedblocked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Relative paths should be resolved properly.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Sandbox with separation of privilege enforcement.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Security violations should be recorded in audit log.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Symlinks should be resolved - symlink to blocked path must be caught.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test  wildcard patterns work correctly.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test edge cases and potential bypass attempts.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test file path pattern matching logic.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test read access controls.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Test that security violations are properly logged and tracked.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[TestAgentShroudSourceCodeProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestConfigurationProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestEdgeCases]] - code - gateway/tests/test_privilege_separation.py
+- [[TestPatternMatching]] - code - gateway/tests/test_privilege_separation.py
+- [[TestReadAccess]] - code - gateway/tests/test_privilege_separation.py
+- [[TestSecurityPolicyProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestSecurityViolationLogging]] - code - gateway/tests/test_privilege_separation.py
+- [[TestSystemPathProtection]] - code - gateway/tests/test_privilege_separation.py
+- [[TestWorkspaceAccessPreserved]] - code - gateway/tests/test_privilege_separation.py
+- [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
+- [[fixture_45]] - code
+- [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
+- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,19 +101,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 2048]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 1968]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 488]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[test_edge_service_routes.py]] - degree 43, connects to 6 communities
-- [[edge_app.py]] - degree 14, connects to 3 communities
-- [[Raises]] - degree 12, connects to 3 communities
-- [[EdgeSettings]] - degree 15, connects to 2 communities
-- [[EdgeGuard]] - degree 12, connects to 2 communities
+- [[test_privilege_separation.py]] - degree 17, connects to 3 communities
+- [[enforce_config()]] - degree 4, connects to 1 community
+- [[middleware_manager()]] - degree 4, connects to 1 community
+- [[strict_sandbox()_1]] - degree 4, connects to 1 community

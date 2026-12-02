@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "TestAuth"
+community: "Community 105"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/Community_105
 ---
 
 # oauth_security.py
@@ -20,8 +20,7 @@ tags:
 - [[PKCEViolation]] - `contains` [EXTRACTED]
 - [[RedirectMismatch]] - `contains` [EXTRACTED]
 - [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[secrets.py]] - `imports` [EXTRACTED]
 - [[test_oauth_security.py]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/Community_105

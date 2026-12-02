@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2178
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_7]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Purpose_38]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[README_43]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Related Skills_56]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Usage_59]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Approval Queue Package - WebSocket-based approval system for sensitive agent…]] - rationale - gateway/approval_queue/__init__.py
+- [[approval_queue__init__.py]] - code - gateway/approval_queue/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2178
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-
-## Top bridge nodes
-- [[Athena — Knowledge Distiller_7]] - degree 5, connects to 1 community

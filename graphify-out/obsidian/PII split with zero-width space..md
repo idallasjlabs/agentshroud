@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "TestAdversarialFormattingCaught"
+community: "Community 1496"
 location: "L318"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAdversarialFormattingCaught
+  - community/Community_1496
 ---
 
 # PII split with zero-width space.
 
 ## Connections
-- [[dot-test_zero_width_space_injection_caught()]] - `rationale_for` [EXTRACTED]
+- [[.test_zero_width_space_injection_caught()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAdversarialFormattingCaught
+#graphify/rationale #graphify/EXTRACTED #community/Community_1496

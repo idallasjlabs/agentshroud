@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "I - Information Disclosure"
+community: "Community 1783"
 location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/I_-_Information_Disclosure
+  - community/Community_1783
 ---
 
 # Threat: Environment Variable Leakage
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[I - Information Disclosure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/I_-_Information_Disclosure
+#graphify/document #graphify/EXTRACTED #community/Community_1783

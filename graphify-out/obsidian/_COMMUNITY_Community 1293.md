@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 1293
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_five_running_zero_findings()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_running_with_noncritical_findings()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_when_not_run()_1]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreRuntimeProtection_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Common Actions (Examples)]] - document - skills/openclaw/discord/SKILL.md
+- [[Discord (Via `message`)]] - document - skills/openclaw/discord/SKILL.md
+- [[Discord Components v2 preferred over legacy embeds]] - rationale - skills/openclaw/discord/SKILL.md
+- [[Guidelines]] - document - skills/openclaw/discord/SKILL.md
+- [[Musts]] - document - skills/openclaw/discord/SKILL.md
+- [[Targets]] - document - skills/openclaw/discord/SKILL.md
+- [[Writing Style (Discord)]] - document - skills/openclaw/discord/SKILL.md
+- [[discordSKILL]] - document - skills/openclaw/discord/SKILL.md
+- [[message tool (channel=discord)]] - concept - skills/openclaw/discord/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +24,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1293
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 686]]
-
-## Top bridge nodes
-- [[TestScoreRuntimeProtection_1]] - degree 5, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "rationale"
-community: "Known Log Messages"
+community: "Community 241"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Known_Log_Messages
+  - graphify/INFERRED
+  - community/Community_241
 ---
 
 # ContextGuard False Positive Collaborator Block
@@ -14,4 +14,4 @@ tags:
 - [[PII Sanitizer Blocking Legitimate Content]] - `semantically_similar_to` [INFERRED]
 - [[TELEGRAM_ISSUES]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Known_Log_Messages
+#graphify/rationale #graphify/INFERRED #community/Community_241

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TestMultiBotIsolation"
+community: "Community 148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/Community_148
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/code #graphify/EXTRACTED #community/Community_148

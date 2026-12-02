@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1615
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[__init__.py_2]] - code - gateway/approval_queue/__init__.py
+- [[BRANCH_PROTECTION]] - document - docs/governance/BRANCH_PROTECTION.md
+- [[GitHub Branch Protection — `main`]] - document - docs/governance/BRANCH_PROTECTION.md
+- [[Local Enforcement (already active)]] - document - docs/governance/BRANCH_PROTECTION.md
+- [[Required Settings]] - document - docs/governance/BRANCH_PROTECTION.md
+- [[Required Status Checks]] - document - docs/governance/BRANCH_PROTECTION.md
+- [[Verification]] - document - docs/governance/BRANCH_PROTECTION.md
 
 ## Live Query (requires Dataview plugin)
 

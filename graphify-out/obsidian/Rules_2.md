@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-session-prompt.md"
 type: "document"
-community: "Workflow: Survey → Draft → Inject → Confirm"
+community: "Community 988"
 location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workflow_Survey__Draft__Inject__Confirm
+  - community/Community_988
 ---
 
 # Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Session Prompt Generator (SESSION-PROMPT)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm
+#graphify/document #graphify/EXTRACTED #community/Community_988

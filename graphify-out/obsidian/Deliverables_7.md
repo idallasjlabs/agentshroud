@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 256"
-location: "L191"
+community: "Community 284"
+location: "L192"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_284
 ---
 
 # Deliverables
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
-- [[Reports (`.reports`)_7]] - `contains` [EXTRACTED]
-- [[Script Templates_7]] - `contains` [EXTRACTED]
-- [[Scripts (`.scripts`)_7]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_6]] - `contains` [EXTRACTED]
+- [[Reports (`.reports`)_6]] - `contains` [EXTRACTED]
+- [[Script Templates_6]] - `contains` [EXTRACTED]
+- [[Scripts (`.scripts`)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/Community_284

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "DifferentialPIIDetector"
+community: "Community 577"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/Community_577
 ---
 
 # Asymmetric PII detector: lower floor for tool results, 0.9 for prompts. This…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DifferentialPIIDetector]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/rationale #graphify/EXTRACTED #community/Community_577

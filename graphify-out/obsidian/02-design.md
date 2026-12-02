@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/02-design.md"
 type: "document"
-community: "Community 1359"
+community: "Community 1082"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1359
+  - community/Community_1082
 ---
 
 # 02-design.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Inbound MCP Edge — Design]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1359
+#graphify/document #graphify/EXTRACTED #community/Community_1082

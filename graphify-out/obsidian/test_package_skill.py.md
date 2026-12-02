@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/test_package_skill.py"
 type: "code"
-community: "package_skill"
+community: "Community 632"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/package_skill
+  - community/Community_632
 ---
 
 # test_package_skill.py
@@ -17,4 +17,4 @@ tags:
 - [[package_skill()]] - `imports` [EXTRACTED]
 - [[package_skill.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/package_skill
+#graphify/code #graphify/EXTRACTED #community/Community_632

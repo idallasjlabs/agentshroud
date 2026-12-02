@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "rationale"
-community: "ContributorManager"
+community: "Community 301"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/Community_301
 ---
 
 # Constraint check: paused (owner-initiated) and lockdown_level (auto-escalation)…
 
 ## Connections
-- [[dot-test_paused_is_independent_of_lockdown_level()]] - `rationale_for` [EXTRACTED]
+- [[.test_paused_is_independent_of_lockdown_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContributorManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "Community 1020"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_1020
 ---
 
 # ApprovalMode
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[dot-add_rule()]] - `references` [EXTRACTED]
-- [[dot-approve()]] - `references` [EXTRACTED]
-- [[dot-deny()]] - `references` [EXTRACTED]
+- [[._load_rules()]] - `calls` [EXTRACTED]
+- [[.add_rule()]] - `references` [EXTRACTED]
+- [[.approve()]] - `references` [EXTRACTED]
+- [[.deny()]] - `references` [EXTRACTED]
 - [[Approval modes for rules.]] - `rationale_for` [EXTRACTED]
-- [[Enum_9]] - `inherits` [EXTRACTED]
+- [[Enum_7]] - `inherits` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
@@ -34,4 +34,4 @@ tags:
 - [[test_egress_approve_mode_mapping()]] - `uses` [INFERRED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/Community_1020

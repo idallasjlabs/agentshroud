@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "ServerConfig"
+community: "Community 575"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/Community_575
 ---
 
 # consent_framework.py
@@ -20,4 +20,4 @@ tags:
 - [[ShellInjectionDetected]] - `contains` [EXTRACTED]
 - [[middleware.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/Community_575

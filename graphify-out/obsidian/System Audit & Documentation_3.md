@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sad.agent.md"
+source_file: "docker/config/hermes/skills/i-sad/SKILL.md"
 type: "document"
-community: "Community 1294"
-location: "L11"
+community: "Community 848"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1294
+  - community/Community_848
 ---
 
 # System Audit & Documentation
@@ -25,6 +25,6 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_3]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_3]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_3]] - `contains` [EXTRACTED]
-- [[i-sad.agent]] - `contains` [EXTRACTED]
+- [[hermesskillsi-sadSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1294
+#graphify/document #graphify/EXTRACTED #community/Community_848

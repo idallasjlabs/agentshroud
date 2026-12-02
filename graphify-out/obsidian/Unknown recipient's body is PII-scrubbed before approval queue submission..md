@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # Unknown recipient's body is PII-scrubbed before approval queue submission.
 
 ## Connections
-- [[dot-test_unknown_recipient_body_still_scrubbed()]] - `rationale_for` [EXTRACTED]
+- [[.test_unknown_recipient_body_still_scrubbed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

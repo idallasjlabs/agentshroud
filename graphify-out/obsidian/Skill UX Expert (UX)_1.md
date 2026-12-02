@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-ux/SKILL.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
+community: "Community 295"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_295
 ---
 
 # Skill: UX Expert (UX)
@@ -16,7 +16,7 @@ tags:
 - [[CLI  TUI UX_1]] - `contains` [EXTRACTED]
 - [[Core Discipline Discover → Define → Design → Validate_1]] - `contains` [EXTRACTED]
 - [[Dashboard UX_1]] - `contains` [EXTRACTED]
-- [[Dependencies_4]] - `contains` [EXTRACTED]
+- [[Dependencies_3]] - `contains` [EXTRACTED]
 - [[Form UX_1]] - `contains` [EXTRACTED]
 - [[Information Architecture_1]] - `contains` [EXTRACTED]
 - [[Interaction Design Patterns_1]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[hermesskillsi-uxSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_295

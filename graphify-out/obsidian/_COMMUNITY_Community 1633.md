@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1633
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[App Icon 128x128 (AgentShroud logo mark)]] - image - branding/icons/app/icon-128x128.png
+- [[8D Root Cause Analysis_1]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Purpose_100]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Related Skills_30]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Usage_40]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[eightd-root-cause-analysisREADME]] - document - .agents/skills/eightd-root-cause-analysis/README.md
 
 ## Live Query (requires Dataview plugin)
 

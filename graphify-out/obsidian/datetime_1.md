@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "export-email-reports.py"
+community: "Community 1186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/Community_1186
 ---
 
 # datetime
@@ -16,4 +16,4 @@ tags:
 - [[export-email-reports.py]] - `imports_from` [EXTRACTED]
 - [[export_bot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/Community_1186

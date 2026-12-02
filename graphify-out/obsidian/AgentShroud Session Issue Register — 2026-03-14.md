@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
 type: "document"
-community: "AgentShroud Session Issue Register — 2026-03-14"
+community: "Community 1557"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Session_Issue_Register__2026-03-14
+  - community/Community_1557
 ---
 
 # AgentShroud Session Issue Register — 2026-03-14
@@ -18,4 +18,4 @@ tags:
 - [[Summary_28]] - `contains` [EXTRACTED]
 - [[session-issue-register-2026-03-14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Session_Issue_Register__2026-03-14
+#graphify/document #graphify/EXTRACTED #community/Community_1557

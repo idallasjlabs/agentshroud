@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1771
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[wakeword.h]] - code - firmware/voice-terminal/main/wakeword.h
+- [[2. Environment mapping_7]] - document - reports/upgrade-2026-10-25.md
+- [[3. Upgrade table (in progress)]] - document - reports/upgrade-2026-10-25.md
+- [[Progress log (appended as work completes)]] - document - reports/upgrade-2026-10-25.md
+- [[Sunday upgrade 2026-10-25 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-10-25.md
+- [[upgrade-2026-10-25]] - document - reports/upgrade-2026-10-25.md
 
 ## Live Query (requires Dataview plugin)
 

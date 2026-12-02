@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "POST /forward/stream (streaming voice pipeline)"
+community: "Community 2788"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/POST_/forward/stream_streaming_voice_pipeline
+  - community/Community_2788
 ---
 
 # POST /forward/stream (streaming voice pipeline)
 
-#graphify/code #graphify/EXTRACTED #community/POST_/forward/stream_streaming_voice_pipeline
+#graphify/code #graphify/EXTRACTED #community/Community_2788

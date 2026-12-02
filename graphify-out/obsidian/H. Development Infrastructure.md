@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "v0.9.0 — \"Sentinel\" (Blue Team Remediation + Data Isolation + SOC)"
+community: "Community 1259"
 location: "L230"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/v090__Sentinel_Blue_Team_Remediation__Data_Isolation__SOC
+  - community/Community_1259
 ---
 
 # H. Development Infrastructure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/v090__Sentinel_Blue_Team_Remediation__Data_Isolation__SOC
+#graphify/document #graphify/EXTRACTED #community/Community_1259

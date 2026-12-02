@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-incident-response/SKILL.md"
 type: "document"
-community: "openclaw/skills/i-incident-response/SKILL.md"
+community: "Community 2148"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-incident-response/SKILLmd
+  - community/Community_2148
 ---
 
 # Skill: incident-response
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[openclawskillsi-incident-responseSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-incident-response/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2148

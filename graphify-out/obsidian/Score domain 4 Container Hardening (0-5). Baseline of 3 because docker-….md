@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "test_scanner_integration.py"
+community: "Community 803"
 location: "L1021"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/Community_803
 ---
 
 # Score domain 4: Container Hardening (0-5). Baseline of 3 because docker-…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_score_container_hardening()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_803

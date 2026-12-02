@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1334
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Check A — Substantive change on the losing side_5]] - document - .opencode/agents/i-ab.md
-- [[Check B — Tied to a real ticket_5]] - document - .opencode/agents/i-ab.md
-- [[Check C — Still broken at HEAD (not self-healed)_5]] - document - .opencode/agents/i-ab.md
-- [[Guardrails_27]] - document - .opencode/agents/i-ab.md
-- [[Invocation Forms_5]] - document - .opencode/agents/i-ab.md
-- [[Jira  PR Comment Format_5]] - document - .opencode/agents/i-ab.md
-- [[Role_189]] - document - .opencode/agents/i-ab.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - document - .opencode/agents/i-ab.md
-- [[Step 1 — Verify the script exists_5]] - document - .opencode/agents/i-ab.md
-- [[Step 2 — Determine the target_5]] - document - .opencode/agents/i-ab.md
-- [[Step 3 — Run the audit script_5]] - document - .opencode/agents/i-ab.md
-- [[Step 4 — Triage each finding_5]] - document - .opencode/agents/i-ab.md
-- [[Step 5 — Classify findings_5]] - document - .opencode/agents/i-ab.md
-- [[Step 6 — Output the report_5]] - document - .opencode/agents/i-ab.md
-- [[i-ab_3]] - document - .opencode/agents/i-ab.md
+- [[Synthetic v1modelsid response so hermes v0.16.0 preflight succeeds. The…]] - rationale - gateway/tests/test_v1_models_synthetic.py
+- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - rationale - gateway/tests/test_v1_models_synthetic.py
+- [[client()_8]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[fixture_41]] - code
+- [[parametrize_10]] - code
+- [[test_v1_messages_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_get_returns_synthetic_200()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_post_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_synthetic.py]] - code - gateway/tests/test_v1_models_synthetic.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,12 @@ members: 15
 TABLE source_file, type FROM #community/Community_1334
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[client()_8]] - degree 5, connects to 2 communities
+- [[test_v1_models_synthetic.py]] - degree 6, connects to 1 community

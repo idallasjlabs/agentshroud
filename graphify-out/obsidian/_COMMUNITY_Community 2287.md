@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill agile_5]] - document - .opencode/agents/i-agile.md
-- [[i-agile_3]] - document - .opencode/agents/i-agile.md
+- [[.ompagentsi-gitops]] - document - .omp/agents/i-gitops.md
+- [[Skill gitops_5]] - document - .omp/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 

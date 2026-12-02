@@ -1,19 +1,18 @@
 ---
-source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
+source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md"
 type: "document"
-community: "AgentShroud Security Assessment — v0.8.0"
-location: "L37"
+community: "Community 699"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Assessment__v080
+  - community/Community_699
 ---
 
-# Critical Findings
+# CRITICAL Findings
 
 ## Connections
-- [[AgentShroud Security Assessment — v0.8.0]] - `contains` [EXTRACTED]
-- [[CRITICAL-1 `history.env` committed to git with live Telegram credentials]] - `contains` [EXTRACTED]
-- [[CRITICAL-2 No request body size limits on API models]] - `contains` [EXTRACTED]
+- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 2]] - `contains` [EXTRACTED]
+- [[R2-C1 RBAC Management Endpoints Missing Authentication]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Assessment__v080
+#graphify/document #graphify/EXTRACTED #community/Community_699

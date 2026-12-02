@@ -1,11 +1,11 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "concept"
-community: "Gateway Management/Control-Plane API (v1.3.0)"
+community: "Community 682"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gateway_Management/Control-Plane_API_v130
+  - community/Community_682
 ---
 
 # SecurityFinding (data entity)
@@ -14,4 +14,4 @@ tags:
 - [[InspectionResult (data entity)]] - `shares_data_with` [EXTRACTED]
 - [[URLAnalysisResult (data entity)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gateway_Management/Control-Plane_API_v130
+#graphify/concept #graphify/EXTRACTED #community/Community_682

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestBuildCollaboratorSafeInfoResponse"
+community: "Community 273"
 location: "L4252"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestBuildCollaboratorSafeInfoResponse
+  - community/Community_273
 ---
 
 # Static response builder for collaborator conceptual queries.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestBuildCollaboratorSafeInfoResponse]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse
+#graphify/rationale #graphify/EXTRACTED #community/Community_273

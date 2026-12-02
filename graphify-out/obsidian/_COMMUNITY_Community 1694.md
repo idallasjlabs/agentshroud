@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1694
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.githubworkflowsmerge-regression-audit.yml]] - concept - docker/config/hermes/skills/i-ab/SKILL.md
+- [[8D Root Cause Analysis]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[Purpose_48]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[Related Skills_14]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[Usage_15]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[openclawskillsi-eightdREADME]] - document - docker/config/openclaw/skills/i-eightd/README.md
 
 ## Live Query (requires Dataview plugin)
 

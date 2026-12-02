@@ -1,18 +1,17 @@
 ---
-source_file: "opencode.json"
-type: "code"
-community: "mcp"
-location: "L61"
+source_file: ".github/COPILOT_CLI_SETUP.md"
+type: "document"
+community: "Community 1902"
+location: "L284"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/mcp
+  - community/Community_1902
 ---
 
-# environment
+# Environment
 
 ## Connections
-- [[PATH_21]] - `contains` [EXTRACTED]
-- [[safari]] - `contains` [EXTRACTED]
+- [[Repository Context]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp
+#graphify/document #graphify/EXTRACTED #community/Community_1902
