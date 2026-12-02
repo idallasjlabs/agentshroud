@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "agentshroud-blueteam/SKILL.md"
+community: "Community 334"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agentshroud-blueteam/SKILLmd
+  - community/Community_334
 ---
 
 # agentshroud-blueteam/SKILL.md
@@ -21,4 +21,4 @@ tags:
 - [[STPA-Sec Methodology]] - `references` [EXTRACTED]
 - [[skillsREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_334

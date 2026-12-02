@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_voice_gateway.py"
+community: "Community 29"
 location: "L533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/Community_29
 ---
 
 # _spy_get_pipeline()
@@ -15,4 +15,4 @@ tags:
 - [[_fake_kokoro_pipeline()]] - `calls` [EXTRACTED]
 - [[test_tts_synthesize_only_whitespace_after_normalise_returns_empty()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 8"
 location: "L2915"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_8
 ---
 
 # _ssh_compose()
@@ -20,4 +20,4 @@ tags:
 - [[test_ssh_compose_timeout_and_exception()]] - `calls` [EXTRACTED]
 - [[upgrade_gateway()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "PipelineAction"
+community: "Community 109"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/Community_109
 ---
 
 # _timeout_wait_for()
@@ -16,4 +16,4 @@ tags:
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 - [[test_scan_bytes_timeout()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/Community_109

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "EdgeStore"
+community: "Community 24"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/Community_24
 ---
 
 # _telegram_send()
@@ -17,4 +17,4 @@ tags:
 - [[service.py]] - `contains` [EXTRACTED]
 - [[test_telegram_send_posts_card()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/Community_24

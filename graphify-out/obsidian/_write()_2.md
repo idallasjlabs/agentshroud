@@ -1,25 +1,30 @@
 ---
-source_file: "gateway/tests/test_mcp_policy_default_failclosed.py"
+source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 35"
-location: "L73"
+community: "Community 190"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_190
 ---
 
 # _write()
 
 ## Connections
-- [[.test_configured_servers_are_allowlisted_by_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_allows_known_server_under_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
-- [[.test_explicit_policy_section_is_not_overridden()]] - `calls` [EXTRACTED]
-- [[.test_missing_section_yields_deny_by_default_policy()]] - `calls` [EXTRACTED]
-- [[.test_no_mcp_section_still_deny_by_default()]] - `calls` [EXTRACTED]
-- [[Path_36]] - `references` [EXTRACTED]
-- [[test_mcp_policy_default_failclosed.py]] - `contains` [EXTRACTED]
+- [[.test_connection_support_and_docs_are_exposed()]] - `calls` [EXTRACTED]
+- [[.test_duplicate_vendor_refuses()]] - `calls` [EXTRACTED]
+- [[.test_env_cannot_enable_an_unimplemented_chat_bridge()]] - `calls` [EXTRACTED]
+- [[.test_env_enables_a_disabled_profile()]] - `calls` [EXTRACTED]
+- [[.test_env_list_tolerates_spaces_and_empty_items()]] - `calls` [EXTRACTED]
+- [[.test_env_never_disables_or_touches_other_vendors()]] - `calls` [EXTRACTED]
+- [[.test_file_name_must_match_vendor()]] - `calls` [EXTRACTED]
+- [[.test_invalid_profile_refuses_to_load()]] - `calls` [EXTRACTED]
+- [[.test_loads()]] - `calls` [EXTRACTED]
+- [[.test_monitor_needs_ack_and_warns_loudly()]] - `calls` [EXTRACTED]
+- [[.test_profile_flag_stands_when_env_unset()]] - `calls` [EXTRACTED]
+- [[.test_threshold_may_be_raised()]] - `calls` [EXTRACTED]
+- [[.test_unknown_vendor_in_env_refuses()]] - `calls` [EXTRACTED]
+- [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_190
