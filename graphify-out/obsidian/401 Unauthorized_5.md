@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: ".cursor/agents/icloud.md"
 type: "document"
-community: "Community 706"
-location: "L145"
+community: "Community 374"
+location: "L146"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/Community_374
 ---
 
 # "401 Unauthorized"
 
 ## Connections
-- [[Troubleshooting_24]] - `contains` [EXTRACTED]
+- [[Troubleshooting_48]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_706
+#graphify/document #graphify/EXTRACTED #community/Community_374

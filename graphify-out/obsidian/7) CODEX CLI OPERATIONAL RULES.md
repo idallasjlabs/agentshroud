@@ -1,12 +1,12 @@
 ---
 source_file: "AGENTS.md"
 type: "document"
-community: "Community 283"
+community: "Community 1626"
 location: "L139"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_1626
 ---
 
 # 7) CODEX CLI OPERATIONAL RULES
@@ -18,4 +18,4 @@ tags:
 - [[When to Defer to Claude Code]] - `contains` [EXTRACTED]
 - [[Your Role in the Multi-Agent System]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Community_1626
