@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-cicd.md"
+source_file: ".github/agents/i-cicd.agent.md"
 type: "document"
-community: "Community 2027"
-location: "L32"
+community: "Community 1512"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2027
+  - community/Community_1512
 ---
 
 # Deployment Matrix  (Direct to Prod)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2027
+#graphify/document #graphify/EXTRACTED #community/Community_1512

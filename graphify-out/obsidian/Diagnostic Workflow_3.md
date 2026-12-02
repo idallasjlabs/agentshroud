@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mcpm-doctor.agent.md"
+source_file: ".cursor/agents/i-mcpm-doctor.md"
 type: "document"
-community: "Community 1017"
-location: "L125"
+community: "Community 644"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1017
+  - community/Community_644
 ---
 
 # Diagnostic Workflow
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1017
+#graphify/document #graphify/EXTRACTED #community/Community_644

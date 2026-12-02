@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_blocklist.py"
 type: "rationale"
-community: "DNSBlocklist"
+community: "Community 73"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/Community_73
 ---
 
 # Domain blocklist with Pi-hole-compatible list parsing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DNSBlocklist]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/rationale #graphify/EXTRACTED #community/Community_73

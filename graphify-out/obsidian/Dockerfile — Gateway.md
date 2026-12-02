@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/Dockerfile.gateway.md"
 type: "document"
-community: "Dockerfile — Gateway"
+community: "Community 1055"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dockerfile__Gateway
+  - community/Community_1055
 ---
 
 # Dockerfile — Gateway
@@ -22,4 +22,4 @@ tags:
 - [[Runtime Command]] - `contains` [EXTRACTED]
 - [[Security Hardening_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway
+#graphify/document #graphify/EXTRACTED #community/Community_1055

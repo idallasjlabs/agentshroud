@@ -1,20 +1,20 @@
 ---
-source_file: ".github/agents/i-aws.agent.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 222"
-location: "L196"
+community: "Community 256"
+location: "L191"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_256
 ---
 
 # Deliverables
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
-- [[Reports (`.reports`)_3]] - `contains` [EXTRACTED]
-- [[Script Templates_3]] - `contains` [EXTRACTED]
-- [[Scripts (`.scripts`)_3]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_2]] - `contains` [EXTRACTED]
+- [[Reports (`.reports`)_2]] - `contains` [EXTRACTED]
+- [[Script Templates_2]] - `contains` [EXTRACTED]
+- [[Scripts (`.scripts`)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/Community_256

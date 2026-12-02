@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".agents/skills/i-bs/SKILL.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
-location: "L281"
+community: "Community 638"
+location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Community_638
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Community_638

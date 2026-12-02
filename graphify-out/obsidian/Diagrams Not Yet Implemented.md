@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/README.md"
 type: "document"
-community: "AgentShroud — Diagram Library"
+community: "Community 1728"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__Diagram_Library
+  - community/Community_1728
 ---
 
 # Diagrams Not Yet Implemented
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud — Diagram Library]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__Diagram_Library
+#graphify/document #graphify/EXTRACTED #community/Community_1728

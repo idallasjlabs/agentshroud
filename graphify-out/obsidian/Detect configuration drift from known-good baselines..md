@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "DriftDetector"
+community: "Community 95"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DriftDetector
+  - community/Community_95
 ---
 
 # Detect configuration drift from known-good baselines.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DriftDetector]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DriftDetector
+#graphify/rationale #graphify/EXTRACTED #community/Community_95

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 384"
-location: "L281"
+community: "Community 422"
+location: "L249"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_422
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_422

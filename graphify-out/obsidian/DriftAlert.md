@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "drift_detector.py"
+community: "Community 95"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/Community_95
 ---
 
 # DriftAlert
 
 ## Connections
-- [[dot-check_drift()]] - `calls` [EXTRACTED]
+- [[.check_drift()]] - `calls` [EXTRACTED]
 - [[drift_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/code #graphify/EXTRACTED #community/Community_95

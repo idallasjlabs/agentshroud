@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
+source_file: ".agents/skills/i-ti/SKILL.md"
 type: "document"
-community: "🛡️ AgentShroud Release Plan"
-location: "L177"
+community: "Community 531"
+location: "L302"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_AgentShroud_Release_Plan
+  - community/Community_531
 ---
 
 # Dependencies
 
 ## Connections
-- [[AgentShroud v0.8.0 — Release Plan]] - `contains` [EXTRACTED]
-- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_AgentShroud_Release_Plan
+#graphify/document #graphify/EXTRACTED #community/Community_531

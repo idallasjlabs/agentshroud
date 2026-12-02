@@ -1,20 +1,17 @@
 ---
-source_file: "README.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "AgentShroud™ README"
-location: "L430"
+community: "Community 1766"
+location: "L387"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_README
+  - community/Community_1766
 ---
 
 # Documentation
 
 ## Connections
-- [[AgentShroud™ README]] - `contains` [EXTRACTED]
-- [[Development Resources]] - `contains` [EXTRACTED]
-- [[Quick Start]] - `contains` [EXTRACTED]
-- [[Technical Documentation]] - `contains` [EXTRACTED]
+- [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_README
+#graphify/document #graphify/EXTRACTED #community/Community_1766

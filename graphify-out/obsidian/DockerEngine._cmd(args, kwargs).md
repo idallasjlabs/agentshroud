@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
 type: "document"
-community: "docker_engine.py"
+community: "Community 864"
 location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docker_enginepy
+  - community/Community_864
 ---
 
 # DockerEngine._cmd(*args, **kwargs)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docker_enginepy
+#graphify/document #graphify/EXTRACTED #community/Community_864

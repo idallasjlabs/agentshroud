@@ -1,17 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: "docker/README.md"
 type: "document"
-community: "Brand Applications"
-location: "L121"
+community: "Community 1840"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brand_Applications
+  - community/Community_1840
 ---
 
 # Documentation
 
 ## Connections
-- [[Brand Applications]] - `contains` [EXTRACTED]
+- [[Files_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brand_Applications
+#graphify/document #graphify/EXTRACTED #community/Community_1840

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/cve_prefetch.py"
 type: "rationale"
-community: "cve_prefetch.py"
+community: "Community 1683"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/cve_prefetchpy
+  - community/Community_1683
 ---
 
 # Deterministic prefetch for the CVE Triage cron job. Fetches both GitHub…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cve_prefetch.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/cve_prefetchpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1683

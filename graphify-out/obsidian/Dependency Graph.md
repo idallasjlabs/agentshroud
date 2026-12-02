@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Dependency Graph.md"
 type: "document"
-community: "Features"
+community: "Community 504"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/Community_504
 ---
 
 # Dependency Graph.md
@@ -16,4 +16,4 @@ tags:
 - [[Gateway Startup Initialization Order]] - `conceptually_related_to` [EXTRACTED]
 - [[gatewayREADME]] - `conceptually_related_to` [AMBIGUOUS]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/Community_504

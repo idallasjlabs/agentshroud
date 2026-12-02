@@ -1,11 +1,11 @@
 ---
 source_file: "docker/docker-compose.agentshroud-bot.raspberrypi.yml"
 type: "code"
-community: "Trademark Statements"
+community: "Community 1067"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Trademark_Statements
+  - community/Community_1067
 ---
 
 # Docker Compose Override — Raspberry Pi Bot Host
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gateway credentialsop-proxy Endpoint (1Password isolation)]] - `shares_data_with` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Trademark_Statements
+#graphify/code #graphify/INFERRED #community/Community_1067

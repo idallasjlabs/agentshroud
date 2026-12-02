@@ -1,17 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: "branding/INDEX.md"
 type: "document"
-community: "AgentShroud Docker Configuration"
-location: "L102"
+community: "Community 1815"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Docker_Configuration
+  - community/Community_1815
 ---
 
 # Documentation
 
 ## Connections
-- [[Files_1]] - `contains` [EXTRACTED]
+- [[🎨 Quick Access]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration
+#graphify/document #graphify/EXTRACTED #community/Community_1815

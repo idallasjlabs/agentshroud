@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "multi_turn_tracker.py"
+community: "Community 1233"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_turn_trackerpy
+  - community/Community_1233
 ---
 
 # DisclosureCategory
 
 ## Connections
-- [[dot-_add_disclosure_event()]] - `references` [EXTRACTED]
+- [[._add_disclosure_event()]] - `references` [EXTRACTED]
 - [[Categories of information that contribute to disclosure scoring.]] - `rationale_for` [EXTRACTED]
-- [[Enum_11]] - `inherits` [EXTRACTED]
+- [[Enum_9]] - `inherits` [EXTRACTED]
 - [[TestMultiTurnTracker]] - `uses` [INFERRED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
 - [[str_6]] - `inherits` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy
+#graphify/code #graphify/EXTRACTED #community/Community_1233

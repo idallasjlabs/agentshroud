@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/discord/SKILL.md"
 type: "rationale"
-community: "Discord (Via `message`)"
+community: "Community 1293"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Discord_Via_message
+  - community/Community_1293
 ---
 
 # Discord Components v2 preferred over legacy embeds
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[message tool (channel=discord)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Discord_Via_message
+#graphify/rationale #graphify/EXTRACTED #community/Community_1293

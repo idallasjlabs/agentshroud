@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "rationale"
-community: "TrustLevel"
+community: "Community 10"
 location: "L263"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Community_10
 ---
 
 # Depth-2 propagation: A → B → C but NOT C → D when max_depth=2.
 
 ## Connections
-- [[dot-test_propagation_limited_to_max_depth()]] - `rationale_for` [EXTRACTED]
+- [[.test_propagation_limited_to_max_depth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustLevel
+#graphify/rationale #graphify/EXTRACTED #community/Community_10
