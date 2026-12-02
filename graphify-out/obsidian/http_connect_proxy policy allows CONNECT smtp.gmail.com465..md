@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "EgressPolicy"
+community: "Community 110"
 location: "L603"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/Community_110
 ---
 
 # http_connect_proxy policy allows CONNECT smtp.gmail.com:465.
 
 ## Connections
-- [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - `rationale_for` [EXTRACTED]
+- [[.test_connect_proxy_policy_allows_smtp_gmail_465()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy
+#graphify/rationale #graphify/EXTRACTED #community/Community_110

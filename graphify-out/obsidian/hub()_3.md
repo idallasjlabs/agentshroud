@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 48"
 location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_48
 ---
 
 # hub()
 
 ## Connections
-- [[dot-test_retry_attempt_runs_with_ipv4_forced()]] - `contains` [EXTRACTED]
+- [[.test_retry_attempt_runs_with_ipv4_forced()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_48

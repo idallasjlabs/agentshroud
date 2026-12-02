@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-architecture-review/SKILL.md"
 type: "document"
-community: "hermes/skills/i-architecture-review/SKILL.md"
+community: "Community 2124"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-architecture-review/SKILLmd
+  - community/Community_2124
 ---
 
 # hermes/skills/i-architecture-review/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill architecture-review_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-architecture-review/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2124

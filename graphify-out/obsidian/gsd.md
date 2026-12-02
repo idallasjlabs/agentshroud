@@ -1,12 +1,12 @@
 ---
 source_file: ".github/ISSUE_TEMPLATE/gsd.md"
 type: "document"
-community: "gsd.md"
+community: "Community 1613"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/gsdmd
+  - community/Community_1613
 ---
 
 # gsd.md
@@ -18,4 +18,4 @@ tags:
 - [[Outcome]] - `contains` [EXTRACTED]
 - [[Problem_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/gsdmd
+#graphify/document #graphify/EXTRACTED #community/Community_1613

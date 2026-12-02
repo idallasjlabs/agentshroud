@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "EnvelopeSigner"
+community: "Community 322"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/Community_322
 ---
 
 # handler()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pke_status_summary_and_per_feed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/Community_322

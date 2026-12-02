@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-eightd/README.md"
 type: "document"
-community: "i-eightd SKILL — 8D Root Cause Analysis"
+community: "Community 1540"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-eightd_SKILL__8D_Root_Cause_Analysis
+  - community/Community_1540
 ---
 
 # i-eightd README — 8D Root Cause Analysis
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-eightd SKILL — 8D Root Cause Analysis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/i-eightd_SKILL__8D_Root_Cause_Analysis
+#graphify/document #graphify/EXTRACTED #community/Community_1540

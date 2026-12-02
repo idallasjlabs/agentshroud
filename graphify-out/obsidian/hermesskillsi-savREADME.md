@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-sav/README.md"
 type: "document"
-community: "hermes/skills/i-bs/README.md"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-bs/READMEmd
+  - community/Community_83
 ---
 
 # hermes/skills/i-sav/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit Vault_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_83

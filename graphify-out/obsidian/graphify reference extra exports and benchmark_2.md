@@ -1,19 +1,19 @@
 ---
 source_file: ".agents/skills/graphify/references/exports.md"
 type: "document"
-community: "graphify reference: extra exports and benchmark"
+community: "Community 419"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/Community_419
 ---
 
 # graphify reference: extra exports and benchmark
 
 ## Connections
-- [[dot-agentsskillsgraphifyreferencesexports]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
+- [[.agentsskillsgraphifyreferencesexports]] - `contains` [EXTRACTED]
+- [[.agentsskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 - [[Step 6b - Wiki (only if --wiki flag)_2]] - `contains` [EXTRACTED]
 - [[Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)_2]] - `contains` [EXTRACTED]
 - [[Step 7b - SVG export (only if --svg flag)_2]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[Step 7d - MCP server (only if --mcp flag)_2]] - `contains` [EXTRACTED]
 - [[Step 8 - Token reduction benchmark (only if total_words  5000)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/document #graphify/EXTRACTED #community/Community_419

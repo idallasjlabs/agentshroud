@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-sdlc/SKILL.md"
 type: "document"
-community: "i-sdlc SKILL"
+community: "Community 2533"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-sdlc_SKILL
+  - community/Community_2533
 ---
 
 # i-sdlc SKILL
 
-#graphify/document #graphify/EXTRACTED #community/i-sdlc_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_2533

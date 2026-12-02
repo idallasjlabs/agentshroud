@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "ResourceGuard"
+community: "Community 344"
 location: "L30"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ResourceGuard
+  - graphify/INFERRED
+  - community/Community_344
 ---
 
 # guard()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_108]] - `references` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/INFERRED #community/Community_344

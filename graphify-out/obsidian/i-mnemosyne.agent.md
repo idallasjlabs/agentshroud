@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-mnemosyne.agent.md"
 type: "document"
-community: "Community 1981"
+community: "Community 1425"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1981
+  - community/Community_1425
 ---
 
 # i-mnemosyne.agent.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1981
+#graphify/document #graphify/EXTRACTED #community/Community_1425

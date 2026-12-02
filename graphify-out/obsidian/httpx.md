@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "AgentTarget"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # httpx.md
@@ -40,4 +40,4 @@ tags:
 - [[test_soc_egress_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentTarget
+#graphify/document #graphify/EXTRACTED #community/Community_2

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "TestGroupMemoryNamespaceIsolation"
+community: "Community 1102"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestGroupMemoryNamespaceIsolation
+  - community/Community_1102
 ---
 
 # group-A and group-B memory files must be in separate directories.
 
 ## Connections
-- [[dot-test_group_memory_physically_isolated()]] - `rationale_for` [EXTRACTED]
+- [[.test_group_memory_physically_isolated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation
+#graphify/rationale #graphify/EXTRACTED #community/Community_1102

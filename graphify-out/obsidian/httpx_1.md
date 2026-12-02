@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "AgentTarget"
+community: "Community 1570"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_1570
 ---
 
 # httpx
@@ -19,4 +19,4 @@ tags:
 - [[Where Used_5]] - `contains` [EXTRACTED]
 - [[httpx]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentTarget
+#graphify/document #graphify/EXTRACTED #community/Community_1570

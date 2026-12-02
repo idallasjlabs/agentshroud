@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/goplaces/SKILL.md"
 type: "document"
-community: "goplaces/SKILL.md"
+community: "Community 2036"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/goplaces/SKILLmd
+  - community/Community_2036
 ---
 
 # goplaces/SKILL.md
@@ -15,4 +15,4 @@ tags:
 - [[goplaces]] - `contains` [EXTRACTED]
 - [[goplaces CLI]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/goplaces/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2036

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-mac/README.md"
 type: "document"
-community: "Mac App Discovery Skill"
+community: "Community 238"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mac_App_Discovery_Skill
+  - community/Community_238
 ---
 
 # i-mac README (macOS System Administrator)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mac App Discovery Skill]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mac_App_Discovery_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_238

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-cr/README.md"
 type: "document"
-community: "Project Management (SKILL)"
+community: "Community 685"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Project_Management_SKILL
+  - community/Community_685
 ---
 
 # hermes/skills/i-cr/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Code Review (CR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_685

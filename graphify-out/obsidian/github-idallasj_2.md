@@ -1,18 +1,18 @@
 ---
 source_file: ".github/mcp.json"
 type: "code"
-community: ".github/mcp.json"
+community: "Community 521"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/github/mcpjson
+  - community/Community_521
 ---
 
 # github-idallasj
 
 ## Connections
-- [[dot-githubmcp.json]] - `contains` [EXTRACTED]
-- [[dot-llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_1]] - `references` [EXTRACTED]
+- [[.githubmcp.json]] - `contains` [EXTRACTED]
+- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/github/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_521

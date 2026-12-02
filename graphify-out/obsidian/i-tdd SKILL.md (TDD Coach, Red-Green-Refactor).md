@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-tdd/SKILL.md"
 type: "document"
-community: "i-tdd README.md"
+community: "Community 2279"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/i-tdd_READMEmd
+  - community/Community_2279
 ---
 
 # i-tdd SKILL.md (TDD Coach, Red-Green-Refactor)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-tdd README]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/i-tdd_READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_2279
