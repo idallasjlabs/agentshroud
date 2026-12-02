@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "rationale"
-community: "DNSBlocklist"
+community: "Community 73"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/Community_73
 ---
 
 # stats() returns the expected keys.
 
 ## Connections
-- [[dot-test_stats_returns_counts()]] - `rationale_for` [EXTRACTED]
+- [[.test_stats_returns_counts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/rationale #graphify/EXTRACTED #community/Community_73

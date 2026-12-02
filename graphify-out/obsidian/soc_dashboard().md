@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc_dashboard"
+community: "Community 1582"
 location: "L3248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_dashboard
+  - community/Community_1582
 ---
 
 # soc_dashboard()
@@ -18,4 +18,4 @@ tags:
 - [[get]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_dashboard
+#graphify/code #graphify/EXTRACTED #community/Community_1582

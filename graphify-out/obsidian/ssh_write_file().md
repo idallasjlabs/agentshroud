@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/models.py"
+community: "Community 1"
 location: "L1118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_1
 ---
 
 # ssh_write_file()
@@ -21,4 +21,4 @@ tags:
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[post_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_1

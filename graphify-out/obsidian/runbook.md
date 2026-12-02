@@ -1,17 +1,21 @@
 ---
-source_file: "docs/operations/runbook.md"
+source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "AgentShroud Operations Runbook"
+community: "Community 658"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Operations_Runbook
+  - community/Community_658
 ---
 
-# runbook.md
+# RUNBOOK.md
 
 ## Connections
-- [[AgentShroud Operations Runbook]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
+- [[Colima Troubleshooting Procedures]] - `references` [EXTRACTED]
+- [[Glibc TLS Block Allocation Fix (Container Rebuild)]] - `references` [EXTRACTED]
+- [[Multi-Host Infrastructure (MarvinTrillianPi)]] - `references` [EXTRACTED]
+- [[troubleshooting]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Runbook
+#graphify/document #graphify/EXTRACTED #community/Community_658

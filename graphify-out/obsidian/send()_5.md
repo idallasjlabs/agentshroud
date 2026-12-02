@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "_run_asgi"
+community: "Community 345"
 location: "L874"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/Community_345
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_generic_exception_and_failing_close_swallowed()]] - `contains` [EXTRACTED]
+- [[.test_generic_exception_and_failing_close_swallowed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_asgi
+#graphify/code #graphify/EXTRACTED #community/Community_345

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/agents/i-security-reviewer.md"
+source_file: ".omp/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 1021"
-location: "L1"
+community: "Community 2295"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1021
+  - community/Community_2295
 ---
 
 # security-reviewer
 
 ## Connections
-- [[i-security-reviewer_4]] - `contains` [EXTRACTED]
+- [[.ompagentsi-security-reviewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1021
+#graphify/document #graphify/EXTRACTED #community/Community_2295

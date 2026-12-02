@@ -1,23 +1,23 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 2033"
+community: "Community 1458"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2033
+  - community/Community_1458
 ---
 
 # schema.json
 
 ## Connections
 - [[$id]] - `contains` [EXTRACTED]
-- [[$schema]] - `contains` [EXTRACTED]
-- [[additionalProperties]] - `contains` [EXTRACTED]
+- [[$schema_1]] - `contains` [EXTRACTED]
+- [[additionalProperties_3]] - `contains` [EXTRACTED]
 - [[properties]] - `contains` [EXTRACTED]
-- [[required]] - `contains` [EXTRACTED]
+- [[required_3]] - `contains` [EXTRACTED]
 - [[title]] - `contains` [EXTRACTED]
-- [[type]] - `contains` [EXTRACTED]
+- [[type_27]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2033
+#graphify/code #graphify/EXTRACTED #community/Community_1458

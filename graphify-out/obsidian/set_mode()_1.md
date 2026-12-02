@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "cli/main.py"
+community: "Community 72"
 location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/Community_72
 ---
 
 # set_mode()
@@ -20,4 +20,4 @@ tags:
 - [[command_9]] - `references` [EXTRACTED]
 - [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_72

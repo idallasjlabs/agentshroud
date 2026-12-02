@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/spotify-player/SKILL.md"
 type: "document"
-community: "spotify-player/SKILL.md"
+community: "Community 2360"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spotify-player/SKILLmd
+  - community/Community_2360
 ---
 
 # spotify-player/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[spogo  spotify_player]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spotify-player/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_2360

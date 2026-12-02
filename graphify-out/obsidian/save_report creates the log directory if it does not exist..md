@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "rationale"
-community: "parse_trivy_output"
+community: "Community 277"
 location: "L287"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/Community_277
 ---
 
 # save_report creates the log directory if it does not exist.
 
 ## Connections
-- [[dot-test_log_dir_created_if_missing()]] - `rationale_for` [EXTRACTED]
+- [[.test_log_dir_created_if_missing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/rationale #graphify/EXTRACTED #community/Community_277

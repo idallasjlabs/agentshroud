@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/tts.py"
 type: "code"
-community: "tts.py"
+community: "Community 760"
 location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/Community_760
 ---
 
 # synthesize()
@@ -20,4 +20,4 @@ tags:
 - [[test_tts_empty_text_returns_empty()]] - `calls` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ttspy
+#graphify/code #graphify/EXTRACTED #community/Community_760

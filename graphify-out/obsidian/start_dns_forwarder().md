@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "Community 336"
 location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/Community_336
 ---
 
 # start_dns_forwarder()
 
 ## Connections
-- [[dot-test_binds_and_returns_transport()]] - `calls` [EXTRACTED]
+- [[.test_binds_and_returns_transport()]] - `calls` [EXTRACTED]
 - [[DNSForwarderProtocol]] - `calls` [EXTRACTED]
 - [[DatagramTransport]] - `references` [EXTRACTED]
 - [[Start the DNS forwarding server with optional blocklist. Returns the transport…]] - `rationale_for` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[main()_32]] - `calls` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_336

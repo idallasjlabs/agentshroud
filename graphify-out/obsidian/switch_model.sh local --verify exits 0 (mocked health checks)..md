@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "rationale"
-community: "._run_and_read"
+community: "Community 117"
 location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_run_and_read
+  - community/Community_117
 ---
 
 # switch_model.sh local --verify exits 0 (mocked health checks).
 
 ## Connections
-- [[dot-test_verify_flag_accepted_without_error()]] - `rationale_for` [EXTRACTED]
+- [[.test_verify_flag_accepted_without_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_run_and_read
+#graphify/rationale #graphify/EXTRACTED #community/Community_117

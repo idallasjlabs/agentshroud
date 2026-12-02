@@ -1,21 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/skill.json"
-type: "code"
-community: "skill.json"
-location: "L34"
+source_file: "CHANGELOG.md"
+type: "document"
+community: "Community 912"
+location: "L1034"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/skilljson
+  - community/Community_912
 ---
 
-# security
+# Security
 
 ## Connections
-- [[auditLogging]] - `contains` [EXTRACTED]
-- [[filesystemAccess]] - `contains` [EXTRACTED]
-- [[networkAccess]] - `contains` [EXTRACTED]
-- [[requiresApproval]] - `contains` [EXTRACTED]
-- [[skill.json]] - `contains` [EXTRACTED]
+- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skilljson
+#graphify/document #graphify/EXTRACTED #community/Community_912

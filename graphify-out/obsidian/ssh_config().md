@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "SSHProxy"
+community: "Community 2"
 location: "L35"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SSHProxy
+  - graphify/INFERRED
+  - community/Community_2
 ---
 
 # ssh_config()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_60]] - `references` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/INFERRED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_0
 ---
 
 # sanitizer.py
@@ -21,9 +21,7 @@ tags:
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[load_all_secret_file_values()]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
-- [[test_block_credentials.py]] - `imports_from` [EXTRACTED]
 - [[test_canary.py]] - `imports_from` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `imports_from` [EXTRACTED]
@@ -39,4 +37,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "tool_chain_analyzer.py"
+community: "Community 712"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_chain_analyzerpy
+  - community/Community_712
 ---
 
 # str
@@ -14,4 +14,4 @@ tags:
 - [[ChainAction]] - `inherits` [EXTRACTED]
 - [[RiskLevel_6]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/Community_712

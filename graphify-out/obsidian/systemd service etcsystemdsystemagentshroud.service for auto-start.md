@@ -1,11 +1,11 @@
 ---
 source_file: "docs/operations/linux.md"
 type: "concept"
-community: "Updating AgentShroud"
+community: "Community 656"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Updating_AgentShroud
+  - community/Community_656
 ---
 
 # systemd service /etc/systemd/system/agentshroud.service for auto-start
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deploying AgentShroud on Linux (docsoperationslinux.md)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Updating_AgentShroud
+#graphify/concept #graphify/EXTRACTED #community/Community_656

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "management.py"
+community: "Community 159"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/Community_159
 ---
 
 # ssh()
@@ -16,4 +16,4 @@ tags:
 - [[get_6]] - `references` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/Community_159

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/sql-fixtures.sh"
 type: "code"
-community: "sql-fixtures.sh"
+community: "Community 2345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sql-fixturessh
+  - community/Community_2345
 ---
 
 # sql-fixtures.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sql-fixtures.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sql-fixturessh
+#graphify/code #graphify/EXTRACTED #community/Community_2345

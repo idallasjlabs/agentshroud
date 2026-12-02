@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/hermes-cron/sunday-upgrade-report.sh"
 type: "code"
-community: "sunday-upgrade-report.sh"
+community: "Community 2333"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-upgrade-reportsh
+  - community/Community_2333
 ---
 
 # sunday-upgrade-report.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sunday-upgrade-report.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-reportsh
+#graphify/code #graphify/EXTRACTED #community/Community_2333

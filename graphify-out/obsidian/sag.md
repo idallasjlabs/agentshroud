@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/sag/SKILL.md"
 type: "document"
-community: "sag"
+community: "Community 2045"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/sag
+  - community/Community_2045
 ---
 
 # sag
@@ -15,4 +15,4 @@ tags:
 - [[Chat voice responses]] - `contains` [EXTRACTED]
 - [[sagSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/sag
+#graphify/document #graphify/EXTRACTED #community/Community_2045

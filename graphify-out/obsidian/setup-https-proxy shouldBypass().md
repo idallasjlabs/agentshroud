@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/setup-https-proxy.js"
 type: "code"
-community: "setup-https-proxy proxyCreateConnection"
+community: "Community 1971"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setup-https-proxy_proxyCreateConnection
+  - community/Community_1971
 ---
 
 # setup-https-proxy shouldBypass()
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[setup-https-proxy proxyCreateConnection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setup-https-proxy_proxyCreateConnection
+#graphify/code #graphify/EXTRACTED #community/Community_1971

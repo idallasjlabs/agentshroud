@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/switch_model.sh"
 type: "code"
-community: "switch_model.sh"
+community: "Community 1350"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/switch_modelsh
+  - community/Community_1350
 ---
 
 # switch_model.sh script
@@ -20,4 +20,4 @@ tags:
 - [[usage()_8]] - `calls` [EXTRACTED]
 - [[verify_both_bots_healthy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/switch_modelsh
+#graphify/code #graphify/EXTRACTED #community/Community_1350

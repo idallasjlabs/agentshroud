@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "installer.py"
+community: "Community 488"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Community_488
 ---
 
 # start_install()
@@ -17,4 +17,4 @@ tags:
 - [[installer.py]] - `contains` [EXTRACTED]
 - [[post_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/Community_488

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/summarize/SKILL.md"
 type: "document"
-community: "Summarize"
+community: "Community 1445"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summarize
+  - community/Community_1445
 ---
 
 # summarize/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Summarize]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summarize
+#graphify/document #graphify/EXTRACTED #community/Community_1445

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentRegistry"
+community: "Community 38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/Community_38
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IsolationStatus]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/Community_38

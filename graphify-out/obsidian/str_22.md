@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "LockdownLevel"
+community: "Community 459"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/Community_459
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LockdownLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/Community_459

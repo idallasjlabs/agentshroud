@@ -1,17 +1,18 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "SECURITY.md"
 type: "document"
-community: "Added"
-location: "L1133"
+community: "Community 1283"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Added
+  - community/Community_1283
 ---
 
-# Security
+# SECURITY.md
 
 ## Connections
-- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Security Policy]] - `contains` [EXTRACTED]
+- [[CONTRIBUTING]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Added
+#graphify/document #graphify/EXTRACTED #community/Community_1283
