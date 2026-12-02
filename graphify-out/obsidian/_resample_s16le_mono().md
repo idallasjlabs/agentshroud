@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/tts.py"
 type: "code"
-community: "tts.py"
+community: "Community 760"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/Community_760
 ---
 
 # _resample_s16le_mono()
@@ -19,4 +19,4 @@ tags:
 - [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ttspy
+#graphify/code #graphify/EXTRACTED #community/Community_760

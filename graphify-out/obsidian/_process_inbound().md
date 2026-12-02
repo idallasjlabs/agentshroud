@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "ForwardRequest"
+community: "Community 14"
 location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_14
 ---
 
 # _process_inbound()
@@ -22,4 +22,4 @@ tags:
 - [[forward_content_stream()]] - `calls` [EXTRACTED]
 - [[source()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_14

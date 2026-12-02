@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/stt.py"
 type: "code"
-community: "test_voice_stt_model_ab.py"
+community: "Community 142"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_stt_model_abpy
+  - community/Community_142
 ---
 
 # _resolve_model_size()
@@ -19,4 +19,4 @@ tags:
 - [[test_module_model_size_env_override()]] - `calls` [EXTRACTED]
 - [[test_module_model_size_invalid_env_falls_back()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy
+#graphify/code #graphify/EXTRACTED #community/Community_142

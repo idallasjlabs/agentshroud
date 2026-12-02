@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
+community: "Community 82"
 location: "L160"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_llm_proxy_failoverpy
+  - community/Community_82
 ---
 
 # _no_sleep()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forward_request_default_still_retries_429()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/INFERRED #community/Community_82

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/heartbeat.sh"
 type: "code"
-community: "heartbeat.sh"
+community: "Community 1966"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heartbeatsh
+  - community/Community_1966
 ---
 
 # _log()
@@ -15,4 +15,4 @@ tags:
 - [[heartbeat.sh]] - `defines` [EXTRACTED]
 - [[heartbeat.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heartbeatsh
+#graphify/code #graphify/EXTRACTED #community/Community_1966

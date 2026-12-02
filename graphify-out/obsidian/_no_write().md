@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "TestNvdReportOnly"
+community: "Community 1422"
 location: "L375"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestNvdReportOnly
+  - community/Community_1422
 ---
 
 # _no_write()
 
 ## Connections
-- [[dot-_run()_1]] - `indirect_call` [INFERRED]
+- [[._run()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestNvdReportOnly
+#graphify/code #graphify/INFERRED #community/Community_1422

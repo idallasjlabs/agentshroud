@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOwnerMirrorCoalescing"
+community: "Community 1608"
 location: "L4869"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOwnerMirrorCoalescing
+  - community/Community_1608
 ---
 
 # _mirror_to_owner_if_collaborator must coalesce within the window.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestOwnerMirrorCoalescing]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOwnerMirrorCoalescing
+#graphify/rationale #graphify/EXTRACTED #community/Community_1608

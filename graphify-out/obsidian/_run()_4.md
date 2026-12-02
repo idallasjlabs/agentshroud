@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "test_container_dns_check.py"
+community: "Community 804"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_container_dns_checkpy
+  - community/Community_804
 ---
 
 # _run()
 
 ## Connections
-- [[Path_12]] - `references` [EXTRACTED]
+- [[Path_7]] - `references` [EXTRACTED]
 - [[_run_hc()]] - `calls` [EXTRACTED]
 - [[_run_pd()]] - `calls` [EXTRACTED]
 - [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy
+#graphify/code #graphify/EXTRACTED #community/Community_804

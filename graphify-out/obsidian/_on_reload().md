@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 227"
 location: "L215"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ingest_api/configpy
+  - community/Community_227
 ---
 
 # _on_reload()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_drive()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/configpy
+#graphify/code #graphify/INFERRED #community/Community_227
