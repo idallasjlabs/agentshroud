@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: "docker/config/openclaw/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1184"
-location: "L15"
+community: "Community 1378"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1184
+  - community/Community_1378
 ---
 
 # Persona
 
 ## Connections
-- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1184
+#graphify/document #graphify/EXTRACTED #community/Community_1378

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/Community_3
 ---
 
 # Path
 
 ## Connections
-- [[load_snapshot()]] - `references` [EXTRACTED]
+- [[_parse()]] - `references` [EXTRACTED]
+- [[load_profiles()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/EXTRACTED #community/Community_3

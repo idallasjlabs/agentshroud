@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/sec-defense.md"
 type: "document"
-community: "Community 1332"
+community: "Community 893"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1332
+  - community/Community_893
 ---
 
 # Phase 1: Code-Level Module Audit
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1332
+#graphify/document #graphify/EXTRACTED #community/Community_893

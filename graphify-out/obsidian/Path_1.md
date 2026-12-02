@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "tests/startup_smoke/test_apply_patches.js"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "Community 1269"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/Community_1269
 ---
 
-# Path
+# path
 
 ## Connections
-- [[_rel()]] - `references` [EXTRACTED]
-- [[gap_report_path()]] - `references` [EXTRACTED]
+- [[test_apply_patches.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/Community_1269

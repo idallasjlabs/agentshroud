@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1115"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1115
 ---
 
 # Persona
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1115

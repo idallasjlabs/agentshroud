@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard.py"
+community: "Community 1349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/Community_1349
 ---
 
 # Path
 
 ## Connections
-- [[_load_contributor_logs()]] - `references` [EXTRACTED]
-- [[_parse_collaborator_log_dirs()]] - `references` [EXTRACTED]
+- [[_load_json()]] - `references` [EXTRACTED]
+- [[check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/Community_1349

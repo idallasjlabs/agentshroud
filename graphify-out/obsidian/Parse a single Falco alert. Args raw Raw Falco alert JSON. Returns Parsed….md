@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "FalcoAlertWatcher"
+community: "Community 177"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_177
 ---
 
 # Parse a single Falco alert. Args: raw: Raw Falco alert JSON. Returns: Parsed…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[parse_alert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/rationale #graphify/EXTRACTED #community/Community_177

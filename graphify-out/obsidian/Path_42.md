@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_run_4b"
+community: "Community 1159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/Community_1159
 ---
 
 # Path
 
 ## Connections
-- [[_run()_6]] - `references` [EXTRACTED]
-- [[_run_4b()]] - `references` [EXTRACTED]
+- [[.__init__()_172]] - `references` [EXTRACTED]
+- [[._load_latest_file()]] - `references` [EXTRACTED]
+- [[.save()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_4b
+#graphify/code #graphify/EXTRACTED #community/Community_1159

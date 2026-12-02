@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/peekaboo/SKILL.md"
 type: "document"
-community: "Examples"
+community: "Community 823"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Examples
+  - community/Community_823
 ---
 
 # Peekaboo
@@ -20,4 +20,4 @@ tags:
 - [[Quickstart (happy path)]] - `contains` [EXTRACTED]
 - [[peekabooSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Examples
+#graphify/document #graphify/EXTRACTED #community/Community_823

@@ -1,17 +1,18 @@
 ---
-source_file: "scripts/peer-review.sh"
+source_file: ".omp/mcp.json"
 type: "code"
-community: "Community 1118"
-location: "L21"
+community: "Community 523"
+location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1118
+  - community/Community_523
 ---
 
 # PATH
 
 ## Connections
-- [[peer-review.sh]] - `defines` [EXTRACTED]
+- [[safari_4]] - `requires_env` [EXTRACTED]
+- [[xmind_4]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1118
+#graphify/code #graphify/EXTRACTED #community/Community_523

@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 21"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_21
 ---
 
 # PermissionLevel
 
 ## Connections
-- [[dot-__ge__()]] - `method` [EXTRACTED]
-- [[dot-__gt__()]] - `method` [EXTRACTED]
-- [[dot-__le__()]] - `method` [EXTRACTED]
-- [[dot-__lt__()]] - `method` [EXTRACTED]
-- [[dot-from_dict()_6]] - `calls` [EXTRACTED]
-- [[dot-infer_permission_level()]] - `references` [EXTRACTED]
-- [[dot-level_value()]] - `method` [EXTRACTED]
-- [[Enum_16]] - `inherits` [EXTRACTED]
+- [[.__ge__()]] - `method` [EXTRACTED]
+- [[.__gt__()]] - `method` [EXTRACTED]
+- [[.__le__()]] - `method` [EXTRACTED]
+- [[.__lt__()]] - `method` [EXTRACTED]
+- [[.from_dict()_6]] - `calls` [EXTRACTED]
+- [[.infer_permission_level()]] - `references` [EXTRACTED]
+- [[.level_value()]] - `method` [EXTRACTED]
+- [[Enum_13]] - `inherits` [EXTRACTED]
 - [[MCPPermissionManager]] - `uses` [INFERRED]
 - [[PermissionCheck]] - `uses` [INFERRED]
 - [[TestInferPermission]] - `uses` [INFERRED]
@@ -36,4 +36,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_21
