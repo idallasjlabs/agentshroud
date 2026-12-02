@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/agentshroud-redteam/references/steve-hay-assessment.md"
 type: "document"
-community: "agentshroud-redteam/references/steve-hay-assessment.md"
+community: "Community 2350"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agentshroud-redteam/references/steve-hay-assessmentmd
+  - community/Community_2350
 ---
 
 # feature-priorities
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[agentshroud-redteamreferencessteve-hay-assessment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-redteam/references/steve-hay-assessmentmd
+#graphify/document #graphify/EXTRACTED #community/Community_2350

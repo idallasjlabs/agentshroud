@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolACLEnforcer"
+community: "Community 5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/Community_5
 ---
 
 # fixture
 
 ## Connections
-- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[.enforcer()]] - `references` [EXTRACTED]
 - [[enforcer()_3]] - `references` [EXTRACTED]
 - [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_5

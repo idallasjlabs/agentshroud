@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/AGENTS.md"
 type: "document"
-community: "AgentShroud™ — OpenClaw Local-Model Tool-Use Instructions"
+community: "Community 1072"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__OpenClaw_Local-Model_Tool-Use_Instructions
+  - community/Community_1072
 ---
 
 # file_read
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Approved Tools and Their Arguments]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__OpenClaw_Local-Model_Tool-Use_Instructions
+#graphify/document #graphify/EXTRACTED #community/Community_1072

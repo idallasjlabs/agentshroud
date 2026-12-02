@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "GitGuard"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/Community_111
 ---
 
 # git_guard.py
 
 ## Connections
-- [[Enum_30]] - `imports_from` [EXTRACTED]
+- [[Enum_26]] - `imports_from` [EXTRACTED]
 - [[Git Hook Guard - Security Hardening Module Scan git hooks and package…]] - `rationale_for` [EXTRACTED]
 - [[GitGuard]] - `contains` [EXTRACTED]
 - [[SecurityFinding]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_git_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_111

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 48"
 location: "L271"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/discover_upstream_versionspy
+  - community/Community_48
 ---
 
 # fetch()
 
 ## Connections
-- [[dot-test_first_attempt_keeps_default_resolver()]] - `indirect_call` [INFERRED]
-- [[dot-test_retry_attempts_force_ipv4()]] - `indirect_call` [INFERRED]
+- [[.test_first_attempt_keeps_default_resolver()]] - `indirect_call` [INFERRED]
+- [[.test_retry_attempts_force_ipv4()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy
+#graphify/code #graphify/INFERRED #community/Community_48

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/Community_3
 ---
 
 # fixture
@@ -15,4 +15,4 @@ tags:
 - [[store()_2]] - `references` [EXTRACTED]
 - [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/Community_3

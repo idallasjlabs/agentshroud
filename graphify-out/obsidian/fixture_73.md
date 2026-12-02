@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_2
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ledger()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_2

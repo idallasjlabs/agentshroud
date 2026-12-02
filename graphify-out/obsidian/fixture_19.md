@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "Community 75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_75
 ---
 
 # fixture
@@ -15,4 +15,4 @@ tags:
 - [[router()]] - `references` [EXTRACTED]
 - [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_75

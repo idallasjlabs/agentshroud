@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_cross_bot_trust_ledger.py"
+community: "Community 10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cross_bot_trust_ledgerpy
+  - community/Community_10
 ---
 
 # fixture
@@ -16,4 +16,4 @@ tags:
 - [[openclaw_tm()]] - `references` [EXTRACTED]
 - [[policy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy
+#graphify/code #graphify/EXTRACTED #community/Community_10

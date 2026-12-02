@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "Community 231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/Community_231
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[enforcer()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_231

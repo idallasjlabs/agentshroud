@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Community_80
 ---
 
 # fixture
@@ -18,4 +18,4 @@ tags:
 - [[proxy()]] - `references` [EXTRACTED]
 - [[strict_inspector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_80

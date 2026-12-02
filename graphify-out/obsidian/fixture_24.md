@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "Community 230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/Community_230
 ---
 
 # fixture
@@ -14,4 +14,4 @@ tags:
 - [[config()_1]] - `references` [EXTRACTED]
 - [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/Community_230

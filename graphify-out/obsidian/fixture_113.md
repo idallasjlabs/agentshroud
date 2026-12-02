@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "IntelReportStore"
+community: "Community 360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/Community_360
 ---
 
 # fixture
 
 ## Connections
-- [[dot-store()_1]] - `references` [EXTRACTED]
-- [[dot-store_dir()]] - `references` [EXTRACTED]
+- [[.store()_1]] - `references` [EXTRACTED]
+- [[.store_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/Community_360

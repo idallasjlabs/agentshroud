@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "Community 60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/Community_60
 ---
 
 # fixture
@@ -14,4 +14,4 @@ tags:
 - [[enhanced_mfa_queue()]] - `references` [EXTRACTED]
 - [[now()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_60

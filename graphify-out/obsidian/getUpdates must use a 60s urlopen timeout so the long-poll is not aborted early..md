@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestReplayBufferOffsetParsing"
+community: "Community 718"
 location: "L4510"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestReplayBufferOffsetParsing
+  - community/Community_718
 ---
 
 # getUpdates must use a 60s urlopen timeout so the long-poll is not aborted early.
 
 ## Connections
-- [[dot-test_long_poll_timeout_remains_60s()]] - `rationale_for` [EXTRACTED]
+- [[.test_long_poll_timeout_remains_60s()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestReplayBufferOffsetParsing
+#graphify/rationale #graphify/EXTRACTED #community/Community_718

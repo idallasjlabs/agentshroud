@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResponseConsistency"
+community: "Community 1170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResponseConsistency
+  - community/Community_1170
 ---
 
 # fixture
 
 ## Connections
-- [[dot-tracker()]] - `references` [EXTRACTED]
+- [[.tracker()]] - `references` [EXTRACTED]
 - [[mock_alert_callback()]] - `references` [EXTRACTED]
 - [[multi_turn_tracker()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency
+#graphify/code #graphify/EXTRACTED #community/Community_1170

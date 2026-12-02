@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1876"
+community: "Community 1180"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1876
+  - community/Community_1180
 ---
 
 # flow.mmd (Mermaid)
 
 ## Connections
-- [[Output Format_46]] - `contains` [EXTRACTED]
+- [[Output Format_33]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1876
+#graphify/document #graphify/EXTRACTED #community/Community_1180

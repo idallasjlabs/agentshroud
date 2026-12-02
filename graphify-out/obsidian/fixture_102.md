@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_docs_accuracy.py"
+community: "Community 278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/Community_278
 ---
 
 # fixture
 
 ## Connections
-- [[dot-contributing()]] - `references` [EXTRACTED]
-- [[dot-readme()]] - `references` [EXTRACTED]
-- [[dot-security_md()]] - `references` [EXTRACTED]
+- [[.contributing()]] - `references` [EXTRACTED]
+- [[.readme()]] - `references` [EXTRACTED]
+- [[.security_md()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/Community_278

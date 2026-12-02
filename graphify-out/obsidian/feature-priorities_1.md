@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/feature-priorities.md"
 type: "document"
-community: "feature-priorities.md"
+community: "Community 2321"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/feature-prioritiesmd
+  - community/Community_2321
 ---
 
 # feature-priorities
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[feature-priorities]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/feature-prioritiesmd
+#graphify/document #graphify/EXTRACTED #community/Community_2321

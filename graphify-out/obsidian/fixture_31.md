@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scorecard_scoring.py"
+community: "Community 1174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scorecard_scoringpy
+  - community/Community_1174
 ---
 
 # fixture
@@ -20,4 +20,4 @@ tags:
 - [[not_run_openscap()]] - `references` [EXTRACTED]
 - [[not_run_trivy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scorecard_scoringpy
+#graphify/code #graphify/EXTRACTED #community/Community_1174

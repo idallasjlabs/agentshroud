@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "patch"
+community: "Community 275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/Community_275
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()]] - `references` [EXTRACTED]
-- [[dot-client()_1]] - `references` [EXTRACTED]
-- [[dot-client()_2]] - `references` [EXTRACTED]
-- [[dot-client()_3]] - `references` [EXTRACTED]
+- [[.client()]] - `references` [EXTRACTED]
+- [[.client()_1]] - `references` [EXTRACTED]
+- [[.client()_2]] - `references` [EXTRACTED]
+- [[.client()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/Community_275

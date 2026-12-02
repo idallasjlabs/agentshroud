@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/gh-issues/SKILL.md"
 type: "document"
-community: "gh-issues/SKILL.md"
+community: "Community 1179"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/gh-issues/SKILLmd
+  - community/Community_1179
 ---
 
 # gh-issues/SKILL.md
@@ -20,4 +20,4 @@ tags:
 - [[gh-issues — Auto-fix GitHub Issues with Parallel Sub-agents]] - `contains` [EXTRACTED]
 - [[githubSKILL]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/gh-issues/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1179

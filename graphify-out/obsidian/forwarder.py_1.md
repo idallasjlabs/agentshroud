@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
 type: "document"
-community: "forwarder.py"
+community: "Community 1089"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/forwarderpy
+  - community/Community_1089
 ---
 
 # forwarder.py
@@ -20,4 +20,4 @@ tags:
 - [[Responsibilities_39]] - `contains` [EXTRACTED]
 - [[forwarder.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/forwarderpy
+#graphify/document #graphify/EXTRACTED #community/Community_1089

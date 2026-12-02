@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 5"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_5
 ---
 
 # get_caller()
 
 ## Connections
-- [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
+- [[.test_get_caller_passthrough()]] - `calls` [EXTRACTED]
 - [[Public FastAPI dependency injected by SCL route handlers.]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `references` [EXTRACTED]
 - [[socauth.py]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_5

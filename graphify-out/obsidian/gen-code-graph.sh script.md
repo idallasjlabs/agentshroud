@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/gen-code-graph.sh"
 type: "code"
-community: "gen-code-graph.sh"
+community: "Community 1964"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gen-code-graphsh
+  - community/Community_1964
 ---
 
 # gen-code-graph.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gen-code-graph.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gen-code-graphsh
+#graphify/code #graphify/EXTRACTED #community/Community_1964

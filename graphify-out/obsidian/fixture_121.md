@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e.py"
+community: "Community 18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/Community_18
 ---
 
 # fixture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[client()_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/Community_18
