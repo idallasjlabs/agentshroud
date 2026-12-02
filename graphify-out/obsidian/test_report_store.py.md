@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_report_store.py"
 type: "code"
-community: "test_report_store.py"
+community: "Community 1491"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_report_storepy
+  - community/Community_1491
 ---
 
 # test_report_store.py
@@ -24,4 +24,4 @@ tags:
 - [[report_store.py]] - `imports_from` [EXTRACTED]
 - [[store()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_report_storepy
+#graphify/code #graphify/EXTRACTED #community/Community_1491

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "test_multi_host_test.py"
+community: "Community 877"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_multi_host_testpy
+  - community/Community_877
 ---
 
 # test_multi_host_test.py
@@ -40,4 +40,4 @@ tags:
 - [[ssh_runner()]] - `imports` [EXTRACTED]
 - [[tail()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_877

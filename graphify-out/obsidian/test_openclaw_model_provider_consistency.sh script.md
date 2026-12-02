@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_openclaw_model_provider_consistency.sh"
 type: "code"
-community: "test_openclaw_model_provider_consistency.sh"
+community: "Community 2052"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_openclaw_model_provider_consistencysh
+  - community/Community_2052
 ---
 
 # test_openclaw_model_provider_consistency.sh script
@@ -15,4 +15,4 @@ tags:
 - [[extract_default()]] - `calls` [EXTRACTED]
 - [[test_openclaw_model_provider_consistency.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_openclaw_model_provider_consistencysh
+#graphify/code #graphify/EXTRACTED #community/Community_2052

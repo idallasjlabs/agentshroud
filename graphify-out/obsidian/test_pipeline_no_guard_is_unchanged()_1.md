@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "DataExfilVolumeGuard"
+community: "Community 176"
 location: "L290"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - graphify/INFERRED
+  - community/Community_176
 ---
 
 # test_pipeline_no_guard_is_unchanged()
@@ -17,4 +17,4 @@ tags:
 - [[asyncio_44]] - `references` [EXTRACTED]
 - [[test_data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/INFERRED #community/Community_176

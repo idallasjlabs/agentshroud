@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "Community 715"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/Community_715
 ---
 
 # test_progressive_lockdown.py
@@ -40,4 +40,4 @@ tags:
 - [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/Community_715

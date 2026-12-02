@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "asyncio"
+community: "Community 1611"
 location: "L2202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_1611
 ---
 
 # test_pcm_buffer_bounded()
@@ -18,4 +18,4 @@ tags:
 - [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_1611

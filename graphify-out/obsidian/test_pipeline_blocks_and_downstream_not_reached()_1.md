@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "DataExfilVolumeGuard"
+community: "Community 176"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - community/Community_176
 ---
 
 # test_pipeline_blocks_and_downstream_not_reached()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_44]] - `references` [EXTRACTED]
 - [[test_data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/EXTRACTED #community/Community_176

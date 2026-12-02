@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "ResourceGuard"
+community: "Community 147"
 location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_147
 ---
 
 # test_resource_guard_vram_headroom_check_allows_small_context()
@@ -17,4 +17,4 @@ tags:
 - [[Small context request passes VRAM headroom check.]] - `rationale_for` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/Community_147

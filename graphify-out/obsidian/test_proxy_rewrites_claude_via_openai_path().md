@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_claude_via_openai_path.py"
 type: "code"
-community: "test_anthropic_openai_translator.py"
+community: "Community 79"
 location: "L65"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_anthropic_openai_translatorpy
+  - graphify/INFERRED
+  - community/Community_79
 ---
 
 # test_proxy_rewrites_claude_via_openai_path()
@@ -19,4 +19,4 @@ tags:
 - [[mock_forward()]] - `indirect_call` [INFERRED]
 - [[test_claude_via_openai_path.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy
+#graphify/code #graphify/INFERRED #community/Community_79

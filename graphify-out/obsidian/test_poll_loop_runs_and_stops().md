@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "CronStateMonitor"
+community: "Community 84"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/Community_84
 ---
 
 # test_poll_loop_runs_and_stops()
@@ -19,4 +19,4 @@ tags:
 - [[asyncio_4]] - `references` [EXTRACTED]
 - [[test_cron_state_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_84

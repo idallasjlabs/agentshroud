@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_replay.py"
 type: "code"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # test_pull_undelivered_execute_exception_swallowed()
@@ -15,4 +15,4 @@ tags:
 - [[Exception during execute in pull_undelivered must return empty list.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_replay.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/code #graphify/EXTRACTED #community/Community_121
