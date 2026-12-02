@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "Community 71"
 location: "L1397"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/Community_71
 ---
 
 # Process tool result through PII sanitization before it reaches agent Args:…
 
 ## Connections
-- [[dot-process_tool_result()]] - `rationale_for` [EXTRACTED]
+- [[.process_tool_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_71

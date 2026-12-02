@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-pm/SKILL.md"
 type: "document"
-community: "Project Management (SKILL)"
+community: "Community 685"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Project_Management_SKILL
+  - community/Community_685
 ---
 
 # Project Management (SKILL)
@@ -19,4 +19,4 @@ tags:
 - [[Security Audit (i-sec)]] - `references` [EXTRACTED]
 - [[Test-Driven Development README]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_685

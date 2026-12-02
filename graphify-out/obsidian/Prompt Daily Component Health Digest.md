@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/daily-component-health-digest.txt"
 type: "document"
-community: "Prompt: Daily Component Health Digest"
+community: "Community 185"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Prompt_Daily_Component_Health_Digest
+  - community/Community_185
 ---
 
 # Prompt: Daily Component Health Digest
@@ -19,4 +19,4 @@ tags:
 - [[Stale Trivy Scan Disclosure Requirement]] - `rationale_for` [EXTRACTED]
 - [[Telegram Formatting Rule (bold only, no headers or tables)]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Prompt_Daily_Component_Health_Digest
+#graphify/document #graphify/EXTRACTED #community/Community_185

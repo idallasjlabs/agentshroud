@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1118"
 location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1118
 ---
 
 # Quality Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[description of what this does_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1118

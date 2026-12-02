@@ -1,18 +1,18 @@
 ---
 source_file: ".agents/skills/i-qa/SKILL.md"
 type: "document"
-community: "Quality Assurance (SKILL)"
+community: "Community 641"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quality_Assurance_SKILL
+  - community/Community_641
 ---
 
 # Quality Assurance (SKILL)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-qaREADME]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[.agentsskillsi-qaREADME]] - `contains` [EXTRACTED]
 - [[Production Safety Checklist (SKILL)]] - `semantically_similar_to` [INFERRED]
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
 - [[Purpose_68]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Usage_24]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_641

@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Progressive Trust Ladder (threshold-gated promotion + typed-violation demotion)"
+community: "Community 2712"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Progressive_Trust_Ladder_threshold-gated_promotion__typed-violation_demotion
+  - community/Community_2712
 ---
 
 # Progressive Trust Ladder (threshold-gated promotion + typed-violation demotion)
 
-#graphify/rationale #graphify/EXTRACTED #community/Progressive_Trust_Ladder_threshold-gated_promotion__typed-violation_demotion
+#graphify/rationale #graphify/EXTRACTED #community/Community_2712

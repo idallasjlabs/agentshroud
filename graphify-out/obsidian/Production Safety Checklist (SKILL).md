@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-ps/SKILL.md"
 type: "document"
-community: "Quality Assurance (SKILL)"
+community: "Community 641"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quality_Assurance_SKILL
+  - community/Community_641
 ---
 
 # Production Safety Checklist (SKILL)
@@ -18,4 +18,4 @@ tags:
 - [[Usage_23]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_641

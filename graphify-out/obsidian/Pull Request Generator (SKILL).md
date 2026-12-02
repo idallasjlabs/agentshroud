@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
-community: "Project Management (SKILL)"
+community: "Community 685"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Project_Management_SKILL
+  - community/Community_685
 ---
 
 # Pull Request Generator (SKILL)
@@ -15,4 +15,4 @@ tags:
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
 - [[Pull Request Generator (README)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL
+#graphify/document #graphify/EXTRACTED #community/Community_685
