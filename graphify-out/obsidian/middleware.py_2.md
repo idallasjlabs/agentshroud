@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "middleware.py"
+community: "Community 135"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_135
 ---
 
 # middleware.py
@@ -20,7 +20,6 @@ tags:
 - [[BrowserSecurityGuard]] - `imports` [EXTRACTED]
 - [[ConsentFramework]] - `imports` [EXTRACTED]
 - [[ContextGuard]] - `imports` [EXTRACTED]
-- [[CredentialInjector]] - `imports` [EXTRACTED]
 - [[DNSFilter]] - `imports` [EXTRACTED]
 - [[DNSFilterConfig]] - `imports` [EXTRACTED]
 - [[DriftDetector]] - `imports` [EXTRACTED]
@@ -54,7 +53,6 @@ tags:
 - [[SessionManager]] - `imports` [EXTRACTED]
 - [[SubagentMonitor]] - `imports` [EXTRACTED]
 - [[SubagentMonitorConfig]] - `imports` [EXTRACTED]
-- [[TokenValidator]] - `imports` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `imports` [EXTRACTED]
 - [[ToolResultInjectionScanner]] - `imports` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `imports` [EXTRACTED]
@@ -69,7 +67,6 @@ tags:
 - [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[consent_framework.py]] - `imports_from` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
-- [[credential_injector.py]] - `imports_from` [EXTRACTED]
 - [[dns_filter.py_2]] - `imports_from` [EXTRACTED]
 - [[drift_detector.py]] - `imports_from` [EXTRACTED]
 - [[egress_monitor.py_2]] - `imports_from` [EXTRACTED]
@@ -104,11 +101,10 @@ tags:
 - [[test_privilege_separation.py]] - `imports_from` [EXTRACTED]
 - [[test_session_isolation.py]] - `imports_from` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports_from` [EXTRACTED]
-- [[token_validation.py]] - `imports_from` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `imports_from` [EXTRACTED]
 - [[xml_leak_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/Community_135

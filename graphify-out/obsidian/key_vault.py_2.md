@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
 type: "document"
-community: "Function Details"
+community: "Community 706"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Community_706
 ---
 
 # key_vault.py
@@ -19,7 +19,7 @@ tags:
 - [[Purpose_193]] - `contains` [EXTRACTED]
 - [[Related_56]] - `contains` [EXTRACTED]
 - [[Responsibilities_56]] - `contains` [EXTRACTED]
-- [[Threat Model_26]] - `contains` [EXTRACTED]
+- [[Threat Model_25]] - `contains` [EXTRACTED]
 - [[key_vault.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Community_706

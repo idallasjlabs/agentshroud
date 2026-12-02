@@ -1,12 +1,12 @@
 ---
 source_file: "shortcuts/README.md"
 type: "document"
-community: "iOS / macOS Shortcuts — Relay to AgentShroud"
+community: "Community 822"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iOS_/_macOS_Shortcuts__Relay_to_AgentShroud
+  - community/Community_822
 ---
 
 # iOS / macOS Shortcuts — Relay to AgentShroud
@@ -22,7 +22,7 @@ tags:
 - [[Recipe E — Share Sheet photo relay]] - `contains` [EXTRACTED]
 - [[Status_5]] - `contains` [EXTRACTED]
 - [[The `forward` contract (authoritative)]] - `contains` [EXTRACTED]
-- [[Troubleshooting_53]] - `contains` [EXTRACTED]
+- [[Troubleshooting_51]] - `contains` [EXTRACTED]
 - [[shortcutsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iOS_/_macOS_Shortcuts__Relay_to_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_822

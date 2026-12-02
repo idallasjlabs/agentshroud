@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/gemini-review.py"
 type: "code"
-community: "gemini-review.py"
+community: "Community 1437"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gemini-reviewpy
+  - community/Community_1437
 ---
 
 # main()
@@ -15,4 +15,4 @@ tags:
 - [[call_gemini()]] - `calls` [EXTRACTED]
 - [[gemini-review.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gemini-reviewpy
+#graphify/code #graphify/EXTRACTED #community/Community_1437

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan.py"
+community: "Community 18"
 location: "L108"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/Community_18
 ---
 
 # lifespan()
 
 ## Connections
-- [[dot-build_full_mesh()]] - `calls` [EXTRACTED]
-- [[dot-default()]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_6]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[.build_full_mesh()]] - `calls` [EXTRACTED]
+- [[.default()]] - `calls` [EXTRACTED]
+- [[.from_dict()_6]] - `calls` [EXTRACTED]
+- [[.from_dict()_8]] - `calls` [EXTRACTED]
 - [[AgentRegistry]] - `uses` [INFERRED]
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[AlertTelegramRelay]] - `uses` [INFERRED]
@@ -111,9 +111,9 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[check_monitor_mode_warnings()]] - `calls` [EXTRACTED]
 - [[client()_1]] - `calls` [INFERRED]
+- [[client()_2]] - `calls` [INFERRED]
 - [[client()_20]] - `calls` [INFERRED]
 - [[client()_18]] - `calls` [INFERRED]
-- [[client()_2]] - `calls` [INFERRED]
 - [[client()_6]] - `calls` [INFERRED]
 - [[client()_10]] - `calls` [INFERRED]
 - [[client()_15]] - `calls` [INFERRED]
@@ -132,4 +132,4 @@ tags:
 - [[start_edge_forwarder()]] - `calls` [EXTRACTED]
 - [[test_lifespan_initialization()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/Community_18

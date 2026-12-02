@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "test_key_rotation.py"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/Community_23
 ---
 
 # key_rotation.py
@@ -15,7 +15,7 @@ tags:
 - [[CredentialInfo]] - `contains` [EXTRACTED]
 - [[CredentialRotationPolicy]] - `imports` [EXTRACTED]
 - [[CredentialValidator]] - `contains` [EXTRACTED]
-- [[Enum_42]] - `imports_from` [EXTRACTED]
+- [[Enum_38]] - `imports_from` [EXTRACTED]
 - [[KeyRotationConfig]] - `imports` [EXTRACTED]
 - [[KeyRotationManager]] - `contains` [EXTRACTED]
 - [[RotationStatus]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[test_key_rotation.py]] - `imports_from` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/Community_23

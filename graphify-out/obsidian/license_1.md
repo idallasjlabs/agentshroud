@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/package.json"
-type: "code"
-community: "browser/package.json"
-location: "L11"
+source_file: "BRAND.md"
+type: "document"
+community: "Community 910"
+location: "L77"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/browser/packagejson
+  - community/Community_910
 ---
 
-# license
+# License
 
 ## Connections
-- [[browserpackage.json]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser/packagejson
+#graphify/document #graphify/EXTRACTED #community/Community_910

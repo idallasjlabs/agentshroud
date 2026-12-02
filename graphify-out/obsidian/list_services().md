@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # list_services()
 
 ## Connections
-- [[dot-test_filters_services_by_bot_image()]] - `calls` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_all_services()]] - `calls` [EXTRACTED]
+- [[.test_filters_services_by_bot_image()]] - `calls` [EXTRACTED]
+- [[.test_no_bot_id_returns_all_services()]] - `calls` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

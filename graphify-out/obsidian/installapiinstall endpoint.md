@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/installer.html"
 type: "concept"
-community: "startInstall"
+community: "Community 2024"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/startInstall
+  - community/Community_2024
 ---
 
 # /install/api/install endpoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[startInstall()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/startInstall
+#graphify/concept #graphify/EXTRACTED #community/Community_2024

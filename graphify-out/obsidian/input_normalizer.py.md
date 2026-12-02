@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
 type: "document"
-community: "input_normalizer.py"
+community: "Community 869"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/input_normalizerpy
+  - community/Community_869
 ---
 
 # input_normalizer.py.md
@@ -15,4 +15,4 @@ tags:
 - [[Data Flow]] - `references` [EXTRACTED]
 - [[input_normalizer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/input_normalizerpy
+#graphify/document #graphify/EXTRACTED #community/Community_869

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_0
 ---
 
 # ingest_api/config.py
@@ -50,14 +50,12 @@ tags:
 - [[reload_config()]] - `contains` [EXTRACTED]
 - [[resolve_config_path()]] - `contains` [EXTRACTED]
 - [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
-- [[secrets.py]] - `imports` [EXTRACTED]
 - [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_approval_queue.py]] - `imports_from` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports_from` [EXTRACTED]
 - [[test_audit_chain.py]] - `imports_from` [EXTRACTED]
-- [[test_block_credentials.py]] - `imports_from` [EXTRACTED]
 - [[test_canary.py]] - `imports_from` [EXTRACTED]
 - [[test_config.py]] - `imports_from` [EXTRACTED]
 - [[test_config_hot_reload.py]] - `imports_from` [EXTRACTED]
@@ -86,4 +84,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_0

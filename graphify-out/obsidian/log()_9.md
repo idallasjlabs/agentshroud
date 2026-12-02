@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-report.sh"
 type: "code"
-community: "security-report.sh"
+community: "Community 1978"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/security-reportsh
+  - community/Community_1978
 ---
 
 # log()
@@ -15,4 +15,4 @@ tags:
 - [[security-report.sh]] - `defines` [EXTRACTED]
 - [[security-report.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/security-reportsh
+#graphify/code #graphify/EXTRACTED #community/Community_1978

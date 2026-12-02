@@ -1,20 +1,19 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "export-bot-conversations.py"
-location: "L232"
+community: "Community 502"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/Community_502
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()_1]] - `calls` [EXTRACTED]
-- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[export_hermes()]] - `calls` [EXTRACTED]
-- [[export_openclaw()]] - `calls` [EXTRACTED]
+- [[_parse_since()_2]] - `calls` [EXTRACTED]
+- [[export()]] - `calls` [EXTRACTED]
+- [[export-telegram-history.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/Community_502

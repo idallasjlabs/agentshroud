@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_wakeword_state/stubs/iot_button.h"
 type: "code"
-community: "iot_button_register_cb"
+community: "Community 1232"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iot_button_register_cb
+  - community/Community_1232
 ---
 
 # iot_button_delete()
@@ -15,4 +15,4 @@ tags:
 - [[button_handle_t_3]] - `references` [EXTRACTED]
 - [[test_wakeword_statestubsiot_button.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iot_button_register_cb
+#graphify/code #graphify/EXTRACTED #community/Community_1232

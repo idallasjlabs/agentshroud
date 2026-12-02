@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L2211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # list_agents()
 
 ## Connections
-- [[dot-base_url()]] - `indirect_call` [INFERRED]
-- [[dot-resolved_container_name()]] - `indirect_call` [INFERRED]
+- [[.base_url()]] - `indirect_call` [INFERRED]
+- [[.resolved_container_name()]] - `indirect_call` [INFERRED]
 - [[Action]] - `uses` [INFERRED]
 - [[One registry of every agent AgentShroud proxies or watches (SCRUM-216).…]] - `rationale_for` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[get]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8
