@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "soc/router.py"
+community: "Community 8"
 location: "L991"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # Return full collaborator activity log. limit=0 returns all entries. Returns…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_collaborator_activity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/routerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

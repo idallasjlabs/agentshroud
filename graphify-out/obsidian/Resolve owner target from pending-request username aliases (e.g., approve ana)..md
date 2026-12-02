@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TelegramAPIProxy"
+community: "Community 81"
 location: "L791"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/Community_81
 ---
 
 # Resolve owner target from pending-request username aliases (e.g., /approve ana).
 
 ## Connections
-- [[dot-_resolve_pending_username_target()]] - `rationale_for` [EXTRACTED]
+- [[._resolve_pending_username_target()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

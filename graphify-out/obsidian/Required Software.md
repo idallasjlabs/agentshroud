@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Required Software"
+community: "Community 1261"
 location: "L250"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Required_Software
+  - community/Community_1261
 ---
 
 # Required Software
@@ -20,4 +20,4 @@ tags:
 - [[6. Tailscale (Optional but Recommended)]] - `contains` [EXTRACTED]
 - [[💻 System Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Required_Software
+#graphify/document #graphify/EXTRACTED #community/Community_1261

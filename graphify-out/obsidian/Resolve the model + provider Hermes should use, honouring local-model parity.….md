@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/resolve_model.py"
 type: "rationale"
-community: "test_hermes_model_resolver.py"
+community: "Community 104"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_hermes_model_resolverpy
+  - community/Community_104
 ---
 
 # Resolve the model + provider Hermes should use, honouring local-model parity.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[resolve_model.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_hermes_model_resolverpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_104

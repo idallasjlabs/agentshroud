@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ui.agent.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
-community: "Community 599"
-location: "L221"
+community: "Community 373"
+location: "L218"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_599
+  - community/Community_373
 ---
 
 # Responsive Layout System
@@ -17,4 +17,4 @@ tags:
 - [[Dashboard Grid_3]] - `contains` [EXTRACTED]
 - [[Skill UI Expert (UI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_599
+#graphify/document #graphify/EXTRACTED #community/Community_373

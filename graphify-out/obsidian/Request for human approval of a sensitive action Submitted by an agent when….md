@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 0"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_0
 ---
 
 # Request for human approval of a sensitive action Submitted by an agent when…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

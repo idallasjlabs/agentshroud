@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "._scan_for_canary"
+community: "Community 85"
 location: "L301"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_scan_for_canary
+  - community/Community_85
 ---
 
 # Return canary status for dashboard. Args: session_id: Session identifier…
 
 ## Connections
-- [[dot-get_status()]] - `rationale_for` [EXTRACTED]
+- [[.get_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_scan_for_canary
+#graphify/rationale #graphify/EXTRACTED #community/Community_85

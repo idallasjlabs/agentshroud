@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "installer.py"
+community: "Community 488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Community_488
 ---
 
 # Request
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[installer_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/Community_488

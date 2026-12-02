@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Any"
+community: "Community 515"
 location: "L400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Any
+  - community/Community_515
 ---
 
 # Return True if fluent-bit pidfile /tmp/fluent-bit.pid exists with a live PID.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_is_fluent_bit_running()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Any
+#graphify/rationale #graphify/EXTRACTED #community/Community_515

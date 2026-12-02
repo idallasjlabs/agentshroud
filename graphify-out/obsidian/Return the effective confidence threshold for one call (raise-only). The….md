@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "ingest_api/models.py"
+community: "Community 0"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/Community_0
 ---
 
 # Return the effective confidence threshold for one call (raise-only). The…
 
 ## Connections
-- [[dot-_resolve_threshold()]] - `rationale_for` [EXTRACTED]
+- [[._resolve_threshold()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

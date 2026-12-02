@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "rationale"
-community: "PrivacyPolicyEnforcer"
+community: "Community 70"
 location: "L302"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/Community_70
 ---
 
 # Return True if text appears to contain admin-private data.
 
 ## Connections
-- [[dot-contains_private_data()]] - `rationale_for` [EXTRACTED]
+- [[.contains_private_data()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/rationale #graphify/EXTRACTED #community/Community_70

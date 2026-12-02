@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestReplayBufferOffsetParsing"
+community: "Community 718"
 location: "L4480"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestReplayBufferOffsetParsing
+  - community/Community_718
 ---
 
 # Return a urlopen mock that records the timeout kwarg and succeeds.
 
 ## Connections
-- [[dot-_fake_urlopen_factory()]] - `rationale_for` [EXTRACTED]
+- [[._fake_urlopen_factory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestReplayBufferOffsetParsing
+#graphify/rationale #graphify/EXTRACTED #community/Community_718

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "_is_op_reference_allowed"
+community: "Community 358"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/Community_358
 ---
 
 # Return True if the op:// reference matches an allowed path pattern.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_is_op_reference_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/rationale #graphify/EXTRACTED #community/Community_358

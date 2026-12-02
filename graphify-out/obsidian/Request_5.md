@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_dashboard"
+community: "Community 1582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_dashboard
+  - community/Community_1582
 ---
 
 # Request
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[soc_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_dashboard
+#graphify/code #graphify/EXTRACTED #community/Community_1582

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "rationale"
-community: "SessionManager"
+community: "Community 517"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_517
 ---
 
 # Return True if the nonce is valid (not replayed, within 5-min window). Side-…
 
 ## Connections
-- [[dot-validate_nonce()]] - `rationale_for` [EXTRACTED]
+- [[.validate_nonce()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_517

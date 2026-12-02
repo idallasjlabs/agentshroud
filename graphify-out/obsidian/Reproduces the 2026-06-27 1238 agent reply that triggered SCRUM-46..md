@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "TestNormalizeForSpeech"
+community: "Community 141"
 location: "L407"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestNormalizeForSpeech
+  - community/Community_141
 ---
 
 # Reproduces the 2026-06-27 12:38 agent reply that triggered SCRUM-46.
 
 ## Connections
-- [[dot-test_agent_reply_from_log()]] - `rationale_for` [EXTRACTED]
+- [[.test_agent_reply_from_log()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestNormalizeForSpeech
+#graphify/rationale #graphify/EXTRACTED #community/Community_141

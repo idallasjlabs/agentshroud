@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "Community 115"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/Community_115
 ---
 
 # Response should include processing_time_ms.
 
 ## Connections
-- [[dot-test_response_includes_processing_time()]] - `rationale_for` [EXTRACTED]
+- [[.test_response_includes_processing_time()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_115

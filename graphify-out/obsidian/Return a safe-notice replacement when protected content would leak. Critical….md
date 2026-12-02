@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestOutboundClassifierHelpers"
+community: "Community 99"
 location: "L3958"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Community_99
 ---
 
 # Return a safe-notice replacement when protected content would leak. Critical…
 
 ## Connections
-- [[dot-_check_collaborator_leakage()]] - `rationale_for` [EXTRACTED]
+- [[._check_collaborator_leakage()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_99
