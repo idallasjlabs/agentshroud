@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 9"
 location: "L166"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_router_coveragepy
+  - community/Community_9
 ---
 
 # _boom()
@@ -26,4 +26,4 @@ tags:
 - [[test_security_alerts_dispatcher_raises()]] - `indirect_call` [INFERRED]
 - [[test_trivy_summary()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/crashwatch.sh"
 type: "code"
-community: "crashwatch.sh"
+community: "Community 1461"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/crashwatchsh
+  - community/Community_1461
 ---
 
 # _count_recent_restarts()
@@ -15,4 +15,4 @@ tags:
 - [[crashwatch.sh]] - `defines` [EXTRACTED]
 - [[crashwatch.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/crashwatchsh
+#graphify/code #graphify/EXTRACTED #community/Community_1461

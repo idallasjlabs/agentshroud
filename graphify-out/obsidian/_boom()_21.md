@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L376"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # _boom()
@@ -15,4 +15,4 @@ tags:
 - [[_run()_8]] - `indirect_call` [INFERRED]
 - [[test_mcp_proxy_blocks_policy_denied_call()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/MCPPolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_28

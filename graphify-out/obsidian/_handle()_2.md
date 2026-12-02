@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/docker_proxy_relay.py"
 type: "code"
-community: "_handle"
+community: "Community 1462"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/Community_1462
 ---
 
 # _handle()
@@ -18,4 +18,4 @@ tags:
 - [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
 - [[main()_9]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/Community_1462

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "._filter_outbound"
+community: "Community 88"
 location: "L4142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/Community_88
 ---
 
 # _canonical_notice()
 
 ## Connections
-- [[dot-_suppress_duplicate_system_notice()]] - `contains` [EXTRACTED]
+- [[._suppress_duplicate_system_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_filter_outbound
+#graphify/code #graphify/EXTRACTED #community/Community_88

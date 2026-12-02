@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "Community 50"
+community: "Community 3"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_3
 ---
 
 # _h()
@@ -26,6 +26,6 @@ tags:
 - [[.rotate_refresh()]] - `calls` [EXTRACTED]
 - [[.take_code()]] - `calls` [EXTRACTED]
 - [[.take_pending()]] - `calls` [EXTRACTED]
-- [[store.py_1]] - `contains` [EXTRACTED]
+- [[inbound_edgestore.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_3

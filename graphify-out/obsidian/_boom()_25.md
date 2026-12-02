@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_voice_gateway.py"
+community: "Community 29"
 location: "L85"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_gatewaypy
+  - community/Community_29
 ---
 
 # _boom()
@@ -15,4 +15,4 @@ tags:
 - [[test_lifespan_tolerates_warmup_failure()]] - `indirect_call` [INFERRED]
 - [[test_tts_kokoro_pipeline_load_failure_raises()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy
+#graphify/code #graphify/INFERRED #community/Community_29

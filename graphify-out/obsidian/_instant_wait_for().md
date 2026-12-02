@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "PipelineAction"
+community: "Community 109"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/Community_109
 ---
 
 # _instant_wait_for()
@@ -17,4 +17,4 @@ tags:
 - [[test_scan_bytes_clean()]] - `indirect_call` [INFERRED]
 - [[test_scan_bytes_infected()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/Community_109

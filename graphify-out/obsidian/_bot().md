@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "Community 547"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/Community_547
 ---
 
 # _bot()
 
 ## Connections
-- [[dot-test_derived_hosted_local()]] - `calls` [EXTRACTED]
-- [[dot-test_edge_disabled_local_only_derived()]] - `calls` [EXTRACTED]
-- [[dot-test_explicit_mode_filters_rows()]] - `calls` [EXTRACTED]
-- [[dot-test_health_timeout_reads_unknown()]] - `calls` [EXTRACTED]
-- [[dot-test_local_health_from_service_manager()]] - `calls` [EXTRACTED]
+- [[.test_derived_hosted_local()]] - `calls` [EXTRACTED]
+- [[.test_edge_disabled_local_only_derived()]] - `calls` [EXTRACTED]
+- [[.test_explicit_mode_filters_rows()]] - `calls` [EXTRACTED]
+- [[.test_health_timeout_reads_unknown()]] - `calls` [EXTRACTED]
+- [[.test_local_health_from_service_manager()]] - `calls` [EXTRACTED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/Community_547

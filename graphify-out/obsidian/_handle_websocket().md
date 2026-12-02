@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/canvas_proxy.py"
 type: "code"
-community: "canvas_proxy.py"
+community: "Community 540"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/canvas_proxypy
+  - community/Community_540
 ---
 
 # _handle_websocket()
 
 ## Connections
-- [[Any_70]] - `references` [EXTRACTED]
+- [[Any_69]] - `references` [EXTRACTED]
 - [[Proxy a WebSocket connection after validating auth. Auth is extracted from the…]] - `rationale_for` [EXTRACTED]
 - [[_check_basic_auth()]] - `calls` [EXTRACTED]
 - [[_check_token_auth()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[client_to_upstream()]] - `contains` [EXTRACTED]
 - [[upstream_to_client()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/canvas_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_540

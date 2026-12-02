@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "Community 32"
 location: "L180"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/HTTPConnectProxy
+  - community/Community_32
 ---
 
 # _boom()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_handle_client_swallows_generic_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/HTTPConnectProxy
+#graphify/code #graphify/INFERRED #community/Community_32

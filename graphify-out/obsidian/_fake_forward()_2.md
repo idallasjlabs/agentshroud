@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "Community 36"
 location: "L92"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_llm_proxypy
+  - community/Community_36
 ---
 
 # _fake_forward()
@@ -20,4 +20,4 @@ tags:
 - [[test_proxy_messages_timeout_returns_anthropic_compatible_fallback()]] - `indirect_call` [INFERRED]
 - [[test_proxy_messages_timeout_returns_openai_compatible_fallback()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_llm_proxypy
+#graphify/code #graphify/INFERRED #community/Community_36

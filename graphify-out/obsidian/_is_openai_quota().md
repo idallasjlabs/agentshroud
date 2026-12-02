@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_quota_detector.py"
 type: "code"
-community: "is_quota_exhausted"
+community: "Community 245"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/is_quota_exhausted
+  - community/Community_245
 ---
 
 # _is_openai_quota()
@@ -15,4 +15,4 @@ tags:
 - [[is_quota_exhausted()]] - `calls` [EXTRACTED]
 - [[llm_quota_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted
+#graphify/code #graphify/EXTRACTED #community/Community_245

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: ".test_fetch_paginates_via_link_cursor"
+community: "Community 717"
 location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_fetch_paginates_via_link_cursor
+  - community/Community_717
 ---
 
 # _fake_urlopen()
 
 ## Connections
-- [[dot-test_403_without_token_still_raises()]] - `contains` [EXTRACTED]
+- [[.test_403_without_token_still_raises()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_fetch_paginates_via_link_cursor
+#graphify/code #graphify/EXTRACTED #community/Community_717

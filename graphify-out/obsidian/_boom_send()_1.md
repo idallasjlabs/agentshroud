@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "asyncio"
+community: "Community 50"
 location: "L882"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/asyncio
+  - community/Community_50
 ---
 
 # _boom_send()
 
 ## Connections
-- [[dot-test_alert_send_failure_is_swallowed()]] - `indirect_call` [INFERRED]
-- [[dot-test_zero_report_send_failure_is_swallowed()]] - `indirect_call` [INFERRED]
+- [[.test_alert_send_failure_is_swallowed()]] - `indirect_call` [INFERRED]
+- [[.test_zero_report_send_failure_is_swallowed()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/asyncio
+#graphify/code #graphify/INFERRED #community/Community_50
