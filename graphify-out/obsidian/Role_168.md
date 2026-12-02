@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pm.md"
+source_file: "docker/config/hermes/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 1046"
-location: "L9"
+community: "Community 648"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1046
+  - community/Community_648
 ---
 
 # Role
 
 ## Connections
-- [[Skill Project Management (PM)_4]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1046
+#graphify/document #graphify/EXTRACTED #community/Community_648

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/oracle.md"
+source_file: ".github/agents/i-oracle.agent.md"
 type: "document"
-community: "Community 1988"
-location: "L10"
+community: "Community 1426"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1988
+  - community/Community_1426
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_3]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1988
+#graphify/document #graphify/EXTRACTED #community/Community_1426

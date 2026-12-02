@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: ".rewrite_path"
+community: "Community 34"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/rewrite_path
+  - community/Community_34
 ---
 
 # Rewrite a path to isolate it to the user's namespace. Args: path: Original file…
 
 ## Connections
-- [[dot-rewrite_path()]] - `rationale_for` [EXTRACTED]
+- [[.rewrite_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/rewrite_path
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

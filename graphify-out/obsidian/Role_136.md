@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-production.agent.md"
+source_file: ".agents/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 1168"
-location: "L13"
+community: "Community 200"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1168
+  - community/Community_200
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_3]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1168
+#graphify/document #graphify/EXTRACTED #community/Community_200

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "soc/router.py"
+community: "Community 8"
 location: "L1697"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # Route a SOC approve/deny to EnhancedApprovalQueue.decide() (SCRUM-200). ok:true…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_decide_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/routerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

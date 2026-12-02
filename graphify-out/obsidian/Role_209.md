@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 1539"
-location: "L9"
+community: "Community 472"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1539
+  - community/Community_472
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1539
+#graphify/document #graphify/EXTRACTED #community/Community_472

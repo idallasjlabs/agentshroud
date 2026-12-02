@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec.agent.md"
+source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
 type: "document"
-community: "Community 1446"
+community: "Community 214"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1446
+  - community/Community_214
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_3]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1446
+#graphify/document #graphify/EXTRACTED #community/Community_214

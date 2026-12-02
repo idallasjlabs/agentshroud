@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1118"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1118
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1118

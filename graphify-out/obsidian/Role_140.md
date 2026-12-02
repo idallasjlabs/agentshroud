@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-session-prompt.agent.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 1484"
-location: "L13"
+community: "Community 420"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1484
+  - community/Community_420
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1484
+#graphify/document #graphify/EXTRACTED #community/Community_420

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "ApprovalMode"
+community: "Community 1020"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_1020
 ---
 
 # Risk assessment levels for egress requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RiskLevel]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalMode
+#graphify/rationale #graphify/EXTRACTED #community/Community_1020

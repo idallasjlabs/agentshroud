@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/hermes.md"
 type: "document"
-community: "Hermes — Reference Verifier"
+community: "Community 1356"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes__Reference_Verifier
+  - community/Community_1356
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hermes — Reference Verifier]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier
+#graphify/document #graphify/EXTRACTED #community/Community_1356

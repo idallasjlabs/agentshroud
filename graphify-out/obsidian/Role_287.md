@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ti/SKILL.md"
+source_file: ".agents/skills/atlas/SKILL.md"
 type: "document"
-community: "Community 425"
-location: "L7"
+community: "Community 734"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_425
+  - community/Community_734
 ---
 
 # Role
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_7]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_425
+#graphify/document #graphify/EXTRACTED #community/Community_734

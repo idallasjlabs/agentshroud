@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/vulcan.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Community 1958"
-location: "L10"
+community: "Community 1430"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1958
+  - community/Community_1430
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_3]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1958
+#graphify/document #graphify/EXTRACTED #community/Community_1430

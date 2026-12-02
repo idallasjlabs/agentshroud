@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-aws-profile.md"
+source_file: ".agents/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 202"
-location: "L9"
+community: "Community 114"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_114
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Community_114

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mm.md"
+source_file: ".agents/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 662"
-location: "L9"
+community: "Community 638"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/Community_638
 ---
 
 # Role
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_4]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_662
+#graphify/document #graphify/EXTRACTED #community/Community_638

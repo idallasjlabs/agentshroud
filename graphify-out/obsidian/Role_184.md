@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/apollo.md"
+source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 1406"
-location: "L9"
+community: "Community 383"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1406
+  - community/Community_383
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer_6]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1406
+#graphify/document #graphify/EXTRACTED #community/Community_383

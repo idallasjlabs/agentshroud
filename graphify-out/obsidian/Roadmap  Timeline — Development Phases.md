@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/07-team-planning.md"
 type: "concept"
-community: "02-infrastructure.md"
+community: "Community 646"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/02-infrastructuremd
+  - graphify/INFERRED
+  - community/Community_646
 ---
 
 # Roadmap / Timeline — Development Phases
@@ -14,4 +14,4 @@ tags:
 - [[07-team-planning]] - `conceptually_related_to` [EXTRACTED]
 - [[PHASE_3A_3B_IMPLEMENTATION]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/02-infrastructuremd
+#graphify/concept #graphify/INFERRED #community/Community_646

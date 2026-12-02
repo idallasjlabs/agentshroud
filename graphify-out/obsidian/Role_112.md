@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ab.agent.md"
+source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Community 1280"
-location: "L13"
+community: "Community 1431"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1280
+  - community/Community_1431
 ---
 
 # Role
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_3]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1280
+#graphify/document #graphify/EXTRACTED #community/Community_1431

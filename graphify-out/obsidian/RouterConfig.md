@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # RouterConfig
 
 ## Connections
-- [[dot-__init__()_143]] - `references` [EXTRACTED]
-- [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
-- [[dot-test_invalid_router_url_rejected()]] - `calls` [EXTRACTED]
-- [[dot-test_invalid_target_url_rejected()]] - `calls` [EXTRACTED]
-- [[dot-test_router_url_must_be_localhost_or_openclaw()]] - `calls` [EXTRACTED]
-- [[dot-test_valid_router_url_accepted()]] - `calls` [EXTRACTED]
-- [[dot-validate_default_url()]] - `method` [EXTRACTED]
-- [[dot-validate_targets()]] - `method` [EXTRACTED]
+- [[.__init__()_142]] - `references` [EXTRACTED]
+- [[.disabled_client()]] - `calls` [EXTRACTED]
+- [[.no_approval_client()]] - `calls` [EXTRACTED]
+- [[.test_invalid_router_url_rejected()]] - `calls` [EXTRACTED]
+- [[.test_invalid_target_url_rejected()]] - `calls` [EXTRACTED]
+- [[.test_router_url_must_be_localhost_or_openclaw()]] - `calls` [EXTRACTED]
+- [[.test_valid_router_url_accepted()]] - `calls` [EXTRACTED]
+- [[.validate_default_url()]] - `method` [EXTRACTED]
+- [[.validate_targets()]] - `method` [EXTRACTED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[Multi-agent router configuration]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

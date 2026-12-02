@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-session-prompt/SKILL.md"
+source_file: ".omp/agents/i-qa.md"
 type: "document"
-community: "Community 756"
-location: "L7"
+community: "Community 627"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_756
+  - community/Community_627
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_6]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_756
+#graphify/document #graphify/EXTRACTED #community/Community_627

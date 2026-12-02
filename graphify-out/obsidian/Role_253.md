@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-ui/SKILL.md"
+source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Community 320"
-location: "L7"
+community: "Community 643"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_643
 ---
 
 # Role
 
 ## Connections
-- [[Skill UI Expert (UI)_6]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_320
+#graphify/document #graphify/EXTRACTED #community/Community_643

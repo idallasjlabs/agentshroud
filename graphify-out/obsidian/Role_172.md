@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-qa.md"
+source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "Community 988"
-location: "L11"
+community: "Community 695"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_988
+  - community/Community_695
 ---
 
 # Role
 
 ## Connections
-- [[Skill Quality Assurance (QA)_4]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_988
+#graphify/document #graphify/EXTRACTED #community/Community_695

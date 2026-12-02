@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-pca.md"
 type: "document"
-community: "Output Sections (ALL required)"
+community: "Community 812"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Community_812
 ---
 
 # Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pre-Change Analysis (PCA)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Community_812

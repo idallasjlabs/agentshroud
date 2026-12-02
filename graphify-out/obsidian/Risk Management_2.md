@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-pm.md"
 type: "document"
-community: "Skill: Project Management (PM)"
+community: "Community 636"
 location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Project_Management_PM
+  - community/Community_636
 ---
 
 # Risk Management
@@ -16,4 +16,4 @@ tags:
 - [[Known Risks_2]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM
+#graphify/document #graphify/EXTRACTED #community/Community_636

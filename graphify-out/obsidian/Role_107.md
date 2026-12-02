@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-ux.md"
+source_file: ".github/agents/i-hermes.agent.md"
 type: "document"
-community: "Community 342"
-location: "L10"
+community: "Community 1424"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_1424
 ---
 
 # Role
 
 ## Connections
-- [[Skill UX Expert (UX)_2]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_342
+#graphify/document #graphify/EXTRACTED #community/Community_1424

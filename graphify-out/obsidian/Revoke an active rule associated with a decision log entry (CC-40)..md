@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "EgressScope"
+community: "Community 874"
 location: "L680"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/Community_874
 ---
 
 # Revoke an active rule associated with a decision log entry (CC-40).
 
 ## Connections
-- [[dot-revoke_decision()]] - `rationale_for` [EXTRACTED]
+- [[.revoke_decision()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressScope
+#graphify/rationale #graphify/EXTRACTED #community/Community_874
