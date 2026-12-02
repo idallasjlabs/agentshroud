@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "mock_stream"
+community: "Community 403"
 location: "L596"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/Community_403
 ---
 
 # A final delta with no terminal punctuation is flushed once the SSE stream ends,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_llm_stream_flushes_trailing_fragment()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mock_stream
+#graphify/rationale #graphify/EXTRACTED #community/Community_403

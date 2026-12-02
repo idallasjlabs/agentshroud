@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/mac-app-discovery.md"
+source_file: ".cursor/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 873"
-location: "L287"
+community: "Community 479"
+location: "L288"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_873
+  - community/Community_479
 ---
 
 # A. `mac_app_catalog.json` — Machine-readable manifest
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 5 — Output Generation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_873
+#graphify/document #graphify/EXTRACTED #community/Community_479

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "TestMultiBotIsolation"
+community: "Community 759"
 location: "L345"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/Community_759
 ---
 
 # A successful save leaves only the final registry file, no *.tmp.
 
 ## Connections
-- [[dot-test_no_temp_files_left_behind()]] - `rationale_for` [EXTRACTED]
+- [[.test_no_temp_files_left_behind()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/rationale #graphify/EXTRACTED #community/Community_759

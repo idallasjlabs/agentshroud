@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L382"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # A2APolicyEngine
 
 ## Connections
-- [[dot-__init__()_225]] - `references` [EXTRACTED]
-- [[dot-__init__()_227]] - `method` [EXTRACTED]
-- [[dot-_decide()_1]] - `method` [EXTRACTED]
-- [[dot-_tier_for()_1]] - `method` [EXTRACTED]
-- [[dot-enforce()_1]] - `method` [EXTRACTED]
-- [[dot-evaluate()_1]] - `method` [EXTRACTED]
-- [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
-- [[dot-test_configured_allowlist_still_works_alongside_fail_closed_default()]] - `calls` [EXTRACTED]
-- [[dot-test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_empty_dict_is_fail_closed()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_none_is_fail_closed()]] - `calls` [EXTRACTED]
+- [[.__init__()_223]] - `references` [EXTRACTED]
+- [[.__init__()_225]] - `method` [EXTRACTED]
+- [[._decide()_1]] - `method` [EXTRACTED]
+- [[._tier_for()_1]] - `method` [EXTRACTED]
+- [[.enforce()_1]] - `method` [EXTRACTED]
+- [[.evaluate()_1]] - `method` [EXTRACTED]
+- [[.test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
+- [[.test_configured_allowlist_still_works_alongside_fail_closed_default()]] - `calls` [EXTRACTED]
+- [[.test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - `calls` [EXTRACTED]
+- [[.test_from_dict_empty_dict_is_fail_closed()]] - `calls` [EXTRACTED]
+- [[.test_from_dict_none_is_fail_closed()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[Decides allow  deny  require-approval for inbound A2A requests. Usage…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
@@ -72,4 +72,4 @@ tags:
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `uses` [INFERRED]
 - [[test_unknown_peer_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/A2APolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_26

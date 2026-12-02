@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 1611"
 location: "L3342"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_1611
 ---
 
 # A drop mid-upload must not force a full resend: the next connection sends…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_listen_offset_resumes_partial_upload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_1611

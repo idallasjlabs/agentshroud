@@ -1,20 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-eightd/README.md"
+source_file: "docker/config/hermes/skills/i-eightd/README.md"
 type: "document"
-community: "Community 1231"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1231
+  - community/Community_83
 ---
 
 # 8D Root Cause Analysis
 
 ## Connections
-- [[Purpose_84]] - `contains` [EXTRACTED]
-- [[README_89]] - `contains` [EXTRACTED]
-- [[Related Skills_105]] - `contains` [EXTRACTED]
-- [[Usage_109]] - `contains` [EXTRACTED]
+- [[Purpose_180]] - `contains` [EXTRACTED]
+- [[Related Skills_122]] - `contains` [EXTRACTED]
+- [[Usage_138]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-eightdREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1231
+#graphify/document #graphify/EXTRACTED #community/Community_83

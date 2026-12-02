@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "ADR-006: Multi-Runtime Container Support"
+community: "Community 253"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-006_Multi-Runtime_Container_Support
+  - community/Community_253
 ---
 
 # ADR-006: Multi-Runtime Container Support
@@ -18,7 +18,7 @@ tags:
 - [[Colima (primary macOS runtime)]] - `implements` [EXTRACTED]
 - [[Colima Initial Setup Procedure]] - `contains` [EXTRACTED]
 - [[Consequences_2]] - `contains` [EXTRACTED]
-- [[Context_4]] - `contains` [EXTRACTED]
+- [[Context_3]] - `contains` [EXTRACTED]
 - [[Decision_5]] - `contains` [EXTRACTED]
 - [[Docker Desktop (network topology diagram)]] - `conceptually_related_to` [EXTRACTED]
 - [[Multi-Runtime Support (DockerPodmanApple Containers)]] - `conceptually_related_to` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[raspberrypi (100.107.248.66, agentshroud-bot user)]] - `conceptually_related_to` [EXTRACTED]
 - [[trillian (100.94.68.61, development node)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support
+#graphify/document #graphify/EXTRACTED #community/Community_253

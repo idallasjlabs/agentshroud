@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "get_trivy_image_summaries"
+community: "Community 516"
 location: "L1168"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get_trivy_image_summaries
+  - community/Community_516
 ---
 
 # A JSON-corrupt file is silently skipped, others are still returned.
 
 ## Connections
-- [[dot-test_corrupt_report_file_is_skipped()]] - `rationale_for` [EXTRACTED]
+- [[.test_corrupt_report_file_is_skipped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get_trivy_image_summaries
+#graphify/rationale #graphify/EXTRACTED #community/Community_516

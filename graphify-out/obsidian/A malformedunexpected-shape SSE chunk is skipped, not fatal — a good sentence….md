@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "mock_stream"
+community: "Community 403"
 location: "L613"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/Community_403
 ---
 
 # A malformed/unexpected-shape SSE chunk is skipped, not fatal — a good sentence…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_llm_stream_skips_malformed_chunks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mock_stream
+#graphify/rationale #graphify/EXTRACTED #community/Community_403

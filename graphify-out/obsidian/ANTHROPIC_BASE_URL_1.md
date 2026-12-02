@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md"
 type: "document"
-community: "ANTHROPIC_BASE_URL"
+community: "Community 798"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ANTHROPIC_BASE_URL
+  - community/Community_798
 ---
 
 # ANTHROPIC_BASE_URL
@@ -21,4 +21,4 @@ tags:
 - [[Value]] - `contains` [EXTRACTED]
 - [[Why It's Critical]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANTHROPIC_BASE_URL
+#graphify/document #graphify/EXTRACTED #community/Community_798

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L134"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # A2APolicyAction
 
 ## Connections
-- [[dot-from_dict()_11]] - `calls` [EXTRACTED]
-- [[Enum_39]] - `inherits` [EXTRACTED]
+- [[.from_dict()_11]] - `calls` [EXTRACTED]
+- [[Enum_35]] - `inherits` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
 - [[The three terminal policy outcomes for an A2A request.]] - `rationale_for` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `uses` [INFERRED]
 - [[test_unknown_peer_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/A2APolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_26

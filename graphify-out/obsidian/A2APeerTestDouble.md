@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "A2APeerTestDouble"
+community: "Community 430"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APeerTestDouble
+  - community/Community_430
 ---
 
 # A2APeerTestDouble
 
 ## Connections
-- [[dot-__init__()_231]] - `method` [EXTRACTED]
-- [[dot-_handle()_1]] - `method` [EXTRACTED]
+- [[.__init__()_229]] - `method` [EXTRACTED]
+- [[._handle()_1]] - `method` [EXTRACTED]
 - [[Minimal JSON-RPC 2.0 responder standing in for a real A2A peer. Explicitly NOT…]] - `rationale_for` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 - [[test_double_peer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble
+#graphify/code #graphify/EXTRACTED #community/Community_430

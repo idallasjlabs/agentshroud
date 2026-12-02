@@ -1,12 +1,12 @@
 ---
 source_file: "AGENTS.md"
 type: "document"
-community: "Community 283"
+community: "Community 1950"
 location: "L191"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_1950
 ---
 
 # 8) CODEX CLI CONFIGURATION
@@ -16,4 +16,4 @@ tags:
 - [[What You Don't Have]] - `contains` [EXTRACTED]
 - [[What You Have]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Community_1950

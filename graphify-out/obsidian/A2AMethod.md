@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 26"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # A2AMethod
 
 ## Connections
-- [[dot-_decide()_1]] - `references` [EXTRACTED]
-- [[dot-_tier_for()_1]] - `references` [EXTRACTED]
-- [[dot-parse_jsonrpc_request()]] - `calls` [EXTRACTED]
+- [[._decide()_1]] - `references` [EXTRACTED]
+- [[._tier_for()_1]] - `references` [EXTRACTED]
+- [[.parse_jsonrpc_request()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - `rationale_for` [EXTRACTED]
-- [[Enum_39]] - `inherits` [EXTRACTED]
+- [[Enum_35]] - `inherits` [EXTRACTED]
 - [[ParsedA2ARequest]] - `uses` [INFERRED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
 - [[_method_of()]] - `calls` [EXTRACTED]
@@ -56,4 +56,4 @@ tags:
 - [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `uses` [INFERRED]
 - [[test_unknown_peer_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/A2APolicyEngine
+#graphify/code #graphify/INFERRED #community/Community_26
