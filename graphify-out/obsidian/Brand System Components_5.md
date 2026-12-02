@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-bs.md"
+source_file: ".github/agents/i-bs.agent.md"
 type: "document"
-community: "Community 1047"
-location: "L42"
+community: "Community 671"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Community_671
 ---
 
 # Brand System Components
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Branding Specialist (BS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Community_671

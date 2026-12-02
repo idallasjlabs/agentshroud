@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
 type: "document"
-community: "browse.py — SecureBrowser CLI (OpenClaw)"
+community: "Community 1767"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/browsepy__SecureBrowser_CLI_OpenClaw
+  - community/Community_1767
 ---
 
 # Browser — Secure Browser Automation SKILL (OpenClaw)
@@ -15,4 +15,4 @@ tags:
 - [[SecureBrowser Security Configuration (config.yaml, OpenClaw)]] - `references` [EXTRACTED]
 - [[browse.py — SecureBrowser CLI (OpenClaw)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/browsepy__SecureBrowser_CLI_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Community_1767

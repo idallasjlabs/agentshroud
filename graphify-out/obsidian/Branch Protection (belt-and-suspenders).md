@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "8. Governance Model"
+community: "Community 168"
 location: "L622"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/8_Governance_Model
+  - community/Community_168
 ---
 
 # Branch Protection (belt-and-suspenders)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Governance Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/8_Governance_Model
+#graphify/document #graphify/EXTRACTED #community/Community_168

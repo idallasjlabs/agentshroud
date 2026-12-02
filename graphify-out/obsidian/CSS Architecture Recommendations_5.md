@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ui.md"
+source_file: ".github/agents/i-ui.agent.md"
 type: "document"
-community: "Community 701"
-location: "L56"
+community: "Community 406"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_701
+  - community/Community_406
 ---
 
 # CSS Architecture Recommendations
@@ -17,4 +17,4 @@ tags:
 - [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
 - [[Utility-First (Tailwind  custom utilities)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_701
+#graphify/document #graphify/EXTRACTED #community/Community_406

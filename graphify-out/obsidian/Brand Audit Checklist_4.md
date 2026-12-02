@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-bs.md"
+source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Community 1043"
-location: "L252"
+community: "Community 643"
+location: "L253"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1043
+  - community/Community_643
 ---
 
 # Brand Audit Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1043
+#graphify/document #graphify/EXTRACTED #community/Community_643

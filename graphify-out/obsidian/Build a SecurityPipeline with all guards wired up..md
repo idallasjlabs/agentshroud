@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 7"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_7
 ---
 
 # Build a SecurityPipeline with all guards wired up.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_full_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

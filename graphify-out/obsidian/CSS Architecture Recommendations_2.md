@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Skill: UI Expert (UI)"
+community: "Community 366"
 location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/Community_366
 ---
 
 # CSS Architecture Recommendations
@@ -17,4 +17,4 @@ tags:
 - [[Skill UI Expert (UI)_2]] - `contains` [EXTRACTED]
 - [[Utility-First (Tailwind  custom utilities)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/document #graphify/EXTRACTED #community/Community_366

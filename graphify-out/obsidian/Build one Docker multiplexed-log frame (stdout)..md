@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "rationale"
-community: "_patch_http_connection"
+community: "Community 15"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_patch_http_connection
+  - community/Community_15
 ---
 
 # Build one Docker multiplexed-log frame (stdout).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_frame()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_patch_http_connection
+#graphify/rationale #graphify/EXTRACTED #community/Community_15

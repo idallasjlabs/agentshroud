@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestOutboundClassifierHelpers"
+community: "Community 99"
 location: "L1142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Community_99
 ---
 
 # Best-effort check to avoid treating local file names as egress domains.
 
 ## Connections
-- [[dot-_looks_like_filename_reference()]] - `rationale_for` [EXTRACTED]
+- [[._looks_like_filename_reference()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_99

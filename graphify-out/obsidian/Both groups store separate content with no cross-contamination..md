@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "TestGroupMemoryNamespaceIsolation"
+community: "Community 1102"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestGroupMemoryNamespaceIsolation
+  - community/Community_1102
 ---
 
 # Both groups store separate content with no cross-contamination.
 
 ## Connections
-- [[dot-test_group_writes_are_independent_namespaces()]] - `rationale_for` [EXTRACTED]
+- [[.test_group_writes_are_independent_namespaces()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation
+#graphify/rationale #graphify/EXTRACTED #community/Community_1102

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-cve-page.py"
 type: "rationale"
-community: "list_cve_agents"
+community: "Community 711"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/Community_711
 ---
 
 # Build the full paginated CVE table block for one agent's section. Args: cves:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_build_table()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/list_cve_agents
+#graphify/rationale #graphify/EXTRACTED #community/Community_711

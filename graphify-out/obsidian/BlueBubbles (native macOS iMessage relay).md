@@ -1,11 +1,11 @@
 ---
 source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "concept"
-community: "iMessage Integration Status"
+community: "Community 1064"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/iMessage_Integration_Status
+  - community/Community_1064
 ---
 
 # BlueBubbles (native macOS iMessage relay)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IMESSAGE_STATUS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/iMessage_Integration_Status
+#graphify/concept #graphify/EXTRACTED #community/Community_1064

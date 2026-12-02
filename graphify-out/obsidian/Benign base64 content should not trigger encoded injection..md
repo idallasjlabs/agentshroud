@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 62"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_62
 ---
 
 # Benign base64 content should not trigger encoded injection.
 
 ## Connections
-- [[dot-test_base64_clean_content_not_flagged()]] - `rationale_for` [EXTRACTED]
+- [[.test_base64_clean_content_not_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_62

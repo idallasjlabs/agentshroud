@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "Community 1346"
+community: "Community 1773"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1346
+  - community/Community_1773
 ---
 
 # CVE Registry — Manual Review List
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Hermes — 7 entries]] - `contains` [EXTRACTED]
 - [[Openclaw — 168 entries]] - `contains` [EXTRACTED]
-- [[Summary_50]] - `contains` [EXTRACTED]
+- [[Summary_11]] - `contains` [EXTRACTED]
 - [[cve-registry-manual-review]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1346
+#graphify/document #graphify/EXTRACTED #community/Community_1773

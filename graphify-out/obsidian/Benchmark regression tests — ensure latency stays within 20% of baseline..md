@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_benchmark_regression.py"
 type: "rationale"
-community: "test_benchmark_regression.py"
+community: "Community 156"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/Community_156
 ---
 
 # Benchmark regression tests — ensure latency stays within 20% of baseline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestBenchmarkRegression]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_156

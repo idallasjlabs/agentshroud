@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
 type: "document"
-community: "browser_security.py"
+community: "Community 903"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/browser_securitypy
+  - community/Community_903
 ---
 
 # BrowserSecurityGuard.check_url_reputation(url)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_42]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/browser_securitypy
+#graphify/document #graphify/EXTRACTED #community/Community_903

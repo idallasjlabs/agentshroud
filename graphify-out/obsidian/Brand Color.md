@@ -1,12 +1,12 @@
 ---
 source_file: "branding/INDEX.md"
 type: "document"
-community: "🎨 Quick Access"
+community: "Community 1815"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_Quick_Access
+  - community/Community_1815
 ---
 
 # Brand Color
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🎨 Quick Access]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_Quick_Access
+#graphify/document #graphify/EXTRACTED #community/Community_1815

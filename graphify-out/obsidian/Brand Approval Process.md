@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Brand Approval Process"
+community: "Community 1813"
 location: "L158"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brand_Approval_Process
+  - community/Community_1813
 ---
 
 # Brand Approval Process
@@ -17,4 +17,4 @@ tags:
 - [[Internal Use]] - `contains` [EXTRACTED]
 - [[Prohibited Uses_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brand_Approval_Process
+#graphify/document #graphify/EXTRACTED #community/Community_1813
