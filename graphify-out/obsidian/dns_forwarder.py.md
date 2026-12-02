@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "Community 336"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/Community_336
 ---
 
 # dns_forwarder.py
@@ -24,4 +24,4 @@ tags:
 - [[start_dns_forwarder()]] - `contains` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_336

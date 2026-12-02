@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/email_service.py"
 type: "code"
-community: "GatewayEmailService"
+community: "Community 207"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/Community_207
 ---
 
 # email_service.py
@@ -18,4 +18,4 @@ tags:
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[test_gateway_email_service.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/Community_207

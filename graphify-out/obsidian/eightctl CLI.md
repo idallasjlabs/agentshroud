@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/eightctl/SKILL.md"
 type: "concept"
-community: "eightctl/SKILL.md"
+community: "Community 1982"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/eightctl/SKILLmd
+  - community/Community_1982
 ---
 
 # eightctl CLI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[eightctlSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/eightctl/SKILLmd
+#graphify/concept #graphify/EXTRACTED #community/Community_1982

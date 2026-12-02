@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 39"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PromptGuard
+  - community/Community_39
 ---
 
 # egress_filter()
@@ -18,4 +18,4 @@ tags:
 - [[fixture_78]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PromptGuard
+#graphify/code #graphify/INFERRED #community/Community_39

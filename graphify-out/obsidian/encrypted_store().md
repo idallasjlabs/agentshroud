@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 276"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PromptGuard
+  - graphify/INFERRED
+  - community/Community_276
 ---
 
 # encrypted_store()
@@ -17,4 +17,4 @@ tags:
 - [[t_encrypt()]] - `indirect_call` [INFERRED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/INFERRED #community/Community_276

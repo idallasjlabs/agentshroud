@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_claude_via_openai_path.py"
 type: "code"
-community: "test_anthropic_openai_translator.py"
+community: "Community 79"
 location: "L97"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_anthropic_openai_translatorpy
+  - community/Community_79
 ---
 
 # fake_open()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_proxy_rewrites_claude_via_openai_path()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_anthropic_openai_translatorpy
+#graphify/code #graphify/INFERRED #community/Community_79

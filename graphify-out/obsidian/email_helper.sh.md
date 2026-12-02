@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/email_helper.sh"
 type: "code"
-community: "email_helper.sh"
+community: "Community 2117"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/email_helpersh
+  - community/Community_2117
 ---
 
 # email_helper.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[email_helper.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/email_helpersh
+#graphify/code #graphify/EXTRACTED #community/Community_2117

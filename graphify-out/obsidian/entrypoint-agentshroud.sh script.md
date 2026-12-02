@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/entrypoint-agentshroud.sh"
 type: "code"
-community: "entrypoint-agentshroud.sh"
+community: "Community 2158"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entrypoint-agentshroudsh
+  - community/Community_2158
 ---
 
 # entrypoint-agentshroud.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[entrypoint-agentshroud.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entrypoint-agentshroudsh
+#graphify/code #graphify/EXTRACTED #community/Community_2158

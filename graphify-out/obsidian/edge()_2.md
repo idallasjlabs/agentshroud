@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 75"
-location: "L114"
+community: "Community 72"
+location: "L390"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_72
 ---
 
 # edge()
 
 ## Connections
-- [[EdgeStore_4]] - `calls` [EXTRACTED]
-- [[_profile()_2]] - `calls` [EXTRACTED]
-- [[test_soc_edge.py]] - `contains` [EXTRACTED]
+- [[Inbound MCP Edge status, killunkill, enrollment.]] - `rationale_for` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[group]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_72

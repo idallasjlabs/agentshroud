@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "differential_pii_detector.py"
+community: "Community 873"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/differential_pii_detectorpy
+  - community/Community_873
 ---
 
 # differential_pii_detector.py
@@ -21,4 +21,4 @@ tags:
 - [[_normalize_adversarial()]] - `contains` [EXTRACTED]
 - [[test_differential_pii_detector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/Community_873

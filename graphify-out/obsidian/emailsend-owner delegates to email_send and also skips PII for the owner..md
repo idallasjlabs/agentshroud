@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 27"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_27
 ---
 
 # /email/send-owner delegates to email_send and also skips PII for the owner.
 
 ## Connections
-- [[dot-test_send_owner_endpoint_also_bypasses_pii()]] - `rationale_for` [EXTRACTED]
+- [[.test_send_owner_endpoint_also_bypasses_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_27

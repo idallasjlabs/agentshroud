@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "fake_owner_notice"
+community: "Community 87"
 location: "L1393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fake_owner_notice
+  - community/Community_87
 ---
 
 # fake_owner_notice()
 
 ## Connections
-- [[dot-test_revoked_user_messages_require_owner_reapproval()]] - `contains` [EXTRACTED]
+- [[.test_revoked_user_messages_require_owner_reapproval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fake_owner_notice
+#graphify/code #graphify/EXTRACTED #community/Community_87

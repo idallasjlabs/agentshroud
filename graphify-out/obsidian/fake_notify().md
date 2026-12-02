@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_wrap_response"
+community: "Community 4"
 location: "L1282"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_wrap_response
+  - community/Community_4
 ---
 
 # fake_notify()
 
 ## Connections
-- [[dot-test_collaborator_revoke_command_is_blocked()]] - `indirect_call` [INFERRED]
+- [[.test_collaborator_revoke_command_is_blocked()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_wrap_response
+#graphify/code #graphify/INFERRED #community/Community_4

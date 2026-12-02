@@ -1,39 +1,21 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 84"
-location: "L86"
+community: "Community 3"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_3
 ---
 
 # edge()
 
 ## Connections
-- [[ApprovalQueueConfig_2]] - `calls` [EXTRACTED]
-- [[ApprovalStore_1]] - `calls` [EXTRACTED]
-- [[AuditStore_1]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `calls` [EXTRACTED]
-- [[Clock_1]] - `calls` [EXTRACTED]
-- [[EdgeApprovals]] - `calls` [EXTRACTED]
-- [[EdgeCallPipeline]] - `calls` [EXTRACTED]
-- [[EdgeDeps]] - `calls` [EXTRACTED]
-- [[EdgeStore_4]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `calls` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
-- [[FakeFacade]] - `calls` [EXTRACTED]
-- [[MFAGuard_2]] - `calls` [EXTRACTED]
-- [[PIIConfig]] - `calls` [EXTRACTED]
-- [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TokenService]] - `calls` [EXTRACTED]
-- [[ToolRiskConfig_1]] - `calls` [EXTRACTED]
-- [[_profile()_1]] - `calls` [EXTRACTED]
-- [[generate_signing_key_pem()]] - `calls` [EXTRACTED]
-- [[test_edge_benchmark.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
+- [[EdgeStore]] - `uses` [INFERRED]
+- [[VendorStats]] - `uses` [INFERRED]
+- [[_profile()_2]] - `calls` [EXTRACTED]
+- [[fixture_130]] - `references` [EXTRACTED]
+- [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_3

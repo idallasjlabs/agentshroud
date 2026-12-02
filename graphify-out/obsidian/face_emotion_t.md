@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "app_main.c"
+community: "Community 164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app_mainc
+  - community/Community_164
 ---
 
 # face_emotion_t
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_state_to_emotion()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app_mainc
+#graphify/code #graphify/EXTRACTED #community/Community_164
