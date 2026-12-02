@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "EnhancedApprovalQueue._notify_telegram"
+community: "Community 2404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue_notify_telegram
+  - community/Community_2404
 ---
 
 # EnhancedApprovalQueue._notify_telegram
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue_notify_telegram
+#graphify/code #graphify/EXTRACTED #community/Community_2404

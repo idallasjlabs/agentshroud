@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "Community 137"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressAction
+  - community/Community_137
 ---
 
 # EgressAction
 
 ## Connections
-- [[dot-_record()_2]] - `references` [EXTRACTED]
-- [[Enum_36]] - `inherits` [EXTRACTED]
+- [[._record()_2]] - `references` [EXTRACTED]
+- [[Enum_32]] - `inherits` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
 - [[TestEgressFilter]] - `uses` [INFERRED]
@@ -49,4 +49,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressAction
+#graphify/code #graphify/INFERRED #community/Community_137

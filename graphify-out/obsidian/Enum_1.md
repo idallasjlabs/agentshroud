@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "server.py"
+community: "Community 784"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/Community_784
 ---
 
-# Enum
+# enum
 
 ## Connections
-- [[_State]] - `inherits` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
+- [[support]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/Community_784

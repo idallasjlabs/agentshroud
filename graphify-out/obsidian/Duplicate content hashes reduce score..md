@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "rationale"
-community: "ContextGuard"
+community: "Community 6"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/Community_6
 ---
 
 # Duplicate content hashes reduce score.
 
 ## Connections
-- [[dot-test_duplicate_hashes_detected()]] - `rationale_for` [EXTRACTED]
+- [[.test_duplicate_hashes_detected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "AgentShroud v0.8.0 \"Watchtower\" Release Plan"
+community: "Community 482"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_v080_Watchtower_Release_Plan
+  - community/Community_482
 ---
 
 # EgressFilter
@@ -14,4 +14,4 @@ tags:
 - [[HERMES_SETUP]] - `references` [EXTRACTED]
 - [[hermesSOUL]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower_Release_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_482

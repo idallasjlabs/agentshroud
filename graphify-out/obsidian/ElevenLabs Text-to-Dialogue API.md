@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-apollo/SKILL.md"
 type: "concept"
-community: "ElevenLabs Text-to-Dialogue API"
+community: "Community 2123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ElevenLabs_Text-to-Dialogue_API
+  - community/Community_2123
 ---
 
 # ElevenLabs Text-to-Dialogue API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[eleven_v3 model]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ElevenLabs_Text-to-Dialogue_API
+#graphify/concept #graphify/EXTRACTED #community/Community_2123

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mac.agent.md"
+source_file: "docker/config/hermes/skills/i-mac/SKILL.md"
 type: "document"
-community: "Community 828"
+community: "Community 238"
 location: "L344"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_828
+  - community/Community_238
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_3]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_828
+#graphify/document #graphify/EXTRACTED #community/Community_238

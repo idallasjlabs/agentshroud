@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
 type: "document"
-community: "env_guard.py"
+community: "Community 572"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/env_guardpy
+  - community/Community_572
 ---
 
 # EnvironmentGuard.check_file_access(file_path, agent_id)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_45]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/env_guardpy
+#graphify/document #graphify/EXTRACTED #community/Community_572

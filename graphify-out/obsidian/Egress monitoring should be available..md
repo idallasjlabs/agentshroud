@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 67"
 location: "L598"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_67
 ---
 
 # Egress monitoring should be available.
 
 ## Connections
-- [[dot-test_egress_monitor_loaded()]] - `rationale_for` [EXTRACTED]
+- [[.test_egress_monitor_loaded()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_67

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "Community 25"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressEvent
+  - community/Community_25
 ---
 
 # EgressChannel
 
 ## Connections
-- [[dot-get_events()_1]] - `references` [EXTRACTED]
-- [[Enum_17]] - `inherits` [EXTRACTED]
+- [[.get_events()_1]] - `references` [EXTRACTED]
+- [[Enum_14]] - `inherits` [EXTRACTED]
 - [[TestAlertGeneration]] - `uses` [INFERRED]
 - [[TestAnomalyDetection_1]] - `uses` [INFERRED]
 - [[TestDailySummary]] - `uses` [INFERRED]
@@ -26,4 +26,4 @@ tags:
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressEvent
+#graphify/code #graphify/INFERRED #community/Community_25

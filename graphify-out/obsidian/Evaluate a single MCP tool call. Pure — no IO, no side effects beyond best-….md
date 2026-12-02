@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "rationale"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L270"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # Evaluate a single MCP tool call. Pure — no I/O, no side effects beyond best-…
 
 ## Connections
-- [[dot-evaluate()]] - `rationale_for` [EXTRACTED]
+- [[.evaluate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

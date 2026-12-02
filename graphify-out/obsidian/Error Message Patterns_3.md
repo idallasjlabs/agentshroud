@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ux.agent.md"
+source_file: ".cursor/agents/i-ux.md"
 type: "document"
-community: "Community 332"
-location: "L177"
+community: "Community 293"
+location: "L174"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_332
+  - community/Community_293
 ---
 
 # Error Message Patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Form UX_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_332
+#graphify/document #graphify/EXTRACTED #community/Community_293

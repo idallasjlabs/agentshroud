@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: ".github/agents/i-qa.agent.md"
 type: "document"
-community: "Community 993"
-location: "L170"
+community: "Community 626"
+location: "L174"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_993
+  - community/Community_626
 ---
 
 # E. MySQL — On-Site Zabbix Databases (200+ sites)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_993
+#graphify/document #graphify/EXTRACTED #community/Community_626

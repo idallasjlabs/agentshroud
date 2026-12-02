@@ -1,54 +1,54 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressFilter"
+community: "Community 39"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_39
 ---
 
 # EgressFilter
 
 ## Connections
-- [[dot-__init__()_158]] - `references` [EXTRACTED]
-- [[dot-__init__()_217]] - `method` [EXTRACTED]
-- [[dot-_check_impl()]] - `method` [EXTRACTED]
-- [[dot-_is_ipv6()]] - `method` [EXTRACTED]
-- [[dot-_is_private_ip()_2]] - `method` [EXTRACTED]
-- [[dot-_matches_allowlist_domain()]] - `method` [EXTRACTED]
-- [[dot-_matches_ip_list()]] - `method` [EXTRACTED]
-- [[dot-_record()_2]] - `method` [EXTRACTED]
-- [[dot-check()_6]] - `method` [EXTRACTED]
-- [[dot-check_async()]] - `method` [EXTRACTED]
-- [[dot-flush_notifications()]] - `method` [EXTRACTED]
-- [[dot-get_log()]] - `method` [EXTRACTED]
-- [[dot-get_policy()_1]] - `method` [EXTRACTED]
-- [[dot-get_stats()_18]] - `method` [EXTRACTED]
-- [[dot-get_top_destinations()]] - `method` [EXTRACTED]
-- [[dot-grant_timed_approval()]] - `method` [EXTRACTED]
-- [[dot-set_agent_policy()]] - `method` [EXTRACTED]
-- [[dot-set_approval_queue()]] - `method` [EXTRACTED]
-- [[dot-set_event_bus()_2]] - `method` [EXTRACTED]
-- [[dot-set_notifier()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_38]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
-- [[dot-test_allowed_egress_counts_as_allowed()]] - `calls` [EXTRACTED]
-- [[dot-test_denied_egress_counts_as_blocked()]] - `calls` [EXTRACTED]
-- [[dot-test_deny_all_false()]] - `calls` [EXTRACTED]
-- [[dot-test_denylist_monitor_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_denylist_overrides_allowlist()]] - `calls` [EXTRACTED]
-- [[dot-test_egress_filter_instantiates()]] - `calls` [EXTRACTED]
-- [[dot-test_empty_ports_allows_all()]] - `calls` [EXTRACTED]
-- [[dot-test_enforce_mode_blocks_unknown_domains()]] - `calls` [EXTRACTED]
-- [[dot-test_logging_differences_by_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_monitor_mode_allows_unknown_domains()]] - `calls` [EXTRACTED]
-- [[dot-test_per_agent_policy()]] - `calls` [EXTRACTED]
-- [[dot-test_port_filtering()]] - `calls` [EXTRACTED]
-- [[dot-test_private_ip_blocking()]] - `calls` [EXTRACTED]
-- [[dot-test_url_parsing()_1]] - `calls` [EXTRACTED]
-- [[dot-test_wildcard_allowlist_matching()]] - `calls` [EXTRACTED]
+- [[.__init__()_157]] - `references` [EXTRACTED]
+- [[.__init__()_215]] - `method` [EXTRACTED]
+- [[._check_impl()]] - `method` [EXTRACTED]
+- [[._is_ipv6()]] - `method` [EXTRACTED]
+- [[._is_private_ip()_2]] - `method` [EXTRACTED]
+- [[._matches_allowlist_domain()]] - `method` [EXTRACTED]
+- [[._matches_ip_list()]] - `method` [EXTRACTED]
+- [[._record()_2]] - `method` [EXTRACTED]
+- [[.check()_6]] - `method` [EXTRACTED]
+- [[.check_async()]] - `method` [EXTRACTED]
+- [[.flush_notifications()]] - `method` [EXTRACTED]
+- [[.get_log()]] - `method` [EXTRACTED]
+- [[.get_policy()_1]] - `method` [EXTRACTED]
+- [[.get_stats()_18]] - `method` [EXTRACTED]
+- [[.get_top_destinations()]] - `method` [EXTRACTED]
+- [[.grant_timed_approval()]] - `method` [EXTRACTED]
+- [[.set_agent_policy()]] - `method` [EXTRACTED]
+- [[.set_approval_queue()]] - `method` [EXTRACTED]
+- [[.set_event_bus()_2]] - `method` [EXTRACTED]
+- [[.set_notifier()]] - `method` [EXTRACTED]
+- [[.setup_method()_38]] - `calls` [EXTRACTED]
+- [[.setup_method()_6]] - `calls` [EXTRACTED]
+- [[.test_allowed_egress_counts_as_allowed()]] - `calls` [EXTRACTED]
+- [[.test_denied_egress_counts_as_blocked()]] - `calls` [EXTRACTED]
+- [[.test_deny_all_false()]] - `calls` [EXTRACTED]
+- [[.test_denylist_monitor_mode()]] - `calls` [EXTRACTED]
+- [[.test_denylist_overrides_allowlist()]] - `calls` [EXTRACTED]
+- [[.test_egress_filter_instantiates()]] - `calls` [EXTRACTED]
+- [[.test_empty_ports_allows_all()]] - `calls` [EXTRACTED]
+- [[.test_enforce_mode_blocks_unknown_domains()]] - `calls` [EXTRACTED]
+- [[.test_logging_differences_by_mode()]] - `calls` [EXTRACTED]
+- [[.test_monitor_mode_allows_unknown_domains()]] - `calls` [EXTRACTED]
+- [[.test_per_agent_policy()]] - `calls` [EXTRACTED]
+- [[.test_port_filtering()]] - `calls` [EXTRACTED]
+- [[.test_private_ip_blocking()]] - `calls` [EXTRACTED]
+- [[.test_url_parsing()_1]] - `calls` [EXTRACTED]
+- [[.test_wildcard_allowlist_matching()]] - `calls` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[EgressFilterConfig]] - `uses` [INFERRED]
 - [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - `rationale_for` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/Community_39

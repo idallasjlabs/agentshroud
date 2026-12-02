@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "Community 7"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_7
 ---
 
 # EncodingDetector
 
 ## Connections
-- [[dot-__init__()_141]] - `method` [EXTRACTED]
-- [[dot-analyze()_2]] - `method` [EXTRACTED]
-- [[dot-decode_base64_segments()]] - `method` [EXTRACTED]
-- [[dot-decode_hex()]] - `method` [EXTRACTED]
-- [[dot-decode_rot13()]] - `method` [EXTRACTED]
-- [[dot-decode_url()]] - `method` [EXTRACTED]
-- [[dot-replace_homoglyphs()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_26]] - `calls` [EXTRACTED]
-- [[dot-strip_zero_width()]] - `method` [EXTRACTED]
-- [[dot-test_config_disable_base64()]] - `calls` [EXTRACTED]
+- [[.__init__()_140]] - `method` [EXTRACTED]
+- [[.analyze()_2]] - `method` [EXTRACTED]
+- [[.decode_base64_segments()]] - `method` [EXTRACTED]
+- [[.decode_hex()]] - `method` [EXTRACTED]
+- [[.decode_rot13()]] - `method` [EXTRACTED]
+- [[.decode_url()]] - `method` [EXTRACTED]
+- [[.replace_homoglyphs()]] - `method` [EXTRACTED]
+- [[.setup_method()_26]] - `calls` [EXTRACTED]
+- [[.strip_zero_width()]] - `method` [EXTRACTED]
+- [[.test_config_disable_base64()]] - `calls` [EXTRACTED]
 - [[TestEncodingDetector]] - `uses` [INFERRED]
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
 - [[_make_pipeline()_4]] - `calls` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/Community_7
