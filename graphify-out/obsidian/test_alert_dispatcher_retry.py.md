@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "Community 135"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/Community_135
 ---
 
 # test_alert_dispatcher_retry.py
@@ -23,4 +23,4 @@ tags:
 - [[test_succeeds_after_one_transient_failure()]] - `contains` [EXTRACTED]
 - [[test_succeeds_on_first_attempt()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/Community_135

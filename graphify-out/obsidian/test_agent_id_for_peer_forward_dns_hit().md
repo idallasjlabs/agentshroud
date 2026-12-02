@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_http_proxy.py"
+community: "Community 69"
 location: "L466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/Community_69
 ---
 
 # test_agent_id_for_peer_forward_dns_hit()
@@ -16,4 +16,4 @@ tags:
 - [[rDNS fails; forward DNS resolves bot hostname to source IP → correct bot_id…]] - `rationale_for` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_69

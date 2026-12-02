@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # telegram_replay.py
@@ -17,4 +17,4 @@ tags:
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[test_telegram_replay.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/code #graphify/EXTRACTED #community/Community_121

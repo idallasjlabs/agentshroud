@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "code"
-community: "telegram_egress_notify.py"
+community: "Community 1317"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_egress_notifypy
+  - community/Community_1317
 ---
 
 # telegram_egress_notify.py
@@ -20,4 +20,4 @@ tags:
 - [[test_egress_callback_stale.py]] - `imports_from` [EXTRACTED]
 - [[test_egress_telegram_notify.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_egress_notifypy
+#graphify/code #graphify/EXTRACTED #community/Community_1317

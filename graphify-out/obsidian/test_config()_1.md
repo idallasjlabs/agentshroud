@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 0"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PromptGuard
+  - community/Community_0
 ---
 
 # test_config()
@@ -21,4 +21,4 @@ tags:
 - [[conftest.py]] - `contains` [EXTRACTED]
 - [[fixture_72]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PromptGuard
+#graphify/code #graphify/INFERRED #community/Community_0

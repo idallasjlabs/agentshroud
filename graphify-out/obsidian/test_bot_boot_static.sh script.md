@@ -1,18 +1,18 @@
 ---
 source_file: "tests/startup_smoke/test_bot_boot_static.sh"
 type: "code"
-community: "test_bot_boot_static.sh"
+community: "Community 2049"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_bot_boot_staticsh
+  - community/Community_2049
 ---
 
 # test_bot_boot_static.sh script
 
 ## Connections
-- [[check()_10]] - `calls` [EXTRACTED]
+- [[check()_9]] - `calls` [EXTRACTED]
 - [[test_bot_boot_static.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_bot_boot_staticsh
+#graphify/code #graphify/EXTRACTED #community/Community_2049

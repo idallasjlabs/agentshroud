@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_benchmark_regression.py"
 type: "code"
-community: "test_benchmark_regression.py"
+community: "Community 156"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/Community_156
 ---
 
 # test_benchmark_regression.py
@@ -22,4 +22,4 @@ tags:
 - [[record()]] - `contains` [EXTRACTED]
 - [[summarize_ms()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/Community_156

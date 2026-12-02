@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "telegram_proxy.py"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Community_13
 ---
 
 # telegram_proxy.py
@@ -42,8 +42,6 @@ tags:
 - [[persist_group_member_add()]] - `imports` [EXTRACTED]
 - [[persist_group_member_remove()]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[read_secret()]] - `imports` [EXTRACTED]
-- [[secrets.py]] - `imports_from` [EXTRACTED]
 - [[strip_markdown_exfil()]] - `imports` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[test_telegram_pipeline.py]] - `imports_from` [EXTRACTED]
@@ -52,4 +50,4 @@ tags:
 - [[test_telegram_proxy_outbound.py]] - `imports_from` [EXTRACTED]
 - [[unpause_collaborator()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/code #graphify/EXTRACTED #community/Community_13
