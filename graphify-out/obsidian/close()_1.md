@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "._fake_aiohttp"
+community: "Community 1502"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_fake_aiohttp
+  - community/Community_1502
 ---
 
 # close()
 
 ## Connections
-- [[dot-_fake_aiohttp()]] - `contains` [EXTRACTED]
+- [[._fake_aiohttp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_fake_aiohttp
+#graphify/code #graphify/EXTRACTED #community/Community_1502

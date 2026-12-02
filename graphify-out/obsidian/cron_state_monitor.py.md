@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
-community: "CronStateMonitor"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/Community_84
 ---
 
 # cron_state_monitor.py
@@ -17,4 +17,4 @@ tags:
 - [[JobState]] - `contains` [EXTRACTED]
 - [[test_cron_state_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/Community_84

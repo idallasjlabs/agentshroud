@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/soak_status.py"
 type: "code"
-community: "classify"
+community: "Community 1288"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/classify
+  - community/Community_1288
 ---
 
 # classify()
@@ -19,4 +19,4 @@ tags:
 - [[main()_18]] - `calls` [EXTRACTED]
 - [[soak_status.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/classify
+#graphify/code #graphify/EXTRACTED #community/Community_1288

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Any"
+community: "Community 423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/Community_423
 ---
 
 # deque
 
 ## Connections
-- [[dot-_count_recent_events()]] - `references` [EXTRACTED]
+- [[._count_recent_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/Community_423

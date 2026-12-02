@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2022"
+community: "Community 1514"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2022
+  - community/Community_1514
 ---
 
 # copilot-instructions.md
@@ -18,4 +18,4 @@ tags:
 - [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 - [[These instructions are authoritative. Follow them strictly.]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2022
+#graphify/document #graphify/EXTRACTED #community/Community_1514

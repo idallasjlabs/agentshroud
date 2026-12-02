@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "deep_security_test"
+community: "Community 78"
 location: "L3275"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/deep_security_test
+  - community/Community_78
 ---
 
 # deep_security_test()
@@ -28,7 +28,6 @@ tags:
 - [[ResourceGuard]] - `uses` [INFERRED]
 - [[ResourceLimits]] - `uses` [INFERRED]
 - [[Session]] - `uses` [INFERRED]
-- [[TokenValidator]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
 - [[_check_mod()]] - `contains` [EXTRACTED]
 - [[_pii()]] - `contains` [EXTRACTED]
@@ -61,4 +60,4 @@ tags:
 - [[t_trust()]] - `indirect_call` [INFERRED]
 - [[test()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/deep_security_test
+#graphify/code #graphify/INFERRED #community/Community_78

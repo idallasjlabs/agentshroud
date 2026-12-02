@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/installer.html"
 type: "code"
-community: "checkPrereqs"
+community: "Community 2258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/checkPrereqs
+  - community/Community_2258
 ---
 
 # checkPrereqs()
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[installapiprerequisites endpoint]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/checkPrereqs
+#graphify/code #graphify/EXTRACTED #community/Community_2258

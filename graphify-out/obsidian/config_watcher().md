@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 227"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_227
 ---
 
 # config_watcher()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - `rationale_for` [EXTRACTED]
 - [[GatewayConfig]] - `references` [EXTRACTED]
-- [[Path_18]] - `references` [EXTRACTED]
+- [[Path_11]] - `references` [EXTRACTED]
 - [[_drive()]] - `calls` [EXTRACTED]
 - [[_drive()_1]] - `calls` [EXTRACTED]
 - [[_drive()_2]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_watcher_reloads_on_mtime_change()]] - `calls` [EXTRACTED]
 - [[test_watcher_stops_on_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_227

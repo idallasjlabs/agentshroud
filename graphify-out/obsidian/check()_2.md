@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-edge-isolation.sh"
 type: "code"
-community: "test-edge-isolation.sh"
+community: "Community 1438"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-edge-isolationsh
+  - community/Community_1438
 ---
 
 # check()
@@ -16,4 +16,4 @@ tags:
 - [[test-edge-isolation.sh]] - `defines` [EXTRACTED]
 - [[test-edge-isolation.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-edge-isolationsh
+#graphify/code #graphify/EXTRACTED #community/Community_1438

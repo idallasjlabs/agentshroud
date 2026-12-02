@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_edge_delegate_profile.sh"
 type: "code"
-community: "test_hermes_edge_delegate_profile.sh"
+community: "Community 1786"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_edge_delegate_profilesh
+  - community/Community_1786
 ---
 
 # check()
@@ -15,4 +15,4 @@ tags:
 - [[test_hermes_edge_delegate_profile.sh]] - `defines` [EXTRACTED]
 - [[test_hermes_edge_delegate_profile.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_edge_delegate_profilesh
+#graphify/code #graphify/EXTRACTED #community/Community_1786

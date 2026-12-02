@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check_benchmark_regression.py"
 type: "code"
-community: "check_benchmark_regression.py"
+community: "Community 1349"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_benchmark_regressionpy
+  - community/Community_1349
 ---
 
 # check_benchmark_regression.py
@@ -19,4 +19,4 @@ tags:
 - [[check()]] - `contains` [EXTRACTED]
 - [[main()_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/Community_1349

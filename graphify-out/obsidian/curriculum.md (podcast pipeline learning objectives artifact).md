@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-mnemosyne/SKILL.md"
 type: "concept"
-community: "curriculum.md (podcast pipeline learning objectives artifact)"
+community: "Community 2810"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/curriculummd_podcast_pipeline_learning_objectives_artifact
+  - community/Community_2810
 ---
 
 # curriculum.md (podcast pipeline learning objectives artifact)
 
-#graphify/concept #graphify/EXTRACTED #community/curriculummd_podcast_pipeline_learning_objectives_artifact
+#graphify/concept #graphify/EXTRACTED #community/Community_2810

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestFabricatedSecurityNotice"
+community: "Community 400"
 location: "L541"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFabricatedSecurityNotice
+  - community/Community_400
 ---
 
 # continues blocking' — adverb + gerund form.
 
 ## Connections
-- [[dot-test_continues_blocking()]] - `rationale_for` [EXTRACTED]
+- [[.test_continues_blocking()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFabricatedSecurityNotice
+#graphify/rationale #graphify/EXTRACTED #community/Community_400

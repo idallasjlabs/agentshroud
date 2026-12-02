@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_setup_secrets.sh"
+source_file: "tests/startup_smoke/test_bot_boot_live.sh"
 type: "code"
-community: "test_setup_secrets.sh"
-location: "L31"
+community: "Community 2048"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_setup_secretssh
+  - community/Community_2048
 ---
 
 # check()
 
 ## Connections
-- [[test_setup_secrets.sh]] - `defines` [EXTRACTED]
-- [[test_setup_secrets.sh script]] - `calls` [EXTRACTED]
+- [[test_bot_boot_live.sh]] - `defines` [EXTRACTED]
+- [[test_bot_boot_live.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_setup_secretssh
+#graphify/code #graphify/EXTRACTED #community/Community_2048

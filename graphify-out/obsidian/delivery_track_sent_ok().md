@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/playback_logic.h"
 type: "code"
-community: "test_playback_state.c"
+community: "Community 320"
 location: "L96"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_playback_statec
+  - community/Community_320
 ---
 
 # delivery_track_sent_ok()
@@ -16,4 +16,4 @@ tags:
 - [[playback_logic.h]] - `contains` [EXTRACTED]
 - [[test_track_sent_ok_is_monotonic()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_playback_statec
+#graphify/code #graphify/INFERRED #community/Community_320

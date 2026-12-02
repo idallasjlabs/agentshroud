@@ -1,19 +1,17 @@
 ---
-source_file: "docker/config/openclaw/workspace/memory/context.md"
+source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "context.md"
-location: "L1"
+community: "Community 253"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/contextmd
+  - community/Community_253
 ---
 
-# context.md
+# Context
 
 ## Connections
-- [[Active Projects]] - `contains` [EXTRACTED]
-- [[Key Facts_1]] - `contains` [EXTRACTED]
-- [[Pending Tasks]] - `contains` [EXTRACTED]
+- [[ADR-006 Multi-Runtime Container Support]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/contextmd
+#graphify/document #graphify/EXTRACTED #community/Community_253

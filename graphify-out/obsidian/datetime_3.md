@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "daily_cve_report.py"
+community: "Community 342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/Community_342
 ---
 
 # datetime
@@ -16,4 +16,4 @@ tags:
 - [[_already_sent_today()]] - `references` [EXTRACTED]
 - [[daily_cve_report.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/Community_342
