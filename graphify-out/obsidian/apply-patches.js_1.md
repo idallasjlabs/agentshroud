@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/JavaScript/apply-patches.js.md"
 type: "document"
-community: "apply-patches.js"
+community: "Community 1088"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apply-patchesjs
+  - community/Community_1088
 ---
 
 # apply-patches.js
@@ -20,4 +20,4 @@ tags:
 - [[Why Required]] - `contains` [EXTRACTED]
 - [[apply-patches.js]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apply-patchesjs
+#graphify/document #graphify/EXTRACTED #community/Community_1088

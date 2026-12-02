@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "asb"
+community: "Community 968"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asb
+  - community/Community_968
 ---
 
 # asb script
@@ -22,4 +22,4 @@ tags:
 - [[asb]] - `contains` [EXTRACTED]
 - [[setup_ephemeral_secrets()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asb
+#graphify/code #graphify/EXTRACTED #community/Community_968

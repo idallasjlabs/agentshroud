@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "rationale"
-community: "TestOAuthInjection"
+community: "Community 805"
 location: "L254"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOAuthInjection
+  - community/Community_805
 ---
 
 # anthropic-version is required on every /v1/messages call; the gateway adds it…
 
 ## Connections
-- [[dot-test_anthropic_version_auto_injected_when_absent()]] - `rationale_for` [EXTRACTED]
+- [[.test_anthropic_version_auto_injected_when_absent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOAuthInjection
+#graphify/rationale #graphify/EXTRACTED #community/Community_805

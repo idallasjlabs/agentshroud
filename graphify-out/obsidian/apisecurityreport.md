@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/management.html"
 type: "concept"
-community: "Management Dashboard"
+community: "Community 1280"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Management_Dashboard
+  - community/Community_1280
 ---
 
 # /api/security/report
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Management Dashboard]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Management_Dashboard
+#graphify/concept #graphify/EXTRACTED #community/Community_1280

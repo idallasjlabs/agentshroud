@@ -1,12 +1,12 @@
 ---
 source_file: "branding/README.md"
 type: "document"
-community: "AgentShroud Primary Logo"
+community: "Community 1364"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Primary_Logo
+  - community/Community_1364
 ---
 
 # branding/README.md
@@ -18,4 +18,4 @@ tags:
 - [[AgentShroud Primary Logo]] - `references` [EXTRACTED]
 - [[QUICK-REFERENCE]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Primary_Logo
+#graphify/document #graphify/EXTRACTED #community/Community_1364

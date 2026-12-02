@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "code"
-community: "chat"
+community: "Community 63"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chat
+  - community/Community_63
 ---
 
 # chat()
@@ -23,4 +23,4 @@ tags:
 - [[post_3]] - `references` [EXTRACTED]
 - [[require_auth()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chat
+#graphify/code #graphify/EXTRACTED #community/Community_63

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/app_main.c"
 type: "code"
-community: "app_main.c"
+community: "Community 164"
 location: "L935"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/app_mainc
+  - community/Community_164
 ---
 
 # app_main()
@@ -26,4 +26,4 @@ tags:
 - [[wifi_init()]] - `calls` [EXTRACTED]
 - [[ws_client_create()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/app_mainc
+#graphify/code #graphify/INFERRED #community/Community_164

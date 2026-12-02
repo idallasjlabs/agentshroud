@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # asyncio
@@ -26,4 +26,4 @@ tags:
 - [[test_resolve_target_invalid_explicit()]] - `references` [EXTRACTED]
 - [[test_resolves_hermes_target()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

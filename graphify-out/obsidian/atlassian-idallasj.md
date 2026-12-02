@@ -1,12 +1,12 @@
 ---
 source_file: "opencode.json"
 type: "code"
-community: "mcp"
+community: "Community 143"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp
+  - community/Community_143
 ---
 
 # atlassian-idallasj
@@ -17,4 +17,4 @@ tags:
 - [[mcp]] - `contains` [EXTRACTED]
 - [[type_19]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp
+#graphify/code #graphify/EXTRACTED #community/Community_143

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "plan_remediation"
+community: "Community 86"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # apply_remediation()
@@ -22,4 +22,4 @@ tags:
 - [[triage-cve-mitigations.py]] - `references` [EXTRACTED]
 - [[write_pin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/Community_86

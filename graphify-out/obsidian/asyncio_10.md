@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_integration.py"
+community: "Community 1027"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_integrationpy
+  - community/Community_1027
 ---
 
 # asyncio
@@ -17,4 +17,4 @@ tags:
 - [[test_ledger_query()]] - `references` [EXTRACTED]
 - [[test_websocket_auth()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_1027

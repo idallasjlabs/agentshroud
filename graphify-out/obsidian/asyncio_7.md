@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_0
 ---
 
 # asyncio
@@ -36,4 +36,4 @@ tags:
 - [[test_websocket_connect()]] - `references` [EXTRACTED]
 - [[test_websocket_disconnect()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/Community_0

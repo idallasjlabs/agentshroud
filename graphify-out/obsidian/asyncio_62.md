@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ResourceGuard"
+community: "Community 1096"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_1096
 ---
 
 # asyncio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TestResourceGuardLifecycle]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/Community_1096

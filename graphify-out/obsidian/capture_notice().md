@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "Community 361"
 location: "L330"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_progressive_lockdownpy
+  - community/Community_361
 ---
 
 # capture_notice()
 
 ## Connections
-- [[dot-_run_owner_cmd()]] - `indirect_call` [INFERRED]
-- [[dot-_run_owner_cmd()_1]] - `indirect_call` [INFERRED]
+- [[._run_owner_cmd()]] - `indirect_call` [INFERRED]
+- [[._run_owner_cmd()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_progressive_lockdownpy
+#graphify/code #graphify/INFERRED #community/Community_361

@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/background.js"
 type: "code"
-community: "background.js"
+community: "Community 605"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/Community_605
 ---
 
 # background.js
@@ -24,4 +24,4 @@ tags:
 - [[reportResult()]] - `contains` [EXTRACTED]
 - [[send()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/Community_605

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard.py"
+community: "Community 1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/Community_1
 ---
 
 # asyncio
@@ -21,4 +21,4 @@ tags:
 - [[test_dashboard_stats_requires_auth()]] - `references` [EXTRACTED]
 - [[test_dashboard_xss_prevention()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

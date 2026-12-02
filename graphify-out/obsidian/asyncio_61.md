@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ResourceGuard"
+community: "Community 362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Community_362
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_stop_cancels_monitor_task()]] - `references` [EXTRACTED]
+- [[.test_stop_cancels_monitor_task()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/Community_362

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/blogwatcher/SKILL.md"
 type: "document"
-community: "blogwatcher/SKILL.md"
+community: "Community 1958"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/blogwatcher/SKILLmd
+  - community/Community_1958
 ---
 
 # blogwatcher
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blogwatcherSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/blogwatcher/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1958

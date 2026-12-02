@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "Community 26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/Community_26
 ---
 
 # asyncio
@@ -19,4 +19,4 @@ tags:
 - [[test_enforce_low_risk_method_bypasses_approval_queue_entirely()]] - `references` [EXTRACTED]
 - [[test_enforce_task_ownership_violation_never_reaches_approval_queue()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_26

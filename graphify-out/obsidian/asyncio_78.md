@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_image_verifier.py"
+community: "Community 542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_image_verifierpy
+  - community/Community_542
 ---
 
 # asyncio
@@ -19,4 +19,4 @@ tags:
 - [[test_verify_images_exception_handled()]] - `references` [EXTRACTED]
 - [[test_verify_images_mixed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy
+#graphify/code #graphify/EXTRACTED #community/Community_542

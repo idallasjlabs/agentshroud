@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "plan_remediation"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # auto_remediate_cves.py
@@ -25,9 +25,8 @@ tags:
 - [[plan_remediation()]] - `contains` [EXTRACTED]
 - [[read_pin()]] - `contains` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `conceptually_related_to` [EXTRACTED]
-- [[sunday-upgrade]] - `references` [EXTRACTED]
 - [[test_auto_remediate_cves.py]] - `imports_from` [EXTRACTED]
 - [[versions.env]] - `references` [EXTRACTED]
 - [[write_pin()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/Community_86

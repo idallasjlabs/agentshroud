@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/atlas/README.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
+community: "Community 1629"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_1629
 ---
 
 # atlas/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Atlas — Curriculum Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_1629

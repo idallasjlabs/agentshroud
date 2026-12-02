@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "Community 1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_1
 ---
 
 # asyncio
@@ -21,4 +21,4 @@ tags:
 - [[test_subscribe_receive_events()]] - `references` [EXTRACTED]
 - [[test_unsubscribe_stops_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_1

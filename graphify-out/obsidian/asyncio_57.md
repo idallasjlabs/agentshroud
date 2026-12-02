@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # asyncio
@@ -19,4 +19,4 @@ tags:
 - [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
 - [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2
