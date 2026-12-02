@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestOutboundInfoFilter"
+community: "Community 7"
 location: "L620"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/Community_7
 ---
 
 # Test with realistic agent response patterns.
 
 ## Connections
-- [[dot-test_real_world_agent_responses()]] - `rationale_for` [EXTRACTED]
+- [[.test_real_world_agent_responses()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

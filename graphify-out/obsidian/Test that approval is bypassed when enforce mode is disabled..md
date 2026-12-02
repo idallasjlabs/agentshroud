@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "rationale"
-community: "EnhancedApprovalQueue"
+community: "Community 0"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_0
 ---
 
 # Test that approval is bypassed when enforce mode is disabled.
 
 ## Connections
-- [[dot-test_enforce_mode_disabled()]] - `rationale_for` [EXTRACTED]
+- [[.test_enforce_mode_disabled()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

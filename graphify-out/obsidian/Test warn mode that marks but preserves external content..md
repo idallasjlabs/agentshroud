@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: "Community 945"
 location: "L214"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/Community_945
 ---
 
 # Test warn mode that marks but preserves external content.
 
 ## Connections
-- [[dot-test_warn_mode()]] - `rationale_for` [EXTRACTED]
+- [[.test_warn_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_945

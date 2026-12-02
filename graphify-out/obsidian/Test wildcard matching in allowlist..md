@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 39"
 location: "L143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_39
 ---
 
 # Test wildcard matching in allowlist.
 
 ## Connections
-- [[dot-test_wildcard_allowlist_matching()]] - `rationale_for` [EXTRACTED]
+- [[.test_wildcard_allowlist_matching()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_39

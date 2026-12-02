@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "app"
+community: "Community 1405"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_1405
 ---
 
 # Test /forward endpoint with middleware integration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestForwardEndpoint]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/Community_1405

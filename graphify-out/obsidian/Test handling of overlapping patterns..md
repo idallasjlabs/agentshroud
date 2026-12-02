@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestOutboundInfoFilter"
+community: "Community 2215"
 location: "L352"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/Community_2215
 ---
 
 # Test handling of overlapping patterns.
 
 ## Connections
-- [[dot-test_pattern_overlaps()]] - `rationale_for` [EXTRACTED]
+- [[.test_pattern_overlaps()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_2215

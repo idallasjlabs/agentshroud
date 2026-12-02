@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "TestPathIsolationManager"
+community: "Community 34"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPathIsolationManager
+  - community/Community_34
 ---
 
 # Test path rewriting for /tmp files.
 
 ## Connections
-- [[dot-test_path_rewriting_temp_files()]] - `rationale_for` [EXTRACTED]
+- [[.test_path_rewriting_temp_files()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPathIsolationManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

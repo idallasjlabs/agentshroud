@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 624"
 location: "L209"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_624
 ---
 
 # Test that trust levels are tracked per user.
 
 ## Connections
-- [[dot-test_trust_level_per_user()]] - `rationale_for` [EXTRACTED]
+- [[.test_trust_level_per_user()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_624

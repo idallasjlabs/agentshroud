@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "TestApprovalHardening"
+community: "Community 234"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/Community_234
 ---
 
 # Test detection of misleading descriptions.
 
 ## Connections
-- [[dot-test_deception_detection_misleading_description()]] - `rationale_for` [EXTRACTED]
+- [[.test_deception_detection_misleading_description()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/rationale #graphify/EXTRACTED #community/Community_234

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "rationale"
-community: "MetadataGuard"
+community: "Community 61"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/Community_61
 ---
 
 # Test that header sanitization stops at size limit.
 
 ## Connections
-- [[dot-test_sanitize_headers_truncates_on_size_limit()]] - `rationale_for` [EXTRACTED]
+- [[.test_sanitize_headers_truncates_on_size_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MetadataGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_61

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestSupplyChain"
+community: "Community 1108"
 location: "L1095"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestSupplyChain
+  - community/Community_1108
 ---
 
 # Test supply chain security measures.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSupplyChain]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestSupplyChain
+#graphify/rationale #graphify/EXTRACTED #community/Community_1108

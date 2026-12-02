@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 397"
 location: "L248"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_397
 ---
 
 # Test that existing rules bypass the approval queue.
 
 ## Connections
-- [[dot-test_existing_rule_bypass()]] - `rationale_for` [EXTRACTED]
+- [[.test_existing_rule_bypass()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_397

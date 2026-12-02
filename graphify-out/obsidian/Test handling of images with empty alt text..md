@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "TestToolResultSanitizer"
+community: "Community 324"
 location: "L230"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolResultSanitizer
+  - community/Community_324
 ---
 
 # Test handling of images with empty alt text.
 
 ## Connections
-- [[dot-test_empty_alt_text_handling()]] - `rationale_for` [EXTRACTED]
+- [[.test_empty_alt_text_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_324

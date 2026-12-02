@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "TestApprovalHardening"
+community: "Community 234"
 location: "L191"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/Community_234
 ---
 
 # Test detection of URL-encoded parameters.
 
 ## Connections
-- [[dot-test_parameter_obfuscation_detection_url()]] - `rationale_for` [EXTRACTED]
+- [[.test_parameter_obfuscation_detection_url()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/rationale #graphify/EXTRACTED #community/Community_234

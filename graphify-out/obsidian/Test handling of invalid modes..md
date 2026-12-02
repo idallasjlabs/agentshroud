@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "EgressFilter"
+community: "Community 137"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/Community_137
 ---
 
 # Test handling of invalid modes.
 
 ## Connections
-- [[dot-test_invalid_mode_handling()]] - `rationale_for` [EXTRACTED]
+- [[.test_invalid_mode_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

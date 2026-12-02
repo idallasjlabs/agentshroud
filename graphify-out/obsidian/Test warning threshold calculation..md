@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "CredentialInfo"
+community: "Community 23"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CredentialInfo
+  - community/Community_23
 ---
 
 # Test warning threshold calculation.
 
 ## Connections
-- [[dot-test_should_warn()]] - `rationale_for` [EXTRACTED]
+- [[.test_should_warn()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CredentialInfo
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

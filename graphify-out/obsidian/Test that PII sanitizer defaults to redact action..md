@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "rationale"
-community: "test_all_modules_enforce.py"
+community: "Community 203"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/Community_203
 ---
 
 # Test that PII sanitizer defaults to redact action.
 
 ## Connections
-- [[dot-test_pii_sanitizer_default_action()]] - `rationale_for` [EXTRACTED]
+- [[.test_pii_sanitizer_default_action()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_203

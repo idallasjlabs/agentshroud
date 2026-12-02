@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "rationale"
-community: "PipelineAction"
+community: "Community 109"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/Community_109
 ---
 
 # Test replacement for asyncio.wait_for — awaits coroutine directly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_instant_wait_for()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PipelineAction
+#graphify/rationale #graphify/EXTRACTED #community/Community_109

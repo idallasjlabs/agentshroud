@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "TestObservatoryMode"
+community: "Community 89"
 location: "L390"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestObservatoryMode
+  - community/Community_89
 ---
 
 # Test set_global_mode handles missing components gracefully.
 
 ## Connections
-- [[dot-test_security_pipeline_set_global_mode_missing_components()]] - `rationale_for` [EXTRACTED]
+- [[.test_security_pipeline_set_global_mode_missing_components()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestObservatoryMode
+#graphify/rationale #graphify/EXTRACTED #community/Community_89
