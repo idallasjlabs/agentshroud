@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-vulcan/SKILL.md"
+source_file: ".opencode/agents/socrates.md"
 type: "document"
-community: "Community 967"
-location: "L26"
+community: "Community 725"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_967
+  - community/Community_725
 ---
 
 # Output Format
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_10]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_967
+#graphify/document #graphify/EXTRACTED #community/Community_725

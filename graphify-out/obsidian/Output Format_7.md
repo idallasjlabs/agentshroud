@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-defense.agent.md"
+source_file: ".opencode/agents/sav.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
-location: "L134"
+community: "Community 330"
+location: "L397"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/Community_330
 ---
 
-# Output Format
+# OUTPUT FORMAT
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_3]] - `contains` [EXTRACTED]
+- [[System Audit Vault (Obsidian)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_330

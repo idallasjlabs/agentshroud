@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "rationale"
-community: "ForwardRequest"
+community: "Community 18"
 location: "L269"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_18
 ---
 
 # Owner ID claimed in the body with NO trusted header must not reach the pipeline…
 
 ## Connections
-- [[dot-test_body_owner_id_without_trusted_header_is_stripped()]] - `rationale_for` [EXTRACTED]
+- [[.test_body_owner_id_without_trusted_header_is_stripped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_18

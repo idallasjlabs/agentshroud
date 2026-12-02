@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-cr.md"
+source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Community 2026"
-location: "L40"
+community: "Community 1431"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2026
+  - community/Community_1431
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Code Review (CR)_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2026
+#graphify/document #graphify/EXTRACTED #community/Community_1431

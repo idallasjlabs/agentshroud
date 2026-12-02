@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
+community: "Community 1180"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1180
 ---
 
 # Output Format
@@ -17,4 +17,4 @@ tags:
 - [[diagramsREADME_3]] - `contains` [EXTRACTED]
 - [[flow.mmd (Mermaid)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1180

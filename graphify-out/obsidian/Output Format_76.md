@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-doctor.md"
+source_file: "docs/claude-security-audit-prompt.md"
 type: "document"
-community: "Community 1048"
-location: "L156"
+community: "Community 611"
+location: "L266"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1048
+  - community/Community_611
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1048
+#graphify/document #graphify/EXTRACTED #community/Community_611

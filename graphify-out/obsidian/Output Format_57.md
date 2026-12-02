@@ -1,18 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: ".github/agents/i-mnemosyne.agent.md"
 type: "document"
-community: "Community 1659"
-location: "L27"
+community: "Community 1425"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1659
+  - community/Community_1425
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
-- [[show_notes_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1659
+#graphify/document #graphify/EXTRACTED #community/Community_1425

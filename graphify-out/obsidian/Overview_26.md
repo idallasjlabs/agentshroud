@@ -1,17 +1,18 @@
 ---
-source_file: ".opencode/agents/eightd-root-cause-analysis.md"
+source_file: "docs/ssh-capability.md"
 type: "document"
-community: "The 8D Investigation Process"
-location: "L9"
+community: "Community 858"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Community_858
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - `contains` [EXTRACTED]
+- [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
+- [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/document #graphify/EXTRACTED #community/Community_858

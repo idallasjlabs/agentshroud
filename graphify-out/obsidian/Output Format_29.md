@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/athena.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 1120"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1120
 ---
 
 # Output Format
@@ -15,4 +15,4 @@ tags:
 - [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
 - [[show_notes_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1120

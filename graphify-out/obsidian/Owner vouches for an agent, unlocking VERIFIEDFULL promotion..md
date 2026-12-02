@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "TrustManager"
+community: "Community 10"
 location: "L286"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/Community_10
 ---
 
 # Owner vouches for an agent, unlocking VERIFIED/FULL promotion.
 
 ## Connections
-- [[dot-vouch_for_agent()]] - `rationale_for` [EXTRACTED]
+- [[.vouch_for_agent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

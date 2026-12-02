@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/recovery/RECOVERY_PLAN.md"
 type: "document"
-community: "PHASE 3: iMESSAGE INTEGRATION TEST"
+community: "Community 1768"
 location: "L272"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PHASE_3_iMESSAGE_INTEGRATION_TEST
+  - community/Community_1768
 ---
 
 # PHASE 3: iMESSAGE INTEGRATION TEST
@@ -18,4 +18,4 @@ tags:
 - [[3.4 Verify End-to-End Message Flow]] - `contains` [EXTRACTED]
 - [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PHASE_3_iMESSAGE_INTEGRATION_TEST
+#graphify/document #graphify/EXTRACTED #community/Community_1768

@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Origin-Aware Authorization (refuse owner elevation over unverified origin)"
+community: "Community 2706"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Origin-Aware_Authorization_refuse_owner_elevation_over_unverified_origin
+  - community/Community_2706
 ---
 
 # Origin-Aware Authorization (refuse owner elevation over unverified origin)
 
-#graphify/rationale #graphify/EXTRACTED #community/Origin-Aware_Authorization_refuse_owner_elevation_over_unverified_origin
+#graphify/rationale #graphify/EXTRACTED #community/Community_2706

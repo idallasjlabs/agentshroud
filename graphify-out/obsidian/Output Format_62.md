@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-doctor.md"
+source_file: ".opencode/agents/hermes.md"
 type: "document"
-community: "Community 1045"
-location: "L156"
+community: "Community 1432"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1045
+  - community/Community_1432
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1045
+#graphify/document #graphify/EXTRACTED #community/Community_1432

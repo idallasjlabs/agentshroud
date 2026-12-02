@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: ".agents/skills/browser/browse.js"
 type: "code"
-community: "Community 50"
-location: "L115"
+community: "Community 1538"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_1538
 ---
 
-# Path
+# path
 
 ## Connections
-- [[.__init__()_23]] - `references` [EXTRACTED]
+- [[browserbrowse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_1538

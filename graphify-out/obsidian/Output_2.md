@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/apollo.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 917"
 location: "L134"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_917
 ---
 
 # Output
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Apollo — Audio Systems Producer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_917

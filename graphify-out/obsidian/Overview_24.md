@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-eightd.agent.md"
+source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "The 8D Investigation Process"
-location: "L13"
+community: "Community 466"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Community_466
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/document #graphify/EXTRACTED #community/Community_466

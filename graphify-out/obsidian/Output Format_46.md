@@ -1,20 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Community 1876"
-location: "L30"
+community: "Community 1359"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1876
+  - community/Community_1359
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_3]] - `contains` [EXTRACTED]
-- [[diagramsREADME_3]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_3]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1876
+#graphify/document #graphify/EXTRACTED #community/Community_1359

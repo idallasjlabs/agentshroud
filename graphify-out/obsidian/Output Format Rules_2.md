@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-pca.agent.md"
 type: "document"
-community: "Output Sections (ALL required)"
+community: "Community 809"
 location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Community_809
 ---
 
 # Output Format Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pre-Change Analysis (PCA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Community_809

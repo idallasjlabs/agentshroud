@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/sf/SKILL.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
+community: "Community 981"
 location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Community_981
 ---
 
 # Output Format
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_981

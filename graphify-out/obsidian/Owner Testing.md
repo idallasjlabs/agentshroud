@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-inventory.md"
 type: "document"
-community: "Security Modules (58)"
+community: "Community 599"
 location: "L230"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Modules_58
+  - community/Community_599
 ---
 
 # Owner Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Testing Checklist_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Modules_58
+#graphify/document #graphify/EXTRACTED #community/Community_599

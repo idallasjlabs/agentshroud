@@ -1,46 +1,46 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "PromptGuard"
+community: "Community 0"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_0
 ---
 
 # PIIConfig
 
 ## Connections
-- [[dot-__init__()_98]] - `references` [EXTRACTED]
-- [[dot-__init__()_94]] - `references` [EXTRACTED]
-- [[dot-_pipeline()]] - `calls` [EXTRACTED]
-- [[dot-default_config()]] - `calls` [EXTRACTED]
-- [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-get_config_for_tool()]] - `references` [EXTRACTED]
-- [[dot-mock_config()]] - `calls` [EXTRACTED]
-- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
-- [[dot-pipeline()]] - `calls` [EXTRACTED]
-- [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `calls` [INFERRED]
-- [[dot-set_config()]] - `calls` [EXTRACTED]
-- [[dot-test_default_bot_and_sanitizer_configured()]] - `calls` [EXTRACTED]
-- [[dot-test_default_pii_config_meets_floor()]] - `calls` [EXTRACTED]
-- [[dot-test_email_content_scanning()]] - `calls` [EXTRACTED]
-- [[dot-test_floor_follows_global_pii_config()]] - `calls` [EXTRACTED]
-- [[dot-test_icloud_contact_scanning()]] - `calls` [EXTRACTED]
-- [[dot-test_many_pii_entities()]] - `calls` [INFERRED]
-- [[dot-test_middleware_set_config_disabled()]] - `calls` [EXTRACTED]
-- [[dot-test_middleware_set_config_missing()]] - `calls` [EXTRACTED]
-- [[dot-test_pii_sanitizer_default_enforcement()]] - `calls` [EXTRACTED]
-- [[dot-test_pii_sanitizer_mode_param()]] - `calls` [EXTRACTED]
-- [[dot-test_pii_scan_time_independent_of_content()]] - `calls` [INFERRED]
-- [[dot-test_regex_redos_email()]] - `calls` [INFERRED]
-- [[dot-test_regex_redos_ssn()]] - `calls` [INFERRED]
-- [[dot-test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
-- [[dot-test_tool_specific_config()]] - `calls` [EXTRACTED]
-- [[dot-test_unicode_normalization_bypass()]] - `calls` [INFERRED]
+- [[.__init__()_93]] - `references` [EXTRACTED]
+- [[.__init__()_97]] - `references` [EXTRACTED]
+- [[._pipeline()]] - `calls` [EXTRACTED]
+- [[.default_config()]] - `calls` [EXTRACTED]
+- [[.disabled_client()]] - `calls` [EXTRACTED]
+- [[.get_config_for_tool()]] - `references` [EXTRACTED]
+- [[.mock_config()]] - `calls` [EXTRACTED]
+- [[.no_approval_client()]] - `calls` [EXTRACTED]
+- [[.pipeline()]] - `calls` [EXTRACTED]
+- [[.pipeline()_1]] - `calls` [EXTRACTED]
+- [[.sanitizer()_1]] - `calls` [EXTRACTED]
+- [[.sanitizer()_2]] - `calls` [INFERRED]
+- [[.set_config()]] - `calls` [EXTRACTED]
+- [[.test_default_bot_and_sanitizer_configured()]] - `calls` [EXTRACTED]
+- [[.test_default_pii_config_meets_floor()]] - `calls` [EXTRACTED]
+- [[.test_email_content_scanning()]] - `calls` [EXTRACTED]
+- [[.test_floor_follows_global_pii_config()]] - `calls` [EXTRACTED]
+- [[.test_icloud_contact_scanning()]] - `calls` [EXTRACTED]
+- [[.test_many_pii_entities()]] - `calls` [INFERRED]
+- [[.test_middleware_set_config_disabled()]] - `calls` [EXTRACTED]
+- [[.test_middleware_set_config_missing()]] - `calls` [EXTRACTED]
+- [[.test_pii_sanitizer_default_enforcement()]] - `calls` [EXTRACTED]
+- [[.test_pii_sanitizer_mode_param()]] - `calls` [EXTRACTED]
+- [[.test_pii_scan_time_independent_of_content()]] - `calls` [INFERRED]
+- [[.test_regex_redos_email()]] - `calls` [INFERRED]
+- [[.test_regex_redos_ssn()]] - `calls` [INFERRED]
+- [[.test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
+- [[.test_tool_specific_config()]] - `calls` [EXTRACTED]
+- [[.test_unicode_normalization_bypass()]] - `calls` [INFERRED]
 - [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[PII detection and redaction configuration]] - `rationale_for` [EXTRACTED]
@@ -79,10 +79,8 @@ tags:
 - [[profiles.py]] - `imports` [EXTRACTED]
 - [[run()]] - `calls` [INFERRED]
 - [[sanitizer()_2]] - `uses` [INFERRED]
-- [[sanitizer()_3]] - `uses` [INFERRED]
 - [[sanitizer.py_2]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
-- [[test_block_credentials.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
@@ -113,4 +111,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/Community_0

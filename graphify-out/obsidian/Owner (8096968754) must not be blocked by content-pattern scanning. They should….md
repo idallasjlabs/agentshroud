@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "rationale"
-community: "test_file_sandbox_message_gate.py"
+community: "Community 302"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/Community_302
 ---
 
 # Owner (8096968754) must not be blocked by content-pattern scanning. They should…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestOwnerBypassContentPatternChecks]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_302
