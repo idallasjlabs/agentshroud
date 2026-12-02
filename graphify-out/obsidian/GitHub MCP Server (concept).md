@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-mcpm/SKILL.md"
 type: "concept"
-community: "GitHub MCP Server (concept)"
+community: "Community 2770"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GitHub_MCP_Server_concept
+  - community/Community_2770
 ---
 
 # GitHub MCP Server (concept)
 
-#graphify/concept #graphify/EXTRACTED #community/GitHub_MCP_Server_concept
+#graphify/concept #graphify/EXTRACTED #community/Community_2770

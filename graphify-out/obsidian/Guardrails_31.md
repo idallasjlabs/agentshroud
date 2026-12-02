@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-ab/SKILL.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Community 642"
-location: "L226"
+community: "Community 473"
+location: "L365"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_642
+  - community/Community_473
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_6]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_642
+#graphify/document #graphify/EXTRACTED #community/Community_473

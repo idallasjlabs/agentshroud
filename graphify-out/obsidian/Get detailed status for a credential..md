@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "middleware.py"
+community: "Community 457"
 location: "L161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/Community_457
 ---
 
 # Get detailed status for a credential.
 
 ## Connections
-- [[dot-get_credential_status()]] - `rationale_for` [EXTRACTED]
+- [[.get_credential_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_457

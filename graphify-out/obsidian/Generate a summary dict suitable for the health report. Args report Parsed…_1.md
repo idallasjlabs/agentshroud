@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "PipelineAction"
+community: "Community 872"
 location: "L260"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/Community_872
 ---
 
 # Generate a summary dict suitable for the health report. Args: report: Parsed…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_summary()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PipelineAction
+#graphify/rationale #graphify/EXTRACTED #community/Community_872

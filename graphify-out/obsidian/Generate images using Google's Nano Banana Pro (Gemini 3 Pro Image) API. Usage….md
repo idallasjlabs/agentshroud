@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/nano-banana-pro/scripts/generate_image.py"
 type: "rationale"
-community: "generate_image.py"
+community: "Community 1784"
 location: "L9"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/generate_imagepy
+  - community/Community_1784
 ---
 
 # Generate images using Google's Nano Banana Pro (Gemini 3 Pro Image) API. Usage:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_image.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/generate_imagepy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1784

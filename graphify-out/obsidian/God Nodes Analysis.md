@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "concept"
-community: "graphify.serve MCP stdio Server"
+community: "Community 2140"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/graphifyserve_MCP_stdio_Server
+  - community/Community_2140
 ---
 
 # God Nodes Analysis
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[graphify.serve MCP stdio Server]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/graphifyserve_MCP_stdio_Server
+#graphify/concept #graphify/EXTRACTED #community/Community_2140

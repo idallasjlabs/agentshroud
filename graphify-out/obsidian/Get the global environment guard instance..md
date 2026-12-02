@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "env_guard.py"
+community: "Community 394"
 location: "L428"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/env_guardpy
+  - community/Community_394
 ---
 
 # Get the global environment guard instance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_env_guard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/env_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_394

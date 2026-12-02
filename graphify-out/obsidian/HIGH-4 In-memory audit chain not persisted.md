@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "AgentShroud Security Assessment — v0.8.0"
+community: "Community 824"
 location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Assessment__v080
+  - community/Community_824
 ---
 
 # HIGH-4: In-memory audit chain not persisted
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[High-Priority Gaps]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Assessment__v080
+#graphify/document #graphify/EXTRACTED #community/Community_824

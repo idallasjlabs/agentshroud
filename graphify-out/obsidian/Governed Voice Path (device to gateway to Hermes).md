@@ -1,11 +1,11 @@
 ---
 source_file: "firmware/voice-terminal/SETUP.md"
 type: "concept"
-community: "AgentShroud Changelog"
+community: "Community 616"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Changelog
+  - community/Community_616
 ---
 
 # Governed Voice Path (device to gateway to Hermes)
@@ -16,4 +16,4 @@ tags:
 - [[Spoken High-Risk Command Approval Pause]] - `references` [EXTRACTED]
 - [[Voice Gateway Service (STTTTS on marvin)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Changelog
+#graphify/concept #graphify/EXTRACTED #community/Community_616

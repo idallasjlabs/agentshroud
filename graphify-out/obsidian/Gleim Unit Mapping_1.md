@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/atlas.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
+community: "Community 763"
 location: "L118"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_763
 ---
 
 # Gleim Unit Mapping
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_763
