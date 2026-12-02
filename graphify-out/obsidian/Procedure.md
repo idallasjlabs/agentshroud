@@ -1,28 +1,17 @@
 ---
-source_file: "prompts/sunday-upgrade.md"
+source_file: "docs/security/history-purge-plan.md"
 type: "document"
-community: "Procedure"
-location: "L146"
+community: "Community 1149"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Procedure
+  - community/Community_1149
 ---
 
 # Procedure
 
 ## Connections
-- [[0. Preflight (both environments)]] - `contains` [EXTRACTED]
-- [[1. Inventory]] - `contains` [EXTRACTED]
-- [[2. Security findings]] - `contains` [EXTRACTED]
-- [[2b. AgentShroud-side remediation — the vendor's fix is NOT the finish line]] - `contains` [EXTRACTED]
-- [[3. Upgrade DEV]] - `contains` [EXTRACTED]
-- [[4. Promote to PROD]] - `contains` [EXTRACTED]
-- [[5. Cleanup]] - `contains` [EXTRACTED]
-- [[6. Jira tracking (standard procedure, owner directive 2026-08-30)]] - `contains` [EXTRACTED]
-- [[7. Report]] - `contains` [EXTRACTED]
-- [[8. Push notification]] - `contains` [EXTRACTED]
-- [[9. Close the session — the very last action, on every path]] - `contains` [EXTRACTED]
-- [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - `contains` [EXTRACTED]
+- [[Git History Purge Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Procedure
+#graphify/document #graphify/EXTRACTED #community/Community_1149

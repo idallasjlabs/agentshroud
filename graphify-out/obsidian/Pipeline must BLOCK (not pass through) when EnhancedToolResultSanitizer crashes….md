@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "test_e2e_watchtower.py"
+community: "Community 7"
 location: "L392"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/Community_7
 ---
 
 # Pipeline must BLOCK (not pass through) when EnhancedToolResultSanitizer crashes…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

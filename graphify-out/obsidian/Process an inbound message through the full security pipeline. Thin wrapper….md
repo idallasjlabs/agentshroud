@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "AuditChain"
+community: "Community 512"
 location: "L491"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/Community_512
 ---
 
 # Process an inbound message through the full security pipeline. Thin wrapper…
 
 ## Connections
-- [[dot-process_inbound()_8]] - `rationale_for` [EXTRACTED]
+- [[.process_inbound()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditChain
+#graphify/rationale #graphify/EXTRACTED #community/Community_512

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 7"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_7
 ---
 
 # Probe 1.6b: EgressFilter must block direct IP exfiltration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_blocks_ip_exfil()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

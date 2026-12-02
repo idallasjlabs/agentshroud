@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "rationale"
-community: "_output"
+community: "Community 938"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_output
+  - community/Community_938
 ---
 
 # Print data in the requested format.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_output()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_output
+#graphify/rationale #graphify/EXTRACTED #community/Community_938

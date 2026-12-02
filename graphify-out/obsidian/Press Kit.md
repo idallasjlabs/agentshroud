@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Press Kit"
+community: "Community 1659"
 location: "L179"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Press_Kit
+  - community/Community_1659
 ---
 
 # Press Kit
@@ -18,4 +18,4 @@ tags:
 - [[Key Facts]] - `contains` [EXTRACTED]
 - [[Media Contact]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Press_Kit
+#graphify/document #graphify/EXTRACTED #community/Community_1659

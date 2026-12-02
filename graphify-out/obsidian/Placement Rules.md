@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Co-Branding Guidelines"
+community: "Community 1541"
 location: "L227"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Co-Branding_Guidelines
+  - community/Community_1541
 ---
 
 # Placement Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Co-Branding Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Co-Branding_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Community_1541

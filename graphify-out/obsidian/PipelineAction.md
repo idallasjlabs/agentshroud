@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "PipelineAction"
+community: "Community 7"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PipelineAction
+  - community/Community_7
 ---
 
 # PipelineAction
 
 ## Connections
-- [[Enum_22]] - `inherits` [EXTRACTED]
+- [[Enum_19]] - `inherits` [EXTRACTED]
 - [[TestContextGuardInPipeline]] - `uses` [INFERRED]
 - [[TestContextIntegrityInPipeline]] - `uses` [INFERRED]
 - [[TestE2E01PromptGuardBlocking]] - `uses` [INFERRED]
@@ -48,4 +48,4 @@ tags:
 - [[test_trust_level_enforced()]] - `uses` [INFERRED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PipelineAction
+#graphify/code #graphify/INFERRED #community/Community_7

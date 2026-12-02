@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/HEXSTRIKE_PROXY_PLAN.md"
 type: "document"
-community: "Plan: Proxying HexStrike AI MCP Agents via AgentShroud"
+community: "Community 1185"
 location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Plan_Proxying_HexStrike_AI_MCP_Agents_via_AgentShroud
+  - community/Community_1185
 ---
 
 # Policy levers to configure (per engagement)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Plan Proxying HexStrike AI MCP Agents via AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Plan_Proxying_HexStrike_AI_MCP_Agents_via_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_1185

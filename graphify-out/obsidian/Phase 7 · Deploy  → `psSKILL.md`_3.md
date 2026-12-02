@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mc.agent.md"
+source_file: "docker/config/openclaw/skills/i-mc/SKILL.md"
 type: "document"
-community: "Community 1567"
-location: "L50"
+community: "Community 1075"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1567
+  - community/Community_1075
 ---
 
 # Phase 7 · Deploy  → `ps/SKILL.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1567
+#graphify/document #graphify/EXTRACTED #community/Community_1075

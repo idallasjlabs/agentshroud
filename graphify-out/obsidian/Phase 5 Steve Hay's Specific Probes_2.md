@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/sec-defense.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
+community: "Community 843"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/Community_843
 ---
 
 # Phase 5: Steve Hay's Specific Probes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_843

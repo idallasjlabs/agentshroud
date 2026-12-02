@@ -1,17 +1,19 @@
 ---
-source_file: "skills/openclaw/himalaya/SKILL.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Himalaya Email CLI"
-location: "L34"
+community: "Community 657"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Himalaya_Email_CLI
+  - community/Community_657
 ---
 
-# Prerequisites
+# PREREQUISITES.md
 
 ## Connections
-- [[Himalaya Email CLI]] - `contains` [EXTRACTED]
+- [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
+- [[Secrets Backend Auto-Detection]] - `references` [EXTRACTED]
+- [[Separation of Concerns  Isolated Bot Accounts]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Himalaya_Email_CLI
+#graphify/document #graphify/EXTRACTED #community/Community_657

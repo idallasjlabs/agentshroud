@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-production.md"
+source_file: ".agents/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 1185"
-location: "L145"
+community: "Community 735"
+location: "L144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1185
+  - community/Community_735
 ---
 
 # Post-Mortem Template
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Incident_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1185
+#graphify/document #graphify/EXTRACTED #community/Community_735
