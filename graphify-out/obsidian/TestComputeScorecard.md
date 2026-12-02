@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "Community 220"
 location: "L1112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/Community_220
 ---
 
 # TestComputeScorecard
 
 ## Connections
-- [[dot-test_bare_environment()]] - `method` [EXTRACTED]
-- [[dot-test_rich_environment()]] - `method` [EXTRACTED]
+- [[.test_bare_environment()]] - `method` [EXTRACTED]
+- [[.test_rich_environment()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_220

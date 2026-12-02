@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "Community 203"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/Community_203
 ---
 
 # TestEnforceDefaults
 
 ## Connections
-- [[dot-test_get_module_mode_enforce_override()]] - `method` [EXTRACTED]
-- [[dot-test_get_module_mode_no_override()]] - `method` [EXTRACTED]
-- [[dot-test_get_module_mode_with_override()]] - `method` [EXTRACTED]
-- [[dot-test_monitor_mode_warning_message_format()]] - `method` [EXTRACTED]
-- [[dot-test_monitor_mode_warnings_all_modules()]] - `method` [EXTRACTED]
-- [[dot-test_monitor_mode_warnings_no_warnings_in_enforce()]] - `method` [EXTRACTED]
-- [[dot-test_pii_sanitizer_default_action()]] - `method` [EXTRACTED]
-- [[dot-test_security_config_all_defaults_enforce()]] - `method` [EXTRACTED]
-- [[dot-test_security_module_config_defaults()]] - `method` [EXTRACTED]
+- [[.test_get_module_mode_enforce_override()]] - `method` [EXTRACTED]
+- [[.test_get_module_mode_no_override()]] - `method` [EXTRACTED]
+- [[.test_get_module_mode_with_override()]] - `method` [EXTRACTED]
+- [[.test_monitor_mode_warning_message_format()]] - `method` [EXTRACTED]
+- [[.test_monitor_mode_warnings_all_modules()]] - `method` [EXTRACTED]
+- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - `method` [EXTRACTED]
+- [[.test_pii_sanitizer_default_action()]] - `method` [EXTRACTED]
+- [[.test_security_config_all_defaults_enforce()]] - `method` [EXTRACTED]
+- [[.test_security_module_config_defaults()]] - `method` [EXTRACTED]
 - [[SecurityConfig_3]] - `uses` [INFERRED]
 - [[SecurityModuleConfig]] - `uses` [INFERRED]
 - [[Test that core security modules default to enforce mode.]] - `rationale_for` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/Community_203

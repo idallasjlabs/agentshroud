@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestFalcoSummary"
+community: "Community 1748"
 location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFalcoSummary
+  - community/Community_1748
 ---
 
 # TestFalcoSummary
 
 ## Connections
-- [[dot-test_installed_not_running_is_clean_note()]] - `method` [EXTRACTED]
-- [[dot-test_not_installed_not_running()]] - `method` [EXTRACTED]
-- [[dot-test_running_with_alerts_sets_timestamp()]] - `method` [EXTRACTED]
-- [[dot-test_running_without_alert_dir()]] - `method` [EXTRACTED]
+- [[.test_installed_not_running_is_clean_note()]] - `method` [EXTRACTED]
+- [[.test_not_installed_not_running()]] - `method` [EXTRACTED]
+- [[.test_running_with_alerts_sets_timestamp()]] - `method` [EXTRACTED]
+- [[.test_running_without_alert_dir()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFalcoSummary
+#graphify/code #graphify/EXTRACTED #community/Community_1748

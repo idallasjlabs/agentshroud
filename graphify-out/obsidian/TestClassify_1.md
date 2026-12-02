@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "classify"
+community: "Community 399"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/classify
+  - community/Community_399
 ---
 
 # TestClassify
 
 ## Connections
-- [[dot-test_255_is_unreachable()]] - `method` [EXTRACTED]
-- [[dot-test_nonzero_is_fail()]] - `method` [EXTRACTED]
-- [[dot-test_zero_is_pass()]] - `method` [EXTRACTED]
+- [[.test_255_is_unreachable()]] - `method` [EXTRACTED]
+- [[.test_nonzero_is_fail()]] - `method` [EXTRACTED]
+- [[.test_zero_is_pass()]] - `method` [EXTRACTED]
 - [[HostStatus]] - `uses` [INFERRED]
 - [[test_multi_host_test.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/classify
+#graphify/code #graphify/EXTRACTED #community/Community_399

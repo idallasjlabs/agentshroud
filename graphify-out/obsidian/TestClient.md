@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestSkillsReloadEndpoint"
+community: "Community 1603"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSkillsReloadEndpoint
+  - community/Community_1603
 ---
 
 # TestClient
 
 ## Connections
-- [[dot-client()_5]] - `references` [EXTRACTED]
-- [[dot-test_reload_returns_200_with_skills_list()]] - `references` [EXTRACTED]
-- [[dot-test_reload_returns_500_on_source_missing()]] - `references` [EXTRACTED]
+- [[.client()_5]] - `references` [EXTRACTED]
+- [[.test_reload_returns_200_with_skills_list()]] - `references` [EXTRACTED]
+- [[.test_reload_returns_500_on_source_missing()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint
+#graphify/code #graphify/EXTRACTED #community/Community_1603

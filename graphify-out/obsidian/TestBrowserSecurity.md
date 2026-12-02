@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_req"
+community: "Community 249"
 location: "L528"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/Community_249
 ---
 
 # TestBrowserSecurity
 
 ## Connections
-- [[dot-test_browser_exception_fails_closed()]] - `method` [EXTRACTED]
-- [[dot-test_high_threat_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_low_threat_allowed()]] - `method` [EXTRACTED]
+- [[.test_browser_exception_fails_closed()]] - `method` [EXTRACTED]
+- [[.test_high_threat_blocked()]] - `method` [EXTRACTED]
+- [[.test_low_threat_allowed()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/Community_249

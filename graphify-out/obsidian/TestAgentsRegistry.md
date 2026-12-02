@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 1070"
+community: "Community 547"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1070
+  - community/Community_547
 ---
 
 # TestAgentsRegistry
@@ -30,15 +30,9 @@ tags:
 - [[.test_unreadable_profiles_with_edge_off_list_no_vendor_rows()]] - `method` [EXTRACTED]
 - [[.test_vendor_rows_carry_edge_counters()]] - `method` [EXTRACTED]
 - [[.test_vendor_status_values_are_honest()]] - `method` [EXTRACTED]
-- [[Action_1]] - `uses` [INFERRED]
-- [[EdgeService]] - `uses` [INFERRED]
-- [[EventBus]] - `uses` [INFERRED]
-- [[LockdownLevel_1]] - `uses` [INFERRED]
-- [[ProgressiveLockdown]] - `uses` [INFERRED]
-- [[Resource_1]] - `uses` [INFERRED]
-- [[Role_1]] - `uses` [INFERRED]
-- [[SOCWebSocketHandler]] - `uses` [INFERRED]
-- [[VendorStats]] - `uses` [INFERRED]
+- [[Action]] - `uses` [INFERRED]
+- [[LockdownLevel]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1070
+#graphify/code #graphify/EXTRACTED #community/Community_547

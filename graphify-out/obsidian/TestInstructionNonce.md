@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "SessionManager"
+community: "Community 1329"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_1329
 ---
 
 # TestInstructionNonce
 
 ## Connections
-- [[dot-manager()_1]] - `method` [EXTRACTED]
-- [[dot-test_nonce_expired_rejected()]] - `method` [EXTRACTED]
-- [[dot-test_nonce_first_use_passes()]] - `method` [EXTRACTED]
-- [[dot-test_nonce_generation_unique()]] - `method` [EXTRACTED]
-- [[dot-test_nonce_replay_blocked()]] - `method` [EXTRACTED]
+- [[.manager()_1]] - `method` [EXTRACTED]
+- [[.test_nonce_expired_rejected()]] - `method` [EXTRACTED]
+- [[.test_nonce_first_use_passes()]] - `method` [EXTRACTED]
+- [[.test_nonce_generation_unique()]] - `method` [EXTRACTED]
+- [[.test_nonce_replay_blocked()]] - `method` [EXTRACTED]
 - [[SessionManager]] - `uses` [INFERRED]
 - [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_1329

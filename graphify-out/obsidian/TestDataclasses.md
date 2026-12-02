@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "MCPToolCall"
+community: "Community 55"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/Community_55
 ---
 
 # TestDataclasses
 
 ## Connections
-- [[dot-test_tool_call_generates_id_and_timestamp()]] - `method` [EXTRACTED]
-- [[dot-test_tool_result_timestamp_default()]] - `method` [EXTRACTED]
+- [[.test_tool_call_generates_id_and_timestamp()]] - `method` [EXTRACTED]
+- [[.test_tool_result_timestamp_default()]] - `method` [EXTRACTED]
 - [[MCPToolCall]] - `uses` [INFERRED]
 - [[MCPToolResult]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/Community_55

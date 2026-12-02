@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "AuditEvent"
+community: "Community 541"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditEvent
+  - community/Community_541
 ---
 
 # TestAuditEvent
 
 ## Connections
-- [[dot-test_content_hash()]] - `method` [EXTRACTED]
-- [[dot-test_entry_hash_chain()]] - `method` [EXTRACTED]
-- [[dot-test_event_creation()]] - `method` [EXTRACTED]
+- [[.test_content_hash()]] - `method` [EXTRACTED]
+- [[.test_entry_hash_chain()]] - `method` [EXTRACTED]
+- [[.test_event_creation()]] - `method` [EXTRACTED]
 - [[AuditEvent]] - `uses` [INFERRED]
 - [[Test AuditEvent functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditEvent
+#graphify/code #graphify/EXTRACTED #community/Community_541

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "patch"
+community: "Community 275"
 location: "L861"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/Community_275
 ---
 
 # TestConfigRoundTrip
 
 ## Connections
-- [[dot-client()]] - `method` [EXTRACTED]
-- [[dot-test_put_then_get()]] - `method` [EXTRACTED]
+- [[.client()]] - `method` [EXTRACTED]
+- [[.test_put_then_get()]] - `method` [EXTRACTED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/Community_275
