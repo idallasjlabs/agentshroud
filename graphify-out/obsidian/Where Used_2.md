@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/spacy.md"
 type: "document"
-community: "spaCy"
+community: "Community 1392"
 location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Community_1392
 ---
 
 # Where Used
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[spaCy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Community_1392

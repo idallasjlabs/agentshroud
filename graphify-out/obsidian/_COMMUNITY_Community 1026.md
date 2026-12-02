@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 1026
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. Summary line_8]] - document - reports/upgrade-2026-11-01.md
-- [[2. Environment mapping_9]] - document - reports/upgrade-2026-11-01.md
-- [[3. Upgrade table_6]] - document - reports/upgrade-2026-11-01.md
-- [[3a. Per-component change report_1]] - document - reports/upgrade-2026-11-01.md
-- [[3b. Not updated this run — plan for the week_1]] - document - reports/upgrade-2026-11-01.md
-- [[4. Security findings_8]] - document - reports/upgrade-2026-11-01.md
-- [[5. Verification evidence_9]] - document - reports/upgrade-2026-11-01.md
-- [[6. Breaking changes  needs human_2]] - document - reports/upgrade-2026-11-01.md
-- [[7. Rollback instructions_7]] - document - reports/upgrade-2026-11-01.md
-- [[8. Time spent_7]] - document - reports/upgrade-2026-11-01.md
-- [[Every other component — not inventoried]] - document - reports/upgrade-2026-11-01.md
-- [[OpenClaw — stays on 2026.10.6, wanted 2026.10.9]] - document - reports/upgrade-2026-11-01.md
-- [[Sunday Upgrade 2026-11-01 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-11-01.md
-- [[upgrade-2026-11-01]] - document - reports/upgrade-2026-11-01.md
+- [[.test_basic_auth_invalid_base64()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_no_password_configured()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_not_basic_scheme()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_basic_auth_wrong_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_build_proxy_headers_strips_hop_by_hop_and_auth()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_read_password_env_fallback()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_read_password_from_file()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_auth_empty_expected_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_token_auth_wrong_and_missing()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasAuthHelpers]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_basic()]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +28,11 @@ members: 14
 TABLE source_file, type FROM #community/Community_1026
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 345]]
+- 2 edges to [[_COMMUNITY_Community 336]]
+
+## Top bridge nodes
+- [[_basic()]] - degree 7, connects to 2 communities
+- [[TestCanvasAuthHelpers]] - degree 12, connects to 1 community

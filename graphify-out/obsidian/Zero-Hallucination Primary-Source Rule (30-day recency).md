@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt"
 type: "rationale"
-community: "Prompt: Daily Component Health Digest"
+community: "Community 739"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Prompt_Daily_Component_Health_Digest
+  - graphify/INFERRED
+  - community/Community_739
 ---
 
 # Zero-Hallucination Primary-Source Rule (30-day recency)
@@ -14,4 +14,4 @@ tags:
 - [[Silence-Over-Hallucination Principle]] - `semantically_similar_to` [INFERRED]
 - [[Strict Sequential 4-Query Search Protocol]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Prompt_Daily_Component_Health_Digest
+#graphify/rationale #graphify/INFERRED #community/Community_739

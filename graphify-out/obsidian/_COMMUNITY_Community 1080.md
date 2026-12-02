@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1080
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Integration_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Purpose_179]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Related Notes_23]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Usage_140]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[What It Checks]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[gitleaks.toml_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[gitleaks.toml]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Audit query GET ledger (hashes only)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[Auto-delete at expires_at]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[Cron trigger (no user content)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[LLM API call (sanitized text only)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[PII Redaction (PHONE_NUMBER, EMAIL_ADDRESS, SSN)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[Response to user (Telegram  iMessage)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[Telegram message (raw user text)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[Tool call (MCP-inspected)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[content_hash = SHA-256(sanitized)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[iMessage (raw user text)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[ledger row (id, timestamp, source, hashes, sanitized flag, expires_at)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[original_content_hash = SHA-256(raw)]] - concept - docs/diagrams/images/diagram-09-data-lineage.svg
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1089
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Dialogue Adaptations_4]] - document - .omp/agents/socrates.md
-- [[Dialogue Techniques_4]] - document - .omp/agents/socrates.md
-- [[EXPERT_4]] - document - .omp/agents/socrates.md
-- [[ElevenLabs v3 Audio Tags_4]] - document - .omp/agents/socrates.md
-- [[Episode Closing (Mandatory for OKE)_4]] - document - .omp/agents/socrates.md
-- [[Expert Persona_4]] - document - .omp/agents/socrates.md
-- [[HOST_4]] - document - .omp/agents/socrates.md
-- [[Input Requirements_48]] - document - .omp/agents/socrates.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_4]] - document - .omp/agents/socrates.md
-- [[Output Format_69]] - document - .omp/agents/socrates.md
-- [[Persona_38]] - document - .omp/agents/socrates.md
-- [[Quality Checklist_43]] - document - .omp/agents/socrates.md
-- [[Role_182]] - document - .omp/agents/socrates.md
-- [[Socrates — Dialogue Architect_5]] - document - .omp/agents/socrates.md
-- [[Speaker Definitions_4]] - document - .omp/agents/socrates.md
-- [[System Prompt_38]] - document - .omp/agents/socrates.md
-- [[User Prompt Template_18]] - document - .omp/agents/socrates.md
-- [[socrates_2]] - document - .omp/agents/socrates.md
+- [[Configuration  Environment Variables_23]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Function Details_36]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.forward(path, body, headers, method)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.health_check()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.set_response_handler(handler)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Key Classes  Functions_39]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Purpose_60]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Related_40]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Responsibilities_39]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[forwarder.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[forwarder.py]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
 
 ## Live Query (requires Dataview plugin)
 

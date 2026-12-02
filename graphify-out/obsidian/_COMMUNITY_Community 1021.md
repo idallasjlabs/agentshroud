@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 1021
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Purpose_23]] - document - .agents/skills/i-sec/README.md
-- [[README_23]] - document - .agents/skills/i-sec/README.md
-- [[Related Skills_29]] - document - .agents/skills/i-sec/README.md
-- [[Security Review (SEC)]] - document - .agents/skills/i-sec/README.md
-- [[Usage_29]] - document - .agents/skills/i-sec/README.md
-- [[i-security-reviewer_4]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[i-security-reviewer_5]] - document - docker/config/openclaw/agents/i-security-reviewer.md
-- [[security-reviewer_5]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[security-reviewer_6]] - document - docker/config/openclaw/agents/i-security-reviewer.md
+- [[.__init__()_17]] - code - gateway/security/egress_approval.py
+- [[._append_decision()]] - code - gateway/security/egress_approval.py
+- [[._load_rules()]] - code - gateway/security/egress_approval.py
+- [[.approve()]] - code - gateway/security/egress_approval.py
+- [[.deny()]] - code - gateway/security/egress_approval.py
+- [[.from_dict()_3]] - code - gateway/security/egress_approval.py
+- [[Append an entry to the capped decision audit log (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Approve a pending egress request. Args request_id ID of request to approve…]] - rationale - gateway/security/egress_approval.py
+- [[Deny a pending egress request. Args request_id ID of request to deny mode…]] - rationale - gateway/security/egress_approval.py
+- [[EgressRule]] - code - gateway/security/egress_approval.py
+- [[Initialize the approval queue. Args rules_file Path to persistent rules…]] - rationale - gateway/security/egress_approval.py
+- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
+- [[Represents an egress allowdeny rule.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 7 edges to [[_COMMUNITY_Community 359]]
+- 4 edges to [[_COMMUNITY_Community 874]]
+- 4 edges to [[_COMMUNITY_Community 1020]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Security Review (SEC)]] - degree 7, connects to 1 community
+- [[.approve()]] - degree 7, connects to 4 communities
+- [[.deny()]] - degree 7, connects to 4 communities
+- [[EgressRule]] - degree 8, connects to 3 communities
+- [[._load_rules()]] - degree 6, connects to 2 communities
+- [[.from_dict()_3]] - degree 3, connects to 2 communities

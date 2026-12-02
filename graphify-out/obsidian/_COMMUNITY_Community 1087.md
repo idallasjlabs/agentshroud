@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1087
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Docker Compose (infra diagram)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[Docker Secrets (infra diagram)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[Docker Secrets Management (deployment doc)]] - concept - docs/architecture/deployment-diagram.md
-- [[Docker Secrets Structure (runsecrets)]] - concept - docs/data/schema-documentation.md
-- [[Named Docker Volumes]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[agentshroud-internal network (172.20.0.016)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[agentshroud-isolated network (172.21.0.016)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[Config Keys Read_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Environment Variables Used_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Imports From  Exports To_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Key Classes  Functions_38]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Known Issues  Notes_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Purpose_58]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Related_39]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Responsibilities_38]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[SSHConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[SSHHostConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[ssh_config.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[ssh_config.py]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 857]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[agentshroud-isolated network (172.21.0.016)]] - degree 2, connects to 1 community
+- [[ssh_config.py]] - degree 2, connects to 1 community

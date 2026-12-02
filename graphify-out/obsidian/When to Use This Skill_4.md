@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/mac-app-discovery.md"
+source_file: ".cursor/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 873"
-location: "L15"
+community: "Community 479"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_873
+  - community/Community_479
 ---
 
 # When to Use This Skill
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mac App Discovery Skill_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_873
+#graphify/document #graphify/EXTRACTED #community/Community_479

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
+community: "Community 418"
 location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_418
 ---
 
 # Writing Style Rules
@@ -17,4 +17,4 @@ tags:
 - [[What Belongs Where_2]] - `contains` [EXTRACTED]
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_418

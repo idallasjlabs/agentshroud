@@ -1,75 +1,67 @@
 ---
 type: community
-members: 62
+members: 54
 ---
 
 # Community 100
 
-**Members:** 62 nodes
+**Members:** 54 nodes
 
 ## Members
-- [[.test_attachments_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_blocks_scanned_even_when_text_present()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_chat_postmessage_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_chat_update_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_missing_url_passthrough()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_rewrites_url()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_skips_content_pipeline()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_connections_open_slack_error_passthrough()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_consume_relay_token_one_time()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_consume_relay_token_unknown()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_each_reconnect_issues_unique_token()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_file_upload_initial_comment_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_get_stats_returns_counters()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_is_owner_channel_empty_owner_uid_always_false()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_is_owner_channel_matches_owner_uid()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_is_owner_channel_no_match_for_other()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_no_bot_token_returns_error()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_message_method_not_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_clean_message_passes()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_high_risk_leakage_blocked_before_pipeline()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_info_filter_redaction_blocks()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_pipeline_exception_fail_closed()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_non_owner_tailscale_hostname_blocked()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_outbound_blocked_returns_error()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_owner_channel_uses_full_trust()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_owner_pipeline_exception_fail_open()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_post_ephemeral_scanned()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_sanitized_text_replaces_original()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_structured_field_sanitization_blocks_delivery()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_system_notification_skips_pipeline()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_text_sanitization_still_applied()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_urlencoded_body_parsed()]] - code - gateway/tests/test_slack_proxy.py
-- [[A secret hidden in blocks must be caught even if `text` is benign.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Create a SlackAPIProxy with test credentials and no real IO.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Each call to apps.connections.open issues a distinct relay token.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[If the pipeline wants to redact inside blocks JSON, delivery is blocked]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Legacy attachments are scanned for leaked content.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel Tailscale hostname triggers leakage pre-check → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel clean message with no leakage passes through.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel high-risk leakage detected before pipeline → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel pipeline exception → blocked (fail-closed).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Non-owner channel pipeline passes but info_filter_redaction_count  0 → blocked]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Owner channel pipeline called with user_trust_level=FULL, message forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Owner channel pipeline exception → logged but message still forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[P0 security Slack outbound must differentiate owner vs collaborator channels.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[Plain-text sanitization keeps working (redacted text forwarded).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[TestMultiFieldOutboundScanning]] - code - gateway/tests/test_slack_proxy.py
-- [[TestOwnerChannelFiltering]] - code - gateway/tests/test_slack_proxy.py
-- [[TestProxyOutbound]] - code - gateway/tests/test_slack_proxy.py
-- [[TestSocketModeRelay]] - code - gateway/tests/test_slack_proxy.py
-- [[_make_proxy()_2]] - code - gateway/tests/test_slack_proxy.py
-- [[_pass_result()]] - code - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open Slack error response returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open pipeline is NOT invoked (not a message method).]] - rationale - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open real WSS URL is stored and relay URL returned.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[apps.connections.open response without url field returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[blocksattachments and upload text must be scanned, not just `text`.      Regres]] - rationale - gateway/tests/test_slack_proxy.py
-- [[chat.postEphemeral text goes through the pipeline like postMessage.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[consume_relay_token returns None for unknown tokens.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[consume_relay_token returns the URL once then None.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[files.upload initial_commenttitle text is scanned.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[test_slack_proxy.py]] - code - gateway/tests/test_slack_proxy.py
+- [[.__init__()_11]] - code - gateway/security/encrypted_store.py
+- [[._derive_key()]] - code - gateway/security/encrypted_store.py
+- [[._resolve_secret()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt_b64()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt_json()]] - code - gateway/security/encrypted_store.py
+- [[.decrypt_str()]] - code - gateway/security/encrypted_store.py
+- [[.encrypt()]] - code - gateway/security/encrypted_store.py
+- [[.encrypt_b64()]] - code - gateway/security/encrypted_store.py
+- [[.get_blob_key_id()]] - code - gateway/security/encrypted_store.py
+- [[.rotate()]] - code - gateway/security/encrypted_store.py
+- [[.setup_method()_4]] - code - gateway/tests/test_security_hardening.py
+- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_still_works_after_zeroing()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_encrypted_store_constant_time()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_key_rotation_with_zeroing()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_secure_zero_bytearray()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_secure_zero_empty()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_wrong_key_fails()]] - code - gateway/tests/test_security_hardening.py
+- [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - rationale - gateway/security/encrypted_store.py
+- [[Best-effort zeroing of key material using ctypes.memset. Works on bytearray and…]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt a base64-encoded blob.]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt an AES-256-GCM encrypted blob. Args blob The encrypted blob from…]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt and return as UTF-8 string.]] - rationale - gateway/security/encrypted_store.py
+- [[Decrypt and return as parsed JSON dict.]] - rationale - gateway/security/encrypted_store.py
+- [[Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256.]] - rationale - gateway/security/encrypted_store.py
+- [[Encrypt and return as base64-encoded string.]] - rationale - gateway/security/encrypted_store.py
+- [[Encrypt data using AES-256-GCM. Args data String, bytes, or dict (JSON-…]] - rationale - gateway/security/encrypted_store.py
+- [[EncryptedStore]] - code - gateway/security/encrypted_store.py
+- [[Encryptiondecryption time should not leak plaintext length.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Ensure zeroing doesn't break normal encryptdecrypt flow.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Extract the key_id from an encrypted blob without decrypting.]] - rationale - gateway/security/encrypted_store.py
+- [[Initialize the encrypted store. Args master_secret The master secret string.…]] - rationale - gateway/security/encrypted_store.py
+- [[Re-encrypt blobs with a new master secret. Args blobs List of encrypted blobs…]] - rationale - gateway/security/encrypted_store.py
+- [[Resolve master secret from args, file, or environment.]] - rationale - gateway/security/encrypted_store.py
+- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
+- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
+- [[TestSecureZero]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for key material zeroing (C2 fix).]] - rationale - gateway/tests/test_security_hardening.py
+- [[_secure_zero()]] - code - gateway/security/encrypted_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,15 +71,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 381]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 660]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 276]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 1175]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[test_slack_proxy.py]] - degree 10, connects to 3 communities
-- [[_make_proxy()_2]] - degree 36, connects to 2 communities
-- [[TestOwnerChannelFiltering]] - degree 14, connects to 2 communities
-- [[TestProxyOutbound]] - degree 12, connects to 2 communities
-- [[TestSocketModeRelay]] - degree 10, connects to 2 communities
+- [[EncryptedStore]] - degree 37, connects to 8 communities
+- [[_secure_zero()]] - degree 9, connects to 2 communities
+- [[TestEncryptedStore]] - degree 19, connects to 1 community
+- [[TestSecureZero]] - degree 7, connects to 1 community
+- [[.test_encrypted_store_constant_time()]] - degree 3, connects to 1 community

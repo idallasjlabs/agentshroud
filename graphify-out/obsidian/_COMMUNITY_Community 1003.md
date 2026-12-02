@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Community 1003
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[7. Pi-hole DNS Security Layer (Built-In)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[AgentShroud Web Console Integration]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Architecture_8]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Configuration_12]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Default Blocklists (Auto-Updated)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Deliverables_8]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Design Philosophy_1]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Configuration  Environment Variables_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Function Details_32]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Key Classes  Functions_34]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPProxyConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPServerConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[PermissionLevel Ordering]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[PermissionLevel comparison operators]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Purpose_53]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Related_34]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Responsibilities_34]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[mcp_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[mcp_config.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +28,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1003
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 406]]
-
-## Top bridge nodes
-- [[7. Pi-hole DNS Security Layer (Built-In)]] - degree 7, connects to 1 community

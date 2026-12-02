@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1042
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_already_at_pin_is_a_distinct_no_op()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_failed_install_fails_and_rolls_back()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_install_that_lands_the_wrong_version_fails_and_rolls_back()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_installs_only_by_immutable_ref()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_non_sha_pin_is_refused_before_touching_hermes()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_pulse_off_passes()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_pulse_switched_on_is_a_failure()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_root_owned_install_is_handed_to_hermes_before_installing()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_script_is_executable_in_git()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_upgrades_to_the_pin_and_reports_from_to()]] - code - gateway/tests/test_update_conduit_push.py
-- [[.test_versions_env_pins_conduit_push_to_a_full_sha()]] - code - gateway/tests/test_update_conduit_push.py
-- [[Path_45]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestPinIsValidated]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestProvesTheOutcome]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestRepoPin]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestUpgrade_1]] - code - gateway/tests/test_update_conduit_push.py
-- [[_run()_3]] - code - gateway/tests/test_update_conduit_push.py
-- [[_versions_file()]] - code - gateway/tests/test_update_conduit_push.py
-- [[test_update_conduit_push.py]] - code - gateway/tests/test_update_conduit_push.py
+- [[.ompagentsi-session-prompt]] - document - .omp/agents/i-session-prompt.md
+- [[Re-injection Command (for reference)_4]] - document - .omp/agents/i-session-prompt.md
+- [[Role_46]] - document - .omp/agents/i-session-prompt.md
+- [[Rules_7]] - document - .omp/agents/i-session-prompt.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 1 — Survey the Repo_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 2 — Answer Six Questions_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 3 — Write SESSION_PROMPT_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 4 — Write the File_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 5 — Inject into All Three LLMs_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 6 — Confirm_4]] - document - .omp/agents/i-session-prompt.md
+- [[Trigger_5]] - document - .omp/agents/i-session-prompt.md
+- [[Workflow Survey → Draft → Inject → Confirm_4]] - document - .omp/agents/i-session-prompt.md
 
 ## Live Query (requires Dataview plugin)
 

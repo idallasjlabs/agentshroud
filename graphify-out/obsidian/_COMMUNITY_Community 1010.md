@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1010
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. Check MCP Configuration]] - document - .agents/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue Docker not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue npx not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue uvx not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Output Format_5]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Related Skills_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Role_18]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/agents/i-mcpm-doctor.md
-- [[When to Invoke_2]] - document - .agents/agents/i-mcpm-doctor.md
-- [[i-mcpm-doctor]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Approval Queue Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Basic Status (No Auth)]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Bot Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Container Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Full Health Report (Auth Required)]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Gateway Health Endpoints]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Health Check Intervals (Docker)]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Health Checks_1]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Health Checks]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Ledger Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Monitoring Script]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Related Notes_13]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Security Health Report]] - document - docs/vault/08 - Runbooks/Health Checks.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,9 @@ members: 19
 TABLE source_file, type FROM #community/Community_1010
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Health Checks]] - degree 2, connects to 1 community

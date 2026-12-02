@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1102
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Dialogue Adaptations_5]] - document - .opencode/agents/socrates.md
-- [[Dialogue Techniques_5]] - document - .opencode/agents/socrates.md
-- [[EXPERT_5]] - document - .opencode/agents/socrates.md
-- [[ElevenLabs v3 Audio Tags_5]] - document - .opencode/agents/socrates.md
-- [[Episode Closing (Mandatory for OKE)_5]] - document - .opencode/agents/socrates.md
-- [[Expert Persona_5]] - document - .opencode/agents/socrates.md
-- [[HOST_5]] - document - .opencode/agents/socrates.md
-- [[Input Requirements_58]] - document - .opencode/agents/socrates.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_5]] - document - .opencode/agents/socrates.md
-- [[Output Format_83]] - document - .opencode/agents/socrates.md
-- [[Persona_46]] - document - .opencode/agents/socrates.md
-- [[Quality Checklist_52]] - document - .opencode/agents/socrates.md
-- [[Role_218]] - document - .opencode/agents/socrates.md
-- [[Socrates — Dialogue Architect_6]] - document - .opencode/agents/socrates.md
-- [[Speaker Definitions_5]] - document - .opencode/agents/socrates.md
-- [[System Prompt_46]] - document - .opencode/agents/socrates.md
-- [[User Prompt Template_22]] - document - .opencode/agents/socrates.md
-- [[socrates_3]] - document - .opencode/agents/socrates.md
+- [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_b_write_invisible_from_group_a()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_id_uses_group_prefix_namespace()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_memory_physically_isolated()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_writes_are_independent_namespaces()]] - code - gateway/tests/test_group_isolation.py
+- [[Both groups store separate content with no cross-contamination.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Content appended to group-A memory must not appear in group-B memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Content appended to group-B must not appear in group-A memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[TestGroupMemoryNamespaceIsolation]] - code - gateway/tests/test_group_isolation.py
+- [[Writes in group-A must not be readable from group-B.]] - rationale - gateway/tests/test_group_isolation.py
+- [[group-A and group-B memory files must be in separate directories.]] - rationale - gateway/tests/test_group_isolation.py
+- [[group-{chat_id} sessions must live under the 'groups' subdirectory.]] - rationale - gateway/tests/test_group_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +27,9 @@ members: 18
 TABLE source_file, type FROM #community/Community_1102
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 31]]
+
+## Top bridge nodes
+- [[TestGroupMemoryNamespaceIsolation]] - degree 7, connects to 1 community

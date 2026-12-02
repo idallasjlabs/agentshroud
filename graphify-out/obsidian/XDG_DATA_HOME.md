@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/start.sh"
 type: "code"
-community: "start.sh"
+community: "Community 257"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/startsh
+  - community/Community_257
 ---
 
 # XDG_DATA_HOME
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[start.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/startsh
+#graphify/code #graphify/EXTRACTED #community/Community_257

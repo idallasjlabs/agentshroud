@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1027
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Input Requirements_67]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Oracle — Feedback Analyst_8]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Output Format_92]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Persona_53]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Quality Checklist_60]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[Role_240]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[SKILL_113]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
-- [[System Prompt_53]] - document - docker/config/hermes/skills/i-oracle/SKILL.md
+- [[Integration tests for the full gateway stack]] - rationale - gateway/tests/test_integration.py
+- [[Test forward endpoint rejects requests without auth]] - rationale - gateway/tests/test_integration.py
+- [[Test forward endpoint with proper authentication]] - rationale - gateway/tests/test_integration.py
+- [[Test WebSocket authentication flow]] - rationale - gateway/tests/test_integration.py
+- [[Test ledger query endpoint]] - rationale - gateway/tests/test_integration.py
+- [[Test that status endpoint works without authentication]] - rationale - gateway/tests/test_integration.py
+- [[asyncio_10]] - code
+- [[test_forward_with_auth()]] - code - gateway/tests/test_integration.py
+- [[test_forward_without_auth()]] - code - gateway/tests/test_integration.py
+- [[test_health_check_no_auth()]] - code - gateway/tests/test_integration.py
+- [[test_integration.py]] - code - gateway/tests/test_integration.py
+- [[test_ledger_query()]] - code - gateway/tests/test_integration.py
+- [[test_websocket_auth()]] - code - gateway/tests/test_integration.py
 
 ## Live Query (requires Dataview plugin)
 

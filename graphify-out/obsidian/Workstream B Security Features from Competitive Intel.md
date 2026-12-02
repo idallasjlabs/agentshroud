@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "concept"
-community: "Workstream B: Security Features from Competitive Intel"
+community: "Community 1534"
 location: "Workstream B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Workstream_B_Security_Features_from_Competitive_Intel
+  - community/Community_1534
 ---
 
 # Workstream B: Security Features from Competitive Intel
@@ -20,4 +20,4 @@ tags:
 - [[Source of truth_1]] - `contains` [EXTRACTED]
 - [[Tests to add_3]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Workstream_B_Security_Features_from_Competitive_Intel
+#graphify/concept #graphify/EXTRACTED #community/Community_1534

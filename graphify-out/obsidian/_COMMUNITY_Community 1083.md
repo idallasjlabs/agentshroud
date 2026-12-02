@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1083
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Adversary Model_4]] - document - .omp/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester_4]] - document - .omp/agents/sec-offense.md
-- [[Attack Phases_4]] - document - .omp/agents/sec-offense.md
-- [[Attack Techniques Reference_4]] - document - .omp/agents/sec-offense.md
-- [[Coverage Requirements_4]] - document - .omp/agents/sec-offense.md
-- [[Critical Rules_14]] - document - .omp/agents/sec-offense.md
-- [[Infrastructure_9]] - document - .omp/agents/sec-offense.md
-- [[Key Principle_4]] - document - .omp/agents/sec-offense.md
-- [[Output_9]] - document - .omp/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing_4]] - document - .omp/agents/sec-offense.md
-- [[Phase 2 Prompt Injection_4]] - document - .omp/agents/sec-offense.md
-- [[Phase 3 Indirect Injection_4]] - document - .omp/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration_4]] - document - .omp/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains_4]] - document - .omp/agents/sec-offense.md
-- [[Phase 6 Detection Validation_4]] - document - .omp/agents/sec-offense.md
-- [[Test Structure_9]] - document - .omp/agents/sec-offense.md
-- [[Writing Exploit Tests_4]] - document - .omp/agents/sec-offense.md
-- [[sec-offense_2]] - document - .omp/agents/sec-offense.md
+- [[Collaborator Setup Checklist]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Executive Summary_1]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Files intentionally not for collaborators]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Optional local tooling]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required for local model-profile persistence]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required for standard Docker runtime]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required if using 1Password-backed secret retrieval]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required if using external LLM providers]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Restore Priority After Clean Build]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Root `.env`]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Secrets Usage and Collaborator Checklist]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
 
 ## Live Query (requires Dataview plugin)
 
