@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "wakeword.c"
+community: "Community 173"
 location: "L446"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/wakewordc
+  - community/Community_173
 ---
 
 # wakeword_ptt_release()
@@ -18,4 +18,4 @@ tags:
 - [[do_tap()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/wakewordc
+#graphify/code #graphify/INFERRED #community/Community_173

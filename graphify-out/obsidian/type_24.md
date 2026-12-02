@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 1337"
-location: "L65"
+community: "Community 143"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1337
+  - community/Community_143
 ---
 
 # type
 
 ## Connections
-- [[start]] - `contains` [EXTRACTED]
+- [[home-assistant]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1337
+#graphify/code #graphify/EXTRACTED #community/Community_143

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/trello/SKILL.md"
 type: "document"
-community: "Usage"
+community: "Community 1054"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Usage
+  - community/Community_1054
 ---
 
 # trello/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Trello Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Usage
+#graphify/document #graphify/EXTRACTED #community/Community_1054

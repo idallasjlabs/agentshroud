@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L297"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/soc/routerpy
+  - graphify/INFERRED
+  - community/Community_8
 ---
 
 # verify_audit_chain()
@@ -19,4 +19,4 @@ tags:
 - [[post]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/INFERRED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/image_verifier.py"
 type: "code"
-community: "test_image_verifier.py"
+community: "Community 542"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_image_verifierpy
+  - community/Community_542
 ---
 
 # verify_images()
@@ -20,4 +20,4 @@ tags:
 - [[test_verify_images_mixed()]] - `calls` [EXTRACTED]
 - [[verify_image()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy
+#graphify/code #graphify/EXTRACTED #community/Community_542

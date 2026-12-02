@@ -1,20 +1,20 @@
 ---
 source_file: "scripts/verify-proxy.sh"
 type: "code"
-community: "verify-proxy.sh"
+community: "Community 630"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify-proxysh
+  - community/Community_630
 ---
 
 # verify-proxy.sh
 
 ## Connections
-- [[fail()_7]] - `defines` [EXTRACTED]
+- [[fail()_6]] - `defines` [EXTRACTED]
 - [[info()_2]] - `defines` [EXTRACTED]
-- [[pass()_5]] - `defines` [EXTRACTED]
+- [[pass()_4]] - `defines` [EXTRACTED]
 - [[preflight-check.sh]] - `semantically_similar_to` [INFERRED]
 - [[run_bypass()]] - `defines` [EXTRACTED]
 - [[run_canary()_1]] - `defines` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[run_quick()]] - `defines` [EXTRACTED]
 - [[verify-proxy.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify-proxysh
+#graphify/code #graphify/EXTRACTED #community/Community_630

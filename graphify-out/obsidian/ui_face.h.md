@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ui_face.h"
 type: "code"
-community: "app_main.c"
+community: "Community 164"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app_mainc
+  - community/Community_164
 ---
 
 # ui_face.h
@@ -16,4 +16,4 @@ tags:
 - [[ui_face.c]] - `imports` [EXTRACTED]
 - [[ws_client.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app_mainc
+#graphify/code #graphify/EXTRACTED #community/Community_164

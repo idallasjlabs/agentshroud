@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ws_client.c"
+community: "Community 618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ws_clientc
+  - community/Community_618
 ---
 
 # ws_client_handle_t
@@ -22,4 +22,4 @@ tags:
 - [[ws_client_send_pcm()]] - `references` [EXTRACTED]
 - [[ws_client_send_stop()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ws_clientc
+#graphify/code #graphify/EXTRACTED #community/Community_618

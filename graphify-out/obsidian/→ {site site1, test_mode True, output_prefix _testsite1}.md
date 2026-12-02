@@ -1,22 +1,22 @@
 ---
 source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
+community: "Community 127"
 location: "L176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/Community_127
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
 - [[Changelog Entry]] - `contains` [EXTRACTED]
-- [[Dependencies_2]] - `contains` [EXTRACTED]
+- [[Dependencies_1]] - `contains` [EXTRACTED]
 - [[Validation Checklist]] - `contains` [EXTRACTED]
 - [[Writing Style Rules]] - `contains` [EXTRACTED]
 - [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[hermesskillsi-twSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_127

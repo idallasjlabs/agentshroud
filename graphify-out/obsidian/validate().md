@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_key_rotation_internals.py"
 type: "code"
-community: "asyncio"
+community: "Community 248"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_248
 ---
 
 # validate()
 
 ## Connections
-- [[dot-test_validate_with_validator_that_raises_fails_closed()]] - `contains` [EXTRACTED]
+- [[.test_validate_with_validator_that_raises_fails_closed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/Community_248

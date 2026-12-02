@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "Community 7"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - graphify/INFERRED
+  - community/Community_7
 ---
 
 # trust_manager()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_17]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/INFERRED #community/Community_7

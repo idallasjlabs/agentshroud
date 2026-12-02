@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/__init__.py"
 type: "code"
-community: "web/__init__.py"
+community: "Community 2257"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web/__init__py
+  - community/Community_2257
 ---
 
 # web/__init__.py
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Web Management Portal.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web/__init__py
+#graphify/code #graphify/EXTRACTED #community/Community_2257

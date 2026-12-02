@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "code"
-community: "version_routes.py"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/Community_1
 ---
 
 # version_routes.py
@@ -18,7 +18,7 @@ tags:
 - [[check_current_version()]] - `imports` [EXTRACTED]
 - [[downgrade()]] - `imports` [EXTRACTED]
 - [[downgrade_version()]] - `contains` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_available_versions()]] - `contains` [EXTRACTED]
 - [[get_current_version()]] - `contains` [EXTRACTED]
 - [[get_version_history()]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[upgrade()]] - `imports` [EXTRACTED]
 - [[upgrade_version()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/Community_1

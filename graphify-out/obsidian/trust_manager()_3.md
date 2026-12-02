@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "Community 180"
 location: "L74"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - graphify/INFERRED
+  - community/Community_180
 ---
 
 # trust_manager()
@@ -17,4 +17,4 @@ tags:
 - [[fixture_82]] - `references` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/INFERRED #community/Community_180
