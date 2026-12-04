@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "UserSessionManager"
+community: "SharedMemoryManager"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/SharedMemoryManager
 ---
 
 # .append_to_group_memory()
@@ -16,4 +16,4 @@ tags:
 - [[Append a timestamped entry to the group shared memory file. Authorization…]] - `rationale_for` [EXTRACTED]
 - [[SharedMemoryManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

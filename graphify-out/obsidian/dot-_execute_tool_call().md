@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "MCPToolCall"
+community: "MCPProxy"
 location: "L696"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/MCPProxy
 ---
 
 # ._execute_tool_call()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-process_tool_call()]] - `calls` [EXTRACTED]
 - [[Actually execute the tool call against the MCP server.]] - `rationale_for` [EXTRACTED]
-- [[Any_91]] - `references` [EXTRACTED]
+- [[Any_46]] - `references` [EXTRACTED]
 - [[MCPProxy]] - `method` [EXTRACTED]
 - [[MCPToolCall]] - `references` [EXTRACTED]
 - [[MCPToolResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

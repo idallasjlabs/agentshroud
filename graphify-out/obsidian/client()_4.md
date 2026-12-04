@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_api_contract_fuzz.py"
+source_file: "gateway/tests/test_chat_completions_alias.py"
 type: "code"
-community: "Community 1164"
-location: "L144"
+community: "app"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1164
+  - community/app
 ---
 
 # client()
 
 ## Connections
+- [[AsyncMock]] - `calls` [INFERRED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_27]] - `references` [EXTRACTED]
-- [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
+- [[fixture_42]] - `references` [EXTRACTED]
+- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1164
+#graphify/code #graphify/EXTRACTED #community/app

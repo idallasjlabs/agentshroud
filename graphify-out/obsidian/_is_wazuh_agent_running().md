@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1401"
+community: "get_wazuh_summary"
 location: "L678"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1401
+  - community/get_wazuh_summary
 ---
 
 # _is_wazuh_agent_running()
@@ -16,4 +16,4 @@ tags:
 - [[get_wazuh_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1401
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

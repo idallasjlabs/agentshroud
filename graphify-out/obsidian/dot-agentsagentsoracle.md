@@ -12,6 +12,6 @@ tags:
 # .agents/agents/oracle.md
 
 ## Connections
-- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

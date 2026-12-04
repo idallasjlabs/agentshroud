@@ -1,17 +1,17 @@
 ---
 source_file: ".cursor/agents/daedalus.md"
 type: "document"
-community: "Community 1141"
+community: "Daedalus — Concept Illustrator"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1141
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # diagrams/README.md
 
 ## Connections
-- [[Output Format_32]] - `contains` [EXTRACTED]
+- [[Output Format_17]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1141
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

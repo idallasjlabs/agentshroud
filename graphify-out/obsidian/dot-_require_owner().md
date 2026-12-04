@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "DelegationManager"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/DelegationManager
 ---
 
 # ._require_owner()
@@ -18,4 +18,4 @@ tags:
 - [[DelegationError]] - `calls` [EXTRACTED]
 - [[DelegationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

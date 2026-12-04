@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestToolRateLimiting]] - `method` [EXTRACTED]
 - [[ToolACLEnforcer]] - `calls` [EXTRACTED]
-- [[fixture_123]] - `references` [EXTRACTED]
+- [[fixture_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

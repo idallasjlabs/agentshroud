@@ -1,23 +1,27 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_local_parity.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 1592"
-location: "L1412"
+community: "_FakeStreamResponse"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1592
+  - community/_FakeStreamResponse
 ---
 
 # _FakeStreamResponse
 
 ## Connections
-- [[.__aenter__()_2]] - `method` [EXTRACTED]
-- [[.__aexit__()_2]] - `method` [EXTRACTED]
-- [[.__init__()_75]] - `method` [EXTRACTED]
-- [[.aiter_bytes()]] - `method` [EXTRACTED]
-- [[.aread()]] - `method` [EXTRACTED]
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - `calls` [EXTRACTED]
-- [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
+- [[dot-__enter__()]] - `method` [EXTRACTED]
+- [[dot-__exit__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_25]] - `method` [EXTRACTED]
+- [[dot-iter_bytes()]] - `method` [EXTRACTED]
+- [[dot-test_2xx_with_body_hashes_content()]] - `calls` [EXTRACTED]
+- [[dot-test_byte_budget_caps_reads()]] - `calls` [EXTRACTED]
+- [[dot-test_empty_body_yields_no_hash()]] - `calls` [EXTRACTED]
+- [[dot-test_non_2xx_status_passed_through()]] - `calls` [EXTRACTED]
+- [[dot-test_secure_stream_kwargs_are_pinned()]] - `calls` [EXTRACTED]
+- [[Stand-in for the object httpx.stream() yields as a context manager.]] - `rationale_for` [EXTRACTED]
+- [[test_citation_verifier.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1592
+#graphify/code #graphify/EXTRACTED #community/_FakeStreamResponse

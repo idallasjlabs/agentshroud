@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 29"
-location: "L85"
+community: "test_soc_router_coverage.py"
+location: "L1925"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_29
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_lifespan_tolerates_warmup_failure()]] - `indirect_call` [INFERRED]
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `indirect_call` [INFERRED]
+- [[test_scanners_aggregate_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/sidecar.py"
+source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L93"
+community: "LLMProxy"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/LLMProxy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_44]] - `references` [EXTRACTED]
-- [[SidecarScanner]] - `method` [EXTRACTED]
+- [[LLMProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

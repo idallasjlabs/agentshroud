@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 1489"
+community: "._verify_url"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1489
+  - community/_verify_url
 ---
 
 # _fetch()
 
 ## Connections
-- [[._verify_url()]] - `calls` [EXTRACTED]
+- [[dot-_verify_url()]] - `calls` [EXTRACTED]
 - [[FetchOutcome]] - `calls` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1489
+#graphify/code #graphify/EXTRACTED #community/_verify_url

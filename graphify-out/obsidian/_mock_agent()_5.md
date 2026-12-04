@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 33"
+community: "asyncio"
 location: "L2346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/asyncio
 ---
 
 # _mock_agent()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_stop_during_speaking_aborts_tts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/asyncio

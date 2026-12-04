@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PromptGuard"
+community: "GatewayConfig"
 location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/GatewayConfig
 ---
 
 # .ledger()
@@ -15,6 +15,6 @@ tags:
 - [[DataLedger]] - `calls` [EXTRACTED]
 - [[LedgerConfig]] - `calls` [EXTRACTED]
 - [[TestFullPipelineLatency]] - `method` [EXTRACTED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[fixture_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

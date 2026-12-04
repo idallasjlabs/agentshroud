@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_cli_coverage.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "test_cli_coverage.py"
-location: "L680"
+community: "test_edge_e2e_sdk.py"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cli_coveragepy
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeConnect]] - `method` [EXTRACTED]
+- [[dot-__init__()_120]] - `calls` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

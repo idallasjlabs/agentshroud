@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 156"
-location: "L902"
+community: "asyncio"
+location: "L1481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/asyncio
 ---
 
 # __init__()
 
 ## Connections
-- [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
+- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/asyncio

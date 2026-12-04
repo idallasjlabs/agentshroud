@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 158"
-location: "L1905"
+community: "asyncio"
+location: "L617"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_158
+  - graphify/EXTRACTED
+  - community/asyncio
 ---
 
 # _fake_send()
 
 ## Connections
-- [[.test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - `indirect_call` [INFERRED]
-- [[.test_collaborator_web_access_request_queues_owner_approval_and_pending_notice()]] - `indirect_call` [INFERRED]
-- [[.test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - `indirect_call` [INFERRED]
+- [[dot-test_dedup_is_per_agent()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/security/prompt_protection.py"
+source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "run"
-location: "L56"
+community: "PIIConfig"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/PIIConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_compile_detection_patterns()]] - `calls` [EXTRACTED]
-- [[dot-_load_protected_content()]] - `calls` [EXTRACTED]
-- [[Any_2]] - `references` [EXTRACTED]
-- [[Initialize prompt protection system. Args config Configuration dictionary…]] - `rationale_for` [EXTRACTED]
-- [[PromptProtection]] - `method` [EXTRACTED]
+- [[dot-_init_presidio()]] - `calls` [EXTRACTED]
+- [[Initialize sanitizer Args config PII configuration from agentshroud.yaml]] - `rationale_for` [EXTRACTED]
+- [[PIIConfig]] - `references` [EXTRACTED]
+- [[PIISanitizer]] - `method` [EXTRACTED]
+- [[load_all_secret_file_values()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

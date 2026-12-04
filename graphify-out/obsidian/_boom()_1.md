@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_multi_host_test.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "Community 1028"
-location: "L132"
+community: "TestPresidioPathContract"
+location: "L277"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1028
+  - community/TestPresidioPathContract
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_runner_exception_marks_unreachable()]] - `indirect_call` [INFERRED]
+- [[dot-test_presidio_exception_falls_back_to_regex()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1028
+#graphify/code #graphify/INFERRED #community/TestPresidioPathContract

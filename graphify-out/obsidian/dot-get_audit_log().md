@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/key_vault.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "lifespan.py"
-location: "L121"
+community: "SecureBrowser"
+location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/SecureBrowser
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[KeyAuditEvent]] - `references` [EXTRACTED]
-- [[KeyVault]] - `method` [EXTRACTED]
+- [[Return complete audit log]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

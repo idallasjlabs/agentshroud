@@ -12,8 +12,8 @@ tags:
 # ._record_guard_init_failure()
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[Exception]] - `references` [EXTRACTED]
+- [[dot-__init__()_134]] - `calls` [EXTRACTED]
+- [[Exception_16]] - `references` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[Record a guard __init__ exception so the request path can fail closed. For…]] - `rationale_for` [EXTRACTED]
 

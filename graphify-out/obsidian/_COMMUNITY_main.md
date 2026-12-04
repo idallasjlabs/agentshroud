@@ -19,13 +19,13 @@ members: 19
 - [[CLI entry point. Returns the aggregated exit code (0 = all passed).]] - rationale - gateway/tools/multi_host_test.py
 - [[HostRunner]] - code
 - [[Return a HostRunner that executes the command on the host over SSH. SSH…]] - rationale - gateway/tools/multi_host_test.py
-- [[TestMain]] - code - gateway/tests/test_multi_host_test.py
+- [[TestMain_1]] - code - gateway/tests/test_multi_host_test.py
 - [[TestSshRunner]] - code - gateway/tests/test_multi_host_test.py
 - [[_explode()]] - code - gateway/tests/test_multi_host_test.py
 - [[_progress()]] - code - gateway/tools/multi_host_test.py
 - [[_runner()]] - code - gateway/tests/test_multi_host_test.py
-- [[fake_run()]] - code - gateway/tests/test_multi_host_test.py
-- [[main()_2]] - code - gateway/tools/multi_host_test.py
+- [[fake_run()_7]] - code - gateway/tests/test_multi_host_test.py
+- [[main()_35]] - code - gateway/tools/multi_host_test.py
 - [[ssh_runner()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
@@ -37,13 +37,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_test_multi_host_test.py]]
-- 5 edges to [[_COMMUNITY_multi_host_test.py]]
 - 5 edges to [[_COMMUNITY_run_multi_host]]
+- 5 edges to [[_COMMUNITY_multi_host_test.py]]
 - 1 edge to [[_COMMUNITY_parse_hosts]]
 
 ## Top bridge nodes
-- [[main()_2]] - degree 17, connects to 4 communities
+- [[main()_35]] - degree 17, connects to 4 communities
 - [[ssh_runner()]] - degree 8, connects to 2 communities
-- [[TestMain]] - degree 7, connects to 1 community
+- [[TestMain_1]] - degree 7, connects to 1 community
 - [[TestSshRunner]] - degree 3, connects to 1 community
 - [[dot-test_main_all_pass_with_injected_runner()]] - degree 3, connects to 1 community

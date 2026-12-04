@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 124"
-location: "L1481"
+community: "test_dashboard_fallback_when_template_missing"
+location: "L2385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/test_dashboard_fallback_when_template_missing
 ---
 
 # __init__()
 
 ## Connections
-- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
+- [[test_dashboard_fallback_when_template_missing()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_fallback_when_template_missing

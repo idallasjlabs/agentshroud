@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/tool_result_sanitizer.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "ingest_api/models.py"
-location: "L58"
+community: "test_edge_service_routes.py"
+location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ToolResultPIIConfig]] - `references` [EXTRACTED]
-- [[ToolResultSanitizer]] - `method` [EXTRACTED]
+- [[dot-__init__()_102]] - `calls` [EXTRACTED]
+- [[EdgeGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

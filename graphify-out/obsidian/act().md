@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/launchd/install.sh"
 type: "code"
-community: "Community 1528"
+community: "launchd/install.sh"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1528
+  - community/launchd/installsh
 ---
 
 # act()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[install_agent()]] - `calls` [EXTRACTED]
 - [[launchdinstall.sh]] - `defines` [EXTRACTED]
-- [[say()]] - `calls` [EXTRACTED]
+- [[say()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1528
+#graphify/code #graphify/EXTRACTED #community/launchd/installsh

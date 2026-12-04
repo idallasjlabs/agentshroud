@@ -12,6 +12,6 @@ tags:
 # .agents/agents/graphify.md
 
 ## Connections
-- [[graphify_3]] - `contains` [EXTRACTED]
+- [[graphify_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

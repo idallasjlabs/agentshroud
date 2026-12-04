@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 2017"
-location: "L3464"
+community: "_make_sanitizer"
+location: "L3433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2017
+  - community/_make_sanitizer
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_raw_web_fetch_json_overlong_fqdn_does_not_queue_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_numeric_tld_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2017
+#graphify/code #graphify/EXTRACTED #community/_make_sanitizer

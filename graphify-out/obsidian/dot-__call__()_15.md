@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_citation_verifier.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "DraftEntry"
-location: "L33"
+community: "test_edge_pipeline.py"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DraftEntry
+  - community/test_edge_pipelinepy
 ---
 
 # .__call__()
 
 ## Connections
-- [[FetchOutcome]] - `references` [EXTRACTED]
-- [[_FakeFetcher_1]] - `method` [EXTRACTED]
+- [[Clock_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DraftEntry
+#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy

@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_runtime_engines.py"
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "patch"
-location: "L781"
+community: "Path"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/Path
 ---
 
 # .client()
 
 ## Connections
-- [[TestInstallerAPI]] - `method` [EXTRACTED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[TestClient]] - `references` [EXTRACTED]
+- [[TestReloadIntegration]] - `method` [EXTRACTED]
+- [[fixture_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/Path

@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_ssh_endpoints.py"
+source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "Community 2"
-location: "L74"
+community: "GatewayConfig"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # auth_headers()
 
 ## Connections
-- [[fixture_60]] - `references` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
+- [[Return Authorization headers with test token]] - `rationale_for` [EXTRACTED]
+- [[conftest.py]] - `contains` [EXTRACTED]
+- [[fixture_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

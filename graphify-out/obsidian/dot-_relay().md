@@ -16,7 +16,7 @@ tags:
 - [[dot-_relay_and_scan()]] - `calls` [EXTRACTED]
 - [[Copy bytes from reader to writer until EOF. ``idle_timeout`` (default 120 s)…]] - `rationale_for` [EXTRACTED]
 - [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[StreamReader_2]] - `references` [EXTRACTED]
+- [[StreamReader_3]] - `references` [EXTRACTED]
 - [[StreamWriter_2]] - `references` [EXTRACTED]
 - [[test_relay_copies_bytes_until_eof()]] - `calls` [EXTRACTED]
 - [[test_relay_idle_timeout_closes_writer()]] - `calls` [EXTRACTED]

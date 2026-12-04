@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "KillSwitchError"
-location: "L964"
+community: "test_e2e_proxy.py"
+location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/test_e2e_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_64]] - `calls` [EXTRACTED]
-- [[dot-__init__()_65]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[_PassInboundPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

@@ -1,23 +1,23 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 72"
-location: "L298"
+community: "soc/router.py"
+location: "L1297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/soc/routerpy
 ---
 
 # add_group_member()
 
 ## Connections
-- [[Add a user to a group.]] - `rationale_for` [EXTRACTED]
-- [[SCLClient]] - `uses` [INFERRED]
-- [[_output()]] - `calls` [EXTRACTED]
-- [[argument]] - `references` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_9]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[AddGroupMemberRequest]] - `references` [EXTRACTED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[_log_audit()]] - `calls` [EXTRACTED]
+- [[persist_group_member_add()]] - `calls` [EXTRACTED]
+- [[post_9]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

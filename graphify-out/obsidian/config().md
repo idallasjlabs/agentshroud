@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/tests/test_killswitch_monitor_behavior.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "Community 209"
-location: "L27"
+community: "PermissionLevel"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_209
+  - graphify/INFERRED
+  - community/PermissionLevel
 ---
 
 # config()
 
 ## Connections
-- [[KillSwitchConfig]] - `uses` [INFERRED]
-- [[fixture_21]] - `references` [EXTRACTED]
-- [[test_killswitch_monitor_behavior.py]] - `contains` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[fixture_29]] - `references` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_209
+#graphify/code #graphify/INFERRED #community/PermissionLevel

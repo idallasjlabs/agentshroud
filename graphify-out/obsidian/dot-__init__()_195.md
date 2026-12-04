@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/proxy/telegram_egress_notify.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressTelegramNotifier"
-location: "L76"
+community: "EgressFilterConfig"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressTelegramNotifier
+  - community/EgressFilterConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[EgressTelegramNotifier]] - `method` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[EgressFilterConfig]] - `references` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[get_egress_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

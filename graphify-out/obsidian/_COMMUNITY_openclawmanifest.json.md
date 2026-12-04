@@ -11,7 +11,7 @@ members: 4
 - [[entries_1]] - code - docker/config/openclaw/manifest.json
 - [[generated_at_1]] - code - docker/config/openclaw/manifest.json
 - [[openclawmanifest.json]] - code - docker/config/openclaw/manifest.json
-- [[version_6]] - code - docker/config/openclaw/manifest.json
+- [[version_5]] - code - docker/config/openclaw/manifest.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[log()_10]] - code - docker/scripts/security-report-retention.sh
+- [[log()_9]] - code - docker/scripts/security-report-retention.sh
 - [[security-report-retention.sh]] - code - docker/scripts/security-report-retention.sh
 - [[security-report-retention.sh script]] - code - docker/scripts/security-report-retention.sh
 

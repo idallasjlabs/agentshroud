@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/docker-cleanup.sh"
 type: "code"
-community: "Community 1381"
+community: "docker-cleanup.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1381
+  - community/docker-cleanupsh
 ---
 
 # docker-cleanup.sh
@@ -20,4 +20,4 @@ tags:
 - [[docker-cleanup.sh script]] - `contains` [EXTRACTED]
 - [[usage()_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1381
+#graphify/code #graphify/EXTRACTED #community/docker-cleanupsh

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 157"
-location: "L1598"
+community: "test_soc_router_coverage.py"
+location: "L1466"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_157
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_per_agent_check_error_is_isolated_not_fatal()]] - `indirect_call` [INFERRED]
+- [[test_group_memory_clear_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "run"
+community: "MiddlewareManager"
 location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/MiddlewareManager
 ---
 
 # .get_protection_stats()
 
 ## Connections
-- [[Any_2]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
 - [[Get statistics about the protection system.]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

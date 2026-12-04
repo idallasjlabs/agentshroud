@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
-location: "L883"
+community: "sunday-upgrade-apply.sh"
+location: "L959"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-upgrade-applysh
 ---
 
 # _assert_head_unchanged()
@@ -16,11 +16,11 @@ tags:
 - [[Shared working-tree stability guard]] - `rationale_for` [EXTRACTED]
 - [[_record_head captures real HEAD]] - `calls` [EXTRACTED]
 - [[detects HEAD moving mid-run]] - `calls` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
 - [[head-guard function extraction (line-number sed)]] - `references` [EXTRACTED]
 - [[no-baseline case returns success]] - `calls` [EXTRACTED]
 - [[phase_apply build loop calls the guard every iteration]] - `references` [EXTRACTED]
 - [[phase_apply()]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

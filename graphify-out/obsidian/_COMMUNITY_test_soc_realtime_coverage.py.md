@@ -1,23 +1,28 @@
 ---
 type: community
-members: 109
+members: 117
 ---
 
 # test_soc_realtime_coverage.py
 
-**Members:** 109 nodes
+**Members:** 117 nodes
 
 ## Members
-- [[dot-__init__()_177]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-__init__()_178]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-__init__()_223]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-__init__()_224]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-check_permission()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-setup_method()_29]] - code - gateway/tests/test_soc_auth.py
-- [[dot-setup_method()_30]] - code - gateway/tests/test_soc_auth.py
+- [[dot-setup_method()_35]] - code - gateway/tests/test_soc_auth.py
+- [[dot-setup_method()_36]] - code - gateway/tests/test_soc_auth.py
 - [[dot-subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_allowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_bearer_header_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_conversion_error_path()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_conversion_error_path()_3]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_dict_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_different_keys_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
 - [[dot-test_different_owners_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
 - [[dot-test_empty_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -50,11 +55,13 @@ members: 109
 - [[dot-test_no_credentials_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_no_sources_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_object_form_with_defaults()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_raw_gateway_password_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_redeem_expired_ws_token_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_require_allowed_does_not_raise()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_require_denied_raises_403_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_require_denied_without_reason_uses_forbidden()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_sanitized()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_single_use()]] - code - gateway/tests/test_soc_auth.py
 - [[dot-test_token_file_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -81,9 +88,10 @@ members: 109
 - [[Read the gateway auth token from envsecret. Resolution order (matches…]] - rationale - gateway/soc/auth.py
 - [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
 - [[Return user_id if token is a valid unexpired session token, else None.]] - rationale - gateway/soc/auth.py
-- [[SCL authentication and authorization helpers. Supports three auth methods for…]] - rationale - gateway/soc/auth.py
 - [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestFromAnomalyAlert]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestFromDict]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestFromPipelineResult]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestGetConfigToken]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestResolveCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestSCLCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -97,25 +105,25 @@ members: 109
 - [[_FakeRBAC_2]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_block_run_secrets()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_get_config_token()]] - code - gateway/soc/auth.py
-- [[_get_rbac_manager()]] - code - gateway/soc/auth.py
 - [[_make_ws()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_resolve_caller()]] - code - gateway/soc/auth.py
 - [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[_verify_bearer()]] - code - gateway/soc/auth.py
 - [[_verify_session_token()]] - code - gateway/soc/auth.py
+- [[blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[fixture_116]] - code
+- [[fixture_141]] - code
 - [[fragile()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[get_caller()]] - code - gateway/soc/auth.py
 - [[guarded_open()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[issue_session_token()]] - code - gateway/soc/auth.py
 - [[issue_ws_token()]] - code - gateway/soc/auth.py
 - [[redeem_ws_token()]] - code - gateway/soc/auth.py
-- [[socauth.py]] - code - gateway/soc/auth.py
 - [[soc_websocket()]] - code - gateway/soc/router.py
 - [[test_soc_auth.py]] - code - gateway/tests/test_soc_auth.py
 - [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[websocket_7]] - code
+- [[title()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[websocket_8]] - code
 - [[ws_soc_endpoint()]] - code - gateway/soc/websocket.py
 
 ## Live Query (requires Dataview plugin)
@@ -126,21 +134,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_socrouter.py]]
-- 20 edges to [[_COMMUNITY_RBACConfig]]
-- 18 edges to [[_COMMUNITY__coerce_to_ws_event]]
-- 8 edges to [[_COMMUNITY_Severity]]
-- 6 edges to [[_COMMUNITY_AsyncMock]]
-- 2 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
-- 1 edge to [[_COMMUNITY_socmodels.py]]
+- 26 edges to [[_COMMUNITY_RBACConfig]]
+- 24 edges to [[_COMMUNITY_socmodels.py]]
+- 23 edges to [[_COMMUNITY_socrouter.py]]
+- 5 edges to [[_COMMUNITY_AsyncMock]]
+- 3 edges to [[_COMMUNITY__audit_entry]]
+- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[socauth.py]] - degree 27, connects to 8 communities
-- [[test_soc_realtime_coverage.py]] - degree 54, connects to 7 communities
+- [[test_soc_realtime_coverage.py]] - degree 54, connects to 5 communities
+- [[get_caller()]] - degree 8, connects to 4 communities
 - [[ws_soc_endpoint()]] - degree 16, connects to 3 communities
-- [[get_caller()]] - degree 8, connects to 3 communities
+- [[issue_ws_token()]] - degree 15, connects to 2 communities
 - [[_resolve_caller()]] - degree 15, connects to 2 communities

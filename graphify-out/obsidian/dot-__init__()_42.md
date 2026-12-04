@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_sanitizer.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "test_sanitizer.py"
-location: "L154"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeAnalyzer]] - `method` [EXTRACTED]
+- [[dot-_load_config()_3]] - `calls` [EXTRACTED]
+- [[SecureBrowser_3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

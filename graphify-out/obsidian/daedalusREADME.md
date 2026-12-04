@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/daedalus/README.md"
 type: "document"
-community: "Community 1632"
+community: "Daedalus — Concept Illustrator"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1632
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # daedalus/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Daedalus — Concept Illustrator_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1632
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

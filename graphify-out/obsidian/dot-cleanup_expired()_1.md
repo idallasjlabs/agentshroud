@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "code"
-community: "EgressScope"
-location: "L770"
+community: "EgressTelegramNotifier"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/EgressTelegramNotifier
 ---
 
 # .cleanup_expired()
 
 ## Connections
-- [[dot-_save_rules()]] - `calls` [EXTRACTED]
-- [[EgressApprovalQueue]] - `method` [EXTRACTED]
-- [[Remove expired session rules and timed-out requests.]] - `rationale_for` [EXTRACTED]
+- [[EgressTelegramNotifier]] - `method` [EXTRACTED]
+- [[Remove pending requests older than max_age_seconds. Returns count removed.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressScope
+#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier

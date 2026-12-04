@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_session_manager.py"
+source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 759"
-location: "L384"
+community: "EnvelopeSigner"
+location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_759
+  - community/EnvelopeSigner
 ---
 
 # boom()
 
 ## Connections
-- [[.test_atomic_save_never_leaves_partial_registry_on_crash()]] - `indirect_call` [INFERRED]
+- [[no_exec()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_759
+#graphify/code #graphify/INFERRED #community/EnvelopeSigner

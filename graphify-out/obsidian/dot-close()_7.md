@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "PromptGuard"
+community: "GatewayConfig"
 location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/GatewayConfig
 ---
 
 # .close()
@@ -15,4 +15,4 @@ tags:
 - [[Close database connection]] - `rationale_for` [EXTRACTED]
 - [[DataLedger]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

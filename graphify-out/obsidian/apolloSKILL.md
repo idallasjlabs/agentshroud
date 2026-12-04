@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/apollo/SKILL.md"
 type: "document"
-community: "Community 907"
+community: "Technical Specification"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_907
+  - community/Technical_Specification
 ---
 
 # apollo/SKILL.md
 
 ## Connections
-- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_907
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

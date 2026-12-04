@@ -12,7 +12,7 @@ tags:
 # ._load_custom_patterns()
 
 ## Connections
-- [[dot-__init__()_60]] - `calls` [EXTRACTED]
+- [[dot-__init__()_54]] - `calls` [EXTRACTED]
 - [[ChainAction]] - `calls` [EXTRACTED]
 - [[ChainPattern]] - `calls` [EXTRACTED]
 - [[Load custom patterns from configuration.]] - `rationale_for` [EXTRACTED]

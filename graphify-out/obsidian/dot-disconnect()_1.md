@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/approval_queue/queue.py"
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L360"
+community: "ingest_api/config.py"
+location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ingest_api/configpy
 ---
 
 # .disconnect()
 
 ## Connections
-- [[ApprovalQueue]] - `method` [EXTRACTED]
-- [[Remove a WebSocket connection from connected set Args websocket WebSocket…]] - `rationale_for` [EXTRACTED]
-- [[WebSocket_8]] - `references` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[Remove a WebSocket connection from connected set.]] - `rationale_for` [EXTRACTED]
+- [[WebSocket_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

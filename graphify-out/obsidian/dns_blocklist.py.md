@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_blocklist.py"
 type: "code"
-community: "Community 336"
+community: "test_dns_canvas_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/test_dns_canvas_coveragepy
 ---
 
 # dns_blocklist.py
@@ -19,4 +19,4 @@ tags:
 - [[test_dns_blocklist.py]] - `imports_from` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

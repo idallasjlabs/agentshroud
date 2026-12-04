@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/approval_hardening.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "ApprovalHardening"
-location: "L472"
+community: "AuditChain"
+location: "L1689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalHardening
+  - community/AuditChain
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_52]] - `references` [EXTRACTED]
-- [[ApprovalHardening]] - `method` [EXTRACTED]
-- [[Get statistics about approval hardening.]] - `rationale_for` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/AuditChain

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A2APeerTestDouble]] - `method` [EXTRACTED]
-- [[Request_10]] - `references` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[Response_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble

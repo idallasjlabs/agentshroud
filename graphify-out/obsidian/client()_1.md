@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_dashboard.py"
+source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 18"
-location: "L32"
+community: "test_dashboard_endpoints.py"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/test_dashboard_endpointspy
 ---
 
 # client()
 
 ## Connections
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_3]] - `references` [EXTRACTED]
+- [[fixture_10]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
-- [[test_dashboard.py]] - `contains` [EXTRACTED]
+- [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

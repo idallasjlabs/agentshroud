@@ -13,7 +13,7 @@ members: 18
 - [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
 - [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
 - [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Enum_41]] - code
+- [[Enum_33]] - code
 - [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
 - [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
@@ -23,7 +23,7 @@ members: 18
 - [[Tests for Tool Chain Analyzer module.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Tool Chain Analysis for AgentShroud Gateway Analyzes sequences of tool calls to…]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[str_25]] - code
+- [[str_18]] - code
 - [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[tool_chain_analyzer.py]] - code - gateway/security/tool_chain_analyzer.py
 
@@ -41,12 +41,11 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_ChainPattern]]
 - 2 edges to [[_COMMUNITY_TestParamSanitization]]
 - 2 edges to [[_COMMUNITY_TestReversibilityScoring]]
-- 2 edges to [[_COMMUNITY_Any_1]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 2 edges to [[_COMMUNITY_Any]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[tool_chain_analyzer.py]] - degree 14, connects to 5 communities
+- [[tool_chain_analyzer.py]] - degree 14, connects to 4 communities
 - [[test_tool_chain_analyzer.py]] - degree 14, connects to 4 communities
 - [[ChainAction]] - degree 7, connects to 2 communities
 - [[ChainMatch]] - degree 7, connects to 2 communities

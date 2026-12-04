@@ -1,30 +1,37 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 589"
+community: "test_e2e_watchtower.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_589
+  - community/test_e2e_watchtowerpy
 ---
 
 # asyncio
 
 ## Connections
-- [[.test_client_disconnect_returns_499()]] - `references` [EXTRACTED]
-- [[.test_cookie_not_secure_on_http()]] - `references` [EXTRACTED]
-- [[.test_dashboard_bad_cookie_returns_403()]] - `references` [EXTRACTED]
-- [[.test_dashboard_bad_token_returns_403()]] - `references` [EXTRACTED]
-- [[.test_dashboard_cookie_auth_serves_html()]] - `references` [EXTRACTED]
-- [[.test_dashboard_no_auth_returns_403()]] - `references` [EXTRACTED]
-- [[.test_dashboard_token_sets_cookie_and_redirects()]] - `references` [EXTRACTED]
-- [[.test_json_api_has_cache_control()]] - `references` [EXTRACTED]
-- [[.test_ssh_approval_sanitizes_command_pii()]] - `references` [EXTRACTED]
-- [[.test_ssh_command_uses_strict_checking()]] - `references` [EXTRACTED]
-- [[.test_status_has_security_headers()]] - `references` [EXTRACTED]
-- [[.test_status_returns_current_version()]] - `references` [EXTRACTED]
-- [[.test_ws_token_with_bad_cookie_returns_403()]] - `references` [EXTRACTED]
-- [[.test_ws_token_with_valid_cookie()]] - `references` [EXTRACTED]
-- [[.test_ws_token_without_cookie_returns_403()]] - `references` [EXTRACTED]
+- [[dot-test_agents_process_independently()]] - `references` [EXTRACTED]
+- [[dot-test_base64_content_decoded()]] - `references` [EXTRACTED]
+- [[dot-test_benign_message_passes()]] - `references` [EXTRACTED]
+- [[dot-test_blocked_message_has_audit_entry()]] - `references` [EXTRACTED]
+- [[dot-test_canary_token_triggers_block()]] - `references` [EXTRACTED]
+- [[dot-test_classic_injection_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_clean_response_not_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_clean_response_passes_unchanged()_1]] - `references` [EXTRACTED]
+- [[dot-test_credit_card_stripped_from_response()]] - `references` [EXTRACTED]
+- [[dot-test_cross_context_injection_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_email_redacted()]] - `references` [EXTRACTED]
+- [[dot-test_encoding_detector_is_wired()]] - `references` [EXTRACTED]
+- [[dot-test_forwarded_message_has_audit_entry()]] - `references` [EXTRACTED]
+- [[dot-test_jailbreak_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_low_trust_cannot_delete_file()]] - `references` [EXTRACTED]
+- [[dot-test_phone_redacted()]] - `references` [EXTRACTED]
+- [[dot-test_pii_from_agent_a_not_in_agent_b_audit()]] - `references` [EXTRACTED]
+- [[dot-test_ssn_redacted()]] - `references` [EXTRACTED]
+- [[dot-test_trusted_agent_can_send_message()]] - `references` [EXTRACTED]
+- [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `references` [EXTRACTED]
+- [[test_pipeline_fails_closed_on_output_canary_error()]] - `references` [EXTRACTED]
+- [[test_pipeline_owner_exempt_from_fail_closed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_589
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

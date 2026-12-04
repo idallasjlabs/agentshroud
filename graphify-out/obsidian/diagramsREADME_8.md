@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
+source_file: "docs/diagrams/README.md"
 type: "document"
-community: "Community 1146"
-location: "L53"
+community: "AgentShroud — Diagram Library"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1146
+  - community/AgentShroud__Diagram_Library
 ---
 
 # diagrams/README.md
 
 ## Connections
-- [[Output Format_93]] - `contains` [EXTRACTED]
+- [[AgentShroud — Diagram Library]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1146
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Diagram_Library

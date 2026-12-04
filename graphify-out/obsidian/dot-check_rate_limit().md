@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "PermissionCheck"
+community: "MCPPermissionManager"
 location: "L562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/MCPPermissionManager
 ---
 
 # .check_rate_limit()
@@ -18,4 +18,4 @@ tags:
 - [[PermissionCheck]] - `calls` [EXTRACTED]
 - [[RateLimitEntry]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionCheck
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

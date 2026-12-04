@@ -16,6 +16,6 @@ tags:
 - [[ContextAttack]] - `calls` [EXTRACTED]
 - [[ContextGuard]] - `method` [EXTRACTED]
 - [[Detect rapid context window filling.]] - `rationale_for` [EXTRACTED]
-- [[SessionContext]] - `references` [EXTRACTED]
+- [[SessionContext_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContextGuard

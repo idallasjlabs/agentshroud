@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/instruction_envelope.py"
+source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L52"
+community: "GroupApprovalRouter"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/GroupApprovalRouter
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `method` [EXTRACTED]
+- [[Any_81]] - `references` [EXTRACTED]
+- [[GroupApprovalRouter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

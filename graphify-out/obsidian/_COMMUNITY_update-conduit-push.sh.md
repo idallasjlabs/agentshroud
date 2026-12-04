@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[die()_3]] - code - scripts/update-conduit-push.sh
+- [[die()]] - code - scripts/update-conduit-push.sh
 - [[install_ref()]] - code - scripts/update-conduit-push.sh
 - [[installed_ref()]] - code - scripts/update-conduit-push.sh
 - [[installed_status()]] - code - scripts/update-conduit-push.sh
@@ -18,7 +18,7 @@ members: 13
 - [[pulse_state()]] - code - scripts/update-conduit-push.sh
 - [[restart_and_wait()]] - code - scripts/update-conduit-push.sh
 - [[rollback()_1]] - code - scripts/update-conduit-push.sh
-- [[say()_1]] - code - scripts/update-conduit-push.sh
+- [[say()]] - code - scripts/update-conduit-push.sh
 - [[update-conduit-push.sh]] - code - scripts/update-conduit-push.sh
 - [[update-conduit-push.sh script]] - code - scripts/update-conduit-push.sh
 

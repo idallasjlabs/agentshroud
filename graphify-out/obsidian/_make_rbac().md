@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/tests/test_privacy_policy.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 70"
-location: "L26"
+community: "ToolACLEnforcer"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/ToolACLEnforcer
 ---
 
 # _make_rbac()
 
 ## Connections
-- [[.test_collaborator_allowed_shared_service()]] - `calls` [EXTRACTED]
-- [[.test_group_member_allowed_group_only_service()]] - `calls` [EXTRACTED]
-- [[.test_non_group_member_blocked_from_group_only_service()]] - `calls` [EXTRACTED]
+- [[dot-test_group_allowlist_grants_extra_tool()]] - `calls` [EXTRACTED]
+- [[dot-test_project_allowed_tools_grant_access()]] - `calls` [EXTRACTED]
 - [[RBACConfig]] - `calls` [EXTRACTED]
 - [[Role]] - `uses` [INFERRED]
-- [[TeamsConfig]] - `calls` [EXTRACTED]
+- [[TeamsConfig]] - `uses` [INFERRED]
 - [[rbac()]] - `calls` [EXTRACTED]
-- [[test_privacy_policy.py]] - `contains` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

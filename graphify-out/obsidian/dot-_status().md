@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "EdgeCallPipeline"
+community: "call_pipeline.py"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/call_pipelinepy
 ---
 
 # ._status()
@@ -16,4 +16,4 @@ tags:
 - [[dot-request()_1]] - `calls` [EXTRACTED]
 - [[EdgeApprovals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

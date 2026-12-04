@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/runtime/config.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "api.py"
-location: "L57"
+community: "AgentRegistry"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/AgentRegistry
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_from_dict()]] - `calls` [EXTRACTED]
-- [[Load from a config dictionary (e.g. from YAML).]] - `rationale_for` [EXTRACTED]
-- [[RuntimeConfig]] - `method` [EXTRACTED]
+- [[dot-test_serialization()]] - `calls` [EXTRACTED]
+- [[dot-test_serialization_roundtrip()]] - `calls` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
+- [[ContainerConfig]] - `calls` [EXTRACTED]
+- [[Deserialize registry from dict.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

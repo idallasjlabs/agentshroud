@@ -1,16 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1986"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1986
+  - community/AgentTarget
 ---
 
 # asyncio
 
 ## Connections
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - `references` [EXTRACTED]
+- [[test_generic_target_returns_json_as_is()]] - `references` [EXTRACTED]
+- [[test_generic_target_sends_content_body()]] - `references` [EXTRACTED]
+- [[test_openai_empty_choices_raises_forward_error()]] - `references` [EXTRACTED]
+- [[test_openai_malformed_response_raises_forward_error()]] - `references` [EXTRACTED]
+- [[test_openai_payload_includes_model()]] - `references` [EXTRACTED]
+- [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
+- [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1986
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 68"
-location: "L116"
+community: "test_edge_service_routes.py"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/test_edge_service_routespy
 ---
 
 # __aenter__()
 
 ## Connections
-- [[.test_get_wss_url_returns_url_on_success()]] - `contains` [EXTRACTED]
+- [[test_telegram_send_posts_card()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L1517"
+community: "ApprovalRequest"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/ApprovalRequest
 ---
 
 # .get_pending()
 
 ## Connections
-- [[_FakeDecideQueue]] - `method` [EXTRACTED]
+- [[dot-_expire_stale()]] - `calls` [EXTRACTED]
+- [[ApprovalQueue]] - `method` [EXTRACTED]
+- [[ApprovalQueueItem]] - `references` [EXTRACTED]
+- [[Get all pending (not expired, not decided) items First expires any stale items.…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

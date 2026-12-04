@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/cross_bot_trust_ledger.py"
+source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "test_cross_bot_trust_ledger.py"
-location: "L148"
+community: "SSHProxy"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cross_bot_trust_ledgerpy
+  - community/SSHProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
-- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
+- [[SSHConfig]] - `references` [EXTRACTED]
+- [[SSHProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cross_bot_trust_ledgerpy
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

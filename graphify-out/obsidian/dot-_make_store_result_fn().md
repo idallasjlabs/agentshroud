@@ -19,6 +19,6 @@ tags:
 - [[dot-test_legacy_trivy_key_present()]] - `calls` [EXTRACTED]
 - [[Reproduce the _store_result closure from lifespan.py.]] - `rationale_for` [EXTRACTED]
 - [[TestStartupScannerKeying]] - `method` [EXTRACTED]
-- [[_store_result()]] - `indirect_call` [INFERRED]
+- [[_store_result()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestStartupScannerKeying

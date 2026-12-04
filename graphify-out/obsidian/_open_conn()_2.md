@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 1168"
+community: "test_http_proxy_coverage.py"
 location: "L459"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1168
+  - community/test_http_proxy_coveragepy
 ---
 
 # _open_conn()
@@ -15,4 +15,4 @@ tags:
 - [[_CloseRaisesTargetWriter]] - `calls` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1168
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "Community 206"
+community: "test_cli_coverage.py"
 location: "L679"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_206
+  - community/test_cli_coveragepy
 ---
 
 # _FakeConnect
 
 ## Connections
-- [[.__aenter__()_4]] - `method` [EXTRACTED]
-- [[.__aexit__()_4]] - `method` [EXTRACTED]
-- [[.__call__()_6]] - `method` [EXTRACTED]
-- [[.__init__()_118]] - `method` [EXTRACTED]
+- [[dot-__aenter__()_5]] - `method` [EXTRACTED]
+- [[dot-__aexit__()_5]] - `method` [EXTRACTED]
+- [[dot-__call__()_7]] - `method` [EXTRACTED]
+- [[dot-__init__()_79]] - `method` [EXTRACTED]
 - [[_install_fake_websockets()]] - `calls` [EXTRACTED]
 - [[test_cli_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_206
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

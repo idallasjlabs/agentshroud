@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/env_guard.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "deep_security_test"
-location: "L36"
+community: "test_mcp_proxy_coverage.py"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/test_mcp_proxy_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvironmentGuard]] - `method` [EXTRACTED]
+- [[Exception_1]] - `references` [EXTRACTED]
+- [[FakeConn]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxy_coveragepy

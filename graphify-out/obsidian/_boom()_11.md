@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 9"
-location: "L1925"
+community: "test_voice_gateway.py"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/test_voice_gatewaypy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_scanners_aggregate_error()]] - `contains` [EXTRACTED]
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

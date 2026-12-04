@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L407"
+community: "MiddlewareManager"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/MiddlewareManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_138]] - `calls` [EXTRACTED]
-- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[ApprovalHardening]] - `method` [EXTRACTED]
+- [[ApprovalHardeningConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "EdgeCallPipeline"
-location: "L108"
+community: "test_edge_e2e_sdk.py"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_122]] - `calls` [EXTRACTED]
-- [[_Denied]] - `method` [EXTRACTED]
+- [[Facade_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

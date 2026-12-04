@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-_emit_quarantine_event()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
 - [[dot-_filter_outbound_multipart()]] - `calls` [EXTRACTED]
 - [[dot-_handle_outbound_tool_calls()]] - `calls` [EXTRACTED]
 - [[dot-_scan_outbound_text()]] - `calls` [EXTRACTED]
 - [[Persist blocked outbound messages for admin review.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[_app_state()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_filter_outbound

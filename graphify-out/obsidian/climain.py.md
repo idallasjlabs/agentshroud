@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 72"
+community: "cli/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/cli/mainpy
 ---
 
 # cli/main.py
@@ -22,38 +22,38 @@ tags:
 - [[_print_table()]] - `contains` [EXTRACTED]
 - [[_tail_ws()]] - `contains` [EXTRACTED]
 - [[add()_1]] - `contains` [EXTRACTED]
-- [[add_collaborator()_1]] - `contains` [EXTRACTED]
-- [[add_group_member()_1]] - `contains` [EXTRACTED]
+- [[add_collaborator()]] - `contains` [EXTRACTED]
+- [[add_group_member()]] - `contains` [EXTRACTED]
 - [[agentshroud-soc — Python CLI for the AgentShroud SOC Shared Command Layer.…]] - `rationale_for` [EXTRACTED]
 - [[approve()_3]] - `contains` [EXTRACTED]
 - [[cli()]] - `contains` [EXTRACTED]
 - [[client.py]] - `imports_from` [EXTRACTED]
 - [[deny()_3]] - `contains` [EXTRACTED]
 - [[edge()_2]] - `contains` [EXTRACTED]
-- [[edge_enroll()_1]] - `contains` [EXTRACTED]
-- [[edge_kill()_1]] - `contains` [EXTRACTED]
+- [[edge_enroll()]] - `contains` [EXTRACTED]
+- [[edge_kill()]] - `contains` [EXTRACTED]
 - [[edge_status()]] - `contains` [EXTRACTED]
-- [[edge_unkill()_1]] - `contains` [EXTRACTED]
+- [[edge_unkill()]] - `contains` [EXTRACTED]
 - [[freeze()]] - `contains` [EXTRACTED]
 - [[get()]] - `contains` [EXTRACTED]
 - [[get_correlation()]] - `contains` [EXTRACTED]
-- [[get_egress_pending()_1]] - `contains` [EXTRACTED]
+- [[get_egress_pending()]] - `contains` [EXTRACTED]
 - [[get_events()]] - `contains` [EXTRACTED]
 - [[get_groups()]] - `contains` [EXTRACTED]
-- [[get_health()_1]] - `contains` [EXTRACTED]
-- [[get_logs()_2]] - `contains` [EXTRACTED]
+- [[get_health()]] - `contains` [EXTRACTED]
+- [[get_logs()_1]] - `contains` [EXTRACTED]
 - [[get_risk()]] - `contains` [EXTRACTED]
 - [[get_services()]] - `contains` [EXTRACTED]
 - [[get_users()]] - `contains` [EXTRACTED]
-- [[main()_19]] - `contains` [EXTRACTED]
+- [[main()_20]] - `contains` [EXTRACTED]
 - [[restart()]] - `contains` [EXTRACTED]
-- [[restart_service()_3]] - `contains` [EXTRACTED]
+- [[restart_service()_1]] - `contains` [EXTRACTED]
 - [[scan()_3]] - `contains` [EXTRACTED]
 - [[set()]] - `contains` [EXTRACTED]
 - [[set_mode()_1]] - `contains` [EXTRACTED]
 - [[stop()]] - `contains` [EXTRACTED]
-- [[stop_service()_3]] - `contains` [EXTRACTED]
+- [[stop_service()_1]] - `contains` [EXTRACTED]
 - [[tail()_1]] - `contains` [EXTRACTED]
 - [[test_cli_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

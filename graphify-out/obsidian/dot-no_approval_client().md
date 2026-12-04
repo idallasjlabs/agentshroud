@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "SSHProxy"
+community: "GatewayConfig"
 location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/GatewayConfig
 ---
 
 # .no_approval_client()
@@ -28,4 +28,4 @@ tags:
 - [[app()]] - `indirect_call` [INFERRED]
 - [[fixture_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

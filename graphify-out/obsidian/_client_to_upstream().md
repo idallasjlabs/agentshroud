@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 244"
+community: "hermes_dashboard_ws_proxy"
 location: "L4960"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_244
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # _client_to_upstream()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermes_dashboard_ws_proxy()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_244
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

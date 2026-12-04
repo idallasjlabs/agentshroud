@@ -1,21 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 664"
+community: "test_canary.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/test_canarypy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_audit_store_initialize_is_idempotent()]] - `references` [EXTRACTED]
-- [[test_decide_persists()]] - `references` [EXTRACTED]
-- [[test_expired_items_on_reload()]] - `references` [EXTRACTED]
-- [[test_initialize_is_idempotent()_1]] - `references` [EXTRACTED]
-- [[test_persist_and_reload()]] - `references` [EXTRACTED]
-- [[test_store_survives_restart()]] - `references` [EXTRACTED]
+- [[test_canary_fails_without_pipeline()]] - `references` [EXTRACTED]
+- [[test_canary_message_contains_fake_pii()]] - `references` [EXTRACTED]
+- [[test_canary_passes_with_pipeline()]] - `references` [EXTRACTED]
+- [[test_canary_result_serialization()]] - `references` [EXTRACTED]
+- [[test_canary_verifies_audit_chain()]] - `references` [EXTRACTED]
+- [[test_canary_verifies_pii_stripping()]] - `references` [EXTRACTED]
+- [[test_canary_with_healthy_forwarder()]] - `references` [EXTRACTED]
+- [[test_canary_with_unhealthy_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

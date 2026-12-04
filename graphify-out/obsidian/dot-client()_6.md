@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_skill_guard.py"
+source_file: "gateway/tests/test_api_contract.py"
 type: "code"
-community: "test_skill_guard.py"
-location: "L360"
+community: "TestOpenAPIContract"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_skill_guardpy
+  - community/TestOpenAPIContract
 ---
 
 # .client()
 
 ## Connections
-- [[TestClient_1]] - `references` [EXTRACTED]
-- [[TestReloadIntegration]] - `method` [EXTRACTED]
-- [[fixture_81]] - `references` [EXTRACTED]
+- [[Create a FastAPI test client.]] - `rationale_for` [EXTRACTED]
+- [[TestOpenAPIContract]] - `method` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_125]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

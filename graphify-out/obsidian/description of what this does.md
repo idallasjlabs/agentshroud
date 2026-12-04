@@ -1,21 +1,21 @@
 ---
 source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Community 1057"
+community: "Athena — Knowledge Distiller"
 location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1057
+  - community/Athena__Knowledge_Distiller
 ---
 
 # <description of what this does>
 
 ## Connections
-- [[.agentsagentsathena]] - `contains` [EXTRACTED]
-- [[Quality Checklist_10]] - `contains` [EXTRACTED]
-- [[System Prompt_4]] - `contains` [EXTRACTED]
-- [[User Prompt Template_3]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsathena]] - `contains` [EXTRACTED]
+- [[Quality Checklist]] - `contains` [EXTRACTED]
+- [[System Prompt]] - `contains` [EXTRACTED]
+- [[User Prompt Template]] - `contains` [EXTRACTED]
 - [[cheatsheet]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1057
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

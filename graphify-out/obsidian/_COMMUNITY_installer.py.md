@@ -20,12 +20,12 @@ members: 42
 - [[dot-test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
 - [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
 - [[AgentShroud Web Installer — Step-by-step installation wizard.]] - rationale - gateway/web/installer.py
-- [[BaseModel_4]] - code
+- [[BaseModel_7]] - code
 - [[Check system prerequisites for installation.]] - rationale - gateway/web/installer.py
 - [[Get available runtimes with recommendations.]] - rationale - gateway/web/installer.py
 - [[InstallConfig]] - code - gateway/web/installer.py
 - [[PrerequisiteCheck]] - code - gateway/web/installer.py
-- [[Request_3]] - code
+- [[Request_7]] - code
 - [[Return a comparison dict {feature_name {runtime supported}}.]] - rationale - gateway/runtime/security.py
 - [[Return features NOT available for a given runtime.]] - rationale - gateway/runtime/security.py
 - [[Return features available for a given runtime.]] - rationale - gateway/runtime/security.py
@@ -38,16 +38,16 @@ members: 42
 - [[Validate runtime name to prevent attribute access injection.]] - rationale - gateway/runtime/security.py
 - [[_validate_runtime()]] - code - gateway/runtime/security.py
 - [[check_prerequisites()]] - code - gateway/web/installer.py
-- [[get_4]] - code
+- [[get_6]] - code
 - [[get_features_for_runtime()]] - code - gateway/runtime/security.py
 - [[get_missing_features()]] - code - gateway/runtime/security.py
 - [[get_runtimes()]] - code - gateway/web/installer.py
 - [[get_security_comparison()]] - code - gateway/runtime/security.py
 - [[get_security_options()]] - code - gateway/runtime/security.py
-- [[installer.py]] - code - gateway/web/installer.py
+- [[installer.py_2]] - code - gateway/web/installer.py
 - [[installer_page()]] - code - gateway/web/installer.py
-- [[post_2]] - code
-- [[security.py_2]] - code - gateway/runtime/security.py
+- [[post_5]] - code
+- [[security.py]] - code - gateway/runtime/security.py
 - [[start_install()]] - code - gateway/web/installer.py
 - [[warn_missing_features()]] - code - gateway/runtime/security.py
 
@@ -59,15 +59,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_patch]]
 - 7 edges to [[_COMMUNITY_api.py]]
+- 6 edges to [[_COMMUNITY_test_runtime_engines.py]]
+- 3 edges to [[_COMMUNITY_patch]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_management.py]]
 - 1 edge to [[_COMMUNITY_DockerEngine]]
+- 1 edge to [[_COMMUNITY_pydantic]]
 
 ## Top bridge nodes
-- [[installer.py]] - degree 13, connects to 4 communities
+- [[installer.py_2]] - degree 13, connects to 4 communities
 - [[get_security_comparison()]] - degree 9, connects to 2 communities
 - [[warn_missing_features()]] - degree 9, connects to 2 communities
 - [[TestSecurityFeatures]] - degree 11, connects to 1 community
-- [[security.py_2]] - degree 9, connects to 1 community
+- [[security.py]] - degree 9, connects to 1 community

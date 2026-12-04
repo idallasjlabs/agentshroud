@@ -1,28 +1,17 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/report_store.py"
 type: "code"
-community: "EgressEvent"
-location: "L155"
+community: "ReportStore"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/ReportStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `calls` [EXTRACTED]
-- [[DNSFilter]] - `calls` [EXTRACTED]
-- [[DNSFilterConfig]] - `calls` [EXTRACTED]
-- [[EgressMonitor]] - `calls` [EXTRACTED]
-- [[EgressMonitorConfig]] - `calls` [EXTRACTED]
-- [[NetworkValidator]] - `calls` [EXTRACTED]
-- [[OAuthSecurityValidator]] - `calls` [EXTRACTED]
-- [[RateLimiter_1]] - `calls` [EXTRACTED]
-- [[URLAnalyzer]] - `references` [EXTRACTED]
-- [[WebContentScanner]] - `references` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
-- [[WebProxyConfig]] - `references` [EXTRACTED]
+- [[ReportStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/ReportStore

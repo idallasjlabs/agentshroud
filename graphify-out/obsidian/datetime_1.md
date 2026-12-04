@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1186"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1186
+  - community/EnvelopeSigner
 ---
 
 # datetime
 
 ## Connections
-- [[_parse_since()]] - `references` [EXTRACTED]
-- [[_report_date()]] - `references` [EXTRACTED]
-- [[export-email-reports.py]] - `imports_from` [EXTRACTED]
-- [[export_bot()]] - `references` [EXTRACTED]
+- [[dot-__init__()_31]] - `references` [EXTRACTED]
+- [[facades.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1186
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

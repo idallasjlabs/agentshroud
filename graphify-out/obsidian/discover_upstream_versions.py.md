@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 48"
+community: "discover_upstream_versions.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/discover_upstream_versionspy
 ---
 
 # discover_upstream_versions.py
@@ -26,11 +26,11 @@ tags:
 - [[fetch_dockerhub_tags()]] - `contains` [EXTRACTED]
 - [[fetch_npm_versions()]] - `contains` [EXTRACTED]
 - [[is_stable()]] - `contains` [EXTRACTED]
-- [[main()_27]] - `contains` [EXTRACTED]
+- [[main()_28]] - `contains` [EXTRACTED]
 - [[pick_latest_hermes_tag()]] - `contains` [EXTRACTED]
 - [[pick_latest_stable()]] - `contains` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `imports_from` [EXTRACTED]
 - [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-27-20260927-0800]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

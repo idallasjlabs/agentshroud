@@ -12,7 +12,7 @@ tags:
 # ._detect_tunneling()
 
 ## Connections
-- [[dot-check()_1]] - `calls` [EXTRACTED]
+- [[dot-check()_4]] - `calls` [EXTRACTED]
 - [[dot-shannon_entropy()]] - `calls` [EXTRACTED]
 - [[DNSFilter]] - `method` [EXTRACTED]
 - [[TunnelingPattern]] - `calls` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 1032"
+community: "test_soc_edge.py"
 location: "L567"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1032
+  - community/test_soc_edgepy
 ---
 
 # _lost_write()
 
 ## Connections
-- [[.test_kill_write_that_did_not_land_is_500()]] - `indirect_call` [INFERRED]
-- [[.test_unkill_write_that_did_not_land_is_500()]] - `indirect_call` [INFERRED]
+- [[dot-test_kill_write_that_did_not_land_is_500()]] - `indirect_call` [INFERRED]
+- [[dot-test_unkill_write_that_did_not_land_is_500()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1032
+#graphify/code #graphify/INFERRED #community/test_soc_edgepy

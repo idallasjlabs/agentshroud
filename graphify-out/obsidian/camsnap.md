@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/camsnap/SKILL.md"
 type: "document"
-community: "Community 1816"
+community: "camsnap/SKILL.md"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1816
+  - community/camsnap/SKILLmd
 ---
 
 # camsnap
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[camsnapSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1816
+#graphify/document #graphify/EXTRACTED #community/camsnap/SKILLmd

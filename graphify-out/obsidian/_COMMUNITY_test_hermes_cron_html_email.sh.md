@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[check()_12]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
+- [[check()_11]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
 - [[test_hermes_cron_html_email.sh]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
 - [[test_hermes_cron_html_email.sh script]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
 

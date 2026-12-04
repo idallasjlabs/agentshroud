@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 269"
+community: "_FakeStreamResponse"
 location: "L340"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_269
+  - community/_FakeStreamResponse
 ---
 
 # _fake_stream()
 
 ## Connections
-- [[._patch_stream()]] - `indirect_call` [INFERRED]
+- [[dot-_patch_stream()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_269
+#graphify/code #graphify/INFERRED #community/_FakeStreamResponse

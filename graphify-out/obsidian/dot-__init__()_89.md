@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/security/shared_memory.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "UserSessionManager"
-location: "L57"
+community: "call_pipeline.py"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/call_pipelinepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[SharedMemoryManager]] - `method` [EXTRACTED]
+- [[dot-__init__()_88]] - `calls` [EXTRACTED]
+- [[EdgeCallPipeline]] - `method` [EXTRACTED]
+- [[EdgeDeps]] - `references` [EXTRACTED]
+- [[_Window]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

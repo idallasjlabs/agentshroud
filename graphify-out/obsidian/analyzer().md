@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_url_analyzer.py"
 type: "code"
-community: "Community 1248"
+community: "URLAnalyzer"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1248
+  - community/URLAnalyzer
 ---
 
 # analyzer()
 
 ## Connections
 - [[URLAnalyzer]] - `uses` [INFERRED]
-- [[fixture_14]] - `references` [EXTRACTED]
+- [[fixture_13]] - `references` [EXTRACTED]
 - [[test_url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1248
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

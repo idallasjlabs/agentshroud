@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sre_5]] - document - .github/agents/i-sre.agent.md
+- [[Skill sre_4]] - document - .github/agents/i-sre.agent.md
 - [[i-sre.agent]] - document - .github/agents/i-sre.agent.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/ingest_api/router.py"
+source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "AgentTarget"
-location: "L389"
+community: "PodmanEngine"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/PodmanEngine
 ---
 
 # .health_check()
 
 ## Connections
-- [[AgentTarget]] - `references` [EXTRACTED]
-- [[Any_58]] - `references` [EXTRACTED]
-- [[Check health of one or all agent targets Args target Specific target to…]] - `rationale_for` [EXTRACTED]
-- [[MultiAgentRouter]] - `method` [EXTRACTED]
+- [[dot-_cmd()_1]] - `calls` [EXTRACTED]
+- [[PodmanEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/PodmanEngine

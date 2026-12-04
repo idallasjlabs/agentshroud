@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "Community 968"
+community: "asb"
 location: "L651"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_968
+  - community/asb
 ---
 
 # _deployment_setup()
@@ -15,4 +15,4 @@ tags:
 - [[asb]] - `defines` [EXTRACTED]
 - [[asb script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_968
+#graphify/code #graphify/EXTRACTED #community/asb

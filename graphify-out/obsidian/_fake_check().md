@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 50"
+community: "asyncio"
 location: "L789"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_50
+  - community/asyncio
 ---
 
 # _fake_check()
 
 ## Connections
-- [[.test_check_scoped_to_agent_registry_and_repo()]] - `indirect_call` [INFERRED]
+- [[dot-test_check_scoped_to_agent_registry_and_repo()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_50
+#graphify/code #graphify/INFERRED #community/asyncio

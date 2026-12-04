@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "DelegationManager"
 location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/DelegationManager
 ---
 
 # ._load()
 
 ## Connections
-- [[dot-__init__()_6]] - `calls` [EXTRACTED]
-- [[dot-from_dict()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_2]] - `calls` [EXTRACTED]
 - [[DelegationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

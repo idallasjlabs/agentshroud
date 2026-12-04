@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-ci.md
 
 ## Connections
-- [[Skill ci_1]] - `contains` [EXTRACTED]
+- [[Skill ci_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-cimd

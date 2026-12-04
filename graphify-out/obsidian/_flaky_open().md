@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 1168"
+community: "test_http_proxy_coverage.py"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1168
+  - community/test_http_proxy_coveragepy
 ---
 
 # _flaky_open()
@@ -15,4 +15,4 @@ tags:
 - [[_DummyTargetWriter]] - `calls` [EXTRACTED]
 - [[test_tunnel_retries_then_succeeds()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1168
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

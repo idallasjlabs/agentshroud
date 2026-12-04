@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_cron_state_monitor.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L54"
+community: "test_citation_verifier.py"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/test_citation_verifierpy
 ---
 
 # .__call__()
 
 ## Connections
-- [[_DispatchSpy]] - `method` [EXTRACTED]
+- [[FetchOutcome]] - `calls` [EXTRACTED]
+- [[_FakeFetcher_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/test_citation_verifierpy

@@ -12,7 +12,7 @@ tags:
 # .list_clients()
 
 ## Connections
-- [[Any_64]] - `references` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

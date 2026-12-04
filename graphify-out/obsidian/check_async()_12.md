@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 4"
-location: "L6600"
+community: ".test_raw_web_fetch_json_non_standard_port_does_not_queue_approval"
+location: "L3335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/test_raw_web_fetch_json_non_standard_port_does_not_queue_approval
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_malformed_hyphen_domain_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_non_standard_port_does_not_queue_approval

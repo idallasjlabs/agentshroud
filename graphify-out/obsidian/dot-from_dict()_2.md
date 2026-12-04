@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/privacy_policy.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "PrivacyPolicyEnforcer"
-location: "L57"
+community: "Delegation"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/Delegation
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-from_dict()_1]] - `calls` [EXTRACTED]
-- [[ServicePolicy]] - `method` [EXTRACTED]
-- [[ServicePrivacy]] - `calls` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-test_delegation_to_dict_and_back()]] - `calls` [EXTRACTED]
+- [[Delegation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/Delegation

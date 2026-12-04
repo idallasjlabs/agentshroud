@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 177"
+community: "export-email-reports.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/export-email-reportspy
 ---
 
 # datetime
 
 ## Connections
-- [[falco_monitor.py]] - `imports_from` [EXTRACTED]
-- [[read_alerts()]] - `references` [EXTRACTED]
+- [[_parse_since()]] - `references` [EXTRACTED]
+- [[_report_date()]] - `references` [EXTRACTED]
+- [[export-email-reports.py]] - `imports_from` [EXTRACTED]
+- [[export_bot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/export-email-reportspy

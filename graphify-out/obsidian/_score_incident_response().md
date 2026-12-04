@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 233"
+community: "test_scanner_integration.py"
 location: "L1244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/test_scanner_integrationpy
 ---
 
 # _score_incident_response()
 
 ## Connections
-- [[.test_one_when_no_tools()]] - `calls` [EXTRACTED]
-- [[.test_three_when_both_running()]] - `calls` [EXTRACTED]
-- [[.test_two_when_falco_running()]] - `calls` [EXTRACTED]
-- [[Any_65]] - `references` [EXTRACTED]
+- [[dot-test_one_when_no_tools()]] - `calls` [EXTRACTED]
+- [[dot-test_three_when_both_running()]] - `calls` [EXTRACTED]
+- [[dot-test_two_when_falco_running()]] - `calls` [EXTRACTED]
+- [[Any_34]] - `references` [EXTRACTED]
 - [[Score domain 12 Incident Response (0-5). 1=SOC exists, 2=Falco running,…]] - `rationale_for` [EXTRACTED]
 - [[_app_state_has()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 - [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

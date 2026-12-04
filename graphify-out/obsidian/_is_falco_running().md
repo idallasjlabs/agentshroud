@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1400"
+community: "scanner_integration.py"
 location: "L654"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1400
+  - community/scanner_integrationpy
 ---
 
 # _is_falco_running()
@@ -16,4 +16,4 @@ tags:
 - [[get_falco_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1400
+#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

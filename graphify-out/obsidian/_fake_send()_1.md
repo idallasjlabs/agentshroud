@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 50"
-location: "L962"
+community: ".test_collaborator_web_access_imperative_with_url_queues_owner_approval"
+location: "L1905"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_50
+  - graphify/INFERRED
+  - community/test_collaborator_web_access_imperative_with_url_queues_owner_approval
 ---
 
 # _fake_send()
 
 ## Connections
-- [[.test_all_agents_uses_per_agent_token_when_provided()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - `indirect_call` [INFERRED]
+- [[dot-test_collaborator_web_access_request_queues_owner_approval_and_pending_notice()]] - `indirect_call` [INFERRED]
+- [[dot-test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/INFERRED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

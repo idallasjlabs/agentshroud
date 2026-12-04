@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/telegram_egress_notify.py"
+source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "EgressTelegramNotifier"
-location: "L207"
+community: "ingest_api/config.py"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressTelegramNotifier
+  - community/ingest_api/configpy
 ---
 
 # .handle_callback()
 
 ## Connections
-- [[EgressTelegramNotifier]] - `method` [EXTRACTED]
-- [[Process inline button callback. Returns action result. Actions allow_1h,…]] - `rationale_for` [EXTRACTED]
+- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[Telegram inline-button handler. Returns the toast text to show.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

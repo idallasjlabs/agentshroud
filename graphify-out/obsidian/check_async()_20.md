@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 4"
-location: "L6178"
+community: ".test_raw_web_fetch_json_invalid_host_does_not_queue_approval"
+location: "L2844"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/test_raw_web_fetch_json_invalid_host_does_not_queue_approval
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_percent_encoded_control_url_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_invalid_host_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_invalid_host_does_not_queue_approval

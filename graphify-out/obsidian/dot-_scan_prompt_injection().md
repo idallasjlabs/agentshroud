@@ -12,7 +12,7 @@ tags:
 # ._scan_prompt_injection()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[ContentFinding]] - `calls` [EXTRACTED]
 - [[Scan for prompt injection patterns.]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_2]] - `references` [EXTRACTED]

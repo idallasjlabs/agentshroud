@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "Community 239"
+community: "apply-patches.js"
 location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/apply-patchesjs
 ---
 
 # _is_global_full_access
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[apply-patches.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/apply-patchesjs

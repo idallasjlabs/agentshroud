@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 18"
+community: "lifespan.py"
 location: "L280"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_18
+  - community/lifespanpy
 ---
 
 # _report_sanitize()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lifespan()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_18
+#graphify/code #graphify/INFERRED #community/lifespanpy

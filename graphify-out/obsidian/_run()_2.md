@@ -1,24 +1,19 @@
 ---
-source_file: "gateway/tests/test_canary_deploy.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 946"
-location: "L18"
+community: "test_edge_service_routes.py"
+location: "L2833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_946
+  - community/test_edge_service_routespy
 ---
 
 # _run()
 
 ## Connections
-- [[.test_dry_run_allowed_for_any_user()]] - `calls` [EXTRACTED]
-- [[.test_dry_run_changes_nothing_and_previews_actions()]] - `calls` [EXTRACTED]
-- [[.test_dry_run_targets_green_ports_not_blue()]] - `calls` [EXTRACTED]
-- [[.test_refuses_when_not_green_user()]] - `calls` [EXTRACTED]
-- [[.test_tag_fetch_uses_force()]] - `calls` [EXTRACTED]
-- [[.test_unknown_arg_rejected()]] - `calls` [EXTRACTED]
-- [[test_canary_deploy.py]] - `contains` [EXTRACTED]
-- [[test_help_prints_usage()]] - `calls` [EXTRACTED]
+- [[dot-_token()]] - `indirect_call` [INFERRED]
+- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[trigger_cve_report()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_946
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_dashboard_endpoints.py"
+source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "Community 46"
-location: "L37"
+community: "GatewayConfig"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/GatewayConfig
 ---
 
 # auth_headers()
 
 ## Connections
-- [[fixture_133]] - `references` [EXTRACTED]
-- [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
+- [[fixture_61]] - `references` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

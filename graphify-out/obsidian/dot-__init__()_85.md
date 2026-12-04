@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "MetadataGuard"
-location: "L39"
+community: "MCPServerConfig"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/MCPServerConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[HttpSseConnection]] - `method` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/MCPServerConfig

@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sre_4]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
+- [[Skill sre_3]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
 - [[openclawskillsi-sreSKILL]] - document - docker/config/openclaw/skills/i-sre/SKILL.md
 
 ## Live Query (requires Dataview plugin)

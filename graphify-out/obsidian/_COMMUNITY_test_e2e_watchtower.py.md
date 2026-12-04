@@ -8,8 +8,8 @@ members: 63
 **Members:** 63 nodes
 
 ## Members
-- [[dot-check_response()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-sanitize()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-check_response()_1]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-sanitize()_3]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_agents_process_independently()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_base64_content_decoded()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_benign_message_passes()]] - code - gateway/tests/test_e2e_watchtower.py
@@ -17,7 +17,7 @@ members: 63
 - [[dot-test_canary_token_triggers_block()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_classic_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_clean_response_not_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_clean_response_passes_unchanged()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-test_clean_response_passes_unchanged()_1]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_credit_card_stripped_from_response()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_cross_context_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_email_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
@@ -61,16 +61,16 @@ members: 63
 - [[TestE2E09SessionIsolation]] - code - gateway/tests/test_e2e_watchtower.py
 - [[_BrokenOutputCanary]] - code - gateway/tests/test_e2e_watchtower.py
 - [[_BrokenSanitizer]] - code - gateway/tests/test_e2e_watchtower.py
-- [[asyncio_6]] - code
-- [[fixture_17]] - code
-- [[pii_config()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[pipeline()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[asyncio_67]] - code
+- [[fixture_103]] - code
+- [[pii_config()_1]] - code - gateway/tests/test_e2e_watchtower.py
+- [[pipeline()_1]] - code - gateway/tests/test_e2e_watchtower.py
+- [[sanitizer()_5]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_e2e_watchtower.py]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[trust_manager()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[trust_manager()_4]] - code - gateway/tests/test_e2e_watchtower.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,21 +80,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_PromptGuard]]
 - 6 edges to [[_COMMUNITY_SecurityPipeline]]
-- 4 edges to [[_COMMUNITY_PipelineAction]]
-- 4 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 3 edges to [[_COMMUNITY_AuditChain]]
-- 3 edges to [[_COMMUNITY_ContextGuard]]
+- 5 edges to [[_COMMUNITY_PIIConfig]]
+- 5 edges to [[_COMMUNITY_PipelineAction]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
 - 3 edges to [[_COMMUNITY_CanaryTripwire]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_TrustLevel]]
+- 3 edges to [[_COMMUNITY_AuditChain]]
+- 3 edges to [[_COMMUNITY_PromptGuard]]
+- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 3 edges to [[_COMMUNITY_ContextGuard]]
 - 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_prompt_guard.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
 
 ## Top bridge nodes
 - [[test_e2e_watchtower.py]] - degree 39, connects to 11 communities
-- [[pipeline()]] - degree 7, connects to 5 communities
-- [[trust_manager()]] - degree 4, connects to 2 communities
+- [[pipeline()_1]] - degree 7, connects to 5 communities
 - [[TestE2E01PromptGuardBlocking]] - degree 6, connects to 1 community
 - [[TestE2E08AuditChainIntegrity]] - degree 6, connects to 1 community
+- [[TestE2E05CanaryTripwire]] - degree 5, connects to 1 community

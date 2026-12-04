@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "soc/router.py"
-location: "L159"
+community: ".get_role"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/get_role
 ---
 
 # .is_owner()
 
 ## Connections
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[dot-get_role()]] - `calls` [EXTRACTED]
+- [[GroupRoleResolver]] - `method` [EXTRACTED]
+- [[Return True if user_id is the owner in group_chat_id.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/get_role

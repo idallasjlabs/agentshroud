@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_key_rotation.py"
+source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "TestKeyRotationWorkflow"
-location: "L30"
+community: "SharedMemoryManager"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotationWorkflow
+  - community/SharedMemoryManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[MockValidator]] - `method` [EXTRACTED]
+- [[SharedMemoryManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotationWorkflow
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

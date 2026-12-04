@@ -15,7 +15,7 @@ tags:
 - [[dot-_active_bot_id()]] - `calls` [EXTRACTED]
 - [[dot-_build_ack_only_updates()]] - `calls` [EXTRACTED]
 - [[dot-_filter_inbound_updates()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
 - [[dot-_forward_file_download()]] - `calls` [EXTRACTED]
 - [[dot-_forward_to_telegram()]] - `calls` [EXTRACTED]
 - [[dot-_is_suppressed_outbound_payload()]] - `calls` [EXTRACTED]
@@ -27,6 +27,6 @@ tags:
 - [[dot-proxy_request()]] - `calls` [EXTRACTED]
 - [[Proxy a single Telegram API request. For getUpdates responses scan each…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[_app_state()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

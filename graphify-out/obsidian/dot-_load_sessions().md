@@ -12,9 +12,9 @@ tags:
 # ._load_sessions()
 
 ## Connections
-- [[dot-__init__()_88]] - `calls` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[dot-_session_key()]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
 - [[Load existing sessions from metadata file. Handles both the new…]] - `rationale_for` [EXTRACTED]
 - [[UserSessionManager]] - `method` [EXTRACTED]
 

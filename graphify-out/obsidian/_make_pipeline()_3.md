@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "Community 176"
+community: "DataExfilVolumeGuard"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/DataExfilVolumeGuard
 ---
 
 # _make_pipeline()
@@ -19,4 +19,4 @@ tags:
 - [[test_pipeline_blocks_and_downstream_not_reached()_1]] - `calls` [EXTRACTED]
 - [[test_pipeline_fail_closed_for_non_owner_on_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

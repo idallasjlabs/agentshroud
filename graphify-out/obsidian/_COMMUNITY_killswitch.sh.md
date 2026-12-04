@@ -11,7 +11,7 @@ members: 4
 - [[confirm()]] - code - docker/scripts/killswitch.sh
 - [[killswitch.sh]] - code - docker/scripts/killswitch.sh
 - [[killswitch.sh script]] - code - docker/scripts/killswitch.sh
-- [[usage()_3]] - code - docker/scripts/killswitch.sh
+- [[usage()_4]] - code - docker/scripts/killswitch.sh
 
 ## Live Query (requires Dataview plugin)
 

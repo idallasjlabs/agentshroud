@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "Community 662"
+community: "CollaboratorActivityTracker"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/CollaboratorActivityTracker
 ---
 
 # collaborator_tracker.py
@@ -18,4 +18,4 @@ tags:
 - [[test_collaborator_tracker.py]] - `imports_from` [EXTRACTED]
 - [[test_lifespan_prune.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_662
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

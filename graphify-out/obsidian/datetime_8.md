@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 322"
+community: "export-bot-conversations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/export-bot-conversationspy
 ---
 
 # datetime
 
 ## Connections
-- [[.__init__()_207]] - `references` [EXTRACTED]
-- [[facades.py]] - `imports_from` [EXTRACTED]
+- [[_parse_since()_2]] - `references` [EXTRACTED]
+- [[export()]] - `references` [EXTRACTED]
+- [[export-telegram-history.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

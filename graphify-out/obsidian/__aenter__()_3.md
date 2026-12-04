@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 68"
-location: "L228"
+community: "._run_proxy"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/_run_proxy
 ---
 
 # __aenter__()
 
 ## Connections
-- [[.test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
+- [[dot-_run_proxy()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

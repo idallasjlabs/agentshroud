@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 1247"
-location: "L473"
+community: "test_soc_router_coverage.py"
+location: "L2027"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1247
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_main_exits_nonzero_when_an_agent_fails()]] - `contains` [EXTRACTED]
+- [[test_agent_cves_registry_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1247
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

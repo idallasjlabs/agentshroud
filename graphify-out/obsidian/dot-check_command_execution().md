@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # .check_command_execution()
@@ -17,4 +17,4 @@ tags:
 - [[Check if command execution should be blocked to prevent environment leakage.…]] - `rationale_for` [EXTRACTED]
 - [[EnvironmentGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

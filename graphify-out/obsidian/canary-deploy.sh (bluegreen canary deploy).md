@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/canary-deploy.sh"
 type: "code"
-community: "Community 2846"
+community: "canary-deploy.sh (blue/green canary deploy)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2846
+  - community/canary-deploysh_blue/green_canary_deploy
 ---
 
 # canary-deploy.sh (blue/green canary deploy)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2846
+#graphify/code #graphify/EXTRACTED #community/canary-deploysh_blue/green_canary_deploy

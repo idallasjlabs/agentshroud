@@ -19,7 +19,7 @@ members: 13
 - [[Tests for Module 28 — Differential PII Detector for Tool Results. IEC 62443 FR3…]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[default_config()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[detector()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[fixture_26]] - code
+- [[fixture_9]] - code
 - [[test_differential_pii_detector.py]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
@@ -32,9 +32,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_DifferentialPIIDetector]]
 - 3 edges to [[_COMMUNITY_A2AProxy]]
+- 2 edges to [[_COMMUNITY_differential_pii_detector.py]]
 - 2 edges to [[_COMMUNITY_TestDeterministicPresidioInit]]
 - 2 edges to [[_COMMUNITY_PIIHit]]
-- 2 edges to [[_COMMUNITY_differential_pii_detector.py]]
 - 1 edge to [[_COMMUNITY_TestPresidioPathContract]]
 - 1 edge to [[_COMMUNITY_TestAdversarialFormattingCaught]]
 

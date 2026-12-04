@@ -12,6 +12,6 @@ tags:
 # .aiter_bytes()
 
 ## Connections
-- [[_FakeStreamResponse]] - `method` [EXTRACTED]
+- [[_FakeStreamResponse_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_FakeStreamResponse

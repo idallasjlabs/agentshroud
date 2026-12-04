@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "Community 348"
+community: "SSHProxy"
 location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/SSHProxy
 ---
 
 # communicate()
 
 ## Connections
-- [[.test_write_file_sends_path_and_content_via_stdin()]] - `contains` [EXTRACTED]
+- [[dot-test_write_file_sends_path_and_content_via_stdin()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_348
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

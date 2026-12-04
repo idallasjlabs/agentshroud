@@ -1,20 +1,23 @@
 ---
-source_file: "gateway/tests/test_container_dns_check.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 804"
-location: "L50"
+community: "load_config"
+location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_804
+  - community/load_config
 ---
 
 # _run()
 
 ## Connections
-- [[Path_7]] - `references` [EXTRACTED]
-- [[_run_hc()]] - `calls` [EXTRACTED]
-- [[_run_pd()]] - `calls` [EXTRACTED]
-- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
+- [[MCPProxy]] - `calls` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
+- [[_boom()_9]] - `contains` [EXTRACTED]
+- [[_boom()_8]] - `indirect_call` [INFERRED]
+- [[_real_queue()]] - `calls` [EXTRACTED]
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_804
+#graphify/code #graphify/EXTRACTED #community/load_config

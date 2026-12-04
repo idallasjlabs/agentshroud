@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "Community 549"
-location: "L59"
+community: "app"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_549
+  - community/app
 ---
 
 # client()
 
 ## Connections
-- [[fixture_32]] - `references` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_45]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_549
+#graphify/code #graphify/EXTRACTED #community/app

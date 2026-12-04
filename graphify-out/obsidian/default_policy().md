@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # default_policy()
 
 ## Connections
-- [[.default()]] - `calls` [EXTRACTED]
+- [[dot-default()]] - `calls` [EXTRACTED]
 - [[PrivacyPolicy]] - `uses` [INFERRED]
-- [[fixture_13]] - `references` [EXTRACTED]
+- [[fixture_128]] - `references` [EXTRACTED]
 - [[test_privacy_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

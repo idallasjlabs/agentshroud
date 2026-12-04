@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/delegation.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "DelegationPrivilege"
-location: "L77"
+community: "._load_rules"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/_load_rules
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-_load()]] - `calls` [EXTRACTED]
-- [[dot-test_delegation_to_dict_and_back()]] - `calls` [EXTRACTED]
-- [[Delegation]] - `method` [EXTRACTED]
+- [[dot-_load_rules()]] - `calls` [EXTRACTED]
+- [[EgressScope]] - `method` [EXTRACTED]
+- [[override_egress_rule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/_load_rules

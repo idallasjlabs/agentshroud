@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressRule"
+community: "EgressScope"
 location: "L531"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/EgressScope
 ---
 
 # .deny()
@@ -20,4 +20,4 @@ tags:
 - [[EgressRule]] - `calls` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/EgressScope

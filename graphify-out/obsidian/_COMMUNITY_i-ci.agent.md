@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill ci_4]] - document - .github/agents/i-ci.agent.md
+- [[Skill ci_5]] - document - .github/agents/i-ci.agent.md
 - [[i-ci.agent]] - document - .github/agents/i-ci.agent.md
 
 ## Live Query (requires Dataview plugin)

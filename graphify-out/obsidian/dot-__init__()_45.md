@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "SCLClient"
-location: "L17"
+community: "AlertDispatcher"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/AlertDispatcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[SCLClient]] - `method` [EXTRACTED]
+- [[AlertDispatcher]] - `method` [EXTRACTED]
+- [[Path_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

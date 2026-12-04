@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-athena/SKILL.md"
 type: "concept"
-community: "Community 424"
+community: "Atlas — Curriculum Architect"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_424
+  - community/Atlas__Curriculum_Architect
 ---
 
 # cheatsheet.md Output Template
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Athena — Knowledge Distiller (SKILL)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_424
+#graphify/concept #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

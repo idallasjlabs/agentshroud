@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/credential_injector.py"
+source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "CredentialInjector"
-location: "L255"
+community: "MiddlewareManager"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInjector
+  - community/MiddlewareManager
 ---
 
 # .get_status()
 
 ## Connections
-- [[CredentialInjector]] - `method` [EXTRACTED]
-- [[Return status for managemodules endpoint.]] - `rationale_for` [EXTRACTED]
+- [[Any_50]] - `references` [EXTRACTED]
+- [[OutputCanary]] - `method` [EXTRACTED]
+- [[Return canary status for dashboard. Args session_id Session identifier…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInjector
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

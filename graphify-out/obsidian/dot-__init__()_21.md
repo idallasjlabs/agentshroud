@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "CanaryConfig"
-location: "L67"
+community: "test_citation_verifier.py"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/test_citation_verifierpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
-- [[OutputCanary]] - `method` [EXTRACTED]
+- [[_FakeFetcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryConfig
+#graphify/code #graphify/EXTRACTED #community/test_citation_verifierpy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 490"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_490
+  - community/ToolChainAnalyzer
 ---
 
 # callable
 
 ## Connections
-- [[.add_alert_callback()]] - `references` [EXTRACTED]
+- [[dot-add_alert_callback()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_490
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

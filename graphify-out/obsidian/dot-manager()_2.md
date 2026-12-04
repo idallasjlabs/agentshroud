@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/tests/test_key_rotation.py"
+source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "TestKeyRotationManager"
-location: "L162"
+community: "SessionManager"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotationManager
+  - community/SessionManager
 ---
 
 # .manager()
 
 ## Connections
-- [[Create a manager with test configuration.]] - `rationale_for` [EXTRACTED]
-- [[KeyRotationConfig]] - `calls` [EXTRACTED]
-- [[KeyRotationManager]] - `calls` [EXTRACTED]
-- [[TestKeyRotationManager]] - `method` [EXTRACTED]
-- [[fixture_135]] - `references` [EXTRACTED]
+- [[SessionManager]] - `calls` [INFERRED]
+- [[TestInstructionNonce]] - `method` [EXTRACTED]
+- [[fixture_102]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/SessionManager

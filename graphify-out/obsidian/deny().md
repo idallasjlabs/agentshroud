@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1606"
-location: "L5684"
+community: ".test_egress_callback_non_dict_result_is_handled"
+location: "L5726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1606
+  - community/test_egress_callback_non_dict_result_is_handled
 ---
 
 # deny()
 
 ## Connections
-- [[.test_egress_callback_applies_queue_decision()]] - `contains` [EXTRACTED]
+- [[dot-test_egress_callback_non_dict_result_is_handled()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1606
+#graphify/code #graphify/EXTRACTED #community/test_egress_callback_non_dict_result_is_handled

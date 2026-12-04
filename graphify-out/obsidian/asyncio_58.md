@@ -1,29 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "test_telegram_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/test_telegram_pipelinepy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_forward_to_agent_http_error()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_offline()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_timeout()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_unexpected_error()]] - `references` [EXTRACTED]
-- [[test_forward_uses_chat_path()]] - `references` [EXTRACTED]
-- [[test_health_check_healthy_agent()]] - `references` [EXTRACTED]
-- [[test_health_check_offline_agent()]] - `references` [EXTRACTED]
-- [[test_health_check_single_target()]] - `references` [EXTRACTED]
-- [[test_health_check_uses_health_path()]] - `references` [EXTRACTED]
-- [[test_hermes_and_openclaw_coexist()]] - `references` [EXTRACTED]
-- [[test_resolve_target_default()]] - `references` [EXTRACTED]
-- [[test_resolve_target_explicit()]] - `references` [EXTRACTED]
-- [[test_resolve_target_invalid_explicit()]] - `references` [EXTRACTED]
-- [[test_resolves_hermes_target()]] - `references` [EXTRACTED]
+- [[dot-test_blocked_non_owner_drops_update_and_increments_stats()]] - `references` [EXTRACTED]
+- [[dot-test_blocked_owner_message_allowed_through_with_sanitized_text()]] - `references` [EXTRACTED]
+- [[dot-test_no_pipeline_falls_back_to_direct_sanitizer()]] - `references` [EXTRACTED]
+- [[dot-test_outbound_blocked_replaces_text()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_exception_allows_owner_through()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_exception_fails_closed_for_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_process_inbound_called_with_skip_context_guard()]] - `references` [EXTRACTED]
+- [[dot-test_pipeline_process_outbound_called_for_send_message()]] - `references` [EXTRACTED]
+- [[dot-test_send_message_draft_also_runs_outbound_filtering()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/test_telegram_pipelinepy

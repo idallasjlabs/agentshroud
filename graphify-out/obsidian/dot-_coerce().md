@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "AlertTelegramRelay"
+community: "._handle"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertTelegramRelay
+  - community/_handle
 ---
 
 # ._coerce()
@@ -17,6 +17,6 @@ tags:
 - [[dot-summary()]] - `indirect_call` [INFERRED]
 - [[Accept GatewayEvent objects or plain dicts from legacy emitters.]] - `rationale_for` [EXTRACTED]
 - [[AlertTelegramRelay]] - `method` [EXTRACTED]
-- [[Any_67]] - `references` [EXTRACTED]
+- [[Any_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay
+#graphify/code #graphify/EXTRACTED #community/_handle

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 18"
+community: "lifespan.py"
 location: "L218"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_18
+  - graphify/EXTRACTED
+  - community/lifespanpy
 ---
 
 # _prewarm_op()
@@ -15,4 +15,4 @@ tags:
 - [[_op_authenticate()]] - `calls` [EXTRACTED]
 - [[lifespan()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

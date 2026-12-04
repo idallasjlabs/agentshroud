@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 4"
-location: "L6108"
+community: ".test_raw_web_fetch_json_scheme_relative_url_queues_https_approval"
+location: "L3564"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/test_raw_web_fetch_json_scheme_relative_url_queues_https_approval
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_non_http_url_does_not_suppress_separate_bare_domain_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_scheme_relative_url_queues_https_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_scheme_relative_url_queues_https_approval

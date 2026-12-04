@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/group_rbac.py"
+source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L87"
+community: "make_httpx_fetcher"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[GroupRoleResolver]] - `method` [EXTRACTED]
+- [[CitationVerifier]] - `method` [EXTRACTED]
+- [[Fetcher]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

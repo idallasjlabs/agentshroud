@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "PromptGuard"
+community: "GatewayConfig"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/GatewayConfig
 ---
 
 # .disabled_client()
@@ -26,4 +26,4 @@ tags:
 - [[app()]] - `indirect_call` [INFERRED]
 - [[fixture_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

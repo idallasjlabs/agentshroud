@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "EdgeCallPipeline"
+community: "call_pipeline.py"
 location: "L521"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/call_pipelinepy
 ---
 
 # ._count_denial()
@@ -15,7 +15,7 @@ tags:
 - [[dot-call_tool()]] - `calls` [EXTRACTED]
 - [[dot-list_tools()]] - `calls` [EXTRACTED]
 - [[dot-record_auth_denial()]] - `calls` [EXTRACTED]
-- [[Any_49]] - `references` [EXTRACTED]
+- [[Any_31]] - `references` [EXTRACTED]
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

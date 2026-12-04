@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "._make_proxy"
-location: "L9028"
+community: "TestTelegram400Retry"
+location: "L4533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/TestTelegram400Retry
 ---
 
 # ._make_proxy()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[dot-test_400_retry_no_loop()]] - `calls` [EXTRACTED]
+- [[dot-test_400_retry_succeeds_when_text_strippable()]] - `calls` [EXTRACTED]
 - [[TelegramAPIProxy]] - `references` [EXTRACTED]
-- [[TestPerBotGroupMentionFilter]] - `method` [EXTRACTED]
+- [[TestTelegram400Retry]] - `method` [EXTRACTED]
+- [[_make_sanitizer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/TestTelegram400Retry

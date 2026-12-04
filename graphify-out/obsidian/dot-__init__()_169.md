@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "FakeKeychain"
-location: "L191"
+community: "DNSForwarderProtocol"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/DNSForwarderProtocol
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[DNSForwarderProtocol]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/DNSForwarderProtocol

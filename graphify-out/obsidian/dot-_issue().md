@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-_refuse_if_killed()]] - `calls` [EXTRACTED]
-- [[dot-exchange_authorization_code()]] - `calls` [EXTRACTED]
-- [[dot-exchange_refresh_token()]] - `calls` [EXTRACTED]
-- [[Any_46]] - `references` [EXTRACTED]
+- [[dot-exchange_authorization_code()_1]] - `calls` [EXTRACTED]
+- [[dot-exchange_refresh_token()_1]] - `calls` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

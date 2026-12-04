@@ -12,7 +12,7 @@ tags:
 # ._send_plain()
 
 ## Connections
-- [[dot-__call__()_8]] - `calls` [EXTRACTED]
+- [[dot-__call__()_9]] - `calls` [EXTRACTED]
 - [[EdgeGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

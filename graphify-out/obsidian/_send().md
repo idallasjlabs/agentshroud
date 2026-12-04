@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_group_approval_routing.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 75"
-location: "L44"
+community: "ingest_api/main.py"
+location: "L696"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_75
+  - community/ingest_api/mainpy
 ---
 
 # _send()
 
 ## Connections
-- [[mock_send_message()]] - `indirect_call` [INFERRED]
+- [[dot-test_fan_out_honours_edge_subscription()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_75
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

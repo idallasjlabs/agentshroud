@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "EdgeStore"
-location: "L157"
+community: "EdgeOAuthService"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EdgeOAuthService
 ---
 
 # .get_client()
 
 ## Connections
-- [[dot-_one()]] - `calls` [EXTRACTED]
-- [[Any_64]] - `references` [EXTRACTED]
-- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

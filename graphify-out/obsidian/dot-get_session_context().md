@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-get_or_create_session()]] - `calls` [EXTRACTED]
-- [[Any_31]] - `references` [EXTRACTED]
+- [[Any_22]] - `references` [EXTRACTED]
 - [[Get session context for injection into agent request.]] - `rationale_for` [EXTRACTED]
 - [[UserSessionManager]] - `method` [EXTRACTED]
 

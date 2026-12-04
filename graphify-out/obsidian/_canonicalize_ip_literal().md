@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 1658"
+community: "A2APolicyEngine"
 location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1658
+  - community/A2APolicyEngine
 ---
 
 # _canonicalize_ip_literal()
@@ -18,4 +18,4 @@ tags:
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[is_safe_a2a_callback_url()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1658
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

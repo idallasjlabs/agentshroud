@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 2019"
-location: "L3564"
+community: "TestOutboundPipelineIntegration"
+location: "L3399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2019
+  - community/TestOutboundPipelineIntegration
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_raw_web_fetch_json_scheme_relative_url_queues_https_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_overlong_url_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2019
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

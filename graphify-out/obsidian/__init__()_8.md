@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 1588"
-location: "L121"
+community: "test_upgrade_hermes_restarts_the_real_container_name"
+location: "L2311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1588
+  - community/test_upgrade_hermes_restarts_the_real_container_name
 ---
 
 # __init__()
 
 ## Connections
-- [[.test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
+- [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1588
+#graphify/code #graphify/EXTRACTED #community/test_upgrade_hermes_restarts_the_real_container_name

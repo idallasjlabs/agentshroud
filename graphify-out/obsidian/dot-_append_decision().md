@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressRule"
+community: "EgressScope"
 location: "L625"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/EgressScope
 ---
 
 # ._append_decision()
@@ -17,4 +17,4 @@ tags:
 - [[Append an entry to the capped decision audit log (CC-40).]] - `rationale_for` [EXTRACTED]
 - [[EgressApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/EgressScope

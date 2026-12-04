@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
-location: "L6390"
+community: ".test_non_owner_userinfo_url_does_not_queue_egress_preflight"
+location: "L6142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/test_non_owner_userinfo_url_does_not_queue_egress_preflight
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_overlong_fqdn_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_userinfo_url_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/test_non_owner_userinfo_url_does_not_queue_egress_preflight

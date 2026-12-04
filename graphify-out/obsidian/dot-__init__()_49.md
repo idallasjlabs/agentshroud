@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/llm_proxy.py"
+source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "LLMProxy"
-location: "L251"
+community: "AuditExportConfig"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/AuditExportConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[LLMProxy]] - `method` [EXTRACTED]
+- [[dot-_default_jsonld_context()]] - `calls` [EXTRACTED]
+- [[AuditExportConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxy
+#graphify/code #graphify/EXTRACTED #community/AuditExportConfig
