@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 265"
-location: "L16"
+community: "3. Codex CLI (TERTIARY Agent)"
+location: "L223"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/3_Codex_CLI_TERTIARY_Agent
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - `contains` [EXTRACTED]
+- [[3. Codex CLI (TERTIARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_265
+#graphify/document #graphify/EXTRACTED #community/3_Codex_CLI_TERTIARY_Agent

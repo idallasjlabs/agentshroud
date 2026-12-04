@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
+source_file: ".agents/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 377"
-location: "L155"
+community: "Skill: Mindmap Architect (MM)"
+location: "L156"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_377
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Markmap Source Format
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Markmap Generation via MCP_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_377
+#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

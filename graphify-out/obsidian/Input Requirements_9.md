@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/apollo.md"
+source_file: ".agents/skills/daedalus/SKILL.md"
 type: "document"
-community: "Community 957"
-location: "L128"
+community: "Daedalus — Concept Illustrator"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_957
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_957
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "rationale"
-community: "Community 276"
+community: "EncryptedStore"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/EncryptedStore
 ---
 
 # Encrypted Memory Store — AES-256-GCM encryption for data at rest. Provides…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[encrypted_store.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_276
+#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

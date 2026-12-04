@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-mc.md"
 type: "document"
-community: "Community 1119"
+community: "GSDE&G Development Master Checklist"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1119
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # Emergency Hotfix
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1119
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

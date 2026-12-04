@@ -1,11 +1,11 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "concept"
-community: "Community 258"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_258
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # FR2: Use Control
@@ -15,4 +15,4 @@ tags:
 - [[State Machine — Approval Queue Item Lifecycle]] - `conceptually_related_to` [INFERRED]
 - [[iec-62443-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_258
+#graphify/concept #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

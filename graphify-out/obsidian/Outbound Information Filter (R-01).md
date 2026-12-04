@@ -1,11 +1,11 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 657"
+community: "STPA-Sec Analysis of AgentShroud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_657
+  - community/STPA-Sec_Analysis_of_AgentShroud
 ---
 
 # Outbound Information Filter (R-01)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[STPA-Sec Analysis of AgentShroud]] - `rationale_for` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_657
+#graphify/concept #graphify/EXTRACTED #community/STPA-Sec_Analysis_of_AgentShroud

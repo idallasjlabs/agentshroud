@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 544"
+community: "MultiTurnTracker"
 location: "L404"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/MultiTurnTracker
 ---
 
 # Get statistics for a session.
 
 ## Connections
-- [[.get_session_stats()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-get_session_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/MultiTurnTracker

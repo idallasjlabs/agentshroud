@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "rationale"
-community: "Community 360"
+community: "IntelReportStore"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_360
+  - community/IntelReportStore
 ---
 
 # Load all reports in chronological order (oldest first).
 
 ## Connections
-- [[.load_all()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-load_all()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_360
+#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore

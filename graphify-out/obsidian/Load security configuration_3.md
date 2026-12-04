@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "Community 133"
+community: "SecureBrowser"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/SecureBrowser
 ---
 
 # Load security configuration
 
 ## Connections
-- [[._load_config()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_config()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

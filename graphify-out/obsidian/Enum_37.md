@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 712"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/soc/routerpy
 ---
 
 # Enum
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel_6]] - `inherits` [EXTRACTED]
-- [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[Action]] - `inherits` [EXTRACTED]
+- [[Resource]] - `inherits` [EXTRACTED]
+- [[rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_712
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

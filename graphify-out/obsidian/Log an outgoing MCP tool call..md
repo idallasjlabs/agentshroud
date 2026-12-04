@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "rationale"
-community: "Community 228"
+community: "MCPAuditTrail"
 location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/MCPAuditTrail
 ---
 
 # Log an outgoing MCP tool call.
 
 ## Connections
-- [[.log_tool_call()]] - `rationale_for` [EXTRACTED]
+- [[dot-log_tool_call()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_228
+#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 0"
+community: "PIIConfig"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # Initialize sanitizer Args: config: PII configuration from agentshroud.yaml
 
 ## Connections
-- [[.__init__()_93]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

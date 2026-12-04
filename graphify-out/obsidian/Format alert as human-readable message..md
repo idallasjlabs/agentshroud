@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "Community 135"
+community: "AlertDispatcher"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/AlertDispatcher
 ---
 
 # Format alert as human-readable message.
 
 ## Connections
-- [[._format_alert_message()]] - `rationale_for` [EXTRACTED]
+- [[dot-_format_alert_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_135
+#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher

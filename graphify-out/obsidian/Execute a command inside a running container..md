@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "Community 106"
+community: "DockerEngine"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/DockerEngine
 ---
 
 # Execute a command inside a running container.
 
 ## Connections
-- [[.exec()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-exec()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_106
+#graphify/rationale #graphify/EXTRACTED #community/DockerEngine

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 830"
-location: "L35"
+community: "agentshroud-blueteam/SKILL.md"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_830
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # Phase 1: Code-Level Module Audit
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_830
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

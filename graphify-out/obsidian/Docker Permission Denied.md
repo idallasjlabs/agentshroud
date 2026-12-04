@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1560"
+community: "Troubleshooting"
 location: "L1697"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1560
+  - community/Troubleshooting
 ---
 
 # Docker Permission Denied
 
 ## Connections
-- [[Troubleshooting_9]] - `contains` [EXTRACTED]
+- [[Troubleshooting_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1560
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

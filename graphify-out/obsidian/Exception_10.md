@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "call_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/call_pipelinepy
 ---
 
 # Exception
 
 ## Connections
-- [[OAuthFailure]] - `inherits` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

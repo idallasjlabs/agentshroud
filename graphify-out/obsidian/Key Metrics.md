@@ -12,7 +12,7 @@ tags:
 # Key Metrics
 
 ## Connections
-- [[Documentation_6]] - `contains` [EXTRACTED]
+- [[Documentation]] - `contains` [EXTRACTED]
 - [[Security Coverage]] - `contains` [EXTRACTED]
 - [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
 - [[Time Investment]] - `contains` [EXTRACTED]

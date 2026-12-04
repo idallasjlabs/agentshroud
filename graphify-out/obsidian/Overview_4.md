@@ -1,17 +1,17 @@
 ---
-source_file: "docs/compliance/iec-62443-matrix.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 258"
-location: "L5"
+community: "4. GitHub Copilot CLI (QUATERNARY Agent)"
+location: "L346"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/4_GitHub_Copilot_CLI_QUATERNARY_Agent
 ---
 
 # Overview
 
 ## Connections
-- [[IEC 62443 Compliance Matrix — AgentShroud]] - `contains` [EXTRACTED]
+- [[4. GitHub Copilot CLI (QUATERNARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_258
+#graphify/document #graphify/EXTRACTED #community/4_GitHub_Copilot_CLI_QUATERNARY_Agent

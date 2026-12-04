@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 100"
+community: "EncryptedStore"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/EncryptedStore
 ---
 
 # Encryption/decryption time should not leak plaintext length.
 
 ## Connections
-- [[.test_encrypted_store_constant_time()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_encrypted_store_constant_time()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_100
+#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

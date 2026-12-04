@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "Community 13"
+community: "TeamsConfig"
 location: "L256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/TeamsConfig
 ---
 
 # Persist a runtime group membership addition.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[persist_group_member_add()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_13
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

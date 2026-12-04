@@ -1,22 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trust_manager.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/trivy_report.py.md"
 type: "document"
-community: "Community 708"
-location: "L44"
+community: "trivy_report.py"
+location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_708
+  - community/trivy_reportpy
 ---
 
 # Function Details
 
 ## Connections
-- [[TrustManager._apply_decay(score, last_action_time)]] - `contains` [EXTRACTED]
-- [[TrustManager._update_score(agent_id, delta, event_type, details)]] - `contains` [EXTRACTED]
-- [[TrustManager.get_history(agent_id, limit)]] - `contains` [EXTRACTED]
-- [[TrustManager.get_trust(agent_id)]] - `contains` [EXTRACTED]
-- [[TrustManager.is_action_allowed(agent_id, action)]] - `contains` [EXTRACTED]
-- [[trust_manager.py_2]] - `contains` [EXTRACTED]
+- [[generate_summary(report)_1]] - `contains` [EXTRACTED]
+- [[parse_trivy_output(raw)]] - `contains` [EXTRACTED]
+- [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - `contains` [EXTRACTED]
+- [[save_report(report, log_dir)_1]] - `contains` [EXTRACTED]
+- [[trivy_report.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_708
+#graphify/document #graphify/EXTRACTED #community/trivy_reportpy

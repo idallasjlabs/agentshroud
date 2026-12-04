@@ -1,13 +1,13 @@
 ---
 source_file: ".github/workflows/pages.yml"
 type: "document"
-community: "Community 2773"
+community: "GitHub Pages Deploy Workflow"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2773
+  - community/GitHub_Pages_Deploy_Workflow
 ---
 
 # GitHub Pages Deploy Workflow
 
-#graphify/document #graphify/EXTRACTED #community/Community_2773
+#graphify/document #graphify/EXTRACTED #community/GitHub_Pages_Deploy_Workflow

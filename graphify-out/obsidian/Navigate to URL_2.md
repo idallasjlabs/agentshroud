@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Community 315"
+community: "Browser — Secure Browser Automation"
 location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Navigate to URL
 
 ## Connections
-- [[Usage_98]] - `contains` [EXTRACTED]
+- [[Usage_101]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_315
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

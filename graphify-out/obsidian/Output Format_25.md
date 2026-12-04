@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sf/SKILL-20261003-1855.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Community 1060"
-location: "L91"
+community: "Vulcan — Subject Matter Auditor"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1060
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_6]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1060
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "document"
-community: "Community 258"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # IEC 62443 Compliance Matrix — AgentShroud
@@ -21,8 +21,8 @@ tags:
 - [[FR 6 Timely Response to Events (TRE)]] - `contains` [EXTRACTED]
 - [[FR 7 Resource Availability (RA)]] - `contains` [EXTRACTED]
 - [[FR4 Data Confidentiality]] - `contains` [EXTRACTED]
-- [[Overview_4]] - `contains` [EXTRACTED]
-- [[Summary_18]] - `contains` [EXTRACTED]
+- [[Overview_22]] - `contains` [EXTRACTED]
+- [[Summary_15]] - `contains` [EXTRACTED]
 - [[iec-62443-matrix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_258
+#graphify/document #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud

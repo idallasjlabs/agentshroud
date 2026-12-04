@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-ux.md"
+source_file: ".cursor/agents/i-ux.md"
 type: "document"
-community: "Community 288"
+community: "Skill: UX Expert (UX)"
 location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Skill_UX_Expert_UX
 ---
 
 # Feedback Loops (response time standards)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Interaction Design Patterns_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_288
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

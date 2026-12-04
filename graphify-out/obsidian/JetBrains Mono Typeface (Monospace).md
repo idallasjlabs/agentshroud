@@ -1,16 +1,16 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "concept"
-community: "Community 985"
+community: "AgentShroud Typography Guidelines"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_985
+  - community/AgentShroud_Typography_Guidelines
 ---
 
 # JetBrains Mono Typeface (Monospace)
 
 ## Connections
-- [[typography]] - `references` [EXTRACTED]
+- [[typography_2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_985
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines

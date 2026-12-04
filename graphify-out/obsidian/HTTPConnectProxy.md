@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "Community 32"
+community: "HTTPConnectProxy"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/HTTPConnectProxy
 ---
 
 # HTTPConnectProxy
 
 ## Connections
-- [[.__init__()_157]] - `method` [EXTRACTED]
-- [[._agent_id_for_peer()]] - `method` [EXTRACTED]
-- [[._clamav_scan_bytes()]] - `method` [EXTRACTED]
-- [[._handle_client()]] - `method` [EXTRACTED]
-- [[._process_connect()]] - `method` [EXTRACTED]
-- [[._relay()]] - `method` [EXTRACTED]
-- [[._relay_and_scan()]] - `method` [EXTRACTED]
-- [[.get_stats()_17]] - `method` [EXTRACTED]
-- [[.start()_1]] - `method` [EXTRACTED]
-- [[.stop()_12]] - `method` [EXTRACTED]
+- [[dot-__init__()_226]] - `method` [EXTRACTED]
+- [[dot-_agent_id_for_peer()]] - `method` [EXTRACTED]
+- [[dot-_clamav_scan_bytes()]] - `method` [EXTRACTED]
+- [[dot-_handle_client()]] - `method` [EXTRACTED]
+- [[dot-_process_connect()]] - `method` [EXTRACTED]
+- [[dot-_relay()]] - `method` [EXTRACTED]
+- [[dot-_relay_and_scan()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_19]] - `method` [EXTRACTED]
+- [[dot-start()_1]] - `method` [EXTRACTED]
+- [[dot-stop()_10]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…]] - `rationale_for` [EXTRACTED]
 - [[EgressAction]] - `uses` [INFERRED]
@@ -30,7 +30,7 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[_capture_scans()]] - `uses` [INFERRED]
-- [[http_proxy.py]] - `contains` [EXTRACTED]
+- [[http_proxy.py_2]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
@@ -97,4 +97,4 @@ tags:
 - [[test_tunnel_retries_then_succeeds()]] - `calls` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

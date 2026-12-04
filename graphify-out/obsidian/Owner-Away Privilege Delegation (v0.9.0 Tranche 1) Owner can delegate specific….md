@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "Community 1158"
+community: "delegation.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1158
+  - community/delegationpy
 ---
 
 # Owner-Away Privilege Delegation (v0.9.0 Tranche 1) Owner can delegate specific…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[delegation.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1158
+#graphify/rationale #graphify/EXTRACTED #community/delegationpy

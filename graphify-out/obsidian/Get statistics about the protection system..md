@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 54"
+community: "MiddlewareManager"
 location: "L291"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/MiddlewareManager
 ---
 
 # Get statistics about the protection system.
 
 ## Connections
-- [[.get_protection_stats()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_protection_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

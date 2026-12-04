@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2254"
+community: "asyncio"
 location: "L976"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2254
+  - community/asyncio
 ---
 
 # Explicit memory-search command context should keep memory-specific remediation…
 
 ## Connections
-- [[.test_memory_provider_error_with_explicit_memory_command_keeps_memory_guidance()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_provider_error_with_explicit_memory_command_keeps_memory_guidance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2254
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

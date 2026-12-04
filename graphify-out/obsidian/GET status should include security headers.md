@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "Community 1602"
+community: "SSHConfig"
 location: "L362"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1602
+  - community/SSHConfig
 ---
 
 # GET /status should include security headers
 
 ## Connections
-- [[.test_status_has_security_headers()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_status_has_security_headers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1602
+#graphify/rationale #graphify/EXTRACTED #community/SSHConfig

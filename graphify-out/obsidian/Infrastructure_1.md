@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sec-defense/SKILL.md"
+source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
 type: "document"
-community: "Community 835"
-location: "L150"
+community: "AgentShroud™ — Project Knowledge Base"
+location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_835
+  - community/AgentShroud__Project_Knowledge_Base
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_1]] - `contains` [EXTRACTED]
+- [[Architecture_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_835
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Project_Knowledge_Base

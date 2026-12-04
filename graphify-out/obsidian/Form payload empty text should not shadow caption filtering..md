@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 35"
+community: "TestOutboundPipelineIntegration"
 location: "L1113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/TestOutboundPipelineIntegration
 ---
 
 # Form payload empty text should not shadow caption filtering.
 
 ## Connections
-- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

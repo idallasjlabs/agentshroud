@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 398"
-location: "L277"
+community: "test_soc_router_coverage.py"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/test_soc_router_coveragepy
 ---
 
 # FakeAuditStore
 
 ## Connections
-- [[.__init__()_165]] - `method` [EXTRACTED]
-- [[.log_event()]] - `method` [EXTRACTED]
-- [[.test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
-- [[.test_deny_is_persisted_to_audit_store()]] - `calls` [EXTRACTED]
-- [[TestAuditStorePersistence]] - `contains` [EXTRACTED]
+- [[dot-__init__()_218]] - `method` [EXTRACTED]
+- [[dot-get_recent_entries()_1]] - `method` [EXTRACTED]
+- [[test_egress_log_filters_egress_events()]] - `calls` [EXTRACTED]
+- [[test_security_events_with_filters()]] - `calls` [EXTRACTED]
+- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_398
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

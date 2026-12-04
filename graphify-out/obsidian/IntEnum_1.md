@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 10"
+community: "SkillGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/SkillGuard
 ---
 
 # IntEnum
 
 ## Connections
-- [[BotIncidentSeverity]] - `inherits` [EXTRACTED]
+- [[Recommendation]] - `inherits` [EXTRACTED]
+- [[Severity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

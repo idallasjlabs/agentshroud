@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 459"
+community: "LockdownLevel"
 location: "L272"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_459
+  - community/LockdownLevel
 ---
 
 # Jump a principal directly to `level` (never lowers its current level). The…
 
 ## Connections
-- [[.escalate_to()]] - `rationale_for` [EXTRACTED]
+- [[dot-escalate_to()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_459
+#graphify/rationale #graphify/EXTRACTED #community/LockdownLevel

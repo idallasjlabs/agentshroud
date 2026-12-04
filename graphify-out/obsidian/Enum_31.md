@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 136"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # Enum
 
 ## Connections
-- [[ProxyAction]] - `inherits` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[InjectionAction]] - `inherits` [EXTRACTED]
+- [[InjectionSeverity]] - `inherits` [EXTRACTED]
+- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

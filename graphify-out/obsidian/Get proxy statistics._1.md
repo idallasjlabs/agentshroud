@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 299"
+community: "MCPProxy"
 location: "L841"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/MCPProxy
 ---
 
 # Get proxy statistics.
 
 ## Connections
-- [[.get_stats()_19]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_12]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_299
+#graphify/rationale #graphify/EXTRACTED #community/MCPProxy

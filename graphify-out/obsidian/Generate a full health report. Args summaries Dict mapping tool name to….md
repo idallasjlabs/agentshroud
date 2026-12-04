@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "rationale"
-community: "Community 178"
+community: "generate_report"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # Generate a full health report. Args: summaries: Dict mapping tool name to…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_178
+#graphify/rationale #graphify/EXTRACTED #community/generate_report

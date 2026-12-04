@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/legal/USPTO-APPLICATION.md"
 type: "document"
-community: "Community 428"
+community: "AgentShroud™ — Trademark Prior Use Record"
 location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_428
+  - community/AgentShroud__Trademark_Prior_Use_Record
 ---
 
 # Filing Basis
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Application Fields]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_428
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Trademark_Prior_Use_Record

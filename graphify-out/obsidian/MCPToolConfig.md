@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "Community 21"
+community: "PermissionLevel"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/PermissionLevel
 ---
 
 # MCPToolConfig
 
 ## Connections
-- [[.from_dict()_6]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
 - [[Configuration for a specific MCP tool.]] - `rationale_for` [EXTRACTED]
-- [[config()_2]] - `uses` [INFERRED]
+- [[config()]] - `uses` [INFERRED]
 - [[config()_3]] - `uses` [INFERRED]
 - [[make_config()]] - `calls` [EXTRACTED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

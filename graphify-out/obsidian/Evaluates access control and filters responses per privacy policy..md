@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "rationale"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L179"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Evaluates access control and filters responses per privacy policy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrivacyPolicyEnforcer]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

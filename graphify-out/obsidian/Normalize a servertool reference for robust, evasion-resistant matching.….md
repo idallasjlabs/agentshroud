@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "rationale"
-community: "Community 28"
+community: "load_config"
 location: "L225"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/load_config
 ---
 
 # Normalize a server/tool reference for robust, evasion-resistant matching.…
 
 ## Connections
-- [[_norm()]] - `rationale_for` [EXTRACTED]
+- [[_norm()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_28
+#graphify/rationale #graphify/EXTRACTED #community/load_config

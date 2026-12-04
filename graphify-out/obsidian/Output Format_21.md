@@ -1,17 +1,20 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: ".omp/agents/daedalus.md"
 type: "document"
-community: "Community 1045"
-location: "L83"
+community: "Daedalus — Concept Illustrator"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1045
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[architecture.puml (PlantUML)_6]] - `contains` [EXTRACTED]
+- [[diagramsREADME_6]] - `contains` [EXTRACTED]
+- [[flow.mmd (Mermaid)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1045
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

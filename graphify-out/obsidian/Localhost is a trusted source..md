@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "rationale"
-community: "PromptGuard"
+community: "PIIConfig"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/PIIConfig
 ---
 
 # Localhost is a trusted source.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_localhost_source_not_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

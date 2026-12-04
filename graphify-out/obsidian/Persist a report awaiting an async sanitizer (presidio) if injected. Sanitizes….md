@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/report_store.py"
 type: "rationale"
-community: "Community 1578"
+community: "ReportStore"
 location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1578
+  - community/ReportStore
 ---
 
 # Persist a report awaiting an async sanitizer (presidio) if injected. Sanitizes…
 
 ## Connections
-- [[.save_async()]] - `rationale_for` [EXTRACTED]
+- [[dot-save_async()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1578
+#graphify/rationale #graphify/EXTRACTED #community/ReportStore

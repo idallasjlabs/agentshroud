@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 621"
+community: "ToolResultSanitizerConfig"
 location: "L328"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_621
+  - community/ToolResultSanitizerConfig
 ---
 
 # Integration tests for the sanitizer.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIntegration_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_621
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizerConfig

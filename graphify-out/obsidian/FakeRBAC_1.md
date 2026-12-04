@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 715"
+community: "test_progressive_lockdown.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_715
+  - community/test_progressive_lockdownpy
 ---
 
 # FakeRBAC
 
 ## Connections
-- [[.__init__()_170]] - `method` [EXTRACTED]
-- [[.is_owner()_5]] - `method` [EXTRACTED]
-- [[_make_proxy()_2]] - `calls` [EXTRACTED]
+- [[dot-__init__()_206]] - `method` [EXTRACTED]
+- [[dot-is_owner()_4]] - `method` [EXTRACTED]
+- [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_715
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

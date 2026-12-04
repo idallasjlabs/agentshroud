@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-gg/README.md"
+source_file: ".agents/skills/i-gg/README.md"
 type: "document"
-community: "Community 83"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # Git Workflow Guardian (GIT-GUARD)
 
 ## Connections
-- [[Purpose_181]] - `contains` [EXTRACTED]
-- [[Related Skills_123]] - `contains` [EXTRACTED]
-- [[Usage_139]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[hermesskillsi-ggREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-ggREADME]] - `contains` [EXTRACTED]
+- [[Purpose_192]] - `contains` [EXTRACTED]
+- [[Related Skills_131]] - `contains` [EXTRACTED]
+- [[Usage_144]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

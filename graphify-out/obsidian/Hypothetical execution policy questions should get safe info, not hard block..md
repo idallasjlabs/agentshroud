@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 11"
+community: "PassthroughPipeline"
 location: "L3050"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/PassthroughPipeline
 ---
 
 # Hypothetical execution policy questions should get safe info, not hard block.
 
 ## Connections
-- [[.test_collaborator_hypothetical_execution_question_gets_safe_info()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_hypothetical_execution_question_gets_safe_info()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/PassthroughPipeline

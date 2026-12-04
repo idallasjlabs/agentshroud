@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/jira-weekly-review.txt"
 type: "document"
-community: "Community 2097"
+community: "SCRUM-81 (Jira weekly review ticket)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2097
+  - community/SCRUM-81_Jira_weekly_review_ticket
 ---
 
 # Jira Weekly Review
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SCRUM-81 (Jira weekly review ticket)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2097
+#graphify/document #graphify/EXTRACTED #community/SCRUM-81_Jira_weekly_review_ticket

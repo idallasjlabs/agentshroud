@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "Community 454"
+community: "PipelineAction"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_454
+  - community/PipelineAction
 ---
 
 # Parse clamscan output into structured results. Args: output: Raw stdout from…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[parse_clamscan_output()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_454
+#graphify/rationale #graphify/EXTRACTED #community/PipelineAction

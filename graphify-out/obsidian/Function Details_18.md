@@ -1,23 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/health_report.py.md"
 type: "document"
-community: "Community 864"
-location: "L28"
+community: "Function Details"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_864
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[DockerEngine._cmd(args, kwargs)]] - `contains` [EXTRACTED]
-- [[DockerEngine.compose_up(file, detach)]] - `contains` [EXTRACTED]
-- [[DockerEngine.health_check()]] - `contains` [EXTRACTED]
-- [[DockerEngine.inspect(name)]] - `contains` [EXTRACTED]
-- [[DockerEngine.ps(all)]] - `contains` [EXTRACTED]
-- [[DockerEngine.run(image, name, , ports, volumes, networks, env, privileged, caps, seccomp, detach, read_only, no_new_privileges)]] - `contains` [EXTRACTED]
-- [[docker_engine.py_1]] - `contains` [EXTRACTED]
+- [[calculate_overall_score(summaries)]] - `contains` [EXTRACTED]
+- [[calculate_tool_score(summary)]] - `contains` [EXTRACTED]
+- [[format_report(report)]] - `contains` [EXTRACTED]
+- [[generate_report(summaries, db_path, save_history)]] - `contains` [EXTRACTED]
+- [[get_trend(days, db_path)]] - `contains` [EXTRACTED]
+- [[health_report.py_2]] - `contains` [EXTRACTED]
+- [[init_db(db_path)]] - `contains` [EXTRACTED]
+- [[save_to_history(score, grade, details, db_path)]] - `contains` [EXTRACTED]
+- [[score_to_grade(score)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_864
+#graphify/document #graphify/EXTRACTED #community/Function_Details

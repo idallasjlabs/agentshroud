@@ -1,30 +1,30 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Community 25"
+community: "EgressEvent"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/EgressEvent
 ---
 
 # EgressMonitor
 
 ## Connections
-- [[.__init__()_39]] - `calls` [EXTRACTED]
-- [[.__init__()_56]] - `calls` [EXTRACTED]
-- [[.__init__()_57]] - `method` [EXTRACTED]
-- [[.check_anomalies()]] - `method` [EXTRACTED]
-- [[.daily_summary()]] - `method` [EXTRACTED]
-- [[.get_events()_1]] - `method` [EXTRACTED]
-- [[.record()]] - `method` [EXTRACTED]
+- [[dot-__init__()_134]] - `calls` [EXTRACTED]
+- [[dot-__init__()_228]] - `calls` [EXTRACTED]
+- [[dot-__init__()_104]] - `method` [EXTRACTED]
+- [[dot-check_anomalies()]] - `method` [EXTRACTED]
+- [[dot-daily_summary()]] - `method` [EXTRACTED]
+- [[dot-get_events()]] - `method` [EXTRACTED]
+- [[dot-record()_2]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
-- [[egress_monitor.py_2]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[egress_monitor.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor()]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

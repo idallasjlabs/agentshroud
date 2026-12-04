@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 712"
+community: "tool_chain_analyzer.py"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/tool_chain_analyzerpy
 ---
 
 # ParamScanResult
 
 ## Connections
-- [[.sanitize_tool_params()]] - `calls` [EXTRACTED]
+- [[dot-sanitize_tool_params()]] - `calls` [EXTRACTED]
 - [[Result of scanning tool parameters for injection patterns.]] - `rationale_for` [EXTRACTED]
 - [[TestParamSanitization]] - `uses` [INFERRED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_712
+#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "TestParanoidConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/TestParanoidConfig
 ---
 
 # LogRecord
 
 ## Connections
-- [[.filter()]] - `references` [EXTRACTED]
+- [[dot-filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

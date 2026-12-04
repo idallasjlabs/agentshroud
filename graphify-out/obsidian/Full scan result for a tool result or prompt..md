@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "Community 873"
+community: "differential_pii_detector.py"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_873
+  - community/differential_pii_detectorpy
 ---
 
 # Full scan result for a tool result or prompt.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ToolResultPIIReport]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_873
+#graphify/rationale #graphify/EXTRACTED #community/differential_pii_detectorpy

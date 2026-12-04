@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 344"
+community: "test_edge_e2e_sdk.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/test_edge_e2e_sdkpy
 ---
 
 # Exception
 
 ## Connections
-- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
+- [[TokenRejected]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

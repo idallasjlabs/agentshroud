@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 453"
+community: "MiddlewareManager"
 location: "L473"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/MiddlewareManager
 ---
 
 # Get statistics about approval hardening.
 
 ## Connections
-- [[.get_stats()_11]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_13]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_453
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

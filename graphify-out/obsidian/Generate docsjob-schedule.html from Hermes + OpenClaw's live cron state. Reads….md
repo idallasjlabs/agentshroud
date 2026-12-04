@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-job-schedule.py"
 type: "rationale"
-community: "Community 1263"
+community: "generate-job-schedule.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1263
+  - community/generate-job-schedulepy
 ---
 
 # Generate docs/job-schedule.html from Hermes + OpenClaw's live cron state. Reads…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate-job-schedule.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1263
+#graphify/rationale #graphify/EXTRACTED #community/generate-job-schedulepy

@@ -1,12 +1,12 @@
 ---
-source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
+source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
 type: "document"
-community: "Community 1079"
-location: "L81"
+community: "ADR-008-progressive-trust-levels.md"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1079
+  - community/ADR-008-progressive-trust-levelsmd
 ---
 
 # Negative Consequences
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Consequences]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1079
+#graphify/document #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd

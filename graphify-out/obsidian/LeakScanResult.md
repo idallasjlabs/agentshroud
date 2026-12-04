@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 208"
+community: "KeyVault"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/KeyVault
 ---
 
 # LeakScanResult
 
 ## Connections
-- [[.scan_outbound()]] - `calls` [EXTRACTED]
+- [[dot-scan_outbound()]] - `calls` [EXTRACTED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_208
+#graphify/code #graphify/EXTRACTED #community/KeyVault

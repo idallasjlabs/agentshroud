@@ -1,13 +1,13 @@
 ---
 source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "Community 2618"
+community: "OpenSCAP dependency note"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2618
+  - community/OpenSCAP_dependency_note
 ---
 
 # OpenSCAP dependency note
 
-#graphify/document #graphify/EXTRACTED #community/Community_2618
+#graphify/document #graphify/EXTRACTED #community/OpenSCAP_dependency_note

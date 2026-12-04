@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-22.md"
 type: "concept"
-community: "Community 108"
+community: "upgrade-2026-09-21.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/upgrade-2026-09-21md
 ---
 
 # Jira MCP writes blocked in unattended sessions (don't-ask mode / allowedTools)
@@ -17,4 +17,4 @@ tags:
 - [[upgrade-2026-09-24]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_108
+#graphify/concept #graphify/EXTRACTED #community/upgrade-2026-09-21md

@@ -12,9 +12,9 @@ tags:
 # Logging and Monitoring
 
 ## Connections
-- [[Audit Logging_1]] - `contains` [EXTRACTED]
+- [[Audit Logging_10]] - `contains` [EXTRACTED]
 - [[Container Logs]] - `contains` [EXTRACTED]
 - [[Health Monitoring]] - `contains` [EXTRACTED]
-- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[Security Architecture_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Architecture

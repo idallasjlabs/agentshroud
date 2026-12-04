@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ssh-configuration.md"
 type: "document"
-community: "Community 1001"
+community: "SSH Configuration Guide"
 location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1001
+  - community/SSH_Configuration_Guide
 ---
 
 # Field Reference
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SSH Configuration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1001
+#graphify/document #graphify/EXTRACTED #community/SSH_Configuration_Guide

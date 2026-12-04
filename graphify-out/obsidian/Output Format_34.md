@@ -1,20 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Community 1182"
-location: "L26"
+community: "Oracle — Feedback Analyst"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1182
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_4]] - `contains` [EXTRACTED]
-- [[diagramsREADME_4]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1182
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

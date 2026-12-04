@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 6"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/RBACConfig
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[Role]] - `inherits` [EXTRACTED]
+- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[rbac_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

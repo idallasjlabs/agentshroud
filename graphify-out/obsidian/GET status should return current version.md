@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "Community 1886"
+community: "SSHConfig"
 location: "L384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1886
+  - community/SSHConfig
 ---
 
 # GET /status should return current version
 
 ## Connections
-- [[.test_status_returns_current_version()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_status_returns_current_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1886
+#graphify/rationale #graphify/EXTRACTED #community/SSHConfig

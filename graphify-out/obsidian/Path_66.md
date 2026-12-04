@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_cron_jobs_prompts.py"
+community: "DNSBlocklist"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cron_jobs_promptspy
+  - community/DNSBlocklist
 ---
 
 # Path
 
 ## Connections
-- [[_load_jobs()]] - `references` [EXTRACTED]
+- [[dot-__init__()_207]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cron_jobs_promptspy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

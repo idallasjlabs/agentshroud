@@ -1,17 +1,20 @@
 ---
-source_file: "docs/diagrams/README.md"
+source_file: "branding/INDEX.md"
 type: "document"
-community: "Community 1728"
-location: "L10"
+community: "AgentShroud Primary Logo"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1728
+  - community/AgentShroud_Primary_Logo
 ---
 
-# Index
+# INDEX.md
 
 ## Connections
-- [[AgentShroud — Diagram Library]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue — 1583f0]] - `references` [EXTRACTED]
+- [[AgentShroud Branding Assets Index]] - `contains` [EXTRACTED]
+- [[QUICK-REFERENCE]] - `references` [EXTRACTED]
+- [[typography_2]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1728
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Primary_Logo

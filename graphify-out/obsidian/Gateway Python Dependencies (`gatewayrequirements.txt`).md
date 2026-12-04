@@ -1,25 +1,25 @@
 ---
 source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Community 750"
+community: "Gateway Python Dependencies (`gateway/requirements.txt`)"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_750
+  - community/Gateway_Python_Dependencies_gateway/requirementstxt
 ---
 
 # Gateway Python Dependencies (`gateway/requirements.txt`)
 
 ## Connections
 - [[All Dependencies_1]] - `contains` [EXTRACTED]
-- [[Authentication]] - `contains` [EXTRACTED]
-- [[Configuration_3]] - `contains` [EXTRACTED]
+- [[Authentication_3]] - `contains` [EXTRACTED]
+- [[Configuration_29]] - `contains` [EXTRACTED]
 - [[Core Framework]] - `contains` [EXTRACTED]
 - [[Data Storage]] - `contains` [EXTRACTED]
 - [[Networking]] - `contains` [EXTRACTED]
-- [[PII Detection]] - `contains` [EXTRACTED]
-- [[Testing]] - `contains` [EXTRACTED]
+- [[PII Detection_1]] - `contains` [EXTRACTED]
+- [[Testing_1]] - `contains` [EXTRACTED]
 - [[Utilities]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_750
+#graphify/document #graphify/EXTRACTED #community/Gateway_Python_Dependencies_gateway/requirementstxt

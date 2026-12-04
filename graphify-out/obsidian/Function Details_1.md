@@ -1,25 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/health_report.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "Community 747"
-location: "L44"
+community: "mcp_config.py"
+location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_747
+  - community/mcp_configpy
 ---
 
 # Function Details
 
 ## Connections
-- [[calculate_overall_score(summaries)]] - `contains` [EXTRACTED]
-- [[calculate_tool_score(summary)]] - `contains` [EXTRACTED]
-- [[format_report(report)]] - `contains` [EXTRACTED]
-- [[generate_report(summaries, db_path, save_history)]] - `contains` [EXTRACTED]
-- [[get_trend(days, db_path)]] - `contains` [EXTRACTED]
-- [[health_report.py_1]] - `contains` [EXTRACTED]
-- [[init_db(db_path)]] - `contains` [EXTRACTED]
-- [[save_to_history(score, grade, details, db_path)]] - `contains` [EXTRACTED]
-- [[score_to_grade(score)]] - `contains` [EXTRACTED]
+- [[MCPProxyConfig.from_dict(data)]] - `contains` [EXTRACTED]
+- [[PermissionLevel comparison operators]] - `contains` [EXTRACTED]
+- [[mcp_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_747
+#graphify/document #graphify/EXTRACTED #community/mcp_configpy

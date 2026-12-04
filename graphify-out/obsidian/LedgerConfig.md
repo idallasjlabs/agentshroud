@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 2"
+community: "GatewayConfig"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # LedgerConfig
 
 ## Connections
-- [[.__init__()_92]] - `references` [EXTRACTED]
-- [[.disabled_client()]] - `calls` [EXTRACTED]
-- [[.ledger()]] - `calls` [EXTRACTED]
-- [[.ledger()_1]] - `calls` [EXTRACTED]
-- [[.no_approval_client()]] - `calls` [EXTRACTED]
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[dot-__init__()_76]] - `references` [EXTRACTED]
+- [[dot-disabled_client()]] - `calls` [EXTRACTED]
+- [[dot-ledger()]] - `calls` [EXTRACTED]
+- [[dot-ledger()_1]] - `calls` [EXTRACTED]
+- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[Data ledger configuration]] - `rationale_for` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
 - [[TestAuditChainPerformance]] - `uses` [INFERRED]
@@ -27,13 +27,13 @@ tags:
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[full_pipeline_config()]] - `uses` [INFERRED]
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
-- [[ledger()_1]] - `uses` [INFERRED]
 - [[ledger()_2]] - `uses` [INFERRED]
-- [[ledger.py_2]] - `imports` [EXTRACTED]
+- [[ledger()]] - `uses` [INFERRED]
+- [[ledger.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[test_audit_chain.py]] - `imports` [EXTRACTED]
-- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
+- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config_with_ssh()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()_1]] - `uses` [INFERRED]
 - [[test_initialize_is_idempotent()]] - `uses` [INFERRED]
@@ -45,4 +45,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

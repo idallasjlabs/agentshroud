@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 2"
+community: "ApprovalRequest"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/ApprovalRequest
 ---
 
 # In-memory approval queue with WebSocket notifications Actions requiring…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalQueue]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

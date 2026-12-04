@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 877"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_877
+  - community/ingest_api/configpy
 ---
 
 # Path
 
 ## Connections
-- [[_run_wrapper()]] - `references` [EXTRACTED]
-- [[_write_exec()]] - `references` [EXTRACTED]
+- [[dot-__init__()_179]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_877
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

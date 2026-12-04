@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sec-defense/SKILL.md"
+source_file: ".agents/agents/sec-defense.md"
 type: "document"
-community: "Community 835"
-location: "L106"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L108"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_835
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Phase 4: Configuration Audit
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_835
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

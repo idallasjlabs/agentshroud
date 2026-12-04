@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-email-reports.py"
 type: "rationale"
-community: "Community 1186"
+community: "export-email-reports.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1186
+  - community/export-email-reportspy
 ---
 
 # Export dated competitive-report .md files (the source content actually emailed…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[export-email-reports.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1186
+#graphify/rationale #graphify/EXTRACTED #community/export-email-reportspy

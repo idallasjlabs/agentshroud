@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 2656"
+community: "MCPProxy.check_approval_required"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2656
+  - community/MCPProxycheck_approval_required
 ---
 
 # MCPProxy.check_approval_required
 
-#graphify/code #graphify/EXTRACTED #community/Community_2656
+#graphify/code #graphify/EXTRACTED #community/MCPProxycheck_approval_required

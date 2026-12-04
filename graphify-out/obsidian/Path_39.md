@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/load_config
 ---
 
 # Path
 
 ## Connections
-- [[_parse()]] - `references` [EXTRACTED]
-- [[load_profiles()]] - `references` [EXTRACTED]
+- [[_write()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/load_config

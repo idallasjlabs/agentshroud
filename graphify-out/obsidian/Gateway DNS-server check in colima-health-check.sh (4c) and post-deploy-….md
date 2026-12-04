@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_container_dns_check.py"
 type: "rationale"
-community: "Community 804"
+community: "test_container_dns_check.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_804
+  - community/test_container_dns_checkpy
 ---
 
 # Gateway DNS-server check in colima-health-check.sh (4c) and post-deploy-…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_container_dns_check.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_804
+#graphify/rationale #graphify/EXTRACTED #community/test_container_dns_checkpy

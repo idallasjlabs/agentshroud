@@ -1,37 +1,37 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Community 85"
+community: "MiddlewareManager"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/MiddlewareManager
 ---
 
 # OutputCanary
 
 ## Connections
-- [[.__init__()_39]] - `calls` [EXTRACTED]
-- [[.__init__()_21]] - `method` [EXTRACTED]
-- [[._create_detection_patterns()]] - `method` [EXTRACTED]
-- [[._create_invisible_canary()]] - `method` [EXTRACTED]
-- [[._scan_for_canary()]] - `method` [EXTRACTED]
-- [[.check_response()_1]] - `method` [EXTRACTED]
-- [[.cleanup_expired_canaries()]] - `method` [EXTRACTED]
-- [[.generate_canary()]] - `method` [EXTRACTED]
-- [[.get_status()]] - `method` [EXTRACTED]
-- [[.setup_method()_7]] - `calls` [EXTRACTED]
-- [[.test_incident_logging()]] - `calls` [EXTRACTED]
-- [[.test_output_canary_instantiates()]] - `calls` [EXTRACTED]
-- [[.test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_134]] - `calls` [EXTRACTED]
+- [[dot-__init__()_136]] - `method` [EXTRACTED]
+- [[dot-_create_detection_patterns()]] - `method` [EXTRACTED]
+- [[dot-_create_invisible_canary()]] - `method` [EXTRACTED]
+- [[dot-_scan_for_canary()]] - `method` [EXTRACTED]
+- [[dot-check_response()]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired_canaries()]] - `method` [EXTRACTED]
+- [[dot-generate_canary()]] - `method` [EXTRACTED]
+- [[dot-get_status()_2]] - `method` [EXTRACTED]
+- [[dot-setup_method()_18]] - `calls` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `calls` [EXTRACTED]
+- [[dot-test_output_canary_instantiates()]] - `calls` [EXTRACTED]
+- [[dot-test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
 - [[Main Output Canary System for detecting prompt leakage. This system generates…]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[TestOutputCanary]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_output_canary.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

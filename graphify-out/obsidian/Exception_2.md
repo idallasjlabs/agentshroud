@@ -1,13 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2701"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2701
+  - community/SecureBrowser
 ---
 
 # Exception
 
-#graphify/code #graphify/EXTRACTED #community/Community_2701
+## Connections
+- [[SecurityError]] - `inherits` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

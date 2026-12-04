@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/workspace/BRAND.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Community 922"
+community: "AgentShroud™ Brand Guidelines"
 location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_922
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Key Messaging
@@ -17,4 +17,4 @@ tags:
 - [[One-liner]] - `contains` [EXTRACTED]
 - [[What it is NOT]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_922
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "rationale"
-community: "Community 84"
+community: "CronStateMonitor"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/CronStateMonitor
 ---
 
 # One poll pass over all stores. Never raises.
 
 ## Connections
-- [[.check()]] - `rationale_for` [EXTRACTED]
+- [[dot-check()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_84
+#graphify/rationale #graphify/EXTRACTED #community/CronStateMonitor

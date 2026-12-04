@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1180"
+community: "Daedalus — Concept Illustrator"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1180
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Persona
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1180
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

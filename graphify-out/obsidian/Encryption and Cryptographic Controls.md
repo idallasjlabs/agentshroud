@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 171"
+community: "Encryption and Cryptographic Controls"
 location: "L324"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Encryption_and_Cryptographic_Controls
 ---
 
 # Encryption and Cryptographic Controls
@@ -17,4 +17,4 @@ tags:
 - [[Memory Encryption]] - `contains` [EXTRACTED]
 - [[Transport Encryption]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/Encryption_and_Cryptographic_Controls

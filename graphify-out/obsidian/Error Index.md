@@ -1,26 +1,26 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Error Index.md"
 type: "document"
-community: "Community 307"
-location: "L1"
+community: "Error Index"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Error_Index
 ---
 
-# Error Index.md
+# Error Index
 
 ## Connections
-- [[.agentsagentssav]] - `references` [EXTRACTED]
-- [[.cursoragentssav]] - `references` [EXTRACTED]
-- [[.ompagentssav]] - `references` [EXTRACTED]
-- [[.opencodeagentssav]] - `references` [EXTRACTED]
+- [[Auth Errors_2]] - `contains` [EXTRACTED]
+- [[Container Errors]] - `contains` [EXTRACTED]
+- [[Egress Filter Errors_2]] - `contains` [EXTRACTED]
 - [[Error Index_1]] - `contains` [EXTRACTED]
-- [[Quick Reference]] - `references` [EXTRACTED]
-- [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
-- [[i-sav.agent]] - `references` [EXTRACTED]
-- [[openclawskillsi-savSKILL]] - `references` [EXTRACTED]
-- [[savSKILL]] - `references` [EXTRACTED]
+- [[HTTP Status Codes]] - `contains` [EXTRACTED]
+- [[MCP Proxy Errors]] - `contains` [EXTRACTED]
+- [[PII Pipeline Errors]] - `contains` [EXTRACTED]
+- [[Prompt Injection Blocks]] - `contains` [EXTRACTED]
+- [[Related Notes_16]] - `contains` [EXTRACTED]
+- [[Startup Errors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Error_Index

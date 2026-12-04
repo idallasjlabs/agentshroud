@@ -1,21 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
 type: "document"
-community: "Community 1004"
-location: "L36"
+community: "mcp_audit.py"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1004
+  - community/mcp_auditpy
 ---
 
 # Function Details
 
 ## Connections
-- [[RateLimiter.check(domain, rpm_limit)]] - `contains` [EXTRACTED]
-- [[WebProxy._audit(event_type, url, metadata)]] - `contains` [EXTRACTED]
-- [[WebProxy.check_request(url, method, headers)]] - `contains` [EXTRACTED]
-- [[WebProxy.scan_response(url, body, content_type, status_code, response_size)]] - `contains` [EXTRACTED]
-- [[web_proxy.py_1]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.generate_report()]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.start_call(call_id)]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail.verify_chain()]] - `contains` [EXTRACTED]
+- [[Query Methods]] - `contains` [EXTRACTED]
+- [[mcp_audit.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1004
+#graphify/document #graphify/EXTRACTED #community/mcp_auditpy

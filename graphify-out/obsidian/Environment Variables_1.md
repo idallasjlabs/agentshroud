@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 748"
-location: "L103"
+community: "AgentShroud Setup Guide"
+location: "L698"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_748
+  - community/AgentShroud_Setup_Guide
 ---
 
 # Environment Variables
 
 ## Connections
-- [[prompt_guard.py_1]] - `contains` [EXTRACTED]
+- [[Multi-Instance Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_748
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-crpr.agent.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 885"
-location: "L260"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L388"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_885
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_885
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

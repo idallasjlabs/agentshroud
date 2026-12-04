@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 127"
+community: "hermes/skills/i-cr/SKILL.md"
 location: "L207"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Formatting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Style Rules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_127
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

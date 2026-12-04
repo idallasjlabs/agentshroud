@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "rationale"
-community: "Community 239"
+community: "apply-patches.js"
 location: "L984"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/apply-patchesjs
 ---
 
 # IMPORTANT: Do NOT add explicit user IDs alongside '*'. OpenClaw's…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[apply-patches.js_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_239
+#graphify/rationale #graphify/EXTRACTED #community/apply-patchesjs

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "TestOutboundInfoFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/TestOutboundInfoFilter
 ---
 
 # Enum
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
-- [[egress_monitor.py_2]] - `imports_from` [EXTRACTED]
+- [[InfoCategory]] - `inherits` [EXTRACTED]
+- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

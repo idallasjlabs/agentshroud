@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "rationale"
-community: "Community 180"
+community: "TrustLevel"
 location: "L240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/TrustLevel
 ---
 
 # Get trust levels in ascending order.
 
 ## Connections
-- [[.get_trust_level_order()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_trust_level_order()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_180
+#graphify/rationale #graphify/EXTRACTED #community/TrustLevel

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 52"
+community: "_make_sanitizer"
 location: "L930"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/_make_sanitizer
 ---
 
 # Memory guidance mentioning agents.defaults.memorySearch.provider should…
 
 ## Connections
-- [[.test_memory_provider_guidance_phrase_is_rewritten_generic()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_provider_guidance_phrase_is_rewritten_generic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_52
+#graphify/rationale #graphify/EXTRACTED #community/_make_sanitizer

@@ -1,19 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
 type: "document"
-community: "Community 1003"
-location: "L32"
+community: "wazuh_client.py"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1003
+  - community/wazuh_clientpy
 ---
 
 # Function Details
 
 ## Connections
-- [[MCPProxyConfig.from_dict(data)]] - `contains` [EXTRACTED]
-- [[PermissionLevel comparison operators]] - `contains` [EXTRACTED]
-- [[mcp_config.py_1]] - `contains` [EXTRACTED]
+- [[generate_summary(alerts)]] - `contains` [EXTRACTED]
+- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - `contains` [EXTRACTED]
+- [[level_to_severity(level)]] - `contains` [EXTRACTED]
+- [[parse_alert(raw)]] - `contains` [EXTRACTED]
+- [[read_alerts(alert_dir, since)]] - `contains` [EXTRACTED]
+- [[wazuh_client.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1003
+#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy

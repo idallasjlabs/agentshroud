@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 187"
+community: "test_scorecard_integrity.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/test_scorecard_integritypy
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_85]] - `references` [EXTRACTED]
-- [[._hash_file()]] - `references` [EXTRACTED]
+- [[_is_fresh()]] - `references` [EXTRACTED]
+- [[_load_latest_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

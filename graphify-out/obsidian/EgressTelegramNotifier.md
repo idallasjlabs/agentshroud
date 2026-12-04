@@ -1,30 +1,30 @@
 ---
 source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "code"
-community: "Community 513"
+community: "EgressTelegramNotifier"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/EgressTelegramNotifier
 ---
 
 # EgressTelegramNotifier
 
 ## Connections
-- [[.__init__()_194]] - `method` [EXTRACTED]
-- [[._api_url()]] - `method` [EXTRACTED]
-- [[._async_send()]] - `method` [EXTRACTED]
-- [[._send_request()]] - `method` [EXTRACTED]
-- [[._token_for()]] - `method` [EXTRACTED]
-- [[.answer_callback()]] - `method` [EXTRACTED]
-- [[.cleanup_expired()_2]] - `method` [EXTRACTED]
-- [[.edit_decision_message()]] - `method` [EXTRACTED]
-- [[.get_pending_count()]] - `method` [EXTRACTED]
-- [[.handle_callback()_1]] - `method` [EXTRACTED]
-- [[.notifier()]] - `calls` [EXTRACTED]
-- [[.notify_pending()]] - `method` [EXTRACTED]
-- [[.send_text()]] - `method` [EXTRACTED]
+- [[dot-__init__()_175]] - `method` [EXTRACTED]
+- [[dot-_api_url()]] - `method` [EXTRACTED]
+- [[dot-_async_send()]] - `method` [EXTRACTED]
+- [[dot-_send_request()]] - `method` [EXTRACTED]
+- [[dot-_token_for()]] - `method` [EXTRACTED]
+- [[dot-answer_callback()]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired()_1]] - `method` [EXTRACTED]
+- [[dot-edit_decision_message()]] - `method` [EXTRACTED]
+- [[dot-get_pending_count()]] - `method` [EXTRACTED]
+- [[dot-handle_callback()]] - `method` [EXTRACTED]
+- [[dot-notifier()]] - `calls` [EXTRACTED]
+- [[dot-notify_pending()]] - `method` [EXTRACTED]
+- [[dot-send_text()]] - `method` [EXTRACTED]
 - [[Sends Telegram inline keyboard notifications for egress approval. Supports…]] - `rationale_for` [EXTRACTED]
 - [[TestEgressTelegramNotify]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[test_egress_callback_stale.py]] - `imports` [EXTRACTED]
 - [[test_egress_telegram_notify.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_513
+#graphify/code #graphify/EXTRACTED #community/EgressTelegramNotifier

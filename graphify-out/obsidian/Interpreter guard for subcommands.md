@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/graphify/SKILL.md"
+source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 558"
-location: "L362"
+community: "What You Must Do When Invoked"
+location: "L561"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_558
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Interpreter guard for subcommands
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[graphify]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_558
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

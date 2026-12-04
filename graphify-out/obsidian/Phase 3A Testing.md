@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md"
 type: "document"
-community: "Community 236"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L198"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # Phase 3A Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Testing Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_236
+#graphify/document #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

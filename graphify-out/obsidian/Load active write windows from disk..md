@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "Community 489"
+community: "MemoryIntegrityMonitor"
 location: "L125"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/MemoryIntegrityMonitor
 ---
 
 # Load active write windows from disk.
 
 ## Connections
-- [[._load_write_windows()]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_write_windows()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_489
+#graphify/rationale #graphify/EXTRACTED #community/MemoryIntegrityMonitor

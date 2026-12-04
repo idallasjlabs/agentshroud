@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 881"
+community: "TestContextGuard"
 location: "L334"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_881
+  - community/TestContextGuard
 ---
 
 # Fill context with repeated instructions.
 
 ## Connections
-- [[.test_context_window_stuffing()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_context_window_stuffing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_881
+#graphify/rationale #graphify/EXTRACTED #community/TestContextGuard
