@@ -482,6 +482,7 @@ restore() {
         sunday_stack_check()    { n=$((n + 1)); echo check >> "$CALLS"; [ "$PASS_ON" -ne 0 ] && [ "$n" -ge "$PASS_ON" ]; }
         sunday_stack_start()    { echo start >> "$CALLS"; }
         sunday_stack_rollback() { echo "rollback $1" >> "$CALLS"; }
+        sunday_wait_docker()    { return 0; }   # Docker answering: T46 covers the wait
         sunday_restore_stack "$2"' _ "$LIB" "$2"
 }
 RB13="$H13/rollback.sh"; printf '#!/bin/sh\n' > "$RB13"
@@ -1352,6 +1353,282 @@ check "T41: the apply appends its own output to a per-day log before taking the 
     "$(awk '/exec > >\(tee -a "\$APPLY_SELF_LOG"\) 2>&1/{t=NR} /_take_apply_lock \|\| exit 10/{l=NR} END{exit !(t && l && t<l)}' "$APPLY_SH" && echo true || echo false)"
 check "T41: the apply marks 'deployed' right after compose up succeeds" \
     "$(grep -q '_mark_phase deployed' "$APPLY_SH" && echo true || echo false)"
+
+
+# ── T42: the deploy is gated on a scan of the images it deploys (2026-12-01) ─
+# phase_scan ran BEFORE the build, so it scanned the previous :1.7.0 images and
+# the run deployed images nothing had scanned. The post-build gate scans each
+# freshly built image BY IMAGE ID and proves trivy reported on that ID.
+BIN42="$TMPROOT/t42/bin"; LOG42="$TMPROOT/t42/trivy-args.log"; mkdir -p "$TMPROOT/t42"
+# shellcheck disable=SC2016
+write_fake "$BIN42" docker '
+case "$1" in
+  image)
+    ref="${*: -1}"
+    case "$ref" in *missing*) exit 1 ;; esac
+    printf "sha256:id-%s\n" "$(printf %s "$ref" | tr -c "a-z0-9" "-")" ;;
+  *) exit 0 ;;
+esac
+'
+# shellcheck disable=SC2016
+write_fake "$BIN42" trivy '
+case "$1" in
+  --version) echo "Version: 0.0.0-fake" ;;
+  image)
+    t="${*: -1}"; echo "$t" >> "'"$LOG42"'"
+    case "$t" in *"${FAKE_FAIL:-@@none@@}"*) echo "boom" >&2; exit 1 ;; esac
+    rid="$t"; [ -n "${FAKE_WRONG_ID:-}" ] && rid="sha256:somethingelse"
+    v=""
+    case "$t" in *"${FAKE_CRIT:-@@none@@}"*) v="{\"Severity\": \"CRITICAL\"}" ;; esac
+    printf "{\"ArtifactName\": \"%s\", \"Metadata\": {\"ImageID\": \"%s\"}, \"Results\": [{\"Vulnerabilities\": [%s]}]}\n" "$t" "$rid" "$v" ;;
+esac
+'
+# Args: <scan-json> <max-critical> <image>...   (FAKE_* pass through)
+bgate42() {
+    local j="$1" m="$2"; shift 2
+    env -i PATH="$BIN42:/usr/bin:/bin" HOME="$HOME" SUNDAY_SCAN_RETRY_SLEEP=0 \
+        SUNDAY_TRIVY_CACHE="$TMPROOT/t42/cache" SUNDAY_IGNORE_FILE="$TMPROOT/t42/none.yaml" \
+        FAKE_FAIL="${FAKE_FAIL:-}" FAKE_CRIT="${FAKE_CRIT:-}" FAKE_WRONG_ID="${FAKE_WRONG_ID:-}" \
+        "$BASH_BIN" -c '. "$1"; j="$2"; m="$3"; shift 3; sunday_run_built_image_gate "$j" "$m" "$@"' \
+        _ "$LIB" "$j" "$m" "$@"
+}
+: > "$LOG42"
+o42a="$(bgate42 "$TMPROOT/t42/a.json" "" agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42a=$?
+check "T42: clean freshly built images -> post-build gate passes" \
+    "$([ "$rc42a" -eq 0 ] && grep -q 'post-build scan: PASS' <<<"$o42a" && echo true || echo false)" "rc=$rc42a out=$o42a"
+check "T42: trivy is pointed at the IMAGE ID, never at a tag that can move" \
+    "$([ "$(grep -c '^sha256:id-' "$LOG42" 2>/dev/null)" -eq 2 ] && ! grep -q ':1.8.0$' "$LOG42" && echo true || echo false)" "args=$(tr '\n' ' ' < "$LOG42" 2>/dev/null)"
+check "T42: scan.json records each image ID, and is valid JSON" \
+    "$(python3 -I -c 'import json,sys; d=json.load(open(sys.argv[1])); ids=[v["image_id"] for v in d["images"].values()]; assert d["phase"]=="post-build" and len(ids)==2 and all(i.startswith("sha256:id-") for i in ids) and d["scanned"]==2 and d["failed"]==0' "$TMPROOT/t42/a.json" 2>/dev/null && echo true || echo false)" "json=$(cat "$TMPROOT/t42/a.json" 2>/dev/null)"
+o42b="$(FAKE_CRIT=hermes bgate42 "$TMPROOT/t42/b.json" "" agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42b=$?
+check "T42: one unaccepted CRITICAL in a built image -> gate fails (no --max-critical needed)" \
+    "$([ "$rc42b" -ne 0 ] && ! grep -q 'post-build scan: PASS' <<<"$o42b" && echo true || echo false)" "rc=$rc42b"
+o42c="$(FAKE_CRIT=hermes bgate42 "$TMPROOT/t42/c.json" 1 agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42c=$?
+check "T42: --max-critical still sets the allowance (1 CRITICAL, --max-critical 1 -> pass)" \
+    "$([ "$rc42c" -eq 0 ] && echo true || echo false)" "rc=$rc42c out=$o42c"
+o42d="$(FAKE_FAIL=hermes bgate42 "$TMPROOT/t42/d.json" "" agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42d=$?
+check "T42: an image scan that ERRORED fails the gate, never PASS" \
+    "$([ "$rc42d" -ne 0 ] && ! grep -q 'scan: PASS' <<<"$o42d" && grep -q '"failed": 1' "$TMPROOT/t42/d.json" && echo true || echo false)" "rc=$rc42d out=$o42d"
+o42e="$(bgate42 "$TMPROOT/t42/e.json" "" agentshroud-gateway:1.8.0 agentshroud-missing:1.8.0 2>&1)"; rc42e=$?
+check "T42: a built image that does not exist is a failure, never a fallback to an older tag" \
+    "$([ "$rc42e" -ne 0 ] && echo true || echo false)" "rc=$rc42e out=$o42e"
+o42f="$(FAKE_WRONG_ID=1 bgate42 "$TMPROOT/t42/f.json" "" agentshroud-gateway:1.8.0 2>&1)"; rc42f=$?
+check "T42: a report on some other image ID is not a scan of this one" \
+    "$([ "$rc42f" -ne 0 ] && echo true || echo false)" "rc=$rc42f out=$o42f"
+_pa42="$(sed -n '/^phase_apply() {/,/^}/p' "$APPLY_SH")"
+check "T42: apply runs the post-build gate after the builds and before compose up" \
+    "$(awk '/for svc in \$build_list; do/{b=NR} /sunday_run_built_image_gate/{g=NR} /if ! \$COMPOSE_CMD up -d \$up_services/{u=NR} END{exit !(b && g && u && b<g && g<u)}' <<<"$_pa42" && echo true || echo false)"
+check "T42: a failed post-build gate rolls back and exits 35 (documented in the header)" \
+    "$(awk '/sunday_run_built_image_gate/{g=NR} g && NR>g && NR<=g+8 && /_attempt_rollback/{r=NR} g && r && NR>r && NR<=r+3 && /exit 35/{e=1} END{exit !e}' <<<"$_pa42" && grep -qE '^#   35 ' "$APPLY_SH" && echo true || echo false)"
+# The gate's image list comes from the normalized compose config: every service
+# with a build context, by the tag its build writes.
+FX42="$TMPROOT/t42/config.yml"
+printf 'name: x\nservices:\n  gateway:\n    build:\n      context: /r\n    image: agentshroud-gateway:1.8.0\n  wazuh-manager:\n    image: wazuh/wazuh-manager:4\n  hermes:\n    image: agentshroud/hermes:1.8.0\n    build:\n      context: /r\n  voice-gateway:\n    build:\n      context: /r\nvolumes:\n  v:\n    build: x\n' > "$FX42"
+write_fake "$BIN42" fakecompose "cat '$FX42'"
+_fn42="$(sed -n '/^_buildable_service_images() {/,/^}/p' "$APPLY_SH")"
+# shellcheck disable=SC2016
+si42="$(env -i PATH="$BIN42:/usr/bin:/bin" COMPOSE_CMD=fakecompose PROJECT=agentshroud "$BASH_BIN" -c "$_fn42"$'\n_buildable_service_images' 2>/dev/null | tr '\n' ' ')"
+check "T42: built services map to the tags their builds write (pulled-only services excluded)" \
+    "$([ "$si42" = "gateway=agentshroud-gateway:1.8.0 hermes=agentshroud/hermes:1.8.0 voice-gateway=agentshroud-voice-gateway " ] && echo true || echo false)" "got=$si42"
+check "T42: in a full run the pre-build scan is only the 'before' baseline (scan-before.json)" \
+    "$(grep -q 'scan-before.json' "$APPLY_SH" && echo true || echo false)"
+
+# ── T43: a scan that errored is never reported as PASS (2026-12-01 attempt 4) ─
+# Attempt 4 printed "scan: PASS (3 image(s) scanned)" while the hermes scan had
+# failed. Dev does not die on it, but it must not say PASS.
+BIN43="$TMPROOT/t43/bin"
+# shellcheck disable=SC2016
+write_fake "$BIN43" docker '
+case "$1" in
+  image) case "$3" in *:1.6.0) exit 0 ;; *) exit 1 ;; esac ;;
+  images) repo="${4:-}"; printf "%s:1.6.0\n" "$repo" ;;
+  *) exit 0 ;;
+esac
+'
+# shellcheck disable=SC2016
+write_fake "$BIN43" trivy '
+case "$1" in
+  --version) echo "Version: 0.0.0-fake" ;;
+  image) case "${*: -1}" in *hermes*) echo "scan error" >&2; exit 1 ;; esac
+         echo "{\"Results\":[{\"Vulnerabilities\":[]}]}" ;;
+esac
+'
+set +e
+SUNDAY_SCAN_RETRY_SLEEP=0 run_gate "$BIN43" "$TMPROOT/t43/scan.json" "" "agentshroud-gateway:9.9.9" "agentshroud/hermes:9.9.9" >"$TMPROOT/t43/out" 2>"$TMPROOT/t43/err"; rc43=$?
+check "T43: dev, one of two scans errored -> no 'scan: PASS', says INCOMPLETE" \
+    "$([ "$rc43" -eq 0 ] && ! grep -q 'scan: PASS' "$TMPROOT/t43/out" && grep -q 'scan: INCOMPLETE' "$TMPROOT/t43/out" && echo true || echo false)" \
+    "rc=$rc43 out=$(cat "$TMPROOT/t43/out")"
+
+# ── T44: rollback anchors: today's set and the last promoted set, nothing else ─
+H44="$TMPROOT/t44/h"; mkdir -p "$H44"
+# shellcheck disable=SC2016
+keep44() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_rollback_keep_date "$2" "$3"' _ "$LIB" "$1" "$H44" 2>/dev/null; }
+check "T44: prod, no prod-promoted file -> no promoted date (nothing assumed)" \
+    "$([ -z "$(keep44 prod)" ] && echo true || echo false)" "got=$(keep44 prod)"
+printf '{\n  "dev_handoff": "2026-11-08",\n  "promoted_on": "2026-11-09"\n}\n' > "$H44/prod-promoted-2026-11-08.json"
+printf '{\n  "dev_handoff": "2026-11-15",\n  "promoted_on": "2026-11-17"\n}\n' > "$H44/prod-promoted-2026-11-15.json"
+check "T44: prod keeps the date in the newest prod-promoted-*.json" \
+    "$([ "$(keep44 prod)" = 2026-11-17 ] && echo true || echo false)" "got=$(keep44 prod)"
+printf '{\n  "date": "2026-11-28",\n  "status": "PASS"\n}\n' > "$H44/dev-result-2026-11-28.json"
+printf '{\n  "date": "2026-11-30",\n  "status": "FAIL"\n}\n' > "$H44/dev-result-2026-11-30.json"
+check "T44: dev keeps the newest dev-result PASS date (a later FAIL does not count)" \
+    "$([ "$(keep44 dev)" = 2026-11-28 ] && echo true || echo false)" "got=$(keep44 dev)"
+BIN44="$TMPROOT/t44/bin"; RM44="$TMPROOT/t44/rmi.log"; : > "$RM44"
+# shellcheck disable=SC2016
+write_fake "$BIN44" docker '
+case "$1" in
+  images) printf "%s\n" agentshroud-rollback/agentshroud-gateway:2026-11-17 agentshroud-rollback/agentshroud-gateway:2026-11-24 \
+            agentshroud-rollback/agentshroud-gateway:2026-11-30 agentshroud-rollback/agentshroud-gateway:2026-12-01 \
+            agentshroud-rollback/agentshroud-dev-openclaw:2026-11-22 agentshroud-rollback/agentshroud-dev-openclaw:2026-12-01 \
+            agentshroud-gateway:1.8.0 alpine:3 ;;
+  rmi|image) echo "$*" >> "'"$RM44"'" ;;
+  *) exit 0 ;;
+esac
+'
+# shellcheck disable=SC2016
+env -i PATH="$BIN44:/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_prune_rollback_anchors 2026-12-01 2026-11-17' _ "$LIB" >/dev/null 2>&1
+check "T44: every other agentshroud-rollback/* tag is removed" \
+    "$(for t in agentshroud-gateway:2026-11-24 agentshroud-gateway:2026-11-30 agentshroud-dev-openclaw:2026-11-22; do grep -q "agentshroud-rollback/$t" "$RM44" || exit 1; done && echo true || echo false)" "rmi=$(tr '\n' ';' < "$RM44")"
+check "T44: today's and the promoted set are kept; non-rollback images are never touched; never -f" \
+    "$(! grep -qE '2026-12-01|2026-11-17|agentshroud-gateway:1\.8\.0|alpine| -f' "$RM44" && [ "$(wc -l < "$RM44" | tr -d ' ')" -eq 3 ] && echo true || echo false)" "rmi=$(tr '\n' ';' < "$RM44")"
+P44="$TMPROOT/t44/passed.txt"; printf 'agentshroud-gateway sha256:verified\n' > "$P44"
+# shellcheck disable=SC2016
+act44() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; shift; sunday_anchor_action "$@"' _ "$LIB" "$@" 2>/dev/null; }
+check "T44: no anchor for today yet -> tag" "$([ "$(act44 '' sha256:run "$P44" agentshroud-gateway)" = tag ] && echo true || echo false)"
+check "T44: anchor already is the running image -> same" "$([ "$(act44 sha256:run sha256:run "$P44" agentshroud-gateway)" = same ] && echo true || echo false)"
+check "T44: running image differs and never passed the gate -> keep the existing anchor (attempt 4)" \
+    "$([ "$(act44 sha256:old sha256:unverified "$P44" agentshroud-gateway)" = keep ] && echo true || echo false)" "got=$(act44 sha256:old sha256:unverified "$P44" agentshroud-gateway)"
+check "T44: running image differs but passed the gate today -> re-anchor" \
+    "$([ "$(act44 sha256:old sha256:verified "$P44" agentshroud-gateway)" = tag ] && echo true || echo false)"
+BIN44b="$TMPROOT/t44/binb"
+# shellcheck disable=SC2016
+write_fake "$BIN44b" docker 'case "$1" in inspect) echo "sha256:img-${*: -1}" ;; *) exit 0 ;; esac'
+# shellcheck disable=SC2016
+env -i PATH="$BIN44b:/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_record_gate_passed "$2" c1 c2' _ "$LIB" "$TMPROOT/t44/rec.txt" >/dev/null 2>&1
+check "T44: the gate-passed record lists each container's running image ID" \
+    "$([ "$(cat "$TMPROOT/t44/rec.txt" 2>/dev/null)" = "$(printf 'c1 sha256:img-c1\nc2 sha256:img-c2')" ] && echo true || echo false)" "got=$(cat "$TMPROOT/t44/rec.txt" 2>/dev/null)"
+_pb44="$(sed -n '/^phase_baseline() {/,/^}/p' "$APPLY_SH")"
+check "T44: baseline decides each anchor with sunday_anchor_action and prunes old anchors" \
+    "$(grep -q 'sunday_anchor_action' <<<"$_pb44" && grep -q 'sunday_prune_rollback_anchors' <<<"$_pb44" && echo true || echo false)"
+check "T44: a passing full run records its images as gate-passed" \
+    "$(grep -q 'sunday_record_gate_passed "\$GATE_PASSED_FILE"' "$APPLY_SH" && echo true || echo false)"
+
+# ── T45: disk headroom is estimated up front, before anything mutates ───────
+# Attempt 4 failed the per-build 25GiB guard 105 minutes in, before openclaw.
+BIN45="$TMPROOT/t45/bin"
+# shellcheck disable=SC2016
+write_fake "$BIN45" docker '
+case "${*: -1}" in
+  agentshroud-gateway:*) echo 3758096384 ;;
+  agentshroud-openclaw:*) echo 6442450944 ;;
+  *) exit 1 ;;
+esac
+'
+# shellcheck disable=SC2016
+need45() { env -i PATH="$BIN45:/usr/bin:/bin" SUNDAY_BUILD_ESTIMATE_GB_OPENCLAW="${OV45:-}" "$BASH_BIN" -c '. "$1"; shift; sunday_build_space_needed_gb "$@"' _ "$LIB" "$@" 2>/dev/null; }
+check "T45: needed = current image sizes (3.5 + 6), default for an absent image (8), plus margin (10)" \
+    "$([ "$(need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)" = 28 ] && echo true || echo false)" \
+    "got=$(need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)"
+check "T45: a configured per-service estimate wins over the image size" \
+    "$([ "$(OV45=2 need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)" = 24 ] && echo true || echo false)" \
+    "got=$(OV45=2 need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)"
+_pp45="$(sed -n '/^phase_preflight() {/,/^}/p' "$APPLY_SH")"
+check "T45: preflight refuses on the estimate (exit 10) before edge-ensure mutates anything" \
+    "$(awk '/sunday_build_space_needed_gb/{n=NR} /die 10 .*build headroom/{d=NR} /edge-ensure \\/{e=NR} END{exit !(n && d && e && n<e && d<e)}' <<<"$_pp45" && echo true || echo false)"
+check "T45: the per-build guard is still there" \
+    "$(grep -q '_ensure_build_space "\$svc"' "$APPLY_SH" && echo true || echo false)"
+
+# ── T46: the restore waits for Docker before rolling back ───────────────────
+# Attempt 4's rollback hit `docker.sock/_ping: EOF` and declared DEGRADED at once.
+BIN46="$TMPROOT/t46/bin"; C46="$TMPROOT/t46/count"; echo 0 > "$C46"
+# shellcheck disable=SC2016
+write_fake "$BIN46" docker '
+n=$(( $(cat "'"$C46"'") + 1 )); echo "$n" > "'"$C46"'"
+[ "$n" -ge "${FAKE_UP_AT:-999}" ] || { echo "error during connect: Get \"http://docker.sock/_ping\": EOF" >&2; exit 1; }
+echo 29.5.2
+'
+# shellcheck disable=SC2016
+restore46() {
+    env -i PATH="$BIN46:/usr/bin:/bin" FAKE_UP_AT="$1" SUNDAY_ROLLBACK_DOCKER_WAIT=20 SUNDAY_DOCKER_BACKOFF=1 SUNDAY_SLEEP_CMD=: \
+        C46="$C46" R46="$TMPROOT/t46/rolled" "$BASH_BIN" -c '. "$1"
+        sunday_stack_check() { [ -f "$R46" ]; }
+        sunday_stack_start() { return 1; }
+        sunday_stack_rollback() { cat "$C46" > "$R46"; }
+        sunday_restore_stack "$2"' _ "$LIB" "$TMPROOT/t46/rollback.sh"
+}
+: > "$TMPROOT/t46/rollback.sh"; rm -f "$TMPROOT/t46/rolled"; echo 0 > "$C46"
+s46a="$(restore46 3 2>/dev/null)"
+check "T46: Docker answers on the 3rd try -> rollback runs only after it answered" \
+    "$([ "$s46a" = STACK_ROLLED_BACK ] && [ "$(cat "$TMPROOT/t46/rolled" 2>/dev/null || echo 0)" -ge 3 ] && echo true || echo false)" "state=$s46a count_at_rollback=$(cat "$TMPROOT/t46/rolled" 2>/dev/null)"
+rm -f "$TMPROOT/t46/rolled"; echo 0 > "$C46"
+s46b="$(restore46 999 2>"$TMPROOT/t46/err")"
+check "T46: Docker never answers within the budget -> DEGRADED, rollback not attempted, says why" \
+    "$([ "$s46b" = STACK_DEGRADED ] && [ ! -f "$TMPROOT/t46/rolled" ] && grep -qi 'docker' "$TMPROOT/t46/err" && [ "$(cat "$C46")" -gt 1 ] && echo true || echo false)" "state=$s46b tries=$(cat "$C46") err=$(tr '\n' ' ' < "$TMPROOT/t46/err")"
+
+# ── T47: the sandbox reaper's over-cap removal actually removes (prod 12-01) ─
+# CreatedAt has spaces ("2026-12-01 10:25:53 +0000 UTC"), so reading it as one
+# field put a time string in _cid, and the image filter named :latest while the
+# MCP image is pinned (v2.0.2 / @sha256). Prod had 41-49 github-mcp-server
+# containers against a cap of 8.
+START47="$REPO/docker/scripts/start-agentshroud.sh"
+BIN47="$TMPROOT/t47/bin"; FX47="$TMPROOT/t47/containers"; RM47="$TMPROOT/t47/rm.log"; mkdir -p "$TMPROOT/t47"
+# Fixture: id|name|image|created|procs
+{
+  for i in 01 02 03 04 05 06 07 08 09 10 11 12; do
+    img="ghcr.io/github/github-mcp-server:v2.0.2"; [ "$i" = 05 ] && img="ghcr.io/github/github-mcp-server@sha256:abc"
+    printf 'mcp%s|openclaw-mcp-github-mcp%s|%s|2026-11-30 %s:00:00 +0000 UTC|1\n' "$i" "$i" "$img" "$i"
+  done
+  for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22; do
+    p=1; [ "$i" = 01 ] && p=6
+    printf 'sbx%s|openclaw-sbx-%s|openclaw-sandbox:1|2026-12-01 %s:10:00 +0000 UTC|%s\n' "$i" "$i" "$i" "$p"
+  done
+} > "$FX47"
+# shellcheck disable=SC2016
+write_fake "$BIN47" docker '
+FX="'"$FX47"'"; RM="'"$RM47"'"
+case "$1" in
+  ps)
+    shift; filt=""; fmt=""
+    while [ $# -gt 0 ]; do case "$1" in --filter) filt="$filt $2"; shift 2 ;; --format) fmt="$2"; shift 2 ;; *) shift ;; esac; done
+    while IFS="|" read -r id name img created procs; do
+      grep -qx "$id" "$RM" 2>/dev/null && continue
+      ok=1
+      for f in $filt; do
+        case "$f" in
+          name=^/*) case "$name" in "${f#name=^/}"*) ;; *) ok=0 ;; esac ;;
+          ancestor=*) [ "$img" = "${f#ancestor=}" ] || ok=0 ;;
+          status=exited) ok=0 ;;
+        esac
+      done
+      [ "$ok" = 1 ] || continue
+      line="$fmt"
+      line="${line//\{\{.ID\}\}/$id}"; line="${line//\{\{.Names\}\}/$name}"
+      line="${line//\{\{.Image\}\}/$img}"; line="${line//\{\{.CreatedAt\}\}/$created}"
+      line="${line//\\t/	}"
+      printf "%s\n" "$line"
+    done < "$FX" ;;
+  top)
+    procs="$(awk -F"|" -v id="$2" "\$1==id {print \$5}" "$FX")"
+    [ -n "$procs" ] || exit 1
+    echo "UID PID CMD"; i=0; while [ "$i" -lt "$procs" ]; do echo "x $i y"; i=$((i+1)); done ;;
+  rm) echo "${*: -1}" >> "$RM" ;;
+  *) exit 0 ;;
+esac
+'
+# The reaper's helpers, as the file defines them: from the first helper to the
+# first call of the rename pass.
+_h47="$(awk '/^    _container_age_seconds\(\) \{/{p=1} /^    _rename_to_meaningful "/{exit} p' "$START47")"
+_mcpcall47="$(grep -m1 -E '^[[:space:]]*_enforce_sandbox_cap .*(github-mcp|mcp-github)' "$START47" | sed 's/^[[:space:]]*//')"
+_sbxcall47="$(grep -m1 -E '^[[:space:]]*_enforce_sandbox_cap "name=\^/openclaw-sbx-"' "$START47" | sed 's/^[[:space:]]*//')"
+reap47() { : > "$RM47"; env -i PATH="$BIN47:/usr/bin:/bin" "$BASH_BIN" -c "$_h47"$'\n'"$1" >/dev/null 2>&1; }
+reap47 "$_mcpcall47"
+check "T47: 12 pinned github-mcp-server containers, cap 8 -> the 4 oldest are removed by ID" \
+    "$([ "$(sort "$RM47" | tr '\n' ' ')" = "mcp01 mcp02 mcp03 mcp04 " ] && echo true || echo false)" "removed=$(tr '\n' ' ' < "$RM47") call=$_mcpcall47"
+reap47 "$_sbxcall47"
+check "T47: 22 sandboxes, cap 20 -> the 2 oldest IDLE ones go, a busy one is spared" \
+    "$([ "$(sort "$RM47" | tr '\n' ' ')" = "sbx02 sbx03 " ] && echo true || echo false)" "removed=$(tr '\n' ' ' < "$RM47")"
+check "T47: no reaper pass selects github-mcp-server by the :latest tag any more" \
+    "$(! grep -q 'ancestor=ghcr.io/github/github-mcp-server:latest' "$START47" && echo true || echo false)"
 
 set -e
 

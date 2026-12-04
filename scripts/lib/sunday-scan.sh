@@ -58,6 +58,16 @@
 #   sunday_catchup_pending / sunday_mark_promoted /
 #   sunday_move_aside_untracked_collisions / sunday_write_launcher_status
 #                                        - launcher helpers, see each comment.
+#   sunday_run_built_image_gate <scan_json> <max_critical> <image>...
+#                                        - post-build gate: scans each freshly
+#                                          built image by IMAGE ID before deploy.
+#   sunday_rollback_keep_date / sunday_prune_rollback_anchors /
+#   sunday_anchor_action / sunday_record_gate_passed
+#                                        - keep today's and the last promoted
+#                                          rollback anchors, never re-anchor
+#                                          images that did not pass the gate.
+#   sunday_build_space_needed_gb        - up-front build headroom estimate.
+#   sunday_wait_docker                  - bounded wait for `docker version`.
 #
 # Callers are expected to already define log/warn/die (sunday-upgrade-apply.sh
 # does); fallbacks are provided below so this file is independently testable.
@@ -210,6 +220,32 @@ PYEOF
   )
 }
 
+_sunday_load_ignore_register() {
+  # Accepted-risk register. Entries carry a justification, the arm-2 control
+  # covering the class, and an expiry that trivy honours natively — on that date
+  # the CVE counts again and the gate fails, forcing re-review instead of
+  # permanent amnesty. Two CRITICALs live here because they have no fixed
+  # version in ANY Debian release (libxml2, openssh-client): without a register
+  # a zero-CRITICAL gate could never pass and prod would be blocked forever.
+  local ignore_file="${SUNDAY_IGNORE_FILE:-${REPO:-.}/.trivyignore.yaml}"
+  _SUNDAY_IGNORE_ARGS=()
+  if [ -f "$ignore_file" ]; then
+    _SUNDAY_IGNORE_ARGS=(--ignorefile "$ignore_file")
+    log "scan: applying accepted-risk register $ignore_file"
+    _sunday_warn_expiring_acceptances "$ignore_file"
+  else
+    warn "scan: no accepted-risk register at $ignore_file — findings with no upstream fix will count against the gate"
+  fi
+}
+
+_sunday_refresh_db_logged() {
+  if sunday_refresh_trivy_db; then
+    log "scan: vulnerability DB refreshed through a container; host trivy scans offline against ${TRIVY_DB_ARGS[1]}"
+  else
+    warn "scan: DB refresh through a container failed — host trivy will download the DB itself"
+  fi
+}
+
 sunday_run_scan_gate() {
   local scan_json="$1" max_critical="$2"
   shift 2
@@ -222,20 +258,7 @@ sunday_run_scan_gate() {
   # while a scanner outage does not halt dev iteration.
   local enforce="${SUNDAY_SCAN_ENFORCE:-0}"
 
-  # Accepted-risk register. Entries carry a justification, the arm-2 control
-  # covering the class, and an expiry that trivy honours natively — on that date
-  # the CVE counts again and the gate fails, forcing re-review instead of
-  # permanent amnesty. Two CRITICALs live here because they have no fixed
-  # version in ANY Debian release (libxml2, openssh-client): without a register
-  # a zero-CRITICAL gate could never pass and prod would be blocked forever.
-  local ignore_args=() ignore_file="${SUNDAY_IGNORE_FILE:-${REPO:-.}/.trivyignore.yaml}"
-  if [ -f "$ignore_file" ]; then
-    ignore_args=(--ignorefile "$ignore_file")
-    log "scan: applying accepted-risk register $ignore_file"
-    _sunday_warn_expiring_acceptances "$ignore_file"
-  else
-    warn "scan: no accepted-risk register at $ignore_file — findings with no upstream fix will count against the gate"
-  fi
+  _sunday_load_ignore_register
 
   if ! sunday_ensure_trivy; then
     if [ -n "$max_critical" ] || [ "$enforce" = "1" ]; then
@@ -246,11 +269,7 @@ sunday_run_scan_gate() {
     return 0
   fi
 
-  if sunday_refresh_trivy_db; then
-    log "scan: vulnerability DB refreshed through a container; host trivy scans offline against ${TRIVY_DB_ARGS[1]}"
-  else
-    warn "scan: DB refresh through a container failed — host trivy will download the DB itself"
-  fi
+  _sunday_refresh_db_logged
 
   # Built up in a variable, not inside a `{ ... } > "$scan_json"` group: `log`
   # writes to stdout, and a redirected group redirects EVERYTHING printed
@@ -260,70 +279,18 @@ sunday_run_scan_gate() {
   # before reaching that log call; fixing the fallback here means real scans
   # actually reach it, which is what surfaced this.
   local total_crit=0 first=1 scanned=0 failed=0 body=""
-  local img resolved out crit high trc errf
+  local img resolved out crit high
   for img in "${images[@]}"; do
     if ! resolved="$(sunday_resolve_scan_image "$img")"; then
       warn "scan: no local image found at all for $img — nothing to scan"
       continue
     fi
-    # stderr is CAPTURED, never discarded. Until 2026-09-24 this line ended in
-    # `2>/dev/null || true`, so a crashing scanner and a clean image produced
-    # the identical observable: an empty string, logged as "trivy returned
-    # nothing". Three images were "scanned" that way for weeks. The real error,
-    # once anybody looked at it, was one line long:
-    #   unable to initialize a scan service: ... docker error: unable to get
-    #   history (...docker.sock...); remote error: UNAUTHORIZED
-    # trivy reaches local images THROUGH the docker socket, and when that socket
-    # is down it falls back to a registry that 401s on local-only tags. A gate
-    # that cannot tell "no vulnerabilities" from "the scanner never ran" is the
-    # exact defect class CLAUDE.md 0.0 exists to forbid.
-    # Retried, not single-shot. The vulnerability-DB download is the one part
-    # of this call that's genuinely flaky on this host -- a transient network
-    # hiccup fetching from the DB mirror (observed live 2026-10-04 and again
-    # 2026-10-11, same symptom both times: image scan 0/3, scans FAILED 3,
-    # recovered a few hours later by re-running --phase scan standalone once
-    # the network had recovered) has, until now, had zero retry protection,
-    # unlike the git-fetch hang fix from 2026-09-27. A single transient DB
-    # fetch failure should not need a human to notice the handoff's stale
-    # 0-images-scanned snapshot and re-run the scan by hand every week.
-    errf=""
-    trc=0
-    out=""
-    for _scan_try in 1 2 3; do
-      errf="$(mktemp)"
-      trc=0
-      # -k: a hung trivy ignores SIGTERM ("attempting graceful shutdown", prod
-      # 2026-10-23) and only dies to SIGKILL; TERM alone held a scan forever.
-      out="$(timeout -k "${SUNDAY_TRIVY_KILL_AFTER:-30}" "${SUNDAY_TRIVY_TIMEOUT:-300}" "${TRIVY_CMD[@]}" image --quiet --scanners vuln --severity CRITICAL,HIGH \
-              "${TRIVY_DB_ARGS[@]}" "${ignore_args[@]}" --format json "$resolved" 2>"$errf")" || trc=$?
-      if [ "$trc" -eq 0 ] && [ -n "$out" ]; then
-        break
-      fi
-      if [ "$_scan_try" -lt 3 ]; then
-        # SUNDAY_SCAN_RETRY_SLEEP overrides the per-attempt backoff unit
-        # (default 60s, real runs); tests set it to 0 so this loop's retry
-        # logic is exercised without three real minutes of sleeping.
-        warn "scan: trivy failed for $resolved (attempt ${_scan_try}/3, exit ${trc}) — retrying in $((_scan_try * ${SUNDAY_SCAN_RETRY_SLEEP:-60}))s:"
-        sed -n '1,6p' "$errf" | sed 's/^/      /' >&2
-        sleep $((_scan_try * ${SUNDAY_SCAN_RETRY_SLEEP:-60}))
-      fi
-    done
-    if [ "$trc" -ne 0 ] || [ -z "$out" ]; then
+    if ! out="$(_sunday_trivy_json "$resolved")"; then
       failed=$((failed + 1))
-      err "scan: trivy FAILED for $resolved after 3 attempts (exit ${trc}) — this is NOT a clean result:"
-      sed -n '1,6p' "$errf" | sed 's/^/      /' >&2
-      rm -f "$errf"
       continue
     fi
-    rm -f "$errf"
-    # grep exits 1 on zero matches (a clean image legitimately has 0 CRITICAL
-    # findings), and under this file's `set -euo pipefail` caller that would
-    # otherwise kill the whole run on the exact outcome a scan is supposed to
-    # report cleanly. `|| true` inside the group keeps the pipeline's real
-    # exit status at 0 for that case; `wc -l` still counts correctly on the
-    # resulting empty input.
-    crit="$(printf '%s' "$out" | { grep -o '"Severity": *"CRITICAL"' || true; } | wc -l | tr -d ' ')"
-    high="$(printf '%s' "$out" | { grep -o '"Severity": *"HIGH"'     || true; } | wc -l | tr -d ' ')"
+    crit="$(_sunday_count_severity CRITICAL "$out")"
+    high="$(_sunday_count_severity HIGH "$out")"
     total_crit=$((total_crit + crit))
     scanned=$((scanned + 1))
     if [ "$first" -eq 1 ]; then
@@ -360,7 +327,269 @@ sunday_run_scan_gate() {
   if [ -n "$max_critical" ] && [ "$total_crit" -gt "$max_critical" ]; then
     die 20 "CVE gate FAILED: ${total_crit} CRITICAL findings exceeds --max-critical=${max_critical}"
   fi
+  # 2026-12-01 attempt 4 printed "scan: PASS (3 image(s) scanned)" while the
+  # hermes scan had failed: dev only warns above, then fell through to here.
+  # An errored scan is never a PASS, in any environment.
+  if [ "$failed" -gt 0 ]; then
+    log "scan: INCOMPLETE (${scanned} image(s) scanned, ${failed} scan(s) FAILED) — not a PASS"
+    return 0
+  fi
   log "scan: PASS (${scanned} image(s) scanned)"
+}
+
+# _sunday_count_severity <CRITICAL|HIGH> <trivy-json> — number of findings.
+_sunday_count_severity() {
+  # grep exits 1 on zero matches (a clean image legitimately has 0 findings);
+  # `|| true` inside the group keeps that from killing a pipefail caller.
+  printf '%s' "$2" | { grep -o "\"Severity\": *\"$1\"" || true; } | wc -l | tr -d ' '
+}
+
+# _sunday_trivy_json <image-ref> — print trivy's JSON for one image, with
+#   retries. Returns non-zero (after printing trivy's stderr) when no usable
+#   report was produced. Uses TRIVY_CMD, TRIVY_DB_ARGS and _SUNDAY_IGNORE_ARGS.
+_SUNDAY_IGNORE_ARGS=()
+_sunday_trivy_json() {
+  local resolved="$1" out trc errf _scan_try
+  # stderr is CAPTURED, never discarded. Until 2026-09-24 this line ended in
+  # `2>/dev/null || true`, so a crashing scanner and a clean image produced
+  # the identical observable: an empty string, logged as "trivy returned
+  # nothing". Three images were "scanned" that way for weeks. The real error,
+  # once anybody looked at it, was one line long:
+  #   unable to initialize a scan service: ... docker error: unable to get
+  #   history (...docker.sock...); remote error: UNAUTHORIZED
+  # trivy reaches local images THROUGH the docker socket, and when that socket
+  # is down it falls back to a registry that 401s on local-only tags. A gate
+  # that cannot tell "no vulnerabilities" from "the scanner never ran" is the
+  # exact defect class CLAUDE.md 0.0 exists to forbid.
+  # Retried, not single-shot. The vulnerability-DB download is the one part
+  # of this call that's genuinely flaky on this host -- a transient network
+  # hiccup fetching from the DB mirror (observed live 2026-10-04 and again
+  # 2026-10-11, same symptom both times: image scan 0/3, scans FAILED 3,
+  # recovered a few hours later by re-running --phase scan standalone once
+  # the network had recovered) has, until now, had zero retry protection,
+  # unlike the git-fetch hang fix from 2026-09-27. A single transient DB
+  # fetch failure should not need a human to notice the handoff's stale
+  # 0-images-scanned snapshot and re-run the scan by hand every week.
+  errf=""
+  trc=0
+  out=""
+  for _scan_try in 1 2 3; do
+    errf="$(mktemp)"
+    trc=0
+    # -k: a hung trivy ignores SIGTERM ("attempting graceful shutdown", prod
+    # 2026-10-23) and only dies to SIGKILL; TERM alone held a scan forever.
+    out="$(timeout -k "${SUNDAY_TRIVY_KILL_AFTER:-30}" "${SUNDAY_TRIVY_TIMEOUT:-300}" "${TRIVY_CMD[@]}" image --quiet --scanners vuln --severity CRITICAL,HIGH \
+            "${TRIVY_DB_ARGS[@]}" "${_SUNDAY_IGNORE_ARGS[@]}" --format json "$resolved" 2>"$errf")" || trc=$?
+    if [ "$trc" -eq 0 ] && [ -n "$out" ]; then
+      break
+    fi
+    if [ "$_scan_try" -lt 3 ]; then
+      # SUNDAY_SCAN_RETRY_SLEEP overrides the per-attempt backoff unit
+      # (default 60s, real runs); tests set it to 0 so this loop's retry
+      # logic is exercised without three real minutes of sleeping.
+      warn "scan: trivy failed for $resolved (attempt ${_scan_try}/3, exit ${trc}) — retrying in $((_scan_try * ${SUNDAY_SCAN_RETRY_SLEEP:-60}))s:"
+      sed -n '1,6p' "$errf" | sed 's/^/      /' >&2
+      sleep $((_scan_try * ${SUNDAY_SCAN_RETRY_SLEEP:-60}))
+    fi
+  done
+  if [ "$trc" -ne 0 ] || [ -z "$out" ]; then
+    err "scan: trivy FAILED for $resolved after 3 attempts (exit ${trc}) — this is NOT a clean result:"
+    sed -n '1,6p' "$errf" | sed 's/^/      /' >&2
+    rm -f "$errf"
+    return 1
+  fi
+  rm -f "$errf"
+  printf '%s\n' "$out"
+}
+
+# ── Post-build gate: scan what gets deployed (2026-12-01) ────────────────────
+# phase_scan runs BEFORE phase_apply builds, so on 2026-12-01 it scanned the
+# previous :1.7.0 images and the run then deployed images nothing had scanned
+# (CLAUDE.md §0.0). This runs after every build and before `compose up`.
+#
+# sunday_run_built_image_gate <scan_json> <max_critical> <image>...
+#   Each <image> is the tag the build just wrote. It is resolved to its IMAGE
+#   ID with no fallback (a missing built image is a failure, never a reason to
+#   scan an older tag) and trivy is pointed at that ID, which cannot move under
+#   it. The report must name the same ID in Metadata.ImageID, or it is not a
+#   scan of this image. Same accepted-risk register as phase_scan. Threshold:
+#   <max_critical> when given, else 0 — any unaccepted CRITICAL stops the
+#   deploy. Any errored scan, absent scanner or missing image also fails, in
+#   dev and prod alike. Writes scan_json with each image's ID; returns 0 only
+#   on PASS. Never calls die: the caller must roll back first.
+sunday_run_built_image_gate() {
+  local scan_json="$1" max_critical="${2:-}"
+  shift 2
+  local limit="${max_critical:-0}" img id out crit high reported
+  local scanned=0 failed=0 total_crit=0 first=1 body=""
+
+  _sunday_load_ignore_register
+  if ! sunday_ensure_trivy; then
+    err "post-build scan: no trivy (and none provisionable via nix) — the images about to be deployed cannot be scanned"
+    printf '{\n  "phase": "post-build",\n  "scanner": "absent",\n  "scanned": 0,\n  "failed": %s,\n  "images": {}\n}\n' "$#" > "$scan_json"
+    return 1
+  fi
+  _sunday_refresh_db_logged
+
+  for img in "$@"; do
+    id="$(docker image inspect --format '{{.Id}}' "$img" 2>/dev/null | head -1 || true)"
+    case "$id" in
+      sha256:*) ;;
+      *) err "post-build scan: built image $img does not exist — cannot scan what would be deployed"
+         failed=$((failed + 1)); continue ;;
+    esac
+    if ! out="$(_sunday_trivy_json "$id")"; then
+      failed=$((failed + 1))
+      continue
+    fi
+    reported="$(printf '%s' "$out" | grep -oE '"ImageID": *"[^"]*"' | head -1 | sed -E 's/.*"([^"]*)"$/\1/' || true)"
+    if [ "$reported" != "$id" ]; then
+      err "post-build scan: trivy reported on '${reported:-nothing}', not on $img ($id) — not a scan of this image"
+      failed=$((failed + 1))
+      continue
+    fi
+    crit="$(_sunday_count_severity CRITICAL "$out")"
+    high="$(_sunday_count_severity HIGH "$out")"
+    total_crit=$((total_crit + crit))
+    scanned=$((scanned + 1))
+    if [ "$first" -eq 1 ]; then first=0; else body="${body},"$'\n'; fi
+    body="${body}    \"${img}\": {\"image_id\": \"${id}\", \"critical\": ${crit}, \"high\": ${high}}"
+    log "post-build scan: $img ($id) -> ${crit} CRITICAL / ${high} HIGH"
+  done
+  printf '{\n  "phase": "post-build",\n  "scanner": "trivy",\n  "scanned": %s,\n  "failed": %s,\n  "max_critical": %s,\n  "images": {\n%s\n  }\n}\n' \
+    "$scanned" "$failed" "$limit" "$body" > "$scan_json"
+  log "post-build scan: wrote $scan_json (CRITICAL: ${total_crit}, scanned: ${scanned}, FAILED: ${failed})"
+
+  if [ "$failed" -gt 0 ] || [ "$scanned" -eq 0 ]; then
+    err "post-build scan: FAILED — ${failed} of $# built image(s) were not scanned; refusing to deploy them"
+    return 1
+  fi
+  if [ "$total_crit" -gt "$limit" ]; then
+    err "post-build scan: FAILED — ${total_crit} unaccepted CRITICAL finding(s) in the built images (allowed: ${limit}); refusing to deploy them"
+    return 1
+  fi
+  log "post-build scan: PASS (${scanned} built image(s) scanned by ID)"
+}
+
+# ── Rollback anchors (2026-12-01) ────────────────────────────────────────────
+# Baseline re-tagged agentshroud-rollback/<container>:<today> every run, so tags
+# piled up, and attempt 4 on 12-01 overwrote the anchor with images attempt 3
+# had deployed but that never passed the prod gate. Exactly two sets are kept:
+# today's, and the last promoted one. No date is assumed to exist.
+
+# sunday_rollback_keep_date <dev|prod> <handoff_dir>
+#   prod: the newest "promoted_on" across prod-promoted-*.json. dev: the date of
+#   the newest dev-result-*.json whose status is PASS. Prints nothing if none.
+sunday_rollback_keep_date() {
+  local env="$1" dir="$2" f d best=""
+  if [ "$env" = prod ]; then
+    for f in "$dir"/prod-promoted-*.json; do
+      [ -f "$f" ] || continue
+      d="$(_sunday_json_field "$f" promoted_on)"
+      case "$d" in [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;; *) continue ;; esac
+      [[ "$d" > "$best" ]] && best="$d"
+    done
+  else
+    for f in "$dir"/dev-result-*.json; do
+      [ -f "$f" ] || continue
+      [ "$(_sunday_json_field "$f" status)" = PASS ] || continue
+      d="$(_sunday_json_field "$f" date)"
+      case "$d" in [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;; *) continue ;; esac
+      [[ "$d" > "$best" ]] && best="$d"
+    done
+  fi
+  [ -z "$best" ] || printf '%s\n' "$best"
+  return 0
+}
+
+# sunday_prune_rollback_anchors <today> [keep_date]
+#   Untag every agentshroud-rollback/* tag except <today> and [keep_date].
+#   `docker rmi` without -f only removes the tag; an image still in use refuses.
+sunday_prune_rollback_anchors() {
+  local today="$1" keep="${2:-}" ref tag removed=0 refused=0
+  while IFS= read -r ref; do
+    case "$ref" in agentshroud-rollback/*:*) ;; *) continue ;; esac
+    tag="${ref##*:}"
+    [ "$tag" = "$today" ] && continue
+    [ -n "$keep" ] && [ "$tag" = "$keep" ] && continue
+    if docker rmi "$ref" >/dev/null 2>&1; then
+      removed=$((removed + 1))
+    else
+      refused=$((refused + 1))
+      warn "baseline: could not remove old rollback anchor $ref"
+    fi
+  done <<<"$(docker images --format '{{.Repository}}:{{.Tag}}' 2>/dev/null || true)"
+  log "baseline: rollback anchors kept: ${today}${keep:+ and ${keep} (last promoted)}; removed ${removed} other tag(s), ${refused} refused"
+}
+
+# sunday_anchor_action <anchor_id|''> <running_id> <gate_passed_file> <container>
+#   tag  — no anchor for today yet, or the running image passed the gate today
+#   same — today's anchor already is the running image
+#   keep — the running image differs from today's anchor and never passed the
+#          gate: an earlier attempt deployed it; keep the anchor it replaced.
+sunday_anchor_action() {
+  local anchor="$1" running="$2" passed="$3" c="$4"
+  if [ -z "$anchor" ]; then echo tag; return 0; fi
+  if [ "$anchor" = "$running" ]; then echo same; return 0; fi
+  if [ -f "$passed" ] && grep -qxF "$c $running" "$passed"; then echo tag; return 0; fi
+  echo keep
+}
+
+# sunday_record_gate_passed <file> <container>...
+#   Record "<container> <image_id>" for each running container. Written only
+#   after a run passed every gate, so a later attempt today may re-anchor them.
+sunday_record_gate_passed() {
+  local f="$1" c id
+  shift
+  : > "$f" || return 1
+  for c in "$@"; do
+    id="$(docker inspect --format '{{.Image}}' "$c" 2>/dev/null | head -1 || true)"
+    [ -z "$id" ] || printf '%s %s\n' "$c" "$id" >> "$f"
+  done
+  return 0
+}
+
+# ── Build headroom, estimated up front (2026-12-01) ──────────────────────────
+# Attempt 4 failed the per-build 25GiB guard 105 minutes in, before openclaw.
+# sunday_build_space_needed_gb <margin_gb> <default_gb> <svc=image>...
+#   GiB the builds need: per service, SUNDAY_BUILD_ESTIMATE_GB_<SVC> when set
+#   (upper-cased, '-' as '_'), else the current size of its image, else
+#   <default_gb>; summed, rounded up, plus <margin_gb>.
+sunday_build_space_needed_gb() {
+  local margin="$1" dflt="$2" pair svc img var est bytes total=0 gib=1073741824
+  shift 2
+  for pair in "$@"; do
+    svc="${pair%%=*}"; img="${pair#*=}"
+    var="SUNDAY_BUILD_ESTIMATE_GB_$(printf '%s' "$svc" | tr 'a-z-' 'A-Z_' | tr -cd 'A-Z0-9_')"
+    est="${!var:-}"
+    if [[ "$est" =~ ^[0-9]+$ ]]; then
+      total=$((total + est * gib)); continue
+    fi
+    bytes="$(docker image inspect --format '{{.Size}}' "$img" 2>/dev/null | head -1 || true)"
+    if [[ "$bytes" =~ ^[0-9]+$ ]]; then
+      total=$((total + bytes))
+    else
+      total=$((total + dflt * gib))
+    fi
+  done
+  echo $(( (total + gib - 1) / gib + margin ))
+}
+
+# ── Docker reachability before a rollback (2026-12-01) ──────────────────────
+# sunday_wait_docker [budget_s] — 0 once `docker version` answers, polling with
+#   doubling backoff (SUNDAY_DOCKER_BACKOFF, default 5s, capped at 60s) for up
+#   to budget seconds (SUNDAY_ROLLBACK_DOCKER_WAIT, default 300). The sleep is
+#   SUNDAY_SLEEP_CMD so tests need not wait.
+sunday_wait_docker() {
+  local budget="${1:-${SUNDAY_ROLLBACK_DOCKER_WAIT:-300}}" delay="${SUNDAY_DOCKER_BACKOFF:-5}" waited=0
+  while :; do
+    timeout 20 docker version >/dev/null 2>&1 && return 0
+    [ "$waited" -ge "$budget" ] && return 1
+    warn "restore: docker not answering — retrying in ${delay}s (${waited}s/${budget}s)"
+    ${SUNDAY_SLEEP_CMD:-sleep} "$delay"
+    waited=$((waited + delay))
+    delay=$((delay * 2)); [ "$delay" -le 60 ] || delay=60
+  done
 }
 
 # ── Handoff truth (CLAUDE.md §0.0) ───────────────────────────────────────────
@@ -753,6 +982,14 @@ sunday_restore_stack() {
   if sunday_stack_check >&2; then echo STACK_RESTARTED; return 0; fi
   if [ ! -f "$rollback" ]; then
     warn "restore: no rollback anchor at $rollback — stack is DEGRADED, human required"
+    echo STACK_DEGRADED
+    return 1
+  fi
+  # 2026-12-01 attempt 4: the rollback hit `docker.sock/_ping: EOF` and the
+  # stack was declared DEGRADED at once. A rollback through a dead socket
+  # proves nothing about the stack, so wait for Docker first.
+  if ! sunday_wait_docker; then
+    warn "restore: docker did not answer within ${SUNDAY_ROLLBACK_DOCKER_WAIT:-300}s — rollback NOT attempted; stack is DEGRADED, human required"
     echo STACK_DEGRADED
     return 1
   fi
