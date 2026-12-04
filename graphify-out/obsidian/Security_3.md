@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/archive/README.md"
 type: "document"
-community: "Community 912"
-location: "L1197"
+community: "Quick Navigation"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_912
+  - community/Quick_Navigation
 ---
 
 # Security
 
 ## Connections
-- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
+- [[Quick Navigation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_912
+#graphify/document #graphify/EXTRACTED #community/Quick_Navigation

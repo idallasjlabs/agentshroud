@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 36"
+community: "test_llm_proxy.py"
 location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/test_llm_proxypy
 ---
 
 # _make_fake_urlopen()
 
 ## Connections
 - [[Return a monkeypatched urlopen that captures the Request headers.]] - `rationale_for` [EXTRACTED]
-- [[fake_urlopen()_30]] - `indirect_call` [INFERRED]
+- [[fake_urlopen()_69]] - `indirect_call` [INFERRED]
 - [[test_credential_injector_does_not_overwrite_existing_bearer()]] - `calls` [EXTRACTED]
 - [[test_credential_injector_injects_bearer_for_anthropic_x_api_key()]] - `calls` [EXTRACTED]
 - [[test_credential_injector_not_applied_for_non_anthropic_dest()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

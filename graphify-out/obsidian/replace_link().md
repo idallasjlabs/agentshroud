@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "Community 1099"
+community: "._is_domain_allowed"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1099
+  - community/_is_domain_allowed
 ---
 
 # replace_link()
 
 ## Connections
-- [[._is_domain_allowed()]] - `calls` [EXTRACTED]
-- [[._is_internal_link()]] - `calls` [EXTRACTED]
-- [[._url_has_blocked_patterns()]] - `calls` [EXTRACTED]
-- [[.sanitize_links()]] - `indirect_call` [INFERRED]
+- [[dot-_is_domain_allowed()]] - `calls` [EXTRACTED]
+- [[dot-_is_internal_link()]] - `calls` [EXTRACTED]
+- [[dot-_url_has_blocked_patterns()]] - `calls` [EXTRACTED]
+- [[dot-sanitize_links()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1099
+#graphify/code #graphify/EXTRACTED #community/_is_domain_allowed

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "make_httpx_fetcher"
+community: "_FakeStreamResponse"
 location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_httpx_fetcher
+  - community/_FakeStreamResponse
 ---
 
 # ._patch_stream()
@@ -22,4 +22,4 @@ tags:
 - [[TestMakeHttpxFetcher]] - `method` [EXTRACTED]
 - [[_fake_stream()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher
+#graphify/code #graphify/EXTRACTED #community/_FakeStreamResponse

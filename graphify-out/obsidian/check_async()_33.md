@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 35"
-location: "L2941"
+community: "FakeRBAC"
+location: "L6108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/FakeRBAC
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_raw_web_fetch_json_ip_host_does_not_queue_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_non_http_url_does_not_suppress_separate_bare_domain_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

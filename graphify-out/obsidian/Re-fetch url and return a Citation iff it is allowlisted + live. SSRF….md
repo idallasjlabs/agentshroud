@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "rationale"
-community: "Community 1489"
+community: "._verify_url"
 location: "L143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1489
+  - community/_verify_url
 ---
 
 # Re-fetch *url* and return a Citation iff it is allowlisted + live. SSRF…
 
 ## Connections
-- [[._verify_url()]] - `rationale_for` [EXTRACTED]
+- [[dot-_verify_url()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1489
+#graphify/rationale #graphify/EXTRACTED #community/_verify_url

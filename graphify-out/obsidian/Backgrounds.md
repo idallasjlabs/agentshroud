@@ -1,17 +1,17 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1660"
+community: "Logo Usage"
 location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1660
+  - community/Logo_Usage
 ---
 
 # Backgrounds
 
 ## Connections
-- [[Logo Usage_3]] - `contains` [EXTRACTED]
+- [[Logo Usage]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1660
+#graphify/document #graphify/EXTRACTED #community/Logo_Usage

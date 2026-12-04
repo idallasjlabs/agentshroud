@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 715"
-location: "L615"
+community: "MCPToolCall"
+location: "L529"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_715
+  - community/MCPToolCall
 ---
 
 # __init__()
 
 ## Connections
-- [[.test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
+- [[dot-test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_715
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

@@ -11,7 +11,7 @@ members: 21
 - [[1. Change Documentation_5]] - document - .github/agents/i-ps.agent.md
 - [[2. Testing Evidence_5]] - document - .github/agents/i-ps.agent.md
 - [[3. Backups & Rollback_5]] - document - .github/agents/i-ps.agent.md
-- [[4. Blast Radius_12]] - document - .github/agents/i-ps.agent.md
+- [[4. Blast Radius_6]] - document - .github/agents/i-ps.agent.md
 - [[5. Observability_5]] - document - .github/agents/i-ps.agent.md
 - [[6. Security_5]] - document - .github/agents/i-ps.agent.md
 - [[7. Communication_5]] - document - .github/agents/i-ps.agent.md
@@ -24,7 +24,7 @@ members: 21
 - [[Post-Deployment Verification_5]] - document - .github/agents/i-ps.agent.md
 - [[Pre-Deployment Checklist_5]] - document - .github/agents/i-ps.agent.md
 - [[Resume After Testing (MANDATORY)_5]] - document - .github/agents/i-ps.agent.md
-- [[Role_240]] - document - .github/agents/i-ps.agent.md
+- [[Role_184]] - document - .github/agents/i-ps.agent.md
 - [[Short-Term (15 min – 24 hr)_5]] - document - .github/agents/i-ps.agent.md
 - [[Sign-Off_5]] - document - .github/agents/i-ps.agent.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - document - .github/agents/i-ps.agent.md

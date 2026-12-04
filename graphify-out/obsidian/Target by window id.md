@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/peekaboo/SKILL.md"
 type: "document"
-community: "Community 823"
+community: "Examples"
 location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_823
+  - community/Examples
 ---
 
 # Target by window id
 
 ## Connections
-- [[Examples]] - `contains` [EXTRACTED]
+- [[Examples_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_823
+#graphify/document #graphify/EXTRACTED #community/Examples

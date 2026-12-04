@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "Community 0"
+community: "ApprovalRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ApprovalRequest
 ---
 
 # test_approval_queue.py
@@ -17,8 +17,8 @@ tags:
 - [[ApprovalRequest]] - `imports` [EXTRACTED]
 - [[Tests for approval queue]] - `rationale_for` [EXTRACTED]
 - [[_HangingWebSocket]] - `contains` [EXTRACTED]
-- [[approval_queue()]] - `contains` [EXTRACTED]
-- [[asyncio_7]] - `imports` [EXTRACTED]
+- [[approval_queue()_1]] - `contains` [EXTRACTED]
+- [[asyncio_22]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[test_websocket_connect()]] - `contains` [EXTRACTED]
 - [[test_websocket_disconnect()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/MiddlewareManager
 ---
 
 # Exception
 
 ## Connections
-- [[TokenRejected]] - `inherits` [EXTRACTED]
+- [[dot-_record_guard_init_failure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

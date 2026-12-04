@@ -1,18 +1,18 @@
 ---
 source_file: "BRAND.md"
 type: "document"
-community: "Community 910"
+community: "AgentShroud™ Brand Guidelines"
 location: "L21"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Community_910
+  - graphify/EXTRACTED
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Trademark
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 - [[AgentShroud™ Security Policy]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_910
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/PAIRING_INSTRUCTIONS.md"
+source_file: "docs/vault/05 - Dependencies/python-jose.md"
 type: "document"
-community: "Community 855"
-location: "L80"
+community: "python-jose"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_855
+  - community/python-jose
 ---
 
 # Security Note
 
 ## Connections
-- [[OpenClaw Control UI Pairing Instructions]] - `contains` [EXTRACTED]
+- [[python-jose_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_855
+#graphify/document #graphify/EXTRACTED #community/python-jose

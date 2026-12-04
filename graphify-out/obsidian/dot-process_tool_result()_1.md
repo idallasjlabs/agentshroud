@@ -1,22 +1,19 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "._extract_egress_targets"
-location: "L756"
+community: "MiddlewareResult"
+location: "L1394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/MiddlewareResult
 ---
 
 # .process_tool_result()
 
 ## Connections
-- [[dot-_emit_privacy_event()]] - `calls` [EXTRACTED]
-- [[dot-_sanitize_admin_private_data()]] - `calls` [EXTRACTED]
-- [[MCPProxy]] - `method` [EXTRACTED]
-- [[MCPToolResult]] - `references` [EXTRACTED]
-- [[Process a tool result coming back (for cases where execution happens…]] - `rationale_for` [EXTRACTED]
-- [[ProxyResult]] - `calls` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
+- [[MiddlewareManager]] - `method` [EXTRACTED]
+- [[Process tool result through PII sanitization before it reaches agent Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/code #graphify/EXTRACTED #community/MiddlewareResult

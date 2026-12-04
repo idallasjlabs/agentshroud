@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 229"
+community: "pydantic.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/pydanticmd
 ---
 
 # intel_report.py
@@ -24,4 +24,4 @@ tags:
 - [[test_citation_verifier.py]] - `imports_from` [EXTRACTED]
 - [[test_intel_pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_229
+#graphify/code #graphify/EXTRACTED #community/pydanticmd

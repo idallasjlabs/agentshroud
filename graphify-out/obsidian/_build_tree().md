@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "code"
-community: "Community 300"
+community: "SkillGuard"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/SkillGuard
 ---
 
 # _build_tree()
 
 ## Connections
-- [[.from_source()]] - `calls` [EXTRACTED]
-- [[Path_28]] - `references` [EXTRACTED]
+- [[dot-from_source()]] - `calls` [EXTRACTED]
+- [[Path_8]] - `references` [EXTRACTED]
 - [[Read every manifest entry under source, failing CLOSED on unreadable files.…]] - `rationale_for` [EXTRACTED]
 - [[SkillsManifest]] - `uses` [INFERRED]
-- [[main()_17]] - `calls` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
 - [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

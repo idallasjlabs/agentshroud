@@ -16,6 +16,6 @@ tags:
 - [[AuditChain]] - `calls` [EXTRACTED]
 - [[TestAuditChainBounded]] - `method` [EXTRACTED]
 - [[append_owner_bypass writes to the hash chain AND persists a HIGH 'owner_bypass'…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AuditChain

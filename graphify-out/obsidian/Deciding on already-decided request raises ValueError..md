@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "rationale"
-community: "Community 0"
+community: "ApprovalRequest"
 location: "L245"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ApprovalRequest
 ---
 
 # Deciding on already-decided request raises ValueError.
 
 ## Connections
-- [[.test_double_decide_raises()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_double_decide_raises()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

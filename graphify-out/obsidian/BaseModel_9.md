@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "SSHConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/SSHConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[OwnerEmailRequest]] - `inherits` [EXTRACTED]
+- [[SSHConfig]] - `inherits` [EXTRACTED]
+- [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/SSHConfig

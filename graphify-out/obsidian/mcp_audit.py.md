@@ -1,17 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
-type: "document"
-community: "Community 860"
+source_file: "gateway/proxy/mcp_audit.py"
+type: "code"
+community: "MCPAuditTrail"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_860
+  - community/MCPAuditTrail
 ---
 
-# mcp_audit.py.md
+# mcp_audit.py
 
 ## Connections
-- [[mcp_audit.py_1]] - `contains` [EXTRACTED]
+- [[MCPAuditEntry]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
+- [[proxy__init__.py]] - `re_exports` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `imports_from` [EXTRACTED]
+- [[test_mcp_proxy_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_860
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

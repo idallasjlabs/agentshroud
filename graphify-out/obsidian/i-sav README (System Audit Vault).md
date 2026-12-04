@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-sav/README.md"
 type: "document"
-community: "Community 307"
+community: "Architecture Overview.md"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_307
+  - community/Architecture_Overviewmd
 ---
 
 # i-sav README (System Audit Vault)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_307
+#graphify/document #graphify/INFERRED #community/Architecture_Overviewmd

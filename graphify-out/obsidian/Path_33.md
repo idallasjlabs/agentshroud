@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "api.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/apipy
 ---
 
 # Path
 
 ## Connections
-- [[_write()_1]] - `references` [EXTRACTED]
+- [[_skills_reload_paths()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/apipy

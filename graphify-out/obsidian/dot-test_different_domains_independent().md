@@ -12,7 +12,7 @@ tags:
 # .test_different_domains_independent()
 
 ## Connections
-- [[TestRateLimiting_2]] - `method` [EXTRACTED]
+- [[TestRateLimiting_3]] - `method` [EXTRACTED]
 - [[WebProxy]] - `calls` [EXTRACTED]
 - [[WebProxyConfig]] - `calls` [EXTRACTED]
 

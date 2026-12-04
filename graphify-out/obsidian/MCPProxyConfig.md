@@ -1,37 +1,37 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "Community 21"
+community: "MCPProxy"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/MCPProxy
 ---
 
 # MCPProxyConfig
 
 ## Connections
-- [[.__init__()_49]] - `references` [EXTRACTED]
-- [[.__init__()_52]] - `references` [EXTRACTED]
-- [[.from_dict()_6]] - `method` [EXTRACTED]
-- [[.test_disabled_server_blocked()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_183]] - `references` [EXTRACTED]
+- [[dot-__init__()_118]] - `references` [EXTRACTED]
+- [[dot-from_dict()_3]] - `method` [EXTRACTED]
+- [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
 - [[MCPPermissionManager]] - `uses` [INFERRED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[TestAllowDenyList]] - `uses` [INFERRED]
 - [[TestConfigParsing]] - `uses` [INFERRED]
 - [[Top-level MCP proxy configuration.]] - `rationale_for` [EXTRACTED]
-- [[config()_2]] - `uses` [INFERRED]
+- [[config()]] - `uses` [INFERRED]
 - [[config()_3]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[make_config()]] - `calls` [EXTRACTED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `imports` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
+- [[mcp_permissions.py]] - `imports` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[test_mcp_permissions.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

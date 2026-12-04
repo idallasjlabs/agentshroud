@@ -1,21 +1,22 @@
 ---
-source_file: "gateway/security/rate_limit_guard.py"
+source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "RateLimitGuard"
-location: "L108"
+community: "DNSFilterConfig"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/DNSFilterConfig
 ---
 
 # .check()
 
 ## Connections
-- [[dot-_burst_limit()]] - `calls` [EXTRACTED]
-- [[dot-_sustained_limit()]] - `calls` [EXTRACTED]
-- [[RateLimitDecision]] - `calls` [EXTRACTED]
-- [[RateLimitGuard]] - `method` [EXTRACTED]
-- [[Record one request for (agent_id, tool) and decide allowblock. Fail-closed on…]] - `rationale_for` [EXTRACTED]
+- [[dot-_cleanup_rate_window()]] - `calls` [EXTRACTED]
+- [[dot-_detect_tunneling()]] - `calls` [EXTRACTED]
+- [[dot-_domain_in_allowlist()]] - `calls` [EXTRACTED]
+- [[DNSFilter]] - `method` [EXTRACTED]
+- [[DNSQuery]] - `calls` [EXTRACTED]
+- [[DNSVerdict]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 78"
+community: "deep_security_test"
 location: "L3275"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_78
+  - community/deep_security_test
 ---
 
 # deep_security_test()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[Comprehensive security integration test — tests every module with real payloads.]] - `rationale_for` [EXTRACTED]
 - [[ContainerSnapshot]] - `uses` [INFERRED]
 - [[ContextGuard]] - `uses` [INFERRED]
@@ -28,12 +28,13 @@ tags:
 - [[ResourceGuard]] - `uses` [INFERRED]
 - [[ResourceLimits]] - `uses` [INFERRED]
 - [[Session]] - `uses` [INFERRED]
+- [[TokenValidator]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
 - [[_check_mod()]] - `contains` [EXTRACTED]
 - [[_pii()]] - `contains` [EXTRACTED]
 - [[atest()]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
-- [[post_8]] - `references` [EXTRACTED]
+- [[post]] - `references` [EXTRACTED]
 - [[t_alert()]] - `indirect_call` [INFERRED]
 - [[t_audit()]] - `indirect_call` [INFERRED]
 - [[t_auth()]] - `indirect_call` [INFERRED]
@@ -60,4 +61,4 @@ tags:
 - [[t_trust()]] - `indirect_call` [INFERRED]
 - [[test()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_78
+#graphify/code #graphify/INFERRED #community/deep_security_test

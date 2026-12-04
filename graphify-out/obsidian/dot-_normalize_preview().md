@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: ".record_activity"
+community: "CollaboratorActivityTracker"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/record_activity
+  - community/CollaboratorActivityTracker
 ---
 
 # ._normalize_preview()
@@ -16,4 +16,4 @@ tags:
 - [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
 - [[Normalize previews to single-line safe text for JSONL + markdown mirrors.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/record_activity
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

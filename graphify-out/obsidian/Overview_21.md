@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 445"
-location: "L16"
+community: "5. Zabbix MCP Server"
+location: "L1360"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_445
+  - community/5_Zabbix_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - `contains` [EXTRACTED]
+- [[5. Zabbix MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_445
+#graphify/document #graphify/EXTRACTED #community/5_Zabbix_MCP_Server

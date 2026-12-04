@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-session-prompt/SKILL.md"
+source_file: ".opencode/agents/i-session-prompt.md"
 type: "document"
-community: "Community 996"
-location: "L113"
+community: "Workflow: Survey → Draft → Inject → Confirm"
+location: "L115"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_996
+  - community/Workflow_Survey__Draft__Inject__Confirm
 ---
 
 # Step 4 — Write the File
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflow Survey → Draft → Inject → Confirm_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_996
+#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

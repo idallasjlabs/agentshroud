@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-tdd.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Community 1047"
-location: "L11"
+community: "Vulcan — Subject Matter Auditor"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

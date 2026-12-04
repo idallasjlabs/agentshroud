@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "TestPatternMatching"
 location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/TestPatternMatching
 ---
 
 # Symlinks should be resolved - symlink to blocked path must be caught.
 
 ## Connections
-- [[.test_symlink_resolution()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_symlink_resolution()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/TestPatternMatching

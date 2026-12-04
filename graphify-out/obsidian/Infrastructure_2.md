@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/sec-defense.md"
+source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "Community 843"
-location: "L152"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_843
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_2]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_843
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

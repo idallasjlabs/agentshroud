@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Community 178"
+community: "generate_report"
 location: "L794"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # TestHealthReport
 
 ## Connections
-- [[.test_format_report_string()]] - `method` [EXTRACTED]
-- [[.test_generate_report()_1]] - `method` [EXTRACTED]
-- [[.test_history_persistence()]] - `method` [EXTRACTED]
-- [[.test_trend_empty_db()]] - `method` [EXTRACTED]
+- [[dot-test_format_report_string()]] - `method` [EXTRACTED]
+- [[dot-test_generate_report()_1]] - `method` [EXTRACTED]
+- [[dot-test_history_persistence()]] - `method` [EXTRACTED]
+- [[dot-test_trend_empty_db()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/generate_report

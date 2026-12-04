@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/README.md"
 type: "document"
-community: "Community 1856"
+community: "Project Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1856
+  - community/Project_Documentation
 ---
 
 # Project Documentation
@@ -16,4 +16,4 @@ tags:
 - [[Planned Documents_4]] - `contains` [EXTRACTED]
 - [[projectREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1856
+#graphify/document #graphify/EXTRACTED #community/Project_Documentation

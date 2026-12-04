@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-qa/README.md"
+source_file: "docker/config/openclaw/skills/i-sav/README.md"
 type: "document"
-community: "Community 1706"
-location: "L14"
+community: "System Audit Vault"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1706
+  - community/System_Audit_Vault
 ---
 
 # Related Skills
 
 ## Connections
-- [[Quality Assurance (QA)_2]] - `contains` [EXTRACTED]
+- [[System Audit Vault_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1706
+#graphify/document #graphify/EXTRACTED #community/System_Audit_Vault

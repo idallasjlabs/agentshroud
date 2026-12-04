@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_shared_memory.py"
+source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 31"
-location: "L55"
+community: "test_security_regressions_v1_2.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/test_security_regressions_v1_2py
 ---
 
 # tmp_workspace()
 
 ## Connections
-- [[fixture_68]] - `references` [EXTRACTED]
-- [[test_shared_memory.py]] - `contains` [EXTRACTED]
+- [[Isolated temporary workspace for session manager.]] - `rationale_for` [EXTRACTED]
+- [[fixture_90]] - `references` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

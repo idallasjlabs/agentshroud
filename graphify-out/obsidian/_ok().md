@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 55"
-location: "L404"
+community: "test_http_proxy_coverage.py"
+location: "L192"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_55
+  - graphify/INFERRED
+  - community/test_http_proxy_coveragepy
 ---
 
 # _ok()
 
 ## Connections
-- [[MCPToolResult]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy_allows_policy_permitted_call()]] - `indirect_call` [INFERRED]
+- [[test_handle_client_tolerates_writer_close_failure()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/INFERRED #community/test_http_proxy_coveragepy

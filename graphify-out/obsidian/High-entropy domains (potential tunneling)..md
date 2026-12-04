@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 61"
+community: "test_security_audit.py"
 location: "L613"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/test_security_auditpy
 ---
 
 # High-entropy domains (potential tunneling).
 
 ## Connections
-- [[.test_dns_entropy_calculator()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_dns_entropy_calculator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

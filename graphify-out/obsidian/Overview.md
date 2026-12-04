@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/security-supply-chain.md"
+source_file: "docs/archive/SECURITY-ANALYSIS.md"
 type: "document"
-community: "Community 773"
-location: "L5"
+community: "AgentShroud Security Analysis & Hardening"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_773
+  - community/AgentShroud_Security_Analysis__Hardening
 ---
 
 # Overview
 
 ## Connections
-- [[Security Supply Chain Analysis]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_773
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening

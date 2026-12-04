@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 128"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/ResourceGuard
 ---
 
 # Exception
 
 ## Connections
-- [[SecurityError_1]] - `inherits` [EXTRACTED]
+- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

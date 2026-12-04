@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
+source_file: ".agents/skills/i-sec/README.md"
 type: "document"
-community: "Community 795"
-location: "L12"
+community: "Security Review (SEC)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_795
+  - community/Security_Review_SEC
 ---
 
 # Purpose
 
 ## Connections
-- [[agent_isolation.py_1]] - `contains` [EXTRACTED]
+- [[Security Review (SEC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_795
+#graphify/document #graphify/EXTRACTED #community/Security_Review_SEC

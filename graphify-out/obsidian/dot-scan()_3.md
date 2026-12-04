@@ -1,24 +1,19 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "prompt_guard.py"
-location: "L705"
+community: "MiddlewareManager"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/MiddlewareManager
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-_check_encoded_content()]] - `calls` [EXTRACTED]
-- [[dot-_check_unicode_tricks()]] - `calls` [EXTRACTED]
-- [[dot-scan_tool_result()_2]] - `calls` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
-- [[Scan input text for prompt injection patterns. Args text The user input to…]] - `rationale_for` [EXTRACTED]
-- [[ScanResult_1]] - `calls` [EXTRACTED]
-- [[detect_base64_payloads()]] - `calls` [EXTRACTED]
-- [[normalize_input()]] - `calls` [EXTRACTED]
+- [[PIIFinding]] - `calls` [EXTRACTED]
+- [[PIIScanResult]] - `calls` [EXTRACTED]
+- [[PIIScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

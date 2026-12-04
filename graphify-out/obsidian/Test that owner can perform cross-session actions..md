@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 668"
+community: "TestMiddlewareSessionEnforcement"
 location: "L428"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_668
+  - community/TestMiddlewareSessionEnforcement
 ---
 
 # Test that owner can perform cross-session actions.
 
 ## Connections
-- [[.test_middleware_owner_bypass()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_middleware_owner_bypass()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_668
+#graphify/rationale #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement

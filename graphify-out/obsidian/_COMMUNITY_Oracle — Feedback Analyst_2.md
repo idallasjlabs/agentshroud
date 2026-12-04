@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Input Requirements_34]] - document - .agents/skills/oracle/SKILL.md
-- [[Oracle — Feedback Analyst_2]] - document - .agents/skills/oracle/SKILL.md
-- [[Output Format_49]] - document - .agents/skills/oracle/SKILL.md
-- [[Persona_28]] - document - .agents/skills/oracle/SKILL.md
-- [[Quality Checklist_34]] - document - .agents/skills/oracle/SKILL.md
-- [[Role_99]] - document - .agents/skills/oracle/SKILL.md
-- [[System Prompt_28]] - document - .agents/skills/oracle/SKILL.md
-- [[skillsoracleSKILL]] - document - .agents/skills/oracle/SKILL.md
+- [[dot-cursoragentsoracle]] - document - .cursor/agents/oracle.md
+- [[Input Requirements_32]] - document - .cursor/agents/oracle.md
+- [[Oracle — Feedback Analyst_2]] - document - .cursor/agents/oracle.md
+- [[Output Format_40]] - document - .cursor/agents/oracle.md
+- [[Persona_32]] - document - .cursor/agents/oracle.md
+- [[Quality Checklist_32]] - document - .cursor/agents/oracle.md
+- [[Role_77]] - document - .cursor/agents/oracle.md
+- [[System Prompt_32]] - document - .cursor/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

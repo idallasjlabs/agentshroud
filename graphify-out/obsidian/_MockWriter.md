@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 32"
+community: "test_http_proxy_coverage.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/test_http_proxy_coveragepy
 ---
 
 # _MockWriter
 
 ## Connections
-- [[.__init__()_211]] - `method` [EXTRACTED]
-- [[.close()_19]] - `method` [EXTRACTED]
-- [[.drain()_1]] - `method` [EXTRACTED]
-- [[.get_extra_info()]] - `method` [EXTRACTED]
-- [[.write()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_130]] - `method` [EXTRACTED]
+- [[dot-close()_13]] - `method` [EXTRACTED]
+- [[dot-drain()_1]] - `method` [EXTRACTED]
+- [[dot-get_extra_info()]] - `method` [EXTRACTED]
+- [[dot-write()_1]] - `method` [EXTRACTED]
 - [[Minimal StreamWriter stand-in that records written bytes.]] - `rationale_for` [EXTRACTED]
 - [[_CloseRaisesWriter]] - `inherits` [EXTRACTED]
 - [[_SocketTransportWriter]] - `inherits` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[test_tunnel_retries_then_succeeds()]] - `calls` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

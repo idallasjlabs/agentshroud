@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 1"
+community: "ingest_api/main.py"
 location: "L4026"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/ingest_api/mainpy
 ---
 
 # get_my_permissions()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[Get permissions summary for the current user.]] - `rationale_for` [EXTRACTED]
-- [[Request_8]] - `references` [EXTRACTED]
-- [[get_8]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
+- [[get]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

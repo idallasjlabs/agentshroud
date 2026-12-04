@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 31"
-location: "L235"
+community: "test_soc_router_coverage.py"
+location: "L334"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_31
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_group_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
-- [[.test_user_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
+- [[test_correlation_unavailable_on_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

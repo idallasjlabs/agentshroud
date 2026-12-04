@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/references/extraction-spec.md"
 type: "document"
-community: "Community 2141"
+community: "openclaw/skills/graphify/references/extraction-spec.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2141
+  - community/openclaw/skills/graphify/references/extraction-specmd
 ---
 
 # graphify reference: extraction subagent prompt
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[openclawskillsgraphifyreferencesextraction-spec]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2141
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/graphify/references/extraction-specmd

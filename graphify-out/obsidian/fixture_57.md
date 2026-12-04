@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "GatewayConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/GatewayConfig
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_1]] - `references` [EXTRACTED]
+- [[router()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

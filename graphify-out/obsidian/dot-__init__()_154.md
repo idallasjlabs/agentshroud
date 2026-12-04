@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "EdgeStore"
-location: "L57"
+community: "FakeRBAC"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/FakeRBAC
 ---
 
 # .__init__()
 
 ## Connections
-- [[Facade_1]] - `method` [EXTRACTED]
+- [[FakeRBAC]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

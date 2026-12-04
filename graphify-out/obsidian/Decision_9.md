@@ -1,19 +1,19 @@
 ---
-source_file: "docs/architecture/adr/ADR-007-zero-config-security.md"
+source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "Community 1131"
-location: "L10"
+community: "ADR-006: Multi-Runtime Container Support"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1131
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-007 Zero-Config Security (docker-compose up = fully secured)]] - `contains` [EXTRACTED]
-- [[Auto-Configuration Features]] - `contains` [EXTRACTED]
-- [[Configuration Hierarchy]] - `contains` [EXTRACTED]
+- [[ADR-006 Multi-Runtime Container Support]] - `contains` [EXTRACTED]
+- [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - `references` [EXTRACTED]
+- [[Runtime Abstraction Layer]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1131
+#graphify/document #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

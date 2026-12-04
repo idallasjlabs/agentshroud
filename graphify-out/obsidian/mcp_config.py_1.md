@@ -1,26 +1,26 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "Community 1003"
+community: "mcp_config.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1003
+  - community/mcp_configpy
 ---
 
 # mcp_config.py
 
 ## Connections
-- [[Configuration  Environment Variables_19]] - `contains` [EXTRACTED]
-- [[Function Details_32]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_34]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables]] - `contains` [EXTRACTED]
+- [[Function Details_1]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_1]] - `contains` [EXTRACTED]
 - [[MCPProxyConfig Fields]] - `contains` [EXTRACTED]
 - [[MCPServerConfig Fields]] - `contains` [EXTRACTED]
 - [[PermissionLevel Ordering]] - `contains` [EXTRACTED]
-- [[Purpose_53]] - `contains` [EXTRACTED]
-- [[Related_34]] - `contains` [EXTRACTED]
-- [[Responsibilities_34]] - `contains` [EXTRACTED]
+- [[Purpose_1]] - `contains` [EXTRACTED]
+- [[Related_1]] - `contains` [EXTRACTED]
+- [[Responsibilities_1]] - `contains` [EXTRACTED]
 - [[mcp_config.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1003
+#graphify/document #graphify/EXTRACTED #community/mcp_configpy

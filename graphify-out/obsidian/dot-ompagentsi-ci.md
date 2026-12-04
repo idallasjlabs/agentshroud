@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-ci.md
 
 ## Connections
-- [[Skill ci_5]] - `contains` [EXTRACTED]
+- [[Skill ci_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-cimd

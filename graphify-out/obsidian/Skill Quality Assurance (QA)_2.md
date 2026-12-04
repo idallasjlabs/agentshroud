@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
+source_file: ".cursor/agents/i-qa.md"
 type: "document"
-community: "Community 610"
-location: "L5"
+community: "Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_610
+  - community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT
 ---
 
 # Skill: Quality Assurance (QA)
 
 ## Connections
-- [[Objective_8]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-qa]] - `contains` [EXTRACTED]
+- [[Objective_10]] - `contains` [EXTRACTED]
 - [[Output Format_75]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_2]] - `contains` [EXTRACTED]
-- [[Role_164]] - `contains` [EXTRACTED]
+- [[Role_189]] - `contains` [EXTRACTED]
 - [[Testing Hierarchy_2]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-qaSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_610
+#graphify/document #graphify/EXTRACTED #community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT

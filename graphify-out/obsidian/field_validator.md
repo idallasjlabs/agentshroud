@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 13"
+community: "CompetitiveIntelReport"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/CompetitiveIntelReport
 ---
 
 # field_validator
 
 ## Connections
-- [[.coerce_members()]] - `references` [EXTRACTED]
-- [[.normalise_topics()]] - `references` [EXTRACTED]
-- [[.validate_mode()]] - `references` [EXTRACTED]
+- [[dot-report_id_not_empty()]] - `references` [EXTRACTED]
+- [[dot-source_not_empty()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

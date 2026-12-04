@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "rationale"
-community: "Community 17"
+community: "test_e2e_proxy.py"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/test_e2e_proxypy
 ---
 
 # Scan a message through the security pipeline.
 
 ## Connections
-- [[.scan()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy

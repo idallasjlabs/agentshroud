@@ -1,24 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 512"
+community: "MultiTurnTracker"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_512
+  - community/MultiTurnTracker
 ---
 
 # Any
 
 ## Connections
-- [[._process_inbound_core()]] - `references` [EXTRACTED]
-- [[._process_outbound_core()]] - `references` [EXTRACTED]
-- [[.append()]] - `references` [EXTRACTED]
-- [[.append_block()]] - `references` [EXTRACTED]
-- [[.append_owner_bypass()]] - `references` [EXTRACTED]
-- [[.get_stats()_15]] - `references` [EXTRACTED]
-- [[.process_inbound()_8]] - `references` [EXTRACTED]
-- [[.process_outbound()_5]] - `references` [EXTRACTED]
-- [[.to_dict()_10]] - `references` [EXTRACTED]
+- [[dot-__init__()_182]] - `references` [EXTRACTED]
+- [[dot-get_global_stats()_1]] - `references` [EXTRACTED]
+- [[dot-get_session_stats()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_512
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

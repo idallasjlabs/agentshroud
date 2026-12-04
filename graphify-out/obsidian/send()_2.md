@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 18"
-location: "L167"
+community: "_run_asgi"
+location: "L874"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/_run_asgi
 ---
 
 # send()
 
 ## Connections
-- [[.test_email_send_routes_through_injectable_service()]] - `contains` [EXTRACTED]
+- [[dot-test_generic_exception_and_failing_close_swallowed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/_run_asgi

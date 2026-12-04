@@ -12,6 +12,6 @@ tags:
 # .test_not_installed_not_running()
 
 ## Connections
-- [[TestFalcoSummary_1]] - `method` [EXTRACTED]
+- [[TestFalcoSummary]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestFalcoSummary

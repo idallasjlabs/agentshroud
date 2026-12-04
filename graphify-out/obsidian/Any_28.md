@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1738"
+community: "GatewayConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1738
+  - community/GatewayConfig
 ---
 
 # Any
 
 ## Connections
-- [[.to_dict()_7]] - `references` [EXTRACTED]
+- [[dot-get_stats()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1738
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

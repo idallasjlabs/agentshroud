@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "Community 302"
+community: "test_file_sandbox_message_gate.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_302
+  - community/test_file_sandbox_message_gatepy
 ---
 
 # test_file_sandbox_message_gate.py
@@ -23,9 +23,9 @@ tags:
 - [[_tool_call_msg()]] - `contains` [EXTRACTED]
 - [[_tool_result_msg()]] - `contains` [EXTRACTED]
 - [[manager()_2]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[session_manager()_4]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[session_manager()]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[temp_workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_302
+#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/presidio-analyzer.md"
 type: "document"
-community: "Community 1313"
+community: "Presidio Analyzer"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1313
+  - community/Presidio_Analyzer
 ---
 
 # presidio-analyzer.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Presidio Analyzer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1313
+#graphify/document #graphify/EXTRACTED #community/Presidio_Analyzer

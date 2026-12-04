@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 88"
+community: "._filter_outbound"
 location: "L3602"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/_filter_outbound
 ---
 
 # Core outbound security scan shared by JSON, form, and multipart branches. Runs…
 
 ## Connections
-- [[._scan_outbound_text()]] - `rationale_for` [EXTRACTED]
+- [[dot-_scan_outbound_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound

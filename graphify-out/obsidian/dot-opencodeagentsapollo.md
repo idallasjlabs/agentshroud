@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/apollo.md
 
 ## Connections
-- [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Specification

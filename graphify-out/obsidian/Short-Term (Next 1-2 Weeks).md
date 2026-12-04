@@ -12,6 +12,6 @@ tags:
 # Short-Term (Next 1-2 Weeks)
 
 ## Connections
-- [[Next Steps_12]] - `contains` [EXTRACTED]
+- [[Next Steps]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026

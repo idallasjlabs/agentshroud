@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "tool_chain_analyzer.py"
+community: "WebProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_chain_analyzerpy
+  - community/WebProxy
 ---
 
 # Enum
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel_6]] - `inherits` [EXTRACTED]
-- [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

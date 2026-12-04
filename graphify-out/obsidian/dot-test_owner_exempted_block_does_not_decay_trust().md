@@ -16,6 +16,6 @@ tags:
 - [[Owner messages that would trip a guard are logged but never blocked —…]] - `rationale_for` [EXTRACTED]
 - [[TestTrustViolationRecording]] - `method` [EXTRACTED]
 - [[_FakeAttack]] - `calls` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

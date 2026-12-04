@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "Community 364"
+community: "ControlCenter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_364
+  - community/ControlCenter
 ---
 
 # text_control_center.py
@@ -15,6 +15,6 @@ tags:
 - [[ANSI]] - `contains` [EXTRACTED]
 - [[AgentShroud Text Control Center - Full Terminal TUI Dashboard Usage python3…]] - `rationale_for` [EXTRACTED]
 - [[ControlCenter]] - `contains` [EXTRACTED]
-- [[main()_30]] - `contains` [EXTRACTED]
+- [[main()_27]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_364
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

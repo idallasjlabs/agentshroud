@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Salesforce CLI (`sf`) Agent
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Command Map_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Data investigation_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Failed deploy triage_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Identity_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Operating Rules (non-negotiable)_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Output Format_25]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Risks_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[SKILL-20261003-1855]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Safe deploy_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Salesforce CLI (`sf`) Agent_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Verify the Environment_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Workflows_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
+- [[dot-cursoragentssf]] - document - .cursor/agents/sf.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - document - .cursor/agents/sf.md
+- [[Command Map_6]] - document - .cursor/agents/sf.md
+- [[Data investigation_6]] - document - .cursor/agents/sf.md
+- [[Failed deploy triage_6]] - document - .cursor/agents/sf.md
+- [[Identity_15]] - document - .cursor/agents/sf.md
+- [[Operating Rules (non-negotiable)_14]] - document - .cursor/agents/sf.md
+- [[Output Format_119]] - document - .cursor/agents/sf.md
+- [[Risks_6]] - document - .cursor/agents/sf.md
+- [[Safe deploy_6]] - document - .cursor/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent_6]] - document - .cursor/agents/sf.md
+- [[Verify the Environment_6]] - document - .cursor/agents/sf.md
+- [[Workflows_6]] - document - .cursor/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 

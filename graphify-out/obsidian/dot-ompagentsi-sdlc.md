@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-sdlc.md
 
 ## Connections
-- [[Skill sdlc_6]] - `contains` [EXTRACTED]
+- [[Skill sdlc_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-sdlcmd

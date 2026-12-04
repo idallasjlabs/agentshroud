@@ -1,17 +1,17 @@
 ---
-source_file: "BRAND.md"
-type: "document"
-community: "Community 910"
-location: "L77"
+source_file: "docker/config/hermes/skills/i-browser/package.json"
+type: "code"
+community: "hermes/skills/i-browser/package.json"
+location: "L11"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_910
+  - community/hermes/skills/i-browser/packagejson
 ---
 
-# License
+# license
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[hermesskillsi-browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_910
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/packagejson

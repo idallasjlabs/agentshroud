@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "Community 115"
-location: "L132"
+community: "test_api_alerts_endpoint_emits_bus_event"
+location: "L135"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_115
+  - community/test_api_alerts_endpoint_emits_bus_event
 ---
 
 # _capture()
 
 ## Connections
-- [[.test_body_agent_id_used_when_header_missing()]] - `indirect_call` [INFERRED]
-- [[.test_header_user_id_overrides_body_agent_id()]] - `indirect_call` [INFERRED]
-- [[ProxyResult]] - `calls` [EXTRACTED]
+- [[test_api_alerts_endpoint_emits_bus_event()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_115
+#graphify/code #graphify/INFERRED #community/test_api_alerts_endpoint_emits_bus_event

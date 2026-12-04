@@ -20,8 +20,8 @@ members: 30
 - [[4. Handle CAPTCHAs Gracefully_8]] - document - .opencode/agents/browser.md
 - [[5. Never Extract Credentials_8]] - document - .opencode/agents/browser.md
 - [[Approval Integration_8]] - document - .opencode/agents/browser.md
-- [[Audit Logging_10]] - document - .opencode/agents/browser.md
-- [[Best Practices_17]] - document - .opencode/agents/browser.md
+- [[Audit Logging_8]] - document - .opencode/agents/browser.md
+- [[Best Practices_16]] - document - .opencode/agents/browser.md
 - [[Browser — Secure Browser Automation_10]] - document - .opencode/agents/browser.md
 - [[Click Element_8]] - document - .opencode/agents/browser.md
 - [[Core Security Principles_8]] - document - .opencode/agents/browser.md
@@ -32,12 +32,12 @@ members: 30
 - [[Limitations_9]] - document - .opencode/agents/browser.md
 - [[Navigate to URL_8]] - document - .opencode/agents/browser.md
 - [[Risk Levels_8]] - document - .opencode/agents/browser.md
-- [[Security Architecture_11]] - document - .opencode/agents/browser.md
+- [[Security Architecture_8]] - document - .opencode/agents/browser.md
 - [[Security Configuration_8]] - document - .opencode/agents/browser.md
 - [[Security Guarantees_9]] - document - .opencode/agents/browser.md
 - [[Take Screenshot_8]] - document - .opencode/agents/browser.md
-- [[Troubleshooting_44]] - document - .opencode/agents/browser.md
-- [[Usage_114]] - document - .opencode/agents/browser.md
+- [[Troubleshooting_38]] - document - .opencode/agents/browser.md
+- [[Usage_107]] - document - .opencode/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

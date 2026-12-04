@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "Community 126"
+community: "SecureBrowser"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/SecureBrowser
 ---
 
 # browser/scripts/browse.py
 
 ## Connections
-- [[Enum_16]] - `imports_from` [EXTRACTED]
+- [[Enum_7]] - `imports_from` [EXTRACTED]
 - [[RiskLevel_1]] - `contains` [EXTRACTED]
 - [[SecureBrowser]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…]] - `rationale_for` [EXTRACTED]
 - [[SecurityConfig]] - `contains` [EXTRACTED]
 - [[SecurityError]] - `contains` [EXTRACTED]
-- [[main()_10]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

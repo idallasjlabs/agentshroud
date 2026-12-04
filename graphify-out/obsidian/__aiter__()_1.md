@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "Community 68"
+community: ".test_events_api_envelope_dispatches_handle_event"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # __aiter__()
 
 ## Connections
-- [[.test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

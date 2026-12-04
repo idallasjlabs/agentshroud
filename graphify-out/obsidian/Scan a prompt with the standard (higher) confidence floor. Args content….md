@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "Community 873"
+community: "differential_pii_detector.py"
 location: "L387"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_873
+  - community/differential_pii_detectorpy
 ---
 
 # Scan a prompt with the standard (higher) confidence floor. Args: content:…
 
 ## Connections
-- [[.scan_prompt()]] - `rationale_for` [EXTRACTED]
+- [[dot-scan_prompt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_873
+#graphify/rationale #graphify/EXTRACTED #community/differential_pii_detectorpy

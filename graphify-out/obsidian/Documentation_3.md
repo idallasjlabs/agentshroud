@@ -1,17 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 1840"
-location: "L102"
+community: "2. Gemini CLI (SECONDARY Agent)"
+location: "L214"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1840
+  - community/2_Gemini_CLI_SECONDARY_Agent
 ---
 
 # Documentation
 
 ## Connections
-- [[Files_1]] - `contains` [EXTRACTED]
+- [[2. Gemini CLI (SECONDARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1840
+#graphify/document #graphify/EXTRACTED #community/2_Gemini_CLI_SECONDARY_Agent

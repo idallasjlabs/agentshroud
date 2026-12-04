@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 397"
+community: "TestEgressApprovalQueue"
 location: "L77"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_397
+  - community/TestEgressApprovalQueue
 ---
 
 # Test that allowlist rules are persisted to disk.
 
 ## Connections
-- [[.test_allowlist_persistence()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_allowlist_persistence()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_397
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressApprovalQueue

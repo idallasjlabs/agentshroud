@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "forward.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/forwardpy
 ---
 
 # AuthRequired
@@ -17,4 +17,4 @@ tags:
 - [[forward_content_stream()]] - `references` [EXTRACTED]
 - [[telegram_webhook()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/forwardpy

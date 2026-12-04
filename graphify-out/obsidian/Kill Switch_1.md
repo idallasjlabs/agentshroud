@@ -1,17 +1,19 @@
 ---
-source_file: "docs/vault/00 - START HERE/Quick Reference.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: "Community 1153"
-location: "L113"
+community: "Features"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1153
+  - community/Features
 ---
 
 # Kill Switch
 
 ## Connections
-- [[Quick Reference — AgentShroud]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
+- [[Features_5]] - `contains` [EXTRACTED]
+- [[container-policy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1153
+#graphify/document #graphify/EXTRACTED #community/Features

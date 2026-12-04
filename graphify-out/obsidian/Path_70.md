@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "sync-cve-registry.py"
+community: "test_container_dns_check.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/test_container_dns_checkpy
 ---
 
 # Path
 
 ## Connections
-- [[run_ghsa_sync()]] - `references` [EXTRACTED]
-- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
+- [[_block()]] - `references` [EXTRACTED]
+- [[_run()_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_playback_state/test_playback_state.c"
 type: "code"
-community: "Community 320"
+community: "test_playback_state.c"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/test_playback_statec
 ---
 
 # test_playback_state.c
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[String]] - `imports` [EXTRACTED]
 - [[face_set_state()]] - `contains` [EXTRACTED]
-- [[main()_29]] - `contains` [EXTRACTED]
+- [[main()_25]] - `contains` [EXTRACTED]
 - [[playback_logic.h]] - `imports` [EXTRACTED]
 - [[playback_step()]] - `contains` [EXTRACTED]
 - [[reset_all()]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[vt_agent_count()_2]] - `contains` [EXTRACTED]
 - [[vt_remote_log()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/test_playback_statec

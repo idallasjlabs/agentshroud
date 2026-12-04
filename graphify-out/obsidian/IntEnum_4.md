@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 300"
+community: "TrustLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/TrustLevel
 ---
 
 # IntEnum
 
 ## Connections
-- [[Recommendation]] - `inherits` [EXTRACTED]
-- [[Severity_1]] - `inherits` [EXTRACTED]
+- [[TrustLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

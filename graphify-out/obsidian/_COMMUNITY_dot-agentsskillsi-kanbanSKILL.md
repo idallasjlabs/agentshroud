@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-kanbanSKILL]] - document - .agents/skills/i-kanban/SKILL.md
-- [[Skill kanban]] - document - .agents/skills/i-kanban/SKILL.md
+- [[Skill kanban_2]] - document - .agents/skills/i-kanban/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

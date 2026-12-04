@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "Community 944"
+community: "GroupRole"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_944
+  - community/GroupRole
 ---
 
 # Group-context RBAC — per-member role resolution for Telegram group workspaces.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[group_rbac.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_944
+#graphify/rationale #graphify/EXTRACTED #community/GroupRole

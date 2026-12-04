@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 757"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_757
+  - community/ingest_api/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[bridge_module()]] - `references` [EXTRACTED]
-- [[relay_module()]] - `references` [EXTRACTED]
+- [[client()]] - `references` [EXTRACTED]
+- [[sync_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_757
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

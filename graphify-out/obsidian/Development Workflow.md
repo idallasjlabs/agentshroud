@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "Community 152"
+community: "Development Workflow: Read-Only Filesystem Strategy"
 location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Development_Workflow_Read-Only_Filesystem_Strategy
 ---
 
 # Development Workflow
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 Verify OS Immutability]] - `contains` [EXTRACTED]
 - [[Step 6 Revert to Development if Needed]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_152
+#graphify/document #graphify/EXTRACTED #community/Development_Workflow_Read-Only_Filesystem_Strategy

@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_dashboard_endpoints.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 18"
-location: "L25"
+community: "test_soc_router_coverage.py"
+location: "L135"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_18
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_133]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
+- [[fixture_139]] - `references` [EXTRACTED]
+- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

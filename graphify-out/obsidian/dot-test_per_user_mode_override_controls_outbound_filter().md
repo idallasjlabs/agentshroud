@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
+community: "TestFullAccessMiddlewareBypass"
 location: "L9645"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestFullAccessMiddlewareBypass
 ---
 
 # .test_per_user_mode_override_controls_outbound_filter()
@@ -16,6 +16,6 @@ tags:
 - [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Per-user mode override is respected by the outbound filter. A collaborator…]] - `rationale_for` [EXTRACTED]
 - [[TestFullAccessMiddlewareBypass]] - `method` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass

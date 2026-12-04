@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Community 276"
+community: "PIIConfig"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/PIIConfig
 ---
 
 # Sensitive audit data can be encrypted at rest.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_encrypted_store_in_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_276
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

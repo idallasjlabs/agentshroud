@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
-location: "L4679"
+community: ".test_healthcheck_with_mention_and_punctuation_is_handled_locally"
+location: "L4793"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/test_healthcheck_with_mention_and_punctuation_is_handled_locally
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_model_status_command_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_healthcheck_with_mention_and_punctuation_is_handled_locally()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/test_healthcheck_with_mention_and_punctuation_is_handled_locally

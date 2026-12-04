@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-kaizen.md
 
 ## Connections
-- [[Skill kaizen_2]] - `contains` [EXTRACTED]
+- [[Skill kaizen_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-kaizenmd

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 135"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/ingest_api/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

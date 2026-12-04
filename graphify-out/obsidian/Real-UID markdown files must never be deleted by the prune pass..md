@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_lifespan_prune.py"
 type: "rationale"
-community: "Community 662"
+community: "CollaboratorActivityTracker"
 location: "L91"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/CollaboratorActivityTracker
 ---
 
 # Real-UID markdown files must never be deleted by the prune pass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_prune_keeps_real_uid_markdown()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

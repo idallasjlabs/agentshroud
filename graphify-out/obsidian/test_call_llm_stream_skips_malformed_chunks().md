@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 403"
+community: "_call_llm_stream"
 location: "L612"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/_call_llm_stream
 ---
 
 # test_call_llm_stream_skips_malformed_chunks()
@@ -15,9 +15,9 @@ tags:
 - [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good sentence…]] - `rationale_for` [EXTRACTED]
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
 - [[_openai_delta_lines()]] - `calls` [EXTRACTED]
-- [[asyncio_50]] - `references` [EXTRACTED]
-- [[mock_stream()_11]] - `contains` [EXTRACTED]
-- [[mock_stream()_12]] - `indirect_call` [INFERRED]
+- [[asyncio_53]] - `references` [EXTRACTED]
+- [[mock_stream()_27]] - `contains` [EXTRACTED]
+- [[mock_stream()_8]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/_call_llm_stream

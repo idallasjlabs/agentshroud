@@ -18,14 +18,14 @@ members: 20
 - [[7. Voice Gateway — server-side ✅ LIVE (installconfigOTA docsintegrationsvoice-terminal-esp32-s3.md)]] - document - firmware/voice-terminal/SETUP.md
 - [[8. Connect to Hermes (governed path) ✅ LIVE — Hermes is the boot-default agent]] - document - firmware/voice-terminal/SETUP.md
 - [[9. Bring-up order — one cause per failure]] - document - firmware/voice-terminal/SETUP.md
-- [[Adding a future agent]] - document - firmware/voice-terminal/SETUP.md
+- [[Adding a future agent_1]] - document - firmware/voice-terminal/SETUP.md
 - [[Agent toggle — runtime button]] - document - firmware/voice-terminal/SETUP.md
 - [[Credentials file]] - document - firmware/voice-terminal/SETUP.md
 - [[ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]] - document - firmware/voice-terminal/SETUP.md
-- [[How it works_3]] - document - firmware/voice-terminal/SETUP.md
+- [[How it works_1]] - document - firmware/voice-terminal/SETUP.md
 - [[One-time bootstrap (USB flash — do this when back at marvin)]] - document - firmware/voice-terminal/SETUP.md
 - [[Ongoing update workflow (no USB ever again)]] - document - firmware/voice-terminal/SETUP.md
-- [[SETUP_4]] - document - firmware/voice-terminal/SETUP.md
+- [[SETUP_12]] - document - firmware/voice-terminal/SETUP.md
 - [[Troubleshooting OTA]] - document - firmware/voice-terminal/SETUP.md
 - [[What you're building]] - document - firmware/voice-terminal/SETUP.md
 

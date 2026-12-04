@@ -1,19 +1,17 @@
 ---
-source_file: "scripts/export-telegram-history.py"
+source_file: "scripts/list_registry_ghsa_ids.py"
 type: "code"
-community: "Community 502"
-location: "L148"
+community: "list_cve_agents"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/list_cve_agents
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()_2]] - `calls` [EXTRACTED]
-- [[export()]] - `calls` [EXTRACTED]
-- [[export-telegram-history.py]] - `contains` [EXTRACTED]
+- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/list_cve_agents

@@ -1,20 +1,23 @@
 ---
-source_file: "gateway/ingest_api/routes/health.py"
+source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 1"
-location: "L18"
+community: "forward.py"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/forwardpy
 ---
 
 # auth_dep()
 
 ## Connections
 - [[Auth dependency that uses the app state config._3]] - `rationale_for` [EXTRACTED]
-- [[Request_9]] - `references` [EXTRACTED]
+- [[Request_6]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
-- [[health.py]] - `contains` [EXTRACTED]
+- [[forward.py]] - `contains` [EXTRACTED]
+- [[test_channel_ownership.py]] - `imports` [EXTRACTED]
+- [[test_email_owner_bypasses_pii.py]] - `imports` [EXTRACTED]
+- [[test_forward_stream.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/forwardpy

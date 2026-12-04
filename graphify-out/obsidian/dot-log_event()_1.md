@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/security/audit_store.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "AuditStore"
-location: "L172"
+community: "asyncio"
+location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/asyncio
 ---
 
 # .log_event()
 
 ## Connections
-- [[dot-_get_latest_hash()]] - `calls` [EXTRACTED]
-- [[AuditEvent]] - `calls` [EXTRACTED]
-- [[AuditStore]] - `method` [EXTRACTED]
-- [[Log a new audit event with hash chain integrity. Args bot_id Identifier of…]] - `rationale_for` [EXTRACTED]
+- [[FakeAuditStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/asyncio

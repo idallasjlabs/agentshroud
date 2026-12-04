@@ -1,17 +1,17 @@
 ---
 source_file: "docker/bots/hermes/resolve_model.py"
 type: "rationale"
-community: "Community 104"
+community: "test_hermes_model_resolver.py"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/test_hermes_model_resolverpy
 ---
 
 # CLI: `resolve_model.py [model|provider]`. Defaults to 'model'.
 
 ## Connections
-- [[main()_6]] - `rationale_for` [EXTRACTED]
+- [[main()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_104
+#graphify/rationale #graphify/EXTRACTED #community/test_hermes_model_resolverpy

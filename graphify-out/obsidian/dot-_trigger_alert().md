@@ -15,7 +15,7 @@ tags:
 - [[dot-_check_thresholds()]] - `calls` [EXTRACTED]
 - [[AlertLevel]] - `references` [EXTRACTED]
 - [[MultiTurnTracker]] - `method` [EXTRACTED]
-- [[SessionContext_1]] - `references` [EXTRACTED]
+- [[SessionContext]] - `references` [EXTRACTED]
 - [[Trigger alert callbacks.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionContext

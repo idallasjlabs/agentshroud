@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "MCPProxy"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPProxy
 ---
 
 # .set_event_bus()
@@ -15,4 +15,4 @@ tags:
 - [[MCPProxy]] - `method` [EXTRACTED]
 - [[Wire optional event bus for privacysecurity telemetry.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

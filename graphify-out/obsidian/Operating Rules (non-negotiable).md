@@ -1,23 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
+source_file: ".github/agents/i-sf.agent.md"
 type: "document"
-community: "Community 264"
-location: "L26"
+community: "Salesforce CLI (`sf`) Agent"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Salesforce_CLI_sf_Agent
 ---
 
-# Operating Rules (Non-Negotiable)
+# Operating Rules (non-negotiable)
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
-- [[Rule 1 All Regions, Every Time]] - `contains` [EXTRACTED]
-- [[Rule 2 Default Read-Only]] - `contains` [EXTRACTED]
-- [[Rule 3 Script Everything]] - `contains` [EXTRACTED]
-- [[Rule 4 Evidence-First Recommendations]] - `contains` [EXTRACTED]
-- [[Rule 5 Safe Tagging]] - `contains` [EXTRACTED]
-- [[Rule 6 Never Delete Automatically]] - `contains` [EXTRACTED]
+- [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_264
+#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent

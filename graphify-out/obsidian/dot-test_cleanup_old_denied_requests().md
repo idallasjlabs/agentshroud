@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "patch"
+community: "TestApprovalHardening"
 location: "L365"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/TestApprovalHardening
 ---
 
 # .test_cleanup_old_denied_requests()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test cleanup of old denied requests.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalHardening]] - `method` [EXTRACTED]
-- [[patch_4]] - `references` [EXTRACTED]
+- [[patch_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

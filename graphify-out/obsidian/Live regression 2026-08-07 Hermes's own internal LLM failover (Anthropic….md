@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "rationale"
-community: "Community 2"
+community: "AgentTarget"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # Live regression 2026-08-07: Hermes's own internal LLM failover (Anthropic…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

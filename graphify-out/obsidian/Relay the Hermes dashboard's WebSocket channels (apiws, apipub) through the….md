@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 244"
+community: "hermes_dashboard_ws_proxy"
 location: "L4924"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_244
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # Relay the Hermes dashboard's WebSocket channels (/api/ws, /api/pub) through the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermes_dashboard_ws_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_244
+#graphify/rationale #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

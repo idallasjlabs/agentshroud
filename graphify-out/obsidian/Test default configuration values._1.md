@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 343"
-location: "L36"
+community: "MiddlewareManager"
+location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/MiddlewareManager
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[.test_default_config()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_343
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

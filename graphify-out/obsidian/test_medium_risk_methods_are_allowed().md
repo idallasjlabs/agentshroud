@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "Community 26"
+community: "A2APolicyEngine"
 location: "L116"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/A2APolicyEngine
 ---
 
 # test_medium_risk_methods_are_allowed()
@@ -15,7 +15,7 @@ tags:
 - [[A2AMethod]] - `uses` [INFERRED]
 - [[A2APolicyAction]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
-- [[parametrize_21]] - `references` [EXTRACTED]
+- [[parametrize_20]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/A2APolicyEngine

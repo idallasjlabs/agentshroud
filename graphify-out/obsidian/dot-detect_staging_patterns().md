@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "MiddlewareManager"
 location: "L390"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/MiddlewareManager
 ---
 
 # .detect_staging_patterns()
@@ -15,4 +15,4 @@ tags:
 - [[FileSandbox]] - `method` [EXTRACTED]
 - [[StagingPattern]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "test_delegation.py"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/test_delegationpy
 ---
 
 # .test_revoke_all_for_user()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestRevoke]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/test_delegationpy

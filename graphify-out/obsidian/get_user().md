@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L846"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # get_user()
@@ -16,8 +16,8 @@ tags:
 - [[ContributorManager]] - `uses` [INFERRED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_8
+#graphify/code #graphify/INFERRED #community/soc/routerpy

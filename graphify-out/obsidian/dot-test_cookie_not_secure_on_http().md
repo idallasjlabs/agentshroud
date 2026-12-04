@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "asyncio"
+community: "SSHConfig"
 location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/SSHConfig
 ---
 
 # .test_cookie_not_secure_on_http()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Cookie secure=False on HTTP requests]] - `rationale_for` [EXTRACTED]
 - [[TestDashboardSecureCookie]] - `method` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_74]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/SSHConfig

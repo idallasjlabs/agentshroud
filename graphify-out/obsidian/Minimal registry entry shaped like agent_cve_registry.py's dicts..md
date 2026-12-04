@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auto_remediate_cves.py"
 type: "rationale"
-community: "Community 86"
+community: "plan_remediation"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/plan_remediation
 ---
 
 # Minimal registry entry shaped like agent_cve_registry.py's dicts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_entry()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_86
+#graphify/rationale #graphify/EXTRACTED #community/plan_remediation

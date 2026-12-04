@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 32"
-location: "L637"
+community: "._run_proxy"
+location: "L494"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/_run_proxy
 ---
 
 # read()
 
 ## Connections
-- [[test_relay_and_scan_idle_timeout_no_data_no_scan()]] - `contains` [EXTRACTED]
+- [[dot-test_truncates_over_length_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

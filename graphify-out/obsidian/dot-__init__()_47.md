@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "TestWebProxySecurityIntegration"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/TestWebProxySecurityIntegration
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[MockEgressEvent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

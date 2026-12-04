@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 987"
-location: "L47"
+community: "Skill: Security Review (SEC)"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_987
+  - community/Skill_Security_Review_SEC
 ---
 
 # Layer 4: Data Flow Security
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Review Layers_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_987
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

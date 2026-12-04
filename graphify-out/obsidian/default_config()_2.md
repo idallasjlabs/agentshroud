@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_egress_monitor.py"
+source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "Community 25"
-location: "L21"
+community: "test_file_sandbox.py"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/test_file_sandboxpy
 ---
 
 # default_config()
 
 ## Connections
-- [[EgressMonitorConfig]] - `uses` [INFERRED]
-- [[fixture_40]] - `references` [EXTRACTED]
-- [[test_egress_monitor.py]] - `contains` [EXTRACTED]
+- [[FileSandboxConfig]] - `uses` [INFERRED]
+- [[fixture_81]] - `references` [EXTRACTED]
+- [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy

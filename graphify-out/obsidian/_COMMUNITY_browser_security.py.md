@@ -13,13 +13,13 @@ members: 15
 - [[BrowserSecurityGuard.can_enter_credentials(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[BrowserSecurityGuard.check_url_reputation(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Function Details_42]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Key Classes  Functions_45]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Purpose_169]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Related_46]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Responsibilities_49]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Function Details_43]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Key Classes  Functions_46]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Purpose_179]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Related_50]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Responsibilities_50]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[Social Engineering Patterns]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Threat Model_25]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[URL Reputation Signals]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[browser_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[browser_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md

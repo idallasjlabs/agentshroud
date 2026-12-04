@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 488"
+community: "api.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_488
+  - community/apipy
 ---
 
 # BaseModel
 
 ## Connections
-- [[InstallConfig]] - `inherits` [EXTRACTED]
-- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
+- [[ConfigUpdate]] - `inherits` [EXTRACTED]
+- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
+- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
+- [[KillSwitchAction]] - `inherits` [EXTRACTED]
+- [[ModeRequest]] - `inherits` [EXTRACTED]
+- [[UpdateRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_488
+#graphify/code #graphify/EXTRACTED #community/apipy

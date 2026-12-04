@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/github/SKILL.md"
 type: "document"
-community: "Community 955"
+community: "GitHub Skill"
 location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_955
+  - community/GitHub_Skill
 ---
 
 # API Queries
 
 ## Connections
-- [[Common Commands_1]] - `contains` [EXTRACTED]
+- [[Common Commands_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_955
+#graphify/document #graphify/EXTRACTED #community/GitHub_Skill

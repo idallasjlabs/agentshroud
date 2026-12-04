@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1233"
+community: "test_module_stats.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1233
+  - community/test_module_statspy
 ---
 
 # str
 
 ## Connections
-- [[AlertLevel]] - `inherits` [EXTRACTED]
-- [[DisclosureCategory]] - `inherits` [EXTRACTED]
+- [[Decision]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1233
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

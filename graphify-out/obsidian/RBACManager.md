@@ -1,37 +1,37 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 5"
+community: "RBACConfig"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # RBACManager
 
 ## Connections
-- [[.__init__()_30]] - `method` [EXTRACTED]
-- [[.__init__()_31]] - `references` [EXTRACTED]
-- [[._build_permission_matrix()]] - `method` [EXTRACTED]
-- [[._build_tool_permissions()]] - `method` [EXTRACTED]
-- [[.audit_privilege_change()]] - `method` [EXTRACTED]
-- [[.can_user_manage_user()]] - `method` [EXTRACTED]
-- [[.check_permission()_1]] - `method` [EXTRACTED]
-- [[.check_tool_permission()_1]] - `method` [EXTRACTED]
-- [[.get_rbac_manager()]] - `references` [EXTRACTED]
-- [[.get_role_hierarchy()]] - `method` [EXTRACTED]
-- [[.get_user_permissions_summary()]] - `method` [EXTRACTED]
-- [[.get_user_role()_2]] - `method` [EXTRACTED]
-- [[.is_privilege_escalation()]] - `method` [EXTRACTED]
-- [[.list_users_and_roles()]] - `method` [EXTRACTED]
-- [[.set_user_role()_1]] - `method` [EXTRACTED]
-- [[.setup_method()_10]] - `calls` [EXTRACTED]
-- [[.test_invalid_action_resource_combinations()]] - `calls` [EXTRACTED]
-- [[.test_invalid_user_id()]] - `calls` [EXTRACTED]
-- [[.test_permission_check_with_context()]] - `calls` [EXTRACTED]
-- [[.test_rbac_manager_without_config()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_174]] - `references` [EXTRACTED]
+- [[dot-__init__()_173]] - `method` [EXTRACTED]
+- [[dot-_build_permission_matrix()]] - `method` [EXTRACTED]
+- [[dot-_build_tool_permissions()]] - `method` [EXTRACTED]
+- [[dot-audit_privilege_change()]] - `method` [EXTRACTED]
+- [[dot-can_user_manage_user()]] - `method` [EXTRACTED]
+- [[dot-check_permission()]] - `method` [EXTRACTED]
+- [[dot-check_tool_permission()]] - `method` [EXTRACTED]
+- [[dot-get_rbac_manager()]] - `references` [EXTRACTED]
+- [[dot-get_role_hierarchy()]] - `method` [EXTRACTED]
+- [[dot-get_user_permissions_summary()]] - `method` [EXTRACTED]
+- [[dot-get_user_role()_2]] - `method` [EXTRACTED]
+- [[dot-is_privilege_escalation()]] - `method` [EXTRACTED]
+- [[dot-list_users_and_roles()]] - `method` [EXTRACTED]
+- [[dot-set_user_role()_1]] - `method` [EXTRACTED]
+- [[dot-setup_method()_24]] - `calls` [EXTRACTED]
+- [[dot-test_invalid_action_resource_combinations()]] - `calls` [EXTRACTED]
+- [[dot-test_invalid_user_id()]] - `calls` [EXTRACTED]
+- [[dot-test_permission_check_with_context()]] - `calls` [EXTRACTED]
+- [[dot-test_rbac_manager_without_config()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[Role]] - `uses` [INFERRED]
@@ -42,12 +42,12 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[_get_rbac_manager()]] - `calls` [EXTRACTED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[rbac.py]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[set_user_role()]] - `uses` [INFERRED]
+- [[run()_3]] - `calls` [EXTRACTED]
+- [[set_user_role()_1]] - `uses` [INFERRED]
 - [[socauth.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_rbac.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

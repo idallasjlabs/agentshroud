@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 32"
+community: "test_http_proxy_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/test_http_proxy_coveragepy
 ---
 
 # test_http_proxy_coverage.py
@@ -27,7 +27,7 @@ tags:
 - [[_capture_scans()]] - `contains` [EXTRACTED]
 - [[_eof_target_connection()]] - `contains` [EXTRACTED]
 - [[_make_stream()]] - `contains` [EXTRACTED]
-- [[http_proxy.py]] - `imports_from` [EXTRACTED]
+- [[http_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[test_bypass_logging_failure_does_not_block_tunnel()]] - `contains` [EXTRACTED]
 - [[test_bypass_with_egress_filter_lacking_approval_queue()]] - `contains` [EXTRACTED]
 - [[test_clamav_scan_clean_records_nothing()]] - `contains` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[web_config.py_2]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

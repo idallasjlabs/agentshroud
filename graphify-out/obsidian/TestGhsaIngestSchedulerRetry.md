@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 157"
+community: "_sleep"
 location: "L2006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/_sleep
 ---
 
 # TestGhsaIngestSchedulerRetry
 
 ## Connections
-- [[.test_undelivered_new_advisory_retries_not_marked_ingested()]] - `method` [EXTRACTED]
+- [[dot-test_undelivered_new_advisory_retries_not_marked_ingested()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/_sleep

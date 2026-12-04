@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/references/add-watch.md"
+source_file: ".agents/skills/graphify/references/add-watch.md"
 type: "document"
-community: "Community 339"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_339
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # graphify reference: add a URL and watch a folder
 
 ## Connections
+- [[dot-agentsskillsgraphifyreferencesadd-watch]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 - [[For --watch_1]] - `contains` [EXTRACTED]
 - [[For graphify add_1]] - `contains` [EXTRACTED]
-- [[openclawskillsgraphifyreferencesadd-watch]] - `contains` [EXTRACTED]
-- [[openclawskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_339
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

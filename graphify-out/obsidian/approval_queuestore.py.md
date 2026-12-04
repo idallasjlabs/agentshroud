@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "Community 0"
+community: "ingest_api/config.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ingest_api/configpy
 ---
 
 # approval_queue/store.py
@@ -25,4 +25,4 @@ tags:
 - [[test_enhanced_approval.py]] - `imports_from` [EXTRACTED]
 - [[test_mfa_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

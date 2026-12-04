@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 9"
-location: "L3011"
+community: "TestCheckClamd"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/TestCheckClamd
 ---
 
 # connect()
 
 ## Connections
-- [[_unix_call()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_proc_scan()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/TestCheckClamd

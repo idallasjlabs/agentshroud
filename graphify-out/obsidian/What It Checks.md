@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/gitleaks.toml.md"
+source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "Community 1479"
-location: "L33"
+community: "OpenSCAP"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1479
+  - community/OpenSCAP
 ---
 
 # What It Checks
 
 ## Connections
-- [[gitleaks.toml_1]] - `contains` [EXTRACTED]
+- [[OpenSCAP_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1479
+#graphify/document #graphify/EXTRACTED #community/OpenSCAP

@@ -1,17 +1,17 @@
 ---
-source_file: "branding/INDEX.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 1815"
-location: "L81"
+community: "3. Codex CLI (TERTIARY Agent)"
+location: "L312"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1815
+  - community/3_Codex_CLI_TERTIARY_Agent
 ---
 
 # Documentation
 
 ## Connections
-- [[🎨 Quick Access]] - `contains` [EXTRACTED]
+- [[3. Codex CLI (TERTIARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1815
+#graphify/document #graphify/EXTRACTED #community/3_Codex_CLI_TERTIARY_Agent

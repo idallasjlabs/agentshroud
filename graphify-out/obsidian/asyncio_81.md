@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 69"
+community: "HTTPConnectProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/HTTPConnectProxy
 ---
 
 # asyncio
@@ -23,4 +23,4 @@ tags:
 - [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
 - [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

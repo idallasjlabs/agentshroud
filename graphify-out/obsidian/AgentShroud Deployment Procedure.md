@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Community 145"
+community: "Step-by-Step Deployment"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Step-by-Step_Deployment
 ---
 
 # AgentShroud Deployment Procedure
@@ -16,10 +16,10 @@ tags:
 - [[Maintenance Procedures]] - `contains` [EXTRACTED]
 - [[Monitoring Setup]] - `contains` [EXTRACTED]
 - [[Post-Deployment Validation]] - `contains` [EXTRACTED]
-- [[Prerequisites_3]] - `contains` [EXTRACTED]
+- [[Prerequisites_4]] - `contains` [EXTRACTED]
 - [[Production Hardening]] - `contains` [EXTRACTED]
 - [[Step-by-Step Deployment]] - `contains` [EXTRACTED]
 - [[Troubleshooting Common Issues]] - `contains` [EXTRACTED]
 - [[deployment-procedure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_145
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

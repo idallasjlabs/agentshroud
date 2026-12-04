@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "Community 61"
+community: "test_security_audit.py"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/test_security_auditpy
 ---
 
 # Look up a document tag by its SHA-256 content hash.
 
 ## Connections
-- [[.get_document_tag()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_document_tag()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pca.agent.md"
+source_file: ".opencode/agents/i-tdd.md"
 type: "document"
-community: "Community 809"
-location: "L13"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_809
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_2]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_809
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/BrowserSecurityGuard
 ---
 
 # IntEnum
 
 ## Connections
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[ThreatLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

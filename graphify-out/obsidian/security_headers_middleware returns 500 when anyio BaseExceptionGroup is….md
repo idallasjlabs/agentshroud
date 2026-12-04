@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "Community 1"
+community: "test_main_simple.py"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_main_simplepy
 ---
 
 # security_headers_middleware returns 500 when anyio BaseExceptionGroup is…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_security_headers_middleware_catches_exception_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy

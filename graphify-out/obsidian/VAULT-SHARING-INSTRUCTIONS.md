@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/VAULT-SHARING-INSTRUCTIONS.md"
 type: "document"
-community: "Community 857"
+community: "1Password Vault Sharing Instructions"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_857
+  - community/1Password_Vault_Sharing_Instructions
 ---
 
 # VAULT-SHARING-INSTRUCTIONS.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1Password Vault Sharing Instructions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_857
+#graphify/document #graphify/EXTRACTED #community/1Password_Vault_Sharing_Instructions

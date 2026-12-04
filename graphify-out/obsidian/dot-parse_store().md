@@ -12,7 +12,7 @@ tags:
 # .parse_store()
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
+- [[dot-check()_5]] - `calls` [EXTRACTED]
 - [[dot-test_corrupt_file_returns_empty()]] - `calls` [EXTRACTED]
 - [[dot-test_disabled_jobs_ignored()]] - `calls` [EXTRACTED]
 - [[dot-test_missing_file_returns_empty()]] - `calls` [EXTRACTED]

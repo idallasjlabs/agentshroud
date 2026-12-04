@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L44"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeCaller_1]] - `method` [EXTRACTED]
+- [[SlackSocketClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "prompt_guard.py"
-location: "L584"
+community: "test_http_proxy_coverage.py"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/test_http_proxy_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args block_threshold Score at or above which input is blocked.…]] - `rationale_for` [EXTRACTED]
-- [[PatternRule]] - `references` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
+- [[_HeaderTimeoutReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

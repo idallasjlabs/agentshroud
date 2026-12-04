@@ -19,7 +19,7 @@ members: 19
 - [[Quick Status (for chatTelegram)_6]] - document - .omp/agents/i-pm.md
 - [[README.md Updates_6]] - document - .omp/agents/i-pm.md
 - [[Risk Management_6]] - document - .omp/agents/i-pm.md
-- [[Role_266]] - document - .omp/agents/i-pm.md
+- [[Role_215]] - document - .omp/agents/i-pm.md
 - [[Skill Project Management (PM)_6]] - document - .omp/agents/i-pm.md
 - [[Status Reporting_6]] - document - .omp/agents/i-pm.md
 - [[Task Coordination_6]] - document - .omp/agents/i-pm.md

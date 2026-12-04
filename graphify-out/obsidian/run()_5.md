@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "Community 492"
+community: "TestMultiBotContextvarRouting"
 location: "L284"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_492
+  - graphify/EXTRACTED
+  - community/TestMultiBotContextvarRouting
 ---
 
 # run()
 
 ## Connections
-- [[.test_proxy_request_resets_contextvar_after_return()]] - `contains` [EXTRACTED]
+- [[dot-test_proxy_request_resets_contextvar_after_return()]] - `contains` [EXTRACTED]
 - [[AsyncMock]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_492
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting

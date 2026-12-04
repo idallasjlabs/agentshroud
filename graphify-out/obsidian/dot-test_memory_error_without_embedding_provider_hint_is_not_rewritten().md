@@ -15,6 +15,6 @@ tags:
 - [[Non-embedding memory errors should not be forced into embedding guidance text.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_memory_error_without_embedding_provider_hint_is_not_rewritten

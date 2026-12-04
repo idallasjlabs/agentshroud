@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_chown_coverage.sh"
 type: "code"
-community: "Community 2050"
+community: "test_hermes_chown_coverage.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2050
+  - community/test_hermes_chown_coveragesh
 ---
 
 # test_hermes_chown_coverage.sh
@@ -15,4 +15,4 @@ tags:
 - [[check()_10]] - `defines` [EXTRACTED]
 - [[test_hermes_chown_coverage.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2050
+#graphify/code #graphify/EXTRACTED #community/test_hermes_chown_coveragesh

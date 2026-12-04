@@ -1,11 +1,11 @@
 ---
 source_file: "docs/claude-security-audit-prompt.md"
 type: "concept"
-community: "Community 1383"
+community: "34 Security Modules Pipeline (P0-P3)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1383
+  - community/34_Security_Modules_Pipeline_P0-P3
 ---
 
 # 34 Security Modules Pipeline (P0-P3)
@@ -17,4 +17,4 @@ tags:
 - [[pii_sanitizer module (disabled — false positives)]] - `conceptually_related_to` [EXTRACTED]
 - [[prompt_guard module (observatory mode — too aggressive for enforce)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1383
+#graphify/concept #graphify/EXTRACTED #community/34_Security_Modules_Pipeline_P0-P3

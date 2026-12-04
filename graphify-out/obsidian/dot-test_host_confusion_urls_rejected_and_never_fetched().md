@@ -15,7 +15,7 @@ tags:
 - [[CitationVerifier]] - `calls` [EXTRACTED]
 - [[DraftEntry]] - `calls` [EXTRACTED]
 - [[TestVerifyEntry]] - `method` [EXTRACTED]
-- [[_FakeFetcher_1]] - `calls` [EXTRACTED]
-- [[parametrize_35]] - `references` [EXTRACTED]
+- [[_FakeFetcher]] - `calls` [EXTRACTED]
+- [[parametrize_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DraftEntry

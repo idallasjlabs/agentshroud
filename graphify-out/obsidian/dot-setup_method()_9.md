@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_resource_guard.py"
 type: "code"
-community: "TestScanParameterAllowlists"
-location: "L663"
+community: "ResourceGuard"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScanParameterAllowlists
+  - community/ResourceGuard
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[ResourceGuard]] - `calls` [EXTRACTED]
+- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[TestResourceGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScanParameterAllowlists
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

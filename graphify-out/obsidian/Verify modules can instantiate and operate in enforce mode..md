@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "rationale"
-community: "Community 30"
+community: "ContextGuard"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/ContextGuard
 ---
 
 # Verify modules can instantiate and operate in enforce mode.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestModuleInstantiationInEnforceMode]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

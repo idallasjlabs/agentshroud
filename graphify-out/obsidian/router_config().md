@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 2"
+community: "GatewayConfig"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # router_config()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Create a router configuration for testing]] - `rationale_for` [EXTRACTED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_105]] - `references` [EXTRACTED]
+- [[fixture_58]] - `references` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

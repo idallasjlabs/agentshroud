@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 109"
+community: "GatewayConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/GatewayConfig
 ---
 
 # fixture
 
 ## Connections
-- [[clamd_sock_path()]] - `references` [EXTRACTED]
+- [[auth_headers()_2]] - `references` [EXTRACTED]
+- [[client()_9]] - `references` [EXTRACTED]
+- [[test_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

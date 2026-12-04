@@ -12,9 +12,9 @@ tags:
 # ._get_disk_io_stats()
 
 ## Connections
-- [[dot-__init__()_148]] - `calls` [EXTRACTED]
+- [[dot-__init__()_53]] - `calls` [EXTRACTED]
 - [[dot-check_disk_write_limit()]] - `calls` [EXTRACTED]
-- [[Any_61]] - `references` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
 - [[Get current disk IO statistics.]] - `rationale_for` [EXTRACTED]
 - [[ResourceGuard]] - `method` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "Community 1178"
+community: "test_trust_manager.py"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1178
+  - community/test_trust_managerpy
 ---
 
 # Score should not go below 0.
 
 ## Connections
-- [[.test_score_floor_at_zero()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_score_floor_at_zero()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1178
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

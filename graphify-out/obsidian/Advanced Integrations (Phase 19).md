@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 1122"
+community: "Post-v1.0.0 — Deferred"
 location: "L359"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1122
+  - community/Post-v100__Deferred
 ---
 
 # Advanced Integrations (Phase 19)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-v1.0.0 — Deferred]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1122
+#graphify/document #graphify/EXTRACTED #community/Post-v100__Deferred

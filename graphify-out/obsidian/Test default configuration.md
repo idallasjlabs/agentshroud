@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 0"
+community: "PIIConfig"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # Test default configuration
 
 ## Connections
-- [[.test_default_config()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

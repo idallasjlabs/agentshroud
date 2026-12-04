@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Community 276"
+community: "PIIConfig"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/PIIConfig
 ---
 
 # Security Module Integration Tests — full pipeline end-to-end.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_security_integration.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_276
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

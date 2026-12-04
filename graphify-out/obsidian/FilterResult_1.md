@@ -1,21 +1,22 @@
 ---
-source_file: "gateway/security/outbound_filter.py"
+source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "Community 7"
-location: "L54"
+community: "MiddlewareManager"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/MiddlewareManager
 ---
 
 # FilterResult
 
 ## Connections
-- [[.filter_response()_2]] - `calls` [EXTRACTED]
-- [[Result of filtering agent response content.]] - `rationale_for` [EXTRACTED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[outbound_filter.py]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports` [EXTRACTED]
+- [[dot-filter_response()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_command_injection()]] - `calls` [EXTRACTED]
+- [[Result from XML leak filtering.]] - `rationale_for` [EXTRACTED]
+- [[TestCommandInjectionScan]] - `uses` [INFERRED]
+- [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
+- [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

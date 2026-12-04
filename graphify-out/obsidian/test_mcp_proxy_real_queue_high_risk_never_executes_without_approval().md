@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "load_config"
 location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/load_config
 ---
 
 # test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()
@@ -16,7 +16,7 @@ tags:
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
-- [[_run()_8]] - `contains` [EXTRACTED]
+- [[_run()_4]] - `contains` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/load_config

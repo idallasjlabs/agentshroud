@@ -1,12 +1,12 @@
 ---
 source_file: "docs/governance/BRANCH_PROTECTION.md"
 type: "document"
-community: "Community 1615"
+community: "GitHub Branch Protection — `main`"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1615
+  - community/GitHub_Branch_Protection__main
 ---
 
 # GitHub Branch Protection — `main`
@@ -15,6 +15,6 @@ tags:
 - [[BRANCH_PROTECTION]] - `contains` [EXTRACTED]
 - [[Local Enforcement (already active)]] - `contains` [EXTRACTED]
 - [[Required Settings]] - `contains` [EXTRACTED]
-- [[Verification]] - `contains` [EXTRACTED]
+- [[Verification_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1615
+#graphify/document #graphify/EXTRACTED #community/GitHub_Branch_Protection__main

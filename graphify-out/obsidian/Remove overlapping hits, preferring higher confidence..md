@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "Community 943"
+community: "PIIHit"
 location: "L506"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_943
+  - community/PIIHit
 ---
 
 # Remove overlapping hits, preferring higher confidence.
 
 ## Connections
-- [[._deduplicate()]] - `rationale_for` [EXTRACTED]
+- [[dot-_deduplicate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_943
+#graphify/rationale #graphify/EXTRACTED #community/PIIHit

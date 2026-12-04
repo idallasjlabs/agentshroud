@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: ".rewrite_path"
+community: "MiddlewareManager"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rewrite_path
+  - community/MiddlewareManager
 ---
 
 # .rewrite_path()
@@ -20,4 +20,4 @@ tags:
 - [[PathRewriteResult]] - `calls` [EXTRACTED]
 - [[Rewrite a path to isolate it to the user's namespace. Args path Original file…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rewrite_path
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

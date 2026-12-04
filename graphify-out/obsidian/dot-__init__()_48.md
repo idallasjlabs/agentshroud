@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "TestPresidioPathContract"
-location: "L210"
+community: "TestWebProxySecurityIntegration"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPresidioPathContract
+  - community/TestWebProxySecurityIntegration
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeRecognizerResult_1]] - `method` [EXTRACTED]
+- [[MockURLResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

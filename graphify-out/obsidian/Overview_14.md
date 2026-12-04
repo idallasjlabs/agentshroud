@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/canvas/SKILL.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 446"
-location: "L5"
+community: "0. AWS API MCP Server (Official)"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_446
+  - community/0_AWS_API_MCP_Server_Official
 ---
 
 # Overview
 
 ## Connections
-- [[Canvas Skill]] - `contains` [EXTRACTED]
+- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_446
+#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official

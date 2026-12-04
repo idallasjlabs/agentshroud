@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "_patch_http_connection"
-location: "L45"
+community: "AgentRegistry"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_http_connection
+  - community/AgentRegistry
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeUnixSocket]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_http_connection
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

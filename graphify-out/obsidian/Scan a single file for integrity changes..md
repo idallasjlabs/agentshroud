@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "Community 489"
+community: "MemoryIntegrityMonitor"
 location: "L207"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/MemoryIntegrityMonitor
 ---
 
 # Scan a single file for integrity changes.
 
 ## Connections
-- [[.scan_file()]] - `rationale_for` [EXTRACTED]
+- [[dot-scan_file()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_489
+#graphify/rationale #graphify/EXTRACTED #community/MemoryIntegrityMonitor

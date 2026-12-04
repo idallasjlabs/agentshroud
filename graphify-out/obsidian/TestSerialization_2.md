@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/tests/test_session_manager.py"
+source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 148"
-location: "L178"
+community: "_sync"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/_sync
 ---
 
 # TestSerialization
 
 ## Connections
-- [[.test_session_to_dict_and_back()]] - `method` [EXTRACTED]
-- [[UserSession]] - `uses` [INFERRED]
-- [[test_session_manager.py]] - `contains` [EXTRACTED]
+- [[dot-test_append_targets_correct_agent_list()]] - `method` [EXTRACTED]
+- [[dot-test_dry_run_writes_nothing()_1]] - `method` [EXTRACTED]
+- [[dot-test_entry_to_py_handles_none_cvss()]] - `method` [EXTRACTED]
+- [[dot-test_entry_to_py_roundtrips()]] - `method` [EXTRACTED]
+- [[dot-test_string_literals_match_black_quote_preference()]] - `method` [EXTRACTED]
+- [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/_sync

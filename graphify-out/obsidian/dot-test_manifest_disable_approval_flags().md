@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SkillGuard]] - `references` [EXTRACTED]
-- [[TestPrivilegeEscalation_1]] - `method` [EXTRACTED]
+- [[TestPrivilegeEscalation]] - `method` [EXTRACTED]
 - [[_finding_categories()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SkillGuard

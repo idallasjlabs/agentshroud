@@ -1,13 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "Community 2397"
+community: "MCP Server: home-assistant"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2397
+  - community/MCP_Server_home-assistant
 ---
 
 # MCP Server: home-assistant
 
-#graphify/code #graphify/EXTRACTED #community/Community_2397
+#graphify/code #graphify/EXTRACTED #community/MCP_Server_home-assistant

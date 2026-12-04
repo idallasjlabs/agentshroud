@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
+community: "FakeRBAC"
 location: "L2495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/FakeRBAC
 ---
 
 # .test_collaborator_internal_file_content_request_is_blocked_and_quarantined()
@@ -16,8 +16,8 @@ tags:
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[Pronoun-style internal file content requests should still be blocked.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

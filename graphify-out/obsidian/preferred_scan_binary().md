@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "code"
-community: "Community 109"
+community: "PipelineAction"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/PipelineAction
 ---
 
 # preferred_scan_binary()
 
 ## Connections
-- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[clamd_available()]] - `calls` [EXTRACTED]
 - [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[test_preferred_scan_binary_falls_back_when_daemon_dead()]] - `calls` [EXTRACTED]
 - [[test_preferred_scan_binary_uses_daemon_when_listening()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

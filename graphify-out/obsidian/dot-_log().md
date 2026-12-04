@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "TokenValidator"
+community: "TokenError"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/TokenError
 ---
 
 # ._log()
@@ -15,4 +15,4 @@ tags:
 - [[dot-validate()_1]] - `calls` [EXTRACTED]
 - [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/TokenError

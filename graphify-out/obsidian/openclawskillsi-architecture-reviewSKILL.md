@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-architecture-review/SKILL.md"
 type: "document"
-community: "Community 2144"
+community: "openclaw/skills/i-architecture-review/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2144
+  - community/openclaw/skills/i-architecture-review/SKILLmd
 ---
 
 # openclaw/skills/i-architecture-review/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill architecture-review_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2144
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-architecture-review/SKILLmd

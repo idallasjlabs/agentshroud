@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 688"
-location: "L869"
+community: "[1.5.0] \"A2A Governance\" (2026-08-14)"
+location: "L936"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_688
+  - community/150_A2A_Governance_2026-08-14
 ---
 
 # Tests
 
 ## Connections
-- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - `contains` [EXTRACTED]
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_688
+#graphify/document #graphify/EXTRACTED #community/150_A2A_Governance_2026-08-14

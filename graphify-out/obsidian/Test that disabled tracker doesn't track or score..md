@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "Community 544"
+community: "MultiTurnTracker"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/MultiTurnTracker
 ---
 
 # Test that disabled tracker doesn't track or score.
 
 ## Connections
-- [[.test_disabled_tracker()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_disabled_tracker()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/MultiTurnTracker

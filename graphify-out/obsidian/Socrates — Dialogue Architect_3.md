@@ -1,28 +1,28 @@
 ---
-source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Community 695"
-location: "L6"
+community: "Socrates — Dialogue Architect"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_695
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
+- [[dot-agentsagentssocrates]] - `contains` [EXTRACTED]
 - [[Dialogue Techniques]] - `contains` [EXTRACTED]
 - [[ElevenLabs v3 Audio Tags]] - `contains` [EXTRACTED]
-- [[Input Requirements_53]] - `contains` [EXTRACTED]
+- [[Input Requirements_57]] - `contains` [EXTRACTED]
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - `contains` [EXTRACTED]
-- [[Output Format_79]] - `contains` [EXTRACTED]
-- [[Persona_45]] - `contains` [EXTRACTED]
-- [[Quality Checklist_51]] - `contains` [EXTRACTED]
-- [[Role_172]] - `contains` [EXTRACTED]
+- [[Output Format_90]] - `contains` [EXTRACTED]
+- [[Persona_49]] - `contains` [EXTRACTED]
+- [[Quality Checklist_49]] - `contains` [EXTRACTED]
+- [[Role_219]] - `contains` [EXTRACTED]
 - [[Speaker Definitions]] - `contains` [EXTRACTED]
-- [[System Prompt_45]] - `contains` [EXTRACTED]
+- [[System Prompt_49]] - `contains` [EXTRACTED]
 - [[User Prompt Template_17]] - `contains` [EXTRACTED]
-- [[hermesskillsi-socratesSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_695
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

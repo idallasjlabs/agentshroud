@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/AgentTarget
 ---
 
 # Exception
 
 ## Connections
-- [[CredentialEntryBlocked]] - `inherits` [EXTRACTED]
+- [[ForwardError]] - `inherits` [EXTRACTED]
+- [[RouterError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

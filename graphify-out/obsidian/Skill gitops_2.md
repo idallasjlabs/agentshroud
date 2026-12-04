@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/i-gitops.md"
 type: "document"
-community: "Community 2063"
+community: ".agents/agents/i-gitops.md"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2063
+  - community/agents/agents/i-gitopsmd
 ---
 
 # Skill: gitops
 
 ## Connections
-- [[.agentsagentsi-gitops]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-gitops]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2063
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-gitopsmd

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 33"
+community: "asyncio"
 location: "L2265"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/asyncio
 ---
 
 # Build a MagicMock WebSocket for direct voice_endpoint() tests. Frames are…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_mock_ws()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

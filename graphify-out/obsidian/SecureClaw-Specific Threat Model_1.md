@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 987"
-location: "L53"
+community: "Skill: Security Review (SEC)"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_987
+  - community/Skill_Security_Review_SEC
 ---
 
 # SecureClaw-Specific Threat Model
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_987
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

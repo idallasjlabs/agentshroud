@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "code"
-community: "SSHProxy"
+community: "SSHConfig"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/SSHConfig
 ---
 
 # .expand_key_path()
 
 ## Connections
 - [[SSHHostConfig]] - `method` [EXTRACTED]
-- [[field_validator_1]] - `references` [EXTRACTED]
+- [[field_validator_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/SSHConfig

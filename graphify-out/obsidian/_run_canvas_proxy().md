@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 18"
+community: "lifespan.py"
 location: "L2179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/lifespanpy
 ---
 
 # _run_canvas_proxy()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lifespan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

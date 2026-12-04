@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 78"
+community: "deep_security_test"
 location: "L3363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/deep_security_test
 ---
 
 # t_prompt()
@@ -15,4 +15,4 @@ tags:
 - [[PromptGuard]] - `calls` [EXTRACTED]
 - [[deep_security_test()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

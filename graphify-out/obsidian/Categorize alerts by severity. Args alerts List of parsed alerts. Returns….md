@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "Community 177"
+community: "test_security_toolchain.py"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/test_security_toolchainpy
 ---
 
 # Categorize alerts by severity. Args: alerts: List of parsed alerts. Returns:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[categorize_alerts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_177
+#graphify/rationale #graphify/EXTRACTED #community/test_security_toolchainpy

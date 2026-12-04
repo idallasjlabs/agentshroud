@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestConcurrency"
+community: "ContextGuard"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestConcurrency
+  - community/ContextGuard
 ---
 
 # .test_context_guard_session_isolation_under_load()
@@ -17,4 +17,4 @@ tags:
 - [[TestConcurrency_1]] - `method` [EXTRACTED]
 - [[analyze()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestConcurrency
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

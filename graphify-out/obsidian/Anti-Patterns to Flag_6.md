@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 1039"
-location: "L42"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1039
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1039
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

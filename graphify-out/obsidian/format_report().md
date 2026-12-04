@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "code"
-community: "Community 178"
+community: "generate_report"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # format_report()
 
 ## Connections
-- [[.test_format_report_string()]] - `calls` [EXTRACTED]
-- [[Any_27]] - `references` [EXTRACTED]
+- [[dot-test_format_report_string()]] - `calls` [EXTRACTED]
+- [[Any_26]] - `references` [EXTRACTED]
 - [[Format a health report as a human-readable string. Args report Full report…]] - `rationale_for` [EXTRACTED]
-- [[health_report.py_2]] - `contains` [EXTRACTED]
+- [[health_report.py]] - `contains` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/generate_report

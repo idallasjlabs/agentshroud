@@ -1,27 +1,27 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
-type: "code"
-community: "Community 38"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
+type: "document"
+community: "agent_isolation.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/agent_isolationpy
 ---
 
 # agent_isolation.py
 
 ## Connections
-- [[AgentRegistry]] - `contains` [EXTRACTED]
-- [[ContainerConfig]] - `contains` [EXTRACTED]
-- [[Enum_36]] - `imports_from` [EXTRACTED]
-- [[IsolationCheck]] - `contains` [EXTRACTED]
-- [[IsolationStatus]] - `contains` [EXTRACTED]
-- [[IsolationVerifier]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[test_agent_isolation.py]] - `imports_from` [EXTRACTED]
-- [[test_group_isolation.py]] - `imports_from` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
+- [[ContainerConfig Defaults]] - `contains` [EXTRACTED]
+- [[Environment Variables_11]] - `contains` [EXTRACTED]
+- [[Function Details_30]] - `contains` [EXTRACTED]
+- [[Integration Notes]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_33]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor_7]] - `contains` [EXTRACTED]
+- [[Purpose_154]] - `contains` [EXTRACTED]
+- [[Related_37]] - `contains` [EXTRACTED]
+- [[Responsibilities_37]] - `contains` [EXTRACTED]
+- [[Threat Model_17]] - `contains` [EXTRACTED]
+- [[agent_isolation.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/document #graphify/EXTRACTED #community/agent_isolationpy

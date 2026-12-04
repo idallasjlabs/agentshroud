@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 177"
+community: "test_security_toolchain.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/test_security_toolchainpy
 ---
 
 # falco_monitor.py
@@ -15,8 +15,8 @@ tags:
 - [[FalcoAlertWatcher]] - `contains` [EXTRACTED]
 - [[categorize_alerts()]] - `contains` [EXTRACTED]
 - [[configure_rules()]] - `contains` [EXTRACTED]
-- [[datetime]] - `imports_from` [EXTRACTED]
-- [[generate_summary()]] - `contains` [EXTRACTED]
+- [[datetime_3]] - `imports_from` [EXTRACTED]
+- [[generate_summary()_1]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[is_agentshroud_rule()]] - `contains` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

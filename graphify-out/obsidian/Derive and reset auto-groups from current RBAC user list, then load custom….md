@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 232"
+community: "GroupRegistry"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/GroupRegistry
 ---
 
 # Derive and reset auto-groups from current RBAC user list, then load custom…
 
 ## Connections
-- [[.init_auto_groups()]] - `rationale_for` [EXTRACTED]
+- [[dot-init_auto_groups()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_232
+#graphify/rationale #graphify/EXTRACTED #community/GroupRegistry

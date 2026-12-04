@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 1017"
+community: "MiddlewareManager"
 location: "L407"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1017
+  - community/MiddlewareManager
 ---
 
 # Test that deception detection can be disabled.
 
 ## Connections
-- [[.test_deception_detection_disabled()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_deception_detection_disabled()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1017
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,20 +1,18 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Startup Errors.md"
 type: "document"
-community: "Community 937"
-location: "L9"
+community: "Gateway Container Startup Failures"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_937
+  - community/Gateway_Container_Startup_Failures
 ---
 
-# Startup Errors
+# Startup Errors.md
 
 ## Connections
-- [[Bot Container Startup Failures]] - `contains` [EXTRACTED]
-- [[Gateway Container Startup Failures]] - `contains` [EXTRACTED]
-- [[Related Notes_9]] - `contains` [EXTRACTED]
-- [[Startup Errors]] - `contains` [EXTRACTED]
+- [[Startup Errors_2]] - `contains` [EXTRACTED]
+- [[Startup Sequence_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_937
+#graphify/document #graphify/EXTRACTED #community/Gateway_Container_Startup_Failures

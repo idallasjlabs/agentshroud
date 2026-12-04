@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 76"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/TrustManager
 ---
 
 # fixture
 
 ## Connections
-- [[_compose()]] - `references` [EXTRACTED]
+- [[hermes_tm()]] - `references` [EXTRACTED]
+- [[ledger()_1]] - `references` [EXTRACTED]
+- [[openclaw_tm()]] - `references` [EXTRACTED]
+- [[policy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/TrustManager

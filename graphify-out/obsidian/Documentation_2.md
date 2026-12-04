@@ -1,17 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 1542"
-location: "L121"
+community: "4. GitHub Copilot CLI (QUATERNARY Agent)"
+location: "L496"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1542
+  - community/4_GitHub_Copilot_CLI_QUATERNARY_Agent
 ---
 
 # Documentation
 
 ## Connections
-- [[Brand Applications]] - `contains` [EXTRACTED]
+- [[4. GitHub Copilot CLI (QUATERNARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1542
+#graphify/document #graphify/EXTRACTED #community/4_GitHub_Copilot_CLI_QUATERNARY_Agent

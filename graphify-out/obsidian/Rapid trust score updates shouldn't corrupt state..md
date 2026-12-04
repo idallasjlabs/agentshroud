@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 6"
+community: "TrustManager"
 location: "L219"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/TrustManager
 ---
 
 # Rapid trust score updates shouldn't corrupt state.
 
 ## Connections
-- [[.test_trust_manager_rapid_updates()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_trust_manager_rapid_updates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

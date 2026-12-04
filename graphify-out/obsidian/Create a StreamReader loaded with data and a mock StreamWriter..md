@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "rationale"
-community: "Community 69"
+community: "HTTPConnectProxy"
 location: "L81"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/HTTPConnectProxy
 ---
 
 # Create a StreamReader loaded with data and a mock StreamWriter.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_stream()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_69
+#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy

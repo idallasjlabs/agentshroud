@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "Community 5"
+community: "RBACConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # soc/auth.py
@@ -31,6 +31,7 @@ tags:
 - [[rbac.py]] - `imports_from` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[redeem_ws_token()]] - `contains` [EXTRACTED]
+- [[secrets.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_auth.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports_from` [EXTRACTED]
@@ -39,4 +40,4 @@ tags:
 - [[test_soc_router_coverage.py]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

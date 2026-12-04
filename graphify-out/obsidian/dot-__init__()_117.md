@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/oauth_service.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "EdgeOAuthService"
-location: "L53"
+community: "migrate-cve-registry-ghsa.py"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_152]] - `calls` [EXTRACTED]
-- [[OAuthFailure]] - `method` [EXTRACTED]
+- [[MatchResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

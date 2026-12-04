@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1020"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1020
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[ApprovalMode]] - `inherits` [EXTRACTED]
-- [[ApprovalResult]] - `inherits` [EXTRACTED]
-- [[RiskLevel]] - `inherits` [EXTRACTED]
-- [[egress_approval.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_1]] - `inherits` [EXTRACTED]
+- [[browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1020
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

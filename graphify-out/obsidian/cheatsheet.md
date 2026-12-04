@@ -1,17 +1,17 @@
 ---
-source_file: "CHEATSHEET.md"
+source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Community 606"
-location: "L1"
+community: "Athena — Knowledge Distiller"
+location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_606
+  - community/Athena__Knowledge_Distiller
 ---
 
-# CHEATSHEET.md
+# cheatsheet.md
 
 ## Connections
-- [[AgentShroud Operations Cheat Sheet]] - `contains` [EXTRACTED]
+- [[description of what this does]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_606
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

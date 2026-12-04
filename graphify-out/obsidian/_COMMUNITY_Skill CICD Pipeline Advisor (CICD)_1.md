@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-agentsagentsi-cicd]] - document - .agents/agents/i-cicd.md
-- [[Deployment Matrix  (Direct to Prod)_1]] - document - .agents/agents/i-cicd.md
-- [[GitHub Actions Best Practices_1]] - document - .agents/agents/i-cicd.md
-- [[Quality Gates  (execution order)_1]] - document - .agents/agents/i-cicd.md
-- [[Review Flags  (block the merge)_1]] - document - .agents/agents/i-cicd.md
-- [[Role_116]] - document - .agents/agents/i-cicd.md
-- [[Skill CICD Pipeline Advisor (CICD)_1]] - document - .agents/agents/i-cicd.md
+- [[dot-agentsskillsi-cicdSKILL]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Deployment Matrix  (Direct to Prod)_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[GitHub Actions Best Practices_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Quality Gates  (execution order)_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Review Flags  (block the merge)_1]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Role_94]] - document - .agents/skills/i-cicd/SKILL.md
+- [[Skill CICD Pipeline Advisor (CICD)_1]] - document - .agents/skills/i-cicd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 35
 ---
 
 # _linked
 
-**Members:** 34 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[dot-denials()]] - code - gateway/tests/test_edge_oauth.py
@@ -39,8 +39,9 @@ members: 34
 - [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
 - [[_linked()]] - code - gateway/tests/test_edge_oauth.py
 - [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
+- [[_profile()]] - code - gateway/tests/test_edge_oauth.py
 - [[boom()_15]] - code - gateway/tests/test_edge_oauth.py
-- [[fixture_134]] - code
+- [[fixture_109]] - code
 - [[hook()]] - code - gateway/tests/test_edge_oauth.py
 
 ## Live Query (requires Dataview plugin)
@@ -51,12 +52,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_EdgeStore]]
+- 10 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
 - 4 edges to [[_COMMUNITY_EdgeOAuthService]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
 
 ## Top bridge nodes
 - [[TestKilledAuthIsAuditedAndRecoverable]] - degree 10, connects to 2 communities
 - [[TestAuthorizeAndConsent]] - degree 8, connects to 2 communities
 - [[TestRegistration]] - degree 8, connects to 2 communities
 - [[TestRefreshAndRevoke]] - degree 6, connects to 2 communities
-- [[_linked()]] - degree 15, connects to 1 community
+- [[_profile()]] - degree 5, connects to 2 communities

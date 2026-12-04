@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-cicd/SKILL.md"
+source_file: ".agents/agents/i-cicd.md"
 type: "document"
-community: "Community 1464"
-location: "L21"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1464
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # GitHub Actions Best Practices
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1464
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Project Management (PM)]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Purpose_127]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Related Skills_57]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Usage_67]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Purpose_82]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Related Skills_46]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Usage_52]] - document - docker/config/hermes/skills/i-pm/README.md
 - [[hermesskillsi-pmREADME]] - document - docker/config/hermes/skills/i-pm/README.md
 
 ## Live Query (requires Dataview plugin)

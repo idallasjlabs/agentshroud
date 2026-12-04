@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
+community: "sunday-upgrade-apply.sh"
 location: "L140-L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-upgrade-applysh
 ---
 
 # COMPOSE_CMD
@@ -19,4 +19,4 @@ tags:
 - [[_buildable_services()]] - `shares_data_with` [EXTRACTED]
 - [[phase_apply()]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

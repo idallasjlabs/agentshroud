@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L6860"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/TelegramAPIProxy
 ---
 
 # Persist blocked inbound messages for admin review. Also records the block in…
 
 ## Connections
-- [[._quarantine_blocked_message()]] - `rationale_for` [EXTRACTED]
+- [[dot-_quarantine_blocked_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

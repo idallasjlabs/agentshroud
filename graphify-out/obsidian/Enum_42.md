@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_rotation.py"
+community: "GroupRole"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/GroupRole
 ---
 
 # Enum
 
 ## Connections
-- [[RotationStatus]] - `inherits` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[group_rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/GroupRole

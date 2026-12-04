@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
 type: "document"
-community: "Community 482"
+community: "AgentShroud v0.8.0 \"Watchtower\" Release Plan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/AgentShroud_v080_Watchtower_Release_Plan
 ---
 
 # AgentShroud v0.8.0 "Watchtower" Release Plan
@@ -24,4 +24,4 @@ tags:
 - [[Steven Hay (Security Advisor)]] - `references` [EXTRACTED]
 - [[Trillian (host, x86_64)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_482
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower_Release_Plan

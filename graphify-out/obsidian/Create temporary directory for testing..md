@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "Community 34"
+community: "MiddlewareManager"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/MiddlewareManager
 ---
 
 # Create temporary directory for testing.
 
 ## Connections
-- [[.temp_dir()]] - `rationale_for` [EXTRACTED]
+- [[dot-temp_dir()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

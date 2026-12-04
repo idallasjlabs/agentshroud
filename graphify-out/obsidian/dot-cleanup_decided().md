@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "ApprovalRequest"
 location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ApprovalRequest
 ---
 
 # .cleanup_decided()
@@ -16,4 +16,4 @@ tags:
 - [[ApprovalQueue]] - `method` [EXTRACTED]
 - [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

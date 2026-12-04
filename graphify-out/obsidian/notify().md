@@ -1,20 +1,18 @@
 ---
-source_file: "browser-extension/background.js"
+source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 605"
-location: "L45"
+community: "test_edge_service_routes.py"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_605
+  - community/test_edge_service_routespy
 ---
 
 # notify()
 
 ## Connections
-- [[background.js]] - `contains` [EXTRACTED]
-- [[clipPage()]] - `calls` [EXTRACTED]
-- [[forwardUrl()]] - `calls` [EXTRACTED]
-- [[reportResult()]] - `calls` [EXTRACTED]
+- [[_telegram_send()]] - `calls` [EXTRACTED]
+- [[build_edge_service()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_605
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -16,10 +16,10 @@ tags:
 - [[dot-_handle_outbound_tool_calls()]] - `calls` [EXTRACTED]
 - [[dot-_is_valid_domain_name()]] - `calls` [EXTRACTED]
 - [[dot-_looks_like_filename_reference()]] - `calls` [EXTRACTED]
-- [[Any_5]] - `references` [EXTRACTED]
+- [[Any_90]] - `references` [EXTRACTED]
 - [[Queue an interactive egress approval when raw web_fetch JSON leaks.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[_app_state()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 - [[normalize_input()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_filter_outbound

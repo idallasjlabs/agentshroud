@@ -15,7 +15,7 @@ tags:
 - [[Literal IP targets should not enter interactive domain approval flow.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[check_async()_33]] - `contains` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
+- [[check_async()_56]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

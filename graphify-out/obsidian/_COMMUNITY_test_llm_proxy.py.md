@@ -10,16 +10,16 @@ members: 89
 ## Members
 - [[dot-__aenter__()_6]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-__aexit__()_6]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_163]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_164]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_165]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_142]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_143]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_144]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-aiter_bytes()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-aread()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-block_credentials()_1]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-can_use_tool()]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-can_use_tool()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-filter_xml_blocks()_1]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-inject_headers()]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-sanitize()_2]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-inject_headers()_1]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-sanitize()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[A cloud 400 that is NOT a quota wall must surface as a 400, not a 200.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[A known secret value echoed in a streaming delta must be scrubbed.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Allowed tool blocks must pass through unchanged.]] - rationale - gateway/tests/test_llm_proxy.py
@@ -56,15 +56,15 @@ members: 89
 - [[_make_fake_urlopen()]] - code - gateway/tests/test_llm_proxy.py
 - [[_proxy_with_connect_refused()]] - code - gateway/tests/test_llm_proxy.py
 - [[_run_stream()]] - code - gateway/tests/test_llm_proxy.py
-- [[asyncio_63]] - code
+- [[asyncio_55]] - code
 - [[block_credentials()]] - code - gateway/tests/test_llm_proxy.py
 - [[content_block_start with terminal_tool must be replaced with a text error block.]] - rationale - gateway/tests/test_llm_proxy.py
-- [[fake_open()_2]] - code - gateway/tests/test_llm_proxy.py
-- [[fake_urlopen()_30]] - code - gateway/tests/test_llm_proxy.py
+- [[fake_open()_1]] - code - gateway/tests/test_llm_proxy.py
+- [[fake_urlopen()_69]] - code - gateway/tests/test_llm_proxy.py
 - [[mlx_lm down (connection refused) → 503 backend_unavailable with start hint.]] - rationale - gateway/tests/test_llm_proxy.py
-- [[mock_forward()_19]] - code - gateway/tests/test_llm_proxy.py
-- [[mock_forward()_20]] - code - gateway/tests/test_llm_proxy.py
-- [[mock_forward()_21]] - code - gateway/tests/test_llm_proxy.py
+- [[mock_forward()_3]] - code - gateway/tests/test_llm_proxy.py
+- [[mock_forward()_4]] - code - gateway/tests/test_llm_proxy.py
+- [[mock_forward()_5]] - code - gateway/tests/test_llm_proxy.py
 - [[test_all_streaming_clients_use_the_shared_connect_timeout_constant()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_backend_unavailable_warning_rate_limited()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_cloud_backend_connect_failure_still_returns_502()]] - code - gateway/tests/test_llm_proxy.py
@@ -109,8 +109,8 @@ SORT file.name ASC
 - 26 edges to [[_COMMUNITY_LLMProxy]]
 - 6 edges to [[_COMMUNITY_StreamHead]]
 - 2 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY__HeadFakeClient]]
+- 1 edge to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 
 ## Top bridge nodes

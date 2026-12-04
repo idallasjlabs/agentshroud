@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_compose.py"
 type: "code"
-community: "Community 198"
+community: "TestProductionCompose"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/TestProductionCompose
 ---
 
 # test_docker_compose.py
@@ -20,4 +20,4 @@ tags:
 - [[_load_compose()]] - `contains` [EXTRACTED]
 - [[_load_compose_raw()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

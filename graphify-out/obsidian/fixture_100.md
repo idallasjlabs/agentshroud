@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 146"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[now()_7]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
+- [[session_manager()_3]] - `references` [EXTRACTED]
+- [[shared_memory()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

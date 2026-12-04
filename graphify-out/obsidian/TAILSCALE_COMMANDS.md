@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/TAILSCALE_COMMANDS.md"
 type: "document"
-community: "Community 1148"
+community: "Tailscale Remote Access Setup"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1148
+  - community/Tailscale_Remote_Access_Setup
 ---
 
 # TAILSCALE_COMMANDS.md
@@ -15,4 +15,4 @@ tags:
 - [[Tailscale Remote Access Setup]] - `contains` [EXTRACTED]
 - [[docsREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1148
+#graphify/document #graphify/EXTRACTED #community/Tailscale_Remote_Access_Setup

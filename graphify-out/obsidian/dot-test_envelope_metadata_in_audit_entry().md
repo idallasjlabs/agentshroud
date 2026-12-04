@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "SecurityPipeline"
+community: "EnvelopeSigner"
 location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/EnvelopeSigner
 ---
 
 # .test_envelope_metadata_in_audit_entry()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestEnvelopeSignerInPipeline]] - `method` [EXTRACTED]
 - [[_make_signer_pipeline()]] - `calls` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

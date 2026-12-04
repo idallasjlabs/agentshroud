@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/tests/test_e2e.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "Community 18"
-location: "L24"
+community: "chatbot/main.py"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/chatbot/mainpy
 ---
 
 # client()
 
 ## Connections
-- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_121]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_e2e.py]] - `contains` [EXTRACTED]
+- [[fixture_123]] - `references` [EXTRACTED]
+- [[test_main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

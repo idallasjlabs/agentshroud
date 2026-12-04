@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/hermes.md"
+source_file: ".github/agents/i-cicd.agent.md"
 type: "document"
-community: "Community 1367"
-location: "L10"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1367
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Role
 
 ## Connections
-- [[Hermes — Reference Verifier_2]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1367
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

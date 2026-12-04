@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 1247"
-location: "L450"
+community: "test_soc_router_coverage.py"
+location: "L451"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1247
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_main_exits_nonzero_when_an_agent_fails()]] - `indirect_call` [INFERRED]
-- [[.test_nvd_layout_failure_exits_nonzero()]] - `indirect_call` [INFERRED]
+- [[test_audit_verify_chain_raises()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1247
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

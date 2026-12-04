@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 423"
+community: "KillSwitchMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/KillSwitchMonitor
 ---
 
 # deque
 
 ## Connections
-- [[._count_recent_events()]] - `references` [EXTRACTED]
+- [[dot-_count_recent_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_423
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

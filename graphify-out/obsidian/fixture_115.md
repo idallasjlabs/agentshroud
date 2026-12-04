@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 392"
+community: "TrustLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/TrustLevel
 ---
 
 # fixture
 
 ## Connections
-- [[.audit_store()]] - `references` [EXTRACTED]
-- [[.audit_store()_1]] - `references` [EXTRACTED]
-- [[.export_config()]] - `references` [EXTRACTED]
-- [[.store()_2]] - `references` [EXTRACTED]
-- [[.store()_3]] - `references` [EXTRACTED]
+- [[trust_manager()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_392
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

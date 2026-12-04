@@ -1,21 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 22"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/chatbot/mainpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ConfigUpdate]] - `inherits` [EXTRACTED]
-- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
-- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
-- [[KillSwitchAction]] - `inherits` [EXTRACTED]
-- [[ModeRequest]] - `inherits` [EXTRACTED]
-- [[UpdateRequest]] - `inherits` [EXTRACTED]
+- [[ChatRequest]] - `inherits` [EXTRACTED]
+- [[ChatResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

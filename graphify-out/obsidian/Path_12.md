@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 227"
+community: "gen.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/genpy
 ---
 
 # Path
 
 ## Connections
-- [[_load()_1]] - `references` [EXTRACTED]
-- [[_write()]] - `references` [EXTRACTED]
+- [[default_out_dir()]] - `references` [EXTRACTED]
+- [[write_gallery()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_227
+#graphify/code #graphify/EXTRACTED #community/genpy

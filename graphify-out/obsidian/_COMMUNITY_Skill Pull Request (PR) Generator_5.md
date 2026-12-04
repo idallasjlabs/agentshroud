@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-opencodeagentsi-pr]] - document - .opencode/agents/i-pr.md
-- [[Constraints_5]] - document - .opencode/agents/i-pr.md
-- [[Content Requirements_5]] - document - .opencode/agents/i-pr.md
-- [[Header_5]] - document - .opencode/agents/i-pr.md
-- [[Objective_5]] - document - .opencode/agents/i-pr.md
-- [[Role_92]] - document - .opencode/agents/i-pr.md
-- [[Safety_6]] - document - .opencode/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_5]] - document - .opencode/agents/i-pr.md
-- [[Technical Detail_5]] - document - .opencode/agents/i-pr.md
+- [[Constraints_6]] - document - .github/agents/i-pr.agent.md
+- [[Content Requirements_5]] - document - .github/agents/i-pr.agent.md
+- [[Header_5]] - document - .github/agents/i-pr.agent.md
+- [[Objective_5]] - document - .github/agents/i-pr.agent.md
+- [[Role_61]] - document - .github/agents/i-pr.agent.md
+- [[Safety_6]] - document - .github/agents/i-pr.agent.md
+- [[Skill Pull Request (PR) Generator_5]] - document - .github/agents/i-pr.agent.md
+- [[Technical Detail_5]] - document - .github/agents/i-pr.agent.md
+- [[i-pr.agent]] - document - .github/agents/i-pr.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "AuditChain"
-location: "L136"
+community: "ingest_api/config.py"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/ingest_api/configpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[AuditChain]] - `method` [EXTRACTED]
+- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
+- [[Notifier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

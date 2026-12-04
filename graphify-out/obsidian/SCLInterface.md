@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 49"
+community: "soc/models.py"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/modelspy
 ---
 
 # SCLInterface
 
 ## Connections
-- [[Enum_33]] - `inherits` [EXTRACTED]
+- [[Enum_27]] - `inherits` [EXTRACTED]
 - [[_log_audit()]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_21]] - `inherits` [EXTRACTED]
+- [[str_13]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

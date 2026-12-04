@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 579"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_579
+  - community/SessionManager
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SessionError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_579
+#graphify/code #graphify/EXTRACTED #community/SessionManager

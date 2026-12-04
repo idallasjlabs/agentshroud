@@ -27,8 +27,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_test_llm_proxy.py]]
-- 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_app]]
 - 1 edge to [[_COMMUNITY_LLMProxy]]
 - 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]

@@ -1,32 +1,32 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Community 58"
+community: "TrustLevel"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_58
+  - community/TrustLevel
 ---
 
 # TrustLevel
 
 ## Connections
-- [[.__init__()_218]] - `references` [EXTRACTED]
-- [[._force_demotion()]] - `calls` [EXTRACTED]
-- [[._promotion_allowed()]] - `references` [EXTRACTED]
-- [[._score_to_level()]] - `calls` [EXTRACTED]
-- [[._update_score()]] - `calls` [EXTRACTED]
-- [[.get_trust()]] - `calls` [EXTRACTED]
-- [[.record_failure()]] - `references` [EXTRACTED]
-- [[.record_success()]] - `references` [EXTRACTED]
-- [[.record_violation()]] - `references` [EXTRACTED]
-- [[.register_agent()]] - `references` [EXTRACTED]
-- [[IntEnum_5]] - `inherits` [EXTRACTED]
+- [[dot-__init__()_5]] - `references` [EXTRACTED]
+- [[dot-_force_demotion()]] - `calls` [EXTRACTED]
+- [[dot-_promotion_allowed()]] - `references` [EXTRACTED]
+- [[dot-_score_to_level()]] - `calls` [EXTRACTED]
+- [[dot-_update_score()]] - `calls` [EXTRACTED]
+- [[dot-get_trust()]] - `calls` [EXTRACTED]
+- [[dot-record_failure()]] - `references` [EXTRACTED]
+- [[dot-record_success()]] - `references` [EXTRACTED]
+- [[dot-record_violation()]] - `references` [EXTRACTED]
+- [[dot-register_agent()]] - `references` [EXTRACTED]
+- [[IntEnum_4]] - `inherits` [EXTRACTED]
 - [[TestActionGating]] - `uses` [INFERRED]
 - [[TestAgentRegistration]] - `uses` [INFERRED]
 - [[TestBackwardCompat]] - `uses` [INFERRED]
-- [[TestConfig_1]] - `uses` [INFERRED]
+- [[TestConfig]] - `uses` [INFERRED]
 - [[TestCrossBotTrustPivot]] - `uses` [INFERRED]
 - [[TestEnforcementMode]] - `uses` [INFERRED]
 - [[TestEnumMapping]] - `uses` [INFERRED]
@@ -34,7 +34,7 @@ tags:
 - [[TestHermesTrustSeeding]] - `uses` [INFERRED]
 - [[TestToolACLComposition]] - `uses` [INFERRED]
 - [[TestToolGating]] - `uses` [INFERRED]
-- [[TestTrustLevels_1]] - `uses` [INFERRED]
+- [[TestTrustLevels]] - `uses` [INFERRED]
 - [[TestTrustManager]] - `uses` [INFERRED]
 - [[TestTrustProgression]] - `uses` [INFERRED]
 - [[TestTypedViolations]] - `uses` [INFERRED]
@@ -42,7 +42,7 @@ tags:
 - [[_set_state()]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[strict_config()_3]] - `uses` [INFERRED]
+- [[strict_config()]] - `uses` [INFERRED]
 - [[test_e2e.py]] - `imports` [EXTRACTED]
 - [[test_forward_pii_sanitized_and_ledger_entry()]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/INFERRED #community/TrustLevel

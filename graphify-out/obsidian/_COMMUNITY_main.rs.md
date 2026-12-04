@@ -43,7 +43,7 @@ members: 73
 - [[SetTarget]] - code - cli/src/main.rs
 - [[String]] - code
 - [[T_1]] - code
-- [[Value_5]] - code
+- [[Value_3]] - code
 - [[Vec]] - code
 - [[build_url()]] - code - cli/src/main.rs
 - [[build_url_trims_slashes()]] - code - cli/src/main.rs
@@ -60,7 +60,7 @@ members: 73
 - [[format_status()]] - code - cli/src/main.rs
 - [[format_status_handles_missing_fields()]] - code - cli/src/main.rs
 - [[json_str()]] - code - cli/src/main.rs
-- [[main()_39]] - code - cli/src/main.rs
+- [[main()_40]] - code - cli/src/main.rs
 - [[main.rs]] - code - cli/src/main.rs
 - [[map_http_error()]] - code - cli/src/main.rs
 - [[map_http_error_401_message()]] - code - cli/src/main.rs
@@ -92,15 +92,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 50 edges to [[_COMMUNITY_dot-new]]
 - 3 edges to [[_COMMUNITY_app_main.c]]
-- 2 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 - 2 edges to [[_COMMUNITY_wakeword.c]]
+- 2 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 - 1 edge to [[_COMMUNITY_ota.c]]
-- 1 edge to [[_COMMUNITY_ws_client.c]]
 - 1 edge to [[_COMMUNITY_test_playback_state.c]]
+- 1 edge to [[_COMMUNITY_ws_client.c]]
 
 ## Top bridge nodes
 - [[String]] - degree 37, connects to 7 communities
 - [[main.rs]] - degree 74, connects to 1 community
-- [[Value_5]] - degree 16, connects to 1 community
+- [[Value_3]] - degree 16, connects to 1 community
 - [[Result]] - degree 15, connects to 1 community
 - [[dot-get()_4]] - degree 13, connects to 1 community

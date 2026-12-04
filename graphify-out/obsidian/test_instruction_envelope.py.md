@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "code"
-community: "Community 122"
+community: "EnvelopeSigner"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/EnvelopeSigner
 ---
 
 # test_instruction_envelope.py
@@ -19,4 +19,4 @@ tags:
 - [[instruction_envelope.py]] - `imports_from` [EXTRACTED]
 - [[signer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 14"
+community: "TestConfigValidation"
 location: "L584"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/TestConfigValidation
 ---
 
 # Operator guidance should use valid switch_model target syntax (no legacy cloud…
 
 ## Connections
-- [[.test_switch_model_script_uses_current_target_syntax()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_switch_model_script_uses_current_target_syntax()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

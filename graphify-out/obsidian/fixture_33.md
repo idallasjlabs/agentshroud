@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 10"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ResourceGuard
 ---
 
 # fixture
 
 ## Connections
-- [[hermes_tm()]] - `references` [EXTRACTED]
-- [[ledger()]] - `references` [EXTRACTED]
-- [[openclaw_tm()]] - `references` [EXTRACTED]
-- [[policy()]] - `references` [EXTRACTED]
+- [[guard()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

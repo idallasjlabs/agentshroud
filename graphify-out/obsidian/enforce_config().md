@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "Community 41"
+community: "MiddlewareManager"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/MiddlewareManager
 ---
 
 # enforce_config()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FileSandbox in enforce mode with strict separation.]] - `rationale_for` [EXTRACTED]
 - [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[fixture_45]] - `references` [EXTRACTED]
+- [[fixture_87]] - `references` [EXTRACTED]
 - [[test_privilege_separation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "Community 759"
+community: "TestAtomicRegistryWrites"
 location: "L321"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_759
+  - community/TestAtomicRegistryWrites
 ---
 
 # _save_sessions must go through os.replace(tmp, final), never a partial in-place…
 
 ## Connections
-- [[.test_save_uses_atomic_replace()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_save_uses_atomic_replace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_759
+#graphify/rationale #graphify/EXTRACTED #community/TestAtomicRegistryWrites

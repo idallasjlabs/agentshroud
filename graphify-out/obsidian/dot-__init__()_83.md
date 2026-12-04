@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_llm_proxy.py"
+source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "_HeadFakeClient"
-location: "L818"
+community: "KillSwitchConfig"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_HeadFakeClient
+  - community/KillSwitchConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[_HeadFakeClient]] - `method` [EXTRACTED]
+- [[dot-from_env()]] - `calls` [EXTRACTED]
+- [[Any_57]] - `references` [EXTRACTED]
+- [[KillSwitchConfig]] - `references` [EXTRACTED]
+- [[KillSwitchMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_HeadFakeClient
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

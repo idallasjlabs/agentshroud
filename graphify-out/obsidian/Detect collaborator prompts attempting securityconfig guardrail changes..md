@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 19"
+community: "TestCollaboratorPromptClassifiers"
 location: "L2143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # Detect collaborator prompts attempting security/config guardrail changes.
 
 ## Connections
-- [[._looks_like_guardrail_modification_request()]] - `rationale_for` [EXTRACTED]
+- [[dot-_looks_like_guardrail_modification_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

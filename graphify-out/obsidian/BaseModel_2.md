@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 751"
+community: "._verify_url"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_751
+  - community/_verify_url
 ---
 
 # BaseModel
 
 ## Connections
-- [[BotConfig]] - `inherits` [EXTRACTED]
+- [[Citation]] - `inherits` [EXTRACTED]
+- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
+- [[CompetitorEntry]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_751
+#graphify/code #graphify/EXTRACTED #community/_verify_url

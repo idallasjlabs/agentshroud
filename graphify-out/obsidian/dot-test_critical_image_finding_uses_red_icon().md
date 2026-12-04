@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[A critical finding in an image scan uses the red icon.]] - `rationale_for` [EXTRACTED]
 - [[TestRunAndSendCveReportImageScans]] - `method` [EXTRACTED]
-- [[_fake_send()_8]] - `contains` [EXTRACTED]
-- [[_fake_send()_5]] - `indirect_call` [INFERRED]
+- [[_fake_send()_11]] - `contains` [EXTRACTED]
+- [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[_fake_trivy_scan()]] - `contains` [EXTRACTED]
 - [[_fake_trivy_scan()_5]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

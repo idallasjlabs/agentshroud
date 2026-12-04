@@ -1,28 +1,28 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
 type: "document"
-community: "Community 704"
+community: "drift_detector.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_704
+  - community/drift_detectorpy
 ---
 
 # drift_detector.py
 
 ## Connections
-- [[Configuration_26]] - `contains` [EXTRACTED]
-- [[Database Schema_1]] - `contains` [EXTRACTED]
+- [[Configuration_25]] - `contains` [EXTRACTED]
+- [[Database Schema]] - `contains` [EXTRACTED]
 - [[Drift Categories and Severity]] - `contains` [EXTRACTED]
-- [[Environment Variables_15]] - `contains` [EXTRACTED]
-- [[Function Details_47]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_50]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor_9]] - `contains` [EXTRACTED]
-- [[Purpose_191]] - `contains` [EXTRACTED]
-- [[Related_54]] - `contains` [EXTRACTED]
-- [[Responsibilities_54]] - `contains` [EXTRACTED]
-- [[Threat Model_23]] - `contains` [EXTRACTED]
+- [[Environment Variables_6]] - `contains` [EXTRACTED]
+- [[Function Details_12]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_13]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor_2]] - `contains` [EXTRACTED]
+- [[Purpose_133]] - `contains` [EXTRACTED]
+- [[Related_17]] - `contains` [EXTRACTED]
+- [[Responsibilities_17]] - `contains` [EXTRACTED]
+- [[Threat Model_6]] - `contains` [EXTRACTED]
 - [[drift_detector.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_704
+#graphify/document #graphify/EXTRACTED #community/drift_detectorpy

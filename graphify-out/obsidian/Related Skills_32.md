@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-bs/README.md"
+source_file: ".agents/skills/vulcan/README.md"
 type: "document"
-community: "Community 1636"
+community: "Vulcan — Subject Matter Auditor"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1636
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Related Skills
 
 ## Connections
-- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1636
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

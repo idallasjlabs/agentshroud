@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1160"
+community: "TestOutboundInfoFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1160
+  - community/TestOutboundInfoFilter
 ---
 
 # Any
 
 ## Connections
-- [[.from_dict()_5]] - `references` [EXTRACTED]
-- [[.get_integrity_status()]] - `references` [EXTRACTED]
-- [[.get_recent_alerts()]] - `references` [EXTRACTED]
-- [[.to_dict()_6]] - `references` [EXTRACTED]
+- [[dot-__init__()_51]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1160
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

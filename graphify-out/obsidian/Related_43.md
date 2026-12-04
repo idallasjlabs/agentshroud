@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
 type: "document"
-community: "Community 1223"
-location: "L63"
+community: "web_content_scanner.py"
+location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1223
+  - community/web_content_scannerpy
 ---
 
 # Related
 
 ## Connections
-- [[engine.py_1]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1223
+#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy

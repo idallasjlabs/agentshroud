@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 235"
+community: "TestCollaboratorPersistence"
 location: "L573"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/TestCollaboratorPersistence
 ---
 
 # removed_collaborator_ids / paused_collaborator_ids share…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCollaboratorPersistence]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_235
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPersistence

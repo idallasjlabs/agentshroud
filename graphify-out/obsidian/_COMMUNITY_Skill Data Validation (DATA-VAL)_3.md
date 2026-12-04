@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-ompagentsi-data]] - document - .omp/agents/i-data.md
-- [[1. Schema Validation_3]] - document - .omp/agents/i-data.md
-- [[2. Partition Coverage_3]] - document - .omp/agents/i-data.md
-- [[3. Data Quality Checks_3]] - document - .omp/agents/i-data.md
-- [[4. Cross-Site Comparison_3]] - document - .omp/agents/i-data.md
-- [[Critical Cost Control_3]] - document - .omp/agents/i-data.md
-- [[Role_72]] - document - .omp/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)_3]] - document - .omp/agents/i-data.md
-- [[Test Data Validation Pattern_3]] - document - .omp/agents/i-data.md
-- [[Validation Layers_3]] - document - .omp/agents/i-data.md
+- [[1. Schema Validation_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[2. Partition Coverage_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[3. Data Quality Checks_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[4. Cross-Site Comparison_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Critical Cost Control_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Role_34]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Skill Data Validation (DATA-VAL)_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Test Data Validation Pattern_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Validation Layers_3]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[hermesskillsi-dataSKILL]] - document - docker/config/hermes/skills/i-data/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +25,9 @@ members: 10
 TABLE source_file, type FROM #community/Skill_Data_Validation_DATA-VAL
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Skill Data Validation (DATA-VAL)_3]] - degree 6, connects to 1 community

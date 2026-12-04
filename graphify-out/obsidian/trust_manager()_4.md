@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_e2e_proxy.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 17"
-location: "L57"
+community: "test_e2e_watchtower.py"
+location: "L54"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_17
+  - graphify/EXTRACTED
+  - community/test_e2e_watchtowerpy
 ---
 
 # trust_manager()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_89]] - `references` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

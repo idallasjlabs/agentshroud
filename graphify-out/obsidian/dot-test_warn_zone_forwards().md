@@ -15,6 +15,6 @@ tags:
 - [[0.3 ≤ score  0.6 warns but never blocks.]] - `rationale_for` [EXTRACTED]
 - [[TestContextIntegrityInPipeline]] - `method` [EXTRACTED]
 - [[_make_integrity_pipeline()]] - `calls` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

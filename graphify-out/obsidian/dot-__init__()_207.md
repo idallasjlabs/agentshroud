@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/proxy/dns_blocklist.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L51"
+community: "DNSBlocklist"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/DNSBlocklist
 ---
 
 # .__init__()
 
 ## Connections
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[DNSBlocklist]] - `method` [EXTRACTED]
+- [[Path_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

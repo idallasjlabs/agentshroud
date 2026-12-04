@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # .scrub_command_output()
@@ -17,4 +17,4 @@ tags:
 - [[EnvironmentGuard]] - `method` [EXTRACTED]
 - [[Scrub environment variables and API keys from command output. Args output…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

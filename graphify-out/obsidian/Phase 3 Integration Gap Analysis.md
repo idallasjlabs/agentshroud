@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 830"
-location: "L73"
+community: "agentshroud-blueteam/SKILL.md"
+location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_830
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # Phase 3: Integration Gap Analysis
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_830
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

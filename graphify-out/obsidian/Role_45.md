@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-sec.md"
+source_file: ".agents/agents/i-gg.md"
 type: "document"
-community: "Community 1041"
-location: "L9"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1041
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_4]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1041
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

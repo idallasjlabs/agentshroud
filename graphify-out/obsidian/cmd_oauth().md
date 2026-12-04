@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[OAuthResult]] - `calls` [EXTRACTED]
-- [[main()_34]] - `calls` [EXTRACTED]
+- [[main()_23]] - `calls` [EXTRACTED]
 - [[mcp_oauth_preflight.py]] - `contains` [EXTRACTED]
 - [[oauth_atlassian()]] - `calls` [EXTRACTED]
 - [[oauth_github()]] - `calls` [EXTRACTED]

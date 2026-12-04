@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/browser-fetch.js"
+source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "Community 1620"
-location: "L7"
+community: "apply-patches.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1620
+  - community/apply-patchesjs
 ---
 
 # fs
 
 ## Connections
-- [[browser-fetch.js_2]] - `contains` [EXTRACTED]
+- [[apply-patches.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1620
+#graphify/code #graphify/EXTRACTED #community/apply-patchesjs

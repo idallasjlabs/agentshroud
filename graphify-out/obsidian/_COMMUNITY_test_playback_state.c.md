@@ -13,7 +13,7 @@ members: 30
 - [[delivery_track_sent_ok()]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[face_set_state()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
 - [[face_state_t]] - code
-- [[main()_29]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[main()_25]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
 - [[playback_gate_should_open()]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[playback_logic.h]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[playback_step()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c

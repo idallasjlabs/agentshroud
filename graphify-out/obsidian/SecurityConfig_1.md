@@ -1,19 +1,19 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 128"
+community: "SecureBrowser"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/SecureBrowser
 ---
 
 # SecurityConfig
 
 ## Connections
-- [[._load_config()_1]] - `calls` [EXTRACTED]
+- [[dot-_load_config()_1]] - `calls` [EXTRACTED]
 - [[Security configuration for browser automation_1]] - `rationale_for` [EXTRACTED]
 - [[hermesskillsi-browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

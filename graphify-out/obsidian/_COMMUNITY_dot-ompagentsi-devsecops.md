@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-ompagentsi-devsecops]] - document - .omp/agents/i-devsecops.md
-- [[Skill devsecops_5]] - document - .omp/agents/i-devsecops.md
+- [[Skill devsecops_6]] - document - .omp/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

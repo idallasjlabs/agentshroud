@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 321"
+community: "test_edge_service_routes.py"
 location: "L453"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_321
+  - community/test_edge_service_routespy
 ---
 
 # replay()
 
 ## Connections
-- [[.__call__()_8]] - `indirect_call` [INFERRED]
+- [[dot-__call__()_9]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_321
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

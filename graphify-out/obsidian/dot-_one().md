@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-approval_for_ticket()]] - `calls` [EXTRACTED]
-- [[dot-get_client()_2]] - `calls` [EXTRACTED]
+- [[dot-get_client()_1]] - `calls` [EXTRACTED]
 - [[dot-has_jti()]] - `calls` [EXTRACTED]
 - [[dot-jti_issued()]] - `calls` [EXTRACTED]
 - [[dot-killed_reason()]] - `calls` [EXTRACTED]

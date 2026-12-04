@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "rationale"
-community: "Community 74"
+community: "TestTrustInheritance"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/TestTrustInheritance
 ---
 
 # If sub-agent tries tool above its trust, flag it.
 
 ## Connections
-- [[.test_trust_violation_flagged()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_trust_violation_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_74
+#graphify/rationale #graphify/EXTRACTED #community/TestTrustInheritance

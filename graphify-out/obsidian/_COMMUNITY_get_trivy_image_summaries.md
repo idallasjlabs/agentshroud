@@ -20,7 +20,7 @@ members: 22
 - [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Path_44]] - code
+- [[Path_53]] - code
 - [[Return per-image Trivy scan summaries from saved image reports. Reads reports…]] - rationale - gateway/security/scanner_integration.py
 - [[TestGetTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration.py
 - [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
@@ -39,13 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 9 edges to [[_COMMUNITY_test_scanner_integration.py]]
 - 1 edge to [[_COMMUNITY_get_wazuh_summary]]
-- 1 edge to [[_COMMUNITY_Any]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[get_trivy_image_summaries()]] - degree 14, connects to 4 communities
+- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
 - [[_write_image_report()]] - degree 11, connects to 1 community
 - [[TestGetTrivyImageSummaries]] - degree 10, connects to 1 community
 - [[_clean_trivy_report()]] - degree 10, connects to 1 community

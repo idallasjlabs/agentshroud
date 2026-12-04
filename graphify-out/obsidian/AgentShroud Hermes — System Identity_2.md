@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "document"
-community: "Community 1518"
+community: "AgentShroud Hermes — System Identity"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1518
+  - community/AgentShroud_Hermes__System_Identity
 ---
 
 # AgentShroud Hermes — System Identity
@@ -20,4 +20,4 @@ tags:
 - [[Your Role_2]] - `contains` [EXTRACTED]
 - [[hermesSOUL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1518
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity

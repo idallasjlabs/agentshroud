@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "Community 1"
+community: "ForwardRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/ForwardRequest
 ---
 
 # ingest_api/auth.py
@@ -28,4 +28,4 @@ tags:
 - [[test_security.py]] - `imports_from` [EXTRACTED]
 - [[verify_token()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

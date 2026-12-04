@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 235"
-location: "L666"
+community: "AsyncMock"
+location: "L655"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_235
+  - graphify/INFERRED
+  - community/AsyncMock
 ---
 
 # boom()
 
 ## Connections
-- [[.test_unpause_returns_false_on_io_error()]] - `contains` [EXTRACTED]
+- [[dot-test_keepalive_breaks_on_construction_error()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/INFERRED #community/AsyncMock

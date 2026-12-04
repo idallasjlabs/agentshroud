@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 392"
+community: "AuditStore"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/AuditStore
 ---
 
 # SQLite-backed audit event store with tamper-evident hash chain.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AuditStore]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/AuditStore

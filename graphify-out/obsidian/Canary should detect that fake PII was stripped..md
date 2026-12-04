@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "rationale"
-community: "Community 17"
+community: "test_canary.py"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/test_canarypy
 ---
 
 # Canary should detect that fake PII was stripped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary_verifies_pii_stripping()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/test_canarypy

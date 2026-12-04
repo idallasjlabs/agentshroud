@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 878"
+community: "GitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_878
+  - community/GitGuard
 ---
 
 # str
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
+- [[ThreatLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_878
+#graphify/code #graphify/EXTRACTED #community/GitGuard

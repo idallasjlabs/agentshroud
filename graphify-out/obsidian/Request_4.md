@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 63"
+community: "test_main_simple.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/test_main_simplepy
 ---
 
 # Request
 
 ## Connections
-- [[chat()]] - `references` [EXTRACTED]
+- [[auth_dep()_3]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

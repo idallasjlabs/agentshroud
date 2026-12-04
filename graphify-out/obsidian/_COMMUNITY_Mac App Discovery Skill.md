@@ -21,8 +21,8 @@ members: 33
 - [[A. `mac_app_catalog.json` — Machine-readable manifest]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[B. `mac_app_catalog.md` — Human-readable catalog]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[Discovery Strategy]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Error Handling_7]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[Error Handling_8]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Error Handling]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[Error Handling_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[Future Extensions (for collaborative sharing)]] - document - docker/config/hermes/skills/i-mac/SKILL.md
 - [[Future Extensions (for collaborative sharing)_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 - [[Mac App Discovery Skill]] - document - docker/config/hermes/skills/i-mac/SKILL.md
@@ -52,7 +52,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_openclawskillsi-crSKILL]]
 - 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_Phase 1 — Raw Collection]]
+- 1 edge to [[_COMMUNITY_Phase 1 — Raw Collection_6]]
 
 ## Top bridge nodes
 - [[Mac App Discovery Skill]] - degree 16, connects to 3 communities

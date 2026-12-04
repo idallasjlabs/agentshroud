@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "GatewayEmailService"
+community: ".test_default_transport_is_smtp_ssl"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/test_default_transport_is_smtp_ssl
 ---
 
 # .test_default_transport_is_smtp_ssl()
@@ -15,8 +15,8 @@ tags:
 - [[TestSend]] - `method` [EXTRACTED]
 - [[__enter__()_1]] - `contains` [EXTRACTED]
 - [[__exit__()_1]] - `contains` [EXTRACTED]
-- [[__init__()_8]] - `contains` [EXTRACTED]
+- [[__init__()_6]] - `contains` [EXTRACTED]
 - [[login()]] - `contains` [EXTRACTED]
 - [[sendmail()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/test_default_transport_is_smtp_ssl

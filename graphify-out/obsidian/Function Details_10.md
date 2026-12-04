@@ -1,24 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/podman_engine.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
 type: "document"
-community: "Community 794"
-location: "L29"
+community: "env_guard.py"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_794
+  - community/env_guardpy
 ---
 
 # Function Details
 
 ## Connections
-- [[PodmanEngine.__init__(cli)]] - `contains` [EXTRACTED]
-- [[PodmanEngine._detect_compose()]] - `contains` [EXTRACTED]
-- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - `contains` [EXTRACTED]
-- [[PodmanEngine.generate_systemd(name)]] - `contains` [EXTRACTED]
-- [[PodmanEngine.health_check()]] - `contains` [EXTRACTED]
-- [[PodmanEngine.ps(all)]] - `contains` [EXTRACTED]
-- [[PodmanEngine.run(image, name, , volumes, ...)]] - `contains` [EXTRACTED]
-- [[podman_engine.py_1]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard.scrub_command_output(output, command)]] - `contains` [EXTRACTED]
+- [[check_command(cmd)]] - `contains` [EXTRACTED]
+- [[env_guard.py_2]] - `contains` [EXTRACTED]
+- [[scrub_output(text)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_794
+#graphify/document #graphify/EXTRACTED #community/env_guardpy

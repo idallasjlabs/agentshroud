@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "Community 58"
+community: "TrustLevel"
 location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/TrustLevel
 ---
 
 # TestEnforcementMode
 
 ## Connections
-- [[.test_default_mode_is_enforce()_6]] - `method` [EXTRACTED]
-- [[.test_enforce_mode_blocks()]] - `method` [EXTRACTED]
-- [[.test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - `method` [EXTRACTED]
-- [[.test_monitor_mode_still_allows_permitted_tools()]] - `method` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_5]] - `method` [EXTRACTED]
+- [[dot-test_enforce_mode_blocks()]] - `method` [EXTRACTED]
+- [[dot-test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - `method` [EXTRACTED]
+- [[dot-test_monitor_mode_still_allows_permitted_tools()]] - `method` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[SCRUM-78 — operational monitor↔enforce lever.]] - `rationale_for` [EXTRACTED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[TrustLevel_1]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

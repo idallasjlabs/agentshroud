@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_context_integrity.py"
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 6"
-location: "L24"
+community: "SkillGuard"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/SkillGuard
 ---
 
 # guard()
 
 ## Connections
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[fixture_54]] - `references` [EXTRACTED]
-- [[test_context_integrity.py]] - `contains` [EXTRACTED]
+- [[SkillGuard]] - `uses` [INFERRED]
+- [[fixture_65]] - `references` [EXTRACTED]
+- [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

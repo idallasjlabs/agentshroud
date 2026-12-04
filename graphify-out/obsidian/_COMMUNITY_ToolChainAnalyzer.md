@@ -8,7 +8,7 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[dot-add_alert_callback()]] - code - gateway/security/tool_chain_analyzer.py
+- [[dot-add_alert_callback()_1]] - code - gateway/security/tool_chain_analyzer.py
 - [[dot-analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-analyzer()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-analyzer()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
@@ -29,7 +29,7 @@ members: 23
 - [[Verify expanded _PARAM_INJECTION_PATTERNS catch piped-interpreter and heredoc…]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[callable]] - code
 - [[fixture_99]] - code
-- [[parametrize_16]] - code
+- [[parametrize_24]] - code
 - [[tool_chain_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
@@ -42,17 +42,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_dot-analyze_tool_call]]
 - 5 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
-- 4 edges to [[_COMMUNITY_Any_1]]
-- 3 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 3 edges to [[_COMMUNITY_ChainPattern]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 4 edges to [[_COMMUNITY_Any]]
 - 3 edges to [[_COMMUNITY_TestToolChainAnalyzer]]
+- 3 edges to [[_COMMUNITY_ChainPattern]]
 - 2 edges to [[_COMMUNITY_TestParamSanitization]]
 - 2 edges to [[_COMMUNITY_TestReversibilityScoring]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
 
 ## Top bridge nodes
-- [[ToolChainAnalyzer]] - degree 34, connects to 10 communities
+- [[ToolChainAnalyzer]] - degree 34, connects to 9 communities
 - [[TestShellBleedPatterns]] - degree 6, connects to 1 community
 - [[fixture_99]] - degree 5, connects to 1 community
 - [[tool_chain_analyzer()]] - degree 4, connects to 1 community

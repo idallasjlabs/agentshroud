@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "Community 2"
+community: "GatewayConfig"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # test_config_with_ssh()
@@ -17,7 +17,7 @@ tags:
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_62]] - `references` [EXTRACTED]
+- [[fixture_61]] - `references` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/GatewayConfig

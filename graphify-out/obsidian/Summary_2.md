@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
+source_file: ".llm_settings/UPGRADE_LOG.md"
 type: "document"
-community: "Community 800"
-location: "L11"
+community: "2026-03-08 — AI Engineering OS v1.0 Integration"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_800
+  - community/2026-03-08__AI_Engineering_OS_v10_Integration
 ---
 
 # Summary
 
 ## Connections
-- [[agentshroud-gateway_1]] - `contains` [EXTRACTED]
+- [[2026-05-05 — Skills `i-` Prefix, MCP Expansion, `--mcp` Flag]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_800
+#graphify/document #graphify/EXTRACTED #community/2026-03-08__AI_Engineering_OS_v10_Integration

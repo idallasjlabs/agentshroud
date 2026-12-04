@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 50"
+community: "asyncio"
 location: "L1392"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/asyncio
 ---
 
 # A failing image scan appends an error line but does not raise.
 
 ## Connections
-- [[.test_image_scan_error_does_not_abort_report()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_image_scan_error_does_not_abort_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_50
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

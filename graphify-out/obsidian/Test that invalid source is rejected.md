@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "rationale"
-community: "Community 14"
+community: "ForwardRequest"
 location: "L121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/ForwardRequest
 ---
 
 # Test that invalid source is rejected
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_invalid_source_rejection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest

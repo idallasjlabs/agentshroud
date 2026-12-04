@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_failover.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 82"
-location: "L603"
+community: "test_llm_proxy.py"
+location: "L717"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/test_llm_proxypy
 ---
 
 # mock_forward()
 
 ## Connections
-- [[test_proxy_failover_anthropic_overloaded_http200()]] - `contains` [EXTRACTED]
+- [[test_cloud_backend_connect_failure_still_returns_502()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

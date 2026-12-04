@@ -1,18 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
-type: "document"
-community: "Community 934"
+source_file: "gateway/security/canary.py"
+type: "code"
+community: "test_canary.py"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_934
+  - community/test_canarypy
 ---
 
-# canary.py.md
+# canary.py
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[canary.py_1]] - `contains` [EXTRACTED]
+- [[CanaryCheck]] - `contains` [EXTRACTED]
+- [[CanaryResult_2]] - `contains` [EXTRACTED]
+- [[run_canary()]] - `contains` [EXTRACTED]
+- [[test_canary.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_934
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

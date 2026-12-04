@@ -1,21 +1,21 @@
 ---
 source_file: "docker/config/openclaw/skills/i-cr/README.md"
 type: "document"
-community: "Community 1691"
+community: "Code Review (CR)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1691
+  - community/Code_Review_CR
 ---
 
 # Code Review (CR)
 
 ## Connections
-- [[Purpose_137]] - `contains` [EXTRACTED]
-- [[Related Skills_67]] - `contains` [EXTRACTED]
-- [[Usage_77]] - `contains` [EXTRACTED]
+- [[Purpose_95]] - `contains` [EXTRACTED]
+- [[Related Skills_59]] - `contains` [EXTRACTED]
+- [[Usage_65]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crREADME]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1691
+#graphify/document #graphify/EXTRACTED #community/Code_Review_CR

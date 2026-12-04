@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 39"
+community: "EgressFilter"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/EgressFilter
 ---
 
 # Set the Telegram notifier for egress approval requests.
 
 ## Connections
-- [[.set_notifier()]] - `rationale_for` [EXTRACTED]
+- [[dot-set_notifier()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_39
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

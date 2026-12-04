@@ -18,6 +18,6 @@ tags:
 - [[dot-_send_telegram_text()]] - `calls` [EXTRACTED]
 - [[Send tailored safe informational response for collaborator conceptual query.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[_app_state()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

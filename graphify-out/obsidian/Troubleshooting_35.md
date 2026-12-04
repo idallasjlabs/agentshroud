@@ -1,22 +1,22 @@
 ---
-source_file: ".opencode/agents/i-mcpm-auth-reset.md"
+source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
 type: "document"
-community: "Community 285"
-location: "L162"
+community: "Browser — Secure Browser Automation"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_285
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_6]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_6]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_6]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_6]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_6]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_5]] - `contains` [EXTRACTED]
+- [[Browser timeout_6]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_6]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_5]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_6]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_285
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/scripts/README.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 291"
-location: "L281"
+community: "Troubleshooting"
+location: "L830"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Troubleshooting
 ---
 
-# Container unhealthy
+# Container Unhealthy
 
 ## Connections
-- [[Troubleshooting_38]] - `contains` [EXTRACTED]
+- [[Troubleshooting_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_291
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "test_docs_accuracy.py"
+community: "TestContributingMdAccuracy"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/TestContributingMdAccuracy
 ---
 
 # .security_md()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestSecurityMdAccuracy]] - `method` [EXTRACTED]
 - [[_read_file()]] - `calls` [EXTRACTED]
-- [[fixture_102]] - `references` [EXTRACTED]
+- [[fixture_77]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/TestContributingMdAccuracy

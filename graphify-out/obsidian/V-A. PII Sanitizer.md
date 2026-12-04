@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 1435"
+community: "V. Security Modules"
 location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1435
+  - community/V_Security_Modules
 ---
 
 # V-A. PII Sanitizer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[V. Security Modules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1435
+#graphify/document #graphify/EXTRACTED #community/V_Security_Modules

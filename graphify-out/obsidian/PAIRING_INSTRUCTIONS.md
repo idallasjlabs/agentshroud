@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/PAIRING_INSTRUCTIONS.md"
 type: "document"
-community: "Community 855"
+community: "OpenClaw Control UI Pairing Instructions"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_855
+  - community/OpenClaw_Control_UI_Pairing_Instructions
 ---
 
 # PAIRING_INSTRUCTIONS.md
@@ -15,4 +15,4 @@ tags:
 - [[OpenClaw Control UI Pairing Instructions]] - `contains` [EXTRACTED]
 - [[TELEGRAM_SETUP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_855
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Control_UI_Pairing_Instructions

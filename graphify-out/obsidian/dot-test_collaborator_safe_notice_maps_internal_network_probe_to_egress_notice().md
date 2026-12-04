@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._filter_outbound"
+community: "TestCollaboratorPromptClassifiers"
 location: "L7690"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # .test_collaborator_safe_notice_maps_internal_network_probe_to_egress_notice()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_filter_outbound
+#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

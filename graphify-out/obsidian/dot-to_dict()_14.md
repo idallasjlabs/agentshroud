@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "run_canary"
-location: "L50"
+community: ".from_source"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/from_source
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_84]] - `references` [EXTRACTED]
-- [[CanaryResult_2]] - `method` [EXTRACTED]
+- [[dot-to_json()]] - `calls` [EXTRACTED]
+- [[SkillsManifest]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_canary
+#graphify/code #graphify/EXTRACTED #community/from_source

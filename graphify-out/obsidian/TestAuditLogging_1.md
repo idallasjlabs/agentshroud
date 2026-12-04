@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/tests/test_token_validation.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "TokenValidator"
-location: "L200"
+community: "DNSFilterConfig"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/DNSFilterConfig
 ---
 
 # TestAuditLogging
 
 ## Connections
-- [[dot-test_failed_validation_logged()]] - `method` [EXTRACTED]
-- [[dot-test_multiple_validations_logged()]] - `method` [EXTRACTED]
-- [[dot-test_successful_validation_logged()]] - `method` [EXTRACTED]
-- [[AudienceMismatch]] - `uses` [INFERRED]
-- [[test_token_validation.py]] - `contains` [EXTRACTED]
+- [[dot-test_flagged_queries_in_log()]] - `method` [EXTRACTED]
+- [[dot-test_log_contains_timestamp()]] - `method` [EXTRACTED]
+- [[dot-test_log_contains_verdict()]] - `method` [EXTRACTED]
+- [[dot-test_queries_logged()]] - `method` [EXTRACTED]
+- [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

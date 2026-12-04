@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "code"
-community: "Community 40"
+community: "test_soc_bots.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/test_soc_botspy
 ---
 
 # test_soc_bots.py
@@ -18,7 +18,7 @@ tags:
 - [[SecurityEvent]] - `imports` [EXTRACTED]
 - [[ServiceDescriptor]] - `imports` [EXTRACTED]
 - [[ServiceStatus]] - `imports` [EXTRACTED]
-- [[Severity]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[TestAgentCvesBotId]] - `contains` [EXTRACTED]
 - [[TestBotSelectorFrontend]] - `contains` [EXTRACTED]
 - [[TestCollaboratorActivityBotFilter]] - `contains` [EXTRACTED]
@@ -45,15 +45,15 @@ tags:
 - [[get_config()_1]] - `imports` [EXTRACTED]
 - [[get_egress_history()]] - `imports` [EXTRACTED]
 - [[get_egress_log()]] - `imports` [EXTRACTED]
-- [[get_egress_pending()]] - `imports` [EXTRACTED]
+- [[get_egress_pending()_1]] - `imports` [EXTRACTED]
 - [[get_scanner_results()]] - `imports` [EXTRACTED]
 - [[get_security_events()]] - `imports` [EXTRACTED]
 - [[get_security_scorecard()]] - `imports` [EXTRACTED]
 - [[list_bots()]] - `imports` [EXTRACTED]
-- [[list_services()]] - `imports` [EXTRACTED]
+- [[list_services()_2]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[scanner_integration.py]] - `imports_from` [EXTRACTED]
 - [[socauth.py]] - `imports_from` [EXTRACTED]
 - [[socrouter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/test_soc_botspy

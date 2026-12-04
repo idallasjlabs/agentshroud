@@ -1,12 +1,12 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "document"
-community: "Community 480"
+community: "Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/Docker_Desktop_Network_Settings__Cisco_AnyConnect_VPN_Compatibility
 ---
 
 # Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility
@@ -16,10 +16,10 @@ tags:
 - [[How to Apply]] - `contains` [EXTRACTED]
 - [[If It Stops Working After a VPN Reconnect]] - `contains` [EXTRACTED]
 - [[Network Architecture (unchanged)]] - `contains` [EXTRACTED]
-- [[Problem]] - `contains` [EXTRACTED]
+- [[Problem_3]] - `contains` [EXTRACTED]
 - [[Related Files]] - `contains` [EXTRACTED]
-- [[Root Cause]] - `contains` [EXTRACTED]
+- [[Root Cause_2]] - `contains` [EXTRACTED]
 - [[Settings Changed]] - `contains` [EXTRACTED]
-- [[Verification_1]] - `contains` [EXTRACTED]
+- [[Verification_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_480
+#graphify/document #graphify/EXTRACTED #community/Docker_Desktop_Network_Settings__Cisco_AnyConnect_VPN_Compatibility

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: ".config"
+community: "MiddlewareManager"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/config
+  - community/MiddlewareManager
 ---
 
 # .manager()
@@ -15,6 +15,6 @@ tags:
 - [[Create path isolation manager for testing.]] - `rationale_for` [EXTRACTED]
 - [[PathIsolationManager]] - `calls` [EXTRACTED]
 - [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[fixture_51]] - `references` [EXTRACTED]
+- [[fixture_86]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/config
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

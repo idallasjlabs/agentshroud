@@ -17,7 +17,7 @@ members: 20
 - [[Design Decisions to Reconsider]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 - [[High]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 - [[Medium]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Summary_52]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Summary_31]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 - [[featureterminal-control-center (1 commit)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 - [[featureweb-control-center (2 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 - [[p0pipeline-wiring (4 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md

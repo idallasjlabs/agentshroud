@@ -1,17 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
-type: "document"
-community: "Community 933"
+source_file: "gateway/runtime/security.py"
+type: "code"
+community: "installer.py"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_933
+  - community/installerpy
 ---
 
-# security.py.md
+# security.py
 
 ## Connections
-- [[security.py_1]] - `contains` [EXTRACTED]
+- [[SecurityFeature]] - `contains` [EXTRACTED]
+- [[_validate_runtime()]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `imports_from` [EXTRACTED]
+- [[get_features_for_runtime()]] - `contains` [EXTRACTED]
+- [[get_missing_features()]] - `contains` [EXTRACTED]
+- [[get_security_comparison()]] - `contains` [EXTRACTED]
+- [[get_security_options()]] - `contains` [EXTRACTED]
+- [[installer.py_2]] - `imports_from` [EXTRACTED]
+- [[warn_missing_features()]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_933
+#graphify/code #graphify/EXTRACTED #community/installerpy

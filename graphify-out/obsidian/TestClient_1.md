@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 221"
+community: ".from_source"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/from_source
 ---
 
 # TestClient
 
 ## Connections
-- [[.client()_6]] - `references` [EXTRACTED]
-- [[.test_reload_allows_clean_skill()]] - `references` [EXTRACTED]
-- [[.test_reload_blocks_dangerous_skill()]] - `references` [EXTRACTED]
-- [[.test_reload_fails_closed_on_unreadable_file()]] - `references` [EXTRACTED]
+- [[dot-client()_7]] - `references` [EXTRACTED]
+- [[dot-test_reload_returns_200_with_skills_list()]] - `references` [EXTRACTED]
+- [[dot-test_reload_returns_500_on_source_missing()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/from_source

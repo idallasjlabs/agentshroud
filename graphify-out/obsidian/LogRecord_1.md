@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 78"
+community: "BufferHandler"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/BufferHandler
 ---
 
 # LogRecord
 
 ## Connections
-- [[.filter()_1]] - `references` [EXTRACTED]
+- [[dot-emit()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/BufferHandler

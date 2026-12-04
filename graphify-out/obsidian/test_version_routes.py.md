@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_version_routes.py"
 type: "code"
-community: "Community 1"
+community: "TestVersionRoutes"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/TestVersionRoutes
 ---
 
 # test_version_routes.py
@@ -18,6 +18,6 @@ tags:
 - [[client()_21]] - `contains` [EXTRACTED]
 - [[fastapi]] - `imports_from` [EXTRACTED]
 - [[tmp_version_db()]] - `contains` [EXTRACTED]
-- [[version_routes.py_2]] - `imports_from` [EXTRACTED]
+- [[version_routes.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/TestVersionRoutes

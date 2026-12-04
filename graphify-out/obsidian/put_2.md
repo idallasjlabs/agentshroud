@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1"
+community: "EgressFilterConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/EgressFilterConfig
 ---
 
 # put
 
 ## Connections
-- [[set_user_role()_1]] - `references` [EXTRACTED]
+- [[update_egress_allowlist()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

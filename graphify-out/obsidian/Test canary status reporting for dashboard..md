@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "Community 85"
+community: "MiddlewareManager"
 location: "L141"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/MiddlewareManager
 ---
 
 # Test canary status reporting for dashboard.
 
 ## Connections
-- [[.test_status_reporting()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_status_reporting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_85
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

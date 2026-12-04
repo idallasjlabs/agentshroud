@@ -16,16 +16,16 @@ members: 18
 - [[Episode Closing (Mandatory for OKE)_7]] - document - .opencode/agents/socrates.md
 - [[Expert Persona_7]] - document - .opencode/agents/socrates.md
 - [[HOST_7]] - document - .opencode/agents/socrates.md
-- [[Input Requirements_76]] - document - .opencode/agents/socrates.md
+- [[Input Requirements_64]] - document - .opencode/agents/socrates.md
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines_7]] - document - .opencode/agents/socrates.md
-- [[Output Format_118]] - document - .opencode/agents/socrates.md
-- [[Persona_60]] - document - .opencode/agents/socrates.md
-- [[Quality Checklist_68]] - document - .opencode/agents/socrates.md
-- [[Role_284]] - document - .opencode/agents/socrates.md
+- [[Output Format_97]] - document - .opencode/agents/socrates.md
+- [[Persona_56]] - document - .opencode/agents/socrates.md
+- [[Quality Checklist_56]] - document - .opencode/agents/socrates.md
+- [[Role_226]] - document - .opencode/agents/socrates.md
 - [[Socrates — Dialogue Architect_10]] - document - .opencode/agents/socrates.md
 - [[Speaker Definitions_7]] - document - .opencode/agents/socrates.md
-- [[System Prompt_60]] - document - .opencode/agents/socrates.md
-- [[User Prompt Template_28]] - document - .opencode/agents/socrates.md
+- [[System Prompt_56]] - document - .opencode/agents/socrates.md
+- [[User Prompt Template_24]] - document - .opencode/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 

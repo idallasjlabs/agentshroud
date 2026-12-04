@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 54"
+community: "MiddlewareManager"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/MiddlewareManager
 ---
 
 # Initialize prompt protection system. Args: config: Configuration dictionary…
 
 ## Connections
-- [[.__init__()]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_138]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

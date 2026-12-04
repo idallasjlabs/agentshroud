@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 1238"
-location: "L661"
+community: "._run_proxy"
+location: "L528"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1238
+  - community/_run_proxy
 ---
 
 # __enter__()
 
 ## Connections
-- [[.test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
+- [[dot-test_short_text_passes_through_unchanged()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1238
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

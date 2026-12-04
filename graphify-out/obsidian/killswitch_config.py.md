@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "Community 209"
+community: "KillSwitchConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/KillSwitchConfig
 ---
 
 # killswitch_config.py
@@ -18,4 +18,4 @@ tags:
 - [[test_killswitch_monitor.py]] - `imports_from` [EXTRACTED]
 - [[test_killswitch_monitor_behavior.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_209
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

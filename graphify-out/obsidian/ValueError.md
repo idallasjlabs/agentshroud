@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1321"
+community: "SkillGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1321
+  - community/SkillGuard
 ---
 
 # ValueError
 
 ## Connections
-- [[DelegationError]] - `inherits` [EXTRACTED]
+- [[SkillScanError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1321
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

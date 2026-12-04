@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Community 802"
+community: "KillSwitchMonitor"
 location: "L427"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/KillSwitchMonitor
 ---
 
 # Test a specific kill switch mode. Args: mode: The kill switch mode to test…
 
 ## Connections
-- [[._test_killswitch_mode()]] - `rationale_for` [EXTRACTED]
+- [[dot-_test_killswitch_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_802
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

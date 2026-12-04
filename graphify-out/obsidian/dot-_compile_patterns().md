@@ -12,8 +12,8 @@ tags:
 # ._compile_patterns()
 
 ## Connections
-- [[dot-__init__()_22]] - `calls` [EXTRACTED]
-- [[Any_12]] - `references` [EXTRACTED]
+- [[dot-__init__()_51]] - `calls` [EXTRACTED]
+- [[Any_18]] - `references` [EXTRACTED]
 - [[Compile all filter patterns into regex objects.]] - `rationale_for` [EXTRACTED]
 - [[OutboundInfoFilter]] - `method` [EXTRACTED]
 

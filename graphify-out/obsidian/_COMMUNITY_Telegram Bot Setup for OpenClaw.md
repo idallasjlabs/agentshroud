@@ -12,17 +12,17 @@ members: 15
 - [[Bot doesn't respond]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Cannot find bot]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[How Messages Flow]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Important Notes]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Important Notes_3]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Messages delayed]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Multi-Device Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Next Steps]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Next Steps_10]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Optional Restrict Bot Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Security Considerations]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Security Considerations_1]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Step 1 Create a Telegram Bot]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
 - [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Troubleshooting_1]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Troubleshooting_62]] - document - docs/setup/TELEGRAM_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

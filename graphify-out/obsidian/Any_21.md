@@ -1,21 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1022"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1022
+  - community/ResourceGuard
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_59]] - `references` [EXTRACTED]
-- [[.analyze_tool_call()]] - `references` [EXTRACTED]
-- [[.get_global_stats()]] - `references` [EXTRACTED]
-- [[.get_session_stats()]] - `references` [EXTRACTED]
-- [[.sanitize_tool_params()]] - `references` [EXTRACTED]
-- [[.score_reversibility()]] - `references` [EXTRACTED]
+- [[dot-_alert_high_usage()]] - `references` [EXTRACTED]
+- [[dot-_get_disk_io_stats()]] - `references` [EXTRACTED]
+- [[dot-add_alert_callback()]] - `references` [EXTRACTED]
+- [[dot-get_usage_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1022
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

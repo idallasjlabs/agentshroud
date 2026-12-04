@@ -1,22 +1,22 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "Community 126"
+community: "SecureBrowser"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/SecureBrowser
 ---
 
 # RiskLevel
 
 ## Connections
-- [[._classify_risk()]] - `references` [EXTRACTED]
-- [[._log_action()]] - `references` [EXTRACTED]
-- [[._requires_approval()]] - `references` [EXTRACTED]
-- [[Enum_16]] - `inherits` [EXTRACTED]
+- [[dot-_classify_risk()]] - `references` [EXTRACTED]
+- [[dot-_log_action()]] - `references` [EXTRACTED]
+- [[dot-_requires_approval()]] - `references` [EXTRACTED]
+- [[Enum_7]] - `inherits` [EXTRACTED]
 - [[Risk classification for browser actions]] - `rationale_for` [EXTRACTED]
 - [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

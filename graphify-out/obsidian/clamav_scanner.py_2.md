@@ -1,29 +1,27 @@
 ---
-source_file: "gateway/security/clamav_scanner.py"
-type: "code"
-community: "Community 872"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
+type: "document"
+community: "clamav_scanner.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_872
+  - community/clamav_scannerpy
 ---
 
 # clamav_scanner.py
 
 ## Connections
-- [[clamd_available()]] - `contains` [EXTRACTED]
-- [[generate_summary()_2]] - `contains` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[parse_clamscan_output()]] - `contains` [EXTRACTED]
-- [[preferred_scan_binary()]] - `contains` [EXTRACTED]
-- [[run_clamscan()]] - `contains` [EXTRACTED]
-- [[save_report()_1]] - `contains` [EXTRACTED]
-- [[scan_bytes()]] - `contains` [EXTRACTED]
-- [[test_clamav_pipeline.py]] - `imports_from` [EXTRACTED]
-- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
-- [[update_virus_db()]] - `contains` [EXTRACTED]
+- [[Configuration_27]] - `contains` [EXTRACTED]
+- [[Environment Variables_9]] - `contains` [EXTRACTED]
+- [[Error Handling_9]] - `contains` [EXTRACTED]
+- [[Function Details_17]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_20]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor_5]] - `contains` [EXTRACTED]
+- [[Purpose_140]] - `contains` [EXTRACTED]
+- [[Related_24]] - `contains` [EXTRACTED]
+- [[Responsibilities_24]] - `contains` [EXTRACTED]
+- [[Threat Model_11]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_872
+#graphify/document #graphify/EXTRACTED #community/clamav_scannerpy

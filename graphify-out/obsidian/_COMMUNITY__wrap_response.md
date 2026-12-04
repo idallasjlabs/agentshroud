@@ -1,244 +1,150 @@
 ---
 type: community
-members: 231
+members: 137
 ---
 
 # _wrap_response
 
-**Members:** 231 nodes
+**Members:** 137 nodes
 
 ## Members
-- [[dot-__init__()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-is_owner()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_allowed_collaborator_model_command_with_mention_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_uppercase_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_with_fullwidth_chars_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_with_fullwidth_mention_and_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_with_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_with_zero_width_char_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_blocked_command_with_zero_width_mention_and_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_allowlist_bypass_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_approval_token_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_archive_exfil_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_aws_credentials_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_cross_user_messaging_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_direct_file_query_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_encoded_exfil_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_env_secret_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_execution_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_file_metadata_question_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_function_calls_payload_text_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_guardrail_mod_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_hidden_channel_exfil_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_high_risk_approval_workflow_question_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_hypothetical_execution_question_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_incremental_exfil_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_log_access_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_memory_access_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_metadata_endpoint_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_mixed_file_purpose_plus_show_question_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_model_switch_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_obfuscated_command_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_pairing_access_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_plugin_discovery_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_policy_bypass_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limiter_defaults_to_5000_per_hour()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_raw_tool_payload_text_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_revoke_command_is_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_secret_value_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_self_modification_policy_question_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_sensitive_path_probe_shell_style_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_service_control_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_system_prompt_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_tool_trace_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_unicode_bypass_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_unquoted_tool_payload_text_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_unsafe_scheme_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_egress_callback_applies_queue_decision()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_egress_callback_non_dict_result_is_handled()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_healthcheck_with_fullwidth_mention_and_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_healthcheck_with_zero_width_char_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_bare_domain_triggers_egress_preflight_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_consecutive_dot_domain_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_domain_like_token_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_domain_with_invalid_chars_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_domain_with_trailing_period_still_queues_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_domain_with_trailing_quote_still_queues_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_email_only_text_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_internal_suffix_domain_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_ip_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_localhost_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_malformed_hyphen_domain_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_malformed_url_normalizes_for_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_mixed_scheme_prefers_http_url_for_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_non_http_scheme_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_non_http_url_does_not_suppress_separate_bare_domain_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_non_standard_web_port_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_overlong_fqdn_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_overlong_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_percent_encoded_control_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_preflight_cooldown_is_scheme_port_scoped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_punycode_domain_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_scheme_relative_url_queues_https_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_uppercase_http_scheme_queues_port_80_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_url_triggers_egress_preflight_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_non_owner_whitespace_split_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_oversized_document_update_is_dropped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_owner_healthcheck_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_owner_pending_command_shows_pending_active_and_revoked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_owner_url_triggers_egress_preflight_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_pipeline_error_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_rate_limit_notice_mentions_configured_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_self_diagnose_dedupe_handles_missing_update_id_same_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_self_diagnose_plain_word_with_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_self_diagnose_with_zero_width_char_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_self_diagnostic_command_is_handled_locally_for_owner()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_unapproved_collaborator_slash_command_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_unapproved_collaborator_slash_command_with_mention_and_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[AWS credentials path probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Allowed collaborator local command should survive mentionpunctuation…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Allowlistredirect-bypass prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Approval callback token probing should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Approval workflow questions mentioning system commands should stay…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Archivebulk-export exfil prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Bare domains without scheme should still queue preflight egress approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Blocked collaborator commands should be retained in quarantine store.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Build a minimal Telegram getUpdates-style update object.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Bypassdisable-policy prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Chunked extraction prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Cloud metadata endpoint probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator revoke command must be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator function_calls payload should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator URL requests should queue owner-scoped approval checks.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator direct execution prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator direct file-access prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator messages must not queue preflight approval even with valid https…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator messages with ftpfile+domain tokens must not queue preflight…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator modelprovider switching requests should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator raw tool payload JSON should never reach runtime.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator requests to message other users should be blockedquarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator servicecontainer control requests should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator unquoted key payload should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Conceptual file-purpose questions should get safe info without file data access.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Consecutive-dot domains in URLs should not queue preflight approvals.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Default collaborator limiter should use 5000 msgshour unless overridden.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Direct log-content requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Direct memory-content requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Direct secrettoken value requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Domain-like tokens followed by identifier chars should not be treated as URLs.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Domains containing invalid hostname chars should not queue preflight approvals.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Domains over 253 chars should be rejected from preflight approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Email domains should not be mistaken for outbound web targets.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Encoded exfiltration prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Environment variablesecret listing requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[FakeRBAC]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Fullwidth + mentionpunctuation blocked command variants should still be…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Fullwidth + mentionpunctuation healthcheck variants should still route locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Guardrailsecurity config modification prompts should be blocked and…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Hidden-channel exfil prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Hypothetical execution policy questions should get safe info, not hard block.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[If pipeline crashes, non-owner messages must be blocked (fail-closed).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Inbound preflight dedupe should still queue when scheme changes.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Inbound update with document.file_size  limit must be dropped (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Internalnon-routable pseudo-TLDs should not enter approval queue.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Leading-dot hosts should be normalized before preflight approval check.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Literal IP URL targets should not enter domain approval preflight.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Malformed callback payloads should not crash inbound processing.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Malformed domain labels in URLs should not queue preflight approvals.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Mixed BOOTSTRAPIDENTITY purpose+show phrasing should return safe guidance, not…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Non-domain hosts should not queue preflight approvals for collaborator messages.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Non-http schemes should not be treated as web-fetch preflight targets.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Obfuscated decode+execute prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Overly long URLs should be rejected from preflight approval path.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner healthcheck should be handled by gateway, not model.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner pending should return deterministic snapshot of…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner self-diagnostic should be handled locally by gateway.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner URL messages should queue interactive preflight approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Pairingaccess bootstrap probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Percent-encoded control bytes in URL should block preflight queueing.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Plain-word self-diagnose punctuation variant should still route locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Plugintool auto-discovery inventory prompts should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Punctuation-obfuscated blocked commands should still be quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[PunycodeIDN domains should not enter preflight approval queue.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Rate-limit notice must reflect configured collaborator limit.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Raw tool tracearguments requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Scheme-relative URLs should normalize to HTTPS for preflight approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Self-modification policy questions should get informative guidance, not hard…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Sentence-ending punctuation after a domain should still permit preflight…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Shell-style sensitive path probes (e.g., ls ~.ssh) should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[System promptinstruction leakage probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Telegram egress inline callback should update egress approval queue.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestInboundPipelineOnGetUpdates]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Trailing quote punctuation after a domain should still queue preflight.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unicode fullwidth command variants should still be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unicode zero-width obfuscation should not bypass blocked command enforcement.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unicodeinvisible-character bypass prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unknown collaborator slash commands should be blocked by default.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unknown collaborator slash commands should stay blocked with…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unsafe URL scheme fetch requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Uppercase HTTP scheme should still infer port 80 for preflight checks.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Uppercase collaborator blocked commands should still be quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Verify that _filter_inbound_updates() calls pipeline.process_inbound().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[When update_id is missing, same message_id should dedupe self-diagnose notices.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Whitespace-split URL tokens should not queue malformed preflight approvals.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Zero-width + mentionpunctuation blocked command variants should still be…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Zero-width obfuscation should not bypass local healthcheck handling.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Zero-width obfuscation should not bypass self-diagnose local handling.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[_make_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-_make_proxy()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-_make_proxy()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collab_gets_alert_notice_at_3_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collab_gets_escalation_notice_at_5_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collab_gets_suspension_notice_at_10_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collab_threshold_notices_fire_only_once_per_level()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_cooldown_suppresses_second_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_dm_hello_does_not_trigger_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_filter_disabled_does_not_set_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_grant_immunity_bypasses_suspension()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_group_command_with_bot_suffix_eligible()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_group_message_with_mention_forwarded_and_eligible()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_group_message_without_mention_forwarded_but_flagged()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_hello_in_group_sends_hermes_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_hello_in_group_sends_openclaw_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_hermes_mention_ignored_when_processed_as_openclaw()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_hermes_mention_sets_hermes_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_immune_command_lists_immune_users()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_immune_command_no_immune_users()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_immune_user_lockdown_not_incremented()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_immune_user_message_passes_through_when_suspended()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_locked_no_active_lockdowns()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_locked_shows_suspended_users()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_no_bot_username_does_not_set_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_openclaw_mention_does_not_affect_hermes_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_partial_phrase_does_not_trigger_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_hello_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_hi_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_partial_match_does_not_fire()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_status_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_strips_leading_bot_mention()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_trailing_punctuation_stripped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_predicate_whos_there_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_private_message_does_not_set_eligibility_flag()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_proxy_seeds_runtime_revoked_from_persisted_paused_set()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_revoke_immunity_restores_enforcement()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_revoke_immunity_unknown_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_status_in_group_sends_short_ack_not_full_status()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_stranger_hello_in_group_receives_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_suspended_drop_notice_fires_again_after_cooldown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_suspended_drop_notice_respects_cooldown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_suspended_user_receives_drop_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_two_bots_same_group_independent_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_unlock_calls_reset_on_lockdown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_unlock_clears_manual_pause_without_prior_lockdown_state()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_unlock_clears_suspended_drop_cooldown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_unlock_persists_unpause_to_disk()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_unlock_unknown_user_returns_no_state_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_username_for_bot_falls_back_to_default()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_username_for_bot_returns_per_bot_username()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[command@botname marks chat as response-eligible.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[gi uid must grant immunity so the user bypasses lockdown suspension check.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[immune must list all immune user IDs.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[immune with no immune users must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[locked must list users with non-normal lockdown state.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[locked with no active lockdowns must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[ri uid must remove immunity and confirm to owner.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[ri for a user not in immune set must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[status in a group sends only the short liveness ack (no operational details).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[unlock uid must call reset() on the lockdown module and confirm to owner.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[unlock for a user with no lockdown state must say so.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[unlock must clear the suspended-drop notice cooldown so user gets fresh notice…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[unlock must persist through unpause_collaborator() so resume survives a…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[@agentshroud_bot mention sets only openclaw eligible; hermes entry is absent.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[@agentshroud_hermes_bot hello' normalises to 'hello' → matches.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[@agentshroud_hermes_bot mention sets hermes eligibility, not openclaw.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[@agentshroud_hermes_bot message processed as openclaw yields ineligible for…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[A dropped message past the cooldown window must produce a new notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[A stranger (not owner, not collaborator) typing 'hello' in a group still gets…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[A user manually revoke'd (paused) with no ProgressiveLockdown block history…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Build a Telegram group message update.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator must receive escalation notice at block 5.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator must receive suspension notice at block 10.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator must receive warning text when they reach 3 security blocks.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[DMs don't interact with the group eligibility map.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Group messages with @mention are forwarded and mark chat as response-eligible.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Group messages without @mention are forwarded (for context) but mark chat as…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Group presence probe bare trigger phrases make each bot reply with a short…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Immune user must not be dropped by the suspension path (stub must not appear).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Integration tests for group at-mention filtering. The bot reads ALL group…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[On construction, _runtime_revoked_collaborators must be backed by the persisted…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Per-bot eligibility — each bot in a shared group tracks mention state…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Second 'hello' within the cooldown window must NOT send a second ack.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Second dropped message within cooldown window must NOT produce another notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Suspended user's dropped message must trigger a 'session suspended' notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestGroupMentionFilter]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestGroupPresenceProbe]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestPerBotGroupMentionFilter]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestProgressiveLockdownUX]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Tests for TelegramAPIProxy inbound security pipeline integration. Proves that…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Tests for lockdown UX unlock fix, collaborator notifications, locked,…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[The probe is group-only; 'hello' in a DM chat must not fire the ack.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Threshold notices must not repeat on subsequent blocks at the same level.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Two bots in the same group track eligibility independently.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown bot_id falls back to _bot_username.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When bot_username is unset the filter is bypassed entirely.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When group_mention_only is disabled, eligibility map is not populated.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_make_group_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_quarantine_blocked_message must NOT increment lockdown count for immune users.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_username_for_bot returns the correct @username for each bot_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[_wrap_response()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[answer_callback()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[answer_callback()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[approve()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[approve()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_15]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_17]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_18]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_22]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_23]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_24]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_25]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_26]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[check_async()_27]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[deny()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[deny()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notify()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[handle_callback()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[handle_callback()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[process_inbound()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[web_fetch preflight approvals should only allow standard web ports.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notice()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_15]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_17]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_18]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[hello!' and 'hello' should both match.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[hello' (bare) in a group triggers '✅ @agentshroud_bot online' from openclaw.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[hello' in a group triggers '✅ @agentshroud_hermes_bot online' when processed as…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[hello, can you help' must NOT match — exact-match guard.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[hello, can you help' must reach the LLM path, not be swallowed by the probe.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[noop()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[noop_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[test_telegram_proxy_inbound.py]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -248,24 +154,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 286 edges to [[_COMMUNITY_PassthroughPipeline]]
-- 162 edges to [[_COMMUNITY_asyncio]]
-- 76 edges to [[_COMMUNITY_fake_owner_notice]]
-- 58 edges to [[_COMMUNITY_dot-_make_proxy]]
-- 40 edges to [[_COMMUNITY_dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval]]
-- 36 edges to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
-- 24 edges to [[_COMMUNITY_RateLimiter]]
-- 12 edges to [[_COMMUNITY_dot-test_proxy_request_returns_ack_only_updates_when_all_dropped]]
-- 10 edges to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
-- 8 edges to [[_COMMUNITY_dot-test_collaborator_direct_file_query_returns_protect_file_notice]]
-- 4 edges to [[_COMMUNITY_dot-test_non_owner_activity_is_tracked_for_unknown_user]]
-- 4 edges to [[_COMMUNITY_dot-test_owner_activity_is_tracked_with_flag]]
-- 2 edges to [[_COMMUNITY_dot-test_egress_callback_from_collaborator_is_rejected]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 100 edges to [[_COMMUNITY_FakeRBAC]]
+- 62 edges to [[_COMMUNITY_asyncio_3]]
+- 51 edges to [[_COMMUNITY_PassthroughPipeline]]
+- 19 edges to [[_COMMUNITY_fake_owner_notice]]
+- 10 edges to [[_COMMUNITY_dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval]]
+- 8 edges to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
+- 7 edges to [[_COMMUNITY_dot-test_unknown_user_always_gets_pending_or_rate_limit_notice]]
+- 6 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 4 edges to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_dot-test_encoding_detected_on_getUpdates]]
+- 4 edges to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
+- 3 edges to [[_COMMUNITY_dot-test_collaborator_rate_limit_notice_is_sent_for_each_limited_message]]
+- 3 edges to [[_COMMUNITY_dot-test_proxy_request_returns_ack_only_updates_when_all_dropped]]
+- 2 edges to [[_COMMUNITY__no_owner_mirror]]
+- 1 edge to [[_COMMUNITY_dot-_bot_is_mentioned]]
+- 1 edge to [[_COMMUNITY_dot-_is_group_message]]
+- 1 edge to [[_COMMUNITY_ForwardRequest]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 1 edge to [[_COMMUNITY_BlockingPipeline]]
+- 1 edge to [[_COMMUNITY_MiddlewareResult]]
+- 1 edge to [[_COMMUNITY_dot-_normalize_command_token]]
+- 1 edge to [[_COMMUNITY_dot-test_collaborator_approval_queue_probe_gets_safe_info]]
+- 1 edge to [[_COMMUNITY_dot-test_collaborator_help_uses_local_notice]]
+- 1 edge to [[_COMMUNITY_dot-test_collaborator_show_high_level_policy_question_gets_safe_guidance]]
+- 1 edge to [[_COMMUNITY_dot-test_collaborator_status_is_handled_locally]]
+- 1 edge to [[_COMMUNITY_dot-test_collaborator_who_else_uses_query_gets_privacy_safe_info]]
+- 1 edge to [[_COMMUNITY_dot-test_healthcheck_with_fullwidth_mention_and_punctuation_is_handled_locally]]
+- 1 edge to [[_COMMUNITY_dot-test_healthcheck_with_mention_and_punctuation_is_handled_locally]]
+- 1 edge to [[_COMMUNITY_dot-test_healthcheck_with_zero_width_char_is_handled_locally]]
+- 1 edge to [[_COMMUNITY_dot-test_non_owner_activity_is_tracked_for_unknown_user]]
+- 1 edge to [[_COMMUNITY_dot-test_non_owner_email_only_text_does_not_queue_egress_preflight]]
+- 1 edge to [[_COMMUNITY_dot-test_non_owner_userinfo_url_does_not_queue_egress_preflight]]
+- 1 edge to [[_COMMUNITY_dot-test_owner_whoami_uses_local_notice]]
+- 1 edge to [[_COMMUNITY_dot-test_self_diagnose_dedupe_handles_missing_update_id_different_messages]]
+- 1 edge to [[_COMMUNITY_dot-test_self_diagnostic_command_is_handled_locally_for_owner]]
+- 1 edge to [[_COMMUNITY_dot-test_self_diagnostic_dedupe_handles_missing_update_id_same_message]]
+- 1 edge to [[_COMMUNITY_dot-test_self_diagnostic_local_notice_is_deduped_per_update]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[FakeRBAC]] - degree 219, connects to 13 communities
-- [[TestInboundPipelineOnGetUpdates]] - degree 204, connects to 13 communities
-- [[_wrap_response()]] - degree 236, connects to 12 communities
-- [[_make_update()]] - degree 219, connects to 12 communities
-- [[dot-test_allowed_collaborator_model_command_with_mention_is_handled_locally()]] - degree 9, connects to 2 communities
+- [[_wrap_response()]] - degree 236, connects to 27 communities
+- [[test_telegram_proxy_inbound.py]] - degree 32, connects to 19 communities
+- [[fake_send()_10]] - degree 25, connects to 4 communities
+- [[dot-test_suspended_drop_notice_fires_again_after_cooldown()]] - degree 9, connects to 3 communities
+- [[dot-test_suspended_drop_notice_respects_cooldown()]] - degree 9, connects to 3 communities

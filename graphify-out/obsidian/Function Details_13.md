@@ -1,22 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/encrypted_store.py.md"
 type: "document"
-community: "Community 797"
-location: "L41"
+community: "encrypted_store.py"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_797
+  - community/encrypted_storepy
 ---
 
 # Function Details
 
 ## Connections
-- [[generate_summary(alerts)]] - `contains` [EXTRACTED]
-- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - `contains` [EXTRACTED]
-- [[level_to_severity(level)]] - `contains` [EXTRACTED]
-- [[parse_alert(raw)]] - `contains` [EXTRACTED]
-- [[read_alerts(alert_dir, since)]] - `contains` [EXTRACTED]
-- [[wazuh_client.py_1]] - `contains` [EXTRACTED]
+- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.decrypt(blob)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.encrypt(data)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - `contains` [EXTRACTED]
+- [[_secure_zero(buffer)]] - `contains` [EXTRACTED]
+- [[encrypted_store.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_797
+#graphify/document #graphify/EXTRACTED #community/encrypted_storepy

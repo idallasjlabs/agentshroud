@@ -17,7 +17,7 @@ members: 14
 - [[TestDryRun]] - code - gateway/tests/test_canary_deploy.py
 - [[TestGuard]] - code - gateway/tests/test_canary_deploy.py
 - [[Tests for scriptscanary-deploy.sh (SCRUM-62 bluegreen canary). Exercised via…]] - rationale - gateway/tests/test_canary_deploy.py
-- [[_run()_2]] - code - gateway/tests/test_canary_deploy.py
+- [[_run()_13]] - code - gateway/tests/test_canary_deploy.py
 - [[test_canary_deploy.py]] - code - gateway/tests/test_canary_deploy.py
 - [[test_help_prints_usage()]] - code - gateway/tests/test_canary_deploy.py
 - [[test_script_exists_and_is_executable()]] - code - gateway/tests/test_canary_deploy.py

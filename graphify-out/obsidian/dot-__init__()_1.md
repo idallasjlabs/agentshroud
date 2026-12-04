@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/xml_leak_filter.py"
+source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "run"
-location: "L50"
+community: "PIIConfig"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/PIIConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize the filter with predefined patterns.]] - `rationale_for` [EXTRACTED]
-- [[XMLLeakFilter]] - `method` [EXTRACTED]
+- [[Any]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `references` [EXTRACTED]
+- [[ToolResultPIIConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

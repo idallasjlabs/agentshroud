@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: "Community 17"
+community: "test_e2e_proxy.py"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/test_e2e_proxypy
 ---
 
 # ScanResponse
 
 ## Connections
-- [[.scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[Response from sidecar scan.]] - `rationale_for` [EXTRACTED]
 - [[sidecar.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

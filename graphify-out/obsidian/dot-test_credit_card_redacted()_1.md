@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_log_sanitizer.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "LogSanitizer"
-location: "L28"
+community: "test_mcp_proxy.py"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/test_mcp_proxypy
 ---
 
 # .test_credit_card_redacted()
 
 ## Connections
-- [[dot-_filter_msg()]] - `calls` [EXTRACTED]
-- [[TestLogSanitizer]] - `method` [EXTRACTED]
+- [[TestPIIDetection_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

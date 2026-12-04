@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "GatewayEmailService"
-location: "L27"
+community: "_FakeStreamResponse"
+location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/_FakeStreamResponse
 ---
 
 # .__enter__()
 
 ## Connections
-- [[_FakeSmtp]] - `method` [EXTRACTED]
+- [[_FakeStreamResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/_FakeStreamResponse

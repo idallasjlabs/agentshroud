@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-ompagentsi-ci]] - document - .omp/agents/i-ci.md
-- [[Skill ci_5]] - document - .omp/agents/i-ci.md
+- [[Skill ci_6]] - document - .omp/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

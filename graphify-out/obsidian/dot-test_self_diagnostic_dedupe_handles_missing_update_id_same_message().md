@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "PassthroughPipeline"
+community: ".test_self_diagnostic_dedupe_handles_missing_update_id_same_message"
 location: "L5401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/test_self_diagnostic_dedupe_handles_missing_update_id_same_message
 ---
 
 # .test_self_diagnostic_dedupe_handles_missing_update_id_same_message()
@@ -16,10 +16,10 @@ tags:
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[When update_id is missing, same message_id should dedupe self-diagnostic…]] - `rationale_for` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_76]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_urlopen()_66]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_21]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/test_self_diagnostic_dedupe_handles_missing_update_id_same_message

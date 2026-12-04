@@ -1,18 +1,27 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
-type: "document"
-community: "Community 795"
+source_file: "gateway/security/agent_isolation.py"
+type: "code"
+community: "AgentRegistry"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_795
+  - community/AgentRegistry
 ---
 
-# agent_isolation.py.md
+# agent_isolation.py
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[agent_isolation.py_1]] - `contains` [EXTRACTED]
+- [[AgentRegistry]] - `contains` [EXTRACTED]
+- [[ContainerConfig]] - `contains` [EXTRACTED]
+- [[Enum_25]] - `imports_from` [EXTRACTED]
+- [[IsolationCheck]] - `contains` [EXTRACTED]
+- [[IsolationStatus]] - `contains` [EXTRACTED]
+- [[IsolationVerifier]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_agent_isolation.py]] - `imports_from` [EXTRACTED]
+- [[test_group_isolation.py]] - `imports_from` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_795
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

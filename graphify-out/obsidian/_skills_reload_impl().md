@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 1250"
+community: "api.py"
 location: "L984"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1250
+  - community/apipy
 ---
 
 # _skills_reload_impl()
 
 ## Connections
-- [[.from_source()]] - `calls` [EXTRACTED]
+- [[dot-from_source()]] - `calls` [EXTRACTED]
 - [[Re-read ``~.llm_settings``, scan for supply-chain risk, deploy to both bots.…]] - `rationale_for` [EXTRACTED]
 - [[SkillGuard]] - `calls` [EXTRACTED]
 - [[SkillGuardBlocked]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[deploy_manifest()]] - `calls` [EXTRACTED]
 - [[skills_reload()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1250
+#graphify/code #graphify/EXTRACTED #community/apipy

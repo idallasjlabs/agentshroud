@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 180"
+community: "test_file_sandbox_message_gate.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/test_file_sandbox_message_gatepy
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_3]] - `references` [EXTRACTED]
+- [[manager()_2]] - `references` [EXTRACTED]
+- [[session_manager()]] - `references` [EXTRACTED]
+- [[temp_workspace()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

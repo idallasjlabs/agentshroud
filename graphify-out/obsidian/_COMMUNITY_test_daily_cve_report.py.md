@@ -16,8 +16,8 @@ members: 28
 - [[dot-test_error_report_shows_error_message()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_fixed_version_shown()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_false_when_checked_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_returns_false_when_file_missing()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_false_when_file_missing()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_returns_false_when_file_missing()_2]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_false_when_ingested_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_true_when_checked_today()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_true_when_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
@@ -45,17 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_asyncio_1]]
+- 17 edges to [[_COMMUNITY_asyncio_4]]
 - 5 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 3 edges to [[_COMMUNITY_check_upstream_cves]]
 - 3 edges to [[_COMMUNITY__sleep]]
+- 3 edges to [[_COMMUNITY_check_upstream_cves]]
 - 3 edges to [[_COMMUNITY__build_image_targets]]
-- 2 edges to [[_COMMUNITY_format_upstream_cve_alert]]
 - 2 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
+- 2 edges to [[_COMMUNITY_format_upstream_cve_alert]]
 - 2 edges to [[_COMMUNITY_parse_trivy_output]]
 - 2 edges to [[_COMMUNITY_list_cve_agents]]
-- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
 - 1 edge to [[_COMMUNITY_TestUpstreamAlertDedup]]
+- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
 - 1 edge to [[_COMMUNITY_dot-_run_proxy]]
 
 ## Top bridge nodes

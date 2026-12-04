@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 942"
+community: "TestApprovalHardening"
 location: "L311"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_942
+  - community/TestApprovalHardening
 ---
 
 # Test hardened message formatting with security concerns.
 
 ## Connections
-- [[.test_format_hardened_message_with_security_concerns()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_format_hardened_message_with_security_concerns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_942
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening

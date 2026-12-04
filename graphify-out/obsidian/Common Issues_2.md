@@ -1,25 +1,17 @@
 ---
-source_file: "docs/runbooks/troubleshooting.md"
+source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 241"
-location: "L5"
+community: "AgentShroud Prerequisites"
+location: "L642"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/AgentShroud_Prerequisites
 ---
 
 # Common Issues
 
 ## Connections
-- [[Bot Not Responding to Telegram Messages]] - `contains` [EXTRACTED]
-- [[Container Keeps Restarting]] - `contains` [EXTRACTED]
-- [[Dashboard Not Loading]] - `contains` [EXTRACTED]
-- [[Kill Switch Won't Deactivate]] - `contains` [EXTRACTED]
-- [[PII Sanitizer Blocking Legitimate Content]] - `contains` [EXTRACTED]
-- [[SSH Command Approval Stuck]] - `contains` [EXTRACTED]
-- [[Tailscale Serve Not Working]] - `contains` [EXTRACTED]
-- [[Tests Failing_1]] - `contains` [EXTRACTED]
-- [[Troubleshooting Runbook — AgentShroud]] - `contains` [EXTRACTED]
+- [[🆘 Troubleshooting_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Prerequisites

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 292"
+community: "migrate-cve-registry-ghsa.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # Counter
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[match_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

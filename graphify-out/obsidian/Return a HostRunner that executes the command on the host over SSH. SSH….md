@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Community 666"
+community: "main"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_666
+  - community/main
 ---
 
 # Return a HostRunner that executes the command on the host over SSH. SSH…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ssh_runner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_666
+#graphify/rationale #graphify/EXTRACTED #community/main

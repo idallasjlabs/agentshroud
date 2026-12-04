@@ -1,17 +1,32 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md"
-type: "document"
-community: "Community 792"
+source_file: "gateway/proxy/mcp_permissions.py"
+type: "code"
+community: "MCPPermissionManager"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_792
+  - community/MCPPermissionManager
 ---
 
-# mcp_permissions.py.md
+# mcp_permissions.py
 
 ## Connections
-- [[mcp_permissions.py_1]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager]] - `contains` [EXTRACTED]
+- [[MCPProxyConfig]] - `imports` [EXTRACTED]
+- [[MCPServerConfig]] - `imports` [EXTRACTED]
+- [[PermissionCheck]] - `contains` [EXTRACTED]
+- [[PermissionLevel]] - `imports` [EXTRACTED]
+- [[PrivateAccessAttempt]] - `contains` [EXTRACTED]
+- [[PrivateRedactionEvent]] - `contains` [EXTRACTED]
+- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[RateLimitEntry]] - `contains` [EXTRACTED]
+- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
+- [[proxy__init__.py]] - `re_exports` [EXTRACTED]
+- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `imports_from` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `imports_from` [EXTRACTED]
+- [[test_mcp_proxy_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_792
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

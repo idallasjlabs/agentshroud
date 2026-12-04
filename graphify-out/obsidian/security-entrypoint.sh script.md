@@ -1,19 +1,19 @@
 ---
 source_file: "docker/scripts/security-entrypoint.sh"
 type: "code"
-community: "Community 1847"
+community: "security-entrypoint.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1847
+  - community/security-entrypointsh
 ---
 
 # security-entrypoint.sh script
 
 ## Connections
 - [[alert_critical()]] - `calls` [EXTRACTED]
-- [[log()_8]] - `calls` [EXTRACTED]
+- [[log()_7]] - `calls` [EXTRACTED]
 - [[security-entrypoint.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1847
+#graphify/code #graphify/EXTRACTED #community/security-entrypointsh

@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-sre.md
 
 ## Connections
-- [[Skill sre_3]] - `contains` [EXTRACTED]
+- [[Skill sre_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/cursor/agents/i-sremd

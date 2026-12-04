@@ -1,18 +1,114 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/middleware.py.md"
-type: "document"
-community: "Community 744"
+source_file: "gateway/ingest_api/middleware.py"
+type: "code"
+community: "MiddlewareManager"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_744
+  - community/MiddlewareManager
 ---
 
-# middleware.py.md
+# middleware.py
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
-- [[middleware.py_1]] - `contains` [EXTRACTED]
+- [[Action]] - `imports` [EXTRACTED]
+- [[AgentRegistry]] - `imports` [EXTRACTED]
+- [[AlertDispatcher]] - `imports` [EXTRACTED]
+- [[ApprovalHardening]] - `imports` [EXTRACTED]
+- [[ApprovalHardeningConfig]] - `imports` [EXTRACTED]
+- [[BrowserSecurityGuard]] - `imports` [EXTRACTED]
+- [[ConsentFramework]] - `imports` [EXTRACTED]
+- [[ContextGuard]] - `imports` [EXTRACTED]
+- [[CredentialInjector]] - `imports` [EXTRACTED]
+- [[DNSFilter]] - `imports` [EXTRACTED]
+- [[DNSFilterConfig]] - `imports` [EXTRACTED]
+- [[DriftDetector]] - `imports` [EXTRACTED]
+- [[EgressMonitor]] - `imports` [EXTRACTED]
+- [[EgressMonitorConfig]] - `imports` [EXTRACTED]
+- [[EnvironmentGuard]] - `imports` [EXTRACTED]
+- [[FileSandbox]] - `imports` [EXTRACTED]
+- [[FileSandboxConfig]] - `imports` [EXTRACTED]
+- [[GitGuard]] - `imports` [EXTRACTED]
+- [[KeyRotationManager]] - `imports` [EXTRACTED]
+- [[KillSwitchMonitor]] - `imports` [EXTRACTED]
+- [[LogSanitizer]] - `imports` [EXTRACTED]
+- [[MemoryIntegrityMonitor]] - `imports` [EXTRACTED]
+- [[MemoryLifecycleManager]] - `imports` [EXTRACTED]
+- [[MemorySecurityConfig]] - `imports` [EXTRACTED]
+- [[MetadataGuard]] - `imports` [EXTRACTED]
+- [[Middleware Manager - P1 Security Hardening Orchestrates security modules for…]] - `rationale_for` [EXTRACTED]
+- [[MiddlewareManager]] - `contains` [EXTRACTED]
+- [[MiddlewareResult]] - `contains` [EXTRACTED]
+- [[MultiTurnTracker]] - `imports` [EXTRACTED]
+- [[NetworkValidator]] - `imports` [EXTRACTED]
+- [[OAuthSecurityValidator]] - `imports` [EXTRACTED]
+- [[OutputCanary]] - `imports` [EXTRACTED]
+- [[PIIConfig]] - `imports` [EXTRACTED]
+- [[PathIsolationConfig]] - `imports` [EXTRACTED]
+- [[PathIsolationManager]] - `imports` [EXTRACTED]
+- [[RBACConfig]] - `imports` [EXTRACTED]
+- [[RBACManager]] - `imports` [EXTRACTED]
+- [[Resource]] - `imports` [EXTRACTED]
+- [[ResourceGuard]] - `imports` [EXTRACTED]
+- [[SessionManager]] - `imports` [EXTRACTED]
+- [[SubagentMonitor]] - `imports` [EXTRACTED]
+- [[SubagentMonitorConfig]] - `imports` [EXTRACTED]
+- [[TokenValidator]] - `imports` [EXTRACTED]
+- [[ToolChainAnalyzer]] - `imports` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `imports` [EXTRACTED]
+- [[ToolResultPIIConfig]] - `imports` [EXTRACTED]
+- [[ToolResultSanitizer]] - `imports` [EXTRACTED]
+- [[ToolResultSanitizer_1]] - `imports` [EXTRACTED]
+- [[ToolResultSanitizerConfig]] - `imports` [EXTRACTED]
+- [[UserSessionManager]] - `imports` [EXTRACTED]
+- [[XMLLeakFilter]] - `imports` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
+- [[alert_dispatcher.py]] - `imports_from` [EXTRACTED]
+- [[approval_hardening.py]] - `imports_from` [EXTRACTED]
+- [[browser_security.py]] - `imports_from` [EXTRACTED]
+- [[consent_framework.py]] - `imports_from` [EXTRACTED]
+- [[context_guard.py]] - `imports_from` [EXTRACTED]
+- [[credential_injector.py]] - `imports_from` [EXTRACTED]
+- [[dns_filter.py]] - `imports_from` [EXTRACTED]
+- [[drift_detector.py]] - `imports_from` [EXTRACTED]
+- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
+- [[env_guard.py]] - `imports_from` [EXTRACTED]
+- [[file_sandbox.py]] - `imports_from` [EXTRACTED]
+- [[git_guard.py]] - `imports_from` [EXTRACTED]
+- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
+- [[input_normalizer.py]] - `imports_from` [EXTRACTED]
+- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[killswitch_monitor.py]] - `imports_from` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[log_sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[memory_config.py]] - `imports_from` [EXTRACTED]
+- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
+- [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
+- [[metadata_guard.py]] - `imports_from` [EXTRACTED]
+- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
+- [[network_validator.py]] - `imports_from` [EXTRACTED]
+- [[normalize_input()]] - `imports` [EXTRACTED]
+- [[oauth_security.py]] - `imports_from` [EXTRACTED]
+- [[output_canary.py]] - `imports_from` [EXTRACTED]
+- [[path_isolation.py]] - `imports_from` [EXTRACTED]
+- [[rbac.py]] - `imports_from` [EXTRACTED]
+- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[resource_guard.py]] - `imports_from` [EXTRACTED]
+- [[session_manager.py]] - `imports_from` [EXTRACTED]
+- [[session_security.py]] - `imports_from` [EXTRACTED]
+- [[subagent_monitor.py]] - `imports_from` [EXTRACTED]
+- [[test_file_sandbox_message_gate.py]] - `imports_from` [EXTRACTED]
+- [[test_main_endpoints.py]] - `imports_from` [EXTRACTED]
+- [[test_middleware_coverage.py]] - `imports_from` [EXTRACTED]
+- [[test_privilege_separation.py]] - `imports_from` [EXTRACTED]
+- [[test_session_isolation.py]] - `imports_from` [EXTRACTED]
+- [[test_tool_result_pii.py]] - `imports_from` [EXTRACTED]
+- [[token_validation.py]] - `imports_from` [EXTRACTED]
+- [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
+- [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[tool_result_sanitizer_enhanced.py]] - `imports_from` [EXTRACTED]
+- [[xml_leak_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_744
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 221"
+community: "SkillGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/SkillGuard
 ---
 
 # test_skill_guard.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Recommendation]] - `imports` [EXTRACTED]
 - [[ScanResult]] - `imports` [EXTRACTED]
-- [[Severity_1]] - `imports` [EXTRACTED]
+- [[Severity]] - `imports` [EXTRACTED]
 - [[SkillGuard]] - `imports` [EXTRACTED]
 - [[SkillScanError]] - `imports` [EXTRACTED]
 - [[TestAggregation]] - `contains` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[TestObfuscation]] - `contains` [EXTRACTED]
 - [[TestOversizedUnscannable]] - `contains` [EXTRACTED]
 - [[TestPathTraversal]] - `contains` [EXTRACTED]
-- [[TestPrivilegeEscalation_1]] - `contains` [EXTRACTED]
+- [[TestPrivilegeEscalation]] - `contains` [EXTRACTED]
 - [[TestReloadIntegration]] - `contains` [EXTRACTED]
 - [[TestScanEntrypoint]] - `contains` [EXTRACTED]
 - [[TestScanEntrypointInProcess]] - `contains` [EXTRACTED]
@@ -37,9 +37,9 @@ tags:
 - [[_write_tree()]] - `contains` [EXTRACTED]
 - [[api.py_2]] - `imports_from` [EXTRACTED]
 - [[fastapi]] - `imports_from` [EXTRACTED]
-- [[guard()_2]] - `contains` [EXTRACTED]
+- [[guard()]] - `contains` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 - [[scan.py]] - `imports_from` [EXTRACTED]
 - [[skill_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

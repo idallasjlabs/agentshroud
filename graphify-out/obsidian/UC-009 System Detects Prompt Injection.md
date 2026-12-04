@@ -1,17 +1,17 @@
 ---
 source_file: "docs/requirements/use-cases.md"
 type: "document"
-community: "Community 926"
+community: "Use Cases"
 location: "L282"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_926
+  - community/Use_Cases
 ---
 
 # UC-009: System Detects Prompt Injection
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_926
+#graphify/document #graphify/EXTRACTED #community/Use_Cases

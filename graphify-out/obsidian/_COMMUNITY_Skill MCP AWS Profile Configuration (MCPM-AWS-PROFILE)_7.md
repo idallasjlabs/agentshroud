@@ -14,9 +14,9 @@ members: 36
 - [[dot-opencodeagentsi-mcpm-aws-profile]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[AWS Profile Basics_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[AWS SSO Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Best Practices_11]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Best Practices_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Check Current Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_9]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Configuration Files_13]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Configure New Profile_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Default Profile vs Named Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Initial SSO Setup_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
@@ -32,13 +32,13 @@ members: 36
 - [[Option 2 Manual Configuration_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Organization_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Quick Reference_11]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Related Skills_93]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Role_143]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Related Skills_91]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Role_114]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Scenario Development → Production_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Security_23]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Security_12]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Switch AWS Profile for MCP_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_27]] - document - .opencode/agents/i-mcpm-aws-profile.md
+- [[Troubleshooting_19]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Use SSO Profile with MCP_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[Using AssumeRole for Cross-Account Access_7]] - document - .opencode/agents/i-mcpm-aws-profile.md
 - [[View Configured Profiles_7]] - document - .opencode/agents/i-mcpm-aws-profile.md

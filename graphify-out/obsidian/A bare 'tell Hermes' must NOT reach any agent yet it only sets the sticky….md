@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 33"
+community: "asyncio"
 location: "L3152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/asyncio
 ---
 
 # A bare 'tell Hermes' must NOT reach any agent yet: it only sets the sticky…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_tell_agent_command_intercepted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

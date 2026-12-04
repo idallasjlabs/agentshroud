@@ -1,18 +1,17 @@
 ---
-source_file: "docs/architecture/WORKSPACE_DECISION.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Community 169"
-location: "L23"
+community: "3. AWS MCP Server (awslabs.aws-api-mcp-server)"
+location: "L184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/3_AWS_MCP_Server_awslabsaws-api-mcp-server
 ---
 
 # Configuration
 
 ## Connections
-- [[Current Setup (Kept)]] - `contains` [EXTRACTED]
-- [[Workspace Configuration Decision]] - `contains` [EXTRACTED]
+- [[3. AWS MCP Server (awslabs.aws-api-mcp-server)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/3_AWS_MCP_Server_awslabsaws-api-mcp-server

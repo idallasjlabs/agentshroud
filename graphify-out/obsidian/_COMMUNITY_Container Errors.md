@@ -15,7 +15,7 @@ members: 9
 - [[OOM Kill (Exit Code 137)]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
 - [[Port Already in Use]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
 - [[Read-Only Filesystem Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Related Notes_40]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Related Notes_26]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
 - [[`no-new-privileges` Security Denial]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
 
 ## Live Query (requires Dataview plugin)
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[Container Errors_1]] - degree 2, connects to 1 community

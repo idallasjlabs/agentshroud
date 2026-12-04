@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 279"
+community: "TestFileSandbox"
 location: "L483"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/TestFileSandbox
 ---
 
 # Test file system sandboxing in enforce mode — blocks unauthorized access.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestFileSandbox]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_279
+#graphify/rationale #graphify/EXTRACTED #community/TestFileSandbox

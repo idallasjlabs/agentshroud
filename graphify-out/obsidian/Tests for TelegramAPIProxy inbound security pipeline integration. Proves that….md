@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 323"
+community: "_wrap_response"
 location: "L3"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/_wrap_response
 ---
 
 # Tests for TelegramAPIProxy inbound security pipeline integration. Proves that…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_telegram_proxy_inbound.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_323
+#graphify/rationale #graphify/EXTRACTED #community/_wrap_response

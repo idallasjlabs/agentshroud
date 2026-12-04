@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 4"
-location: "L5813"
+community: "asyncio"
+location: "L2811"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/asyncio
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_url_triggers_egress_preflight_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_approval_strips_trailing_punctuation()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/asyncio

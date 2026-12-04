@@ -8,20 +8,20 @@ members: 59
 **Members:** 59 nodes
 
 ## Members
-- [[dot-__init__()_180]] - code - gateway/proxy/pipeline.py
-- [[dot-__init__()_181]] - code - gateway/proxy/pipeline.py
+- [[dot-__init__()_112]] - code - gateway/proxy/pipeline.py
+- [[dot-__init__()_113]] - code - gateway/proxy/pipeline.py
 - [[dot-__len__()_1]] - code - gateway/proxy/pipeline.py
 - [[dot-_maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
 - [[dot-_process_inbound_core()]] - code - gateway/proxy/pipeline.py
 - [[dot-_process_outbound_core()]] - code - gateway/proxy/pipeline.py
-- [[dot-append()]] - code - gateway/proxy/pipeline.py
+- [[dot-append()_1]] - code - gateway/proxy/pipeline.py
 - [[dot-append_block()]] - code - gateway/proxy/pipeline.py
 - [[dot-append_owner_bypass()]] - code - gateway/proxy/pipeline.py
 - [[dot-entries()_1]] - code - gateway/proxy/pipeline.py
-- [[dot-get_stats()_15]] - code - gateway/proxy/pipeline.py
+- [[dot-get_stats()_11]] - code - gateway/proxy/pipeline.py
 - [[dot-last_hash()_1]] - code - gateway/proxy/pipeline.py
-- [[dot-process_inbound()_8]] - code - gateway/proxy/pipeline.py
-- [[dot-process_outbound()_5]] - code - gateway/proxy/pipeline.py
+- [[dot-process_inbound()_1]] - code - gateway/proxy/pipeline.py
+- [[dot-process_outbound()_1]] - code - gateway/proxy/pipeline.py
 - [[dot-test_append_chain()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_append_single()]] - code - gateway/tests/test_pipeline_unit.py
@@ -41,12 +41,12 @@ members: 59
 - [[dot-test_verify_tampered_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_verify_valid()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_window_capped_at_max_entries()_1]] - code - gateway/tests/test_pipeline_unit.py
-- [[dot-to_dict()_10]] - code - gateway/proxy/pipeline.py
+- [[dot-to_dict()_7]] - code - gateway/proxy/pipeline.py
 - [[dot-total_appended()_1]] - code - gateway/proxy/pipeline.py
-- [[dot-verify_chain()_2]] - code - gateway/proxy/pipeline.py
+- [[dot-verify_chain()_1]] - code - gateway/proxy/pipeline.py
 - [[A self-consistent window on a forged anchor must fail when the chain never…]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[An entry in the SHA-256 hash chain audit ledger.]] - rationale - gateway/proxy/pipeline.py
-- [[Any_71]] - code
+- [[Any_42]] - code
 - [[Append to the chain with guaranteed SQLite persistence. Used exclusively for…]] - rationale - gateway/proxy/pipeline.py
 - [[Audit chain is a hash chain each entry references the previous hash.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[AuditChain]] - code - gateway/proxy/pipeline.py
@@ -60,7 +60,7 @@ members: 59
 - [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95). The owner…]] - rationale - gateway/proxy/pipeline.py
 - [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
-- [[TestAuditChain_1]] - code - gateway/tests/test_pipeline_unit.py
+- [[TestAuditChain]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestAuditChainBounded]] - code - gateway/tests/test_pipeline_unit.py
 - [[Tests for the SHA-256 hash chain.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[The fire-and-forget SQLite log must record the entry's actual previous_hash,…]] - rationale - gateway/tests/test_pipeline_unit.py
@@ -79,11 +79,11 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_SecurityPipeline]]
 - 5 edges to [[_COMMUNITY_test_e2e_proxy.py]]
 - 3 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 3 edges to [[_COMMUNITY_PipelineAction]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_WebProxy]]
 - 2 edges to [[_COMMUNITY_test_telegram_pipeline.py]]
-- 2 edges to [[_COMMUNITY_Severity]]
+- 2 edges to [[_COMMUNITY_socmodels.py]]
 - 1 edge to [[_COMMUNITY_RBACConfig]]
 
 ## Top bridge nodes

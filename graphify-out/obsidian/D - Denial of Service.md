@@ -1,20 +1,20 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "Community 1222"
+community: "Threat Model"
 location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1222
+  - community/Threat_Model
 ---
 
 # D - Denial of Service
 
 ## Connections
 - [[STRIDE Threat Analysis]] - `contains` [EXTRACTED]
-- [[Threat Model_28]] - `contains` [EXTRACTED]
+- [[Threat Model]] - `contains` [EXTRACTED]
 - [[Threat Context Window Stuffing]] - `contains` [EXTRACTED]
 - [[Threat Resource Exhaustion]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1222
+#graphify/document #graphify/EXTRACTED #community/Threat_Model

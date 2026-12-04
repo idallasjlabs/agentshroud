@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Test MCP proxy endpoint basic functionality.]] - `rationale_for` [EXTRACTED]
-- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
+- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/app

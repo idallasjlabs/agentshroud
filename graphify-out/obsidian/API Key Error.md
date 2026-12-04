@@ -1,17 +1,17 @@
 ---
 source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "Community 1718"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L247"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1718
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # API Key Error
 
 ## Connections
-- [[Troubleshooting_12]] - `contains` [EXTRACTED]
+- [[Troubleshooting_63]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1718
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/web/templates/installer.html"
 type: "code"
-community: "Community 2024"
+community: "startInstall"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2024
+  - community/startInstall
 ---
 
 # buildSummary()
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[startInstall()]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2024
+#graphify/code #graphify/INFERRED #community/startInstall

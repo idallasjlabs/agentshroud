@@ -1,54 +1,54 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 20"
+community: "LLMProxy"
 location: "L248"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_20
+  - community/LLMProxy
 ---
 
 # LLMProxy
 
 ## Connections
-- [[.__init__()_48]] - `method` [EXTRACTED]
-- [[._apply_filters()]] - `method` [EXTRACTED]
-- [[._build_timeout_fallback_response()]] - `method` [EXTRACTED]
-- [[._emit_failover_notice()]] - `method` [EXTRACTED]
-- [[._enforce_tool_acl()]] - `method` [EXTRACTED]
-- [[._failover_request()]] - `method` [EXTRACTED]
-- [[._filter_outbound()_1]] - `method` [EXTRACTED]
-- [[._filter_outbound_streaming()]] - `method` [EXTRACTED]
-- [[._filter_streaming_event()]] - `method` [EXTRACTED]
-- [[._flatten_fieldflare_schema()]] - `method` [EXTRACTED]
-- [[._forward_request()]] - `method` [EXTRACTED]
-- [[._get_local_model()]] - `method` [EXTRACTED]
-- [[._get_local_secondary_model()]] - `method` [EXTRACTED]
-- [[._is_connect_error()]] - `method` [EXTRACTED]
-- [[._is_local_oom()]] - `method` [EXTRACTED]
-- [[._local_backend_headers()]] - `method` [EXTRACTED]
-- [[._local_backend_unavailable_response()]] - `method` [EXTRACTED]
-- [[._local_failover_base()]] - `method` [EXTRACTED]
-- [[._local_secondary_failover_request()]] - `method` [EXTRACTED]
-- [[._merge_object_schemas()]] - `method` [EXTRACTED]
-- [[._normalize_local_model()]] - `method` [EXTRACTED]
-- [[._record_failover_event()]] - `method` [EXTRACTED]
-- [[._scan_inbound()]] - `method` [EXTRACTED]
-- [[._scan_request_data()]] - `method` [EXTRACTED]
-- [[._strip_fieldflare_unsupported_fields()]] - `method` [EXTRACTED]
-- [[._suppress_qwen3_thinking()]] - `method` [EXTRACTED]
-- [[._widen_optional_tool_param_types()]] - `method` [EXTRACTED]
-- [[.get_stats()_4]] - `method` [EXTRACTED]
-- [[.proxy_messages()]] - `method` [EXTRACTED]
-- [[.proxy_messages_streaming()]] - `method` [EXTRACTED]
+- [[dot-__init__()_78]] - `method` [EXTRACTED]
+- [[dot-_apply_filters()]] - `method` [EXTRACTED]
+- [[dot-_build_timeout_fallback_response()]] - `method` [EXTRACTED]
+- [[dot-_emit_failover_notice()]] - `method` [EXTRACTED]
+- [[dot-_enforce_tool_acl()]] - `method` [EXTRACTED]
+- [[dot-_failover_request()]] - `method` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `method` [EXTRACTED]
+- [[dot-_filter_outbound_streaming()]] - `method` [EXTRACTED]
+- [[dot-_filter_streaming_event()]] - `method` [EXTRACTED]
+- [[dot-_flatten_fieldflare_schema()]] - `method` [EXTRACTED]
+- [[dot-_forward_request()]] - `method` [EXTRACTED]
+- [[dot-_get_local_model()]] - `method` [EXTRACTED]
+- [[dot-_get_local_secondary_model()]] - `method` [EXTRACTED]
+- [[dot-_is_connect_error()]] - `method` [EXTRACTED]
+- [[dot-_is_local_oom()]] - `method` [EXTRACTED]
+- [[dot-_local_backend_headers()]] - `method` [EXTRACTED]
+- [[dot-_local_backend_unavailable_response()]] - `method` [EXTRACTED]
+- [[dot-_local_failover_base()]] - `method` [EXTRACTED]
+- [[dot-_local_secondary_failover_request()]] - `method` [EXTRACTED]
+- [[dot-_merge_object_schemas()]] - `method` [EXTRACTED]
+- [[dot-_normalize_local_model()]] - `method` [EXTRACTED]
+- [[dot-_record_failover_event()]] - `method` [EXTRACTED]
+- [[dot-_scan_inbound()]] - `method` [EXTRACTED]
+- [[dot-_scan_request_data()]] - `method` [EXTRACTED]
+- [[dot-_strip_fieldflare_unsupported_fields()]] - `method` [EXTRACTED]
+- [[dot-_suppress_qwen3_thinking()]] - `method` [EXTRACTED]
+- [[dot-_widen_optional_tool_param_types()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_10]] - `method` [EXTRACTED]
+- [[dot-proxy_messages()]] - `method` [EXTRACTED]
+- [[dot-proxy_messages_streaming()]] - `method` [EXTRACTED]
 - [[Proxies LLM API calls (Anthropic, OpenAI, Google) through the security pipeline.]] - `rationale_for` [EXTRACTED]
 - [[_make_proxy()_4]] - `calls` [EXTRACTED]
 - [[_proxy_with_connect_refused()]] - `calls` [EXTRACTED]
 - [[_run_stream()]] - `calls` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[llm_proxy.py]] - `contains` [EXTRACTED]
+- [[llm_proxy.py_2]] - `contains` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[test_backend_unavailable_warning_rate_limited()]] - `uses` [INFERRED]
 - [[test_claude_via_openai_path.py]] - `imports` [EXTRACTED]
@@ -130,4 +130,4 @@ tags:
 - [[test_streaming_tool_acl_blocks_terminal_tool()]] - `uses` [INFERRED]
 - [[test_streaming_tool_acl_skips_unknown_user()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_20
+#graphify/code #graphify/INFERRED #community/LLMProxy

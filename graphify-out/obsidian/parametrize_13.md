@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 47"
+community: "TestParanoidConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/TestParanoidConfig
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_string_mapping()]] - `references` [EXTRACTED]
-- [[.test_type_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_file_exists()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

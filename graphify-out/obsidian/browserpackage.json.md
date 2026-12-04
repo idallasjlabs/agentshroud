@@ -1,24 +1,24 @@
 ---
 source_file: ".agents/skills/browser/package.json"
 type: "code"
-community: "Community 1195"
+community: "browser/package.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1195
+  - community/browser/packagejson
 ---
 
 # browser/package.json
 
 ## Connections
-- [[author_1]] - `contains` [EXTRACTED]
-- [[description_1]] - `contains` [EXTRACTED]
-- [[keywords_1]] - `contains` [EXTRACTED]
+- [[author]] - `contains` [EXTRACTED]
+- [[description]] - `contains` [EXTRACTED]
+- [[keywords]] - `contains` [EXTRACTED]
 - [[license]] - `contains` [EXTRACTED]
 - [[main]] - `contains` [EXTRACTED]
-- [[name_1]] - `contains` [EXTRACTED]
+- [[name]] - `contains` [EXTRACTED]
 - [[scripts]] - `contains` [EXTRACTED]
-- [[version_1]] - `contains` [EXTRACTED]
+- [[version]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1195
+#graphify/code #graphify/EXTRACTED #community/browser/packagejson

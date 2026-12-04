@@ -1,17 +1,17 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "rationale"
-community: "Community 657"
+community: "STPA-Sec Analysis of AgentShroud"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_657
+  - community/STPA-Sec_Analysis_of_AgentShroud
 ---
 
 # Separation of Concerns / Isolated Bot Accounts
 
 ## Connections
 - [[Credential Isolation Architecture]] - `semantically_similar_to` [INFERRED]
-- [[PREREQUISITES]] - `references` [EXTRACTED]
+- [[PREREQUISITES_13]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_657
+#graphify/rationale #graphify/EXTRACTED #community/STPA-Sec_Analysis_of_AgentShroud

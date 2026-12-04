@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 1399"
+community: "MemoryLifecycleConfig"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1399
+  - community/MemoryLifecycleConfig
 ---
 
 # ContentThreatType
@@ -18,4 +18,4 @@ tags:
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1399
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleConfig

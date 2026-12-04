@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm.md"
+source_file: ".agents/skills/mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1255"
-location: "L9"
+community: "Mnemosyne — Retention Engineer"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1255
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1255
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

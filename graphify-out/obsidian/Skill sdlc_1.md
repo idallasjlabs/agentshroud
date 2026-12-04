@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-sdlc/SKILL.md"
+source_file: ".agents/agents/i-sdlc.md"
 type: "document"
-community: "Community 127"
-location: "L5"
+community: ".agents/agents/i-sdlc.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/agents/agents/i-sdlcmd
 ---
 
 # Skill: sdlc
 
 ## Connections
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-sdlcSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-sdlc]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_127
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-sdlcmd

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "Community 1398"
+community: "CollaboratorActivityTracker"
 location: "L136"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1398
+  - community/CollaboratorActivityTracker
 ---
 
 # Append one activity entry for any tracked collaborator or the owner. Args:…
 
 ## Connections
-- [[.record_activity()]] - `rationale_for` [EXTRACTED]
+- [[dot-record_activity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1398
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

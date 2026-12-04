@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "Community 340"
+community: "Skills by Category"
 location: "L176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/Skills_by_Category
 ---
 
 # Skills by Category
@@ -20,9 +20,9 @@ tags:
 - [[Investigation_1]] - `contains` [EXTRACTED]
 - [[MCP Tools_1]] - `contains` [EXTRACTED]
 - [[Production Safety_1]] - `contains` [EXTRACTED]
-- [[Reference_2]] - `contains` [EXTRACTED]
+- [[Reference_1]] - `contains` [EXTRACTED]
 - [[SecureClaw (Project-Specific)_1]] - `contains` [EXTRACTED]
 - [[System Utilities_1]] - `contains` [EXTRACTED]
-- [[Workflow_2]] - `contains` [EXTRACTED]
+- [[Workflow_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_340
+#graphify/document #graphify/EXTRACTED #community/Skills_by_Category

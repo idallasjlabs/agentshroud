@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1233"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1233
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[AlertLevel]] - `inherits` [EXTRACTED]
-- [[DisclosureCategory]] - `inherits` [EXTRACTED]
-- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_3]] - `inherits` [EXTRACTED]
+- [[openclawskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1233
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

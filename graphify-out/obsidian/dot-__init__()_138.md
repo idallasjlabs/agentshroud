@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L95"
+community: "MiddlewareManager"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/MiddlewareManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_135]] - `calls` [EXTRACTED]
-- [[Any_55]] - `references` [EXTRACTED]
-- [[GatewayError]] - `method` [EXTRACTED]
+- [[dot-_compile_detection_patterns()]] - `calls` [EXTRACTED]
+- [[dot-_load_protected_content()]] - `calls` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
+- [[Initialize prompt protection system. Args config Configuration dictionary…]] - `rationale_for` [EXTRACTED]
+- [[PromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

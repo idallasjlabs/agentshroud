@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[description of what this does_3]] - document - .github/agents/i-athena.agent.md
-- [[Athena — Knowledge Distiller_3]] - document - .github/agents/i-athena.agent.md
-- [[Input Requirements_13]] - document - .github/agents/i-athena.agent.md
-- [[Output Format_27]] - document - .github/agents/i-athena.agent.md
-- [[Persona_7]] - document - .github/agents/i-athena.agent.md
-- [[Quality Checklist_13]] - document - .github/agents/i-athena.agent.md
-- [[Role_54]] - document - .github/agents/i-athena.agent.md
-- [[System Prompt_7]] - document - .github/agents/i-athena.agent.md
-- [[User Prompt Template_6]] - document - .github/agents/i-athena.agent.md
-- [[cheatsheet_3]] - document - .github/agents/i-athena.agent.md
-- [[i-athena.agent]] - document - .github/agents/i-athena.agent.md
-- [[show_notes_3]] - document - .github/agents/i-athena.agent.md
+- [[description of what this does_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Athena — Knowledge Distiller_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Input Requirements_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Output Format_10]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Persona_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Quality Checklist_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Role_14]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[System Prompt_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[User Prompt Template_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[cheatsheet_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[hermesskillsi-athenaSKILL]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[show_notes_3]] - document - docker/config/hermes/skills/i-athena/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

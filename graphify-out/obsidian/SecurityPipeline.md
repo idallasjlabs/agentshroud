@@ -1,46 +1,46 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Community 7"
+community: "SecurityPipeline"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/SecurityPipeline
 ---
 
 # SecurityPipeline
 
 ## Connections
-- [[.__init__()_180]] - `method` [EXTRACTED]
-- [[._make_vault_pipeline()]] - `calls` [EXTRACTED]
-- [[._maybe_record_trust_violation()]] - `method` [EXTRACTED]
-- [[._pipeline()]] - `calls` [EXTRACTED]
-- [[._pipeline_with_trust()]] - `calls` [EXTRACTED]
-- [[._process_inbound_core()]] - `method` [EXTRACTED]
-- [[._process_outbound_core()]] - `method` [EXTRACTED]
-- [[.get_stats()_15]] - `method` [EXTRACTED]
-- [[.pipeline()]] - `calls` [EXTRACTED]
-- [[.pipeline()_1]] - `calls` [EXTRACTED]
-- [[.process_inbound()_8]] - `method` [EXTRACTED]
-- [[.process_outbound()_5]] - `method` [EXTRACTED]
-- [[.set_global_mode()]] - `method` [EXTRACTED]
-- [[.test_detector_failure_fails_closed_for_non_owner()]] - `calls` [EXTRACTED]
-- [[.test_full_trust_tool_result_injection_audited_not_blocked()]] - `calls` [EXTRACTED]
-- [[.test_non_owner_inbound_query_still_redacted()]] - `calls` [EXTRACTED]
-- [[.test_outbound_filter_still_escalates_fabricated_notice()]] - `calls` [EXTRACTED]
-- [[.test_owner_bypass_audited_at_every_guard()]] - `calls` [EXTRACTED]
-- [[.test_owner_inbound_query_not_pii_redacted()]] - `calls` [EXTRACTED]
-- [[.test_pipeline_raises_with_only_prompt_guard()]] - `calls` [EXTRACTED]
-- [[.test_pipeline_raises_without_pii_sanitizer()]] - `calls` [EXTRACTED]
-- [[.test_security_pipeline_set_global_mode()]] - `calls` [EXTRACTED]
-- [[.test_security_pipeline_set_global_mode_missing_components()]] - `calls` [EXTRACTED]
-- [[.test_standard_trust_tool_result_injection_is_blocked()]] - `calls` [EXTRACTED]
-- [[.test_untrusted_tool_result_injection_is_blocked()]] - `calls` [EXTRACTED]
-- [[.verify_audit_chain()]] - `method` [EXTRACTED]
+- [[dot-__init__()_113]] - `method` [EXTRACTED]
+- [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
+- [[dot-_maybe_record_trust_violation()]] - `method` [EXTRACTED]
+- [[dot-_pipeline()]] - `calls` [EXTRACTED]
+- [[dot-_pipeline_with_trust()]] - `calls` [EXTRACTED]
+- [[dot-_process_inbound_core()]] - `method` [EXTRACTED]
+- [[dot-_process_outbound_core()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_11]] - `method` [EXTRACTED]
+- [[dot-pipeline()]] - `calls` [EXTRACTED]
+- [[dot-pipeline()_1]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_1]] - `method` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `method` [EXTRACTED]
+- [[dot-set_global_mode()]] - `method` [EXTRACTED]
+- [[dot-test_detector_failure_fails_closed_for_non_owner()]] - `calls` [EXTRACTED]
+- [[dot-test_full_trust_tool_result_injection_audited_not_blocked()]] - `calls` [EXTRACTED]
+- [[dot-test_non_owner_inbound_query_still_redacted()]] - `calls` [EXTRACTED]
+- [[dot-test_outbound_filter_still_escalates_fabricated_notice()]] - `calls` [EXTRACTED]
+- [[dot-test_owner_bypass_audited_at_every_guard()]] - `calls` [EXTRACTED]
+- [[dot-test_owner_inbound_query_not_pii_redacted()]] - `calls` [EXTRACTED]
+- [[dot-test_pipeline_raises_with_only_prompt_guard()]] - `calls` [EXTRACTED]
+- [[dot-test_pipeline_raises_without_pii_sanitizer()]] - `calls` [EXTRACTED]
+- [[dot-test_security_pipeline_set_global_mode()]] - `calls` [EXTRACTED]
+- [[dot-test_security_pipeline_set_global_mode_missing_components()]] - `calls` [EXTRACTED]
+- [[dot-test_standard_trust_tool_result_injection_is_blocked()]] - `calls` [EXTRACTED]
+- [[dot-test_untrusted_tool_result_injection_is_blocked()]] - `calls` [EXTRACTED]
+- [[dot-verify_audit_chain()]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[BotIncidentSeverity]] - `uses` [INFERRED]
-- [[FilterResult_1]] - `uses` [INFERRED]
+- [[FilterResult]] - `uses` [INFERRED]
 - [[InjectionAction]] - `uses` [INFERRED]
 - [[Main security pipeline that all messages pass through. Wires together…]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `uses` [INFERRED]
@@ -48,7 +48,7 @@ tags:
 - [[TestContextGuardInPipeline]] - `uses` [INFERRED]
 - [[TestE2E10FailClosed]] - `uses` [INFERRED]
 - [[TestInboundPIIOwnerExemption]] - `uses` [INFERRED]
-- [[TestKeyLeakDetection_1]] - `uses` [INFERRED]
+- [[TestKeyLeakDetection]] - `uses` [INFERRED]
 - [[TestLifespanWiresEveryPipelineModule]] - `uses` [INFERRED]
 - [[TestManageModulesEndpointAccuracy]] - `uses` [INFERRED]
 - [[TestObservatoryMode]] - `uses` [INFERRED]
@@ -72,10 +72,10 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[list_security_modules()]] - `uses` [INFERRED]
-- [[pipeline()_2]] - `uses` [INFERRED]
 - [[pipeline()]] - `uses` [INFERRED]
-- [[pipeline.py_1]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[pipeline()_1]] - `uses` [INFERRED]
+- [[pipeline.py]] - `contains` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

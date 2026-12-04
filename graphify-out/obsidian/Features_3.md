@@ -1,24 +1,22 @@
 ---
-source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Community 468"
-location: "L6"
+community: "Features"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_468
+  - community/Features
 ---
 
 # Features
 
 ## Connections
-- [[1. Observatory Mode (Global Monitor-Only Switch)]] - `contains` [EXTRACTED]
-- [[2. Prompt Injection Hardening]] - `contains` [EXTRACTED]
-- [[3. Interactive Egress Firewall (Little Snitch for Agents)]] - `contains` [EXTRACTED]
-- [[4. ML-Based Injection Classifier (Stretch)]] - `contains` [EXTRACTED]
-- [[5. Output Canary System]] - `contains` [EXTRACTED]
-- [[6. Enhanced Audit & Compliance]] - `contains` [EXTRACTED]
-- [[AgentShroud v0.8.0 — Release Plan]] - `contains` [EXTRACTED]
-- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
+- [[Approval Queue]] - `contains` [EXTRACTED]
+- [[Authentication_2]] - `contains` [EXTRACTED]
+- [[Data Ledger]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[Ingest API]] - `contains` [EXTRACTED]
+- [[PII Sanitizer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_468
+#graphify/document #graphify/EXTRACTED #community/Features

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L192"
+community: "test_security_toolchain.py"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/test_security_toolchainpy
 ---
 
 # .stop()
 
 ## Connections
-- [[HttpSseConnection]] - `method` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1158"
+community: "EgressPolicy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1158
+  - community/EgressPolicy
 ---
 
 # str
 
 ## Connections
-- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1158
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

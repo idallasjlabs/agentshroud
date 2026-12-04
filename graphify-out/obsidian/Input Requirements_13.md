@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1115"
-location: "L26"
+community: "Daedalus — Concept Illustrator"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1115
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_3]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1115
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

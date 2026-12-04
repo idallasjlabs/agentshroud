@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 32"
-location: "L180"
+community: "test_soc_router_coverage.py"
+location: "L297"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_32
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_handle_client_swallows_generic_exception()]] - `indirect_call` [INFERRED]
+- [[test_security_alerts_dispatcher_raises()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

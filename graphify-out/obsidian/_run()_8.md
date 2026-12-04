@@ -1,23 +1,30 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/tests/test_check_benchmark_regression.py"
 type: "code"
-community: "Community 28"
-location: "L515"
+community: "test_check_benchmark_regression.py"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/test_check_benchmark_regressionpy
 ---
 
 # _run()
 
 ## Connections
-- [[MCPProxy]] - `calls` [EXTRACTED]
-- [[MCPToolCall]] - `calls` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_boom()_21]] - `indirect_call` [INFERRED]
-- [[_boom()_22]] - `contains` [EXTRACTED]
-- [[_real_queue()]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
+- [[test_baseline_missing_mean_key_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_batch_metric_regression_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_check_benchmark_regression.py]] - `contains` [EXTRACTED]
+- [[test_empty_current_file_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_baseline_file_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_current_file_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_expected_metric_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_percentile_metric_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_non_numeric_metric_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_percentile_regression_against_recorded_baseline_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_percentiles_without_baseline_are_reported_not_failed()]] - `calls` [EXTRACTED]
+- [[test_regression_beyond_threshold_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_regression_just_under_threshold_exits_zero()]] - `calls` [EXTRACTED]
+- [[test_within_threshold_exits_zero()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/test_check_benchmark_regressionpy

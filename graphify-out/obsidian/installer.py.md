@@ -1,29 +1,17 @@
 ---
-source_file: "gateway/web/installer.py"
-type: "code"
-community: "Community 488"
+source_file: "docs/vault/02 - Modules/Web & Dashboard/installer.py.md"
+type: "document"
+community: "installer.py"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_488
+  - community/installerpy
 ---
 
-# installer.py
+# installer.py.md
 
 ## Connections
-- [[AgentShroud Web Installer — Step-by-step installation wizard.]] - `rationale_for` [EXTRACTED]
-- [[InstallConfig]] - `contains` [EXTRACTED]
-- [[PrerequisiteCheck]] - `contains` [EXTRACTED]
-- [[check_prerequisites()]] - `contains` [EXTRACTED]
-- [[detect_runtime()]] - `imports` [EXTRACTED]
-- [[fastapi]] - `imports_from` [EXTRACTED]
-- [[get_runtimes()]] - `contains` [EXTRACTED]
-- [[get_security_comparison()]] - `imports` [EXTRACTED]
-- [[installer_page()]] - `contains` [EXTRACTED]
-- [[pydantic]] - `imports_from` [EXTRACTED]
-- [[runtime__init__.py]] - `imports_from` [EXTRACTED]
-- [[security.py_2]] - `imports_from` [EXTRACTED]
-- [[start_install()]] - `contains` [EXTRACTED]
+- [[installer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_488
+#graphify/document #graphify/EXTRACTED #community/installerpy

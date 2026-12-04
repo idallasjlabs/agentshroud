@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "ScanResult"
-location: "L314"
+community: "test_edge_service_routes.py"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[SkillGuard]] - `method` [EXTRACTED]
-- [[_Rule]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

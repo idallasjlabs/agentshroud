@@ -1,17 +1,17 @@
 ---
 source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "Community 506"
+community: "SecurityFinding"
 location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_506
+  - community/SecurityFinding
 ---
 
 # Upgrade Table
 
 ## Connections
-- [[AgentShroud Weekly Upgrade — 2026-09-06_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Weekly Upgrade — 2026-09-06]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_506
+#graphify/document #graphify/EXTRACTED #community/SecurityFinding

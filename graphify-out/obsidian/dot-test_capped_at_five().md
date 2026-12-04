@@ -12,7 +12,7 @@ tags:
 # .test_capped_at_five()
 
 ## Connections
-- [[TestScoreImageIntegrity_1]] - `method` [EXTRACTED]
+- [[TestScoreImageIntegrity]] - `method` [EXTRACTED]
 - [[_score_image_integrity()]] - `calls` [EXTRACTED]
 - [[_trivy_clean()]] - `calls` [EXTRACTED]
 

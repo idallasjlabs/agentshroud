@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "Community 8"
+community: "soc/router.py"
 location: "L2814"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # Run a Trivy CVE scan immediately and send the report via Telegram. Requires…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[trigger_cve_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_8
+#graphify/rationale #graphify/EXTRACTED #community/soc/routerpy

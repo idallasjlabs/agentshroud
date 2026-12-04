@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1598"
+community: "ForwardRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1598
+  - community/ForwardRequest
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_compliance_levels()]] - `references` [EXTRACTED]
+- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1598
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

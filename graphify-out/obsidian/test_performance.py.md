@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "Community 0"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # test_performance.py
@@ -28,9 +28,9 @@ tags:
 - [[TestTrustManagerPerformance]] - `contains` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ledger.py_2]] - `imports_from` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[ledger.py]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

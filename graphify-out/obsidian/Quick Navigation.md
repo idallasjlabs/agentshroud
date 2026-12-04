@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[AgentShroud Documentation_1]] - `contains` [EXTRACTED]
-- [[Contributing_2]] - `contains` [EXTRACTED]
+- [[Contributing_1]] - `contains` [EXTRACTED]
 - [[Getting Started]] - `contains` [EXTRACTED]
-- [[Security_13]] - `contains` [EXTRACTED]
+- [[Security_3]] - `contains` [EXTRACTED]
 - [[Technical Documentation_1]] - `contains` [EXTRACTED]
 - [[Understanding the Project]] - `contains` [EXTRACTED]
 - [[Usage Guides]] - `contains` [EXTRACTED]

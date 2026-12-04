@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A 0-byteempty stdout means the scan failed to produce output -- it must never…]] - `rationale_for` [EXTRACTED]
 - [[TestTrivyRun]] - `method` [EXTRACTED]
-- [[patch_1]] - `references` [EXTRACTED]
-- [[run_trivy_scan()]] - `calls` [EXTRACTED]
+- [[patch_6]] - `references` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run_trivy_scan

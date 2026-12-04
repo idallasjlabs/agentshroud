@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "ProgressiveLockdown"
-location: "L428"
+community: "._handle"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/_handle
 ---
 
 # .__call__()
 
 ## Connections
-- [[FakeClock_1]] - `method` [EXTRACTED]
+- [[dot-_handle()]] - `calls` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/_handle

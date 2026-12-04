@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/oracle/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1362"
+community: "openclaw/skills/i-cr/SKILL.md"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1362
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_2]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1362
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

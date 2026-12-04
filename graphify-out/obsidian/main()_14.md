@@ -1,19 +1,18 @@
 ---
-source_file: "docker/config/openclaw/cron/scripts/cve_prefetch.py"
+source_file: "scripts/check_benchmark_regression.py"
 type: "code"
-community: "Community 1683"
-location: "L45"
+community: "check_benchmark_regression.py"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1683
+  - community/check_benchmark_regressionpy
 ---
 
 # main()
 
 ## Connections
-- [[curl_json()]] - `calls` [EXTRACTED]
-- [[cve_prefetch.py]] - `contains` [EXTRACTED]
-- [[known_ghsa_ids()]] - `calls` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
+- [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1683
+#graphify/code #graphify/EXTRACTED #community/check_benchmark_regressionpy

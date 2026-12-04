@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 24"
+community: "discover_upstream_versions.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/discover_upstream_versionspy
 ---
 
 # Any
 
 ## Connections
-- [[build_edge_service()]] - `references` [EXTRACTED]
+- [[_digest_for_tag()]] - `references` [EXTRACTED]
+- [[_retry()]] - `references` [EXTRACTED]
+- [[discover()]] - `references` [EXTRACTED]
+- [[fetch_dockerhub_tags()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

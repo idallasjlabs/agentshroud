@@ -1,18 +1,18 @@
 ---
 source_file: ".agents/agents/sad.md"
 type: "document"
-community: "Community 829"
+community: "System Audit & Documentation"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_829
+  - community/System_Audit__Documentation
 ---
 
 # System Audit & Documentation
 
 ## Connections
-- [[.agentsagentssad]] - `contains` [EXTRACTED]
+- [[dot-agentsagentssad]] - `contains` [EXTRACTED]
 - [[SECTION 1 — SYSTEM OVERVIEW (Plain English)]] - `contains` [EXTRACTED]
 - [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE]] - `contains` [EXTRACTED]
 - [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[SECTION 8 — DATA FLOW]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_829
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

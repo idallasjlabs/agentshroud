@@ -9,7 +9,7 @@ members: 4
 
 ## Members
 - [[alert_critical()]] - code - docker/scripts/security-entrypoint.sh
-- [[log()_8]] - code - docker/scripts/security-entrypoint.sh
+- [[log()_7]] - code - docker/scripts/security-entrypoint.sh
 - [[security-entrypoint.sh]] - code - docker/scripts/security-entrypoint.sh
 - [[security-entrypoint.sh script]] - code - docker/scripts/security-entrypoint.sh
 

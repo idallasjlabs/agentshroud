@@ -30,8 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_System Instructions Credential Security (Ultra-Conservative)]]
 - 1 edge to [[_COMMUNITY_Trademark Statements]]
+- 1 edge to [[_COMMUNITY_System Instructions Credential Security (Ultra-Conservative)]]
 
 ## Top bridge nodes
 - [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - degree 7, connects to 1 community

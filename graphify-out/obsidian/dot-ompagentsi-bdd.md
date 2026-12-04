@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-bdd.md
 
 ## Connections
-- [[Skill bdd_6]] - `contains` [EXTRACTED]
+- [[Skill bdd_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-bddmd

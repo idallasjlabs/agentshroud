@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/proxy/gemini_openai_translator.py"
 type: "code"
-community: "Community 120"
+community: "test_gemini_openai_translator.py"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/test_gemini_openai_translatorpy
 ---
 
 # gemini_to_openai_request()
 
 ## Connections
-- [[._failover_request()]] - `calls` [EXTRACTED]
+- [[dot-_failover_request()]] - `calls` [EXTRACTED]
 - [[Translate a Gemini generateContent request body to OpenAI chat format. Returns…]] - `rationale_for` [EXTRACTED]
 - [[_parts_to_text()]] - `calls` [EXTRACTED]
 - [[_system_instruction_text()]] - `calls` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports` [EXTRACTED]
 - [[test_gemini_basic_text_request()]] - `calls` [EXTRACTED]
 - [[test_gemini_generation_config_top_p_and_stop_sequences()]] - `calls` [EXTRACTED]
 - [[test_gemini_missing_role_defaults_to_user()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[test_gemini_role_mapping_model_to_assistant()]] - `calls` [EXTRACTED]
 - [[test_gemini_system_instruction_snake_case_and_string()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/test_gemini_openai_translatorpy

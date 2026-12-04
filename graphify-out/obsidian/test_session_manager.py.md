@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Community 148"
+community: "test_session_manager.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/test_session_managerpy
 ---
 
 # test_session_manager.py
@@ -17,7 +17,7 @@ tags:
 - [[TestConversationHistory]] - `contains` [EXTRACTED]
 - [[TestInputValidation]] - `contains` [EXTRACTED]
 - [[TestMultiBotIsolation]] - `contains` [EXTRACTED]
-- [[TestSerialization_2]] - `contains` [EXTRACTED]
+- [[TestSerialization_1]] - `contains` [EXTRACTED]
 - [[TestSessionContext]] - `contains` [EXTRACTED]
 - [[TestSessionIsolation]] - `contains` [EXTRACTED]
 - [[TestSystemPromptReanchoring]] - `contains` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[Tests for gatewaysecuritysession_manager.py — session isolation and security.]] - `rationale_for` [EXTRACTED]
 - [[UserSession]] - `imports` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
-- [[mgr()_2]] - `contains` [EXTRACTED]
+- [[mgr()_1]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

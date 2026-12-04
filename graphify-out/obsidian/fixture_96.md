@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 18"
+community: "A2APeerTestDouble"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/A2APeerTestDouble
 ---
 
 # fixture
 
 ## Connections
-- [[client()_15]] - `references` [EXTRACTED]
+- [[test_double_peer()]] - `references` [EXTRACTED]
+- [[trust_manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble

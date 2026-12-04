@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "Community 2"
+community: "SSHConfig"
 location: "L47"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_2
+  - graphify/EXTRACTED
+  - community/SSHConfig
 ---
 
 # proxy()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[SSHConfig]] - `uses` [INFERRED]
 - [[SSHProxy]] - `uses` [INFERRED]
-- [[fixture_61]] - `references` [EXTRACTED]
+- [[fixture_117]] - `references` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/SSHConfig

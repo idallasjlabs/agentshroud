@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 359"
+community: "EgressApprovalQueue"
 location: "L239"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_359
+  - community/EgressApprovalQueue
 ---
 
 # Assess risk level for a domain/port combination. Returns: RiskLevel.GREEN:…
 
 ## Connections
-- [[.assess_risk()]] - `rationale_for` [EXTRACTED]
+- [[dot-assess_risk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_359
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

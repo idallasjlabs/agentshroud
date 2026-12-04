@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 67"
+community: "TestInfoLeakage"
 location: "L384"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/TestInfoLeakage
 ---
 
 # Test that errors don't leak sensitive information.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestInfoLeakage]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/TestInfoLeakage

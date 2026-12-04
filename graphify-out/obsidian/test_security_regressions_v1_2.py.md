@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 347"
+community: "test_security_regressions_v1_2.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/test_security_regressions_v1_2py
 ---
 
 # test_security_regressions_v1_2.py
@@ -26,10 +26,10 @@ tags:
 - [[session_manager()_2]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[smm()]] - `contains` [EXTRACTED]
-- [[tmp_workspace()_1]] - `contains` [EXTRACTED]
-- [[trust_manager()_1]] - `contains` [EXTRACTED]
+- [[smm()_1]] - `contains` [EXTRACTED]
+- [[tmp_workspace()_2]] - `contains` [EXTRACTED]
+- [[trust_manager()_2]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_347
+#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

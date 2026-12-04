@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 641"
+community: "Quality Assurance (SKILL)"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_641
+  - community/Quality_Assurance_SKILL
 ---
 
 # Incident Response (SKILL)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Production Safety Checklist (SKILL)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_641
+#graphify/document #graphify/INFERRED #community/Quality_Assurance_SKILL

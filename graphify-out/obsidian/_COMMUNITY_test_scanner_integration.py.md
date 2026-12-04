@@ -1,11 +1,11 @@
 ---
 type: community
-members: 59
+members: 60
 ---
 
 # test_scanner_integration.py
 
-**Members:** 59 nodes
+**Members:** 60 nodes
 
 ## Members
 - [[dot-test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
@@ -31,7 +31,8 @@ members: 59
 - [[dot-test_two_when_wazuh_running()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_zero_when_no_sbom_no_trivy()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_zero_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[Any_74]] - code
+- [[Any_34]] - code
+- [[Any_35]] - code
 - [[Score domain 10 Compliance Auditing (0-5). 0=not run, 2=has failures, 3=zero…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 12 Incident Response (0-5). 1=SOC exists, 2=Falco running,…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 1 Image Integrity (0-5). 1=SBOM exists, 2=Trivy ran, 3=zero…]] - rationale - gateway/security/scanner_integration.py
@@ -40,7 +41,7 @@ members: 59
 - [[Score domain 9 Logging & Monitoring (0-5). 1=SOC exists, 2=Wazuh running,…]] - rationale - gateway/security/scanner_integration.py
 - [[TestScoreComplianceAuditing_1]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreContainerHardening_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreImageIntegrity_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreImageIntegrity]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreIncidentResponse_1]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreLoggingMonitoring_1]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreNetworkSegmentation_1]] - code - gateway/tests/test_scanner_integration.py
@@ -76,18 +77,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_scanner_integration.py]]
-- 19 edges to [[_COMMUNITY_Any]]
-- 9 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
-- 8 edges to [[_COMMUNITY_get_trivy_image_summaries]]
-- 6 edges to [[_COMMUNITY_get_trivy_summary]]
-- 4 edges to [[_COMMUNITY_get_sbom]]
-- 4 edges to [[_COMMUNITY_get_wazuh_summary]]
+- 25 edges to [[_COMMUNITY_scanner_integration.py]]
+- 13 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 13 edges to [[_COMMUNITY_aggregate_results]]
+- 9 edges to [[_COMMUNITY_get_trivy_image_summaries]]
+- 8 edges to [[_COMMUNITY_get_trivy_summary]]
+- 8 edges to [[_COMMUNITY_TestComputeScorecard]]
+- 6 edges to [[_COMMUNITY__load_latest_json]]
+- 6 edges to [[_COMMUNITY_get_wazuh_summary]]
 - 2 edges to [[_COMMUNITY__score_secure_development]]
+- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
 
 ## Top bridge nodes
-- [[test_scanner_integration.py]] - degree 63, connects to 8 communities
-- [[_score_compliance_auditing()]] - degree 10, connects to 3 communities
-- [[_score_image_integrity()]] - degree 10, connects to 3 communities
+- [[test_scanner_integration.py]] - degree 63, connects to 9 communities
+- [[Any_34]] - degree 22, connects to 8 communities
 - [[_trivy_not_run()]] - degree 7, connects to 3 communities
-- [[_score_incident_response()]] - degree 9, connects to 2 communities
+- [[_score_compliance_auditing()]] - degree 10, connects to 2 communities
+- [[_score_image_integrity()]] - degree 10, connects to 2 communities

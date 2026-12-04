@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "Community 430"
+community: "A2APolicyEngine"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/A2APolicyEngine
 ---
 
 # test_a2a_integration.py
@@ -30,7 +30,7 @@ tags:
 - [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `contains` [EXTRACTED]
 - [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - `contains` [EXTRACTED]
 - [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `contains` [EXTRACTED]
-- [[trust_manager()_5]] - `contains` [EXTRACTED]
+- [[trust_manager()_3]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

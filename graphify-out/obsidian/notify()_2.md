@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_edge_oauth.py"
+source_file: "browser-extension/background.js"
 type: "code"
-community: "Community 3"
-location: "L57"
+community: "background.js"
+location: "L45"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_3
+  - graphify/EXTRACTED
+  - community/backgroundjs
 ---
 
 # notify()
 
 ## Connections
-- [[svc()_1]] - `indirect_call` [INFERRED]
+- [[background.js]] - `contains` [EXTRACTED]
+- [[clipPage()]] - `calls` [EXTRACTED]
+- [[forwardUrl()]] - `calls` [EXTRACTED]
+- [[reportResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/backgroundjs

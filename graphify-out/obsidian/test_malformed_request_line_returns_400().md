@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "Community 69"
+community: "HTTPConnectProxy"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/HTTPConnectProxy
 ---
 
 # test_malformed_request_line_returns_400()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_81]] - `references` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

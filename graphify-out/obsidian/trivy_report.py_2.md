@@ -1,25 +1,25 @@
 ---
-source_file: "gateway/security/trivy_report.py"
-type: "code"
-community: "Community 177"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/trivy_report.py.md"
+type: "document"
+community: "trivy_report.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/trivy_reportpy
 ---
 
 # trivy_report.py
 
 ## Connections
-- [[daily_cve_report.py]] - `imports_from` [EXTRACTED]
-- [[generate_summary()_1]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[parse_trivy_output()]] - `contains` [EXTRACTED]
-- [[run_trivy_scan()]] - `contains` [EXTRACTED]
-- [[save_report()]] - `contains` [EXTRACTED]
-- [[test_daily_cve_report.py]] - `imports_from` [EXTRACTED]
-- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_31]] - `contains` [EXTRACTED]
+- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_54]] - `contains` [EXTRACTED]
+- [[Purpose_188]] - `contains` [EXTRACTED]
+- [[Related_58]] - `contains` [EXTRACTED]
+- [[Responsibilities_58]] - `contains` [EXTRACTED]
+- [[Severity Order (for ranking)]] - `contains` [EXTRACTED]
+- [[Threat Model_29]] - `contains` [EXTRACTED]
+- [[trivy_report.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/document #graphify/EXTRACTED #community/trivy_reportpy

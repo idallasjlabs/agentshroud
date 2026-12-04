@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Troubleshooting
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Problem 1Password link shows only page shell]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Browser binaries not found]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Permission denied executing browser]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Skill not auto-discovered by bot]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Troubleshooting_3]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[1Password Authentication Failed]] - document - docs/setup/setup-guide.md
+- [[Container Unhealthy]] - document - docs/setup/setup-guide.md
+- [[Gmail Connection Issues]] - document - docs/setup/setup-guide.md
+- [[Performance Issues]] - document - docs/setup/setup-guide.md
+- [[Port Already in Use_2]] - document - docs/setup/setup-guide.md
+- [[Tests Failing]] - document - docs/setup/setup-guide.md
+- [[Troubleshooting_4]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Browser-Fetch Skill for 1Password Share Links]]
+- 1 edge to [[_COMMUNITY_AgentShroud Setup Guide]]
 
 ## Top bridge nodes
-- [[Troubleshooting_3]] - degree 5, connects to 1 community
+- [[Troubleshooting_4]] - degree 7, connects to 1 community

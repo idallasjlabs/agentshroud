@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/approval_queue/store.py"
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L47"
+community: "ingest_api/config.py"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/ingest_api/configpy
 ---
 
 # .initialize()
 
 ## Connections
-- [[ApprovalStore]] - `method` [EXTRACTED]
-- [[Open the database and create the schema. Idempotent a second call must not…]] - `rationale_for` [EXTRACTED]
+- [[dot-_schedule_timeout()]] - `calls` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[Initialize the store and restore pending items.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

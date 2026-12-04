@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "code"
-community: "Community 197"
+community: "test_collaborator_tracker.py"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/test_collaborator_trackerpy
 ---
 
 # log_file()
 
 ## Connections
-- [[fixture_87]] - `references` [EXTRACTED]
+- [[fixture_51]] - `references` [EXTRACTED]
 - [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy

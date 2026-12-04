@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/MiddlewareManager
 ---
 
 # Any
 
 ## Connections
-- [[.enforce()]] - `references` [EXTRACTED]
-- [[.evaluate()]] - `references` [EXTRACTED]
-- [[.from_dict()_8]] - `references` [EXTRACTED]
+- [[dot-_scan_for_canary()]] - `references` [EXTRACTED]
+- [[dot-get_status()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

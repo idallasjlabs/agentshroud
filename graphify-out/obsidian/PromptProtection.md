@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "Community 54"
+community: "MiddlewareManager"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/MiddlewareManager
 ---
 
 # PromptProtection
 
 ## Connections
-- [[.__init__()]] - `method` [EXTRACTED]
-- [[._calculate_similarity()]] - `method` [EXTRACTED]
-- [[._compile_detection_patterns()]] - `method` [EXTRACTED]
-- [[._load_protected_content()]] - `method` [EXTRACTED]
-- [[._redact_fuzzy_match()]] - `method` [EXTRACTED]
-- [[.add_protected_content()]] - `method` [EXTRACTED]
-- [[.get_protection_stats()]] - `method` [EXTRACTED]
-- [[.register_bot_hostnames()]] - `method` [EXTRACTED]
-- [[.scan_response()]] - `method` [EXTRACTED]
-- [[.test_disabled_protection()]] - `calls` [EXTRACTED]
-- [[.test_protected_content_loading()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_138]] - `method` [EXTRACTED]
+- [[dot-_calculate_similarity()]] - `method` [EXTRACTED]
+- [[dot-_compile_detection_patterns()]] - `method` [EXTRACTED]
+- [[dot-_load_protected_content()]] - `method` [EXTRACTED]
+- [[dot-_redact_fuzzy_match()]] - `method` [EXTRACTED]
+- [[dot-add_protected_content()]] - `method` [EXTRACTED]
+- [[dot-get_protection_stats()]] - `method` [EXTRACTED]
+- [[dot-register_bot_hostnames()]] - `method` [EXTRACTED]
+- [[dot-scan_response()_2]] - `method` [EXTRACTED]
+- [[dot-test_disabled_protection()]] - `calls` [EXTRACTED]
+- [[dot-test_protected_content_loading()]] - `calls` [EXTRACTED]
 - [[Main system prompt protection engine. Maintains fingerprints of sensitive…]] - `rationale_for` [EXTRACTED]
 - [[TestPromptProtection]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[prompt_protection()]] - `uses` [INFERRED]
 - [[prompt_protection.py]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[test_prompt_protection.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

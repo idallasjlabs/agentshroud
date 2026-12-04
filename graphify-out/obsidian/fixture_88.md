@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/MiddlewareManager
 ---
 
 # fixture
 
 ## Connections
-- [[canary_pipeline()]] - `references` [EXTRACTED]
-- [[healthy_forwarder()]] - `references` [EXTRACTED]
-- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
+- [[prompt_protection()]] - `references` [EXTRACTED]
+- [[sample_protected_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

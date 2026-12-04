@@ -1,31 +1,31 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "Community 2"
+community: "GatewayConfig"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # DataLedger
 
 ## Connections
-- [[.__init__()_92]] - `method` [EXTRACTED]
-- [[._hash_content()]] - `method` [EXTRACTED]
-- [[.close()_6]] - `method` [EXTRACTED]
-- [[.delete_entry()]] - `method` [EXTRACTED]
-- [[.disabled_client()]] - `calls` [EXTRACTED]
-- [[.enforce_retention()]] - `method` [EXTRACTED]
-- [[.get_entry()]] - `method` [EXTRACTED]
-- [[.get_stats()_7]] - `method` [EXTRACTED]
-- [[.initialize()]] - `method` [EXTRACTED]
-- [[.ledger()]] - `calls` [EXTRACTED]
-- [[.ledger()_1]] - `calls` [EXTRACTED]
-- [[.no_approval_client()]] - `calls` [EXTRACTED]
-- [[.query()]] - `method` [EXTRACTED]
-- [[.record()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_76]] - `method` [EXTRACTED]
+- [[dot-_hash_content()]] - `method` [EXTRACTED]
+- [[dot-close()_7]] - `method` [EXTRACTED]
+- [[dot-delete_entry()]] - `method` [EXTRACTED]
+- [[dot-disabled_client()]] - `calls` [EXTRACTED]
+- [[dot-enforce_retention()]] - `method` [EXTRACTED]
+- [[dot-get_entry()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_9]] - `method` [EXTRACTED]
+- [[dot-initialize()]] - `method` [EXTRACTED]
+- [[dot-ledger()]] - `calls` [EXTRACTED]
+- [[dot-ledger()_1]] - `calls` [EXTRACTED]
+- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[dot-query()]] - `method` [EXTRACTED]
+- [[dot-record()_1]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[Async SQLite-backed data ledger Records all content forwarded through the…]] - `rationale_for` [EXTRACTED]
 - [[LedgerConfig]] - `uses` [INFERRED]
@@ -35,12 +35,12 @@ tags:
 - [[TestFullPipelineLatency]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
+- [[client()_10]] - `uses` [INFERRED]
 - [[client()_11]] - `uses` [INFERRED]
-- [[client()_12]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[ledger()_1]] - `uses` [INFERRED]
 - [[ledger()_2]] - `uses` [INFERRED]
-- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[ledger()]] - `uses` [INFERRED]
+- [[ledger.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

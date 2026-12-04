@@ -1,22 +1,23 @@
 ---
-source_file: "gateway/tests/test_session_security.py"
+source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "Community 517"
-location: "L110"
+community: "WebProxy"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_517
+  - community/WebProxy
 ---
 
 # TestRateLimiting
 
 ## Connections
-- [[.test_different_ips_not_rate_limited()]] - `method` [EXTRACTED]
-- [[.test_rate_limit_exceeded()]] - `method` [EXTRACTED]
-- [[.test_rate_limit_resets_after_window()]] - `method` [EXTRACTED]
-- [[RateLimitExceeded]] - `uses` [INFERRED]
-- [[SessionManager]] - `uses` [INFERRED]
-- [[test_session_security.py]] - `contains` [EXTRACTED]
+- [[dot-test_different_domains_independent()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_blocks_excess()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limiter_reset()]] - `method` [EXTRACTED]
+- [[RateLimiter_1]] - `uses` [INFERRED]
+- [[WebProxy]] - `uses` [INFERRED]
+- [[WebProxyConfig]] - `uses` [INFERRED]
+- [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_517
+#graphify/code #graphify/EXTRACTED #community/WebProxy

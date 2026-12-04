@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 136"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/load_config
 ---
 
 # Enum
 
 ## Connections
-- [[MockEgressChannel]] - `inherits` [EXTRACTED]
-- [[MockThreatLevel]] - `inherits` [EXTRACTED]
-- [[test_web_proxy_security.py]] - `imports_from` [EXTRACTED]
+- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
+- [[mcp_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/load_config

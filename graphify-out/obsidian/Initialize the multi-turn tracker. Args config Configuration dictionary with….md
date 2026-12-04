@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 544"
+community: "MultiTurnTracker"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/MultiTurnTracker
 ---
 
 # Initialize the multi-turn tracker. Args: config: Configuration dictionary with…
 
 ## Connections
-- [[.__init__()_159]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_182]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/MultiTurnTracker

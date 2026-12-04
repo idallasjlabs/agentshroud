@@ -1,13 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2416"
+community: "mcp_oauth_preflight.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2416
+  - community/mcp_oauth_preflightpy
 ---
 
 # BaseHTTPRequestHandler
 
-#graphify/code #graphify/EXTRACTED #community/Community_2416
+## Connections
+- [[_CallbackHandler]] - `inherits` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/mcp_oauth_preflightpy

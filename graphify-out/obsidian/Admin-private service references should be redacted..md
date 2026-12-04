@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2207"
+community: "TestOutboundInfoFilter"
 location: "L251"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2207
+  - community/TestOutboundInfoFilter
 ---
 
 # Admin-private service references should be redacted.
 
 ## Connections
-- [[.test_admin_private_service_data_redacted()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_admin_private_service_data_redacted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2207
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_a2a_policy.py"
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "A2APolicyEngine"
-location: "L332"
+community: "ingest_api/config.py"
+location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/ingest_api/configpy
 ---
 
 # .wait_for_decision()
 
 ## Connections
-- [[_StubApprovalQueue]] - `method` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[Wait for an approval decision. Returns True if approved, False if deniedtimed…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 49"
+community: "soc/models.py"
 location: "L39"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_49
+  - graphify/EXTRACTED
+  - community/soc/modelspy
 ---
 
 # ServiceStatus
 
 ## Connections
-- [[Enum_33]] - `inherits` [EXTRACTED]
+- [[Enum_27]] - `inherits` [EXTRACTED]
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[TestDescribeService]] - `uses` [INFERRED]
 - [[TestListServices]] - `uses` [INFERRED]
@@ -23,10 +23,10 @@ tags:
 - [[_engine_status_to_service_status()]] - `uses` [INFERRED]
 - [[services.py]] - `imports` [EXTRACTED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_21]] - `inherits` [EXTRACTED]
+- [[str_13]] - `inherits` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 - [[test_soc_services.py]] - `imports` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

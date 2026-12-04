@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "rationale"
-community: "Community 97"
+community: "WebProxy"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/WebProxy
 ---
 
 # Tests for Web Proxy — comprehensive security tests. Covers: URL…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_web_proxy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/WebProxy

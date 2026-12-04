@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "rationale"
-community: "Community 292"
+community: "migrate-cve-registry-ghsa.py"
 location: "L203"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # Match a single registry *entry* to at most one advisory, honestly. Returns a…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[match_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_292
+#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

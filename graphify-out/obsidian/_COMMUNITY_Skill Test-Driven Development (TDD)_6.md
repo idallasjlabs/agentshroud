@@ -8,17 +8,17 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_52]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Anti-Patterns to Flag_61]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Core Discipline Red → Green → Refactor_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Glue Job Logic  →  test transformations outside Spark_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Python  Boto3  AWS  →  `moto`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Role_227]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Rules_54]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Role_286]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Rules_65]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Skill Test-Driven Development (TDD)_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Stack-Specific Testing Patterns_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Step Function Input Validation_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
-- [[Test Structure_8]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Test Structure_15]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[Zabbix API  →  `unittest.mock`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 - [[hermesskillsi-tddSKILL]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 

@@ -17,7 +17,7 @@ members: 14
 - [[TestDeterministicPresidioInit]] - code - gateway/tests/test_differential_pii_detector.py
 - [[The default-model auto-download path must never be taken. If Presidio is ever…]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[When the pinned model loads, Presidio is built with an explicit ``nlp_engine``…]] - rationale - gateway/tests/test_differential_pii_detector.py
-- [[__init__()_1]] - code - gateway/tests/test_differential_pii_detector.py
+- [[__init__()_26]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_fake_analyzer()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_no_model()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_spy()]] - code - gateway/tests/test_differential_pii_detector.py

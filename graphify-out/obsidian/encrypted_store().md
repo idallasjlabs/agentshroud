@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 276"
+community: "PIIConfig"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_276
+  - graphify/EXTRACTED
+  - community/PIIConfig
 ---
 
 # encrypted_store()
 
 ## Connections
 - [[EncryptedStore]] - `uses` [INFERRED]
-- [[fixture_78]] - `references` [EXTRACTED]
+- [[fixture_3]] - `references` [EXTRACTED]
 - [[t_encrypt()]] - `indirect_call` [INFERRED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

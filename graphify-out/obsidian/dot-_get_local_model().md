@@ -16,6 +16,6 @@ tags:
 - [[dot-_failover_request()]] - `calls` [EXTRACTED]
 - [[dot-proxy_messages()]] - `calls` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LLMProxy

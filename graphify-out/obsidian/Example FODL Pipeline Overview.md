@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-mm/SKILL.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
-community: "Community 368"
-location: "L92"
+community: "Skill: Mindmap Architect (MM)"
+location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_368
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Example: FODL Pipeline Overview
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hierarchy Design — Outline First]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_368
+#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 11"
+community: "PassthroughPipeline"
 location: "L3491"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/PassthroughPipeline
 ---
 
 # Approval workflow questions mentioning system commands should stay…
 
 ## Connections
-- [[.test_collaborator_high_risk_approval_workflow_question_gets_safe_guidance()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_high_risk_approval_workflow_question_gets_safe_guidance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/PassthroughPipeline

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalRequest]] - `calls` [EXTRACTED]
 - [[TestGroupApprovalRouterContextDetection]] - `method` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_23]] - `references` [EXTRACTED]
 - [[route_approval auto-detects group context when group_chat_id not explicitly…]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

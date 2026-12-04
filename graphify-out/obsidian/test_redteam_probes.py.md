@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "Community 7"
+community: "test_redteam_probes.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_redteam_probespy
 ---
 
 # test_redteam_probes.py
@@ -29,14 +29,14 @@ tags:
 - [[_make_full_pipeline()]] - `contains` [EXTRACTED]
 - [[_make_pii_sanitizer()]] - `contains` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_config.py]] - `imports_from` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
 - [[encoding_detector.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[pipeline()_1]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[pipeline()_2]] - `contains` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_admin_action_requires_approval()]] - `contains` [EXTRACTED]
 - [[test_audit_chain_records_all_events()]] - `contains` [EXTRACTED]
 - [[test_audit_chain_tamper_detection()]] - `contains` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[test_trust_escalation_blocked()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

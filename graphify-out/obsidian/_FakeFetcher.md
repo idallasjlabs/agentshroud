@@ -1,21 +1,26 @@
 ---
-source_file: "gateway/tests/test_intel_endpoint.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 393"
-location: "L28"
+community: "test_citation_verifier.py"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_393
+  - community/test_citation_verifierpy
 ---
 
 # _FakeFetcher
 
 ## Connections
-- [[.__call__()_14]] - `method` [EXTRACTED]
-- [[.__init__()_178]] - `method` [EXTRACTED]
+- [[dot-__call__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_21]] - `method` [EXTRACTED]
+- [[dot-_verifier()]] - `calls` [EXTRACTED]
+- [[dot-_verifier()_1]] - `calls` [EXTRACTED]
+- [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - `calls` [EXTRACTED]
+- [[dot-test_ssrf_unsafe_urls_rejected_before_fetch()]] - `calls` [EXTRACTED]
+- [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - `rationale_for` [EXTRACTED]
 - [[FetchOutcome]] - `uses` [INFERRED]
-- [[_inject_fetcher()]] - `calls` [EXTRACTED]
-- [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
+- [[test_citation_verifier.py]] - `contains` [EXTRACTED]
+- [[test_default_allowlist_uses_permanent_egress_domains()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_393
+#graphify/code #graphify/EXTRACTED #community/test_citation_verifierpy

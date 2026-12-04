@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "code"
-community: "Community 63"
+community: "chatbot/main.py"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/chatbot/mainpy
 ---
 
 # lifespan()
@@ -19,4 +19,4 @@ tags:
 - [[chatbotmain.py]] - `contains` [EXTRACTED]
 - [[load_persona_files()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

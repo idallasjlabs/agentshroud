@@ -1,11 +1,11 @@
 ---
 source_file: "branding/logo.png"
 type: "image"
-community: "Community 1364"
+community: "AgentShroud Primary Logo"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/Community_1364
+  - community/AgentShroud_Primary_Logo
 ---
 
 # AgentShroud Primary Logo
@@ -17,4 +17,4 @@ tags:
 - [[AgentShroud MerchandiseStationery Mockup]] - `conceptually_related_to` [INFERRED]
 - [[brandingREADME]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/INFERRED #community/Community_1364
+#graphify/image #graphify/INFERRED #community/AgentShroud_Primary_Logo

@@ -17,6 +17,6 @@ tags:
 - [[_fake_ingest()_3]] - `contains` [EXTRACTED]
 - [[_fake_ingest()_1]] - `indirect_call` [INFERRED]
 - [[_sleep_then_cancel()]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_sleep

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 58"
+community: "ToolACLEnforcer"
 location: "L595"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/ToolACLEnforcer
 ---
 
 # Return True if the user is within rate limits for the given tool. Side-effect:…
 
 ## Connections
-- [[.check_tool_rate_limit()]] - `rationale_for` [EXTRACTED]
+- [[dot-check_tool_rate_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_58
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

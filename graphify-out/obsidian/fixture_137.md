@@ -1,19 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 10"
+community: "TestContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/TestContextGuard
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_4]] - `references` [EXTRACTED]
-- [[strict_config()_3]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
+- [[dot-sandbox()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
+- [[dot-store()]] - `references` [EXTRACTED]
+- [[dot-token_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/TestContextGuard

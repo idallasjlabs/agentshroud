@@ -1,11 +1,11 @@
 ---
 type: community
-members: 97
+members: 98
 ---
 
 # _engine
 
-**Members:** 97 nodes
+**Members:** 98 nodes
 
 ## Members
 - [[dot-test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
@@ -33,7 +33,6 @@ members: 97
 - [[dot-test_invalid_mode_rejected()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_invalid_service_name_rejected()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_invalid_token_closes_4003()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_invalid_token_raises_401()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_killswitch_action_default_unconfirmed()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_master_token_rejected_4003()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_missing_token_closes_4001()]] - code - gateway/tests/test_web_api_coverage.py
@@ -43,8 +42,10 @@ members: 97
 - [[dot-test_report_with_healthy_runtime()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_report_with_unhealthy_runtime_falls_back_to_docker()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_requires_confirmation()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_resolves_hermes_to_the_real_renamed_container()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_restart_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_restart_service_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_restart_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_rollback_agentshroud_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_rollback_agentshroud_success()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_rollback_bot()]] - code - gateway/tests/test_web_api_coverage.py
@@ -56,8 +57,9 @@ members: 97
 - [[dot-test_status_runtime_failure_degrades_gracefully()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_status_with_running_and_stopped_containers()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_stop_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_stop_service_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_stop_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_streams_logs_then_cleans_up_on_disconnect()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_update_history_git_failure_returns_empty()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_update_history_returns_commits()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_upgrade_bot_failure_reports_error_step()]] - code - gateway/tests/test_web_api_coverage.py
@@ -67,18 +69,16 @@ members: 97
 - [[dot-test_upgrade_skip_tests_skips_test_step()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_upgrade_success_with_tests_and_security_review()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_upgrade_test_failure_triggers_rollback()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_valid_token_authenticates()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_validate_is_single_use()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_validate_rejects_empty_and_unprefixed()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_validate_rejects_expired_token()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_validate_rejects_unknown_token()]] - code - gateway/tests/test_web_api_coverage.py
 - [[Build a subprocess.run double that simulates the upgrade git flow.]] - rationale - gateway/tests/test_web_api_coverage.py
 - [[Coverage tests for gatewaywebapi.py (management REST API). Exercises auth,…]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[HTTPAuthorizationCredentials]] - code
 - [[KillSwitchAction]] - code - gateway/web/api.py
-- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
+- [[Resolve the real Docker container name for a given bot_id — from…]] - rationale - gateway/web/api.py
 - [[Restore AGENTSHROUD_MODE, revert task, and WS token registry per test.]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[SimpleNamespace]] - code
+- [[SimpleNamespace_1]] - code
 - [[TestAgentshroudUpdates]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestBotUpdates]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestDefaultBotDockerfile]] - code - gateway/tests/test_web_api_coverage.py
@@ -88,7 +88,7 @@ members: 97
 - [[TestMgmtWsTokens]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestOpenclawAliases]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestRebuild]] - code - gateway/tests/test_web_api_coverage.py
-- [[TestRequireAuth]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestResolveBotContainer]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestSecurityReport]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestServiceControl]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestStatus_1]] - code - gateway/tests/test_web_api_coverage.py
@@ -99,11 +99,12 @@ members: 97
 - [[_fake_ws()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_gitless_run()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_module_state_guard()]] - code - gateway/tests/test_web_api_coverage.py
-- [[client()_7]] - code - gateway/tests/test_web_api_coverage.py
+- [[_resolve_bot_container must use BotConfig.resolved_container_name, not a…]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[_resolve_bot_container()]] - code - gateway/web/api.py
+- [[client()_12]] - code - gateway/tests/test_web_api_coverage.py
 - [[fake_run()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[fake_run()_2]] - code - gateway/tests/test_web_api_coverage.py
-- [[fixture_32]] - code
-- [[require_auth()]] - code - gateway/web/api.py
+- [[fixture_63]] - code
 - [[test_web_api_coverage.py]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
@@ -114,26 +115,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_api.py]]
+- 10 edges to [[_COMMUNITY_api.py]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
-- 2 edges to [[_COMMUNITY__resolve_bot_container]]
+- 2 edges to [[_COMMUNITY_test_runtime_engines.py]]
 - 2 edges to [[_COMMUNITY_ModeRequest]]
 - 1 edge to [[_COMMUNITY_TestConfig]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_test_security.py]]
-- 1 edge to [[_COMMUNITY_test_intel_endpoint.py]]
-- 1 edge to [[_COMMUNITY_test_key_rotation.py]]
-- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-- 1 edge to [[_COMMUNITY_patch]]
-- 1 edge to [[_COMMUNITY_test_skill_guard.py]]
-- 1 edge to [[_COMMUNITY_dot-from_source]]
-- 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 1 edge to [[_COMMUNITY_management.py]]
+- 1 edge to [[_COMMUNITY_load_config]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[require_auth()]] - degree 16, connects to 11 communities
 - [[test_web_api_coverage.py]] - degree 32, connects to 5 communities
+- [[_resolve_bot_container()]] - degree 9, connects to 2 communities
 - [[TestAgentshroudUpdates]] - degree 13, connects to 1 community
 - [[_fake_ws()]] - degree 8, connects to 1 community
 - [[KillSwitchAction]] - degree 6, connects to 1 community

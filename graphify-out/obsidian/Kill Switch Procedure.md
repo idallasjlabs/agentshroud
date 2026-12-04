@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Kill Switch Procedure.md"
 type: "document"
-community: "Community 1011"
+community: "Kill Switch Procedure"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1011
+  - community/Kill_Switch_Procedure
 ---
 
 # Kill Switch Procedure
@@ -20,7 +20,7 @@ tags:
 - [[Method 3 Script]] - `contains` [EXTRACTED]
 - [[Method 4 Docker Direct (Last Resort)]] - `contains` [EXTRACTED]
 - [[Post-Kill Switch Procedure]] - `contains` [EXTRACTED]
-- [[Related Notes_14]] - `contains` [EXTRACTED]
+- [[Related Notes_4]] - `contains` [EXTRACTED]
 - [[When to Use]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1011
+#graphify/document #graphify/EXTRACTED #community/Kill_Switch_Procedure

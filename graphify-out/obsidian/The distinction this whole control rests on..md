@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "Community 274"
+community: "WebContentScanner"
 location: "L97"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/WebContentScanner
 ---
 
 # The distinction this whole control rests on.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_274
+#graphify/rationale #graphify/EXTRACTED #community/WebContentScanner

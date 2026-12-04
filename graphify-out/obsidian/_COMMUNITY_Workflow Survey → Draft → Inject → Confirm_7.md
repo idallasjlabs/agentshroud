@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Role_226]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Rules_53]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Trigger_8]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_7]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
-- [[hermesskillsi-session-promptSKILL]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
+- [[Re-injection Command (for reference)_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Role_288]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Rules_66]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 1 — Survey the Repo_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 2 — Answer Six Questions_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 3 — Write SESSION_PROMPT_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 4 — Write the File_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 5 — Inject into All Three LLMs_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 6 — Confirm_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Trigger_9]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Workflow Survey → Draft → Inject → Confirm_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[openclawskillsi-session-promptSKILL]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

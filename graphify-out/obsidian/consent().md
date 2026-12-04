@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 24"
+community: "test_edge_service_routes.py"
 location: "L321"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_24
+  - graphify/EXTRACTED
+  - community/test_edge_service_routespy
 ---
 
 # consent()
@@ -15,4 +15,4 @@ tags:
 - [[_consent_routes()]] - `indirect_call` [INFERRED]
 - [[render()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

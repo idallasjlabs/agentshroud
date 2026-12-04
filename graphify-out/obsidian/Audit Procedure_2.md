@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/sec-defense.md"
+source_file: ".agents/skills/sec-defense/SKILL.md"
 type: "document"
-community: "Community 843"
-location: "L33"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_843
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Audit Procedure
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 Configuration Audit_2]] - `contains` [EXTRACTED]
 - [[Phase 5 Steve Hay's Specific Probes_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_843
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "Community 0"
+community: "ApprovalRequest"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ApprovalRequest
 ---
 
 # decide()
 
 ## Connections
-- [[.test_concurrent_submit_and_decide()]] - `contains` [EXTRACTED]
+- [[dot-test_concurrent_submit_and_decide()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "FileSandbox"
-location: "L78"
+community: "TestFileSandbox"
+location: "L583"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/TestFileSandbox
 ---
 
 # .test_monitor_mode_allows_everything()
 
 ## Connections
-- [[Even blocked paths are allowed in monitor mode (just flagged).]] - `rationale_for` [EXTRACTED]
-- [[FileSandbox]] - `calls` [EXTRACTED]
-- [[FileSandboxConfig]] - `calls` [EXTRACTED]
-- [[TestNormalFileOperations]] - `method` [EXTRACTED]
+- [[Monitor mode flags but allows — verify difference from enforce.]] - `rationale_for` [EXTRACTED]
+- [[TestFileSandbox]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

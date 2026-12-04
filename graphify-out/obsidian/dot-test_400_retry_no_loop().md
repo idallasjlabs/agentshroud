@@ -12,11 +12,11 @@ tags:
 # .test_400_retry_no_loop()
 
 ## Connections
-- [[dot-_make_proxy()_4]] - `calls` [EXTRACTED]
+- [[dot-_make_proxy()_2]] - `calls` [EXTRACTED]
 - [[Persistent 400 returns the error after exactly one retry (no infinite loop).]] - `rationale_for` [EXTRACTED]
 - [[TestTelegram400Retry]] - `method` [EXTRACTED]
 - [[_fake_urlopen()]] - `contains` [EXTRACTED]
 - [[_fake_urlopen()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTelegram400Retry

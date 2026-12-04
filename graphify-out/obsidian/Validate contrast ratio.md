@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/i-bs/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Community 638"
-location: "L90"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_638
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # Validate contrast ratio
 
 ## Connections
-- [[.agentsskillsi-bsSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-bs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_638
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

@@ -8,7 +8,7 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_isolation.py
+- [[dot-test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_isolation.py
 - [[dot-test_group_b_write_invisible_from_group_a()]] - code - gateway/tests/test_group_isolation.py
 - [[dot-test_group_id_uses_group_prefix_namespace()]] - code - gateway/tests/test_group_isolation.py
 - [[dot-test_group_memory_physically_isolated()]] - code - gateway/tests/test_group_isolation.py
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_UserSessionManager]]
+- 1 edge to [[_COMMUNITY_SharedMemoryManager]]
 
 ## Top bridge nodes
 - [[TestGroupMemoryNamespaceIsolation]] - degree 7, connects to 1 community

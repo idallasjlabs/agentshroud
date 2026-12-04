@@ -26,8 +26,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
-- 1 edge to [[_COMMUNITY_test_credential_injector.py]]
 - 1 edge to [[_COMMUNITY_CredentialInjector]]
+- 1 edge to [[_COMMUNITY_test_credential_injector.py]]
 
 ## Top bridge nodes
 - [[TestLeakDetection]] - degree 10, connects to 3 communities

@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 97"
-location: "L34"
+community: "test_mcp_proxy.py"
+location: "L80"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_97
+  - graphify/INFERRED
+  - community/test_mcp_proxypy
 ---
 
 # proxy()
 
 ## Connections
-- [[WebProxy]] - `uses` [INFERRED]
-- [[fixture_111]] - `references` [EXTRACTED]
-- [[test_web_proxy.py]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy]] - `uses` [INFERRED]
+- [[fixture_134]] - `references` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/INFERRED #community/test_mcp_proxypy

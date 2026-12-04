@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "Community 619"
+community: "EgressFilterConfig"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_619
+  - community/EgressFilterConfig
 ---
 
 # Test basic allowlist functionality.
 
 ## Connections
-- [[.test_effective_allowlist_basic()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_effective_allowlist_basic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_619
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

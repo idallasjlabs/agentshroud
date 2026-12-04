@@ -1,24 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md"
 type: "document"
-community: "Community 861"
-location: "L10"
+community: "mcp_inspector.py"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_861
+  - community/mcp_inspectorpy
 ---
 
-# mcp_inspector.py
+# mcp_inspector.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_7]] - `contains` [EXTRACTED]
-- [[Detection Patterns]] - `contains` [EXTRACTED]
-- [[Function Details_15]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_17]] - `contains` [EXTRACTED]
-- [[Purpose_18]] - `contains` [EXTRACTED]
-- [[Related_17]] - `contains` [EXTRACTED]
-- [[Responsibilities_17]] - `contains` [EXTRACTED]
-- [[mcp_inspector.py]] - `contains` [EXTRACTED]
+- [[mcp_inspector.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_861
+#graphify/document #graphify/EXTRACTED #community/mcp_inspectorpy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "ManifestEntry"
+community: ".from_source"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ManifestEntry
+  - community/from_source
 ---
 
 # .test_hash_changes_when_content_changes()
 
 ## Connections
 - [[dot-from_file()]] - `calls` [EXTRACTED]
-- [[Path_74]] - `references` [EXTRACTED]
+- [[Path_77]] - `references` [EXTRACTED]
 - [[TestManifestEntry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ManifestEntry
+#graphify/code #graphify/EXTRACTED #community/from_source

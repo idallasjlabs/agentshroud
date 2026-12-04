@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 14"
+community: "TestConfigValidation"
 location: "L358"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/TestConfigValidation
 ---
 
 # Startup/shutdown notifications should use minimal, non-identifying text.
 
 ## Connections
-- [[.test_startup_notifications_use_minimal_message_format()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_startup_notifications_use_minimal_message_format()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

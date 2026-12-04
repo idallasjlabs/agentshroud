@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "api.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/apipy
 ---
 
 # api.py
@@ -51,7 +51,7 @@ tags:
 - [[get_competitive_intel_history()]] - `contains` [EXTRACTED]
 - [[get_config()]] - `contains` [EXTRACTED]
 - [[get_engine()]] - `imports` [EXTRACTED]
-- [[get_logs()_1]] - `contains` [EXTRACTED]
+- [[get_logs()]] - `contains` [EXTRACTED]
 - [[get_mode()]] - `contains` [EXTRACTED]
 - [[get_security_comparison()]] - `imports` [EXTRACTED]
 - [[get_status()]] - `contains` [EXTRACTED]
@@ -66,18 +66,19 @@ tags:
 - [[pydantic]] - `imports_from` [EXTRACTED]
 - [[rebuild()]] - `contains` [EXTRACTED]
 - [[require_auth()]] - `contains` [EXTRACTED]
-- [[restart_service()_2]] - `contains` [EXTRACTED]
+- [[restart_service()]] - `contains` [EXTRACTED]
 - [[rollback_agentshroud()]] - `contains` [EXTRACTED]
 - [[rollback_bot()]] - `contains` [EXTRACTED]
 - [[rollback_openclaw()]] - `contains` [EXTRACTED]
 - [[runtime__init__.py]] - `imports_from` [EXTRACTED]
 - [[runtimeconfig.py]] - `imports_from` [EXTRACTED]
-- [[security.py_2]] - `imports_from` [EXTRACTED]
+- [[secrets.py]] - `imports` [EXTRACTED]
+- [[security.py]] - `imports_from` [EXTRACTED]
 - [[security_report()]] - `contains` [EXTRACTED]
 - [[set_mode()]] - `contains` [EXTRACTED]
 - [[skills_reload()]] - `contains` [EXTRACTED]
-- [[start_service()_2]] - `contains` [EXTRACTED]
-- [[stop_service()_2]] - `contains` [EXTRACTED]
+- [[start_service()]] - `contains` [EXTRACTED]
+- [[stop_service()]] - `contains` [EXTRACTED]
 - [[submit_competitive_intel()]] - `contains` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `imports_from` [EXTRACTED]
 - [[test_observatory_mode.py]] - `imports_from` [EXTRACTED]
@@ -87,11 +88,11 @@ tags:
 - [[update_config()]] - `contains` [EXTRACTED]
 - [[update_history()]] - `contains` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `contains` [EXTRACTED]
-- [[upgrade_bot()_1]] - `contains` [EXTRACTED]
+- [[upgrade_bot()]] - `contains` [EXTRACTED]
 - [[upgrade_openclaw()]] - `contains` [EXTRACTED]
 - [[verify_token()]] - `imports` [EXTRACTED]
 - [[warn_missing_features()]] - `imports` [EXTRACTED]
 - [[ws_logs()]] - `contains` [EXTRACTED]
 - [[ws_updates()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/apipy

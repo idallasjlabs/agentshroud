@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Branding Specialist (BS)_1]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Purpose_135]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Related Skills_65]] - document - docker/config/openclaw/skills/i-bs/README.md
-- [[Usage_75]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Purpose_93]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Related Skills_57]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Usage_63]] - document - docker/config/openclaw/skills/i-bs/README.md
 - [[openclawskillsi-bsREADME]] - document - docker/config/openclaw/skills/i-bs/README.md
 
 ## Live Query (requires Dataview plugin)

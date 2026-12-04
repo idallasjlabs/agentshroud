@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 254"
-location: "L193"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L191"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Deliverables
@@ -17,4 +17,4 @@ tags:
 - [[Script Templates_1]] - `contains` [EXTRACTED]
 - [[Scripts (`.scripts`)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_254
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

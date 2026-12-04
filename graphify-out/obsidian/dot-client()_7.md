@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_api_contract.py"
+source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "TestOpenAPIContract"
-location: "L28"
+community: ".from_source"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOpenAPIContract
+  - community/from_source
 ---
 
 # .client()
 
 ## Connections
-- [[Create a FastAPI test client.]] - `rationale_for` [EXTRACTED]
-- [[TestOpenAPIContract]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_139]] - `references` [EXTRACTED]
+- [[Path_77]] - `references` [EXTRACTED]
+- [[TestClient_1]] - `references` [EXTRACTED]
+- [[TestSkillsReloadEndpoint]] - `method` [EXTRACTED]
+- [[fixture_140]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract
+#graphify/code #graphify/EXTRACTED #community/from_source

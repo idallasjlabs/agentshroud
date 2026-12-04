@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soak_status.py"
 type: "rationale"
-community: "Community 399"
+community: "classify"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_399
+  - community/classify
 ---
 
 # Tests for scripts/soak_status.py's classify() — the soak-period gate. This gate…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_soak_status.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_399
+#graphify/rationale #graphify/EXTRACTED #community/classify

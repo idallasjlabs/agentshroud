@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 128"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/serverpy
 ---
 
 # Enum
 
 ## Connections
-- [[RiskLevel_2]] - `inherits` [EXTRACTED]
-- [[hermesskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[_State]] - `inherits` [EXTRACTED]
+- [[server.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/serverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "rationale"
-community: "Community 190"
+community: "_write"
 location: "L209"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/_write
 ---
 
 # The per-host on switch lives in docker/.env, not in the tracked profile, so a…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEnableFromEnvironment]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_190
+#graphify/rationale #graphify/EXTRACTED #community/_write

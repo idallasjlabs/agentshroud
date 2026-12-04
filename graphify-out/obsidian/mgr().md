@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_delegation.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "Community 1100"
-location: "L24"
+community: "PermissionLevel"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1100
+  - community/PermissionLevel
 ---
 
 # mgr()
 
 ## Connections
-- [[DelegationManager]] - `uses` [INFERRED]
-- [[In-memory delegation manager (no disk IO).]] - `rationale_for` [EXTRACTED]
-- [[fixture_10]] - `references` [EXTRACTED]
-- [[test_delegation.py]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[fixture_29]] - `references` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1100
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

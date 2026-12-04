@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/agentshroud-bot.md"
 type: "document"
-community: "Community 799"
+community: "agentshroud-bot"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_799
+  - community/agentshroud-bot
 ---
 
 # agentshroud-bot
@@ -14,18 +14,18 @@ tags:
 ## Connections
 - [[Container Properties]] - `contains` [EXTRACTED]
 - [[Extra Hosts]] - `contains` [EXTRACTED]
-- [[Health Check]] - `contains` [EXTRACTED]
+- [[Health Check_1]] - `contains` [EXTRACTED]
 - [[Key Environment Variables]] - `contains` [EXTRACTED]
-- [[Logs]] - `contains` [EXTRACTED]
-- [[Network]] - `contains` [EXTRACTED]
+- [[Logs_2]] - `contains` [EXTRACTED]
+- [[Network_1]] - `contains` [EXTRACTED]
 - [[Ports]] - `contains` [EXTRACTED]
-- [[Related Notes_3]] - `contains` [EXTRACTED]
-- [[Resource Limits]] - `contains` [EXTRACTED]
-- [[Secrets]] - `contains` [EXTRACTED]
-- [[Security Hardening]] - `contains` [EXTRACTED]
-- [[Summary_1]] - `contains` [EXTRACTED]
-- [[Volumes]] - `contains` [EXTRACTED]
+- [[Related Notes_68]] - `contains` [EXTRACTED]
+- [[Resource Limits_1]] - `contains` [EXTRACTED]
+- [[Secrets_2]] - `contains` [EXTRACTED]
+- [[Security Hardening_2]] - `contains` [EXTRACTED]
+- [[Summary_38]] - `contains` [EXTRACTED]
+- [[Volumes_2]] - `contains` [EXTRACTED]
 - [[agentshroud-bot]] - `contains` [EXTRACTED]
 - [[tmpfs Mounts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_799
+#graphify/document #graphify/EXTRACTED #community/agentshroud-bot

@@ -1,28 +1,18 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
 type: "document"
-community: "Community 796"
-location: "L10"
+community: "dns_filter.py"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_796
+  - community/dns_filterpy
 ---
 
-# dns_filter.py
+# dns_filter.py.md
 
 ## Connections
-- [[Allowlist Behavior]] - `contains` [EXTRACTED]
-- [[Audit Log]] - `contains` [EXTRACTED]
-- [[Configuration (DNSFilterConfig)]] - `contains` [EXTRACTED]
-- [[Environment Variables_3]] - `contains` [EXTRACTED]
-- [[Function Details_12]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_14]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor_3]] - `contains` [EXTRACTED]
-- [[Purpose_15]] - `contains` [EXTRACTED]
-- [[Related_14]] - `contains` [EXTRACTED]
-- [[Responsibilities_14]] - `contains` [EXTRACTED]
-- [[Threat Model_5]] - `contains` [EXTRACTED]
-- [[dns_filter.py]] - `contains` [EXTRACTED]
+- [[Data Flow]] - `references` [EXTRACTED]
+- [[dns_filter.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_796
+#graphify/document #graphify/EXTRACTED #community/dns_filterpy

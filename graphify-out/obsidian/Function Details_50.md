@@ -1,25 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/resource_guard.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
 type: "document"
-community: "Community 707"
+community: "log_sanitizer.py"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_707
+  - community/log_sanitizerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[ResourceGuard.__init__(limits)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.add_alert_callback(callback)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.cleanup_temp_files(agent_id)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.get_usage_stats(agent_id)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - `contains` [EXTRACTED]
-- [[ResourceGuard.start_request_tracking(agent_id)]] - `contains` [EXTRACTED]
-- [[resource_guard.py_2]] - `contains` [EXTRACTED]
+- [[LogSanitizer._sanitize_text(text)]] - `contains` [EXTRACTED]
+- [[LogSanitizer.filter(record)]] - `contains` [EXTRACTED]
+- [[get_sanitizer_stats()]] - `contains` [EXTRACTED]
+- [[install_log_sanitizer()_1]] - `contains` [EXTRACTED]
+- [[log_sanitizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_707
+#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy

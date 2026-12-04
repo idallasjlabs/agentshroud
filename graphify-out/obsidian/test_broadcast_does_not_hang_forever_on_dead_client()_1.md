@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "Community 0"
+community: "ingest_api/config.py"
 location: "L544"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_0
+  - graphify/EXTRACTED
+  - community/ingest_api/configpy
 ---
 
 # test_broadcast_does_not_hang_forever_on_dead_client()
@@ -17,8 +17,8 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
 - [[_HangingWebSocket_1]] - `calls` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
+- [[asyncio_69]] - `references` [EXTRACTED]
 - [[broadcast() itself must bound its wait per-client, not just rely on callers…]] - `rationale_for` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

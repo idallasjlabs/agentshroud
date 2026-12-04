@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 171"
+community: "AgentShroud Security Architecture"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/AgentShroud_Security_Architecture
 ---
 
 # AgentShroud Security Architecture
@@ -27,9 +27,9 @@ tags:
 - [[Deployment Security]] - `contains` [EXTRACTED]
 - [[Docker Network Isolation (agentshroud-isolated)]] - `references` [EXTRACTED]
 - [[Encryption and Cryptographic Controls]] - `contains` [EXTRACTED]
-- [[Executive Summary_2]] - `contains` [EXTRACTED]
+- [[Executive Summary_4]] - `contains` [EXTRACTED]
 - [[For Open-Source Contributors]] - `contains` [EXTRACTED]
-- [[Kill Switch]] - `references` [EXTRACTED]
+- [[Kill Switch_1]] - `references` [EXTRACTED]
 - [[Limitations & Residual Risks]] - `contains` [EXTRACTED]
 - [[NFKC Normalization]] - `conceptually_related_to` [AMBIGUOUS]
 - [[PII (Personally Identifiable Information)]] - `references` [EXTRACTED]
@@ -38,11 +38,11 @@ tags:
 - [[Prompt Guard System (Module 25)]] - `references` [EXTRACTED]
 - [[Prompt Injection]] - `references` [EXTRACTED]
 - [[Prompt Injection Defense]] - `contains` [EXTRACTED]
-- [[Quick Reference_1]] - `contains` [EXTRACTED]
+- [[Quick Reference_3]] - `contains` [EXTRACTED]
 - [[Security Controls_2]] - `contains` [EXTRACTED]
 - [[Security Module Inventory]] - `contains` [EXTRACTED]
-- [[Threat Model_15]] - `references` [EXTRACTED]
+- [[Threat Model_1]] - `references` [EXTRACTED]
 - [[Trust Level]] - `references` [EXTRACTED]
 - [[security-architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

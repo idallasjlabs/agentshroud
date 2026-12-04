@@ -1,26 +1,26 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
 type: "document"
-community: "Community 745"
+community: "models.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_745
+  - community/modelspy
 ---
 
 # models.py
 
 ## Connections
-- [[Config Keys Read_1]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_1]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_1]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
+- [[Config Keys Read_3]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_5]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_3]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_19]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_4]] - `contains` [EXTRACTED]
 - [[Model Details]] - `contains` [EXTRACTED]
-- [[Purpose_1]] - `contains` [EXTRACTED]
-- [[Related_1]] - `contains` [EXTRACTED]
-- [[Responsibilities_1]] - `contains` [EXTRACTED]
+- [[Purpose_139]] - `contains` [EXTRACTED]
+- [[Related_23]] - `contains` [EXTRACTED]
+- [[Responsibilities_23]] - `contains` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_745
+#graphify/document #graphify/EXTRACTED #community/modelspy

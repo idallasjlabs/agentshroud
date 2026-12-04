@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 517"
+community: "test_redteam_probes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_517
+  - community/test_redteam_probespy
 ---
 
 # fixture
 
 ## Connections
-- [[.manager()_1]] - `references` [EXTRACTED]
-- [[manager()_3]] - `references` [EXTRACTED]
+- [[pipeline()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_517
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

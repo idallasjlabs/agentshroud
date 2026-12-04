@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2608"
+community: "SSRF (Server-Side Request Forgery)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2608
+  - community/SSRF_Server-Side_Request_Forgery
 ---
 
 # SSRF (Server-Side Request Forgery)
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2608
+#graphify/concept #graphify/EXTRACTED #community/SSRF_Server-Side_Request_Forgery

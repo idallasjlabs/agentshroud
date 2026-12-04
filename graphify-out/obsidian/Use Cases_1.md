@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/SKILL.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 1621"
-location: "L12"
+community: "0. AWS API MCP Server (Official)"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1621
+  - community/0_AWS_API_MCP_Server_Official
 ---
 
 # Use Cases
 
 ## Connections
-- [[Browser Fetch Skill]] - `contains` [EXTRACTED]
+- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1621
+#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official

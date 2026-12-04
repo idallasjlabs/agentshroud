@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "Community 344"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/ResourceGuard
 ---
 
 # resource_guard.py
@@ -18,10 +18,10 @@ tags:
 - [[ResourceUsage]] - `contains` [EXTRACTED]
 - [[VRAMHeadroomError]] - `contains` [EXTRACTED]
 - [[get_resource_guard()]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[setup_resource_guard()]] - `contains` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `imports_from` [EXTRACTED]
 - [[test_resource_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 129"
+community: "pydantic.md"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/pydanticmd
 ---
 
 # Exception
 
 ## Connections
-- [[SecurityError_2]] - `inherits` [EXTRACTED]
+- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/pydanticmd

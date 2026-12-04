@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 1582"
+community: "soc/router.py"
 location: "L3266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1582
+  - community/soc/routerpy
 ---
 
 # _minimal_dashboard_html()
@@ -17,4 +17,4 @@ tags:
 - [[soc_dashboard()]] - `calls` [EXTRACTED]
 - [[test_minimal_dashboard_html_contents()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1582
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

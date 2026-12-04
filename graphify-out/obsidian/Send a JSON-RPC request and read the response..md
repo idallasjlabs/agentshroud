@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 299"
+community: "MCPServerConfig"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/MCPServerConfig
 ---
 
 # Send a JSON-RPC request and read the response.
 
 ## Connections
-- [[.send_request()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-send_request()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_299
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

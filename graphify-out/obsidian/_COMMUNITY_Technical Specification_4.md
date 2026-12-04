@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-ompagentsapollo]] - document - .omp/agents/apollo.md
-- [[API Call Structure_4]] - document - .omp/agents/apollo.md
-- [[Apollo — Audio Systems Producer_4]] - document - .omp/agents/apollo.md
-- [[Audio Quality Settings_4]] - document - .omp/agents/apollo.md
-- [[Error Handling_5]] - document - .omp/agents/apollo.md
-- [[Input Requirements_8]] - document - .omp/agents/apollo.md
-- [[Output_4]] - document - .omp/agents/apollo.md
-- [[Primary API Text-to-Dialogue_4]] - document - .omp/agents/apollo.md
-- [[Quality Checklist_8]] - document - .omp/agents/apollo.md
-- [[Quick Mode Create Podcast API_4]] - document - .omp/agents/apollo.md
-- [[Role_32]] - document - .omp/agents/apollo.md
-- [[Script Parsing_4]] - document - .omp/agents/apollo.md
-- [[Technical Specification_4]] - document - .omp/agents/apollo.md
-- [[Voice Configuration_4]] - document - .omp/agents/apollo.md
+- [[API Call Structure_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Apollo — Audio Systems Producer_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Audio Quality Settings_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Error Handling_14]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Input Requirements_76]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Output_15]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Primary API Text-to-Dialogue_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Quality Checklist_68]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Quick Mode Create Podcast API_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Role_269]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Script Parsing_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Technical Specification_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[Voice Configuration_4]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[openclawskillsi-apolloSKILL]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +29,9 @@ members: 14
 TABLE source_file, type FROM #community/Technical_Specification
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Apollo — Audio Systems Producer_7]] - degree 7, connects to 1 community

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 23"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/test_mcp_proxypy
 ---
 
 # Enum
 
 ## Connections
-- [[RotationStatus]] - `inherits` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[FindingType]] - `inherits` [EXTRACTED]
+- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
+- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

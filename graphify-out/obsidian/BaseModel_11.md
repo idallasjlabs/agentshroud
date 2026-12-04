@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 229"
+community: "BotConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/BotConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[Citation]] - `inherits` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
-- [[CompetitorEntry]] - `inherits` [EXTRACTED]
+- [[BotConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_229
+#graphify/code #graphify/EXTRACTED #community/BotConfig

@@ -19,9 +19,9 @@ members: 15
 - [[A 0-byteempty stdout means the scan failed to produce output -- it must never…]] - rationale - gateway/tests/test_security_toolchain.py
 - [[Run a Trivy scan and return parsed results. Args target Scan target…]] - rationale - gateway/security/trivy_report.py
 - [[TestTrivyRun]] - code - gateway/tests/test_security_toolchain.py
-- [[patch_1]] - code
+- [[patch_6]] - code
 - [[returncode 0 = clean, 1 = vulns found (both expected); anything else means…]] - rationale - gateway/tests/test_security_toolchain.py
-- [[run_trivy_scan()]] - code - gateway/security/trivy_report.py
+- [[run_trivy_scan()_2]] - code - gateway/security/trivy_report.py
 - [[scan_type='image' is passed correctly to the trivy binary.]] - rationale - gateway/tests/test_security_toolchain.py
 
 ## Live Query (requires Dataview plugin)
@@ -32,14 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_parse_trivy_output]]
 - 3 edges to [[_COMMUNITY_PipelineAction]]
+- 3 edges to [[_COMMUNITY_parse_trivy_output]]
 - 2 edges to [[_COMMUNITY_test_security_toolchain.py]]
-- 1 edge to [[_COMMUNITY_asyncio_1]]
+- 1 edge to [[_COMMUNITY_asyncio_4]]
 - 1 edge to [[_COMMUNITY_daily_cve_report.py]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 
 ## Top bridge nodes
-- [[run_trivy_scan()]] - degree 17, connects to 6 communities
-- [[patch_1]] - degree 10, connects to 1 community
+- [[run_trivy_scan()_2]] - degree 17, connects to 6 communities
+- [[patch_6]] - degree 10, connects to 1 community
 - [[TestTrivyRun]] - degree 9, connects to 1 community

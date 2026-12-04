@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-pr.md"
+source_file: "docker/config/openclaw/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 1339"
-location: "L13"
+community: "Skill: Pull Request (PR) Generator"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1339
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Objective
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pull Request (PR) Generator_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1339
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

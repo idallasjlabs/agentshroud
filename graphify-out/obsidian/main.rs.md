@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 59"
+community: "main.rs"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/mainrs
 ---
 
 # main.rs
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AddResource]] - `contains` [EXTRACTED]
 - [[ApprovalAction]] - `contains` [EXTRACTED]
-- [[Cli]] - `contains` [EXTRACTED]
+- [[Cli_1]] - `contains` [EXTRACTED]
 - [[CollabMode]] - `contains` [EXTRACTED]
 - [[Commands_3]] - `contains` [EXTRACTED]
 - [[FakeTransport]] - `contains` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[RefCell]] - `imports_from` [EXTRACTED]
 - [[ReqwestTransport]] - `contains` [EXTRACTED]
 - [[Result]] - `imports_from` [EXTRACTED]
-- [[SclClient]] - `contains` [EXTRACTED]
+- [[SclClient_1]] - `contains` [EXTRACTED]
 - [[ServiceTarget]] - `contains` [EXTRACTED]
 - [[SetTarget]] - `contains` [EXTRACTED]
 - [[approvals_list_empty()]] - `contains` [EXTRACTED]
@@ -61,7 +61,7 @@ tags:
 - [[format_status()]] - `contains` [EXTRACTED]
 - [[format_status_handles_missing_fields()]] - `contains` [EXTRACTED]
 - [[json_str()]] - `contains` [EXTRACTED]
-- [[main()_38]] - `contains` [EXTRACTED]
+- [[main()_40]] - `contains` [EXTRACTED]
 - [[map_http_error()]] - `contains` [EXTRACTED]
 - [[map_http_error_401_message()]] - `contains` [EXTRACTED]
 - [[map_http_error_generic_status()]] - `contains` [EXTRACTED]
@@ -87,4 +87,4 @@ tags:
 - [[status_hits_correct_path()]] - `contains` [EXTRACTED]
 - [[status_parses_and_formats()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/mainrs

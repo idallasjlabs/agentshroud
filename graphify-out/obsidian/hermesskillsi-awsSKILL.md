@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 261"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # hermes/skills/i-aws/SKILL.md
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_261
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

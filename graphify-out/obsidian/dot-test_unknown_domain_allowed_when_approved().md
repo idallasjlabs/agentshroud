@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "asyncio"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/asyncio
 ---
 
 # .test_unknown_domain_allowed_when_approved()
@@ -15,8 +15,8 @@ tags:
 - [[FakeApprovalQueue]] - `calls` [INFERRED]
 - [[TestInteractiveApproval]] - `method` [EXTRACTED]
 - [[_make_filter()]] - `calls` [EXTRACTED]
-- [[asyncio_64]] - `references` [EXTRACTED]
+- [[asyncio_56]] - `references` [EXTRACTED]
 - [[get_pending_requests()_3]] - `contains` [EXTRACTED]
 - [[request_approval()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -12,7 +12,7 @@ tags:
 # .ensure_keys()
 
 ## Connections
-- [[dot-load_access_token()_1]] - `calls` [EXTRACTED]
+- [[dot-load_access_token()]] - `calls` [EXTRACTED]
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1325"
+community: "_write"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1325
+  - community/_write
 ---
 
 # fixture
 
 ## Connections
-- [[.approval_queue()]] - `references` [EXTRACTED]
-- [[.mock_app_state()]] - `references` [EXTRACTED]
-- [[.mock_auth()]] - `references` [EXTRACTED]
-- [[.temp_rules_file()]] - `references` [EXTRACTED]
+- [[_no_enable_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1325
+#graphify/code #graphify/EXTRACTED #community/_write

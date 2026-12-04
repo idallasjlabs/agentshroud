@@ -1,26 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 161"
+community: "test_us_ssn_regex_tightened.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/test_us_ssn_regex_tightenedpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_bot_isolation()]] - `references` [EXTRACTED]
-- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
-- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
-- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
-- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
-- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
-- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
-- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
-- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
-- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
-- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
+- [[test_cve_dense_report_body_preserved()]] - `references` [EXTRACTED]
+- [[test_cve_pattern_not_flagged_as_ssn()]] - `references` [EXTRACTED]
+- [[test_cve_with_five_digit_suffix_not_flagged()]] - `references` [EXTRACTED]
+- [[test_real_ssn_still_flagged()]] - `references` [EXTRACTED]
+- [[test_ssn_at_start_of_string_still_flagged()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy

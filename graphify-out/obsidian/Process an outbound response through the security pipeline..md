@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "Community 512"
+community: "AuditChain"
 location: "L1078"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_512
+  - community/AuditChain
 ---
 
 # Process an outbound response through the security pipeline.
 
 ## Connections
-- [[._process_outbound_core()]] - `rationale_for` [EXTRACTED]
+- [[dot-_process_outbound_core()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_512
+#graphify/rationale #graphify/EXTRACTED #community/AuditChain

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_clamav_pipeline.py"
+source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "Community 109"
-location: "L310"
+community: "_get_gmail_app_password"
+location: "L105"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_109
+  - graphify/EXTRACTED
+  - community/_get_gmail_app_password
 ---
 
 # fake_run()
 
 ## Connections
-- [[_run_capture()]] - `indirect_call` [INFERRED]
+- [[dot-test_falls_back_to_op_signin_when_account_add_fails()]] - `contains` [EXTRACTED]
+- [[_completed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/_get_gmail_app_password

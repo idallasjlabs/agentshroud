@@ -1,25 +1,26 @@
 ---
 type: community
-members: 32
+members: 34
 ---
 
 # TestFileSandbox
 
-**Members:** 32 nodes
+**Members:** 34 nodes
 
 ## Members
+- [[dot-monitor_sandbox()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_monitor_mode_allows_everything()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_staging_detection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_tmp_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
@@ -30,6 +31,7 @@ members: 32
 - [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
 - [[Detect data staging patterns.]] - rationale - gateway/tests/test_security_audit.py
 - [[Monitor mode flags but allows — verify difference from enforce.]] - rationale - gateway/tests/test_security_audit.py
+- [[Monitor-mode sandbox for comparison testing.]] - rationale - gateway/tests/test_security_audit.py
 - [[Reading from app should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[Reading from tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[Same path, different modes — enforce blocks, monitor allows.]] - rationale - gateway/tests/test_security_audit.py
@@ -49,8 +51,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_TestContextGuard]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 
 ## Top bridge nodes
-- [[TestFileSandbox]] - degree 24, connects to 2 communities
+- [[TestFileSandbox]] - degree 24, connects to 3 communities
+- [[dot-monitor_sandbox()]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/gemini-review.py"
 type: "rationale"
-community: "Community 1437"
+community: "gemini-review.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1437
+  - community/gemini-reviewpy
 ---
 
 # Lightweight Gemini API reviewer — no heavy CLI, just REST calls. Usage: echo…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gemini-review.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1437
+#graphify/rationale #graphify/EXTRACTED #community/gemini-reviewpy

@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-session-prompt.md"
+source_file: ".omp/agents/i-session-prompt.md"
 type: "document"
-community: "Community 988"
-location: "L116"
+community: "Workflow: Survey → Draft → Inject → Confirm"
+location: "L115"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_988
+  - community/Workflow_Survey__Draft__Inject__Confirm
 ---
 
 # Step 4 — Write the File
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflow Survey → Draft → Inject → Confirm_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_988
+#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

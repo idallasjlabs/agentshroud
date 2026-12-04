@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/runtime/apple_engine.py"
+source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "AppleContainerEngine"
-location: "L31"
+community: "PrivacyPolicyEnforcer"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/PrivacyPolicyEnforcer
 ---
 
 # .__init__()
 
 ## Connections
-- [[AppleContainerEngine]] - `method` [EXTRACTED]
+- [[dot-default()]] - `calls` [EXTRACTED]
+- [[PrivacyPolicy]] - `references` [EXTRACTED]
+- [[PrivacyPolicyEnforcer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

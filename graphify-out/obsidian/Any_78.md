@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 579"
+community: "EnvironmentGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_579
+  - community/EnvironmentGuard
 ---
 
 # Any
 
 ## Connections
-- [[.validate_event()]] - `references` [EXTRACTED]
+- [[dot-get_leakage_summary()]] - `references` [EXTRACTED]
+- [[dot-monitor_environment_access()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_579
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

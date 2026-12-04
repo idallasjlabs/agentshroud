@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "Community 512"
+community: "AuditChain"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_512
+  - community/AuditChain
 ---
 
 # Append to the chain with guaranteed SQLite persistence. Used exclusively for…
 
 ## Connections
-- [[.append_block()]] - `rationale_for` [EXTRACTED]
+- [[dot-append_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_512
+#graphify/rationale #graphify/EXTRACTED #community/AuditChain

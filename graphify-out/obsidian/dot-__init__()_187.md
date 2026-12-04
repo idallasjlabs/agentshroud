@@ -1,17 +1,23 @@
 ---
-source_file: "gateway/tests/test_a2a_policy.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "A2APolicyEngine"
-location: "L388"
+community: "EdgeOAuthService"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/EdgeOAuthService
 ---
 
 # .__init__()
 
 ## Connections
-- [[_LegacyStubApprovalQueue]] - `method` [EXTRACTED]
+- [[dot-__init__()_188]] - `calls` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[Notify]] - `references` [EXTRACTED]
+- [[TokenService]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

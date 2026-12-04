@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "FalcoAlertWatcher"
-location: "L217"
+community: "DockerEngine"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/DockerEngine
 ---
 
 # .stop()
 
 ## Connections
-- [[FalcoAlertWatcher]] - `method` [EXTRACTED]
+- [[dot-_cmd()]] - `calls` [EXTRACTED]
+- [[DockerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

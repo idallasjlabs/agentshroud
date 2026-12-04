@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "Community 7"
+community: "SecurityPipeline"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/SecurityPipeline
 ---
 
 # test_pipeline_unit.py
@@ -26,13 +26,13 @@ tags:
 - [[PipelineAction]] - `imports` [EXTRACTED]
 - [[ScanResult_1]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
-- [[TestAuditChain_1]] - `contains` [EXTRACTED]
+- [[TestAuditChain]] - `contains` [EXTRACTED]
 - [[TestAuditChainBounded]] - `contains` [EXTRACTED]
 - [[TestContextGuardInPipeline]] - `contains` [EXTRACTED]
 - [[TestContextIntegrityInPipeline]] - `contains` [EXTRACTED]
 - [[TestEnvelopeSignerInPipeline]] - `contains` [EXTRACTED]
 - [[TestInboundPIIOwnerExemption]] - `contains` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `contains` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `contains` [EXTRACTED]
 - [[TestOutboundFilterResultBinding]] - `contains` [EXTRACTED]
 - [[TestPIIBlockModeInPipeline]] - `contains` [EXTRACTED]
 - [[TestPromptGuardToolResultTrustGate]] - `contains` [EXTRACTED]
@@ -46,6 +46,6 @@ tags:
 - [[_make_integrity_pipeline()]] - `contains` [EXTRACTED]
 - [[_make_pipeline()_1]] - `contains` [EXTRACTED]
 - [[_make_signer_pipeline()]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

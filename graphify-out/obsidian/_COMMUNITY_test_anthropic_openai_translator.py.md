@@ -37,10 +37,10 @@ members: 62
 - [[anthropic_openai_translator.py]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_response()]] - code - gateway/proxy/anthropic_openai_translator.py
-- [[asyncio_12]] - code
-- [[fake_open()]] - code - gateway/tests/test_claude_via_openai_path.py
-- [[llm_proxy.py]] - code - gateway/proxy/llm_proxy.py
-- [[mock_forward()]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[asyncio_85]] - code
+- [[fake_open()_2]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[llm_proxy.py_2]] - code - gateway/proxy/llm_proxy.py
+- [[mock_forward()_6]] - code - gateway/tests/test_claude_via_openai_path.py
 - [[openai_to_anthropic_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[openai_to_anthropic_response()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[test_anthropic_openai_translator.py]] - code - gateway/tests/test_anthropic_openai_translator.py
@@ -88,11 +88,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_is_overloaded]]
 - 1 edge to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
 - 1 edge to [[_COMMUNITY_test_proxy_gemini_translation_failure_falls_through_gracefully]]
-- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
 - 1 edge to [[_COMMUNITY_test_llm_proxy.py]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
 
 ## Top bridge nodes
-- [[llm_proxy.py]] - degree 27, connects to 9 communities
+- [[llm_proxy.py_2]] - degree 27, connects to 9 communities
 - [[anthropic_to_openai_request()]] - degree 19, connects to 1 community
 - [[openai_to_anthropic_response()]] - degree 13, connects to 1 community
 - [[anthropic_openai_translator.py]] - degree 12, connects to 1 community

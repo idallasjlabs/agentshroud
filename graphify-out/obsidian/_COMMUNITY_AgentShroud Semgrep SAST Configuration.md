@@ -22,7 +22,7 @@ members: 16
 - [[Rule agentshroud-ssrf-requests]] - concept - .semgrep.yml
 - [[Rule agentshroud-subprocess-shell-true]] - concept - .semgrep.yml
 - [[Rule agentshroud-subprocess-unvalidated-input]] - concept - .semgrep.yml
-- [[Summary]] - document - .github/PULL_REQUEST_TEMPLATE.md
+- [[Summary_40]] - document - .github/PULL_REQUEST_TEMPLATE.md
 - [[Type of Change]] - document - .github/PULL_REQUEST_TEMPLATE.md
 
 ## Live Query (requires Dataview plugin)

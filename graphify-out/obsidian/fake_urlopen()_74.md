@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L5111"
+community: "asyncio"
+location: "L3187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/asyncio
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_self_diagnose_with_mention_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_blocked_tools_question_gets_safe_info_not_blocked()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/asyncio

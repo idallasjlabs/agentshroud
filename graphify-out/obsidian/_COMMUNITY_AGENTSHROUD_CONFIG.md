@@ -11,9 +11,9 @@ members: 7
 - [[AGENTSHROUD_CONFIG_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
 - [[AGENTSHROUD_CONFIG]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
 - [[Default Search Order (when NOT set)]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Description_13]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Related Notes_56]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
-- [[Usage_29]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Description_8]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Related Notes_45]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Usage_6]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
 - [[When to Set]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
 
 ## Live Query (requires Dataview plugin)

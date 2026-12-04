@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1111"
-location: "L8000"
+community: "asyncio"
+location: "L7628"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1111
+  - community/asyncio
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_notify_collaborator_command_blocked_retries_with_unavailable_notice_on_send_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1111
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-opencodeagentsi-kanban]] - document - .opencode/agents/i-kanban.md
-- [[Skill kanban_6]] - document - .opencode/agents/i-kanban.md
+- [[Skill kanban_7]] - document - .opencode/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

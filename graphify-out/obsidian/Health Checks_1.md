@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Health Checks.md"
 type: "document"
-community: "Community 1010"
+community: "Health Checks"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1010
+  - community/Health_Checks
 ---
 
 # Health Checks
@@ -20,7 +20,7 @@ tags:
 - [[Health Checks]] - `contains` [EXTRACTED]
 - [[Ledger Health]] - `contains` [EXTRACTED]
 - [[Monitoring Script]] - `contains` [EXTRACTED]
-- [[Related Notes_13]] - `contains` [EXTRACTED]
+- [[Related Notes_3]] - `contains` [EXTRACTED]
 - [[Security Health Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1010
+#graphify/document #graphify/EXTRACTED #community/Health_Checks

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 27"
+community: "AsyncMock"
 location: "L420"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_27
+  - graphify/EXTRACTED
+  - community/AsyncMock
 ---
 
 # test_audit_export_json_dict_payload()
@@ -15,4 +15,4 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

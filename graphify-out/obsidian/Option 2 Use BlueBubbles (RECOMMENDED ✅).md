@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "document"
-community: "Community 1064"
+community: "iMessage Integration Status"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1064
+  - community/iMessage_Integration_Status
 ---
 
 # Option 2: Use BlueBubbles (RECOMMENDED ✅)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Solutions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1064
+#graphify/document #graphify/EXTRACTED #community/iMessage_Integration_Status

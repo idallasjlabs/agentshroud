@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1861"
+community: "Prerequisites"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1861
+  - community/Prerequisites
 ---
 
 # Optional Requirements
 
 ## Connections
-- [[Prerequisites_4]] - `contains` [EXTRACTED]
+- [[Prerequisites_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1861
+#graphify/document #graphify/EXTRACTED #community/Prerequisites

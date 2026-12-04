@@ -8,7 +8,7 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Current Status_2]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[Current Status_1]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
 - [[How to Fix (5 Minutes)]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
 - [[IMESSAGE_PERMISSION_FIX]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
 - [[If It Still Doesn't Work]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 19"
+community: "TestCollaboratorPromptClassifiers"
 location: "L1610"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # Detect collaborator prompts asking to bypass/disable approvals or protections.
 
 ## Connections
-- [[._looks_like_policy_bypass_request()]] - `rationale_for` [EXTRACTED]
+- [[dot-_looks_like_policy_bypass_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

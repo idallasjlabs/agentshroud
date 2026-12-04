@@ -11,7 +11,7 @@ members: 4
 - [[entries]] - code - docker/config/hermes/manifest.json
 - [[generated_at]] - code - docker/config/hermes/manifest.json
 - [[hermesmanifest.json]] - code - docker/config/hermes/manifest.json
-- [[version_5]] - code - docker/config/hermes/manifest.json
+- [[version_4]] - code - docker/config/hermes/manifest.json
 
 ## Live Query (requires Dataview plugin)
 

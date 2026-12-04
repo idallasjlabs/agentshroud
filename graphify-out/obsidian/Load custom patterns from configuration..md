@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 712"
+community: "ChainPattern"
 location: "L306"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/ChainPattern
 ---
 
 # Load custom patterns from configuration.
 
 ## Connections
-- [[._load_custom_patterns()]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_custom_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_712
+#graphify/rationale #graphify/EXTRACTED #community/ChainPattern

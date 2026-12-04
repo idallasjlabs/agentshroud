@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "WebContentScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/WebContentScanner
 ---
 
 # str
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

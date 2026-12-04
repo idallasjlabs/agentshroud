@@ -1,17 +1,16 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/browse.js"
+source_file: ""
 type: "code"
-community: "Community 1545"
-location: "L8"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1545
+  - community/PipelineAction
 ---
 
-# path
+# Path
 
 ## Connections
-- [[hermesskillsi-browserbrowse.js]] - `contains` [EXTRACTED]
+- [[save_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1545
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

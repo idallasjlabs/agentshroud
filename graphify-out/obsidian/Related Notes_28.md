@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md"
+source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "Community 1227"
-location: "L99"
+community: "OpenSCAP"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1227
+  - community/OpenSCAP
 ---
 
 # Related Notes
 
 ## Connections
-- [[Egress Filter Errors_1]] - `contains` [EXTRACTED]
+- [[OpenSCAP_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1227
+#graphify/document #graphify/EXTRACTED #community/OpenSCAP

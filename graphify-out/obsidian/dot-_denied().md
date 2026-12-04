@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_refuse_if_killed()]] - `calls` [EXTRACTED]
-- [[dot-load_access_token()]] - `calls` [EXTRACTED]
+- [[dot-load_access_token()_1]] - `calls` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

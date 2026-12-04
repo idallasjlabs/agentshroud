@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 type: "document"
-community: "Community 242"
+community: "CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 location: "L389"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
 ---
 
 # 📊 Summary
@@ -15,4 +15,4 @@ tags:
 - [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - `contains` [EXTRACTED]
 - [[Credential Protection - Implementation Complete ✅]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_242
+#graphify/document #graphify/EXTRACTED #community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd

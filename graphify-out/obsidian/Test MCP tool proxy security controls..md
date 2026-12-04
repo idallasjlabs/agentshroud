@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 6"
+community: "ContextGuard"
 location: "L459"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/ContextGuard
 ---
 
 # Test MCP tool proxy security controls.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMCPSecurity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

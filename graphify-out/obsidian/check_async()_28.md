@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 112"
-location: "L534"
+community: "FakeRBAC"
+location: "L6779"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_112
+  - graphify/EXTRACTED
+  - community/FakeRBAC
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_async_egress_filter_deny_uses_rule_as_reason()]] - `indirect_call` [INFERRED]
+- [[dot-test_non_owner_domain_with_trailing_quote_still_queues_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

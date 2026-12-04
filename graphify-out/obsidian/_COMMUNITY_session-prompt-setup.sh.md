@@ -10,7 +10,7 @@ members: 18
 ## Members
 - [[SENTINEL_BEGIN]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[SENTINEL_END]] - code - .llm_settings/scripts/session-prompt-setup.sh
-- [[TARGETS_1]] - code - .llm_settings/scripts/session-prompt-setup.sh
+- [[TARGETS]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[_fail()]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[_hdr()]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[_info()]] - code - .llm_settings/scripts/session-prompt-setup.sh
@@ -23,7 +23,7 @@ members: 18
 - [[_strip_block()]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[_usage()]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[_warn()]] - code - .llm_settings/scripts/session-prompt-setup.sh
-- [[main()_40]] - code - .llm_settings/scripts/session-prompt-setup.sh
+- [[main()_39]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[session-prompt-setup.sh]] - code - .llm_settings/scripts/session-prompt-setup.sh
 - [[session-prompt-setup.sh script]] - code - .llm_settings/scripts/session-prompt-setup.sh
 

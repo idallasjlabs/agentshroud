@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L169"
+community: "RBACConfig"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/RBACConfig
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[MCPPolicyConfig]] - `method` [EXTRACTED]
-- [[RBACConfig]] - `calls` [EXTRACTED]
-- [[_norm()]] - `calls` [EXTRACTED]
+- [[Initialize user roles based on configuration.]] - `rationale_for` [EXTRACTED]
+- [[RBACConfig]] - `method` [EXTRACTED]
+- [[load_persisted_collaborators()]] - `calls` [EXTRACTED]
+- [[load_removed_collaborator_ids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

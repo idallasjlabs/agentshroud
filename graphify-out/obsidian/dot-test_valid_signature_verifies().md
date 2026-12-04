@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "FakeKeychain"
+community: "TestManifest"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/TestManifest
 ---
 
 # .test_valid_signature_verifies()
@@ -16,4 +16,4 @@ tags:
 - [[_keypair()]] - `calls` [EXTRACTED]
 - [[_sign()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/TestManifest

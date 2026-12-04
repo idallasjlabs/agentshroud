@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "Community 1016"
+community: "TestWebProxySecurityIntegration"
 location: "L46"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1016
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Result of proxying a web request.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WebProxyResult]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1016
+#graphify/rationale #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "CanaryConfig"
+community: "MiddlewareManager"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/MiddlewareManager
 ---
 
 # .test_partial_canary_match_handling()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
 - [[OutputCanary]] - `calls` [EXTRACTED]
 - [[Test handling of partial canary matches.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryConfig
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

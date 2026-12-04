@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 92"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/ingest_api/mainpy
 ---
 
-# WebSocket
+# websocket
 
 ## Connections
-- [[.__init__()_100]] - `references` [EXTRACTED]
-- [[ws_soc_endpoint()]] - `references` [EXTRACTED]
+- [[activity_websocket()]] - `references` [EXTRACTED]
+- [[egress_websocket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

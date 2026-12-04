@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 435"
+community: "pick_latest_stable"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_435
+  - community/pick_latest_stable
 ---
 
 # _sortable()
@@ -16,4 +16,4 @@ tags:
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[pick_latest_stable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_435
+#graphify/code #graphify/EXTRACTED #community/pick_latest_stable

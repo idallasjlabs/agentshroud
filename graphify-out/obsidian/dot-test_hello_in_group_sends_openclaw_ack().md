@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._make_proxy"
+community: "_wrap_response"
 location: "L9225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/_wrap_response
 ---
 
 # .test_hello_in_group_sends_openclaw_ack()
 
 ## Connections
-- [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
+- [[dot-_make_proxy()]] - `calls` [EXTRACTED]
 - [[TestGroupPresenceProbe]] - `method` [EXTRACTED]
 - [[_make_group_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_send()_7]] - `contains` [EXTRACTED]
-- [[fake_send()_11]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_send()_6]] - `contains` [EXTRACTED]
+- [[fake_send()_10]] - `indirect_call` [INFERRED]
 - [[hello' (bare) in a group triggers '✅ @agentshroud_bot online' from openclaw.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

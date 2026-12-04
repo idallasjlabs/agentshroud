@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "rationale"
-community: "Community 7"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # Decode rot13-obfuscated injection payloads. rot13 is self-inverse and applies…
 
 ## Connections
-- [[.decode_rot13()]] - `rationale_for` [EXTRACTED]
+- [[dot-decode_rot13()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

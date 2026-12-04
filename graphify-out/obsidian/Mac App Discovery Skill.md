@@ -1,21 +1,21 @@
 ---
 source_file: "docker/config/hermes/skills/i-mac/SKILL.md"
 type: "document"
-community: "Community 238"
+community: "Mac App Discovery Skill"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Mac_App_Discovery_Skill
 ---
 
 # Mac App Discovery Skill
 
 ## Connections
-- [[Discovery Strategy_1]] - `contains` [EXTRACTED]
+- [[Discovery Strategy_7]] - `contains` [EXTRACTED]
 - [[Discovery Strategy]] - `contains` [EXTRACTED]
-- [[Error Handling_7]] - `contains` [EXTRACTED]
-- [[Error Handling_8]] - `contains` [EXTRACTED]
+- [[Error Handling]] - `contains` [EXTRACTED]
+- [[Error Handling_1]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)_1]] - `contains` [EXTRACTED]
 - [[Performance Notes]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[mac_app_catalog.md output artifact]] - `references` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_238
+#graphify/document #graphify/EXTRACTED #community/Mac_App_Discovery_Skill

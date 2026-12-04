@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 878"
+community: "GitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_878
+  - community/GitGuard
 ---
 
 # Enum
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
-- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
+- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[git_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_878
+#graphify/code #graphify/EXTRACTED #community/GitGuard

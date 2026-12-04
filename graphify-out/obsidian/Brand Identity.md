@@ -1,17 +1,20 @@
 ---
-source_file: "docker/config/openclaw/workspace/BRAND.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 922"
+community: "Brand Identity"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_922
+  - community/Brand_Identity
 ---
 
 # Brand Identity
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[Mission_1]] - `contains` [EXTRACTED]
+- [[Values_3]] - `contains` [EXTRACTED]
+- [[Vision]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_922
+#graphify/document #graphify/EXTRACTED #community/Brand_Identity

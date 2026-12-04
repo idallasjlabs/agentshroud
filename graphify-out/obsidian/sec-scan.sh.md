@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/sec-scan.sh"
 type: "code"
-community: "Community 2343"
+community: "sec-scan.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2343
+  - community/sec-scansh
 ---
 
 # sec-scan.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sec-scan.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2343
+#graphify/code #graphify/EXTRACTED #community/sec-scansh

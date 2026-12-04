@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 24"
-location: "L68"
+community: "MCPToolCall"
+location: "L879"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_24
+  - graphify/EXTRACTED
+  - community/MCPToolCall
 ---
 
 # emit()
 
 ## Connections
-- [[_app_state()_1]] - `indirect_call` [INFERRED]
+- [[dot-test_private_tool_violation_emits_event()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

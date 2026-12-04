@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/tests/test_telegram_executor.py"
 type: "code"
-community: "Community 1013"
-location: "L78"
+community: "test_hermes_forwarder_drops_non_http"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1013
+  - community/test_hermes_forwarder_drops_non_http
 ---
 
 # __init__()
 
 ## Connections
-- [[make_fake_socket_module()]] - `contains` [EXTRACTED]
+- [[test_hermes_forwarder_drops_non_http()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1013
+#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http

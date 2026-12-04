@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: "Community 51"
+community: "_make_proxy"
 location: "L837"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/_make_proxy
 ---
 
 # Secondary failover for Anthropic-format (/v1/messages) path translates and…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_local_secondary_failover_anthropic_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/_make_proxy

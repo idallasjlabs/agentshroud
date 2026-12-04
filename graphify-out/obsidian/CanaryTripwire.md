@@ -1,30 +1,30 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "Community 175"
+community: "CanaryTripwire"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/CanaryTripwire
 ---
 
 # CanaryTripwire
 
 ## Connections
-- [[.__init__()_95]] - `method` [EXTRACTED]
-- [[._check_encoded()]] - `method` [EXTRACTED]
-- [[._check_plain()]] - `method` [EXTRACTED]
-- [[._normalize()]] - `method` [EXTRACTED]
-- [[._record()]] - `method` [EXTRACTED]
-- [[.detection_count()]] - `method` [EXTRACTED]
-- [[.register_canary()]] - `method` [EXTRACTED]
-- [[.scan()_1]] - `method` [EXTRACTED]
-- [[.scan_response()_2]] - `method` [EXTRACTED]
-- [[.setup_method()_20]] - `calls` [EXTRACTED]
-- [[.test_custom_config()_2]] - `calls` [EXTRACTED]
-- [[.test_no_canaries()]] - `calls` [EXTRACTED]
-- [[.test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_70]] - `method` [EXTRACTED]
+- [[dot-_check_encoded()]] - `method` [EXTRACTED]
+- [[dot-_check_plain()]] - `method` [EXTRACTED]
+- [[dot-_normalize()]] - `method` [EXTRACTED]
+- [[dot-_record()]] - `method` [EXTRACTED]
+- [[dot-detection_count()]] - `method` [EXTRACTED]
+- [[dot-register_canary()]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `method` [EXTRACTED]
+- [[dot-scan_response()_1]] - `method` [EXTRACTED]
+- [[dot-setup_method()_11]] - `calls` [EXTRACTED]
+- [[dot-test_custom_config()]] - `calls` [EXTRACTED]
+- [[dot-test_no_canaries()]] - `calls` [EXTRACTED]
+- [[dot-test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
@@ -32,8 +32,8 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[pipeline()]] - `uses` [INFERRED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[pipeline()_1]] - `uses` [INFERRED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

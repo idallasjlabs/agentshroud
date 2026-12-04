@@ -9,25 +9,25 @@ members: 27
 
 ## Members
 - [[1. Summary]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[1. Summary line_8]] - document - reports/upgrade-2026-09-17.md
+- [[1. Summary line_6]] - document - reports/upgrade-2026-09-17.md
 - [[10. Jira — unavailable this run]] - document - reports/upgrade-2026-09-17.md
 - [[11. Verification evidence]] - document - reports/upgrade-2026-09-17.md
 - [[12. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-17.md
 - [[13. Rollback instructions]] - document - reports/upgrade-2026-09-17.md
 - [[14. Time spent]] - document - reports/upgrade-2026-09-17.md
-- [[2. Environment mapping_8]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[2. Environment mapping_7]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[2. Environment mapping (discovered, not assumed)]] - document - reports/upgrade-2026-09-17.md
 - [[3. Dev handoff check (gating decision)]] - document - reports/upgrade-2026-09-17.md
-- [[3. Upgrade table_4]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[3. Upgrade table_2]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[4. Preflight (prod, read-only)]] - document - reports/upgrade-2026-09-17.md
-- [[4. Security findings_6]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[4. Security findings_7]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[5. Inventory — wrapped agents (mandatory script, cited)]] - document - reports/upgrade-2026-09-17.md
-- [[5. Verification evidence_7]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[6. Breaking changes  manual follow-ups_4]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[5. Verification evidence_6]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[6. Breaking changes  manual follow-ups_3]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[6. Preflighthygiene (git)]] - document - reports/upgrade-2026-09-17.md
-- [[7. Rollback instructions_5]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[7. Rollback instructions_3]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[8. Security findings table]] - document - reports/upgrade-2026-09-17.md
-- [[8. Time spent_5]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[8. Time spent_3]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[9. Upgrade table]] - document - reports/upgrade-2026-09-17.md
 - [[AgentShroud Weekly Upgrade Report — 2026-08-30]] - document - reports/upgrade-2026-08-30-20260830-2009.md
 - [[Appendix first-pass abort evidence (0734–0826 ET, superseded)]] - document - reports/upgrade-2026-08-30-20260830-2009.md
@@ -44,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)]]
+- 4 edges to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]]
 - 4 edges to [[_COMMUNITY_SecurityFinding]]
 - 1 edge to [[_COMMUNITY_AgentShroud Weekly Upgrade Report — 2026-08-30_1]]
 - 1 edge to [[_COMMUNITY_AgentShroud Weekly Upgrade — 2026-09-06]]

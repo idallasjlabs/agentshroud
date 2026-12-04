@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 24"
+community: "installer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/installerpy
 ---
 
 # post
 
 ## Connections
-- [[edge_rpc()]] - `references` [EXTRACTED]
+- [[start_install()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/installerpy

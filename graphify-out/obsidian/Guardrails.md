@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-ab.md"
+source_file: ".agents/skills/i-release/SKILL.md"
 type: "document"
-community: "Community 827"
-location: "L229"
+community: "Steps"
+location: "L197"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_827
+  - community/Steps
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection]] - `contains` [EXTRACTED]
+- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_827
+#graphify/document #graphify/EXTRACTED #community/Steps

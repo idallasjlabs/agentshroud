@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/socrates.md"
+source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
-community: "Community 684"
-location: "L135"
+community: "Socrates — Dialogue Architect"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_684
+  - community/Socrates__Dialogue_Architect
 ---
 
 # OKE Channel — CPA Exam Prep Dialogue Guidelines
@@ -17,4 +17,4 @@ tags:
 - [[Expert Persona_1]] - `contains` [EXTRACTED]
 - [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_684
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

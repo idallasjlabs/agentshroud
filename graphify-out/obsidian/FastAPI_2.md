@@ -1,17 +1,21 @@
 ---
-source_file: ""
-type: "code"
-community: "Community 18"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "FastAPI"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/FastAPI
 ---
 
 # FastAPI
 
 ## Connections
-- [[lifespan()]] - `references` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose_121]] - `contains` [EXTRACTED]
+- [[Related Notes_56]] - `contains` [EXTRACTED]
+- [[Where Used_4]] - `contains` [EXTRACTED]
+- [[fastapi]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/document #graphify/EXTRACTED #community/FastAPI

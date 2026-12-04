@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[ANNOUNCEMENT]] - `contains` [EXTRACTED]
 - [[Call for Collaborators]] - `contains` [EXTRACTED]
-- [[FAQ_2]] - `contains` [EXTRACTED]
+- [[FAQ]] - `contains` [EXTRACTED]
 - [[Get Involved]] - `contains` [EXTRACTED]
 - [[How You Actually Use It]] - `contains` [EXTRACTED]
 - [[Real-World Security Comparison]] - `contains` [EXTRACTED]
 - [[The Architecture Internet-Only Isolation]] - `contains` [EXTRACTED]
-- [[The Bottom Line_1]] - `contains` [EXTRACTED]
+- [[The Bottom Line]] - `contains` [EXTRACTED]
 - [[The Philosophy Separate Digital Environments]] - `contains` [EXTRACTED]
 - [[The Philosophy Trust Through Isolation]] - `contains` [EXTRACTED]
-- [[The Problem_2]] - `contains` [EXTRACTED]
+- [[The Problem]] - `contains` [EXTRACTED]
 - [[The Setup From Zero to Running in 15 Minutes]] - `contains` [EXTRACTED]
 - [[The Vision What's Next]] - `contains` [EXTRACTED]
 

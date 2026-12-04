@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 50"
-location: "L1405"
+community: "asyncio"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/asyncio
 ---
 
 # _fake_send()
 
 ## Connections
-- [[.test_image_scan_error_does_not_abort_report()]] - `contains` [EXTRACTED]
+- [[dot-test_trivy_error_still_sends_error_report()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/asyncio

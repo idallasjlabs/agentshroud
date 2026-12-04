@@ -8,7 +8,7 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-__init__()_48]] - code - gateway/tests/test_differential_pii_detector.py
+- [[dot-__init__()_17]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-_detector_with_fake()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_bare_city_name_not_flagged_but_street_address_is()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_core_ssn_unioned_when_presidio_misses_it()]] - code - gateway/tests/test_differential_pii_detector.py
@@ -17,9 +17,9 @@ members: 12
 - [[dot-test_presidio_result_becomes_pii_hit()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[Exercise the Presidio detection path with an injected fake analyzer. The real…]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[TestPresidioPathContract]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_FakeRecognizerResult_1]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_FakeRecognizerResult]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_analyze()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_boom()_15]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_boom()_1]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 

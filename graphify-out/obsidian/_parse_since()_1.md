@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "Community 502"
+community: "export-bot-conversations.py"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/export-bot-conversationspy
 ---
 
 # _parse_since()
@@ -15,8 +15,8 @@ tags:
 - [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…_1]] - `rationale_for` [EXTRACTED]
 - [[_parse_since()]] - `semantically_similar_to` [INFERRED]
 - [[_parse_since()_2]] - `semantically_similar_to` [INFERRED]
-- [[datetime_6]] - `references` [EXTRACTED]
+- [[datetime_7]] - `references` [EXTRACTED]
 - [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[main()_29]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

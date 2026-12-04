@@ -1,19 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 277"
+community: "._handle"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/_handle
 ---
 
 # Any
 
 ## Connections
-- [[generate_summary()_1]] - `references` [EXTRACTED]
-- [[parse_trivy_output()]] - `references` [EXTRACTED]
-- [[run_trivy_scan()]] - `references` [EXTRACTED]
-- [[save_report()]] - `references` [EXTRACTED]
+- [[dot-__call__()_5]] - `references` [EXTRACTED]
+- [[dot-__init__()_41]] - `references` [EXTRACTED]
+- [[dot-_clean_tool()]] - `references` [EXTRACTED]
+- [[dot-_coerce()]] - `references` [EXTRACTED]
+- [[dot-_handle()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/_handle

@@ -1,13 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "Community 2395"
+community: "MCP Server: github-fluence"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2395
+  - community/MCP_Server_github-fluence
 ---
 
 # MCP Server: github-fluence
 
-#graphify/code #graphify/EXTRACTED #community/Community_2395
+#graphify/code #graphify/EXTRACTED #community/MCP_Server_github-fluence

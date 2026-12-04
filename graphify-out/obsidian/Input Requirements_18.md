@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/daedalus.md"
+source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Community 1141"
-location: "L22"
+community: "Vulcan — Subject Matter Auditor"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1141
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1141
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

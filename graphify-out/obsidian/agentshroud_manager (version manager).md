@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Community 2762"
+community: "agentshroud_manager (version manager)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2762
+  - community/agentshroud_manager_version_manager
 ---
 
 # agentshroud_manager (version manager)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2762
+#graphify/code #graphify/EXTRACTED #community/agentshroud_manager_version_manager

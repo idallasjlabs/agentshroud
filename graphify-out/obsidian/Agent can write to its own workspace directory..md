@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "TestWorkspaceAccessPreserved"
 location: "L188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/TestWorkspaceAccessPreserved
 ---
 
 # Agent can write to its own workspace directory.
 
 ## Connections
-- [[.test_workspace_write_allowed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_workspace_write_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/TestWorkspaceAccessPreserved

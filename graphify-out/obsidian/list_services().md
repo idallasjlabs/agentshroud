@@ -1,26 +1,17 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "Community 8"
-location: "L570"
+community: "test_soc_edge.py"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/test_soc_edgepy
 ---
 
 # list_services()
 
 ## Connections
-- [[.test_filters_services_by_bot_image()]] - `calls` [EXTRACTED]
-- [[.test_no_bot_id_returns_all_services()]] - `calls` [EXTRACTED]
-- [[Action]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[ServiceManager]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[dot-test_engine_failure_is_empty_not_raise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

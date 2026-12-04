@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/tests/conftest.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "Community 0"
-location: "L91"
+community: "GatewayConfig"
+location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/GatewayConfig
 ---
 
 # test_config()
 
 ## Connections
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - `rationale_for` [EXTRACTED]
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_72]] - `references` [EXTRACTED]
+- [[fixture_56]] - `references` [EXTRACTED]
+- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/GatewayConfig

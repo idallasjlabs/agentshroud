@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_153]] - document - docker/config/openclaw/skills/i-tdd/README.md
-- [[Related Skills_83]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Purpose_117]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Related Skills_81]] - document - docker/config/openclaw/skills/i-tdd/README.md
 - [[Test-Driven Development (TDD)]] - document - docker/config/openclaw/skills/i-tdd/README.md
-- [[Usage_93]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Usage_87]] - document - docker/config/openclaw/skills/i-tdd/README.md
 - [[openclawskillsi-tddREADME]] - document - docker/config/openclaw/skills/i-tdd/README.md
 
 ## Live Query (requires Dataview plugin)

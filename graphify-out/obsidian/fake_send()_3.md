@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 12"
-location: "L7628"
+community: "_wrap_response"
+location: "L9342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/_wrap_response
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_notify_collaborator_command_blocked_retries_with_unavailable_notice_on_send_failure()]] - `contains` [EXTRACTED]
+- [[dot-test_cooldown_suppresses_second_ack()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

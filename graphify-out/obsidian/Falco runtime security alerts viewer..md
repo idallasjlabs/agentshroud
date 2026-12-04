@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "Community 159"
+community: "management.py"
 location: "L414"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/managementpy
 ---
 
 # Falco runtime security alerts viewer.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[falco_dashboard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_159
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

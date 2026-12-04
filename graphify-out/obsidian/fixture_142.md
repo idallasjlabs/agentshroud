@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 430"
+community: "WebProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/WebProxy
 ---
 
 # fixture
 
 ## Connections
-- [[test_double_peer()]] - `references` [EXTRACTED]
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[dot-allowlist_config()]] - `references` [EXTRACTED]
+- [[dot-allowlist_proxy()]] - `references` [EXTRACTED]
+- [[audit_chain()]] - `references` [EXTRACTED]
+- [[config()_4]] - `references` [EXTRACTED]
+- [[passthrough_proxy()_1]] - `references` [EXTRACTED]
+- [[proxy()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/WebProxy

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/config_integrity.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "ConfigIntegrityMonitor"
-location: "L49"
+community: "MCPServerConfig"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ConfigIntegrityMonitor
+  - community/MCPServerConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[ConfigIntegrityMonitor]] - `method` [EXTRACTED]
-- [[Path_35]] - `references` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
+- [[StdioConnection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor
+#graphify/code #graphify/EXTRACTED #community/MCPServerConfig

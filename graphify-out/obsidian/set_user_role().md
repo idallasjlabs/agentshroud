@@ -1,26 +1,22 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 8"
-location: "L1105"
+community: "ingest_api/main.py"
+location: "L3963"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_8
+  - graphify/EXTRACTED
+  - community/ingest_api/mainpy
 ---
 
 # set_user_role()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[RBACConfig]] - `uses` [INFERRED]
-- [[RBACManager]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
+- [[AuthRequired]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[Role]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[SetRoleRequest]] - `references` [EXTRACTED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
+- [[Set a user's role (owner only).]] - `rationale_for` [EXTRACTED]
+- [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[put]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

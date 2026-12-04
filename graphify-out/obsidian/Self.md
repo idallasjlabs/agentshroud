@@ -1,20 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 447"
+community: ".new"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_447
+  - community/new
 ---
 
 # Self
 
 ## Connections
-- [[.new()]] - `references` [EXTRACTED]
-- [[.new()_1]] - `references` [EXTRACTED]
-- [[.new()_2]] - `references` [EXTRACTED]
-- [[.ok()_2]] - `references` [EXTRACTED]
-- [[.with()]] - `references` [EXTRACTED]
+- [[dot-new()_1]] - `references` [EXTRACTED]
+- [[dot-new()_2]] - `references` [EXTRACTED]
+- [[dot-new()]] - `references` [EXTRACTED]
+- [[dot-ok()_2]] - `references` [EXTRACTED]
+- [[dot-with()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_447
+#graphify/code #graphify/EXTRACTED #community/new

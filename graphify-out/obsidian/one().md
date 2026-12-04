@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 130"
+community: "ProgressiveLockdown"
 location: "L582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/ProgressiveLockdown
 ---
 
 # one()
 
 ## Connections
-- [[.test_async_gather_record_block_counts_exactly()]] - `contains` [EXTRACTED]
+- [[dot-test_async_gather_record_block_counts_exactly()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

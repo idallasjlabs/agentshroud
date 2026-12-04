@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "rationale"
-community: "Community 6"
+community: "ContextGuard"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/ContextGuard
 ---
 
 # Score below 0.6 should produce a warning log.
 
 ## Connections
-- [[.test_below_alert_threshold_logs_warning()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_below_alert_threshold_logs_warning()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

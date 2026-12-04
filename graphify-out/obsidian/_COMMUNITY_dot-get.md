@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[dot-_valid_id()]] - code - gateway/security/report_store.py
-- [[dot-get()_2]] - code - gateway/security/report_store.py
+- [[dot-get()]] - code - gateway/security/report_store.py
 - [[dot-list()]] - code - gateway/security/report_store.py
-- [[Any_90]] - code
+- [[Any_11]] - code
 - [[Metadata (no content) for all reports, newest first. O(n) file reads per call;…]] - rationale - gateway/security/report_store.py
 
 ## Live Query (requires Dataview plugin)
@@ -25,6 +25,6 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_ReportStore]]
 
 ## Top bridge nodes
-- [[dot-get()_2]] - degree 5, connects to 1 community
+- [[dot-get()]] - degree 5, connects to 1 community
 - [[dot-list()]] - degree 5, connects to 1 community
 - [[dot-_valid_id()]] - degree 4, connects to 1 community

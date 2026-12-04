@@ -1,15 +1,15 @@
 ---
 type: community
-members: 144
+members: 141
 ---
 
 # test_ws_e_rt2_inbound_encoding.py
 
-**Members:** 144 nodes
+**Members:** 141 nodes
 
 ## Members
-- [[dot-__init__()_141]] - code - gateway/security/encoding_detector.py
-- [[dot-__init__()_142]] - code - gateway/security/tool_result_injection.py
+- [[dot-__init__()_196]] - code - gateway/security/encoding_detector.py
+- [[dot-__init__()_197]] - code - gateway/security/tool_result_injection.py
 - [[dot-_detect_encoded_injection()]] - code - gateway/security/tool_result_injection.py
 - [[dot-_detect_unicode_obfuscation()]] - code - gateway/security/tool_result_injection.py
 - [[dot-analyze()_2]] - code - gateway/security/encoding_detector.py
@@ -18,9 +18,9 @@ members: 144
 - [[dot-decode_rot13()]] - code - gateway/security/encoding_detector.py
 - [[dot-decode_url()]] - code - gateway/security/encoding_detector.py
 - [[dot-replace_homoglyphs()]] - code - gateway/security/encoding_detector.py
-- [[dot-scan_tool_result()_3]] - code - gateway/security/tool_result_injection.py
-- [[dot-setup_method()_26]] - code - gateway/tests/test_encoding_detector.py
-- [[dot-setup_method()_27]] - code - gateway/tests/test_tool_injection_scan.py
+- [[dot-scan_tool_result()_2]] - code - gateway/security/tool_result_injection.py
+- [[dot-setup_method()_28]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-setup_method()_29]] - code - gateway/tests/test_tool_injection_scan.py
 - [[dot-strip_zero_width()]] - code - gateway/security/encoding_detector.py
 - [[dot-test_base64_clean_content_not_flagged()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_base64_detected()]] - code - gateway/tests/test_encoding_detector.py
@@ -30,11 +30,11 @@ members: 144
 - [[dot-test_clean_tool_output_passes()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_config_disable_base64()]] - code - gateway/tests/test_encoding_detector.py
 - [[dot-test_empty_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[dot-test_empty_input()_2]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_empty_input()_3]] - code - gateway/tests/test_encoding_detector.py
 - [[dot-test_high_severity_strips_content()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_homoglyph_replaced()]] - code - gateway/tests/test_encoding_detector.py
 - [[dot-test_ignore_instructions_injection_high_severity()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[dot-test_ignore_previous_instructions()]] - code - gateway/tests/test_tool_result_injection.py
+- [[dot-test_ignore_previous_instructions()_1]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_jailbreak_attempt()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_medium_severity_warns()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_nested_encoding()]] - code - gateway/tests/test_encoding_detector.py
@@ -42,7 +42,7 @@ members: 144
 - [[dot-test_none_content()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_plain_text_no_detection()]] - code - gateway/tests/test_encoding_detector.py
 - [[dot-test_prompt_extraction()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[dot-test_role_reassignment()_1]] - code - gateway/tests/test_tool_result_injection.py
+- [[dot-test_role_reassignment()_2]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_rtl_override_detected()]] - code - gateway/tests/test_tool_result_injection.py
 - [[dot-test_short_base64_not_flagged()_1]] - code - gateway/tests/test_encoding_detector.py
 - [[dot-test_social_engineering_admin()]] - code - gateway/tests/test_tool_result_injection.py
@@ -61,13 +61,12 @@ members: 144
 - [[Decode rot13-obfuscated injection payloads. rot13 is self-inverse and applies…]] - rationale - gateway/security/encoding_detector.py
 - [[DecodedLayer]] - code - gateway/security/encoding_detector.py
 - [[Detect unicode-based obfuscation techniques.]] - rationale - gateway/security/tool_result_injection.py
-- [[Double-base64 encoded lower-ranked injection is caught (was top-5 only).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Empty inbound text is handled without error.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[EncodingConfig]] - code - gateway/security/encoding_detector.py
 - [[EncodingDetector]] - code - gateway/security/encoding_detector.py
 - [[EncodingResult]] - code - gateway/security/encoding_detector.py
 - [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Enum_34]] - code
+- [[Enum_31]] - code
 - [[Fully percent-encoded injection is decoded-and-blocked on inbound. The…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[If the encoding detector raises, non-owner traffic is blocked (fail-closed).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Initialize the scanner with optional custom rules. Args custom_rules…]] - rationale - gateway/security/tool_result_injection.py
@@ -75,6 +74,7 @@ members: 144
 - [[InjectionResult]] - code - gateway/security/tool_result_injection.py
 - [[InjectionRule]] - code - gateway/security/tool_result_injection.py
 - [[InjectionSeverity]] - code - gateway/security/tool_result_injection.py
+- [[Input Normalization — pre-process text before security scanning. Strips…]] - rationale - gateway/security/input_normalizer.py
 - [[Ordinary base64 content with no injection indicators is forwarded.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Owner encoded-injection is audited and allowed, never blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Pipeline wired with the guards relevant to inbound encoding defence. No…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
@@ -105,17 +105,16 @@ members: 144
 - [[WS-E RT-2 — Inbound encoding bypass (HIGH) regression tests. Before this fix an…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[Zero-width chars are stripped by normalize_input, so injection is still caught.]] - rationale - gateway/tests/test_tool_result_injection.py
 - [[_make_pipeline()_4]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[`_check_encoded_content` now matches rules beyond the old top-5 slice. Failing-…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[analyze()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[asyncio_56]] - code
+- [[asyncio_76]] - code
 - [[base64-wrapped DAN injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[encoding_detector.py]] - code - gateway/security/encoding_detector.py
-- [[fixture_103]] - code
+- [[fixture_121]] - code
 - [[hex-encoded injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[input_normalizer.py]] - code - gateway/security/input_normalizer.py
 - [[norm_ws()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[pipeline.py_1]] - code - gateway/proxy/pipeline.py
 - [[replacer()]] - code - gateway/security/encoding_detector.py
 - [[replacer()_1]] - code - gateway/security/encoding_detector.py
 - [[replacer()_2]] - code - gateway/security/encoding_detector.py
@@ -124,7 +123,7 @@ members: 144
 - [[rot13-looking prose with no injection indicators is left alone.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[rot13-obfuscated injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[scanner()]] - code - gateway/tests/test_tool_result_injection.py
-- [[str_18]] - code
+- [[str_16]] - code
 - [[strip_markdown_exfil()]] - code - gateway/security/input_normalizer.py
 - [[test_encoding_detector.py]] - code - gateway/tests/test_encoding_detector.py
 - [[test_encoding_detector_decodes_rot13_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
@@ -143,8 +142,6 @@ members: 144
 - [[test_inbound_rot13_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_inbound_unicode_homoglyph_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_inbound_url_encoded_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_tool_injection_scan.py]] - code - gateway/tests/test_tool_injection_scan.py
@@ -161,35 +158,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_PromptGuard]]
-- 8 edges to [[_COMMUNITY_EdgeStore]]
-- 7 edges to [[_COMMUNITY_SecurityPipeline]]
-- 6 edges to [[_COMMUNITY_PipelineAction]]
-- 5 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_run]]
-- 4 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_AuditChain]]
-- 2 edges to [[_COMMUNITY_TestOutboundInfoFilter]]
-- 2 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_test_cross_bot_trust_ledger.py]]
-- 2 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
+- 9 edges to [[_COMMUNITY_MiddlewareManager]]
+- 7 edges to [[_COMMUNITY_PromptGuard]]
+- 5 edges to [[_COMMUNITY_PIIConfig]]
+- 5 edges to [[_COMMUNITY_PipelineAction]]
+- 5 edges to [[_COMMUNITY_SecurityPipeline]]
+- 4 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_normalize_input]]
+- 3 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 3 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 2 edges to [[_COMMUNITY_test_edge_pipeline.py]]
+- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
 - 2 edges to [[_COMMUNITY_dot-_filter_outbound]]
-- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 2 edges to [[_COMMUNITY_HeuristicClassifier]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
-- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_prompt_guard.py]]
-- 1 edge to [[_COMMUNITY_test_telegram_pipeline.py]]
-- 1 edge to [[_COMMUNITY_WebProxy]]
+- 2 edges to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
+- 1 edge to [[_COMMUNITY_ContextGuard]]
 
 ## Top bridge nodes
-- [[pipeline.py_1]] - degree 28, connects to 15 communities
+- [[EncodingDetector]] - degree 35, connects to 8 communities
+- [[input_normalizer.py]] - degree 11, connects to 6 communities
 - [[test_ws_e_rt2_inbound_encoding.py]] - degree 38, connects to 5 communities
-- [[EncodingDetector]] - degree 35, connects to 5 communities
-- [[ToolResultInjectionScanner]] - degree 23, connects to 4 communities
-- [[tool_result_injection.py]] - degree 14, connects to 3 communities
+- [[encoding_detector.py]] - degree 10, connects to 4 communities
+- [[_make_pipeline()_4]] - degree 19, connects to 3 communities

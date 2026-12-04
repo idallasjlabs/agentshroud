@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
+source_file: ".agents/skills/i-bs/README.md"
 type: "document"
-community: "Community 1002"
-location: "L12"
+community: "Branding Specialist (BS)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1002
+  - community/Branding_Specialist_BS
 ---
 
 # Purpose
 
 ## Connections
-- [[router.py]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1002
+#graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

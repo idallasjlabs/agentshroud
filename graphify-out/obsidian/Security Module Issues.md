@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md"
 type: "document"
-community: "Community 1009"
+community: "Troubleshooting Matrix"
 location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1009
+  - community/Troubleshooting_Matrix
 ---
 
 # Security Module Issues
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Troubleshooting Matrix_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1009
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting_Matrix

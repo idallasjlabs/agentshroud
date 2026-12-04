@@ -17,13 +17,13 @@ members: 32
 - [[Medium Value (Enhancement & Hardening)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[Monitoring Blindspots]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[Unit Test Suite]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[1. Accomplishments This Phase_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[2. Security Value Audit_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[3. Remaining Work — Prioritized by Value_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[4. Risks & Gaps_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[1. Accomplishments This Phase]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[2. Security Value Audit]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[3. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[4. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[5. Test Results]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[AgentShroud Phase Review — 2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Summary_35]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[Summary_16]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[phase-review-2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[⚠️ Areas Requiring Vigilance]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[✅ Genuine Security Value]] - document - docs/planning/reviews/phase-review-2026-02-24.md

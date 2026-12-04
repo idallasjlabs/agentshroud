@@ -8,11 +8,11 @@ members: 84
 **Members:** 84 nodes
 
 ## Members
-- [[dot-__init__()_185]] - code - gateway/security/tool_acl.py
+- [[dot-__init__()_43]] - code - gateway/security/tool_acl.py
 - [[dot-_can_use_tool_impl()]] - code - gateway/security/tool_acl.py
 - [[dot-_get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
 - [[dot-_get_role()]] - code - gateway/security/tool_acl.py
-- [[dot-can_use_tool()_1]] - code - gateway/security/tool_acl.py
+- [[dot-can_use_tool()]] - code - gateway/security/tool_acl.py
 - [[dot-can_use_tool_from_origin()]] - code - gateway/security/tool_acl.py
 - [[dot-can_use_tool_in_group_context()]] - code - gateway/security/tool_acl.py
 - [[dot-check_tool_rate_limit()]] - code - gateway/security/tool_acl.py
@@ -86,10 +86,10 @@ members: 84
 - [[ToolACLConfig]] - code - gateway/security/tool_acl.py
 - [[ToolACLEnforcer]] - code - gateway/security/tool_acl.py
 - [[Tools not in the rate-limit map should always pass.]] - rationale - gateway/tests/test_tool_acl.py
-- [[_make_rbac()_1]] - code - gateway/tests/test_tool_acl.py
-- [[enforcer()_3]] - code - gateway/tests/test_tool_acl.py
-- [[fixture_123]] - code
-- [[rbac()_6]] - code - gateway/tests/test_tool_acl.py
+- [[_make_rbac()]] - code - gateway/tests/test_tool_acl.py
+- [[enforcer()]] - code - gateway/tests/test_tool_acl.py
+- [[fixture_26]] - code
+- [[rbac()]] - code - gateway/tests/test_tool_acl.py
 - [[terminal_tool must be in PRIVATE_TOOLS and blocked for non-owner principals.]] - rationale - gateway/tests/test_tool_acl.py
 - [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
 
@@ -102,16 +102,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_RBACConfig]]
-- 9 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
+- 9 edges to [[_COMMUNITY_TrustLevel]]
 - 5 edges to [[_COMMUNITY_test_module_stats.py]]
-- 5 edges to [[_COMMUNITY_GroupRoleResolver]]
 - 4 edges to [[_COMMUNITY_TeamsConfig]]
+- 4 edges to [[_COMMUNITY_test_group_rbac.py]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_GroupRole]]
 - 1 edge to [[_COMMUNITY_TestOriginAwareAuthorization]]
 
 ## Top bridge nodes
-- [[ToolACLEnforcer]] - degree 44, connects to 5 communities
+- [[ToolACLEnforcer]] - degree 44, connects to 6 communities
 - [[test_tool_acl.py]] - degree 23, connects to 3 communities
 - [[ToolACLConfig]] - degree 18, connects to 2 communities
-- [[_make_rbac()_1]] - degree 7, connects to 2 communities
+- [[_make_rbac()]] - degree 7, connects to 2 communities
 - [[TestGroupToolAllowlist]] - degree 6, connects to 1 community

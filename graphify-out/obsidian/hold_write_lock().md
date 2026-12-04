@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_audit_archive.py"
 type: "code"
-community: "Community 146"
+community: "archive_old_events"
 location: "L209"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_146
+  - community/archive_old_events
 ---
 
 # hold_write_lock()
 
 ## Connections
-- [[.db()]] - `indirect_call` [INFERRED]
-- [[.test_waits_out_a_concurrent_writer_lock_instead_of_failing()]] - `indirect_call` [INFERRED]
+- [[dot-db()]] - `indirect_call` [INFERRED]
+- [[dot-test_waits_out_a_concurrent_writer_lock_instead_of_failing()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_146
+#graphify/code #graphify/INFERRED #community/archive_old_events

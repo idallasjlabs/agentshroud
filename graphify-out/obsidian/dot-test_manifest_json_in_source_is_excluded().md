@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-from_source()]] - `calls` [EXTRACTED]
-- [[Path_74]] - `references` [EXTRACTED]
+- [[Path_77]] - `references` [EXTRACTED]
 - [[TestSkillsManifest]] - `method` [EXTRACTED]
 - [[_write_tree()_1]] - `calls` [EXTRACTED]
 - [[manifest.json must never appear as an entry even when present in source.]] - `rationale_for` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "Community 795"
-location: "L93"
+community: "llm_proxy.py"
+location: "L187"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_795
+  - community/llm_proxypy
 ---
 
 # Related
 
 ## Connections
-- [[agent_isolation.py_1]] - `contains` [EXTRACTED]
+- [[llm_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_795
+#graphify/document #graphify/EXTRACTED #community/llm_proxypy

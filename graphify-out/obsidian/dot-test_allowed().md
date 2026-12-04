@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Severity"
+community: "test_soc_realtime_coverage.py"
 location: "L390"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/test_soc_realtime_coveragepy
 ---
 
 # .test_allowed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestFromPipelineResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

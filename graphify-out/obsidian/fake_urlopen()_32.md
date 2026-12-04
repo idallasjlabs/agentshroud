@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L3542"
+community: "PassthroughPipeline"
+location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/PassthroughPipeline
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_collaborator_approval_queue_probe_gets_safe_info()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_collabs_command_shows_named_roster()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

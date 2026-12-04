@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "load_config"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/load_config
 ---
 
 # MCPPolicyAction
 
 ## Connections
-- [[.from_dict()_8]] - `calls` [EXTRACTED]
-- [[Enum_27]] - `inherits` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[Enum_23]] - `inherits` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
 - [[The three terminal policy outcomes for an MCP tool call.]] - `rationale_for` [EXTRACTED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
-- [[str_15]] - `inherits` [EXTRACTED]
+- [[str_10]] - `inherits` [EXTRACTED]
 - [[test_allowlisted_server_safe_tool_is_allowed()]] - `uses` [INFERRED]
 - [[test_bare_tool_name_risk_tier_applies_across_servers()]] - `uses` [INFERRED]
 - [[test_critical_tool_requires_approval()]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[test_server_and_tool_matching_is_case_insensitive()]] - `uses` [INFERRED]
 - [[test_unknown_server_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/load_config

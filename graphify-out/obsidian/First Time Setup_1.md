@@ -1,19 +1,19 @@
 ---
 source_file: "docs/vault/08 - Runbooks/First Time Setup.md"
 type: "document"
-community: "Community 307"
+community: "Architecture Overview.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Architecture_Overviewmd
 ---
 
 # First Time Setup.md
 
 ## Connections
 - [[First Time Setup]] - `contains` [EXTRACTED]
-- [[Quick Reference]] - `references` [EXTRACTED]
+- [[Quick Reference_14]] - `references` [EXTRACTED]
 - [[Startup Sequence_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

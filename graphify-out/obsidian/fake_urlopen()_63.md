@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L757"
+community: ".test_self_diagnostic_command_is_handled_locally_for_owner"
+location: "L5041"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/test_self_diagnostic_command_is_handled_locally_for_owner
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_owner_revoke_command_cannot_revoke_owner()]] - `contains` [EXTRACTED]
+- [[dot-test_self_diagnostic_command_is_handled_locally_for_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/test_self_diagnostic_command_is_handled_locally_for_owner

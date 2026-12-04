@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "Community 6"
+community: "AgentRegistry"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/AgentRegistry
 ---
 
 # Tests for Phase 7: Security Hardening modules. Tests encrypted_store,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_security_hardening.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry

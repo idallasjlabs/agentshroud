@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "Community 455"
+community: "CollaboratorActivityTracker"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_455
+  - community/CollaboratorActivityTracker
 ---
 
 # Tracks collaborator messages at the gateway level. Records every inbound…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CollaboratorActivityTracker]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_455
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

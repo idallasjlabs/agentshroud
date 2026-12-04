@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "A2AProxy"
-location: "L199"
+community: "MCPToolCall"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/MCPToolCall
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `method` [EXTRACTED]
-- [[_norm()_1]] - `calls` [EXTRACTED]
+- [[MCPToolResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

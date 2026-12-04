@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_deployment_mode.py"
 type: "rationale"
-community: "Community 491"
+community: "test_deployment_mode.py"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_491
+  - community/test_deployment_modepy
 ---
 
 # Deployment mode (AGENTSHROUD_DEPLOYMENT): local agents, hosted (cloud) agents,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_deployment_mode.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_491
+#graphify/rationale #graphify/EXTRACTED #community/test_deployment_modepy

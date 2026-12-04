@@ -31,8 +31,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ADR-001 Transparent Proxy Decision]]
-- 1 edge to [[_COMMUNITY_TrustManager_1]]
 - 1 edge to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 1 edge to [[_COMMUNITY_TrustManager_1]]
 - 1 edge to [[_COMMUNITY_ADR-005 SHA-256 Hash Chain Audit Integrity]]
 
 ## Top bridge nodes

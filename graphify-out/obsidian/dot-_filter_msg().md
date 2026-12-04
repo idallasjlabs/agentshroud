@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_aws_key_redacted()]] - `calls` [EXTRACTED]
 - [[dot-test_clean_message_unchanged()]] - `calls` [EXTRACTED]
-- [[dot-test_credit_card_redacted()_1]] - `calls` [EXTRACTED]
+- [[dot-test_credit_card_redacted()]] - `calls` [EXTRACTED]
 - [[dot-test_openai_key_redacted()]] - `calls` [EXTRACTED]
 - [[dot-test_password_assignment_redacted()]] - `calls` [EXTRACTED]
 - [[dot-test_secret_assignment_redacted()]] - `calls` [EXTRACTED]

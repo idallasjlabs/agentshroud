@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_8]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Purpose_125]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Related Skills_55]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Usage_65]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[hermesskillsi-mnemosyneREADME]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Mnemosyne — Retention Engineer_8]] - document - .agents/skills/mnemosyne/README.md
+- [[Purpose_61]] - document - .agents/skills/mnemosyne/README.md
+- [[Related Skills_25]] - document - .agents/skills/mnemosyne/README.md
+- [[Usage_31]] - document - .agents/skills/mnemosyne/README.md
+- [[mnemosyneREADME]] - document - .agents/skills/mnemosyne/README.md
 
 ## Live Query (requires Dataview plugin)
 

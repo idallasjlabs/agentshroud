@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/daedalus/SKILL.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Community 1133"
-location: "L20"
+community: "Vulcan — Subject Matter Auditor"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1133
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Daedalus — Concept Illustrator_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1133
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

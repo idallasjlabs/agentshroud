@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 0"
+community: "test_mfa_guard.py"
 location: "L309"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/test_mfa_guardpy
 ---
 
 # # NOTE: Called within _lock context
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[queue.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy

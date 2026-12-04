@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/PromptGuard
 ---
 
 # str
 
 ## Connections
-- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

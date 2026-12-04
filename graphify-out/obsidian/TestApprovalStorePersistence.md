@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "Community 0"
+community: "ingest_api/config.py"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ingest_api/configpy
 ---
 
 # TestApprovalStorePersistence
 
 ## Connections
-- [[.test_store_expires_old_items()]] - `method` [EXTRACTED]
-- [[.test_store_persists_across_reopen()]] - `method` [EXTRACTED]
-- [[.test_store_save_and_load()]] - `method` [EXTRACTED]
-- [[.test_store_update_status()]] - `method` [EXTRACTED]
+- [[dot-test_store_expires_old_items()]] - `method` [EXTRACTED]
+- [[dot-test_store_persists_across_reopen()]] - `method` [EXTRACTED]
+- [[dot-test_store_save_and_load()]] - `method` [EXTRACTED]
+- [[dot-test_store_update_status()]] - `method` [EXTRACTED]
 - [[ApprovalQueueItem]] - `uses` [INFERRED]
 - [[ApprovalStore]] - `uses` [INFERRED]
 - [[Queue persistence across restart.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_stress.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

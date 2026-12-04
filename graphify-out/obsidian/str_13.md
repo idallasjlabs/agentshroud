@@ -1,16 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 944"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_944
+  - community/soc/modelspy
 ---
 
 # str
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[AuditResult]] - `inherits` [EXTRACTED]
+- [[EgressStatus]] - `inherits` [EXTRACTED]
+- [[HealthStatus]] - `inherits` [EXTRACTED]
+- [[Platform]] - `inherits` [EXTRACTED]
+- [[RiskLevel_5]] - `inherits` [EXTRACTED]
+- [[SCLInterface]] - `inherits` [EXTRACTED]
+- [[ServiceStatus]] - `inherits` [EXTRACTED]
+- [[Severity_1]] - `inherits` [EXTRACTED]
+- [[UserRole]] - `inherits` [EXTRACTED]
+- [[WSEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_944
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

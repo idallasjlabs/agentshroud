@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestRegistration]] - `method` [EXTRACTED]
 - [[_client_info()]] - `calls` [EXTRACTED]
-- [[_profile()_1]] - `calls` [EXTRACTED]
+- [[_profile()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_linked

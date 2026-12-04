@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_web_proxy_security.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L24"
+community: "test_edge_service_routes.py"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[MockDNSVerdict]] - `method` [EXTRACTED]
+- [[dot-__init__()_99]] - `calls` [EXTRACTED]
+- [[Any_37]] - `references` [EXTRACTED]
+- [[GatewayError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

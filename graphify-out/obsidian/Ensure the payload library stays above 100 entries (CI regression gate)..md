@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "rationale"
-community: "Community 81"
+community: "normalize_input"
 location: "L405"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/normalize_input
 ---
 
 # Ensure the payload library stays above 100 entries (CI regression gate).
 
 ## Connections
-- [[.test_payload_count_meets_minimum()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_payload_count_meets_minimum()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/normalize_input

@@ -1,23 +1,23 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/HTTP_PROXY.md"
 type: "document"
-community: "Community 1388"
+community: "HTTP_PROXY / HTTPS_PROXY"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1388
+  - community/HTTP_PROXY_/_HTTPS_PROXY
 ---
 
 # HTTP_PROXY / HTTPS_PROXY
 
 ## Connections
-- [[Current Status_3]] - `contains` [EXTRACTED]
+- [[Current Status_2]] - `contains` [EXTRACTED]
 - [[Description_6]] - `contains` [EXTRACTED]
 - [[Gateway Proxy Port]] - `contains` [EXTRACTED]
 - [[HTTP_PROXY]] - `contains` [EXTRACTED]
-- [[Related Notes_44]] - `contains` [EXTRACTED]
-- [[Value_3]] - `contains` [EXTRACTED]
+- [[Related Notes_32]] - `contains` [EXTRACTED]
+- [[Value_1]] - `contains` [EXTRACTED]
 - [[When Enabled]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1388
+#graphify/document #graphify/EXTRACTED #community/HTTP_PROXY_/_HTTPS_PROXY

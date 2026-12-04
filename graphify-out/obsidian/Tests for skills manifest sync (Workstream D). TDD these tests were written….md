@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "rationale"
-community: "Community 91"
+community: ".from_source"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/from_source
 ---
 
 # Tests for skills manifest sync (Workstream D). TDD: these tests were written…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_skills_manifest_sync.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/from_source

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1173"
+community: "TestWebProxySecurityIntegration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1173
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Any
 
 ## Connections
-- [[._build_bridge()]] - `references` [EXTRACTED]
+- [[dot-_audit()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_2]] - `references` [EXTRACTED]
+- [[dot-to_dict()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1173
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

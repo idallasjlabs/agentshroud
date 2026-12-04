@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "Community 1"
+community: "ForwardRequest"
 location: "L166"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1
+  - graphify/EXTRACTED
+  - community/ForwardRequest
 ---
 
 # dependency()
@@ -15,4 +15,4 @@ tags:
 - [[create_auth_dependency()]] - `indirect_call` [INFERRED]
 - [[get_auth_dependency()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

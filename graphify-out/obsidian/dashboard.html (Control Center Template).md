@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/web/templates/dashboard.html"
 type: "code"
-community: "Community 2895"
+community: "dashboard.html (Control Center Template)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2895
+  - community/dashboardhtml_Control_Center_Template
 ---
 
 # dashboard.html (Control Center Template)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2895
+#graphify/code #graphify/EXTRACTED #community/dashboardhtml_Control_Center_Template

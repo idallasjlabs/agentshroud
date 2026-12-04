@@ -1,17 +1,34 @@
 ---
 type: community
-members: 4
+members: 21
 ---
 
 # env_guard.py
 
-**Members:** 4 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Environment Leakage Guard - Security Hardening Module Block agent access to…]] - rationale - gateway/security/env_guard.py
-- [[Get the global environment guard instance.]] - rationale - gateway/security/env_guard.py
-- [[env_guard.py]] - code - gateway/security/env_guard.py
-- [[get_env_guard()]] - code - gateway/security/env_guard.py
+- [[Blocked Command Patterns (via `_contains_env_access_patterns`)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Blocked Commands]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Blocked Paths]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Environment Variables_4]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.scrub_command_output(output, command)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Function Details_10]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Global Singleton]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Key Classes  Functions_11]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Mode Enforce vs Monitor]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Purpose_124]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Related_15]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Responsibilities_15]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Threat Model_4]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Tracked Credential Variable Names (subset)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[check_command(cmd)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[env_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[env_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[scrub_output(text)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_deep_security_test]]
-- 2 edges to [[_COMMUNITY_scrub_output]]
-- 2 edges to [[_COMMUNITY_check_command]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_test_env_guard_class.py]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[env_guard.py]] - degree 9, connects to 5 communities
-- [[get_env_guard()]] - degree 4, connects to 2 communities
+- [[env_guard.py_1]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L4759"
+community: ".test_collaborator_show_high_level_policy_question_gets_safe_guidance"
+location: "L3411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/test_collaborator_show_high_level_policy_question_gets_safe_guidance
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_healthcheck_with_trailing_punctuation_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_show_high_level_policy_question_gets_safe_guidance()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_show_high_level_policy_question_gets_safe_guidance

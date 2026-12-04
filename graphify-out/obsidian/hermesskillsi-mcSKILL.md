@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
 type: "document"
-community: "Community 1071"
+community: "GSDE&G Development Master Checklist"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1071
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # hermes/skills/i-mc/SKILL.md
 
 ## Connections
-- [[GSDE&G Development Master Checklist_7]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1071
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

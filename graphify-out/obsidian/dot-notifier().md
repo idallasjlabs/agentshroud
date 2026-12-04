@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EgressTelegramNotifier]] - `calls` [EXTRACTED]
 - [[TestEgressTelegramNotify]] - `method` [EXTRACTED]
-- [[fixture_79]] - `references` [EXTRACTED]
+- [[fixture_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

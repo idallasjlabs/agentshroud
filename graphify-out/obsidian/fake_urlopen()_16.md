@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_failover.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 82"
-location: "L148"
+community: "PassthroughPipeline"
+location: "L3700"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/PassthroughPipeline
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[test_forward_request_default_still_retries_429()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

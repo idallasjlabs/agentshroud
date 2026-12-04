@@ -1,20 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: "README.md"
 type: "document"
-community: "Community 1841"
-location: "L384"
+community: "README.md"
+location: "L479"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1841
+  - community/READMEmd
 ---
 
 # Development
 
 ## Connections
-- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
-- [[Exec into Container]] - `contains` [EXTRACTED]
-- [[Rebuild Containers]] - `contains` [EXTRACTED]
-- [[Verify Security]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1841
+#graphify/document #graphify/EXTRACTED #community/READMEmd

@@ -1,21 +1,20 @@
 ---
-source_file: "docker/QUICKSTART.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 1718"
-location: "L232"
+community: "Troubleshooting"
+location: "L1807"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1718
+  - community/Troubleshooting
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[API Key Error]] - `contains` [EXTRACTED]
-- [[AgentShroud Phase 3 - Quick Start Guide]] - `contains` [EXTRACTED]
-- [[Container Won't Start_1]] - `contains` [EXTRACTED]
-- [[Gateway Returns 401 Unauthorized]] - `contains` [EXTRACTED]
-- [[OpenClaw Not Responding]] - `contains` [EXTRACTED]
+- [[Connection Issues]] - `contains` [EXTRACTED]
+- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
+- [[MCP Server Not Found]] - `contains` [EXTRACTED]
+- [[Permission Errors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1718
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/sf.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 975"
-location: "L131"
+community: "Athena — Knowledge Distiller"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_975
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
+- [[show_notes_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_975
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

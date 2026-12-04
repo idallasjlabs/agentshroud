@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 442"
+community: "AgentShroud Prerequisites"
 location: "L686"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_442
+  - community/AgentShroud_Prerequisites
 ---
 
 # 📚 Additional Resources
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_442
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Prerequisites

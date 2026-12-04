@@ -1,16 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 24"
+community: "forward.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/forwardpy
 ---
 
 # Request
 
 ## Connections
-- [[edge_rpc()]] - `references` [EXTRACTED]
+- [[_process_inbound()]] - `references` [EXTRACTED]
+- [[auth_dep()_4]] - `references` [EXTRACTED]
+- [[email_send()]] - `references` [EXTRACTED]
+- [[email_send_owner()]] - `references` [EXTRACTED]
+- [[forward_content()]] - `references` [EXTRACTED]
+- [[forward_content_stream()]] - `references` [EXTRACTED]
+- [[telegram_webhook()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/forwardpy

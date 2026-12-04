@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 81"
+community: "normalize_input"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/normalize_input
 ---
 
 # test_adversarial_injection.py
@@ -29,8 +29,8 @@ tags:
 - [[_normalizer_transforms()]] - `contains` [EXTRACTED]
 - [[_prompt_guard_detects()]] - `contains` [EXTRACTED]
 - [[heuristic_classifier.py]] - `imports_from` [EXTRACTED]
-- [[input_normalizer.py_2]] - `imports_from` [EXTRACTED]
+- [[input_normalizer.py]] - `imports_from` [EXTRACTED]
 - [[normalize_input()]] - `imports` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/normalize_input

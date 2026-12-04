@@ -1,32 +1,17 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
-type: "code"
-community: "Community 94"
+source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
+type: "document"
+community: "http_proxy.py"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/http_proxypy
 ---
 
-# http_proxy.py
+# http_proxy.py.md
 
 ## Connections
-- [[NOTE api.telegram.org is intentionally NOT listed here. The bot is]] - `rationale_for` [EXTRACTED]
-- [[EgressAction]] - `imports` [EXTRACTED]
-- [[EgressFilter]] - `imports` [EXTRACTED]
-- [[HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…]] - `rationale_for` [EXTRACTED]
-- [[HTTPConnectProxy]] - `contains` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
-- [[WebProxyConfig]] - `imports` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[run_clamscan()]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_http_proxy_coverage.py]] - `imports_from` [EXTRACTED]
-- [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[http_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/document #graphify/EXTRACTED #community/http_proxypy

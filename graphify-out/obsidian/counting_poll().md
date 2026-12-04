@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "Community 620"
+community: "test_security_toolchain.py"
 location: "L144"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_620
+  - community/test_security_toolchainpy
 ---
 
 # counting_poll()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_stop_halts_run_loop()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_620
+#graphify/code #graphify/INFERRED #community/test_security_toolchainpy

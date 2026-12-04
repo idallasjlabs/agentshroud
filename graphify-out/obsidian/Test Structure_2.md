@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: ".opencode/agents/i-tdd.md"
 type: "document"
-community: "Community 1039"
-location: "L35"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1039
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Test Structure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1039
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

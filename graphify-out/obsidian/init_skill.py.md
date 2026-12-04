@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/init_skill.py"
 type: "code"
-community: "Community 1127"
+community: "init_skill.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1127
+  - community/init_skillpy
 ---
 
 # init_skill.py
@@ -16,9 +16,9 @@ tags:
 - [[Skill Initializer - Creates a new skill from template Usage init_skill.py…]] - `rationale_for` [EXTRACTED]
 - [[create_resource_dirs()]] - `contains` [EXTRACTED]
 - [[init_skill()]] - `contains` [EXTRACTED]
-- [[main()_3]] - `contains` [EXTRACTED]
+- [[main()_1]] - `contains` [EXTRACTED]
 - [[normalize_skill_name()]] - `contains` [EXTRACTED]
 - [[parse_resources()]] - `contains` [EXTRACTED]
 - [[title_case_skill_name()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1127
+#graphify/code #graphify/EXTRACTED #community/init_skillpy

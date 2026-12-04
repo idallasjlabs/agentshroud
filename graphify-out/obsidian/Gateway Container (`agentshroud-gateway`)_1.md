@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
 type: "document"
-community: "Community 777"
+community: "All Environment Variables"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_777
+  - community/All_Environment_Variables
 ---
 
 # Gateway Container (`agentshroud-gateway`)
@@ -16,6 +16,6 @@ tags:
 - [[All Environment Variables_1]] - `contains` [EXTRACTED]
 - [[Derived (set at runtime by `config.py`)]] - `contains` [EXTRACTED]
 - [[Optional  Runtime]] - `contains` [EXTRACTED]
-- [[Required]] - `contains` [EXTRACTED]
+- [[Required_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_777
+#graphify/document #graphify/EXTRACTED #community/All_Environment_Variables

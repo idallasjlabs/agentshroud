@@ -12,9 +12,9 @@ members: 8
 - [[Built-in Default Agents]] - document - .github/COPILOT_CLI_SETUP.md
 - [[COPILOT_CLI_SETUP]] - document - .github/COPILOT_CLI_SETUP.md
 - [[GitHub Copilot CLI Setup Guide]] - document - .github/COPILOT_CLI_SETUP.md
-- [[MCP Server Integration]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Overview_5]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Questions]] - document - .github/COPILOT_CLI_SETUP.md
+- [[MCP Server Integration_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Overview_8]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Questions_2]] - document - .github/COPILOT_CLI_SETUP.md
 - [[References_1]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)

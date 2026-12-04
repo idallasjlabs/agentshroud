@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestSlackSocketClient]] - `method` [EXTRACTED]
-- [[__aenter__()]] - `contains` [EXTRACTED]
-- [[__aexit__()]] - `contains` [EXTRACTED]
+- [[__aenter__()_4]] - `contains` [EXTRACTED]
+- [[__aexit__()_4]] - `contains` [EXTRACTED]
 - [[__aiter__()]] - `contains` [EXTRACTED]
 - [[__anext__()]] - `contains` [EXTRACTED]
-- [[__init__()_2]] - `contains` [EXTRACTED]
+- [[__init__()_20]] - `contains` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
+- [[asyncio_80]] - `references` [EXTRACTED]
 - [[events_api envelopes call proxy.handle_event with the payload.]] - `rationale_for` [EXTRACTED]
-- [[send()]] - `contains` [EXTRACTED]
+- [[send()_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

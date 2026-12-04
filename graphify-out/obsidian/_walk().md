@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/mcp_permissions.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 21"
-location: "L513"
+community: "MCPProxy"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/MCPProxy
 ---
 
 # _walk()
 
 ## Connections
-- [[.check_tool_parameters()]] - `contains` [EXTRACTED]
+- [[dot-_extract_egress_targets()]] - `contains` [EXTRACTED]
+- [[_add()]] - `calls` [EXTRACTED]
 - [[_walk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

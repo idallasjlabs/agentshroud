@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/__init__.py"
 type: "concept"
-community: "Community 2465"
+community: "Wazuh (file integrity monitoring)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2465
+  - community/Wazuh_file_integrity_monitoring
 ---
 
 # Wazuh (file integrity monitoring)
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2465
+#graphify/concept #graphify/EXTRACTED #community/Wazuh_file_integrity_monitoring

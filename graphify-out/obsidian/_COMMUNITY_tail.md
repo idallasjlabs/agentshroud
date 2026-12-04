@@ -12,7 +12,7 @@ members: 8
 - [[dot-test_keeps_last_n_lines()]] - code - gateway/tests/test_multi_host_test.py
 - [[dot-test_only_newlines()]] - code - gateway/tests/test_multi_host_test.py
 - [[dot-test_shorter_than_n()]] - code - gateway/tests/test_multi_host_test.py
-- [[dot-test_strips_trailing_newline()_1]] - code - gateway/tests/test_multi_host_test.py
+- [[dot-test_strips_trailing_newline()]] - code - gateway/tests/test_multi_host_test.py
 - [[Return the last ``lines`` non-trailing-empty lines of ``text``.]] - rationale - gateway/tools/multi_host_test.py
 - [[TestTail]] - code - gateway/tests/test_multi_host_test.py
 - [[tail()]] - code - gateway/tools/multi_host_test.py

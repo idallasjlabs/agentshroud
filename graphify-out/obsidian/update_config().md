@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "api.py"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/apipy
 ---
 
 # update_config()
@@ -18,4 +18,4 @@ tags:
 - [[import_config()]] - `calls` [EXTRACTED]
 - [[put_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/apipy

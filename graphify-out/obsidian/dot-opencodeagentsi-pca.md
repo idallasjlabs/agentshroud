@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-pca.md
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_4]] - `contains` [EXTRACTED]
+- [[Skill Pre-Change Analysis (PCA)_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

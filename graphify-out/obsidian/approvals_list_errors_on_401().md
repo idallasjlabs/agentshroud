@@ -1,19 +1,19 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 447"
+community: ".new"
 location: "L1071"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_447
+  - community/new
 ---
 
 # approvals_list_errors_on_401()
 
 ## Connections
-- [[.new()]] - `calls` [EXTRACTED]
-- [[.with()]] - `calls` [EXTRACTED]
+- [[dot-new()]] - `calls` [EXTRACTED]
+- [[dot-with()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_447
+#graphify/code #graphify/EXTRACTED #community/new

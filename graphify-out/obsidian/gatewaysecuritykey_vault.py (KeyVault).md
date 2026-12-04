@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 2689"
+community: "gateway/security/key_vault.py (KeyVault)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2689
+  - community/gateway/security/key_vaultpy_KeyVault
 ---
 
 # gateway/security/key_vault.py (KeyVault)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2689
+#graphify/code #graphify/EXTRACTED #community/gateway/security/key_vaultpy_KeyVault

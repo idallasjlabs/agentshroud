@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 25"
+community: "EgressEvent"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/EgressEvent
 ---
 
 # monitor()
 
 ## Connections
 - [[EgressMonitor]] - `uses` [INFERRED]
-- [[fixture_40]] - `references` [EXTRACTED]
+- [[fixture_71]] - `references` [EXTRACTED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

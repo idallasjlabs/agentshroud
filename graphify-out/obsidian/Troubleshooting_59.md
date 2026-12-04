@@ -1,17 +1,17 @@
 ---
-source_file: "docker/bot-capabilities.md"
+source_file: ".llm_settings/docs/AWS_AGENT_README.md"
 type: "document"
-community: "Credential Management - 1Password Integration"
-location: "L211"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L319"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Credential_Management_-_1Password_Integration
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Credential Management - 1Password Integration]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

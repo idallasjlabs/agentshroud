@@ -1,25 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "TestEgressTelegramNotify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/TestEgressTelegramNotify
 ---
 
 # asyncio
 
 ## Connections
-- [[test_delete_entry()]] - `references` [EXTRACTED]
-- [[test_delete_nonexistent()]] - `references` [EXTRACTED]
-- [[test_get_entry()]] - `references` [EXTRACTED]
-- [[test_get_stats()_1]] - `references` [EXTRACTED]
-- [[test_initialize_is_idempotent()]] - `references` [EXTRACTED]
-- [[test_query_ledger()]] - `references` [EXTRACTED]
-- [[test_query_with_filter()]] - `references` [EXTRACTED]
-- [[test_query_with_forwarded_to_filter()]] - `references` [EXTRACTED]
-- [[test_query_with_time_filters()]] - `references` [EXTRACTED]
-- [[test_record_entry()]] - `references` [EXTRACTED]
+- [[dot-test_answer_callback_error()]] - `references` [EXTRACTED]
+- [[dot-test_answer_callback_success()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_allow_always_returns_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_approve_1h()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_approve_4h()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_approve_permanent()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_deny()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_deny_returns_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_invalid_format()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_missing_agent_id_safe()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_request_not_found()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_returns_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_notify_pending_failure()]] - `references` [EXTRACTED]
+- [[dot-test_notify_pending_success()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

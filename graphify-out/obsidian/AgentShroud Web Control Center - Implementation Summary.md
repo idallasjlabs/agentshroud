@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/WEB_CONTROL_CENTER_SUMMARY.md"
 type: "document"
-community: "Community 701"
+community: "AgentShroud Web Control Center - Implementation Summary"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_701
+  - community/AgentShroud_Web_Control_Center_-_Implementation_Summary
 ---
 
 # AgentShroud Web Control Center - Implementation Summary
@@ -24,4 +24,4 @@ tags:
 - [[🚀 What Was Built]] - `contains` [EXTRACTED]
 - [[🚢 Deployment Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_701
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Web_Control_Center_-_Implementation_Summary

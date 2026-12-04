@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-mc/SKILL.md"
 type: "document"
-community: "Community 908"
+community: "GIT-GUARD Skill Definition"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_908
+  - community/GIT-GUARD_Skill_Definition
 ---
 
 # GSDE&G Development Master Checklist Skill
@@ -19,4 +19,4 @@ tags:
 - [[i-mc README (Development Master Checklist)]] - `references` [EXTRACTED]
 - [[pr Skill (referenced, sibling dir)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_908
+#graphify/document #graphify/EXTRACTED #community/GIT-GUARD_Skill_Definition

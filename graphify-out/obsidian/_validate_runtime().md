@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "code"
-community: "Community 22"
+community: "installer.py"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/installerpy
 ---
 
 # _validate_runtime()
@@ -16,7 +16,7 @@ tags:
 - [[get_features_for_runtime()]] - `calls` [EXTRACTED]
 - [[get_missing_features()]] - `calls` [EXTRACTED]
 - [[get_security_options()]] - `calls` [EXTRACTED]
-- [[security.py_2]] - `contains` [EXTRACTED]
+- [[security.py]] - `contains` [EXTRACTED]
 - [[warn_missing_features()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/installerpy

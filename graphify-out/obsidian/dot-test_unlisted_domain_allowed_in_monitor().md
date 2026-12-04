@@ -12,7 +12,7 @@ tags:
 # .test_unlisted_domain_allowed_in_monitor()
 
 ## Connections
-- [[TestMonitorMode_1]] - `method` [EXTRACTED]
+- [[TestMonitorMode]] - `method` [EXTRACTED]
 - [[_make_filter()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_filter

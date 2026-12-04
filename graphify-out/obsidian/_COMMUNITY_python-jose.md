@@ -11,9 +11,9 @@ members: 8
 - [[Auth Methods]] - document - docs/vault/05 - Dependencies/python-jose.md
 - [[Current Usage]] - document - docs/vault/05 - Dependencies/python-jose.md
 - [[Key Features]] - document - docs/vault/05 - Dependencies/python-jose.md
-- [[Purpose_79]] - document - docs/vault/05 - Dependencies/python-jose.md
-- [[Related Notes_47]] - document - docs/vault/05 - Dependencies/python-jose.md
-- [[Security Note_1]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Purpose_24]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Related Notes_35]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Security Note]] - document - docs/vault/05 - Dependencies/python-jose.md
 - [[python-jose_1]] - document - docs/vault/05 - Dependencies/python-jose.md
 - [[python-jose]] - document - docs/vault/05 - Dependencies/python-jose.md
 

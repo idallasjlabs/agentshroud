@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-ab.md"
+source_file: ".agents/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 840"
-location: "L229"
+community: "Mode A — Single task"
+location: "L363"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_840
+  - community/Mode_A__Single_task
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_1]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_840
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

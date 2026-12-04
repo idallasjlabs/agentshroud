@@ -1,21 +1,21 @@
 ---
 source_file: "branding/README.md"
 type: "document"
-community: "Community 1364"
+community: "AgentShroud Primary Logo"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1364
+  - community/AgentShroud_Primary_Logo
 ---
 
 # branding/README.md
 
 ## Connections
 - [[AgentShroud Blue — 1583f0]] - `references` [EXTRACTED]
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
 - [[AgentShroud MerchandiseStationery Mockup]] - `references` [AMBIGUOUS]
 - [[AgentShroud Primary Logo]] - `references` [EXTRACTED]
 - [[QUICK-REFERENCE]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1364
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Primary_Logo

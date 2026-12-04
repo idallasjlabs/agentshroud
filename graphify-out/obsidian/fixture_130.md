@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "GroupApprovalRouter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/GroupApprovalRouter
 ---
 
 # fixture
 
 ## Connections
-- [[client()_19]] - `references` [EXTRACTED]
-- [[edge()_1]] - `references` [EXTRACTED]
-- [[holder()_1]] - `references` [EXTRACTED]
-- [[state()_1]] - `references` [EXTRACTED]
+- [[mock_send_message()]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
+- [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

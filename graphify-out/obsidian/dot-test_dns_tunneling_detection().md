@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # .test_dns_tunneling_detection()
@@ -16,4 +16,4 @@ tags:
 - [[High-entropy DNS queries indicate tunneling.]] - `rationale_for` [EXTRACTED]
 - [[TestExfiltrationDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

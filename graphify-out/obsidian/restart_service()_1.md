@@ -1,17 +1,24 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 9"
-location: "L97"
+community: "cli/main.py"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/cli/mainpy
 ---
 
 # restart_service()
 
 ## Connections
-- [[_make_service_manager()]] - `contains` [EXTRACTED]
+- [[Restart a service container.]] - `rationale_for` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[_output()]] - `calls` [EXTRACTED]
+- [[argument]] - `references` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[command_9]] - `references` [EXTRACTED]
+- [[option_1]] - `references` [EXTRACTED]
+- [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

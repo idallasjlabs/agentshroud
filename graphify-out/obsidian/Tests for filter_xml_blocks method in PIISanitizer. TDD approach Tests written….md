@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "rationale"
-community: "Community 0"
+community: "test_filter_xml_blocks.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/test_filter_xml_blockspy
 ---
 
 # Tests for filter_xml_blocks method in PIISanitizer. TDD approach: Tests written…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_filter_xml_blocks.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/test_filter_xml_blockspy

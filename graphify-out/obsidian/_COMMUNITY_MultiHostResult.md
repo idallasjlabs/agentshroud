@@ -11,7 +11,7 @@ members: 21
 - [[dot-all_ok()]] - code - gateway/tools/multi_host_test.py
 - [[dot-exit_code()]] - code - gateway/tools/multi_host_test.py
 - [[dot-failed()]] - code - gateway/tools/multi_host_test.py
-- [[dot-ok()]] - code - gateway/tools/multi_host_test.py
+- [[dot-ok()_1]] - code - gateway/tools/multi_host_test.py
 - [[dot-passed()]] - code - gateway/tools/multi_host_test.py
 - [[dot-render_summary()]] - code - gateway/tools/multi_host_test.py
 - [[dot-test_ok_only_when_pass()]] - code - gateway/tests/test_multi_host_test.py
@@ -38,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_multi_host_test.py]]
 - 4 edges to [[_COMMUNITY_test_multi_host_test.py]]
+- 4 edges to [[_COMMUNITY_multi_host_test.py]]
 - 2 edges to [[_COMMUNITY_run_multi_host]]
 
 ## Top bridge nodes

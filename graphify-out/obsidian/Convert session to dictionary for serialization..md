@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "Community 148"
+community: "test_session_manager.py"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/test_session_managerpy
 ---
 
 # Convert session to dictionary for serialization.
 
 ## Connections
-- [[.to_dict()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-to_dict()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_148
+#graphify/rationale #graphify/EXTRACTED #community/test_session_managerpy

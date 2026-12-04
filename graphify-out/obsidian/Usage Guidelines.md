@@ -1,19 +1,17 @@
 ---
-source_file: "branding/README.md"
+source_file: "docs/project/legal/TRADEMARK.md"
 type: "document"
-community: "Community 911"
-location: "L54"
+community: "README.md"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/READMEmd
 ---
 
 # Usage Guidelines
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
-- [[Do's]] - `contains` [EXTRACTED]
-- [[Don'ts]] - `contains` [EXTRACTED]
+- [[Trademark Notice]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/READMEmd

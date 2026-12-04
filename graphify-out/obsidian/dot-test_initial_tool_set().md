@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "FakeKeychain"
+community: "test_edge_descriptors.py"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/test_edge_descriptorspy
 ---
 
 # .test_initial_tool_set()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDescriptorShape]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/test_edge_descriptorspy

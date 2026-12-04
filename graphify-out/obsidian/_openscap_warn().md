@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 803"
+community: "test_scanner_integration.py"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_803
+  - community/test_scanner_integrationpy
 ---
 
 # _openscap_warn()
 
 ## Connections
-- [[.test_four_when_openscap_running_with_failures()]] - `calls` [EXTRACTED]
-- [[.test_managed_when_has_failures()]] - `calls` [EXTRACTED]
-- [[Any_73]] - `references` [EXTRACTED]
+- [[dot-test_four_when_openscap_running_with_failures()]] - `calls` [EXTRACTED]
+- [[dot-test_managed_when_has_failures()]] - `calls` [EXTRACTED]
+- [[Any_35]] - `references` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_803
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

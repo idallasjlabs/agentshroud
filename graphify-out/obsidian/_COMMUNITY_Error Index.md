@@ -11,13 +11,13 @@ members: 10
 - [[Auth Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 - [[Container Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 - [[Egress Filter Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Error Index_1]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
+- [[Error Index]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 - [[HTTP Status Codes]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 - [[MCP Proxy Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 - [[PII Pipeline Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 - [[Prompt Injection Blocks]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Related Notes_29]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Startup Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
+- [[Related Notes_16]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
+- [[Startup Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[Error Index_1]] - degree 10, connects to 1 community
+- [[Error Index]] - degree 10, connects to 1 community

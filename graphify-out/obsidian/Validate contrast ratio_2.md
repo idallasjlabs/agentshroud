@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-bs/SKILL.md"
+source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Community 651"
-location: "L89"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_651
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # Validate contrast ratio
 
 ## Connections
-- [[openclawskillsi-bsSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-bs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_651
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

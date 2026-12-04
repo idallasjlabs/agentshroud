@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/delegation.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "DelegationPrivilege"
-location: "L73"
+community: "FileIntegrityRecord"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/FileIntegrityRecord
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Delegation]] - `method` [EXTRACTED]
+- [[Any_7]] - `references` [EXTRACTED]
+- [[Convert to dictionary for JSON serialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/FileIntegrityRecord

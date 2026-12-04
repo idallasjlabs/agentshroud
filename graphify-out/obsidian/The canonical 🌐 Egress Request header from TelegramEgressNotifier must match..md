@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 99"
+community: "TestOutboundClassifierHelpers"
 location: "L4691"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/TestOutboundClassifierHelpers
 ---
 
 # The canonical 🌐 *Egress Request* header from TelegramEgressNotifier must match.
 
 ## Connections
-- [[.test_true_on_real_egress_banner_header()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_true_on_real_egress_banner_header()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_99
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

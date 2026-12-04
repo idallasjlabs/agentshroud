@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 150"
-location: "L305"
+community: "SecureBrowser - Enterprise Secure Browser Automation"
+location: "L328"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automation
 ---
 
 # "Browser timeout"
 
 ## Connections
-- [[Troubleshooting_11]] - `contains` [EXTRACTED]
+- [[Troubleshooting_29]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_150
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation

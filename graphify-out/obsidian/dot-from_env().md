@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/memory_config.py"
+source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "middleware.py"
-location: "L107"
+community: "KillSwitchConfig"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/KillSwitchConfig
 ---
 
 # .from_env()
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-test_config_from_env()]] - `calls` [EXTRACTED]
-- [[Create configuration from environment variables.]] - `rationale_for` [EXTRACTED]
-- [[MemorySecurityConfig]] - `method` [EXTRACTED]
+- [[dot-__init__()_83]] - `calls` [EXTRACTED]
+- [[KillSwitchConfig]] - `method` [EXTRACTED]
+- [[Load configuration from environment variables.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

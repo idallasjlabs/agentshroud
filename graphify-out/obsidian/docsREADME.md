@@ -1,12 +1,12 @@
 ---
 source_file: "docs/README.md"
 type: "document"
-community: "Community 508"
+community: "docs/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_508
+  - community/docs/READMEmd
 ---
 
 # docs/README.md
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[APPLE-SERVICES-SETUP]] - `references` [EXTRACTED]
 - [[AgentShroud Documentation]] - `contains` [EXTRACTED]
-- [[AgentShroud Security Value Proposition - Revised]] - `references` [EXTRACTED]
+- [[AgentShroud Security Value Proposition - Revised_1]] - `references` [EXTRACTED]
 - [[BOT_DEVELOPMENT_TEAM_RPI_SETUP]] - `references` [EXTRACTED]
 - [[DEVELOPMENT_WORKFLOW_READ_ONLY]] - `references` [EXTRACTED]
 - [[GOOGLE-CALENDAR-QUICK-SETUP]] - `references` [EXTRACTED]
@@ -29,5 +29,6 @@ tags:
 - [[TELEGRAM_SETUP]] - `references` [EXTRACTED]
 - [[VERIFICATION_RESULTS]] - `references` [EXTRACTED]
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - `references` [EXTRACTED]
+- [[archiveREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_508
+#graphify/document #graphify/EXTRACTED #community/docs/READMEmd

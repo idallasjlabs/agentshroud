@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "BotConfig"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/BotConfig
 ---
 
 # .base_url()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BotConfig]] - `method` [EXTRACTED]
 - [[Compute the bot's internal base URL from hostname and port.]] - `rationale_for` [EXTRACTED]
-- [[_stream()_1]] - `indirect_call` [INFERRED]
-- [[list_agents()]] - `indirect_call` [INFERRED]
+- [[_stream()]] - `indirect_call` [INFERRED]
+- [[list_agents()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/BotConfig

@@ -1,17 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
-type: "document"
-community: "Community 1223"
+source_file: "gateway/runtime/engine.py"
+type: "code"
+community: "DockerEngine"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1223
+  - community/DockerEngine
 ---
 
-# engine.py.md
+# engine.py
 
 ## Connections
-- [[engine.py_1]] - `contains` [EXTRACTED]
+- [[ABC]] - `imports_from` [EXTRACTED]
+- [[ContainerEngine]] - `contains` [EXTRACTED]
+- [[ContainerInfo]] - `contains` [EXTRACTED]
+- [[apple_engine.py]] - `imports_from` [EXTRACTED]
+- [[docker_engine.py]] - `imports_from` [EXTRACTED]
+- [[podman_engine.py]] - `imports_from` [EXTRACTED]
+- [[runtime__init__.py]] - `re_exports` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1223
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

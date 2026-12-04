@@ -42,8 +42,8 @@ members: 37
 - [[Validate examplesdocker-compose.production.yml.]] - rationale - gateway/tests/test_docker_compose.py
 - [[_load_compose()]] - code - gateway/tests/test_docker_compose.py
 - [[_load_compose_raw()]] - code - gateway/tests/test_docker_compose.py
-- [[fixture_90]] - code
-- [[parametrize_15]] - code
+- [[fixture_52]] - code
+- [[parametrize_16]] - code
 - [[test_docker_compose.py]] - code - gateway/tests/test_docker_compose.py
 
 ## Live Query (requires Dataview plugin)

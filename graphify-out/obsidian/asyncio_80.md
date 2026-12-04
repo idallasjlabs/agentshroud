@@ -1,28 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 46"
+community: ".test_events_api_envelope_dispatches_handle_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # asyncio
 
 ## Connections
-- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
-- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
-- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
-- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
-- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
+- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `references` [EXTRACTED]
+- [[dot-test_get_wss_url_raises_on_api_error()]] - `references` [EXTRACTED]
+- [[dot-test_get_wss_url_returns_url_on_success()]] - `references` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `references` [EXTRACTED]
+- [[dot-test_run_resets_backoff_after_successful_connect()]] - `references` [EXTRACTED]
+- [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

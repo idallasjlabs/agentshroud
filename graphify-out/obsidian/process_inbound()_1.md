@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 323"
-location: "L247"
+community: "FakeRBAC"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/FakeRBAC
 ---
 
 # process_inbound()
 
 ## Connections
-- [[.test_pipeline_not_called_without_text()]] - `contains` [EXTRACTED]
-- [[FakePipelineResult]] - `calls` [EXTRACTED]
+- [[dot-test_pipeline_error_fails_closed_for_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

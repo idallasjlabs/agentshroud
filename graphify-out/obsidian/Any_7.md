@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1415"
+community: "FileIntegrityRecord"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1415
+  - community/FileIntegrityRecord
 ---
 
 # Any
 
 ## Connections
-- [[_stub_summary()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_1]] - `references` [EXTRACTED]
+- [[dot-get_integrity_status()]] - `references` [EXTRACTED]
+- [[dot-get_recent_alerts()]] - `references` [EXTRACTED]
+- [[dot-to_dict()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1415
+#graphify/code #graphify/EXTRACTED #community/FileIntegrityRecord

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 111"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/LockdownLevel
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
-- [[git_guard.py]] - `imports_from` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

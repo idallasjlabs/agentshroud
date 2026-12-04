@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/v0.8.0-egress-firewall.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 825"
-location: "L59"
+community: "2. AWS RDS MCP Server"
+location: "L596"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_825
+  - community/2_AWS_RDS_MCP_Server
 ---
 
 # Use Cases
 
 ## Connections
-- [[Feature Global Monitor-Only Mode (Observatory Mode)]] - `contains` [EXTRACTED]
+- [[2. AWS RDS MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_825
+#graphify/document #graphify/EXTRACTED #community/2_AWS_RDS_MCP_Server

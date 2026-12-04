@@ -1,22 +1,34 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 302"
+community: "TestEgressApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_302
+  - community/TestEgressApprovalQueue
 ---
 
 # asyncio
 
 ## Connections
-- [[.test_non_owner_cross_path_plain_message_still_blocked()]] - `references` [EXTRACTED]
-- [[.test_owner_message_mentioning_other_users_file_not_blocked()]] - `references` [EXTRACTED]
-- [[.test_owner_plain_message_with_path_not_blocked()]] - `references` [EXTRACTED]
-- [[.test_plain_message_mentioning_config_yaml_not_blocked()]] - `references` [EXTRACTED]
-- [[.test_plain_message_mentioning_etc_passwd_not_blocked()]] - `references` [EXTRACTED]
-- [[.test_plain_message_mentioning_memory_not_blocked()]] - `references` [EXTRACTED]
-- [[.test_tool_call_with_unauthorized_path_still_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_add_egress_rule_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_allowlist_persistence()]] - `references` [EXTRACTED]
+- [[dot-test_approval_flow_once()]] - `references` [EXTRACTED]
+- [[dot-test_approval_flow_permanent()]] - `references` [EXTRACTED]
+- [[dot-test_approval_flow_session()]] - `references` [EXTRACTED]
+- [[dot-test_approve_endpoint_logic()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_expired_requests()]] - `references` [EXTRACTED]
+- [[dot-test_denial_flow()]] - `references` [EXTRACTED]
+- [[dot-test_deny_endpoint_logic()]] - `references` [EXTRACTED]
+- [[dot-test_denylist_persistence()]] - `references` [EXTRACTED]
+- [[dot-test_emergency_block_all_denies_requests()]] - `references` [EXTRACTED]
+- [[dot-test_existing_rule_bypass()]] - `references` [EXTRACTED]
+- [[dot-test_get_egress_rules_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_pending_requests_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_remove_egress_rule_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_rule_management()]] - `references` [EXTRACTED]
+- [[dot-test_session_rules_not_persisted()]] - `references` [EXTRACTED]
+- [[dot-test_timeout_behavior()]] - `references` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_302
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

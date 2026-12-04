@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1159"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1159
+  - community/BrowserSecurityGuard
 ---
 
 # Exception
 
 ## Connections
-- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+- [[CredentialEntryBlocked]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1159
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

@@ -12,7 +12,7 @@ tags:
 # .test_four_scanned_workspace_stale()
 
 ## Connections
-- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
 - [[_mock_dir_with_files()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestScoreMalwareDefense

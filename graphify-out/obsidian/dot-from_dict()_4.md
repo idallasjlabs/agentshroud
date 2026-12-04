@@ -1,18 +1,22 @@
 ---
-source_file: "gateway/security/drift_detector.py"
+source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "drift_detector.py"
-location: "L39"
+community: "test_session_manager.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/test_session_managerpy
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-get_baseline()]] - `calls` [EXTRACTED]
-- [[ContainerSnapshot]] - `method` [EXTRACTED]
+- [[dot-_load_sessions()]] - `calls` [EXTRACTED]
+- [[dot-test_session_to_dict_and_back()]] - `calls` [EXTRACTED]
+- [[Any_22]] - `references` [EXTRACTED]
+- [[ConversationMessage]] - `calls` [EXTRACTED]
+- [[Create session from dictionary.]] - `rationale_for` [EXTRACTED]
+- [[UserSession]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

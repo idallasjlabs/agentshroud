@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 135"
+community: "AlertDispatcher"
 location: "L861"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/AlertDispatcher
 ---
 
 # Duplicate alerts should be deduplicated.
 
 ## Connections
-- [[.test_alert_dedup()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_alert_dedup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_135
+#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher

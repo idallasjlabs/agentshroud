@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 28"
-location: "L478"
+community: "discover_upstream_versions.py"
+location: "L210"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_28
+  - graphify/INFERRED
+  - community/discover_upstream_versionspy
 ---
 
 # _run()
 
 ## Connections
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_real_queue()]] - `calls` [EXTRACTED]
-- [[test_enforce_real_queue_high_risk_not_downgraded_to_allow()]] - `contains` [EXTRACTED]
+- [[_call_with_deadline()]] - `indirect_call` [INFERRED]
+- [[fn()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy

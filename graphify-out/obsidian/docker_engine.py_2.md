@@ -1,21 +1,24 @@
 ---
-source_file: "gateway/runtime/docker_engine.py"
-type: "code"
-community: "Community 106"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
+type: "document"
+community: "docker_engine.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/docker_enginepy
 ---
 
 # docker_engine.py
 
 ## Connections
-- [[ContainerEngine]] - `imports` [EXTRACTED]
-- [[ContainerInfo]] - `imports` [EXTRACTED]
-- [[DockerEngine]] - `contains` [EXTRACTED]
-- [[engine.py_2]] - `imports_from` [EXTRACTED]
-- [[runtime__init__.py]] - `re_exports` [EXTRACTED]
+- [[Configuration  Environment Variables_23]] - `contains` [EXTRACTED]
+- [[Docker Security Options Used]] - `contains` [EXTRACTED]
+- [[Function Details_37]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_40]] - `contains` [EXTRACTED]
+- [[Purpose_173]] - `contains` [EXTRACTED]
+- [[Related_44]] - `contains` [EXTRACTED]
+- [[Responsibilities_44]] - `contains` [EXTRACTED]
+- [[docker_engine.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/document #graphify/EXTRACTED #community/docker_enginepy

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/runbooks/backup-restore.md"
 type: "concept"
-community: "Community 568"
+community: "raspberry-pi.md"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_568
+  - graphify/AMBIGUOUS
+  - community/raspberry-pimd
 ---
 
 # Disaster Recovery Full Rebuild Procedure
@@ -14,4 +14,4 @@ tags:
 - [[backup-restore]] - `references` [EXTRACTED]
 - [[raspberry-pi]] - `references` [AMBIGUOUS]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_568
+#graphify/concept #graphify/AMBIGUOUS #community/raspberry-pimd

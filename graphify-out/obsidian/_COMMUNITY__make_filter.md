@@ -46,7 +46,7 @@ members: 41
 - [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
 - [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
 - [[TestLogging]] - code - gateway/tests/test_egress_filter.py
-- [[TestMonitorMode_1]] - code - gateway/tests/test_egress_filter.py
+- [[TestMonitorMode]] - code - gateway/tests/test_egress_filter.py
 - [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
 - [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
 
@@ -58,13 +58,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_EgressAction]]
-- 6 edges to [[_COMMUNITY_EgressPolicy]]
-- 5 edges to [[_COMMUNITY_EgressFilter]]
+- 19 edges to [[_COMMUNITY_EgressPolicy]]
+- 4 edges to [[_COMMUNITY_EgressFilter]]
+- 3 edges to [[_COMMUNITY_asyncio_2]]
+- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
 
 ## Top bridge nodes
-- [[_make_filter()]] - degree 32, connects to 3 communities
-- [[TestEnforceMode]] - degree 12, connects to 3 communities
-- [[TestIPRules]] - degree 11, connects to 3 communities
+- [[_make_filter()]] - degree 32, connects to 4 communities
+- [[TestEnforceMode]] - degree 12, connects to 2 communities
+- [[TestIPRules]] - degree 11, connects to 2 communities
 - [[TestEgressAttempt]] - degree 6, connects to 2 communities
 - [[TestLogging]] - degree 7, connects to 1 community

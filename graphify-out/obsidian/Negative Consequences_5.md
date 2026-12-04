@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-007-zero-config-security.md"
+source_file: "docs/architecture/adr/ADR-003-two-network-container-isolation.md"
 type: "document"
-community: "Community 1131"
-location: "L40"
+community: "ADR-003: Two-Network Container Isolation"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1131
+  - community/ADR-003_Two-Network_Container_Isolation
 ---
 
 # Negative Consequences
 
 ## Connections
-- [[Consequences_6]] - `contains` [EXTRACTED]
+- [[Consequences_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1131
+#graphify/document #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation

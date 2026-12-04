@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[Owned testing types_4]] - document - .agents/skills/i-security-scanner/SKILL.md
 - [[Skill Security scanning (Pre-commit)]] - document - .agents/skills/i-security-scanner/SKILL.md
-- [[Steps_4]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[Steps_5]] - document - .agents/skills/i-security-scanner/SKILL.md
 - [[i-security-scannerSKILL]] - document - .agents/skills/i-security-scanner/SKILL.md
 
 ## Live Query (requires Dataview plugin)

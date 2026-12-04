@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1415"
+community: "TestAggregateResults"
 location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1415
+  - community/TestAggregateResults
 ---
 
 # _stub_summary()
 
 ## Connections
-- [[._patch_all()]] - `calls` [EXTRACTED]
-- [[Any_7]] - `references` [EXTRACTED]
+- [[dot-_patch_all()]] - `calls` [EXTRACTED]
+- [[Any_19]] - `references` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1415
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults

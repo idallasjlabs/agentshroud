@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "TrustLevel"
-location: "L97"
+community: "test_soc_router_coverage.py"
+location: "L1510"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/test_soc_router_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_init_db()_2]] - `calls` [EXTRACTED]
-- [[ProgressiveTrustConfig]] - `references` [EXTRACTED]
-- [[TrustConfig]] - `calls` [EXTRACTED]
-- [[TrustLevel_1]] - `references` [EXTRACTED]
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[_FakeDecideQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

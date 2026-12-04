@@ -11,8 +11,8 @@ members: 9
 - [[Integration]] - document - docs/vault/03 - Configuration/falco-rules.md
 - [[Network Enforcement]] - document - docs/vault/03 - Configuration/falco-rules.md
 - [[Priority Levels]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Purpose_73]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Related Notes_35]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Purpose_17]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Related Notes_21]] - document - docs/vault/03 - Configuration/falco-rules.md
 - [[Rules Defined]] - document - docs/vault/03 - Configuration/falco-rules.md
 - [[Shell Spawning Exceptions]] - document - docs/vault/03 - Configuration/falco-rules.md
 - [[falco-rules]] - document - docs/vault/03 - Configuration/falco-rules.md
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[falco-rules]] - degree 2, connects to 1 community

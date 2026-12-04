@@ -12,6 +12,6 @@ tags:
 # .test_queries_logged()
 
 ## Connections
-- [[TestAuditLogging]] - `method` [EXTRACTED]
+- [[TestAuditLogging_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

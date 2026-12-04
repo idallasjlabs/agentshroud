@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 23"
+community: "KeyRotationManager"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/KeyRotationManager
 ---
 
 # Register a credential for rotation management.
 
 ## Connections
-- [[.register_credential()]] - `rationale_for` [EXTRACTED]
+- [[dot-register_credential()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

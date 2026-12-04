@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_collaborator_direct_file_query_returns_protect_file_notice"
+community: "PassthroughPipeline"
 location: "L2451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_direct_file_query_returns_protect_file_notice
+  - community/PassthroughPipeline
 ---
 
 # .test_collaborator_direct_file_query_returns_protect_file_notice()
@@ -16,10 +16,10 @@ tags:
 - [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_23]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_urlopen()_5]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_21]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_direct_file_query_returns_protect_file_notice
+#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

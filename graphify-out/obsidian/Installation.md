@@ -1,21 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/vault/05 - Dependencies/clamav.md"
 type: "document"
-community: "Community 1764"
-location: "L11"
+community: "ClamAV"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1764
+  - community/ClamAV
 ---
 
 # Installation
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
-- [[Install Script]] - `contains` [EXTRACTED]
-- [[Windows]] - `contains` [EXTRACTED]
-- [[macOS  Linux]] - `contains` [EXTRACTED]
-- [[npm (Cross-platform)]] - `contains` [EXTRACTED]
+- [[ClamAV_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1764
+#graphify/document #graphify/EXTRACTED #community/ClamAV

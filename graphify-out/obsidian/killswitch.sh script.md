@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/killswitch.sh"
 type: "code"
-community: "Community 1846"
+community: "killswitch.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1846
+  - community/killswitchsh
 ---
 
 # killswitch.sh script
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[confirm()]] - `calls` [EXTRACTED]
 - [[killswitch.sh]] - `contains` [EXTRACTED]
-- [[usage()_3]] - `calls` [EXTRACTED]
+- [[usage()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1846
+#graphify/code #graphify/EXTRACTED #community/killswitchsh

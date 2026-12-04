@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_logging()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test that appropriate logging occurs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[patch_6]] - code
+- [[patch_2]] - code
 
 ## Live Query (requires Dataview plugin)
 

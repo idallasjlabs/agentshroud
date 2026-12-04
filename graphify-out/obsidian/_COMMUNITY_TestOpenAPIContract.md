@@ -8,7 +8,7 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[dot-client()_7]] - code - gateway/tests/test_api_contract.py
+- [[dot-client()_6]] - code - gateway/tests/test_api_contract.py
 - [[dot-test_health_endpoint_unauthenticated()]] - code - gateway/tests/test_api_contract.py
 - [[dot-test_no_500_on_empty_requests()]] - code - gateway/tests/test_api_contract.py
 - [[dot-test_openapi_schema_is_valid()]] - code - gateway/tests/test_api_contract.py
@@ -25,7 +25,7 @@ members: 19
 - [[Protected API endpoints must reject requests without auth tokens.]] - rationale - gateway/tests/test_api_contract.py
 - [[TestOpenAPIContract]] - code - gateway/tests/test_api_contract.py
 - [[The committed gatewayopenapi.json snapshot must match the live schema. This is…]] - rationale - gateway/tests/test_api_contract.py
-- [[fixture_139]] - code
+- [[fixture_125]] - code
 - [[test_api_contract.py]] - code - gateway/tests/test_api_contract.py
 
 ## Live Query (requires Dataview plugin)
@@ -39,4 +39,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
-- [[dot-client()_7]] - degree 4, connects to 1 community
+- [[dot-client()_6]] - degree 4, connects to 1 community

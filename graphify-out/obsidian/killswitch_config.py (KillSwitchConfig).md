@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "Community 2690"
+community: "killswitch_config.py (KillSwitchConfig)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2690
+  - community/killswitch_configpy_KillSwitchConfig
 ---
 
 # killswitch_config.py (KillSwitchConfig)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2690
+#graphify/code #graphify/EXTRACTED #community/killswitch_configpy_KillSwitchConfig

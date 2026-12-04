@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_denied()]] - `calls` [EXTRACTED]
 - [[dot-_issue()]] - `calls` [EXTRACTED]
-- [[dot-exchange_refresh_token()]] - `calls` [EXTRACTED]
+- [[dot-exchange_refresh_token()_1]] - `calls` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 - [[OAuthFailure]] - `calls` [EXTRACTED]
 

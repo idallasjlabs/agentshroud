@@ -10,9 +10,9 @@ members: 5
 ## Members
 - [[dot-agentsskillsi-cicdREADME]] - document - .agents/skills/i-cicd/README.md
 - [[CICD Pipeline Advisor (CICD)_1]] - document - .agents/skills/i-cicd/README.md
-- [[Purpose_103]] - document - .agents/skills/i-cicd/README.md
-- [[Related Skills_33]] - document - .agents/skills/i-cicd/README.md
-- [[Usage_43]] - document - .agents/skills/i-cicd/README.md
+- [[Purpose_53]] - document - .agents/skills/i-cicd/README.md
+- [[Related Skills_17]] - document - .agents/skills/i-cicd/README.md
+- [[Usage_23]] - document - .agents/skills/i-cicd/README.md
 
 ## Live Query (requires Dataview plugin)
 

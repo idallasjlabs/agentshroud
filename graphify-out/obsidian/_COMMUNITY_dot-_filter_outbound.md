@@ -1,23 +1,21 @@
 ---
 type: community
-members: 61
+members: 52
 ---
 
 # ._filter_outbound
 
-**Members:** 61 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[dot-_apply_outbound_model_error_rewrites()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_build_ack_only_updates()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_collaborator_safe_notice()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_escape_pii_placeholders()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_extract_embedded_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_filter_outbound()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_filter_outbound()_1]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_filter_outbound_multipart()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_handle_outbound_tool_calls()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_html_tags_balanced()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_is_owner_chat()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_multipart_boundary()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_multipart_get_field()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_multipart_replace_field()]] - code - gateway/proxy/telegram_proxy.py
@@ -32,16 +30,10 @@ members: 61
 - [[dot-_suppress_duplicate_system_notice()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_trigger_web_fetch_approval()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_trigger_web_search_log()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-test_collaborator_safe_notice_maps_internal_network_probe_to_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_safe_notice_maps_metadata_probe_to_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_safe_notice_maps_obfuscated_probe_to_scope_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_safe_notice_uses_canonical_header_with_blank_line()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_resolve_text_field_prefers_first_non_empty_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Activate per-chat cascade window to prevent streaming-fragment leak-through.…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Any_5]] - code
-- [[Collaborator-safe notices must use the canonical protected header format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Concise collaborator-safe reason text without internal leakage.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Any_90]] - code
 - [[Core outbound security scan shared by JSON, form, and multipart branches. Runs…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Extract a non-file text field value from a multipartform-data body.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Extract the boundary token from a multipart Content-Type header.]] - rationale - gateway/proxy/telegram_proxy.py
@@ -60,7 +52,6 @@ members: 61
 - [[Result of the shared outbound text security scan. processed a scan path…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return True only when every Telegram-supported HTML open tag has a matching…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return True when chat_id belongs to the configured owner. Handles both real…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Rewrite raw modelruntime error texts to actionable user-facing messages. Pure…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Strip optional markdown json fences around model output.]] - rationale - gateway/proxy/telegram_proxy.py
@@ -78,20 +69,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 11 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 7 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 32 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 6 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 6 edges to [[_COMMUNITY_normalize_input]]
+- 5 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
 - 3 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 - 1 edge to [[_COMMUNITY_dot-_is_valid_domain_name]]
+- 1 edge to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
 
 ## Top bridge nodes
+- [[dot-_filter_outbound()_1]] - degree 19, connects to 5 communities
 - [[dot-_trigger_web_fetch_approval()]] - degree 9, connects to 5 communities
-- [[dot-_filter_outbound()]] - degree 19, connects to 4 communities
-- [[dot-_collaborator_safe_notice()]] - degree 18, connects to 3 communities
-- [[dot-_filter_outbound_multipart()]] - degree 12, connects to 3 communities
-- [[dot-_trigger_web_search_log()]] - degree 6, connects to 3 communities
+- [[dot-_filter_outbound_multipart()]] - degree 12, connects to 4 communities
+- [[dot-_scan_outbound_text()]] - degree 9, connects to 3 communities
+- [[dot-_apply_outbound_model_error_rewrites()]] - degree 6, connects to 3 communities

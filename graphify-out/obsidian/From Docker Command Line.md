@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "document"
-community: "Community 195"
+community: "OpenClaw Bot SSH Configuration"
 location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/OpenClaw_Bot_SSH_Configuration
 ---
 
 # From Docker Command Line
 
 ## Connections
-- [[Usage Examples]] - `contains` [EXTRACTED]
+- [[Usage Examples_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_195
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_SSH_Configuration

@@ -9,7 +9,7 @@ members: 27
 
 ## Members
 - [[0. Dev handoff check (BLOCKING)]] - document - reports/upgrade-2026-09-20-20260920-0802.md
-- [[1. Summary line_11]] - document - reports/upgrade-2026-09-20.md
+- [[1. Summary line_7]] - document - reports/upgrade-2026-09-20.md
 - [[10. Jira tracking]] - document - reports/upgrade-2026-09-20.md
 - [[11. Verification evidence_1]] - document - reports/upgrade-2026-09-20.md
 - [[12. Breaking changes  manual follow-ups_1]] - document - reports/upgrade-2026-09-20.md
@@ -44,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]]
+- 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)]]
 
 ## Top bridge nodes
 - [[AgentShroud Sunday Upgrade Report — 2026-09-20 (PROD run)]] - degree 16, connects to 1 community

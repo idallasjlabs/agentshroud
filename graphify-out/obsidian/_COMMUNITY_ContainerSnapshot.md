@@ -9,8 +9,8 @@ members: 22
 
 ## Members
 - [[dot-config_hash()]] - code - gateway/security/drift_detector.py
-- [[dot-setup_method()_12]] - code - gateway/tests/test_security_hardening.py
-- [[dot-teardown_method()_2]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_38]] - code - gateway/tests/test_security_hardening.py
+- [[dot-teardown_method()_7]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_acknowledge_alert()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_alerts_persisted()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_config_hash_changes()]] - code - gateway/tests/test_security_hardening.py
@@ -26,7 +26,7 @@ members: 22
 - [[dot-test_removed_capability()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_seccomp_drift()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_set_and_get_baseline()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-to_dict()_5]] - code - gateway/security/drift_detector.py
+- [[dot-to_dict()_15]] - code - gateway/security/drift_detector.py
 - [[ContainerSnapshot]] - code - gateway/security/drift_detector.py
 - [[SHA-256 hash of the config for quick comparison.]] - rationale - gateway/security/drift_detector.py
 - [[TestDriftDetector]] - code - gateway/tests/test_security_hardening.py
@@ -39,17 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_DriftDetector]]
+- 10 edges to [[_COMMUNITY_DriftDetector]]
 - 4 edges to [[_COMMUNITY_drift_detector.py]]
 - 2 edges to [[_COMMUNITY_deep_security_test]]
 - 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_TestConcurrency]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
 - 1 edge to [[_COMMUNITY_AlertDispatcher]]
+- 1 edge to [[_COMMUNITY_ContextGuard]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 
 ## Top bridge nodes
 - [[ContainerSnapshot]] - degree 37, connects to 9 communities
 - [[TestDriftDetector]] - degree 20, connects to 2 communities
-- [[dot-setup_method()_12]] - degree 3, connects to 1 community
+- [[dot-setup_method()_38]] - degree 3, connects to 1 community

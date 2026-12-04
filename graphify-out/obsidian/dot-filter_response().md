@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/security/xml_leak_filter.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "run"
-location: "L91"
+community: "TestOutboundInfoFilter"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/TestOutboundInfoFilter
 ---
 
 # .filter_response()
 
 ## Connections
-- [[Filter outbound response content to remove sensitive information. Args…]] - `rationale_for` [EXTRACTED]
+- [[dot-_classify_response_risk()]] - `calls` [EXTRACTED]
+- [[dot-_is_allowed_for_trust()]] - `calls` [EXTRACTED]
+- [[Filter agent response for sensitive information disclosure. Args…]] - `rationale_for` [EXTRACTED]
+- [[FilterMatch]] - `calls` [EXTRACTED]
 - [[FilterResult]] - `calls` [EXTRACTED]
-- [[XMLLeakFilter]] - `method` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

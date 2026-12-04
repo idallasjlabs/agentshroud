@@ -1,17 +1,21 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "make_event"
-location: "L42"
+community: "TrustManager"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/TrustManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[EventBus]] - `method` [EXTRACTED]
+- [[dot-_init_db()]] - `calls` [EXTRACTED]
+- [[ProgressiveTrustConfig]] - `references` [EXTRACTED]
+- [[TrustConfig]] - `calls` [EXTRACTED]
+- [[TrustLevel_1]] - `references` [EXTRACTED]
+- [[TrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/TrustManager

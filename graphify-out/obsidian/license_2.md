@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
-type: "document"
-community: "Community 150"
-location: "L396"
+source_file: "docker/config/openclaw/skills/i-browser/package.json"
+type: "code"
+community: "openclaw/skills/i-browser/package.json"
+location: "L11"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/openclaw/skills/i-browser/packagejson
 ---
 
-# License
+# license
 
 ## Connections
-- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
+- [[openclawskillsi-browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-browser/packagejson

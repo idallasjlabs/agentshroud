@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]
+- 1 edge to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0_1]]
 
 ## Top bridge nodes
 - [[PHASE 3 iMESSAGE INTEGRATION TEST]] - degree 5, connects to 1 community

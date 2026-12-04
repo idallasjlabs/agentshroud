@@ -1,18 +1,26 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
-type: "document"
-community: "Community 796"
+source_file: "gateway/security/dns_filter.py"
+type: "code"
+community: "DNSFilterConfig"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_796
+  - community/DNSFilterConfig
 ---
 
-# dns_filter.py.md
+# dns_filter.py
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[dns_filter.py_1]] - `contains` [EXTRACTED]
+- [[DNSFilter]] - `contains` [EXTRACTED]
+- [[DNSFilterConfig]] - `contains` [EXTRACTED]
+- [[DNSQuery]] - `contains` [EXTRACTED]
+- [[DNSVerdict]] - `contains` [EXTRACTED]
+- [[EntropyCalculator]] - `contains` [EXTRACTED]
+- [[TunnelingPattern]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
+- [[test_dns_filter.py]] - `imports_from` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_796
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

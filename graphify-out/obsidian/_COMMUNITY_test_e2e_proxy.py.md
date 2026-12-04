@@ -1,29 +1,29 @@
 ---
 type: community
-members: 107
+members: 103
 ---
 
 # test_e2e_proxy.py
 
-**Members:** 107 nodes
+**Members:** 103 nodes
 
 ## Members
-- [[dot-__init__()_112]] - code - gateway/proxy/forwarder.py
-- [[dot-__init__()_113]] - code - gateway/proxy/sidecar.py
-- [[dot-__init__()_114]] - code - gateway/tests/test_e2e_proxy.py
-- [[dot-__init__()_115]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-__init__()_63]] - code - gateway/proxy/forwarder.py
+- [[dot-__init__()_64]] - code - gateway/proxy/sidecar.py
+- [[dot-__init__()_65]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-__init__()_66]] - code - gateway/tests/test_e2e_proxy.py
 - [[dot-forward()]] - code - gateway/proxy/forwarder.py
 - [[dot-forward()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[dot-get_stats()_9]] - code - gateway/proxy/forwarder.py
-- [[dot-get_stats()_10]] - code - gateway/proxy/sidecar.py
-- [[dot-health_check()_3]] - code - gateway/proxy/forwarder.py
-- [[dot-process_inbound()_4]] - code - gateway/tests/test_e2e_proxy.py
-- [[dot-process_outbound()_2]] - code - gateway/tests/test_e2e_proxy.py
-- [[dot-scan()_2]] - code - gateway/proxy/sidecar.py
+- [[dot-get_stats()_6]] - code - gateway/proxy/forwarder.py
+- [[dot-get_stats()_7]] - code - gateway/proxy/sidecar.py
+- [[dot-health_check()_2]] - code - gateway/proxy/forwarder.py
+- [[dot-process_inbound()]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-process_outbound()]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-scan()]] - code - gateway/proxy/sidecar.py
 - [[dot-set_response_handler()]] - code - gateway/proxy/forwarder.py
 - [[A pipeline-blocked outbound response must NOT be delivered. Regression test…]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Any_43]] - code
-- [[Any_44]] - code
+- [[Any_23]] - code
+- [[Any_24]] - code
 - [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
 - [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
 - [[Configure egress filter to block a domain — verify denied.]] - rationale - gateway/tests/test_e2e_proxy.py
@@ -44,7 +44,7 @@ members: 107
 - [[Response from sidecar scan.]] - rationale - gateway/proxy/sidecar.py
 - [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
 - [[Scan a message through the security pipeline.]] - rationale - gateway/proxy/sidecar.py
-- [[ScanRequest_1]] - code - gateway/proxy/sidecar.py
+- [[ScanRequest]] - code - gateway/proxy/sidecar.py
 - [[ScanResponse]] - code - gateway/proxy/sidecar.py
 - [[Send 10 messages — verify all in ledger with valid SHA-256 chain.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Send command requiring approval — verify queued, not forwarded.]] - rationale - gateway/tests/test_e2e_proxy.py
@@ -71,19 +71,16 @@ members: 107
 - [[Verify webhook receiver strips PII.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[_PassInboundPipeline]] - code - gateway/tests/test_e2e_proxy.py
 - [[_StubForwarder]] - code - gateway/tests/test_e2e_proxy.py
-- [[asyncio_49]] - code
+- [[asyncio_32]] - code
 - [[blocking_outbound()]] - code - gateway/tests/test_e2e_proxy.py
 - [[crashing_outbound()]] - code - gateway/tests/test_e2e_proxy.py
-- [[egress_filter()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[fixture_88]] - code
-- [[fixture_89]] - code
+- [[fixture_40]] - code
 - [[forwarder()]] - code - gateway/tests/test_e2e_proxy.py
 - [[forwarder.py_2]] - code - gateway/proxy/forwarder.py
-- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[pii_config()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[pipeline()_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[pii_config()]] - code - gateway/tests/test_e2e_proxy.py
+- [[pipeline()]] - code - gateway/tests/test_e2e_proxy.py
 - [[prompt_guard()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[sanitizer()_5]] - code - gateway/tests/test_e2e_proxy.py
+- [[sanitizer()_3]] - code - gateway/tests/test_e2e_proxy.py
 - [[sidecar.py_2]] - code - gateway/proxy/sidecar.py
 - [[test_approval_queue_enforced()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_audit_chain_empty_valid()]] - code - gateway/tests/test_e2e_proxy.py
@@ -113,8 +110,7 @@ members: 107
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_webhook_receiver_processes()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_webhook_strips_pii()]] - code - gateway/tests/test_e2e_proxy.py
-- [[trust_manager()_4]] - code - gateway/tests/test_e2e_proxy.py
-- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[trust_manager()_1]] - code - gateway/tests/test_e2e_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -124,22 +120,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_PromptGuard]]
-- 12 edges to [[_COMMUNITY_PipelineAction]]
-- 7 edges to [[_COMMUNITY_UserSessionManager]]
-- 6 edges to [[_COMMUNITY_EgressFilter]]
+- 13 edges to [[_COMMUNITY_PipelineAction]]
+- 7 edges to [[_COMMUNITY_test_canary.py]]
+- 6 edges to [[_COMMUNITY_WebhookReceiver]]
+- 5 edges to [[_COMMUNITY_PIIConfig]]
 - 5 edges to [[_COMMUNITY_AuditChain]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 3 edges to [[_COMMUNITY_EgressPolicy]]
+- 3 edges to [[_COMMUNITY_PromptGuard]]
+- 3 edges to [[_COMMUNITY_EgressFilterConfig]]
 - 2 edges to [[_COMMUNITY_SecurityPipeline]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_EgressFilter]]
+- 1 edge to [[_COMMUNITY_UserSessionManager]]
 - 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 1 edge to [[_COMMUNITY_prompt_guard.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
 
 ## Top bridge nodes
-- [[test_e2e_proxy.py]] - degree 63, connects to 12 communities
-- [[egress_filter()_1]] - degree 5, connects to 2 communities
+- [[test_e2e_proxy.py]] - degree 63, connects to 13 communities
 - [[test_inbound_outbound_both_audited()]] - degree 5, connects to 2 communities
-- [[trust_manager()_4]] - degree 4, connects to 2 communities
 - [[HTTPForwarder]] - degree 13, connects to 1 community
+- [[ForwarderConfig]] - degree 9, connects to 1 community
+- [[test_webhook_outbound_block_withheld()]] - degree 7, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/package.json"
+source_file: "docker/config/hermes/skills/i-browser/package.json"
 type: "code"
-community: "Community 1195"
+community: "hermes/skills/i-browser/package.json"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1195
+  - community/hermes/skills/i-browser/packagejson
 ---
 
 # author
 
 ## Connections
-- [[browserpackage.json]] - `contains` [EXTRACTED]
+- [[hermesskillsi-browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1195
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/packagejson

@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "Community 69"
+community: "HTTPConnectProxy"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/HTTPConnectProxy
 ---
 
 # _MockWriter
 
 ## Connections
-- [[.__init__()_217]] - `method` [EXTRACTED]
-- [[.close()_21]] - `method` [EXTRACTED]
-- [[.drain()_3]] - `method` [EXTRACTED]
-- [[.get_extra_info()_1]] - `method` [EXTRACTED]
-- [[.write()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_204]] - `method` [EXTRACTED]
+- [[dot-close()_22]] - `method` [EXTRACTED]
+- [[dot-drain()_3]] - `method` [EXTRACTED]
+- [[dot-get_extra_info()_1]] - `method` [EXTRACTED]
+- [[dot-write()_3]] - `method` [EXTRACTED]
 - [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - `rationale_for` [EXTRACTED]
 - [[test_blocked_domain_is_tracked_in_recent()]] - `calls` [EXTRACTED]
 - [[test_connect_blocked_domain_returns_403()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[test_system_bypass_domain_logs_external_decision()]] - `calls` [EXTRACTED]
 - [[test_system_bypass_without_egress_filter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

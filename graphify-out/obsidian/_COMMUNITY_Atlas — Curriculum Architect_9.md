@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-cursoragentsatlas]] - document - .cursor/agents/atlas.md
-- [[Atlas — Curriculum Architect_10]] - document - .cursor/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_7]] - document - .cursor/agents/atlas.md
-- [[Coverage Types_7]] - document - .cursor/agents/atlas.md
-- [[Episode Closing_7]] - document - .cursor/agents/atlas.md
-- [[Exam Weight Integration_7]] - document - .cursor/agents/atlas.md
-- [[Gleim Unit Mapping_7]] - document - .cursor/agents/atlas.md
-- [[Input Requirements_79]] - document - .cursor/agents/atlas.md
-- [[Mandatory Acronym Expansion_7]] - document - .cursor/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_7]] - document - .cursor/agents/atlas.md
-- [[Output Format_121]] - document - .cursor/agents/atlas.md
-- [[Persona_63]] - document - .cursor/agents/atlas.md
-- [[Quality Checklist_71]] - document - .cursor/agents/atlas.md
-- [[Role_288]] - document - .cursor/agents/atlas.md
-- [[System Prompt_63]] - document - .cursor/agents/atlas.md
-- [[User Prompt Template_31]] - document - .cursor/agents/atlas.md
-- [[User Prompt Template — OKE Channel_7]] - document - .cursor/agents/atlas.md
+- [[dot-ompagentsatlas]] - document - .omp/agents/atlas.md
+- [[Atlas — Curriculum Architect_9]] - document - .omp/agents/atlas.md
+- [[CPA Curriculum Frontmatter Addition_6]] - document - .omp/agents/atlas.md
+- [[Coverage Types_6]] - document - .omp/agents/atlas.md
+- [[Episode Closing_6]] - document - .omp/agents/atlas.md
+- [[Exam Weight Integration_6]] - document - .omp/agents/atlas.md
+- [[Gleim Unit Mapping_6]] - document - .omp/agents/atlas.md
+- [[Input Requirements_70]] - document - .omp/agents/atlas.md
+- [[Mandatory Acronym Expansion_6]] - document - .omp/agents/atlas.md
+- [[OKE Channel — CPA Exam Context_6]] - document - .omp/agents/atlas.md
+- [[Output Format_103]] - document - .omp/agents/atlas.md
+- [[Persona_62]] - document - .omp/agents/atlas.md
+- [[Quality Checklist_62]] - document - .omp/agents/atlas.md
+- [[Role_238]] - document - .omp/agents/atlas.md
+- [[System Prompt_62]] - document - .omp/agents/atlas.md
+- [[User Prompt Template_30]] - document - .omp/agents/atlas.md
+- [[User Prompt Template — OKE Channel_6]] - document - .omp/agents/atlas.md
 
 ## Live Query (requires Dataview plugin)
 

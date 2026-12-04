@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "TestMCPProxyIntegration"
+community: "MCPProxy"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPProxyIntegration
+  - community/MCPProxy
 ---
 
 # .mcp_proxy_with_approval()
@@ -15,6 +15,6 @@ tags:
 - [[Create an MCP proxy with approval queue.]] - `rationale_for` [EXTRACTED]
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[TestMCPProxyIntegration]] - `method` [EXTRACTED]
-- [[fixture_85]] - `references` [EXTRACTED]
+- [[fixture_108]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPProxyIntegration
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

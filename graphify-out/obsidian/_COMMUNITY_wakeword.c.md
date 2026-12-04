@@ -18,7 +18,7 @@ members: 40
 - [[_touch_start_only()]] - code - firmware/voice-terminal/main/ui_face.c
 - [[do_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[lv_event_t]] - code
-- [[main()_20]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[main()_18]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_clear_allows_fresh_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_ptt_finish_ends_listening()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_ptt_finish_noop_when_idle()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c

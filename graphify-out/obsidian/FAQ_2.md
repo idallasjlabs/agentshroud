@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/ANNOUNCEMENT.md"
+source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "One Shroud Over Every Wire: A Story About Trust, Isolation, and AI Assistants"
-location: "L346"
+community: "Credential Security Policy"
+location: "L361"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/One_Shroud_Over_Every_Wire_A_Story_About_Trust_Isolation_and_AI_Assistants
+  - community/Credential_Security_Policy
 ---
 
 # FAQ
 
 ## Connections
-- [[One Shroud Over Every Wire A Story About Trust, Isolation, and AI Assistants]] - `contains` [EXTRACTED]
+- [[Credential Security Policy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/One_Shroud_Over_Every_Wire_A_Story_About_Trust_Isolation_and_AI_Assistants
+#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

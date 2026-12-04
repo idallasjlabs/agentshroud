@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 112"
+community: "test_mcp_proxy_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/test_mcp_proxy_coveragepy
 ---
 
 # Exception
 
 ## Connections
-- [[.__init__()_24]] - `references` [EXTRACTED]
+- [[dot-__init__()_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxy_coveragepy

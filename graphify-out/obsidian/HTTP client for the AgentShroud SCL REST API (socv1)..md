@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/client.py"
 type: "rationale"
-community: "Community 206"
+community: "test_cli_coverage.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_206
+  - community/test_cli_coveragepy
 ---
 
 # HTTP client for the AgentShroud SCL REST API (/soc/v1/).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[client.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_206
+#graphify/rationale #graphify/EXTRACTED #community/test_cli_coveragepy

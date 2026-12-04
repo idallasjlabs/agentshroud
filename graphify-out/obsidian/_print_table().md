@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 938"
+community: "_output"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_938
+  - community/_output
 ---
 
 # _print_table()
 
 ## Connections
-- [[.test_print_table_empty_rows_is_noop()]] - `calls` [EXTRACTED]
+- [[dot-test_print_table_empty_rows_is_noop()]] - `calls` [EXTRACTED]
 - [[_output()]] - `calls` [EXTRACTED]
 - [[climain.py]] - `contains` [EXTRACTED]
 - [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_938
+#graphify/code #graphify/EXTRACTED #community/_output

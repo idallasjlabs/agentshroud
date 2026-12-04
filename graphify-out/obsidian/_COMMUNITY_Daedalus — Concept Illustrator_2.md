@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-agentsagentsdaedalus]] - document - .agents/agents/daedalus.md
-- [[Daedalus — Concept Illustrator_2]] - document - .agents/agents/daedalus.md
-- [[Input Requirements_16]] - document - .agents/agents/daedalus.md
-- [[Output Format_30]] - document - .agents/agents/daedalus.md
-- [[Persona_10]] - document - .agents/agents/daedalus.md
-- [[Quality Checklist_16]] - document - .agents/agents/daedalus.md
-- [[Role_57]] - document - .agents/agents/daedalus.md
-- [[System Prompt_10]] - document - .agents/agents/daedalus.md
-- [[architecture.puml (PlantUML)]] - document - .agents/agents/daedalus.md
-- [[diagramsREADME]] - document - .agents/agents/daedalus.md
-- [[flow.mmd (Mermaid)]] - document - .agents/agents/daedalus.md
+- [[dot-cursoragentsdaedalus]] - document - .cursor/agents/daedalus.md
+- [[Daedalus — Concept Illustrator_2]] - document - .cursor/agents/daedalus.md
+- [[Input Requirements_10]] - document - .cursor/agents/daedalus.md
+- [[Output Format_17]] - document - .cursor/agents/daedalus.md
+- [[Persona_10]] - document - .cursor/agents/daedalus.md
+- [[Quality Checklist_10]] - document - .cursor/agents/daedalus.md
+- [[Role_23]] - document - .cursor/agents/daedalus.md
+- [[System Prompt_10]] - document - .cursor/agents/daedalus.md
+- [[architecture.puml (PlantUML)_2]] - document - .cursor/agents/daedalus.md
+- [[diagramsREADME_2]] - document - .cursor/agents/daedalus.md
+- [[flow.mmd (Mermaid)_2]] - document - .cursor/agents/daedalus.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/load_config
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_10]] - `references` [EXTRACTED]
+- [[dot-enforce()_1]] - `references` [EXTRACTED]
+- [[dot-evaluate()_1]] - `references` [EXTRACTED]
+- [[dot-from_dict()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/load_config

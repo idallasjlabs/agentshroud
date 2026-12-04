@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "rationale"
-community: "Community 131"
+community: "SSHProxy"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/SSHProxy
 ---
 
 # Validate a command against allow/deny lists and injection patterns. Returns…
 
 ## Connections
-- [[.validate_command()]] - `rationale_for` [EXTRACTED]
+- [[dot-validate_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_131
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

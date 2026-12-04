@@ -15,6 +15,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Mock authentication dependency.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `method` [EXTRACTED]
-- [[fixture_50]] - `references` [EXTRACTED]
+- [[fixture_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fixture

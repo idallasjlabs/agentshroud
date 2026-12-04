@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "Community 159"
+community: "management.py"
 location: "L311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/managementpy
 ---
 
 # collaborators()
 
 ## Connections
 - [[Serve the collaborators page (dynamic — fetches live activity data).]] - `rationale_for` [EXTRACTED]
-- [[get_6]] - `references` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/managementpy

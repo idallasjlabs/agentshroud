@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_archive.py"
 type: "rationale"
-community: "Community 146"
+community: "archive_old_events"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/archive_old_events
 ---
 
 # Move audit_events older than cutoff_days into archive_path, then delete +…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[archive_old_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_146
+#graphify/rationale #graphify/EXTRACTED #community/archive_old_events

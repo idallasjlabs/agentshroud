@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 453"
+community: "MiddlewareManager"
 location: "L289"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/MiddlewareManager
 ---
 
 # Check for obfuscated or encoded parameters.
 
 ## Connections
-- [[._check_parameter_obfuscation()]] - `rationale_for` [EXTRACTED]
+- [[dot-_check_parameter_obfuscation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_453
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

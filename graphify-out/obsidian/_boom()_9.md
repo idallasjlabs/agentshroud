@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 9"
-location: "L401"
+community: "load_config"
+location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/load_config
 ---
 
 # _boom()
 
 ## Connections
-- [[test_risk_summary_fallback_on_error()]] - `contains` [EXTRACTED]
+- [[_run()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/load_config

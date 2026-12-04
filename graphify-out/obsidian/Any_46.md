@@ -1,26 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "MCPProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/MCPProxy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_151]] - `references` [EXTRACTED]
-- [[._issue()]] - `references` [EXTRACTED]
-- [[.authorize()]] - `references` [EXTRACTED]
-- [[.consent_view()]] - `references` [EXTRACTED]
-- [[.exchange_authorization_code()]] - `references` [EXTRACTED]
-- [[.exchange_refresh_token()]] - `references` [EXTRACTED]
-- [[.get_client()]] - `references` [EXTRACTED]
-- [[.load_access_token()]] - `references` [EXTRACTED]
-- [[.load_authorization_code()]] - `references` [EXTRACTED]
-- [[.load_refresh_token()]] - `references` [EXTRACTED]
-- [[.register_client()]] - `references` [EXTRACTED]
+- [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
+- [[dot-_extract_egress_targets()]] - `references` [EXTRACTED]
+- [[dot-_sanitize_admin_private_data()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_12]] - `references` [EXTRACTED]
+- [[dot-send_request()_2]] - `references` [EXTRACTED]
+- [[dot-send_request()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

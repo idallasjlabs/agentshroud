@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 5"
+community: "test_soc_realtime_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/test_soc_realtime_coveragepy
 ---
 
 # test_soc_realtime_coverage.py
@@ -21,7 +21,7 @@ tags:
 - [[SCLCaller]] - `imports` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `imports` [EXTRACTED]
 - [[SecurityEvent]] - `imports` [EXTRACTED]
-- [[Severity]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[TestCoerceToWSEventExtra]] - `contains` [EXTRACTED]
 - [[TestCollectRecentEvents]] - `contains` [EXTRACTED]
 - [[TestEventFanOut]] - `contains` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L4928"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_16
+  - graphify/EXTRACTED
+  - community/TelegramAPIProxy
 ---
 
 # _local_help_handler()
 
 ## Connections
-- [[._filter_inbound_updates()]] - `indirect_call` [INFERRED]
-- [[._send_local_help_notice()]] - `calls` [EXTRACTED]
+- [[dot-_filter_inbound_updates()]] - `indirect_call` [INFERRED]
+- [[dot-_send_local_help_notice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

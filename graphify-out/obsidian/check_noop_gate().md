@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
-location: "L762"
+community: "sunday-upgrade-apply.sh"
+location: "L826"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-upgrade-applysh
 ---
 
 # check_noop_gate()
@@ -16,8 +16,8 @@ tags:
 - [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - `rationale_for` [EXTRACTED]
 - [[Sunday apply exit-code contract]] - `implements` [EXTRACTED]
 - [[_capture_pins()]] - `calls` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
-- [[log()_1]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
+- [[log()_11]] - `calls` [EXTRACTED]
 - [[phase_discover()]] - `shares_data_with` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[write_handoff()]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

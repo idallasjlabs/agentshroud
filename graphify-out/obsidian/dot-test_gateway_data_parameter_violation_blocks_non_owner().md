@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestPrivacyPolicyEvents]] - `method` [EXTRACTED]
-- [[asyncio_2]] - `references` [EXTRACTED]
-- [[emit()]] - `contains` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
+- [[emit()_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

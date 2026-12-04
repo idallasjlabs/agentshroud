@@ -10,17 +10,17 @@ members: 14
 ## Members
 - [[Canary Checks]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[CanaryResult.to_dict()]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Function Details_28]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Key Classes  Functions_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Purpose_38]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Related_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Responsibilities_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Environment Variables_18]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Function Details_49]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Key Classes  Functions_52]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Mode Enforce vs Monitor_11]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Operational Notes_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Purpose_186]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Related_56]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Responsibilities_56]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[canary.py_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
-- [[canary.py]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 - [[run_canary(pipeline, forwarder)]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 
 ## Live Query (requires Dataview plugin)
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[canary.py]] - degree 2, connects to 1 community
+- [[canary.py_1]] - degree 2, connects to 1 community

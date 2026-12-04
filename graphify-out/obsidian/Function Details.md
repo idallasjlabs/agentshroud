@@ -1,22 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "Community 746"
+community: "router.py"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_746
+  - community/routerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[clamav_scanner.py_1]] - `contains` [EXTRACTED]
-- [[generate_summary(report)]] - `contains` [EXTRACTED]
-- [[parse_clamscan_output(output, returncode)]] - `contains` [EXTRACTED]
-- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - `contains` [EXTRACTED]
-- [[save_report(report, log_dir)]] - `contains` [EXTRACTED]
-- [[update_virus_db(freshclam_bin, timeout)]] - `contains` [EXTRACTED]
+- [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - `contains` [EXTRACTED]
+- [[health_check(target)]] - `contains` [EXTRACTED]
+- [[resolve_target(request)]] - `contains` [EXTRACTED]
+- [[router.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_746
+#graphify/document #graphify/EXTRACTED #community/routerpy

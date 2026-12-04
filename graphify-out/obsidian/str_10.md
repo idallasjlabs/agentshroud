@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/load_config
 ---
 
 # str
 
 ## Connections
-- [[SubagentEventType]] - `inherits` [EXTRACTED]
+- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/load_config

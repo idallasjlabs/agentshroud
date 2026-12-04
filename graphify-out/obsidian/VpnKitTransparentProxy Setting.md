@@ -1,11 +1,11 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "concept"
-community: "Community 480"
+community: "Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/Docker_Desktop_Network_Settings__Cisco_AnyConnect_VPN_Compatibility
 ---
 
 # VpnKitTransparentProxy Setting
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DOCKER-VPN-NETWORKING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_480
+#graphify/concept #graphify/EXTRACTED #community/Docker_Desktop_Network_Settings__Cisco_AnyConnect_VPN_Compatibility

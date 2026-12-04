@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "Community 1321"
+community: "delegation.py"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1321
+  - community/delegationpy
 ---
 
 # DelegationError
 
 ## Connections
-- [[._require_owner()]] - `calls` [EXTRACTED]
-- [[.delegate()]] - `calls` [EXTRACTED]
+- [[dot-_require_owner()]] - `calls` [EXTRACTED]
+- [[dot-delegate()]] - `calls` [EXTRACTED]
 - [[Raised when a delegation operation is invalid.]] - `rationale_for` [EXTRACTED]
 - [[TestAccessControl]] - `uses` [INFERRED]
-- [[ValueError]] - `inherits` [EXTRACTED]
+- [[ValueError_1]] - `inherits` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1321
+#graphify/code #graphify/EXTRACTED #community/delegationpy

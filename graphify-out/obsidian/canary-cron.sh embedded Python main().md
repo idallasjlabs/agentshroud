@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/canary-cron.sh"
 type: "code"
-community: "Community 2845"
+community: "canary-cron.sh embedded Python main"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2845
+  - community/canary-cronsh_embedded_Python_main
 ---
 
 # canary-cron.sh embedded Python main()
 
-#graphify/code #graphify/EXTRACTED #community/Community_2845
+#graphify/code #graphify/EXTRACTED #community/canary-cronsh_embedded_Python_main

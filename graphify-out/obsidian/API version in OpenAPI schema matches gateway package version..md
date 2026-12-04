@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_api_contract.py"
 type: "rationale"
-community: "Community 663"
+community: "TestOpenAPIContract"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_663
+  - community/TestOpenAPIContract
 ---
 
 # API version in OpenAPI schema matches gateway package version.
 
 ## Connections
-- [[.test_version_consistency()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_version_consistency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_663
+#graphify/rationale #graphify/EXTRACTED #community/TestOpenAPIContract

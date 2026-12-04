@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Sustained high CPU fires the alert after debounce samples are crossed.]] - `rationale_for` [EXTRACTED]
 - [[TestResourceGuard]] - `method` [EXTRACTED]
-- [[patch_7]] - `references` [EXTRACTED]
+- [[patch_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ResourceGuard

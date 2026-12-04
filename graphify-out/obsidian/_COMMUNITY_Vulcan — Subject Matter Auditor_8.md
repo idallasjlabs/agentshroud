@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_156]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[Related Skills_86]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[Usage_96]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[Vulcan — Subject Matter Auditor_8]] - document - docker/config/openclaw/skills/i-vulcan/README.md
-- [[openclawskillsi-vulcanREADME]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Purpose_68]] - document - .agents/skills/vulcan/README.md
+- [[Related Skills_32]] - document - .agents/skills/vulcan/README.md
+- [[Usage_38]] - document - .agents/skills/vulcan/README.md
+- [[Vulcan — Subject Matter Auditor_8]] - document - .agents/skills/vulcan/README.md
+- [[vulcanREADME]] - document - .agents/skills/vulcan/README.md
 
 ## Live Query (requires Dataview plugin)
 

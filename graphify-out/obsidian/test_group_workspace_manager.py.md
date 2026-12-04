@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "Community 65"
+community: "GroupWorkspaceManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/GroupWorkspaceManager
 ---
 
 # test_group_workspace_manager.py
@@ -29,13 +29,13 @@ tags:
 - [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[group_workspace.py]] - `imports_from` [EXTRACTED]
-- [[manager()_1]] - `contains` [EXTRACTED]
-- [[rbac()_1]] - `contains` [EXTRACTED]
+- [[manager()_4]] - `contains` [EXTRACTED]
+- [[rbac()_5]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[session_manager()]] - `contains` [EXTRACTED]
+- [[session_manager()_4]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[shared_memory()]] - `contains` [EXTRACTED]
+- [[shared_memory()_2]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[teams()_1]] - `contains` [EXTRACTED]
+- [[teams()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

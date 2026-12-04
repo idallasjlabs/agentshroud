@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "Community 60"
+community: "test_mfa_guard.py"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/test_mfa_guardpy
 ---
 
 # MFAGuard
 
 ## Connections
-- [[.__init__()_104]] - `references` [EXTRACTED]
-- [[.__init__()_219]] - `references` [EXTRACTED]
-- [[.__init__()_220]] - `method` [EXTRACTED]
-- [[._decode_secret()]] - `method` [EXTRACTED]
-- [[._prune_used()]] - `method` [EXTRACTED]
-- [[._totp_for_counter()]] - `method` [EXTRACTED]
-- [[.from_env()_2]] - `method` [EXTRACTED]
-- [[.is_required()]] - `method` [EXTRACTED]
-- [[.verify()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_178]] - `references` [EXTRACTED]
+- [[dot-__init__()_192]] - `references` [EXTRACTED]
+- [[dot-__init__()_193]] - `method` [EXTRACTED]
+- [[dot-_decode_secret()]] - `method` [EXTRACTED]
+- [[dot-_prune_used()]] - `method` [EXTRACTED]
+- [[dot-_totp_for_counter()]] - `method` [EXTRACTED]
+- [[dot-from_env()_3]] - `method` [EXTRACTED]
+- [[dot-is_required()]] - `method` [EXTRACTED]
+- [[dot-verify()_1]] - `method` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[Verify a TOTP second factor for high-risk operations (fail-closed). Args…]] - `rationale_for` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[test_valid_totp_prev_window_allowed()]] - `calls` [EXTRACTED]
 - [[test_wrong_length_code_denies()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

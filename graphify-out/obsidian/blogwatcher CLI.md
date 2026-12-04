@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/blogwatcher/SKILL.md"
 type: "concept"
-community: "Community 1958"
+community: "blogwatcher/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1958
+  - community/blogwatcher/SKILLmd
 ---
 
 # blogwatcher CLI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[blogwatcherSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1958
+#graphify/concept #graphify/EXTRACTED #community/blogwatcher/SKILLmd

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/audit_store.py"
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "AuditStore"
-location: "L132"
+community: "ingest_api/config.py"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/ingest_api/configpy
 ---
 
 # .initialize()
 
 ## Connections
-- [[AuditStore]] - `method` [EXTRACTED]
-- [[Open the database, create the schema, and run column migrations. Initialization…]] - `rationale_for` [EXTRACTED]
+- [[ApprovalStore]] - `method` [EXTRACTED]
+- [[Open the database and create the schema. Idempotent a second call must not…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

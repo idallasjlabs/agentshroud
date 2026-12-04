@@ -1,17 +1,20 @@
 ---
-source_file: "docs/operations/runbook.md"
+source_file: "docs/vault/08 - Runbooks/Restart Procedure.md"
 type: "document"
-community: "Community 240"
-location: "L95"
+community: "Architecture Overview.md"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Architecture_Overviewmd
 ---
 
-# Restart Procedure
+# Restart Procedure.md
 
 ## Connections
-- [[1. Starting and Stopping AgentShroud]] - `contains` [EXTRACTED]
+- [[Quick Reference_14]] - `references` [EXTRACTED]
+- [[Restart Procedure]] - `contains` [EXTRACTED]
+- [[Shutdown & Recovery]] - `references` [EXTRACTED]
+- [[Startup Sequence_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_240
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

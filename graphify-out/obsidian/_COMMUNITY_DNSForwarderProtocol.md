@@ -8,12 +8,12 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-__init__()_192]] - code - gateway/proxy/dns_forwarder.py
+- [[dot-__init__()_169]] - code - gateway/proxy/dns_forwarder.py
 - [[dot-_make_protocol()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-connection_made()]] - code - gateway/proxy/dns_forwarder.py
 - [[dot-error_received()]] - code - gateway/proxy/dns_forwarder.py
+- [[dot-is_blocked()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-is_blocked()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-is_blocked()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_all_upstreams_fail_sends_servfail()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_blocked_a_query_returns_zero_ip()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_blocked_aaaa_query_returns_null_ipv6()]] - code - gateway/tests/test_dns_canvas_coverage.py

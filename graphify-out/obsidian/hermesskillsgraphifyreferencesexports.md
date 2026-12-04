@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/graphify/references/exports.md"
 type: "document"
-community: "Community 449"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_449
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # hermes/skills/graphify/references/exports.md
 
 ## Connections
-- [[graphify reference extra exports and benchmark]] - `contains` [EXTRACTED]
+- [[graphify reference extra exports and benchmark_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_449
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

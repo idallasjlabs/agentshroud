@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[check()_11]] - code - tests/startup_smoke/test_hermes_chown_coverage.sh
+- [[check()_10]] - code - tests/startup_smoke/test_hermes_chown_coverage.sh
 - [[test_hermes_chown_coverage.sh]] - code - tests/startup_smoke/test_hermes_chown_coverage.sh
 - [[test_hermes_chown_coverage.sh script]] - code - tests/startup_smoke/test_hermes_chown_coverage.sh
 

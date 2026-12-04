@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "Community 1171"
+community: "TestObservatoryMode"
 location: "L401"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1171
+  - community/TestObservatoryMode
 ---
 
 # Test that observatory mode state is properly initialized.
 
 ## Connections
-- [[.test_observatory_mode_state_initialization()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_observatory_mode_state_initialization()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1171
+#graphify/rationale #graphify/EXTRACTED #community/TestObservatoryMode

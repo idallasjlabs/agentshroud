@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 26"
+community: "TestOpenAPIContract"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/TestOpenAPIContract
 ---
 
 # fixture
 
 ## Connections
-- [[engine()_1]] - `references` [EXTRACTED]
+- [[dot-client()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

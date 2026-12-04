@@ -9,7 +9,7 @@ members: 8
 
 ## Members
 - [[dot-check_drift()]] - code - gateway/security/drift_detector.py
-- [[dot-from_dict()_4]] - code - gateway/security/drift_detector.py
+- [[dot-from_dict()_7]] - code - gateway/security/drift_detector.py
 - [[dot-get_baseline()]] - code - gateway/security/drift_detector.py
 - [[Compare current config against baseline, return any drift alerts.]] - rationale - gateway/security/drift_detector.py
 - [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - rationale - gateway/security/drift_detector.py
@@ -27,12 +27,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_ContainerSnapshot]]
 - 3 edges to [[_COMMUNITY_DriftDetector]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
 
 ## Top bridge nodes
 - [[drift_detector.py]] - degree 7, connects to 5 communities
 - [[dot-check_drift()]] - degree 5, connects to 2 communities
 - [[dot-get_baseline()]] - degree 5, connects to 2 communities
-- [[dot-from_dict()_4]] - degree 2, connects to 1 community
+- [[dot-from_dict()_7]] - degree 2, connects to 1 community

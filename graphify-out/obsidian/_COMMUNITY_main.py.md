@@ -12,21 +12,21 @@ members: 23
 - [[Core  Root — main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Dashboard API Router — `gatewaywebdashboard_endpoints.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Dashboard Router — `gatewayingest_apiroutesdashboard.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Endpoints_1]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Environment Variables Used_10]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Environment Variables Used_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Forward Router — `gatewayingest_apiroutesforward.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Health Router — `gatewayingest_apirouteshealth.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Key Dependencies — Modules Wired at Init]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Known Issues  Notes_9]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Known Issues  Notes_2]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Lifespan  Startup]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Management API Router — `gatewaywebapi.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Management Dashboard Router — `gatewaywebmanagement.py` (prefix `manage`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Middleware (applied to all requests, outermost first)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Overview_29]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Overview_37]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[POST forward — 5-Step Security Pipeline]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Related_49]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Related_12]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[SOC Router — `gatewaysocrouter.py` (prefix `socv1`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Security Notes_8]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Security Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Static Mounts]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Version Router — `gatewayingest_apiversion_routes.py` (prefix `apiv1versions`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[WebSocket Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
@@ -40,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[main.py_1]] - degree 13, connects to 1 community

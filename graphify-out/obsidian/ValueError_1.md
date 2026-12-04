@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 300"
+community: "delegation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/delegationpy
 ---
 
 # ValueError
 
 ## Connections
-- [[SkillScanError]] - `inherits` [EXTRACTED]
+- [[DelegationError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/delegationpy

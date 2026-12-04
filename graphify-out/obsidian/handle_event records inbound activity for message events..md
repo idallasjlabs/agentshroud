@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "rationale"
-community: "Community 44"
+community: "_make_proxy"
 location: "L480"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/_make_proxy
 ---
 
 # handle_event records inbound activity for message events.
 
 ## Connections
-- [[.test_message_event_records_activity()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_message_event_records_activity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_44
+#graphify/rationale #graphify/EXTRACTED #community/_make_proxy

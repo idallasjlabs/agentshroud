@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 278"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[.contributing()]] - `references` [EXTRACTED]
-- [[.readme()]] - `references` [EXTRACTED]
-- [[.security_md()]] - `references` [EXTRACTED]
+- [[dot-manager()_2]] - `references` [EXTRACTED]
+- [[manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/SessionManager

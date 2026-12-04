@@ -10,7 +10,7 @@ members: 8
 ## Members
 - [[Config_4]] - document - skills/openclaw/summarize/SKILL.md
 - [[Model + keys]] - document - skills/openclaw/summarize/SKILL.md
-- [[Quick start_2]] - document - skills/openclaw/summarize/SKILL.md
+- [[Quick start_3]] - document - skills/openclaw/summarize/SKILL.md
 - [[Summarize]] - document - skills/openclaw/summarize/SKILL.md
 - [[Useful flags]] - document - skills/openclaw/summarize/SKILL.md
 - [[When to use (trigger phrases)]] - document - skills/openclaw/summarize/SKILL.md

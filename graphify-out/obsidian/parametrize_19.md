@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 132"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/A2APolicyEngine
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_unsafe_service_names_are_refused()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

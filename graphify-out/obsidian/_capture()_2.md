@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "Community 1112"
-location: "L4762"
+community: "mcp_proxy.py"
+location: "L209"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1112
+  - graphify/EXTRACTED
+  - community/mcp_proxypy
 ---
 
 # _capture()
 
 ## Connections
-- [[.test_activity_command_renders_entries()]] - `indirect_call` [INFERRED]
-- [[.test_activity_command_reports_tracker_unhealthy()]] - `indirect_call` [INFERRED]
-- [[.test_pending_includes_egress_entries()]] - `indirect_call` [INFERRED]
+- [[dot-test_body_agent_id_used_without_header()]] - `contains` [EXTRACTED]
+- [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1112
+#graphify/code #graphify/EXTRACTED #community/mcp_proxypy

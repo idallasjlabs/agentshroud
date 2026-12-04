@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_module_stats.py"
+source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Community 188"
-location: "L53"
+community: "TestAtomicRegistryWrites"
+location: "L412"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_188
+  - community/TestAtomicRegistryWrites
 ---
 
 # worker()
 
 ## Connections
-- [[test_thread_safe_under_concurrency()]] - `indirect_call` [INFERRED]
+- [[dot-test_concurrent_saves_do_not_lose_entries()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_188
+#graphify/code #graphify/INFERRED #community/TestAtomicRegistryWrites

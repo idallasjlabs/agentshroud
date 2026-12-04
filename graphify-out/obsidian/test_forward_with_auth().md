@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_integration.py"
 type: "code"
-community: "Community 1027"
+community: "test_integration.py"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1027
+  - community/test_integrationpy
 ---
 
 # test_forward_with_auth()
 
 ## Connections
 - [[Test forward endpoint with proper authentication]] - `rationale_for` [EXTRACTED]
-- [[asyncio_10]] - `references` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 - [[test_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1027
+#graphify/code #graphify/EXTRACTED #community/test_integrationpy

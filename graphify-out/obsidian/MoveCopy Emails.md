@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/himalaya/SKILL.md"
 type: "document"
-community: "Community 1181"
+community: "Common Operations"
 location: "L167"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1181
+  - community/Common_Operations
 ---
 
 # Move/Copy Emails
 
 ## Connections
-- [[Common Operations_1]] - `contains` [EXTRACTED]
+- [[Common Operations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1181
+#graphify/document #graphify/EXTRACTED #community/Common_Operations

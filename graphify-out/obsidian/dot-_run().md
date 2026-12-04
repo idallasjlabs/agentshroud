@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/security/cron_state_monitor.py"
+source_file: "gateway/runtime/engine.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L299"
+community: "DockerEngine"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/DockerEngine
 ---
 
 # ._run()
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[CronStateMonitor]] - `method` [EXTRACTED]
+- [[CompletedProcess]] - `references` [EXTRACTED]
+- [[ContainerEngine]] - `method` [EXTRACTED]
+- [[Run a CLI command and return the result.]] - `rationale_for` [EXTRACTED]
+- [[Start a container. Returns container id.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-ps/README.md"
+source_file: ".agents/skills/i-ps/README.md"
 type: "document"
-community: "Community 641"
+community: "Production Safety Checklist (PROD-SAFETY)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_641
+  - community/Production_Safety_Checklist_PROD-SAFETY
 ---
 
 # Production Safety Checklist (PROD-SAFETY)
 
 ## Connections
-- [[Purpose_69]] - `contains` [EXTRACTED]
-- [[Related Skills_21]] - `contains` [EXTRACTED]
-- [[Usage_23]] - `contains` [EXTRACTED]
-- [[hermesskillsi-psREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-psREADME]] - `contains` [EXTRACTED]
+- [[Purpose_58]] - `contains` [EXTRACTED]
+- [[Related Skills_22]] - `contains` [EXTRACTED]
+- [[Usage_28]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_641
+#graphify/document #graphify/EXTRACTED #community/Production_Safety_Checklist_PROD-SAFETY

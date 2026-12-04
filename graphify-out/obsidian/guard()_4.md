@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_resource_guard_limits.py"
+source_file: "gateway/tests/test_context_integrity.py"
 type: "code"
-community: "Community 344"
-location: "L30"
+community: "ContextGuard"
+location: "L24"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_344
+  - graphify/EXTRACTED
+  - community/ContextGuard
 ---
 
 # guard()
 
 ## Connections
-- [[ResourceGuard]] - `uses` [INFERRED]
-- [[ResourceLimits]] - `uses` [INFERRED]
-- [[fixture_108]] - `references` [EXTRACTED]
-- [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
+- [[PromptGuard]] - `uses` [INFERRED]
+- [[fixture_136]] - `references` [EXTRACTED]
+- [[test_context_integrity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

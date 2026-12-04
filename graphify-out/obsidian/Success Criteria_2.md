@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
+source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "Community 350"
-location: "L166"
+community: "AgentShroud Phase 3 - Quick Start Guide"
+location: "L384"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_350
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # Success Criteria
 
 ## Connections
-- [[AgentShroud v0.8.0 — Release Plan]] - `contains` [EXTRACTED]
-- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
+- [[AgentShroud Phase 3 - Quick Start Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_350
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

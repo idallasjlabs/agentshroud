@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 26"
+community: "A2APolicyEngine"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/A2APolicyEngine
 ---
 
 # a2a_policy.py
@@ -19,12 +19,12 @@ tags:
 - [[A2APolicyConfig]] - `contains` [EXTRACTED]
 - [[A2APolicyDecision]] - `contains` [EXTRACTED]
 - [[A2APolicyEngine]] - `contains` [EXTRACTED]
-- [[Enum_35]] - `imports_from` [EXTRACTED]
+- [[Enum_21]] - `imports_from` [EXTRACTED]
 - [[_address_is_public()]] - `contains` [EXTRACTED]
 - [[_canonicalize_ip_literal()]] - `contains` [EXTRACTED]
 - [[_int_to_ipv4()]] - `contains` [EXTRACTED]
 - [[_method_of()]] - `contains` [EXTRACTED]
-- [[_norm()_1]] - `contains` [EXTRACTED]
+- [[_norm()]] - `contains` [EXTRACTED]
 - [[a2a_proxy.py]] - `imports_from` [EXTRACTED]
 - [[is_safe_a2a_callback_url()]] - `contains` [EXTRACTED]
 - [[record_decision()]] - `imports` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[test_a2a_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

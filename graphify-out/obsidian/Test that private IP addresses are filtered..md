@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2223"
+community: "TestOutboundInfoFilter"
 location: "L85"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2223
+  - community/TestOutboundInfoFilter
 ---
 
 # Test that private IP addresses are filtered.
 
 ## Connections
-- [[.test_private_ip_filtering()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_private_ip_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2223
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

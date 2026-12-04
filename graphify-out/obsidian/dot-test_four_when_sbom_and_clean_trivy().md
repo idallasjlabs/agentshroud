@@ -12,7 +12,7 @@ tags:
 # .test_four_when_sbom_and_clean_trivy()
 
 ## Connections
-- [[TestScoreImageIntegrity_1]] - `method` [EXTRACTED]
+- [[TestScoreImageIntegrity]] - `method` [EXTRACTED]
 - [[_score_image_integrity()]] - `calls` [EXTRACTED]
 - [[_trivy_clean()]] - `calls` [EXTRACTED]
 

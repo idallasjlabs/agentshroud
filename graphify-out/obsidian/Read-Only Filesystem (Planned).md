@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/container-policy.md"
 type: "concept"
-community: "Community 844"
+community: "SECURITY_VALUE_PROPOSITION.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_844
+  - community/SECURITY_VALUE_PROPOSITIONmd
 ---
 
 # Read-Only Filesystem (Planned)
@@ -14,4 +14,4 @@ tags:
 - [[SECURITY_VALUE_PROPOSITION]] - `references` [EXTRACTED]
 - [[container-policy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_844
+#graphify/concept #graphify/EXTRACTED #community/SECURITY_VALUE_PROPOSITIONmd

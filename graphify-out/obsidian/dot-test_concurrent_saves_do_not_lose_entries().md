@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestMultiBotIsolation"
+community: "TestAtomicRegistryWrites"
 location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/TestAtomicRegistryWrites
 ---
 
 # .test_concurrent_saves_do_not_lose_entries()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Concurrent add_conversation_message calls (each of which saves) must not drop…]] - `rationale_for` [EXTRACTED]
 - [[TestAtomicRegistryWrites]] - `method` [EXTRACTED]
-- [[worker()]] - `indirect_call` [INFERRED]
+- [[worker()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites

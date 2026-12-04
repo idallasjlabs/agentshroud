@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/scanner_integration.py"
+source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 66"
-location: "L359"
+community: "ServiceManager"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/ServiceManager
 ---
 
 # connect()
 
 ## Connections
-- [[_is_container_running()]] - `contains` [EXTRACTED]
+- [[dot-_logs_via_socket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

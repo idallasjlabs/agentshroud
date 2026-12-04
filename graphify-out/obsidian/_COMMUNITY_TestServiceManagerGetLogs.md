@@ -17,8 +17,8 @@ members: 11
 - [[dot-test_get_logs_no_filter_returns_tail()]] - code - gateway/tests/test_soc_services.py
 - [[TestServiceManagerGetLogs]] - code - gateway/tests/test_soc_services.py
 - [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - rationale - gateway/tests/test_soc_services.py
-- [[asyncio_14]] - code
-- [[fixture_23]] - code
+- [[asyncio_21]] - code
+- [[fixture_27]] - code
 
 ## Live Query (requires Dataview plugin)
 

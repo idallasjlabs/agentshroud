@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 1020"
+community: "egress_approval.py"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1020
+  - community/egress_approvalpy
 ---
 
 # ApprovalResult
 
 ## Connections
-- [[.request_approval()]] - `references` [EXTRACTED]
-- [[Enum_7]] - `inherits` [EXTRACTED]
+- [[dot-request_approval()]] - `references` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
 - [[Result of an approval request.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
@@ -22,4 +22,4 @@ tags:
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
 - [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1020
+#graphify/code #graphify/EXTRACTED #community/egress_approvalpy

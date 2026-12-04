@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/SKILL.md"
 type: "document"
-community: "Community 354"
+community: "Skill Creation Process"
 location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Skill_Creation_Process
 ---
 
 # Progressive Disclosure Design Principle
@@ -15,4 +15,4 @@ tags:
 - [[Core Principles]] - `contains` [EXTRACTED]
 - [[Progressive Disclosure Patterns]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_354
+#graphify/document #graphify/EXTRACTED #community/Skill_Creation_Process

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 32"
-location: "L698"
+community: ".test_stranger_within_limit_triggers_approval_workflow"
+location: "L7836"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/test_stranger_within_limit_triggers_approval_workflow
 ---
 
 # read()
 
 ## Connections
-- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_78]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow

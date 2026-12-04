@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "Community 9"
-location: "L297"
+community: "RBACConfig"
+location: "L235"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_9
+  - graphify/INFERRED
+  - community/RBACConfig
 ---
 
 # _boom()
 
 ## Connections
-- [[test_security_alerts_dispatcher_raises()]] - `contains` [EXTRACTED]
+- [[dot-test_group_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/INFERRED #community/RBACConfig

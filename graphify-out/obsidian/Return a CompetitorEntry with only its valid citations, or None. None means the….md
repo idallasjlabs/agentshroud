@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "rationale"
-community: "Community 1489"
+community: "DraftEntry"
 location: "L188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1489
+  - community/DraftEntry
 ---
 
 # Return a CompetitorEntry with only its valid citations, or None. None means the…
 
 ## Connections
-- [[.verify_entry()]] - `rationale_for` [EXTRACTED]
+- [[dot-verify_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1489
+#graphify/rationale #graphify/EXTRACTED #community/DraftEntry

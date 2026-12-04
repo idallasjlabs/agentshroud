@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/network_validator.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "NetworkValidator"
-location: "L52"
+community: "_FakeRBAC"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/_FakeRBAC
 ---
 
 # .__init__()
 
 ## Connections
-- [[NetworkValidator]] - `method` [EXTRACTED]
+- [[_FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/_FakeRBAC

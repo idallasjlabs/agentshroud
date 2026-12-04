@@ -19,8 +19,8 @@ members: 30
 - [[4. Handle CAPTCHAs Gracefully_6]] - document - .github/agents/i-browser.agent.md
 - [[5. Never Extract Credentials_6]] - document - .github/agents/i-browser.agent.md
 - [[Approval Integration_6]] - document - .github/agents/i-browser.agent.md
-- [[Audit Logging_8]] - document - .github/agents/i-browser.agent.md
-- [[Best Practices_15]] - document - .github/agents/i-browser.agent.md
+- [[Audit Logging_6]] - document - .github/agents/i-browser.agent.md
+- [[Best Practices_14]] - document - .github/agents/i-browser.agent.md
 - [[Browser — Secure Browser Automation_8]] - document - .github/agents/i-browser.agent.md
 - [[Click Element_6]] - document - .github/agents/i-browser.agent.md
 - [[Core Security Principles_6]] - document - .github/agents/i-browser.agent.md
@@ -31,12 +31,12 @@ members: 30
 - [[Limitations_7]] - document - .github/agents/i-browser.agent.md
 - [[Navigate to URL_6]] - document - .github/agents/i-browser.agent.md
 - [[Risk Levels_6]] - document - .github/agents/i-browser.agent.md
-- [[Security Architecture_9]] - document - .github/agents/i-browser.agent.md
+- [[Security Architecture_6]] - document - .github/agents/i-browser.agent.md
 - [[Security Configuration_6]] - document - .github/agents/i-browser.agent.md
 - [[Security Guarantees_7]] - document - .github/agents/i-browser.agent.md
 - [[Take Screenshot_6]] - document - .github/agents/i-browser.agent.md
-- [[Troubleshooting_42]] - document - .github/agents/i-browser.agent.md
-- [[Usage_112]] - document - .github/agents/i-browser.agent.md
+- [[Troubleshooting_36]] - document - .github/agents/i-browser.agent.md
+- [[Usage_105]] - document - .github/agents/i-browser.agent.md
 - [[i-browser.agent]] - document - .github/agents/i-browser.agent.md
 
 ## Live Query (requires Dataview plugin)

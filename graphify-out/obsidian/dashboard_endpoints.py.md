@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "Community 89"
+community: "dashboard_endpoints.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/dashboard_endpointspy
 ---
 
 # dashboard_endpoints.py
@@ -31,4 +31,4 @@ tags:
 - [[ssh_hosts()_1]] - `contains` [EXTRACTED]
 - [[test_dashboard_endpoints.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/dashboard_endpointspy

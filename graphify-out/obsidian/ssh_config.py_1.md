@@ -1,27 +1,27 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
 type: "document"
-community: "Community 1087"
+community: "ssh_config.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1087
+  - community/ssh_configpy
 ---
 
 # ssh_config.py
 
 ## Connections
-- [[Config Keys Read_8]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_8]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_8]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_38]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_8]] - `contains` [EXTRACTED]
-- [[Purpose_58]] - `contains` [EXTRACTED]
-- [[Related_39]] - `contains` [EXTRACTED]
-- [[Responsibilities_38]] - `contains` [EXTRACTED]
+- [[Config Keys Read_1]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_1]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_5]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
+- [[Purpose_6]] - `contains` [EXTRACTED]
+- [[Related_6]] - `contains` [EXTRACTED]
+- [[Responsibilities_5]] - `contains` [EXTRACTED]
 - [[SSHConfig Fields]] - `contains` [EXTRACTED]
 - [[SSHHostConfig Fields]] - `contains` [EXTRACTED]
 - [[ssh_config.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1087
+#graphify/document #graphify/EXTRACTED #community/ssh_configpy

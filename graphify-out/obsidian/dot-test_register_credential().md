@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "TestKeyRotationManager"
+community: "CredentialInfo"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotationManager
+  - community/CredentialInfo
 ---
 
 # .test_register_credential()
@@ -15,4 +15,4 @@ tags:
 - [[Test credential registration.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/CredentialInfo

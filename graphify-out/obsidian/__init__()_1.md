@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 947"
-location: "L134"
+community: "test_soc_services_coverage.py"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_947
+  - community/test_soc_services_coveragepy
 ---
 
 # __init__()
 
 ## Connections
-- [[.test_init_wires_explicit_nlp_engine_when_model_present()]] - `contains` [EXTRACTED]
+- [[_patch_http_connection()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_947
+#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy

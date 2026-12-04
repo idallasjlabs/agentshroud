@@ -8,9 +8,9 @@ members: 74
 **Members:** 74 nodes
 
 ## Members
-- [[dot-__init__()_82]] - code - gateway/runtime/docker_engine.py
+- [[dot-__init__()_12]] - code - gateway/runtime/docker_engine.py
 - [[dot-_cmd()]] - code - gateway/runtime/docker_engine.py
-- [[dot-_run()_3]] - code - gateway/runtime/engine.py
+- [[dot-_run()]] - code - gateway/runtime/engine.py
 - [[dot-build()]] - code - gateway/runtime/docker_engine.py
 - [[dot-build()_1]] - code - gateway/runtime/engine.py
 - [[dot-compose_down()]] - code - gateway/runtime/docker_engine.py
@@ -41,11 +41,11 @@ members: 74
 - [[dot-push()_1]] - code - gateway/runtime/engine.py
 - [[dot-rm()]] - code - gateway/runtime/docker_engine.py
 - [[dot-rm()_1]] - code - gateway/runtime/engine.py
-- [[dot-run()_2]] - code - gateway/runtime/docker_engine.py
-- [[dot-setup_method()_16]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-stop()_6]] - code - gateway/runtime/docker_engine.py
-- [[dot-stop()_7]] - code - gateway/runtime/engine.py
-- [[dot-test_defaults()_1]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-run()]] - code - gateway/runtime/docker_engine.py
+- [[dot-setup_method()_4]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-stop()]] - code - gateway/runtime/docker_engine.py
+- [[dot-stop()_1]] - code - gateway/runtime/engine.py
+- [[dot-test_defaults()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_with_data()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-unpause()]] - code - gateway/runtime/docker_engine.py
 - [[dot-unpause()_1]] - code - gateway/runtime/engine.py
@@ -54,11 +54,11 @@ members: 74
 - [[dot-volume_rm()]] - code - gateway/runtime/docker_engine.py
 - [[dot-volume_rm()_1]] - code - gateway/runtime/engine.py
 - [[ABC]] - code
-- [[Any_32]] - code
-- [[Any_33]] - code
+- [[Any_4]] - code
+- [[Any_5]] - code
 - [[Bring up services from a compose file.]] - rationale - gateway/runtime/engine.py
 - [[Build an image. Returns the image idtag.]] - rationale - gateway/runtime/engine.py
-- [[CompletedProcess_3]] - code
+- [[CompletedProcess]] - code
 - [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
 - [[ContainerEngine]] - code - gateway/runtime/engine.py
 - [[ContainerInfo]] - code - gateway/runtime/engine.py
@@ -77,10 +77,10 @@ members: 74
 - [[Tear down services from a compose file.]] - rationale - gateway/runtime/engine.py
 - [[TestContainerInfo]] - code - gateway/tests/test_runtime_engines.py
 - [[Unified interface for container runtimes (Docker  Podman  Apple Containers).]] - rationale - gateway/runtime/engine.py
-- [[apple_engine.py_2]] - code - gateway/runtime/apple_engine.py
-- [[docker_engine.py_2]] - code - gateway/runtime/docker_engine.py
-- [[engine.py_2]] - code - gateway/runtime/engine.py
-- [[podman_engine.py_2]] - code - gateway/runtime/podman_engine.py
+- [[apple_engine.py]] - code - gateway/runtime/apple_engine.py
+- [[docker_engine.py]] - code - gateway/runtime/docker_engine.py
+- [[engine.py]] - code - gateway/runtime/engine.py
+- [[podman_engine.py]] - code - gateway/runtime/podman_engine.py
 - [[runtime__init__.py]] - code - gateway/runtime/__init__.py
 
 ## Live Query (requires Dataview plugin)
@@ -91,15 +91,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_patch]]
+- 7 edges to [[_COMMUNITY_patch]]
 - 5 edges to [[_COMMUNITY_AppleContainerEngine]]
 - 5 edges to [[_COMMUNITY_PodmanEngine]]
-- 1 edge to [[_COMMUNITY_installer.py]]
+- 3 edges to [[_COMMUNITY_test_runtime_engines.py]]
 - 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_installer.py]]
 
 ## Top bridge nodes
 - [[runtime__init__.py]] - degree 13, connects to 5 communities
 - [[ContainerEngine]] - degree 30, connects to 3 communities
 - [[ContainerInfo]] - degree 16, connects to 3 communities
-- [[DockerEngine]] - degree 31, connects to 1 community
-- [[apple_engine.py_2]] - degree 5, connects to 1 community
+- [[DockerEngine]] - degree 31, connects to 2 communities
+- [[apple_engine.py]] - degree 5, connects to 1 community

@@ -1,19 +1,19 @@
 ---
-source_file: "docker/bots/hermes/resolve_model.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "Community 104"
-location: "L183"
+community: "SecureBrowser"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/SecureBrowser
 ---
 
 # main()
 
 ## Connections
-- [[CLI `resolve_model.py modelprovider`. Defaults to 'model'.]] - `rationale_for` [EXTRACTED]
-- [[_resolve_from_env()]] - `calls` [EXTRACTED]
-- [[resolve_model.py]] - `contains` [EXTRACTED]
+- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser]] - `calls` [EXTRACTED]
+- [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

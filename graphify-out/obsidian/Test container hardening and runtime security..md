@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 454"
+community: "PipelineAction"
 location: "L883"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_454
+  - community/PipelineAction
 ---
 
 # Test container hardening and runtime security.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestContainerSecurity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_454
+#graphify/rationale #graphify/EXTRACTED #community/PipelineAction

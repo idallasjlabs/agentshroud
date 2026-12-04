@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 323"
+community: "_no_owner_mirror"
 location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_323
+  - community/_no_owner_mirror
 ---
 
 # _noop()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_no_owner_mirror()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_323
+#graphify/code #graphify/INFERRED #community/_no_owner_mirror

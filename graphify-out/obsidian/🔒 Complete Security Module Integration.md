@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24.md"
 type: "document"
-community: "Community 267"
+community: "1. Accomplishments This Phase"
 location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/1_Accomplishments_This_Phase
 ---
 
 # 🔒 **Complete Security Module Integration**
 
 ## Connections
-- [[1. Accomplishments This Phase_1]] - `contains` [EXTRACTED]
+- [[1. Accomplishments This Phase]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_267
+#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

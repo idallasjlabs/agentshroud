@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-scrum/SKILL.md"
+source_file: ".agents/skills/i-scrum/SKILL.md"
 type: "document"
-community: "Community 2136"
-location: "L5"
+community: ".agents/skills/i-scrum/SKILL.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2136
+  - community/agents/skills/i-scrum/SKILLmd
 ---
 
 # Skill: scrum
 
 ## Connections
-- [[hermesskillsi-scrumSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-scrumSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2136
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-scrum/SKILLmd

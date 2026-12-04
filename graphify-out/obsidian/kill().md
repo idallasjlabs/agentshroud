@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "Community 348"
+community: "SSHProxy"
 location: "L575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/SSHProxy
 ---
 
 # kill()
 
 ## Connections
-- [[.test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - `contains` [EXTRACTED]
+- [[dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_348
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

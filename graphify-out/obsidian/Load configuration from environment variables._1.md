@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/killswitch_config.py"
+source_file: "gateway/runtime/config.py"
 type: "rationale"
-community: "Community 209"
-location: "L59"
+community: "api.py"
+location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/apipy
 ---
 
 # Load configuration from environment variables.
 
 ## Connections
-- [[.from_env()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-from_env()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_209
+#graphify/rationale #graphify/EXTRACTED #community/apipy

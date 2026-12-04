@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 53"
-location: "L3176"
+community: "MCPToolCall"
+location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/MCPToolCall
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

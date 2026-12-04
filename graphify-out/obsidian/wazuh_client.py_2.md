@@ -1,27 +1,26 @@
 ---
-source_file: "gateway/security/wazuh_client.py"
-type: "code"
-community: "Community 580"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
+type: "document"
+community: "wazuh_client.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/wazuh_clientpy
 ---
 
 # wazuh_client.py
 
 ## Connections
-- [[datetime_2]] - `imports_from` [EXTRACTED]
-- [[generate_summary()_3]] - `contains` [EXTRACTED]
-- [[get_fim_events()]] - `contains` [EXTRACTED]
-- [[get_rootkit_events()]] - `contains` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[level_to_severity()]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[parse_alert()_1]] - `contains` [EXTRACTED]
-- [[read_alerts()_1]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_18]] - `contains` [EXTRACTED]
+- [[Function Details_32]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_35]] - `contains` [EXTRACTED]
+- [[Key Rule ID Sets]] - `contains` [EXTRACTED]
+- [[Purpose_156]] - `contains` [EXTRACTED]
+- [[Related_39]] - `contains` [EXTRACTED]
+- [[Responsibilities_39]] - `contains` [EXTRACTED]
+- [[Threat Model_19]] - `contains` [EXTRACTED]
+- [[Wazuh Level to Severity Mapping]] - `contains` [EXTRACTED]
+- [[wazuh_client.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy

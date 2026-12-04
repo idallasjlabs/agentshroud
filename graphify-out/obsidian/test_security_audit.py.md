@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "Community 105"
+community: "test_security_audit.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/test_security_auditpy
 ---
 
 # test_security_audit.py
@@ -42,28 +42,29 @@ tags:
 - [[Session]] - `imports` [EXTRACTED]
 - [[SubagentEvent]] - `imports` [EXTRACTED]
 - [[SubagentMonitor]] - `imports` [EXTRACTED]
-- [[TestAuditTrail_2]] - `contains` [EXTRACTED]
-- [[TestAuth_1]] - `contains` [EXTRACTED]
+- [[TestAuditTrail_1]] - `contains` [EXTRACTED]
+- [[TestAuth]] - `contains` [EXTRACTED]
 - [[TestContainerSecurity]] - `contains` [EXTRACTED]
 - [[TestContextGuard_1]] - `contains` [EXTRACTED]
 - [[TestCryptography]] - `contains` [EXTRACTED]
 - [[TestFileSandbox]] - `contains` [EXTRACTED]
 - [[TestLoggingSecurity]] - `contains` [EXTRACTED]
 - [[TestNetworkSecurity]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
-- [[TestPromptGuard_1]] - `contains` [EXTRACTED]
+- [[TestPIIDetection]] - `contains` [EXTRACTED]
+- [[TestPromptGuard]] - `contains` [EXTRACTED]
 - [[TestResourceProtection]] - `contains` [EXTRACTED]
 - [[TestSupplyChain]] - `contains` [EXTRACTED]
 - [[ThreatAssessment]] - `imports` [EXTRACTED]
+- [[TokenValidator]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
-- [[clamav_scanner.py_2]] - `imports_from` [EXTRACTED]
+- [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
 - [[falco_monitor.py]] - `imports_from` [EXTRACTED]
-- [[health_report.py_2]] - `imports_from` [EXTRACTED]
+- [[health_report.py]] - `imports_from` [EXTRACTED]
 - [[parse_clamscan_output()]] - `imports` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
 - [[run_clamscan()]] - `imports` [EXTRACTED]
-- [[run_trivy_scan()]] - `imports` [EXTRACTED]
-- [[trivy_report.py_2]] - `imports_from` [EXTRACTED]
-- [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `imports` [EXTRACTED]
+- [[trivy_report.py]] - `imports_from` [EXTRACTED]
+- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

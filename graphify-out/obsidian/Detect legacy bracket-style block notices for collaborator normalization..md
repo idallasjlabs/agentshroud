@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 99"
+community: "TestOutboundClassifierHelpers"
 location: "L2689"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Detect legacy bracket-style block notices for collaborator normalization.
 
 ## Connections
-- [[._contains_legacy_block_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-_contains_legacy_block_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_99
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

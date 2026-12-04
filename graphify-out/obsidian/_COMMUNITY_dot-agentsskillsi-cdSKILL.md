@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-cdSKILL]] - document - .agents/skills/i-cd/SKILL.md
-- [[Skill cd_2]] - document - .agents/skills/i-cd/SKILL.md
+- [[Skill cd_3]] - document - .agents/skills/i-cd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

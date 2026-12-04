@@ -1,19 +1,20 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "._extract_egress_targets"
-location: "L165"
+community: "MCPServerConfig"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/MCPServerConfig
 ---
 
 # .send_request()
 
 ## Connections
-- [[Any_91]] - `references` [EXTRACTED]
-- [[HttpSseConnection]] - `method` [EXTRACTED]
-- [[Send an HTTP request to the MCP server.]] - `rationale_for` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[Any_46]] - `references` [EXTRACTED]
+- [[Send a JSON-RPC request and read the response.]] - `rationale_for` [EXTRACTED]
+- [[StdioConnection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/code #graphify/EXTRACTED #community/MCPServerConfig

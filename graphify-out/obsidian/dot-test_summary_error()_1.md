@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "PipelineAction"
-location: "L525"
+community: "parse_trivy_output"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/parse_trivy_output
 ---
 
 # .test_summary_error()
 
 ## Connections
-- [[TestClamAVSummary]] - `method` [EXTRACTED]
+- [[TestTrivySummary_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

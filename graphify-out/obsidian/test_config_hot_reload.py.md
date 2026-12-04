@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "code"
-community: "Community 227"
+community: "test_config_hot_reload.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/test_config_hot_reloadpy
 ---
 
 # test_config_hot_reload.py
@@ -15,8 +15,8 @@ tags:
 - [[GatewayConfig]] - `imports` [EXTRACTED]
 - [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - `rationale_for` [EXTRACTED]
 - [[_default_mtime()]] - `imports` [EXTRACTED]
-- [[_load()_1]] - `contains` [EXTRACTED]
-- [[_write()]] - `contains` [EXTRACTED]
+- [[_load()]] - `contains` [EXTRACTED]
+- [[_write()_1]] - `contains` [EXTRACTED]
 - [[apply_reloadable_config()]] - `imports` [EXTRACTED]
 - [[config_watcher()]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_watcher_reloads_on_mtime_change()]] - `contains` [EXTRACTED]
 - [[test_watcher_stops_on_event()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_227
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

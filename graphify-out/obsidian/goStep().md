@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/web/templates/installer.html"
 type: "code"
-community: "Community 2766"
+community: "goStep"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2766
+  - community/goStep
 ---
 
 # goStep()
 
-#graphify/code #graphify/EXTRACTED #community/Community_2766
+#graphify/code #graphify/EXTRACTED #community/goStep

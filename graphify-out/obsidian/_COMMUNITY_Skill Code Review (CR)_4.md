@@ -10,10 +10,10 @@ members: 7
 ## Members
 - [[dot-opencodeagentsi-cr]] - document - .opencode/agents/i-cr.md
 - [[Feedback Guidelines_6]] - document - .opencode/agents/i-cr.md
-- [[Output Format_69]] - document - .opencode/agents/i-cr.md
+- [[Output Format_61]] - document - .opencode/agents/i-cr.md
 - [[Production-Specific Review Checks_6]] - document - .opencode/agents/i-cr.md
 - [[Review Principles_6]] - document - .opencode/agents/i-cr.md
-- [[Role_127]] - document - .opencode/agents/i-cr.md
+- [[Role_105]] - document - .opencode/agents/i-cr.md
 - [[Skill Code Review (CR)_6]] - document - .opencode/agents/i-cr.md
 
 ## Live Query (requires Dataview plugin)

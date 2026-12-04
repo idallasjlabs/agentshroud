@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 23"
+community: "CredentialInfo"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/CredentialInfo
 ---
 
 # TestKeyRotationManager
 
 ## Connections
-- [[.manager()_2]] - `method` [EXTRACTED]
-- [[.sample_credential()]] - `method` [EXTRACTED]
-- [[.test_get_credential_status()]] - `method` [EXTRACTED]
-- [[.test_get_health_score_all_healthy()]] - `method` [EXTRACTED]
-- [[.test_get_health_score_mixed_states()]] - `method` [EXTRACTED]
-- [[.test_register_credential()]] - `method` [EXTRACTED]
-- [[.test_register_validator()]] - `method` [EXTRACTED]
+- [[dot-manager()_1]] - `method` [EXTRACTED]
+- [[dot-sample_credential()]] - `method` [EXTRACTED]
+- [[dot-test_get_credential_status()]] - `method` [EXTRACTED]
+- [[dot-test_get_health_score_all_healthy()]] - `method` [EXTRACTED]
+- [[dot-test_get_health_score_mixed_states()]] - `method` [EXTRACTED]
+- [[dot-test_register_credential()]] - `method` [EXTRACTED]
+- [[dot-test_register_validator()]] - `method` [EXTRACTED]
 - [[CredentialInfo]] - `uses` [INFERRED]
 - [[KeyRotationConfig]] - `uses` [INFERRED]
 - [[KeyRotationManager]] - `uses` [INFERRED]
@@ -26,4 +26,4 @@ tags:
 - [[Test key rotation manager functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/CredentialInfo

@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/gog/SKILL.md"
 type: "document"
-community: "Community 2035"
+community: "gog/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2035
+  - community/gog/SKILLmd
 ---
 
 # gog/SKILL.md
@@ -15,4 +15,4 @@ tags:
 - [[gog]] - `contains` [EXTRACTED]
 - [[gog CLI (Google Workspace)]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2035
+#graphify/document #graphify/EXTRACTED #community/gog/SKILLmd

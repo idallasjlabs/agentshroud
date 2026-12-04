@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 453"
+community: "MiddlewareManager"
 location: "L457"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/MiddlewareManager
 ---
 
 # Format parameters with risk highlighting.
 
 ## Connections
-- [[._format_parameters_with_highlighting()]] - `rationale_for` [EXTRACTED]
+- [[dot-_format_parameters_with_highlighting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_453
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

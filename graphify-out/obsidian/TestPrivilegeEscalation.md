@@ -1,28 +1,21 @@
 ---
-source_file: "gateway/tests/test_security_audit_advanced.py"
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 950"
-location: "L511"
+community: "SkillGuard"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_950
+  - community/SkillGuard
 ---
 
 # TestPrivilegeEscalation
 
 ## Connections
-- [[.test_consent_required_for_sensitive_ops()]] - `method` [EXTRACTED]
-- [[.test_session_cannot_impersonate()]] - `method` [EXTRACTED]
-- [[.test_subagent_monitor_tracks_events()]] - `method` [EXTRACTED]
-- [[.test_trust_cannot_exceed_max()]] - `method` [EXTRACTED]
-- [[.test_unregistered_agent_blocked()]] - `method` [EXTRACTED]
-- [[.test_violation_drops_trust_significantly()]] - `method` [EXTRACTED]
-- [[ConsentDecision]] - `uses` [INFERRED]
-- [[Session]] - `uses` [INFERRED]
-- [[SubagentEventType]] - `uses` [INFERRED]
-- [[Test trust boundaries and privilege escalation prevention.]] - `rationale_for` [EXTRACTED]
-- [[TrustManager]] - `uses` [INFERRED]
-- [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
+- [[dot-test_manifest_all_tools_wildcard_flags()]] - `method` [EXTRACTED]
+- [[dot-test_manifest_disable_approval_flags()]] - `method` [EXTRACTED]
+- [[dot-test_manifest_sudo_command_flags()]] - `method` [EXTRACTED]
+- [[SkillGuard]] - `uses` [INFERRED]
+- [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_950
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "rationale"
-community: "Community 27"
+community: "AsyncMock"
 location: "L378"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/AsyncMock
 ---
 
 # Channel name is lowercased, spaces/underscores → hyphens, symbols dropped.
 
 ## Connections
-- [[.test_success_returns_channel_id_with_sanitized_name()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_success_returns_channel_id_with_sanitized_name()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/AsyncMock

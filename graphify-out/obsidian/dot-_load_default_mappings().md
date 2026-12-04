@@ -12,7 +12,7 @@ tags:
 # ._load_default_mappings()
 
 ## Connections
-- [[dot-__init__()_210]] - `calls` [EXTRACTED]
+- [[dot-__init__()_7]] - `calls` [EXTRACTED]
 - [[CredentialInjector]] - `method` [EXTRACTED]
 - [[CredentialMapping]] - `calls` [EXTRACTED]
 - [[Register default domain → credential mappings.]] - `rationale_for` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 14"
+community: "TestConfigValidation"
 location: "L681"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/TestConfigValidation
 ---
 
 # Hermes SOUL.md must document all three lab hosts and the gateway /ssh/exec…
 
 ## Connections
-- [[.test_hermes_soul_documents_ssh_hosts()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_hermes_soul_documents_ssh_hosts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

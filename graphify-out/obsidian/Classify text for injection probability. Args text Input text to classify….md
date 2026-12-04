@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "rationale"
-community: "Community 179"
+community: "HeuristicClassifier"
 location: "L165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/HeuristicClassifier
 ---
 
 # Classify text for injection probability. Args: text: Input text to classify…
 
 ## Connections
-- [[.classify()]] - `rationale_for` [EXTRACTED]
+- [[dot-classify()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_179
+#graphify/rationale #graphify/EXTRACTED #community/HeuristicClassifier

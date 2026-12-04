@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "Community 47"
-location: "L655"
+community: "TestCollaboratorPersistence"
+location: "L717"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_47
+  - graphify/EXTRACTED
+  - community/TestCollaboratorPersistence
 ---
 
 # boom()
 
 ## Connections
-- [[.test_keepalive_breaks_on_construction_error()]] - `indirect_call` [INFERRED]
+- [[dot-test_pause_returns_false_on_inner_write_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPersistence

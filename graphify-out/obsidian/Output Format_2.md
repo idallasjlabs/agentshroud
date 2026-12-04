@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sav/SKILL.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Community 310"
-location: "L396"
+community: "Skill: Security Review (SEC)"
+location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Skill_Security_Review_SEC
 ---
 
-# OUTPUT FORMAT
+# Output Format
 
 ## Connections
-- [[System Audit Vault (Obsidian)_2]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_310
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

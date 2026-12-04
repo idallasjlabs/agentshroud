@@ -8,18 +8,18 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[1. Accomplishments This Phase]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[2. Security Value Audit]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[3. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[4. Risks & Gaps]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[1. Accomplishments This Phase_1]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[2. Security Value Audit_2]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[3. Remaining Work — Prioritized by Value_1]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[4. Risks & Gaps_1]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[5. Merge Readiness Assessment]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Basic Test Infrastructure (⚠️ PARTIAL)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Conclusion]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Conclusion_2]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Core Security Pipeline Integration (✅ DELIVERED)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Critical Risks (Must Address Before Merge)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Design Concerns]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Estimated Fix Time 4-6 hours]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Executive Summary_6]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Executive Summary_10]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Files Modified (8 files, 167 insertions, 18 deletions)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[Medium Risks (Address in Next Phase)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 - [[P0 - Critical Security Gaps (BLOCK MERGE)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md

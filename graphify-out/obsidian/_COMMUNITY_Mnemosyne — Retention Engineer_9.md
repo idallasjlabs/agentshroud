@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_9]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[Purpose_140]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[Related Skills_70]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[Usage_80]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
-- [[openclawskillsi-mnemosyneREADME]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Mnemosyne — Retention Engineer_9]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Purpose_80]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Related Skills_44]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Usage_50]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[hermesskillsi-mnemosyneREADME]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
 
 ## Live Query (requires Dataview plugin)
 

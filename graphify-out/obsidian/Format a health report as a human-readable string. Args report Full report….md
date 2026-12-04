@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "rationale"
-community: "Community 178"
+community: "generate_report"
 location: "L256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # Format a health report as a human-readable string. Args: report: Full report…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[format_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_178
+#graphify/rationale #graphify/EXTRACTED #community/generate_report

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/patch-telegram-sdk.sh"
 type: "code"
-community: "Community 2165"
+community: "patch-telegram-sdk.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2165
+  - community/patch-telegram-sdksh
 ---
 
 # patch-telegram-sdk.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[patch-telegram-sdk.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2165
+#graphify/code #graphify/EXTRACTED #community/patch-telegram-sdksh

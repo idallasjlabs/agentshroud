@@ -1,23 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/openclaw.md"
 type: "document"
-community: "Community 1390"
-location: "L9"
+community: "OpenClaw"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1390
+  - community/OpenClaw
 ---
 
-# OpenClaw
+# openclaw.md
 
 ## Connections
-- [[Config Location]] - `contains` [EXTRACTED]
-- [[Key Intercepted Paths]] - `contains` [EXTRACTED]
-- [[Purpose_78]] - `contains` [EXTRACTED]
-- [[Related Notes_46]] - `contains` [EXTRACTED]
-- [[Role in AgentShroud]] - `contains` [EXTRACTED]
-- [[Version Note]] - `contains` [EXTRACTED]
-- [[openclaw]] - `contains` [EXTRACTED]
+- [[OpenClaw_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1390
+#graphify/document #graphify/EXTRACTED #community/OpenClaw

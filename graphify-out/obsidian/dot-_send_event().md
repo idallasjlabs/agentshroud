@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "_coerce_to_ws_event"
+community: "soc/models.py"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/soc/modelspy
 ---
 
 # ._send_event()
@@ -17,4 +17,4 @@ tags:
 - [[SOCWebSocketHandler]] - `method` [EXTRACTED]
 - [[WSEvent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

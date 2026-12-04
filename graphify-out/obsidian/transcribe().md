@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/stt.py"
 type: "code"
-community: "Community 142"
+community: "test_voice_stt_model_ab.py"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/test_voice_stt_model_abpy
 ---
 
 # transcribe()
@@ -19,4 +19,4 @@ tags:
 - [[test_stt_transcribe_empty_bytes_returns_empty()]] - `calls` [EXTRACTED]
 - [[test_transcribe_emits_latency_record()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy

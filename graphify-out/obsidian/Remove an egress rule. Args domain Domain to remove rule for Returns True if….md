@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 874"
+community: "EgressScope"
 location: "L730"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_874
+  - community/EgressScope
 ---
 
 # Remove an egress rule. Args: domain: Domain to remove rule for Returns: True if…
 
 ## Connections
-- [[.remove_rule()]] - `rationale_for` [EXTRACTED]
+- [[dot-remove_rule()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_874
+#graphify/rationale #graphify/EXTRACTED #community/EgressScope

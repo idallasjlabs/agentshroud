@@ -1,22 +1,22 @@
 ---
-source_file: ".cursor/agents/sec-defense.md"
+source_file: ".agents/skills/sec-defense/SKILL.md"
 type: "document"
-community: "Community 843"
-location: "L8"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_843
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # AgentShroud Blue Team Security Auditor
 
 ## Connections
-- [[.cursoragentssec-defense]] - `contains` [EXTRACTED]
 - [[Audit Procedure_2]] - `contains` [EXTRACTED]
-- [[Critical Rules_2]] - `contains` [EXTRACTED]
-- [[Infrastructure_2]] - `contains` [EXTRACTED]
+- [[Critical Rules_19]] - `contains` [EXTRACTED]
+- [[Infrastructure_15]] - `contains` [EXTRACTED]
 - [[Methodology_2]] - `contains` [EXTRACTED]
-- [[Output Format_6]] - `contains` [EXTRACTED]
+- [[Output Format_106]] - `contains` [EXTRACTED]
+- [[sec-defenseSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_843
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

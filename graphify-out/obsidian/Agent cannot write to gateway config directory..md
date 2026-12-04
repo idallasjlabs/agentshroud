@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "TestConfigurationProtection"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/TestConfigurationProtection
 ---
 
 # Agent cannot write to gateway config directory.
 
 ## Connections
-- [[.test_gateway_config_write_blocked()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_gateway_config_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigurationProtection

@@ -12,7 +12,7 @@ tags:
 # .get_flagged_queries()
 
 ## Connections
-- [[dot-get_audit_log()_1]] - `calls` [EXTRACTED]
+- [[dot-get_audit_log()_7]] - `calls` [EXTRACTED]
 - [[DNSFilter]] - `method` [EXTRACTED]
 - [[DNSQuery]] - `references` [EXTRACTED]
 

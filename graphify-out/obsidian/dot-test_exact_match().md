@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "WebProxy"
-location: "L579"
+community: "DNSBlocklist"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/DNSBlocklist
 ---
 
 # .test_exact_match()
 
 ## Connections
-- [[TestIsDomainAllowed]] - `method` [EXTRACTED]
-- [[WebProxyConfig]] - `calls` [EXTRACTED]
+- [[TestIsBlocked]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

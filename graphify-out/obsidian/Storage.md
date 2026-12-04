@@ -12,6 +12,6 @@ tags:
 # Storage
 
 ## Connections
-- [[Secrets Management]] - `contains` [EXTRACTED]
+- [[Secrets Management_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Architecture
