@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-10-12.md"
 type: "concept"
-community: "Community 113"
+community: "check-vendor-compat.sh"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/check-vendor-compatsh
 ---
 
 # Tap-approval pipeline (PR #502)
@@ -15,4 +15,4 @@ tags:
 - [[sunday-rollback.sh]] - `references` [EXTRACTED]
 - [[upgrade-2026-10-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_113
+#graphify/concept #graphify/EXTRACTED #community/check-vendor-compatsh

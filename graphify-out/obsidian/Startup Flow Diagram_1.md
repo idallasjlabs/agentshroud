@@ -1,18 +1,18 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Startup Flow Diagram.md"
 type: "document"
-community: "Community 1948"
+community: "Startup Flow Diagram"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1948
+  - community/Startup_Flow_Diagram
 ---
 
 # Startup Flow Diagram
 
 ## Connections
-- [[Related Notes_19]] - `contains` [EXTRACTED]
+- [[Related Notes_57]] - `contains` [EXTRACTED]
 - [[Startup Flow Diagram]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1948
+#graphify/document #graphify/EXTRACTED #community/Startup_Flow_Diagram

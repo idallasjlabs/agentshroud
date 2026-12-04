@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
+source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "Community 2255"
-location: "L52"
+community: "MiddlewareManager"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2255
+  - community/MiddlewareManager
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setup_method()_21]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_18]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2255
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

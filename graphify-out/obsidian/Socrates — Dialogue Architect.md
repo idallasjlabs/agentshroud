@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-socrates/README.md"
+source_file: ".agents/skills/socrates/README.md"
 type: "document"
-community: "Community 1682"
+community: "Socrates — Dialogue Architect"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1682
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[Purpose_45]] - `contains` [EXTRACTED]
-- [[Related Skills_11]] - `contains` [EXTRACTED]
-- [[Usage_12]] - `contains` [EXTRACTED]
-- [[hermesskillsi-socratesREADME]] - `contains` [EXTRACTED]
+- [[Purpose_67]] - `contains` [EXTRACTED]
+- [[Related Skills_31]] - `contains` [EXTRACTED]
+- [[Usage_37]] - `contains` [EXTRACTED]
+- [[socratesREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1682
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

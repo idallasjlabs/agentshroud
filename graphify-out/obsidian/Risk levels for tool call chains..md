@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 712"
+community: "tool_chain_analyzer.py"
 location: "L89"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/tool_chain_analyzerpy
 ---
 
 # Risk levels for tool call chains.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RiskLevel_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_712
+#graphify/rationale #graphify/EXTRACTED #community/tool_chain_analyzerpy

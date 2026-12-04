@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 688"
-location: "L775"
+community: "Added"
+location: "L1170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_688
+  - community/Added
 ---
 
 # Summary
 
 ## Connections
-- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - `contains` [EXTRACTED]
+- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_688
+#graphify/document #graphify/EXTRACTED #community/Added

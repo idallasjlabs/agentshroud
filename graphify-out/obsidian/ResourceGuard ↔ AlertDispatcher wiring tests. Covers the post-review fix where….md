@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_wiring.py"
 type: "rationale"
-community: "Community 1096"
+community: "ResourceGuard"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1096
+  - community/ResourceGuard
 ---
 
 # ResourceGuard ↔ AlertDispatcher wiring tests. Covers the post-review fix where…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resource_guard_wiring.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1096
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

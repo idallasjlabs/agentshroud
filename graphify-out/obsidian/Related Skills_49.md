@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-athena/README.md"
+source_file: "docker/config/hermes/skills/i-sad/README.md"
 type: "document"
-community: "Community 1665"
-location: "L14"
+community: "System Audit Documentation"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1665
+  - community/System_Audit_Documentation
 ---
 
 # Related Skills
 
 ## Connections
-- [[Athena — Knowledge Distiller_7]] - `contains` [EXTRACTED]
+- [[System Audit Documentation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1665
+#graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation

@@ -1,17 +1,21 @@
 ---
-source_file: "docs/architecture/PHASE3_REQUIREMENTS.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Community 476"
-location: "L387"
+community: "References"
+location: "L674"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_476
+  - community/References
 ---
 
 # References
 
 ## Connections
-- [[Phase 3 Requirements Working Chat Container]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Guide]] - `contains` [EXTRACTED]
+- [[Claude Code_1]] - `contains` [EXTRACTED]
+- [[Codex CLI]] - `contains` [EXTRACTED]
+- [[Gemini CLI]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_476
+#graphify/document #graphify/EXTRACTED #community/References

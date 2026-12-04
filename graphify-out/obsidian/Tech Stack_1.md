@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: "Community 504"
-location: "L109"
+community: "Features"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Features
 ---
 
 # Tech Stack
 
 ## Connections
-- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Features

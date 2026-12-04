@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "rationale"
-community: "Community 22"
+community: "api.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/apipy
 ---
 
 # Runtime configuration for multi-engine container support.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[runtimeconfig.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_22
+#graphify/rationale #graphify/EXTRACTED #community/apipy

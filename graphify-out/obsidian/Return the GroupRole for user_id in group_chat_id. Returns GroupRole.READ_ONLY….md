@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "Community 1576"
+community: ".get_role"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1576
+  - community/get_role
 ---
 
 # Return the GroupRole for user_id in group_chat_id. Returns GroupRole.READ_ONLY…
 
 ## Connections
-- [[.get_role()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1576
+#graphify/rationale #graphify/EXTRACTED #community/get_role

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "Community 431"
+community: "SlackAPIProxy"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_431
+  - community/SlackAPIProxy
 ---
 
 # Proxies bot Slack Web API calls through SecurityPipeline. Outbound flow (bot-…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SlackAPIProxy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_431
+#graphify/rationale #graphify/EXTRACTED #community/SlackAPIProxy

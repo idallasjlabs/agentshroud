@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/ssh-config.md"
 type: "document"
-community: "Community 1480"
+community: "SSH Config"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1480
+  - community/SSH_Config
 ---
 
 # SSH Config
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Applied By_1]] - `contains` [EXTRACTED]
 - [[Key Configuration]] - `contains` [EXTRACTED]
-- [[Purpose_84]] - `contains` [EXTRACTED]
-- [[Related Notes_55]] - `contains` [EXTRACTED]
+- [[Purpose_30]] - `contains` [EXTRACTED]
+- [[Related Notes_44]] - `contains` [EXTRACTED]
 - [[Relationship to agentshroud.yaml]] - `contains` [EXTRACTED]
 - [[ssh-config]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1480
+#graphify/document #graphify/EXTRACTED #community/SSH_Config

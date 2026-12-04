@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec.agent.md"
+source_file: ".opencode/agents/i-mcpm.md"
 type: "document"
-community: "Community 1036"
-location: "L13"
+community: "Available MCP Servers"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1036
+  - community/Available_MCP_Servers
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_3]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1036
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

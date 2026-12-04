@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/daedalus/README.md"
+source_file: ".agents/skills/sec-defense/README.md"
 type: "document"
-community: "Community 1632"
+community: "Blue Team Security Auditor (SEC-DEFENSE)"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1632
+  - community/Blue_Team_Security_Auditor_SEC-DEFENSE
 ---
 
 # Related Skills
 
 ## Connections
-- [[Daedalus — Concept Illustrator_8]] - `contains` [EXTRACTED]
+- [[Blue Team Security Auditor (SEC-DEFENSE)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1632
+#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Auditor_SEC-DEFENSE

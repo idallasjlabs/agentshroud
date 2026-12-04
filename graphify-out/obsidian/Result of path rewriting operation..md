@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "Community 34"
+community: "MiddlewareManager"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/MiddlewareManager
 ---
 
 # Result of path rewriting operation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PathRewriteResult]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

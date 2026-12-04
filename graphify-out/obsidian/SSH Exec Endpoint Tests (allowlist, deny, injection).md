@@ -1,14 +1,14 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 2757"
+community: "SSH Exec Endpoint Tests (allowlist, deny, injection)"
 location: "line 103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2757
+  - community/SSH_Exec_Endpoint_Tests_allowlist_deny_injection
 ---
 
 # SSH Exec Endpoint Tests (allowlist, deny, injection)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2757
+#graphify/code #graphify/EXTRACTED #community/SSH_Exec_Endpoint_Tests_allowlist_deny_injection

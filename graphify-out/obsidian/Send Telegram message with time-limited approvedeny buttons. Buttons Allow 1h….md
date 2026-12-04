@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "rationale"
-community: "Community 513"
+community: "EgressTelegramNotifier"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/EgressTelegramNotifier
 ---
 
 # Send Telegram message with time-limited approve/deny buttons. Buttons: Allow 1h…
 
 ## Connections
-- [[.notify_pending()]] - `rationale_for` [EXTRACTED]
+- [[dot-notify_pending()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_513
+#graphify/rationale #graphify/EXTRACTED #community/EgressTelegramNotifier

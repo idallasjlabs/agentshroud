@@ -1,21 +1,21 @@
 ---
 source_file: "reports/upgrade-2026-11-22.md"
 type: "document"
-community: "Community 966"
+community: "Sunday Upgrade 2026-11-22 (DEV run, account `agentshroud-bot`)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_966
+  - community/Sunday_Upgrade_2026-11-22_DEV_run_account_agentshroud-bot
 ---
 
 # Sunday Upgrade 2026-11-22 (DEV run, account `agentshroud-bot`)
 
 ## Connections
-- [[1. Summary line_1]] - `contains` [EXTRACTED]
-- [[2. Environment mapping_1]] - `contains` [EXTRACTED]
-- [[3b. Not updated this run — plan for the week_1]] - `contains` [EXTRACTED]
-- [[7. Rollback]] - `contains` [EXTRACTED]
+- [[1. Summary line_12]] - `contains` [EXTRACTED]
+- [[2. Environment mapping_13]] - `contains` [EXTRACTED]
+- [[3b. Not updated this run — plan for the week_4]] - `contains` [EXTRACTED]
+- [[7. Rollback_5]] - `contains` [EXTRACTED]
 - [[Attempt 1 of dev apply (0118-0142) — exit 30, rolled back automatically]] - `contains` [EXTRACTED]
 - [[Attempt 3 of dev apply (0400-0449) — exit 40, rolled back — ROOT CAUSE self-inflicted state downgrade]] - `contains` [EXTRACTED]
 - [[Attempt 4 of dev apply (0504-0600) — exit 0, PASS]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[Upstream discovery (010x, `scriptsdiscover_upstream_versions.py`)]] - `contains` [EXTRACTED]
 - [[upgrade-2026-11-22]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_966
+#graphify/document #graphify/EXTRACTED #community/Sunday_Upgrade_2026-11-22_DEV_run_account_agentshroud-bot

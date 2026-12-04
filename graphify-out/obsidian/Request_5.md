@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1582"
+community: "A2APeerTestDouble"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1582
+  - community/A2APeerTestDouble
 ---
 
 # Request
 
 ## Connections
-- [[soc_dashboard()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1582
+#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/athena/README.md"
+source_file: ".agents/skills/mnemosyne/README.md"
 type: "document"
-community: "Community 1628"
+community: "Mnemosyne — Retention Engineer"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1628
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Related Skills
 
 ## Connections
-- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1628
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

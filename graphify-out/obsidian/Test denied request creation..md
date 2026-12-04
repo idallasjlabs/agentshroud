@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 1095"
+community: "TestApprovalHardening"
 location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1095
+  - community/TestApprovalHardening
 ---
 
 # Test denied request creation.
 
 ## Connections
-- [[.test_denied_request_creation()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_denied_request_creation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1095
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening

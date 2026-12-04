@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/setup-guide.md"
+source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Community 1476"
-location: "L789"
+community: "Step-by-Step Deployment"
+location: "L565"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1476
+  - community/Step-by-Step_Deployment
 ---
 
 # Port Already in Use
 
 ## Connections
-- [[Troubleshooting_6]] - `contains` [EXTRACTED]
+- [[Troubleshooting Common Issues]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1476
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

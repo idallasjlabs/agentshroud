@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "Community 872"
+community: "PipelineAction"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_872
+  - community/PipelineAction
 ---
 
 # Save a ClamAV report to the log directory.
 
 ## Connections
-- [[save_report()_1]] - `rationale_for` [EXTRACTED]
+- [[save_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_872
+#graphify/rationale #graphify/EXTRACTED #community/PipelineAction

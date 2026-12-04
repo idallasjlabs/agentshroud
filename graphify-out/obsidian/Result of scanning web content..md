@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "rationale"
-community: "Community 661"
+community: "WebContentScanner"
 location: "L46"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_661
+  - community/WebContentScanner
 ---
 
 # Result of scanning web content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ScanResult_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_661
+#graphify/rationale #graphify/EXTRACTED #community/WebContentScanner

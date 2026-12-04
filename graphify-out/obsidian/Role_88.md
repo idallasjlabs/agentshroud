@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-gg.md"
+source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Community 1338"
+community: "Oracle — Feedback Analyst"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1338
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_3]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1338
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

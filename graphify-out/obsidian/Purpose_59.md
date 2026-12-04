@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/JavaScript/apply-patches.js.md"
+source_file: ".agents/skills/icloud/README.md"
 type: "document"
-community: "Community 1088"
-location: "L17"
+community: "iCloud Data Manager (ICLOUD)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1088
+  - community/iCloud_Data_Manager_ICLOUD
 ---
 
 # Purpose
 
 ## Connections
-- [[apply-patches.js_1]] - `contains` [EXTRACTED]
+- [[iCloud Data Manager (ICLOUD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1088
+#graphify/document #graphify/EXTRACTED #community/iCloud_Data_Manager_ICLOUD

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "Community 1018"
+community: "DelegationManager"
 location: "L218"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1018
+  - community/DelegationManager
 ---
 
 # Remove expired delegations, persist result. Returns count removed.
 
 ## Connections
-- [[.cleanup_expired()]] - `rationale_for` [EXTRACTED]
+- [[dot-cleanup_expired()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1018
+#graphify/rationale #graphify/EXTRACTED #community/DelegationManager

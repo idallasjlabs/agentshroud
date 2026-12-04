@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1624"
+community: "Workstream E — Blue + red team security scan, both bots"
 location: "L182"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1624
+  - community/Workstream_E__Blue__red_team_security_scan_both_bots
 ---
 
 # Source of truth
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workstream E — Blue + red team security scan, both bots]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1624
+#graphify/document #graphify/EXTRACTED #community/Workstream_E__Blue__red_team_security_scan_both_bots

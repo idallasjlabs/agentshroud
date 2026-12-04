@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1063"
-location: "L262"
+community: "Added"
+location: "L1096"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1063
+  - community/Added
 ---
 
 # Summary
 
 ## Connections
-- [[1.5.0 A2A Governance (2026-08-14)]] - `contains` [EXTRACTED]
+- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1063
+#graphify/document #graphify/EXTRACTED #community/Added

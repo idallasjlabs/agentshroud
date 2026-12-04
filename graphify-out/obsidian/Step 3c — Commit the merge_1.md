@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-crpr.md"
+source_file: ".agents/skills/i-crpr/SKILL.md"
 type: "document"
-community: "Community 841"
-location: "L173"
+community: "Skill: Create PR with Pre-Flight Audit (CRPR)"
+location: "L171"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_841
+  - community/Skill_Create_PR_with_Pre-Flight_Audit_CRPR
 ---
 
 # Step 3c — Commit the merge
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_841
+#graphify/document #graphify/EXTRACTED #community/Skill_Create_PR_with_Pre-Flight_Audit_CRPR

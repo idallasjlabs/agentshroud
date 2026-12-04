@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 430"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/soc/routerpy
 ---
 
 # Request
 
 ## Connections
-- [[._handle()_1]] - `references` [EXTRACTED]
+- [[soc_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

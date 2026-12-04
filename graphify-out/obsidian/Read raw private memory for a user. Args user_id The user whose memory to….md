@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "rationale"
-community: "Community 31"
+community: "SharedMemoryManager"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/SharedMemoryManager
 ---
 
 # Read raw private memory for a user. Args: user_id: The user whose memory to…
 
 ## Connections
-- [[.get_user_memory()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_user_memory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/SharedMemoryManager

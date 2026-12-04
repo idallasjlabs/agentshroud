@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/SKILL.md"
+source_file: ".agents/agents/graphify.md"
 type: "document"
-community: "Community 481"
-location: "L63"
+community: "What You Must Do When Invoked"
+location: "L65"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_481
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Step 1 - Ensure graphify is installed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_481
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

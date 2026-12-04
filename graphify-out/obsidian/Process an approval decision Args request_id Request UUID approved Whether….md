@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 2"
+community: "ApprovalRequest"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/ApprovalRequest
 ---
 
 # Process an approval decision Args: request_id: Request UUID approved: Whether…
 
 ## Connections
-- [[.decide()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-decide()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

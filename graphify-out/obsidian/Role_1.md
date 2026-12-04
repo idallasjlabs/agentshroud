@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-atlas.agent.md"
+source_file: ".github/agents/i-sec.agent.md"
 type: "document"
-community: "Community 761"
+community: "Skill: Security Review (SEC)"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/Skill_Security_Review_SEC
 ---
 
 # Role
 
 ## Connections
-- [[Atlas — Curriculum Architect]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

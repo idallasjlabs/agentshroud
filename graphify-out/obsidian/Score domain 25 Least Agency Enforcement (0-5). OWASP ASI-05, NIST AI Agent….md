@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 66"
+community: "scanner_integration.py"
 location: "L1844"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/scanner_integrationpy
 ---
 
 # Score domain 25: Least Agency Enforcement (0-5). OWASP ASI-05, NIST AI Agent…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_score_least_agency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_66
+#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy

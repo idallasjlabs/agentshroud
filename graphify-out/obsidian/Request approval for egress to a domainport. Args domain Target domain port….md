@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 359"
+community: "EgressApprovalQueue"
 location: "L359"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_359
+  - community/EgressApprovalQueue
 ---
 
 # Request approval for egress to a domain/port. Args: domain: Target domain port:…
 
 ## Connections
-- [[.request_approval()]] - `rationale_for` [EXTRACTED]
+- [[dot-request_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_359
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

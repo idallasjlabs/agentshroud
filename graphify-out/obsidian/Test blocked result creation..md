@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "Community 34"
+community: "MiddlewareManager"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/MiddlewareManager
 ---
 
 # Test blocked result creation.
 
 ## Connections
-- [[.test_blocked_result()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_blocked_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

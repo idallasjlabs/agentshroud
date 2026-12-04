@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "rationale"
-community: "Community 1585"
+community: "_FakeAsyncClient"
 location: "L592"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1585
+  - community/_FakeAsyncClient
 ---
 
 # Stands in for httpx.AsyncClient; records request kwargs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeAsyncClient]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1585
+#graphify/rationale #graphify/EXTRACTED #community/_FakeAsyncClient

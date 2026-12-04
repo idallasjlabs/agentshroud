@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "rationale"
-community: "Community 31"
+community: "SharedMemoryManager"
 location: "L373"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/SharedMemoryManager
 ---
 
 # Remove private-looking content from shared memory before serving to non-owner…
 
 ## Connections
-- [[._strip_private_content()]] - `rationale_for` [EXTRACTED]
+- [[dot-_strip_private_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/SharedMemoryManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/__init__.py"
 type: "rationale"
-community: "Community 2194"
+community: "tests/__init__.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2194
+  - community/tests/__init__py
 ---
 
 # Test Suite for AgentShroud Gateway
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tests__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2194
+#graphify/rationale #graphify/EXTRACTED #community/tests/__init__py

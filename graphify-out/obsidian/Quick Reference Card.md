@@ -1,25 +1,25 @@
 ---
 source_file: "docs/reference/QUICK_REFERENCE.md"
 type: "document"
-community: "Community 508"
+community: "docs/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_508
+  - community/docs/READMEmd
 ---
 
 # Quick Reference Card
 
 ## Connections
 - [[AI Models]] - `contains` [EXTRACTED]
-- [[API Keys_1]] - `contains` [EXTRACTED]
+- [[API Keys_2]] - `contains` [EXTRACTED]
 - [[Access Points]] - `contains` [EXTRACTED]
 - [[Container Management_1]] - `contains` [EXTRACTED]
-- [[Files_2]] - `contains` [EXTRACTED]
+- [[Files_1]] - `contains` [EXTRACTED]
 - [[Most Common Commands]] - `contains` [EXTRACTED]
 - [[QUICK_REFERENCE]] - `contains` [EXTRACTED]
 - [[Telegram Bot]] - `contains` [EXTRACTED]
-- [[Troubleshooting_55]] - `contains` [EXTRACTED]
+- [[Troubleshooting_52]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_508
+#graphify/document #graphify/EXTRACTED #community/docs/READMEmd

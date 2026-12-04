@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 942"
+community: "TestApprovalHardening"
 location: "L425"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_942
+  - community/TestApprovalHardening
 ---
 
 # Test DeceptionDetection dataclass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDeceptionDetection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_942
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening

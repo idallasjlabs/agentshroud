@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "rationale"
-community: "Community 209"
+community: "KillSwitchConfig"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/KillSwitchConfig
 ---
 
 # Test anomaly detection with normal metrics.
 
 ## Connections
-- [[.test_anomaly_detection_normal()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_anomaly_detection_normal()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_209
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchConfig

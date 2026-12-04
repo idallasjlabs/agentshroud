@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/reviews/phase-review-2026-02-24-b.md"
 type: "document"
-community: "Community 1543"
-location: "L611"
+community: "1. Accomplishments This Phase"
+location: "L171"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1543
+  - community/1_Accomplishments_This_Phase
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
+- [[AgentShroud Phase Review — 2026-02-24-b]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1543
+#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 1250"
+community: "api.py"
 location: "L962"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1250
+  - community/apipy
 ---
 
 # Raised when SkillGuard blocks a dangerous skill tree before deploy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SkillGuardBlocked]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1250
+#graphify/rationale #graphify/EXTRACTED #community/apipy

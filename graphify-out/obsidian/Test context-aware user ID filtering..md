@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2216"
+community: "TestOutboundInfoFilter"
 location: "L362"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2216
+  - community/TestOutboundInfoFilter
 ---
 
 # Test context-aware user ID filtering.
 
 ## Connections
-- [[.test_context_aware_user_id_filtering()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_context_aware_user_id_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2216
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/sad.md"
 type: "document"
-community: "Community 829"
+community: "System Audit & Documentation"
 location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_829
+  - community/System_Audit__Documentation
 ---
 
 # SECTION 4 — ALL EXTERNAL DEPENDENCIES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_829
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

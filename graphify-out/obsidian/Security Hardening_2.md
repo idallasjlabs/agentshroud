@@ -1,18 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/Dockerfile.gateway.md"
+source_file: "docs/vault/06 - Containers & Services/agentshroud-bot.md"
 type: "document"
-community: "Community 1055"
-location: "L51"
+community: "agentshroud-bot"
+location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1055
+  - community/agentshroud-bot
 ---
 
 # Security Hardening
 
 ## Connections
-- [[Dockerfile — Gateway]] - `contains` [EXTRACTED]
-- [[Dockerfile.gateway vault note]] - `references` [EXTRACTED]
+- [[agentshroud-bot_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1055
+#graphify/document #graphify/EXTRACTED #community/agentshroud-bot

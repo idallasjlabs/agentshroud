@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 71"
-location: "L342"
+community: "MemoryLifecycleConfig"
+location: "L193"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/MemoryLifecycleConfig
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[.setup_method()]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_71
+#graphify/rationale #graphify/EXTRACTED #community/MemoryLifecycleConfig

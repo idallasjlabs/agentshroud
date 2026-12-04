@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 549"
+community: "_audit_entry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_549
+  - community/_audit_entry
 ---
 
 # SimpleNamespace
 
 ## Connections
-- [[_container()]] - `references` [EXTRACTED]
+- [[_audit_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_549
+#graphify/code #graphify/EXTRACTED #community/_audit_entry

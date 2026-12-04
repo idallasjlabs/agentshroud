@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: ".agents/agents/i-cicd.md"
 type: "document"
-community: "Community 1342"
-location: "L9"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1342
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1342
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
-community: "Community 264"
-location: "L58"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Rule 4: Evidence-First Recommendations
 
 ## Connections
-- [[Operating Rules (Non-Negotiable)]] - `contains` [EXTRACTED]
+- [[Operating Rules (Non-Negotiable)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_264
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/i-ci.md"
+source_file: "docker/config/openclaw/skills/i-ci/SKILL.md"
 type: "document"
-community: "Community 2061"
-location: "L8"
+community: "openclaw/skills/i-cr/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2061
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # Skill: ci
 
 ## Connections
-- [[.agentsagentsi-ci]] - `contains` [EXTRACTED]
+- [[openclawskillsi-ciSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2061
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

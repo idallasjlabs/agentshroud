@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # ServicePrivacy
 
 ## Connections
-- [[.from_dict()_2]] - `calls` [EXTRACTED]
-- [[Enum_5]] - `inherits` [EXTRACTED]
+- [[dot-from_dict()_11]] - `calls` [EXTRACTED]
+- [[Enum_32]] - `inherits` [EXTRACTED]
 - [[Privacy classification for a service.]] - `rationale_for` [EXTRACTED]
 - [[TestPrivacyPolicyParsing]] - `uses` [INFERRED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
-- [[str_4]] - `inherits` [EXTRACTED]
+- [[str_17]] - `inherits` [EXTRACTED]
 - [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

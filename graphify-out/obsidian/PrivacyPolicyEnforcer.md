@@ -1,39 +1,39 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # PrivacyPolicyEnforcer
 
 ## Connections
-- [[.__init__()_12]] - `method` [EXTRACTED]
-- [[._get_role_value()]] - `method` [EXTRACTED]
-- [[._user_in_allowed_groups()]] - `method` [EXTRACTED]
-- [[.contains_private_data()]] - `method` [EXTRACTED]
-- [[.filter_response()_1]] - `method` [EXTRACTED]
-- [[.is_service_allowed()]] - `method` [EXTRACTED]
-- [[.should_alert()]] - `method` [EXTRACTED]
-- [[.should_audit()]] - `method` [EXTRACTED]
-- [[.test_audit_disabled_globally()]] - `calls` [EXTRACTED]
-- [[.test_collaborator_allowed_shared_service()]] - `calls` [EXTRACTED]
-- [[.test_extra_pattern_redacted()]] - `calls` [EXTRACTED]
-- [[.test_group_member_allowed_group_only_service()]] - `calls` [EXTRACTED]
-- [[.test_invalid_extra_pattern_does_not_crash()]] - `calls` [EXTRACTED]
-- [[.test_non_group_member_blocked_from_group_only_service()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_205]] - `method` [EXTRACTED]
+- [[dot-_get_role_value()]] - `method` [EXTRACTED]
+- [[dot-_user_in_allowed_groups()]] - `method` [EXTRACTED]
+- [[dot-contains_private_data()]] - `method` [EXTRACTED]
+- [[dot-filter_response()_2]] - `method` [EXTRACTED]
+- [[dot-is_service_allowed()]] - `method` [EXTRACTED]
+- [[dot-should_alert()]] - `method` [EXTRACTED]
+- [[dot-should_audit()]] - `method` [EXTRACTED]
+- [[dot-test_audit_disabled_globally()]] - `calls` [EXTRACTED]
+- [[dot-test_collaborator_allowed_shared_service()]] - `calls` [EXTRACTED]
+- [[dot-test_extra_pattern_redacted()]] - `calls` [EXTRACTED]
+- [[dot-test_group_member_allowed_group_only_service()]] - `calls` [EXTRACTED]
+- [[dot-test_invalid_extra_pattern_does_not_crash()]] - `calls` [EXTRACTED]
+- [[dot-test_non_group_member_blocked_from_group_only_service()]] - `calls` [EXTRACTED]
 - [[Evaluates access control and filters responses per privacy policy.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditAndAlert]] - `uses` [INFERRED]
 - [[TestResponseFiltering]] - `uses` [INFERRED]
 - [[TestServiceAccessControl]] - `uses` [INFERRED]
-- [[enforcer()]] - `uses` [INFERRED]
+- [[enforcer()_3]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
 - [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

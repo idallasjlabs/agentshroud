@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/agents/i-cicd.md"
+source_file: ".agents/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 1449"
-location: "L8"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1449
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Skill: CI/CD Pipeline Advisor (CICD)
 
 ## Connections
-- [[.agentsagentsi-cicd]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-cicdSKILL]] - `contains` [EXTRACTED]
 - [[Deployment Matrix  (Direct to Prod)_1]] - `contains` [EXTRACTED]
 - [[GitHub Actions Best Practices_1]] - `contains` [EXTRACTED]
 - [[Quality Gates  (execution order)_1]] - `contains` [EXTRACTED]
 - [[Review Flags  (block the merge)_1]] - `contains` [EXTRACTED]
-- [[Role_116]] - `contains` [EXTRACTED]
+- [[Role_94]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1449
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

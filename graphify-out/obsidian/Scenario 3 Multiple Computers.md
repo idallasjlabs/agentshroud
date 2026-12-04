@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 1619"
+community: "Common Scenarios"
 location: "L233"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1619
+  - community/Common_Scenarios
 ---
 
 # Scenario 3: Multiple Computers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Common Scenarios]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1619
+#graphify/document #graphify/EXTRACTED #community/Common_Scenarios

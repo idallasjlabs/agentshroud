@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "rationale"
-community: "Community 65"
+community: "GroupWorkspaceManager"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/GroupWorkspaceManager
 ---
 
 # Resolve the workspace/context for an inbound message, fail-closed. Returns:…
 
 ## Connections
-- [[.resolve_workspace()]] - `rationale_for` [EXTRACTED]
+- [[dot-resolve_workspace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_65
+#graphify/rationale #graphify/EXTRACTED #community/GroupWorkspaceManager

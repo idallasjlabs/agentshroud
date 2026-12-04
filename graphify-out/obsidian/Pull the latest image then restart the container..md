@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "Community 15"
+community: "ServiceManager"
 location: "L377"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/ServiceManager
 ---
 
 # Pull the latest image then restart the container.
 
 ## Connections
-- [[.update_service()]] - `rationale_for` [EXTRACTED]
+- [[dot-update_service()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_15
+#graphify/rationale #graphify/EXTRACTED #community/ServiceManager

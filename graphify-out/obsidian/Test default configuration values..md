@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_approval_hardening.py"
+source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "rationale"
-community: "Community 1017"
-location: "L22"
+community: "KillSwitchConfig"
+location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1017
+  - community/KillSwitchConfig
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[.test_default_config()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1017
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchConfig

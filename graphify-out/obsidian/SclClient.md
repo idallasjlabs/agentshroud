@@ -1,22 +1,86 @@
 ---
-source_file: "cli/src/main.rs"
+source_file: "gateway/cli/client.py"
 type: "code"
-community: "Community 59"
-location: "L490"
+community: "SCLClient"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/SCLClient
 ---
 
-# SclClient
+# SCLClient
 
 ## Connections
-- [[.get()_4]] - `method` [EXTRACTED]
-- [[.new()]] - `method` [EXTRACTED]
-- [[.post()_2]] - `method` [EXTRACTED]
-- [[Client]] - `references` [EXTRACTED]
-- [[String]] - `references` [EXTRACTED]
-- [[main.rs]] - `contains` [EXTRACTED]
+- [[dot-__init__()_111]] - `method` [EXTRACTED]
+- [[dot-_request()]] - `method` [EXTRACTED]
+- [[dot-add_collaborator()]] - `method` [EXTRACTED]
+- [[dot-add_group_member()]] - `method` [EXTRACTED]
+- [[dot-approve_egress()]] - `method` [EXTRACTED]
+- [[dot-block_egress()]] - `method` [EXTRACTED]
+- [[dot-delete()_1]] - `method` [EXTRACTED]
+- [[dot-deny_egress()]] - `method` [EXTRACTED]
+- [[dot-edge_enroll()]] - `method` [EXTRACTED]
+- [[dot-edge_kill()]] - `method` [EXTRACTED]
+- [[dot-edge_status()]] - `method` [EXTRACTED]
+- [[dot-edge_unkill()]] - `method` [EXTRACTED]
+- [[dot-freeze()]] - `method` [EXTRACTED]
+- [[dot-get()_1]] - `method` [EXTRACTED]
+- [[dot-get_correlation()]] - `method` [EXTRACTED]
+- [[dot-get_egress_pending()]] - `method` [EXTRACTED]
+- [[dot-get_events()_1]] - `method` [EXTRACTED]
+- [[dot-get_groups()]] - `method` [EXTRACTED]
+- [[dot-get_health()]] - `method` [EXTRACTED]
+- [[dot-get_logs()_1]] - `method` [EXTRACTED]
+- [[dot-get_risk()]] - `method` [EXTRACTED]
+- [[dot-get_services()]] - `method` [EXTRACTED]
+- [[dot-get_users()]] - `method` [EXTRACTED]
+- [[dot-post()]] - `method` [EXTRACTED]
+- [[dot-put()]] - `method` [EXTRACTED]
+- [[dot-restart_service()_1]] - `method` [EXTRACTED]
+- [[dot-run_scan()]] - `method` [EXTRACTED]
+- [[dot-set_group_mode()]] - `method` [EXTRACTED]
+- [[dot-stop_service()_1]] - `method` [EXTRACTED]
+- [[dot-test_empty_response_body_returns_empty_dict()]] - `calls` [EXTRACTED]
+- [[dot-test_get_builds_url_headers_and_parses_json()]] - `calls` [EXTRACTED]
+- [[dot-test_get_with_params_encodes_query_string()]] - `calls` [EXTRACTED]
+- [[dot-test_http_error_with_json_body_returns_parsed_payload()]] - `calls` [EXTRACTED]
+- [[dot-test_http_error_with_non_json_body_returns_error_dict()]] - `calls` [EXTRACTED]
+- [[dot-test_init_strips_trailing_slash_and_builds_soc_base()]] - `calls` [EXTRACTED]
+- [[dot-test_post_serializes_body()]] - `calls` [EXTRACTED]
+- [[dot-test_put_and_delete_methods()]] - `calls` [EXTRACTED]
+- [[Minimal synchronous httpx-free client for the SCL API.]] - `rationale_for` [EXTRACTED]
+- [[TestGetCommands]] - `uses` [INFERRED]
+- [[TestSCLClientRequest]] - `uses` [INFERRED]
+- [[_stub_client()]] - `uses` [INFERRED]
+- [[add_collaborator()]] - `uses` [INFERRED]
+- [[add_group_member()]] - `uses` [INFERRED]
+- [[approve()_3]] - `uses` [INFERRED]
+- [[cli()]] - `uses` [INFERRED]
+- [[climain.py]] - `imports` [EXTRACTED]
+- [[client.py]] - `contains` [EXTRACTED]
+- [[client_from_env()]] - `calls` [EXTRACTED]
+- [[deny()_3]] - `uses` [INFERRED]
+- [[edge_enroll()]] - `uses` [INFERRED]
+- [[edge_kill()]] - `uses` [INFERRED]
+- [[edge_status()]] - `uses` [INFERRED]
+- [[edge_unkill()]] - `uses` [INFERRED]
+- [[freeze()]] - `uses` [INFERRED]
+- [[get_correlation()]] - `uses` [INFERRED]
+- [[get_egress_pending()]] - `uses` [INFERRED]
+- [[get_events()]] - `uses` [INFERRED]
+- [[get_groups()]] - `uses` [INFERRED]
+- [[get_health()]] - `uses` [INFERRED]
+- [[get_logs()_1]] - `uses` [INFERRED]
+- [[get_risk()]] - `uses` [INFERRED]
+- [[get_services()]] - `uses` [INFERRED]
+- [[get_users()]] - `uses` [INFERRED]
+- [[restart_service()_1]] - `uses` [INFERRED]
+- [[scan()_3]] - `uses` [INFERRED]
+- [[set_mode()_1]] - `uses` [INFERRED]
+- [[stop_service()_1]] - `uses` [INFERRED]
+- [[tail()_1]] - `uses` [INFERRED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
+- [[test_convenience_methods_hit_expected_endpoints()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/SCLClient

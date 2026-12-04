@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "Community 947"
+community: "TestDeterministicPresidioInit"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_947
+  - community/TestDeterministicPresidioInit
 ---
 
 # Presidio init must be deterministic and must NEVER trigger a runtime model…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDeterministicPresidioInit]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_947
+#graphify/rationale #graphify/EXTRACTED #community/TestDeterministicPresidioInit

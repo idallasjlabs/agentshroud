@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 392"
+community: "AuditStore"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/AuditStore
 ---
 
 # Query audit events with optional filters. Args: bot_id: When set, restricts…
 
 ## Connections
-- [[.query_events()]] - `rationale_for` [EXTRACTED]
+- [[dot-query_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/AuditStore

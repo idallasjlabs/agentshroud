@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
 type: "document"
-community: "Community 195"
+community: "OpenClaw Bot SSH Configuration"
 location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/OpenClaw_Bot_SSH_Configuration
 ---
 
 # Problem: "Host key verification failed"
 
 ## Connections
-- [[Troubleshooting_10]] - `contains` [EXTRACTED]
+- [[Troubleshooting_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_195
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_SSH_Configuration

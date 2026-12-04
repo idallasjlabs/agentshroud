@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/sad/SKILL.md"
 type: "document"
-community: "Community 834"
+community: "System Audit & Documentation"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_834
+  - community/System_Audit__Documentation
 ---
 
 # System Audit & Documentation
@@ -27,4 +27,4 @@ tags:
 - [[SECTION 9 — ERROR CATALOG_1]] - `contains` [EXTRACTED]
 - [[sadSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_834
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

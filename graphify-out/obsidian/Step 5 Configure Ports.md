@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1859"
+community: "Step 5: Configure Ports"
 location: "L303"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1859
+  - community/Step_5_Configure_Ports
 ---
 
 # Step 5: Configure Ports
@@ -17,4 +17,4 @@ tags:
 - [[Multi-Instance Setup_1]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1859
+#graphify/document #graphify/EXTRACTED #community/Step_5_Configure_Ports

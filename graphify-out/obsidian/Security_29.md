@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "iCloud Services"
-location: "L136"
+community: "Changelog — AgentShroud™"
+location: "L436"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Changelog__AgentShroud
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_8]] - `contains` [EXTRACTED]
+- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

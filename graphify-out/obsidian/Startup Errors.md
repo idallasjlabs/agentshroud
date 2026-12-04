@@ -1,18 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Startup Errors.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/Error Index.md"
 type: "document"
-community: "Community 937"
-location: "L1"
+community: "Error Index"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_937
+  - community/Error_Index
 ---
 
-# Startup Errors.md
+# Startup Errors
 
 ## Connections
-- [[Startup Errors_1]] - `contains` [EXTRACTED]
-- [[Startup Sequence_1]] - `references` [EXTRACTED]
+- [[Error Index]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_937
+#graphify/document #graphify/EXTRACTED #community/Error_Index

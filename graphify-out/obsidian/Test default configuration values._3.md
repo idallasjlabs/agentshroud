@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_enforce.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 619"
-location: "L31"
+community: "test_memory_lifecycle.py"
+location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_619
+  - community/test_memory_lifecyclepy
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[.test_default_config()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_619
+#graphify/rationale #graphify/EXTRACTED #community/test_memory_lifecyclepy

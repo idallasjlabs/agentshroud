@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/icloud/SKILL.md"
+source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 370"
+community: "iCloud Services"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_370
+  - community/iCloud_Services
 ---
 
 # Setup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[iCloud Services_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_370
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

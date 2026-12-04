@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "Community 455"
+community: "CollaboratorActivityTracker"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_455
+  - community/CollaboratorActivityTracker
 ---
 
 # Return aggregated statistics over all recorded activity. Returns: Dict with…
 
 ## Connections
-- [[.get_activity_summary()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_activity_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_455
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

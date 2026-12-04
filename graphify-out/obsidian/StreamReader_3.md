@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 32"
+community: "._relay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/_relay
 ---
 
 # StreamReader
 
 ## Connections
-- [[_make_stream()]] - `references` [EXTRACTED]
+- [[dot-_handle_client()]] - `references` [EXTRACTED]
+- [[dot-_process_connect()]] - `references` [EXTRACTED]
+- [[dot-_relay()]] - `references` [EXTRACTED]
+- [[dot-_relay_and_scan()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/_relay

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "Community 21"
+community: "MCPPermissionManager"
 location: "L363"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/MCPPermissionManager
 ---
 
 # Return configured admin-private data redaction patterns.
 
 ## Connections
-- [[.get_private_data_patterns()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_private_data_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-pm/SKILL.md"
+source_file: ".agents/agents/i-pm.md"
 type: "document"
-community: "Community 640"
-location: "L119"
+community: "Skill: Project Management (PM)"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_640
+  - community/Skill_Project_Management_PM
 ---
 
 # README.md Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_640
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

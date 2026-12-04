@@ -1,25 +1,25 @@
 ---
 source_file: ".cursor/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 260"
+community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
 ---
 
 # Skill: MCP Auth Reset (MCPM-AUTH-RESET)
 
 ## Connections
-- [[.cursoragentsi-mcpm-auth-reset]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-mcpm-auth-reset]] - `contains` [EXTRACTED]
 - [[Authentication Reset Procedures_1]] - `contains` [EXTRACTED]
-- [[Related Skills_95]] - `contains` [EXTRACTED]
-- [[Role_145]] - `contains` [EXTRACTED]
+- [[Related Skills_93]] - `contains` [EXTRACTED]
+- [[Role_116]] - `contains` [EXTRACTED]
 - [[Security Best Practices_2]] - `contains` [EXTRACTED]
-- [[Troubleshooting_29]] - `contains` [EXTRACTED]
-- [[Usage_102]] - `contains` [EXTRACTED]
+- [[Troubleshooting_23]] - `contains` [EXTRACTED]
+- [[Usage_93]] - `contains` [EXTRACTED]
 - [[Verification Checklist_2]] - `contains` [EXTRACTED]
 - [[When to Invoke_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_260
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET

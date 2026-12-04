@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-pr/README.md"
 type: "document"
-community: "Community 685"
+community: "Project Management (SKILL)"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_685
+  - community/Project_Management_SKILL
 ---
 
 # Pull Request Generator (README)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Pull Request Generator (SKILL)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_685
+#graphify/document #graphify/INFERRED #community/Project_Management_SKILL

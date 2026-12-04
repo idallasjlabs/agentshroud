@@ -1,23 +1,22 @@
 ---
-source_file: ".agents/skills/i-ps/SKILL.md"
+source_file: ".agents/agents/i-ps.md"
 type: "document"
-community: "Community 559"
-location: "L6"
+community: "Pre-Deployment Checklist"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_559
+  - community/Pre-Deployment_Checklist
 ---
 
 # Skill: Production Safety Checklist (PROD-SAFETY)
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-psSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-ps]] - `contains` [EXTRACTED]
 - [[If Something Goes Wrong]] - `contains` [EXTRACTED]
 - [[Invoke Before]] - `contains` [EXTRACTED]
 - [[Post-Deployment Verification]] - `contains` [EXTRACTED]
 - [[Pre-Deployment Checklist]] - `contains` [EXTRACTED]
-- [[Role_155]] - `contains` [EXTRACTED]
+- [[Role_179]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_559
+#graphify/document #graphify/EXTRACTED #community/Pre-Deployment_Checklist

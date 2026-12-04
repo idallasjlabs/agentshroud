@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "rationale"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Return a default policy with all known private services locked down.
 
 ## Connections
-- [[.default()]] - `rationale_for` [EXTRACTED]
+- [[dot-default()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

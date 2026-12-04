@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "Community 872"
+community: "PipelineAction"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_872
+  - community/PipelineAction
 ---
 
 # Run ClamAV scan and return parsed results. Args: target: Directory or file to…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_clamscan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_872
+#graphify/rationale #graphify/EXTRACTED #community/PipelineAction

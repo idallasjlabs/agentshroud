@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-value-stream-mapping/SKILL.md"
+source_file: ".agents/skills/i-value-stream-mapping/SKILL.md"
 type: "document"
-community: "Community 2138"
-location: "L5"
+community: ".agents/skills/i-value-stream-mapping/SKILL.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2138
+  - community/agents/skills/i-value-stream-mapping/SKILLmd
 ---
 
 # Skill: value-stream-mapping
 
 ## Connections
-- [[hermesskillsi-value-stream-mappingSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-value-stream-mappingSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2138
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-value-stream-mapping/SKILLmd

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "Community 344"
+community: "ResourceGuard"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/ResourceGuard
 ---
 
 # Resource Exhaustion Guard - Security Hardening Module Monitor and limit…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[resource_guard.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_344
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

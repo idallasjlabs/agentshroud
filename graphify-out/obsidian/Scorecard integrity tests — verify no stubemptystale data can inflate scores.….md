@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_integrity.py"
 type: "rationale"
-community: "Community 154"
+community: "test_scorecard_integrity.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/test_scorecard_integritypy
 ---
 
 # Scorecard integrity tests — verify no stub/empty/stale data can inflate scores.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_scorecard_integrity.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_154
+#graphify/rationale #graphify/EXTRACTED #community/test_scorecard_integritypy

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Community 579"
+community: "SessionManager"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_579
+  - community/SessionManager
 ---
 
 # RateLimitExceeded
 
 ## Connections
-- [[.create_session()]] - `calls` [EXTRACTED]
+- [[dot-create_session()]] - `calls` [EXTRACTED]
 - [[SessionError]] - `inherits` [EXTRACTED]
-- [[TestRateLimiting_3]] - `uses` [INFERRED]
-- [[session_security.py_2]] - `contains` [EXTRACTED]
+- [[TestRateLimiting_1]] - `uses` [INFERRED]
+- [[session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_579
+#graphify/code #graphify/EXTRACTED #community/SessionManager

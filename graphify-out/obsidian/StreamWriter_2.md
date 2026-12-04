@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 939"
+community: "._relay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_relay
 ---
 
 # StreamWriter
 
 ## Connections
-- [[._handle_client()]] - `references` [EXTRACTED]
-- [[._process_connect()]] - `references` [EXTRACTED]
-- [[._relay()]] - `references` [EXTRACTED]
-- [[._relay_and_scan()]] - `references` [EXTRACTED]
+- [[dot-_handle_client()]] - `references` [EXTRACTED]
+- [[dot-_process_connect()]] - `references` [EXTRACTED]
+- [[dot-_relay()]] - `references` [EXTRACTED]
+- [[dot-_relay_and_scan()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/_relay

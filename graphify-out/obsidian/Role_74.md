@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-data.md"
+source_file: ".agents/skills/oracle/SKILL.md"
 type: "document"
-community: "Community 1256"
-location: "L9"
+community: "Oracle — Feedback Analyst"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1256
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1256
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

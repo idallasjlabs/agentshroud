@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "rationale"
-community: "Community 80"
+community: "test_mcp_proxy.py"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/test_mcp_proxypy
 ---
 
 # Return the highest threat level from all findings.
 
 ## Connections
-- [[.highest_threat()]] - `rationale_for` [EXTRACTED]
+- [[dot-highest_threat()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_80
+#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy

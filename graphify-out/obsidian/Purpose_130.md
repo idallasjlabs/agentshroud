@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-apollo/README.md"
+source_file: ".agents/skills/i-pm/README.md"
 type: "document"
-community: "Community 1684"
+community: "Project Management (SKILL)"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1684
+  - community/Project_Management_SKILL
 ---
 
 # Purpose
 
 ## Connections
-- [[Apollo — Audio Systems Producer_8]] - `contains` [EXTRACTED]
+- [[Project Management (PM)_2]] - `contains` [EXTRACTED]
+- [[Project Management (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1684
+#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL

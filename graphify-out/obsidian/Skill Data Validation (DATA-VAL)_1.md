@@ -1,21 +1,22 @@
 ---
-source_file: ".cursor/agents/i-data.md"
+source_file: ".agents/skills/i-data/SKILL.md"
 type: "document"
-community: "Community 1203"
-location: "L8"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1203
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Skill: Data Validation (DATA-VAL)
 
 ## Connections
-- [[.cursoragentsi-data]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-dataSKILL]] - `contains` [EXTRACTED]
 - [[Critical Cost Control_1]] - `contains` [EXTRACTED]
-- [[Role_65]] - `contains` [EXTRACTED]
+- [[Role_31]] - `contains` [EXTRACTED]
 - [[Test Data Validation Pattern_1]] - `contains` [EXTRACTED]
 - [[Validation Layers_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1203
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
