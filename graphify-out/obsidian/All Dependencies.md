@@ -1,18 +1,18 @@
 ---
 source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Community 750"
+community: "Gateway Python Dependencies (`gateway/requirements.txt`)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_750
+  - community/Gateway_Python_Dependencies_gateway/requirementstxt
 ---
 
 # All Dependencies.md
 
 ## Connections
 - [[All Dependencies_1]] - `contains` [EXTRACTED]
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_750
+#graphify/document #graphify/EXTRACTED #community/Gateway_Python_Dependencies_gateway/requirementstxt

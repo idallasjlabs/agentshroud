@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "Community 1160"
+community: "FileIntegrityRecord"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1160
+  - community/FileIntegrityRecord
 ---
 
 # Convert to dictionary for JSON serialization.
 
 ## Connections
-- [[.to_dict()_6]] - `rationale_for` [EXTRACTED]
+- [[dot-to_dict()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1160
+#graphify/rationale #graphify/EXTRACTED #community/FileIntegrityRecord

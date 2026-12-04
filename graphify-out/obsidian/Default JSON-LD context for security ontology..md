@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: "Community 1397"
+community: "AuditExportConfig"
 location: "L46"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1397
+  - community/AuditExportConfig
 ---
 
 # Default JSON-LD context for security ontology.
 
 ## Connections
-- [[._default_jsonld_context()]] - `rationale_for` [EXTRACTED]
+- [[dot-_default_jsonld_context()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1397
+#graphify/rationale #graphify/EXTRACTED #community/AuditExportConfig

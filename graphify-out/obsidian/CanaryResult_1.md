@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Community 175"
-location: "L28"
+community: "MiddlewareManager"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/MiddlewareManager
 ---
 
 # CanaryResult
 
 ## Connections
-- [[._check_encoded()]] - `calls` [EXTRACTED]
-- [[._check_plain()]] - `calls` [EXTRACTED]
-- [[.scan()_1]] - `calls` [EXTRACTED]
-- [[canary_tripwire.py]] - `contains` [EXTRACTED]
+- [[dot-_scan_for_canary()]] - `calls` [EXTRACTED]
+- [[dot-check_response()]] - `calls` [EXTRACTED]
+- [[Result of checking a response for canary presence.]] - `rationale_for` [EXTRACTED]
+- [[output_canary.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 63"
+community: "forward.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/forwardpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ChatRequest]] - `inherits` [EXTRACTED]
-- [[ChatResponse]] - `inherits` [EXTRACTED]
+- [[OwnerEmailRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/forwardpy

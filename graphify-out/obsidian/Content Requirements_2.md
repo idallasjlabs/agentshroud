@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
+source_file: ".cursor/agents/i-pr.md"
 type: "document"
-community: "Community 1296"
-location: "L15"
+community: "Skill: Pull Request (PR) Generator"
+location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1296
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Content Requirements
@@ -17,4 +17,4 @@ tags:
 - [[Skill Pull Request (PR) Generator_2]] - `contains` [EXTRACTED]
 - [[Technical Detail_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1296
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

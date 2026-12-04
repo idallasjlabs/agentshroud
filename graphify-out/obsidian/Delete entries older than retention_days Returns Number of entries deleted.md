@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "Community 2"
+community: "GatewayConfig"
 location: "L378"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # Delete entries older than retention_days Returns: Number of entries deleted
 
 ## Connections
-- [[.enforce_retention()]] - `rationale_for` [EXTRACTED]
+- [[dot-enforce_retention()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/GatewayConfig

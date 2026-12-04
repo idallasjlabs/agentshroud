@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 106"
+community: "MCPAuditTrail"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/MCPAuditTrail
 ---
 
 # Any
 
 ## Connections
-- [[.inspect()_1]] - `references` [EXTRACTED]
+- [[dot-generate_report()]] - `references` [EXTRACTED]
+- [[dot-log_tool_call()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

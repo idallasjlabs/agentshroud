@@ -1,17 +1,17 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "Community 1840"
+community: "AgentShroud Docker Configuration"
 location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1840
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # Core Configuration
 
 ## Connections
-- [[Files_1]] - `contains` [EXTRACTED]
+- [[Files_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1840
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

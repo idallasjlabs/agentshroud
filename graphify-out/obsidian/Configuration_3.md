@@ -1,17 +1,21 @@
 ---
-source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 750"
-location: "L49"
+community: "1. AWS Athena MCP Server"
+location: "L503"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_750
+  - community/1_AWS_Athena_MCP_Server
 ---
 
 # Configuration
 
 ## Connections
-- [[Gateway Python Dependencies (`gatewayrequirements.txt`)]] - `contains` [EXTRACTED]
+- [[1. AWS Athena MCP Server]] - `contains` [EXTRACTED]
+- [[Claude Code (`.mcp.json`)]] - `contains` [EXTRACTED]
+- [[Codex CLI (`.codexconfig.toml`)]] - `contains` [EXTRACTED]
+- [[Gemini CLI (`.geminisettings.json`)]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI (`.githubmcp.json` — repo-level, deployed by `llm-init`)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_750
+#graphify/document #graphify/EXTRACTED #community/1_AWS_Athena_MCP_Server

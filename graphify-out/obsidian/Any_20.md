@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 121"
+community: "LogBuffer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/LogBuffer
 ---
 
 # Any
 
 ## Connections
-- [[.pull_undelivered()]] - `references` [EXTRACTED]
-- [[.record_inbound()]] - `references` [EXTRACTED]
+- [[dot-recent()]] - `references` [EXTRACTED]
+- [[dot-tail()]] - `references` [EXTRACTED]
+- [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/LogBuffer

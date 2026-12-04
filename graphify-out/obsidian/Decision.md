@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "Community 188"
+community: "test_module_stats.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_188
+  - community/test_module_statspy
 ---
 
 # Decision
 
 ## Connections
-- [[.record()_2]] - `calls` [EXTRACTED]
-- [[Enum_24]] - `inherits` [EXTRACTED]
+- [[dot-record()]] - `calls` [EXTRACTED]
+- [[Enum_18]] - `inherits` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
-- [[str_12]] - `inherits` [EXTRACTED]
+- [[str_6]] - `inherits` [EXTRACTED]
 - [[test_block_rate_computed()]] - `uses` [INFERRED]
 - [[test_empty_module_zero_rate_not_division_error()]] - `uses` [INFERRED]
 - [[test_module_stats.py]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[test_thread_safe_under_concurrency()]] - `uses` [INFERRED]
 - [[test_unknown_module_created_on_demand()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_188
+#graphify/code #graphify/INFERRED #community/test_module_statspy

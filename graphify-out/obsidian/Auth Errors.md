@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Auth Errors.md"
 type: "document"
-community: "Community 1226"
+community: "HTTP 401 — Unauthorized"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1226
+  - community/HTTP_401__Unauthorized
 ---
 
 # Auth Errors.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Auth Errors_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1226
+#graphify/document #graphify/EXTRACTED #community/HTTP_401__Unauthorized

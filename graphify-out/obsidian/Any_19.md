@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 396"
+community: "TestAggregateResults"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_396
+  - community/TestAggregateResults
 ---
 
 # Any
 
 ## Connections
-- [[.get_lifecycle_status()]] - `references` [EXTRACTED]
+- [[_stub_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_396
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults

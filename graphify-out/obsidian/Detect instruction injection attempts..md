@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "Community 6"
+community: "ContextGuard"
 location: "L241"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/ContextGuard
 ---
 
 # Detect instruction injection attempts.
 
 ## Connections
-- [[._detect_instruction_injection()]] - `rationale_for` [EXTRACTED]
+- [[dot-_detect_instruction_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

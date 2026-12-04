@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 4"
+community: "PassthroughPipeline"
 location: "L2452"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/PassthroughPipeline
 ---
 
 # Blocked file queries should return a deterministic Protect notice without…
 
 ## Connections
-- [[.test_collaborator_direct_file_query_returns_protect_file_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_direct_file_query_returns_protect_file_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_4
+#graphify/rationale #graphify/EXTRACTED #community/PassthroughPipeline

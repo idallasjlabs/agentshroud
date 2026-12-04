@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "Community 509"
+community: "main.py"
 location: "L216"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_509
+  - community/mainpy
 ---
 
 # Dashboard API Router — `gateway/web/dashboard_endpoints.py` (prefix `/api`)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_509
+#graphify/document #graphify/EXTRACTED #community/mainpy

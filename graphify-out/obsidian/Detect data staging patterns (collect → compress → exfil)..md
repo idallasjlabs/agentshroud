@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 30"
+community: "EnvironmentGuard"
 location: "L580"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/EnvironmentGuard
 ---
 
 # Detect data staging patterns (collect → compress → exfil).
 
 ## Connections
-- [[.test_file_sandbox_staging_detection()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_file_sandbox_staging_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/EnvironmentGuard

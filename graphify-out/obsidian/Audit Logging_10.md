@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: "docs/archive/SECURITY.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L184"
+community: "Security Architecture"
+location: "L237"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Security_Architecture
 ---
 
 # Audit Logging
 
 ## Connections
-- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[Logging and Monitoring]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Security_Architecture

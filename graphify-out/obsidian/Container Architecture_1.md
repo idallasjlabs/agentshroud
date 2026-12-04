@@ -1,19 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
+source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 1306"
-location: "L101"
+community: "10. Infrastructure & Runtime"
+location: "L693"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1306
+  - community/10_Infrastructure__Runtime
 ---
 
 # Container Architecture
 
 ## Connections
-- [[Architecture Overview_1]] - `contains` [EXTRACTED]
-- [[Bot Container (`agentshroud-bot`)]] - `contains` [EXTRACTED]
-- [[Gateway Container (`agentshroud-gateway`)]] - `contains` [EXTRACTED]
+- [[10. Infrastructure & Runtime]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1306
+#graphify/document #graphify/EXTRACTED #community/10_Infrastructure__Runtime

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/__init__.py"
 type: "rationale"
-community: "Community 2179"
+community: "cli/__init__.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2179
+  - community/cli/__init__py
 ---
 
 # AgentShroud SOC CLI — agentshroud-soc command (Python implementation). Wraps…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cli__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2179
+#graphify/rationale #graphify/EXTRACTED #community/cli/__init__py

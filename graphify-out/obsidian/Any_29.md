@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 6"
+community: "LLMProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/LLMProxy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_73]] - `references` [EXTRACTED]
+- [[dot-_filter_streaming_event()]] - `references` [EXTRACTED]
+- [[dot-proxy_messages_streaming()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

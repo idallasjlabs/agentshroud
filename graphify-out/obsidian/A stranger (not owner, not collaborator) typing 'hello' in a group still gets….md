@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 12"
+community: "_wrap_response"
 location: "L9363"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/_wrap_response
 ---
 
 # A stranger (not owner, not collaborator) typing 'hello' in a group still gets…
 
 ## Connections
-- [[.test_stranger_hello_in_group_receives_ack()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_stranger_hello_in_group_receives_ack()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_12
+#graphify/rationale #graphify/EXTRACTED #community/_wrap_response

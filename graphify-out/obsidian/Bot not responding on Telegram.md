@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 341"
+community: "API Keys Setup Guide"
 location: "L217"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_341
+  - community/API_Keys_Setup_Guide
 ---
 
 # Bot not responding on Telegram
 
 ## Connections
-- [[Troubleshooting_44]] - `contains` [EXTRACTED]
+- [[Troubleshooting_41]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_341
+#graphify/document #graphify/EXTRACTED #community/API_Keys_Setup_Guide

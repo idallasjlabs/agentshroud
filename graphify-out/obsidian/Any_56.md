@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 37"
+community: "MemoryLifecycleManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/MemoryLifecycleManager
 ---
 
 # Any
 
 ## Connections
-- [[get_agent_cve_summary()]] - `references` [EXTRACTED]
+- [[dot-get_lifecycle_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager

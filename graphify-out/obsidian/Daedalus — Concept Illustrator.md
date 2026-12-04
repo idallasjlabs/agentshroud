@@ -1,20 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-daedalus/README.md"
+source_file: ".agents/agents/daedalus.md"
 type: "document"
-community: "Community 1668"
-location: "L1"
+community: "Daedalus — Concept Illustrator"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1668
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Purpose_42]] - `contains` [EXTRACTED]
-- [[Related Skills_8]] - `contains` [EXTRACTED]
-- [[Usage_9]] - `contains` [EXTRACTED]
-- [[hermesskillsi-daedalusREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsdaedalus]] - `contains` [EXTRACTED]
+- [[Input Requirements_8]] - `contains` [EXTRACTED]
+- [[Output Format_15]] - `contains` [EXTRACTED]
+- [[Persona_8]] - `contains` [EXTRACTED]
+- [[Quality Checklist_8]] - `contains` [EXTRACTED]
+- [[Role_19]] - `contains` [EXTRACTED]
+- [[System Prompt_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1668
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

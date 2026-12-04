@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/log_sanitizer.py"
 type: "rationale"
-community: "Community 78"
+community: "LogSanitizer"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/LogSanitizer
 ---
 
 # Compile regex patterns for sensitive data detection.
 
 ## Connections
-- [[._compile_patterns()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-_compile_patterns()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_78
+#graphify/rationale #graphify/EXTRACTED #community/LogSanitizer

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: ".cursor/agents/icloud.md"
 type: "document"
-community: "Community 367"
+community: "iCloud Services"
 location: "L152"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/iCloud_Services
 ---
 
 # "Calendar/Contacts not found"
 
 ## Connections
-- [[Troubleshooting_46]] - `contains` [EXTRACTED]
+- [[Troubleshooting_44]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_367
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

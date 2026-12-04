@@ -12,15 +12,15 @@ tags:
 # CredentialInjector
 
 ## Connections
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[dot-__init__()_210]] - `method` [EXTRACTED]
+- [[dot-__init__()_134]] - `calls` [EXTRACTED]
+- [[dot-__init__()_7]] - `method` [EXTRACTED]
 - [[dot-_load_credentials()]] - `method` [EXTRACTED]
 - [[dot-_load_default_mappings()]] - `method` [EXTRACTED]
 - [[dot-_make_anthropic_injector()]] - `references` [EXTRACTED]
 - [[dot-get_all_loaded_values()]] - `method` [EXTRACTED]
-- [[dot-get_status()_2]] - `method` [EXTRACTED]
+- [[dot-get_status()]] - `method` [EXTRACTED]
 - [[dot-has_credential()]] - `method` [EXTRACTED]
-- [[dot-inject_headers()_1]] - `method` [EXTRACTED]
+- [[dot-inject_headers()]] - `method` [EXTRACTED]
 - [[dot-injector()]] - `calls` [EXTRACTED]
 - [[dot-injector()_1]] - `calls` [EXTRACTED]
 - [[dot-injector_with_secrets()]] - `calls` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[TestOAuthInjection]] - `uses` [INFERRED]
 - [[credential_injector.py]] - `contains` [EXTRACTED]
 - [[injector()]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_credential_injector.py]] - `imports` [EXTRACTED]
 - [[test_credential_isolation.py]] - `imports` [EXTRACTED]
 

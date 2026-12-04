@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L7139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/TelegramAPIProxy
 ---
 
 # Best-effort Telegram sender with bounded retries.
 
 ## Connections
-- [[._send_telegram_text()]] - `rationale_for` [EXTRACTED]
+- [[dot-_send_telegram_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

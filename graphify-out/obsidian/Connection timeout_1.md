@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
+source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
 type: "document"
-community: "Community 381"
-location: "L147"
+community: "iCloud Services Setup - Complete Guide"
+location: "L444"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_381
+  - community/iCloud_Services_Setup_-_Complete_Guide
 ---
 
 # "Connection timeout"
 
 ## Connections
-- [[Troubleshooting_19]] - `contains` [EXTRACTED]
+- [[🔍 Troubleshooting]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_381
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

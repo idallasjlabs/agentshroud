@@ -1,21 +1,19 @@
 ---
-source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
+source_file: "docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md"
 type: "document"
-community: "Community 1056"
-location: "L10"
+community: "ADR-005: SHA-256 Hash Chain Audit Integrity"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1056
+  - community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-008-progressive-trust-levels]] - `contains` [EXTRACTED]
-- [[ADR-008 Progressive Trust Levels for Agents]] - `contains` [EXTRACTED]
-- [[Progressive Controls]] - `contains` [EXTRACTED]
-- [[Trust Calculation]] - `contains` [EXTRACTED]
-- [[Trust Levels (0-4)]] - `contains` [EXTRACTED]
+- [[ADR-005 SHA-256 Hash Chain Audit Integrity]] - `contains` [EXTRACTED]
+- [[ADR-005 SHA-256 Hash Chain for Audit Integrity]] - `contains` [EXTRACTED]
+- [[Hash Chain Structure_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1056
+#graphify/document #graphify/EXTRACTED #community/ADR-005_SHA-256_Hash_Chain_Audit_Integrity

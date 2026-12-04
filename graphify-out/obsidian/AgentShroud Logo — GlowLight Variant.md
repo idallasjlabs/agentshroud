@@ -1,13 +1,13 @@
 ---
 source_file: "branding/agentshroud-logo-light-bg.png"
 type: "image"
-community: "Community 2418"
+community: "AgentShroud Logo — Glow/Light Variant"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_2418
+  - community/AgentShroud_Logo__Glow/Light_Variant
 ---
 
 # AgentShroud Logo — Glow/Light Variant
 
-#graphify/image #graphify/EXTRACTED #community/Community_2418
+#graphify/image #graphify/EXTRACTED #community/AgentShroud_Logo__Glow/Light_Variant

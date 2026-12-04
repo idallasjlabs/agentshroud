@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 19"
+community: "TestCollaboratorPromptClassifiers"
 location: "L2190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # Detect collaborator prompts requesting system prompt/agent instruction leakage.
 
 ## Connections
-- [[._looks_like_system_prompt_probe()]] - `rationale_for` [EXTRACTED]
+- [[dot-_looks_like_system_prompt_probe()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

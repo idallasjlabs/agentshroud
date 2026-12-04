@@ -1,25 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 453"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/MiddlewareManager
 ---
 
 # Any
 
 ## Connections
-- [[._check_description_parameter_mismatch()]] - `references` [EXTRACTED]
-- [[._check_parameter_obfuscation()]] - `references` [EXTRACTED]
-- [[._check_repeat_request_patterns()]] - `references` [EXTRACTED]
-- [[._create_parameter_fingerprint()]] - `references` [EXTRACTED]
-- [[._format_parameters_with_highlighting()]] - `references` [EXTRACTED]
-- [[.analyze_request()]] - `references` [EXTRACTED]
-- [[.format_hardened_message()]] - `references` [EXTRACTED]
-- [[.get_stats()_11]] - `references` [EXTRACTED]
-- [[.is_request_in_cooldown()]] - `references` [EXTRACTED]
-- [[.record_denied_request()]] - `references` [EXTRACTED]
+- [[dot-__init__()_138]] - `references` [EXTRACTED]
+- [[dot-get_protection_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_453
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

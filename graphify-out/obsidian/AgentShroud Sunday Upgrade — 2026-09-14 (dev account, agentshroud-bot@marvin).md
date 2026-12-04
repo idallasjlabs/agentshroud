@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-14.md"
 type: "document"
-community: "Community 963"
+community: "AgentShroud Sunday Upgrade — 2026-09-14 (dev account, agentshroud-bot@marvin)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_963
+  - community/AgentShroud_Sunday_Upgrade__2026-09-14_dev_account_agentshroud-botmarvin
 ---
 
 # AgentShroud Sunday Upgrade — 2026-09-14 (dev account, agentshroud-bot@marvin)
@@ -21,7 +21,7 @@ tags:
 - [[7. Apply  verify — final result PASS]] - `contains` [EXTRACTED]
 - [[8. Post-rebuild CVE rescan]] - `contains` [EXTRACTED]
 - [[9. Remaining work]] - `contains` [EXTRACTED]
-- [[Summary line_7]] - `contains` [EXTRACTED]
+- [[Summary line_8]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_963
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Sunday_Upgrade__2026-09-14_dev_account_agentshroud-botmarvin

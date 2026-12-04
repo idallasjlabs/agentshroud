@@ -1,26 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 0"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/managementpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ApprovalQueueConfig]] - `inherits` [EXTRACTED]
-- [[AuditExportConfig]] - `inherits` [EXTRACTED]
-- [[ChannelsConfig]] - `inherits` [EXTRACTED]
-- [[GatewayConfig]] - `inherits` [EXTRACTED]
-- [[LedgerConfig]] - `inherits` [EXTRACTED]
-- [[PIIConfig]] - `inherits` [EXTRACTED]
-- [[RouterConfig]] - `inherits` [EXTRACTED]
-- [[SecurityConfig_3]] - `inherits` [EXTRACTED]
-- [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
-- [[ToolRiskConfig]] - `inherits` [EXTRACTED]
-- [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
+- [[EgressAllowlistResponse]] - `inherits` [EXTRACTED]
+- [[EgressAllowlistUpdate]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/managementpy

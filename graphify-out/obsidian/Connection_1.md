@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 146"
+community: "generate_report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/generate_report
 ---
 
 # Connection
 
 ## Connections
-- [[.db()]] - `references` [EXTRACTED]
+- [[init_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/generate_report

@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 753"
+community: "NetworkValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/NetworkValidator
 ---
 
 # Any
 
 ## Connections
-- [[downgrade_version()]] - `references` [EXTRACTED]
-- [[get_current_version()]] - `references` [EXTRACTED]
-- [[get_version_history()]] - `references` [EXTRACTED]
-- [[review_version()]] - `references` [EXTRACTED]
-- [[rollback_version()]] - `references` [EXTRACTED]
-- [[upgrade_version()]] - `references` [EXTRACTED]
+- [[dot-_parse_service_network_config()]] - `references` [EXTRACTED]
+- [[dot-_validate_network_definitions()]] - `references` [EXTRACTED]
+- [[dot-get_security_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

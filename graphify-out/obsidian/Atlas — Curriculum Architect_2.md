@@ -1,26 +1,20 @@
 ---
-source_file: ".opencode/agents/atlas.md"
+source_file: "docker/config/openclaw/skills/i-atlas/README.md"
 type: "document"
-community: "Community 765"
-location: "L7"
+community: "Atlas — Curriculum Architect"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_765
+  - community/Atlas__Curriculum_Architect
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[.opencodeagentsatlas]] - `contains` [EXTRACTED]
-- [[Input Requirements_2]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context_2]] - `contains` [EXTRACTED]
-- [[Output Format_2]] - `contains` [EXTRACTED]
-- [[Persona_2]] - `contains` [EXTRACTED]
-- [[Quality Checklist_2]] - `contains` [EXTRACTED]
-- [[Role_5]] - `contains` [EXTRACTED]
-- [[System Prompt_2]] - `contains` [EXTRACTED]
-- [[User Prompt Template_2]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel_2]] - `contains` [EXTRACTED]
+- [[Purpose_90]] - `contains` [EXTRACTED]
+- [[Related Skills_54]] - `contains` [EXTRACTED]
+- [[Usage_60]] - `contains` [EXTRACTED]
+- [[openclawskillsi-atlasREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_765
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_hermes_dashboard_bridge.py"
 type: "rationale"
-community: "Community 757"
+community: "TestRewriteRequestHeaders"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_757
+  - community/TestRewriteRequestHeaders
 ---
 
 # A WebSocket upgrade MUST keep Connection: Upgrade (not close) or the handshake…
 
 ## Connections
-- [[.test_websocket_upgrade_keeps_connection_header_untouched()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_websocket_upgrade_keeps_connection_header_untouched()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_757
+#graphify/rationale #graphify/EXTRACTED #community/TestRewriteRequestHeaders

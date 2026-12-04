@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "Community 1"
+community: "test_main_simple.py"
 location: "L70"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_main_simplepy
 ---
 
 # Approve or reject a pending action Authentication required.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[decide_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy

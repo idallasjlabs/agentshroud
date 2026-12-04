@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 1020"
+community: "ingest_api/main.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1020
+  - community/ingest_api/mainpy
 ---
 
 # ApprovalMode
 
 ## Connections
-- [[._load_rules()]] - `calls` [EXTRACTED]
-- [[.add_rule()]] - `references` [EXTRACTED]
-- [[.approve()]] - `references` [EXTRACTED]
-- [[.deny()]] - `references` [EXTRACTED]
+- [[dot-_load_rules()]] - `calls` [EXTRACTED]
+- [[dot-add_rule()]] - `references` [EXTRACTED]
+- [[dot-approve()]] - `references` [EXTRACTED]
+- [[dot-deny()]] - `references` [EXTRACTED]
 - [[Approval modes for rules.]] - `rationale_for` [EXTRACTED]
-- [[Enum_7]] - `inherits` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
@@ -29,9 +29,9 @@ tags:
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[override_egress_rule()]] - `uses` [INFERRED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
 - [[test_egress_approve_mode_mapping()]] - `uses` [INFERRED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1020
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 33"
+community: "asyncio"
 location: "L2409"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/asyncio
 ---
 
 # A STOP arriving outside SPEAKING (e.g. the tap landed just as TTS ended) must…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_stale_stop_when_idle_is_ignored()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

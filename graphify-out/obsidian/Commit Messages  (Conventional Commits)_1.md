@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-gg.md"
+source_file: ".agents/skills/i-gg/SKILL.md"
 type: "document"
-community: "Community 1290"
-location: "L50"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1290
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Commit Messages  (Conventional Commits)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Git Workflow Guardian (GIT-GUARD)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1290
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

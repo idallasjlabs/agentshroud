@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "rationale"
-community: "Community 178"
+community: "generate_report"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/generate_report
 ---
 
 # Calculate score for a single tool (0-100). Args: summary: Tool summary dict…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[calculate_tool_score()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_178
+#graphify/rationale #graphify/EXTRACTED #community/generate_report

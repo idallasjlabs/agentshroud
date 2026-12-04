@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Dependency Graph.md"
 type: "document"
-community: "Community 504"
+community: "Features"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Features
 ---
 
 # Dependency Graph
@@ -16,6 +16,6 @@ tags:
 - [[Gateway Module Dependencies]] - `contains` [EXTRACTED]
 - [[Key Initialization Order (main.py lifespan)]] - `contains` [EXTRACTED]
 - [[Python Package Dependencies]] - `contains` [EXTRACTED]
-- [[Related Notes_69]] - `contains` [EXTRACTED]
+- [[Related Notes_60]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Features

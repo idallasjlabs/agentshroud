@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 150"
+community: "SecureBrowser Skill"
 location: "L226"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/SecureBrowser_Skill
 ---
 
 # CLI Reference
@@ -19,4 +19,4 @@ tags:
 - [[Screenshot]] - `contains` [EXTRACTED]
 - [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_150
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill

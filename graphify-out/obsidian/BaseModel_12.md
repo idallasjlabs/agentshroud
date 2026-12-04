@@ -1,24 +1,32 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 49"
+community: "BaseModel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/BaseModel
 ---
 
 # BaseModel
 
 ## Connections
-- [[AuditLogEntry]] - `inherits` [EXTRACTED]
-- [[ContributorRecord]] - `inherits` [EXTRACTED]
-- [[EgressRequest_1]] - `inherits` [EXTRACTED]
-- [[ResourceUsage_1]] - `inherits` [EXTRACTED]
-- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
-- [[SCLError]] - `inherits` [EXTRACTED]
-- [[SecurityEvent]] - `inherits` [EXTRACTED]
-- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
-- [[WSEvent]] - `inherits` [EXTRACTED]
+- [[AgentTarget]] - `inherits` [EXTRACTED]
+- [[ApprovalDecision]] - `inherits` [EXTRACTED]
+- [[ApprovalQueueItem]] - `inherits` [EXTRACTED]
+- [[ApprovalRequest]] - `inherits` [EXTRACTED]
+- [[EmailSendRequest]] - `inherits` [EXTRACTED]
+- [[EmailSendResponse]] - `inherits` [EXTRACTED]
+- [[ForwardRequest]] - `inherits` [EXTRACTED]
+- [[ForwardResponse]] - `inherits` [EXTRACTED]
+- [[LedgerEntry]] - `inherits` [EXTRACTED]
+- [[LedgerQueryResponse]] - `inherits` [EXTRACTED]
+- [[RedactionDetail]] - `inherits` [EXTRACTED]
+- [[RedactionResult]] - `inherits` [EXTRACTED]
+- [[SSHExecRequest]] - `inherits` [EXTRACTED]
+- [[SSHExecResponse]] - `inherits` [EXTRACTED]
+- [[SSHWriteFileRequest]] - `inherits` [EXTRACTED]
+- [[SSHWriteFileResponse]] - `inherits` [EXTRACTED]
+- [[StatusResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/BaseModel

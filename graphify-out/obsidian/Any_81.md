@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 46"
+community: "GroupApprovalRouter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/GroupApprovalRouter
 ---
 
 # Any
 
 ## Connections
-- [[.recent()]] - `references` [EXTRACTED]
-- [[.tail()]] - `references` [EXTRACTED]
-- [[_check_host()]] - `references` [EXTRACTED]
+- [[dot-__init__()_209]] - `references` [EXTRACTED]
+- [[dot-_default_send()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 106"
+community: "DockerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/DockerEngine
 ---
 
 # ABC
 
 ## Connections
 - [[ContainerEngine]] - `inherits` [EXTRACTED]
-- [[engine.py_2]] - `imports_from` [EXTRACTED]
+- [[engine.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

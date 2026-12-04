@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/audit_store.py"
+source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "Community 392"
-location: "L167"
+community: "ingest_api/config.py"
+location: "L58"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/ingest_api/configpy
 ---
 
 # Close the database connection.
 
 ## Connections
-- [[.close()_14]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_20]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_392
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "TestWorkspaceAccessPreserved"
 location: "L196"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/TestWorkspaceAccessPreserved
 ---
 
 # Agent can write to /tmp for temporary files.
 
 ## Connections
-- [[.test_tmp_write_allowed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_tmp_write_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/TestWorkspaceAccessPreserved

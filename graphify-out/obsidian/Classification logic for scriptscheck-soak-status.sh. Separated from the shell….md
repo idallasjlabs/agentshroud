@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/soak_status.py"
 type: "rationale"
-community: "Community 1288"
+community: "classify"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1288
+  - community/classify
 ---
 
 # Classification logic for scripts/check-soak-status.sh. Separated from the shell…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[soak_status.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1288
+#graphify/rationale #graphify/EXTRACTED #community/classify

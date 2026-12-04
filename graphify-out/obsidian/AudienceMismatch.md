@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "TokenValidator"
+community: "TokenError"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/TokenError
 ---
 
 # AudienceMismatch
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-validate()_1]] - `calls` [EXTRACTED]
 - [[TestAudienceValidation]] - `uses` [INFERRED]
-- [[TestAuditLogging_1]] - `uses` [INFERRED]
+- [[TestAuditLogging]] - `uses` [INFERRED]
 - [[TokenError]] - `inherits` [EXTRACTED]
 - [[token_validation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/TokenError

@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/i-cr/README.md"
 type: "document"
-community: "Community 1638"
+community: "Code Review (CR)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1638
+  - community/Code_Review_CR
 ---
 
 # Code Review (CR)
 
 ## Connections
-- [[.agentsskillsi-crREADME]] - `contains` [EXTRACTED]
-- [[Purpose_104]] - `contains` [EXTRACTED]
-- [[Related Skills_34]] - `contains` [EXTRACTED]
-- [[Usage_44]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crREADME]] - `contains` [EXTRACTED]
+- [[Purpose_54]] - `contains` [EXTRACTED]
+- [[Related Skills_18]] - `contains` [EXTRACTED]
+- [[Usage_24]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1638
+#graphify/document #graphify/EXTRACTED #community/Code_Review_CR

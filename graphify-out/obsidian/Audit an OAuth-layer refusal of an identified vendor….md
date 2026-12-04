@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "rationale"
-community: "Community 3"
+community: "call_pipeline.py"
 location: "L507"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/call_pipelinepy
 ---
 
 # Audit an OAuth-layer refusal of an identified vendor…
 
 ## Connections
-- [[.record_auth_denial()]] - `rationale_for` [EXTRACTED]
+- [[dot-record_auth_denial()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/call_pipelinepy

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-gg/SKILL.md"
 type: "concept"
-community: "Community 908"
+community: "GIT-GUARD Skill Definition"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_908
+  - community/GIT-GUARD_Skill_Definition
 ---
 
 # Branch Naming Convention (feat/fix/hotfix/chore/refactor/test/docs)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GIT-GUARD Skill Definition]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_908
+#graphify/concept #graphify/EXTRACTED #community/GIT-GUARD_Skill_Definition

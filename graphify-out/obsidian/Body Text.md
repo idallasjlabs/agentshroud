@@ -1,12 +1,12 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "document"
-community: "Community 1943"
+community: "Type Scale"
 location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1943
+  - community/Type_Scale
 ---
 
 # Body Text
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Type Scale]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1943
+#graphify/document #graphify/EXTRACTED #community/Type_Scale

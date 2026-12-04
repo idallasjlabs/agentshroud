@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-ui.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
-community: "Community 366"
+community: "Skill: UI Expert (UI)"
 location: "L255"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_366
+  - community/Skill_UI_Expert_UI
 ---
 
 # Container Query Pattern (preferred over breakpoints for components)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Responsive Layout System_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_366
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

@@ -1,22 +1,21 @@
 ---
-source_file: "skills/openclaw/tmux/SKILL.md"
+source_file: "skills/openclaw/github/SKILL.md"
 type: "document"
-community: "Community 729"
-location: "L39"
+community: "GitHub Skill"
+location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_729
+  - community/GitHub_Skill
 ---
 
 # Common Commands
 
 ## Connections
-- [[Capture Output]] - `contains` [EXTRACTED]
-- [[List Sessions]] - `contains` [EXTRACTED]
-- [[Send Keys]] - `contains` [EXTRACTED]
-- [[Session Management]] - `contains` [EXTRACTED]
-- [[WindowPane Navigation]] - `contains` [EXTRACTED]
-- [[tmux Session Control]] - `contains` [EXTRACTED]
+- [[API Queries]] - `contains` [EXTRACTED]
+- [[CIWorkflow Runs]] - `contains` [EXTRACTED]
+- [[GitHub Skill]] - `contains` [EXTRACTED]
+- [[Issues]] - `contains` [EXTRACTED]
+- [[Pull Requests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_729
+#graphify/document #graphify/EXTRACTED #community/GitHub_Skill

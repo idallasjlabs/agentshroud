@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 75"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/EnvelopeSigner
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_18]] - `references` [EXTRACTED]
-- [[._default_send()]] - `references` [EXTRACTED]
+- [[dot-_parse()]] - `references` [EXTRACTED]
+- [[dot-run()_1]] - `references` [EXTRACTED]
+- [[dot-run()_2]] - `references` [EXTRACTED]
+- [[dot-run()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

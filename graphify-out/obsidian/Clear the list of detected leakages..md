@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "Community 67"
+community: "EnvironmentGuard"
 location: "L393"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/EnvironmentGuard
 ---
 
 # Clear the list of detected leakages.
 
 ## Connections
-- [[.clear_detected_leakages()]] - `rationale_for` [EXTRACTED]
+- [[dot-clear_detected_leakages()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/EnvironmentGuard

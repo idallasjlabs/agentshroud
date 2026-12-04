@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 58"
+community: "ToolACLEnforcer"
 location: "L642"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/ToolACLEnforcer
 ---
 
 # Collect additional tools granted to the user via their group memberships.
 
 ## Connections
-- [[._get_group_tool_allowlist()]] - `rationale_for` [EXTRACTED]
+- [[dot-_get_group_tool_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_58
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

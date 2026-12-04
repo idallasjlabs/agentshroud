@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "classify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/classify
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_22]] - `references` [EXTRACTED]
-- [[._compile_patterns()]] - `references` [EXTRACTED]
-- [[.get_stats()_2]] - `references` [EXTRACTED]
+- [[_is_benign_skip()]] - `references` [EXTRACTED]
+- [[classify()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/classify

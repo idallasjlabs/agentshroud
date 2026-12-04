@@ -1,17 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 0"
+community: "AuditChain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/AuditChain
 ---
 
 # Any
 
 ## Connections
-- [[.broadcast()]] - `references` [EXTRACTED]
-- [[.submit_tool_request()_1]] - `references` [EXTRACTED]
+- [[dot-_process_inbound_core()]] - `references` [EXTRACTED]
+- [[dot-_process_outbound_core()]] - `references` [EXTRACTED]
+- [[dot-append()_1]] - `references` [EXTRACTED]
+- [[dot-append_block()]] - `references` [EXTRACTED]
+- [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_11]] - `references` [EXTRACTED]
+- [[dot-process_inbound()_1]] - `references` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `references` [EXTRACTED]
+- [[dot-to_dict()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/AuditChain

@@ -1,17 +1,17 @@
 ---
 source_file: "chatbot/test_main.py"
 type: "rationale"
-community: "Community 63"
+community: "chatbot/main.py"
 location: "L211"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/chatbot/mainpy
 ---
 
 # A successful OpenAI completion returns 200 with the parsed fields via the…
 
 ## Connections
-- [[.test_chat_success_returns_parsed_response()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_chat_success_returns_parsed_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_63
+#graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy

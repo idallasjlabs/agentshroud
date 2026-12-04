@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-ux/SKILL.md"
+source_file: ".agents/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 295"
-location: "L113"
+community: "Skill: UX Expert (UX)"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Skill_UX_Expert_UX
 ---
 
 # Confirmation Patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Interaction Design Patterns_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_295
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-mcpm.md"
+source_file: ".cursor/agents/i-mcpm.md"
 type: "document"
-community: "Community 1194"
+community: "Available MCP Servers"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1194
+  - community/Available_MCP_Servers
 ---
 
 # Available MCP Servers
@@ -17,4 +17,4 @@ tags:
 - [[3. AWS API MCP_1]] - `contains` [EXTRACTED]
 - [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1194
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

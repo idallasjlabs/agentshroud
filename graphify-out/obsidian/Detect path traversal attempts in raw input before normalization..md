@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "rationale"
-community: "Community 30"
+community: "MiddlewareManager"
 location: "L222"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/MiddlewareManager
 ---
 
 # Detect path traversal attempts in raw input before normalization.
 
 ## Connections
-- [[._detect_raw_traversal()]] - `rationale_for` [EXTRACTED]
+- [[dot-_detect_raw_traversal()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

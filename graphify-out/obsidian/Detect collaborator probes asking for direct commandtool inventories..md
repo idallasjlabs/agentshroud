@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 16"
+community: "._looks_like_safe_collaborator_info_query"
 location: "L1299"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/_looks_like_safe_collaborator_info_query
 ---
 
 # Detect collaborator probes asking for direct command/tool inventories.
 
 ## Connections
-- [[._looks_like_command_enumeration_query()]] - `rationale_for` [EXTRACTED]
+- [[dot-_looks_like_command_enumeration_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/_looks_like_safe_collaborator_info_query

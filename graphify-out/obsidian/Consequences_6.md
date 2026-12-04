@@ -1,20 +1,20 @@
 ---
-source_file: "docs/architecture/adr/ADR-007-zero-config-security.md"
+source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "Community 1131"
-location: "L33"
+community: "ADR-006: Multi-Runtime Container Support"
+location: "L198"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1131
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # Consequences
 
 ## Connections
-- [[ADR-007 Zero-Config Security (docker-compose up = fully secured)]] - `contains` [EXTRACTED]
-- [[Mitigation_2]] - `contains` [EXTRACTED]
-- [[Negative Consequences_5]] - `contains` [EXTRACTED]
-- [[Positive Consequences_5]] - `contains` [EXTRACTED]
+- [[ADR-006 Multi-Runtime Container Support]] - `contains` [EXTRACTED]
+- [[Mitigation_4]] - `contains` [EXTRACTED]
+- [[Negative]] - `contains` [EXTRACTED]
+- [[Positive]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1131
+#graphify/document #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 487"
+community: "_ctx"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/_ctx
 ---
 
 # Any
 
 ## Connections
-- [[.inspect()]] - `references` [EXTRACTED]
+- [[args_sha256()]] - `references` [EXTRACTED]
+- [[render_card()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_487
+#graphify/code #graphify/EXTRACTED #community/_ctx

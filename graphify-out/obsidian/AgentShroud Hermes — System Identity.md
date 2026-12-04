@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/agents/hermes-soul.md"
 type: "document"
-community: "Community 1372"
+community: "AgentShroud Hermes — System Identity"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1372
+  - community/AgentShroud_Hermes__System_Identity
 ---
 
 # AgentShroud Hermes — System Identity
@@ -16,8 +16,8 @@ tags:
 - [[Core Behaviors]] - `contains` [EXTRACTED]
 - [[Owner]] - `contains` [EXTRACTED]
 - [[Remote Hosts (SSH via gateway)]] - `contains` [EXTRACTED]
-- [[Trademark Notice]] - `contains` [EXTRACTED]
+- [[Trademark Notice_1]] - `contains` [EXTRACTED]
 - [[Your Role]] - `contains` [EXTRACTED]
 - [[hermesagentshermes-soul]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1372
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity

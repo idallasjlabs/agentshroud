@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "parse_trivy_output"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/parse_trivy_output
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_9]] - `references` [EXTRACTED]
+- [[generate_summary()_2]] - `references` [EXTRACTED]
+- [[parse_trivy_output()]] - `references` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `references` [EXTRACTED]
+- [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

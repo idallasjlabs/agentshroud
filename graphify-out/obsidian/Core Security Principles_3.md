@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Community 306"
+community: "Browser — Secure Browser Automation"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Core Security Principles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_306
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

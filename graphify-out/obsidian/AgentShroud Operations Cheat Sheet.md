@@ -1,18 +1,18 @@
 ---
 source_file: "CHEATSHEET.md"
 type: "document"
-community: "Community 606"
+community: "AgentShroud Operations Cheat Sheet"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_606
+  - community/AgentShroud_Operations_Cheat_Sheet
 ---
 
 # AgentShroud Operations Cheat Sheet
 
 ## Connections
-- [[CHEATSHEET]] - `contains` [EXTRACTED]
+- [[CHEATSHEET_8]] - `contains` [EXTRACTED]
 - [[Colima VM]] - `references` [EXTRACTED]
 - [[Container Basics]] - `contains` [EXTRACTED]
 - [[Hermes Agent Management]] - `contains` [EXTRACTED]
@@ -25,12 +25,12 @@ tags:
 - [[OpenClaw (Bot) Management]] - `contains` [EXTRACTED]
 - [[SOC API]] - `references` [EXTRACTED]
 - [[SOC API — Common Queries]] - `contains` [EXTRACTED]
-- [[Secrets_3]] - `contains` [EXTRACTED]
+- [[Secrets]] - `contains` [EXTRACTED]
 - [[Security Scanners]] - `references` [EXTRACTED]
 - [[Telegram Bot Commands (Owner)]] - `contains` [EXTRACTED]
-- [[Tests_5]] - `contains` [EXTRACTED]
+- [[Tests_4]] - `contains` [EXTRACTED]
 - [[Upgrades & Rollbacks]] - `contains` [EXTRACTED]
 - [[Web Management UI]] - `contains` [EXTRACTED]
 - [[asb Wrapper Script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_606
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet

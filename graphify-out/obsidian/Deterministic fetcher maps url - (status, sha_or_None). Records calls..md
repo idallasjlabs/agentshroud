@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "rationale"
-community: "Community 246"
+community: "test_citation_verifier.py"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/test_citation_verifierpy
 ---
 
 # Deterministic fetcher: maps url -> (status, sha_or_None). Records calls.
 
 ## Connections
-- [[_FakeFetcher_1]] - `rationale_for` [EXTRACTED]
+- [[_FakeFetcher]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_246
+#graphify/rationale #graphify/EXTRACTED #community/test_citation_verifierpy
