@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "RateLimiter"
+community: "PassthroughPipeline"
 location: "L3690"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/PassthroughPipeline
 ---
 
 # .test_collaborator_rate_limit_notice_includes_retry_window()
@@ -17,10 +17,10 @@ tags:
 - [[Rate-limited collaborators should receive a deterministic retry-window notice.]] - `rationale_for` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_22]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_urlopen()_16]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_21]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

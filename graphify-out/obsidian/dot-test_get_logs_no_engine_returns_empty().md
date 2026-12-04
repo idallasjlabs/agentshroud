@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ServiceManager]] - `calls` [EXTRACTED]
 - [[TestServiceManagerGetLogs]] - `method` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs

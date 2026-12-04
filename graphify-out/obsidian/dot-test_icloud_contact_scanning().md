@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "ingest_api/models.py"
+community: "PIIConfig"
 location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/PIIConfig
 ---
 
 # .test_icloud_contact_scanning()
@@ -15,11 +15,11 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[RedactionDetail]] - `calls` [EXTRACTED]
-- [[RedactionResult_1]] - `calls` [EXTRACTED]
+- [[RedactionResult]] - `calls` [EXTRACTED]
 - [[Test scanning iCloud contact data for PII]] - `rationale_for` [EXTRACTED]
 - [[TestRealWorldScenarios]] - `method` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `calls` [EXTRACTED]
 - [[ToolResultSanitizer]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

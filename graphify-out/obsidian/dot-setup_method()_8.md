@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[OutboundInfoFilter]] - `calls` [EXTRACTED]
-- [[Set up test fixtures._2]] - `rationale_for` [EXTRACTED]
+- [[Set up test fixtures._1]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundInfoFilter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

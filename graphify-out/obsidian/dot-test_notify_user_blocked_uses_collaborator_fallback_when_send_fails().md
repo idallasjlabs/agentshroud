@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._make_proxy"
+community: "FakeRBAC"
 location: "L6901"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/FakeRBAC
 ---
 
 # .test_notify_user_blocked_uses_collaborator_fallback_when_send_fails()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Collaborator block notice should retry with deterministic unavailable fallback…]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_send()_11]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_send()_10]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

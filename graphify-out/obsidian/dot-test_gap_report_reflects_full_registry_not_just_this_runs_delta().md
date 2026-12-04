@@ -12,7 +12,7 @@ tags:
 # .test_gap_report_reflects_full_registry_not_just_this_runs_delta()
 
 ## Connections
-- [[TestMain_1]] - `method` [EXTRACTED]
+- [[TestMain]] - `method` [EXTRACTED]
 - [[_entry()]] - `calls` [EXTRACTED]
 - [[_t()]] - `calls` [EXTRACTED]
 

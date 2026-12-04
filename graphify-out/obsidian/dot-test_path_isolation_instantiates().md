@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "MiddlewareManager"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/MiddlewareManager
 ---
 
 # .test_path_isolation_instantiates()
@@ -16,4 +16,4 @@ tags:
 - [[PathIsolationManager]] - `calls` [EXTRACTED]
 - [[TestModuleInstantiationInEnforceMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

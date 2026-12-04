@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-audit_privilege_change()]] - `calls` [EXTRACTED]
-- [[dot-check_permission()_1]] - `calls` [EXTRACTED]
+- [[dot-check_permission()]] - `calls` [EXTRACTED]
 - [[PermissionResult]] - `calls` [EXTRACTED]
 - [[RBACManager]] - `method` [EXTRACTED]
 - [[Role]] - `references` [EXTRACTED]

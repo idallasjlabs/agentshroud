@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "test_config_validation.py"
-location: "L138"
+community: "TestParanoidConfig"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_validationpy
+  - community/TestParanoidConfig
 ---
 
 # .test_kill_switch_enabled()
 
 ## Connections
-- [[TestRecommendedConfig]] - `method` [EXTRACTED]
+- [[TestParanoidConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_validationpy
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

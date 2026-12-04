@@ -12,6 +12,6 @@ tags:
 # .test_log_contains_timestamp()
 
 ## Connections
-- [[TestAuditLogging]] - `method` [EXTRACTED]
+- [[TestAuditLogging_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

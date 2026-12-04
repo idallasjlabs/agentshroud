@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "test_intel_endpoint.py"
+community: "_inject_fetcher"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/_inject_fetcher
 ---
 
 # .test_all_unverified_yields_empty_report()
@@ -16,4 +16,4 @@ tags:
 - [[_draft()]] - `calls` [EXTRACTED]
 - [[_inject_fetcher()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/_inject_fetcher

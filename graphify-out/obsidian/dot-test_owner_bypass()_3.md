@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_middleware_coverage.py"
+source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "_req"
-location: "L555"
+community: "MCPProxy"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/MCPProxy
 ---
 
 # .test_owner_bypass()
 
 ## Connections
-- [[TestGitGuard_1]] - `method` [EXTRACTED]
-- [[_FakeRBAC]] - `calls` [EXTRACTED]
-- [[_req()_1]] - `calls` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
+- [[Test owner bypass for high-tier tools.]] - `rationale_for` [EXTRACTED]
+- [[TestMCPProxyIntegration]] - `method` [EXTRACTED]
+- [[asyncio_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

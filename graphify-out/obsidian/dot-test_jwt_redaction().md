@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L988"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # .test_jwt_redaction()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_make_record()]] - `calls` [EXTRACTED]
 - [[TestLoggingSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

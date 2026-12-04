@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L127"
+community: "MiddlewareManager"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/MiddlewareManager
 ---
 
 # .scan_response()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
-- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - `rationale_for` [EXTRACTED]
-- [[TripwireResponse]] - `calls` [EXTRACTED]
+- [[dot-_calculate_similarity()]] - `calls` [EXTRACTED]
+- [[dot-_redact_fuzzy_match()]] - `calls` [EXTRACTED]
+- [[PromptProtection]] - `method` [EXTRACTED]
+- [[RedactionResult_1]] - `calls` [EXTRACTED]
+- [[Scan text for protected content and return redacted version. Args text The…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

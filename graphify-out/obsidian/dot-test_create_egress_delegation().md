@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "TestDelegateBasic"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/TestDelegateBasic
 ---
 
 # .test_create_egress_delegation()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDelegateBasic]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/TestDelegateBasic

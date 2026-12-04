@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ContainerSnapshot]] - `calls` [EXTRACTED]
 - [[DriftDetector]] - `calls` [EXTRACTED]
-- [[TestAuditTrail_2]] - `method` [EXTRACTED]
+- [[TestAuditTrail_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DriftDetector

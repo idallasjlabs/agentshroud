@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/egress_monitor.py"
+source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "EgressEvent"
-location: "L90"
+community: "test_module_stats.py"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/test_module_statspy
 ---
 
 # .record()
 
 ## Connections
-- [[EgressEvent]] - `references` [EXTRACTED]
-- [[EgressMonitor]] - `method` [EXTRACTED]
+- [[Decision]] - `calls` [EXTRACTED]
+- [[ModuleStatsCollector]] - `method` [EXTRACTED]
+- [[Record one enforcement decision for ``module``. Never raises an…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

@@ -15,7 +15,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Non-owner channel pipeline passes but info_filter_redaction_count  0 →…]] - `rationale_for` [EXTRACTED]
 - [[TestOwnerChannelFiltering]] - `method` [EXTRACTED]
-- [[_make_proxy()_1]] - `calls` [EXTRACTED]
-- [[asyncio_38]] - `references` [EXTRACTED]
+- [[_make_proxy()_3]] - `calls` [EXTRACTED]
+- [[asyncio_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

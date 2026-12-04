@@ -16,10 +16,10 @@ tags:
 - [[Mentioned self-diagnose variant should still route to local diagnostics…]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_74]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_urlopen()_46]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_21]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

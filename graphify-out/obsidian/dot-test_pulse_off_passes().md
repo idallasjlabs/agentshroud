@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestProvesTheOutcome]] - `method` [EXTRACTED]
-- [[_run()]] - `calls` [EXTRACTED]
-- [[parametrize]] - `references` [EXTRACTED]
+- [[_run()_9]] - `calls` [EXTRACTED]
+- [[parametrize_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run

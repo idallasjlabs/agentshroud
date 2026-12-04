@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestRunUpstreamCveCheck]] - `method` [EXTRACTED]
-- [[_fake_send()_13]] - `contains` [EXTRACTED]
-- [[_fake_send()_5]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[_fake_send()_16]] - `contains` [EXTRACTED]
+- [[_fake_send()_8]] - `indirect_call` [INFERRED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

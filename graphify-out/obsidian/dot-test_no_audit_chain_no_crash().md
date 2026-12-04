@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Proxy works without an audit chain.]] - `rationale_for` [EXTRACTED]
-- [[TestAuditChain]] - `method` [EXTRACTED]
+- [[TestAuditChain_1]] - `method` [EXTRACTED]
 - [[WebProxy]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebProxy

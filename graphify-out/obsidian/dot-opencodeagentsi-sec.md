@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-sec.md
 
 ## Connections
-- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

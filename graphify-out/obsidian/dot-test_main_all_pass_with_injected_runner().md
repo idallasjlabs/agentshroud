@@ -12,8 +12,8 @@ tags:
 # .test_main_all_pass_with_injected_runner()
 
 ## Connections
-- [[TestMain]] - `method` [EXTRACTED]
+- [[TestMain_1]] - `method` [EXTRACTED]
 - [[_fake_runner()]] - `calls` [EXTRACTED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_35]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/main

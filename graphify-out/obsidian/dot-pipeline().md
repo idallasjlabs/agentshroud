@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PromptGuard"
+community: "PIIConfig"
 location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/PIIConfig
 ---
 
 # .pipeline()
@@ -18,6 +18,6 @@ tags:
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[TestBenchmarkBaseline]] - `method` [EXTRACTED]
 - [[TrustManager]] - `calls` [EXTRACTED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[fixture_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

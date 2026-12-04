@@ -12,8 +12,8 @@ tags:
 # .test_main_default_hosts()
 
 ## Connections
-- [[TestMain]] - `method` [EXTRACTED]
+- [[TestMain_1]] - `method` [EXTRACTED]
 - [[_runner()]] - `indirect_call` [INFERRED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_35]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/main

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "EdgeCallPipeline"
+community: "_ctx"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/_ctx
 ---
 
 # .test_markup_cannot_break_out_of_the_card()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_card()]] - `calls` [EXTRACTED]
 - [[TestApprovalCard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/_ctx

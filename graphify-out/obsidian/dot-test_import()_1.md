@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services.py"
+source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "ServiceManager"
-location: "L63"
+community: "soc/models.py"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/soc/modelspy
 ---
 
 # .test_import()
 
 ## Connections
-- [[TestServiceManagerImport]] - `method` [EXTRACTED]
+- [[TestSOCWebSocketHandlerImport]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

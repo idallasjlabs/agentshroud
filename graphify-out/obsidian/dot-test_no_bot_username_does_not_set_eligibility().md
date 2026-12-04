@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._make_proxy"
+community: "_wrap_response"
 location: "L9012"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/_wrap_response
 ---
 
 # .test_no_bot_username_does_not_set_eligibility()
 
 ## Connections
-- [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
+- [[dot-_make_proxy()]] - `calls` [EXTRACTED]
 - [[TestGroupMentionFilter]] - `method` [EXTRACTED]
 - [[When bot_username is unset the filter is bypassed entirely.]] - `rationale_for` [EXTRACTED]
 - [[_make_group_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

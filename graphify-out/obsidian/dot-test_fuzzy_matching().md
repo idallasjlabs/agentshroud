@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "run"
+community: "TestPromptProtection"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/TestPromptProtection
 ---
 
 # .test_fuzzy_matching()
@@ -15,4 +15,4 @@ tags:
 - [[Test fuzzy matching against protected content.]] - `rationale_for` [EXTRACTED]
 - [[TestPromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

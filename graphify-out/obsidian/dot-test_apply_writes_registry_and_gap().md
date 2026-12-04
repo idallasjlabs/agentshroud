@@ -12,7 +12,7 @@ tags:
 # .test_apply_writes_registry_and_gap()
 
 ## Connections
-- [[TestMain_1]] - `method` [EXTRACTED]
+- [[TestMain]] - `method` [EXTRACTED]
 - [[_entry()]] - `calls` [EXTRACTED]
 - [[_t()]] - `calls` [EXTRACTED]
 

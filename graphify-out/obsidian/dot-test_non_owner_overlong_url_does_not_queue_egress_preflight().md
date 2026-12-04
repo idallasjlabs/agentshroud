@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_wrap_response"
+community: "FakeRBAC"
 location: "L6314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/FakeRBAC
 ---
 
 # .test_non_owner_overlong_url_does_not_queue_egress_preflight()
@@ -16,9 +16,9 @@ tags:
 - [[Overly long URLs should be rejected from preflight approval path.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[check_async()_19]] - `contains` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[check_async()_36]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

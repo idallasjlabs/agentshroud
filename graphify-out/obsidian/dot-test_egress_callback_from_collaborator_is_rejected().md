@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_egress_callback_from_collaborator_is_rejected"
+community: "FakeRBAC"
 location: "L5751"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_egress_callback_from_collaborator_is_rejected
+  - community/FakeRBAC
 ---
 
 # .test_egress_callback_from_collaborator_is_rejected()
@@ -17,8 +17,8 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[answer_callback()_2]] - `contains` [EXTRACTED]
 - [[approve()_2]] - `contains` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 - [[deny()_2]] - `contains` [EXTRACTED]
 - [[handle_callback()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_egress_callback_from_collaborator_is_rejected
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

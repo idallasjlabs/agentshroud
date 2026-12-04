@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test that appropriate logging occurs.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultSanitizer_1]] - `method` [EXTRACTED]
-- [[patch_6]] - `references` [EXTRACTED]
+- [[patch_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_logging

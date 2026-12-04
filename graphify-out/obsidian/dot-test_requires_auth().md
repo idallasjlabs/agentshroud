@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_channel_ownership.py"
+source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "TestTelegramWebhook"
-location: "L79"
+community: "mcp_proxy.py"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTelegramWebhook
+  - community/mcp_proxypy
 ---
 
 # .test_requires_auth()
 
 ## Connections
-- [[Endpoint returns 401 without auth override.]] - `rationale_for` [EXTRACTED]
-- [[TestTelegramWebhook]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[POST mcpproxy without auth should return 401.]] - `rationale_for` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
+- [[asyncio_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTelegramWebhook
+#graphify/code #graphify/EXTRACTED #community/mcp_proxypy

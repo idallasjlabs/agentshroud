@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestRunUpstreamCveCheck]] - `method` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

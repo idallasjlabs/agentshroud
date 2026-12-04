@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L158"
+community: "CronStateMonitor"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/CronStateMonitor
 ---
 
 # .stop()
 
 ## Connections
-- [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[Stop the CONNECT proxy server.]] - `rationale_for` [EXTRACTED]
+- [[CronStateMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

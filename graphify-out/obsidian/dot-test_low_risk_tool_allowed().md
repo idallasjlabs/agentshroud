@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "TestMCPProxyIntegration"
+community: "MCPProxy"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPProxyIntegration
+  - community/MCPProxy
 ---
 
 # .test_low_risk_tool_allowed()
@@ -15,6 +15,6 @@ tags:
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[Test that low-risk tools are allowed without approval.]] - `rationale_for` [EXTRACTED]
 - [[TestMCPProxyIntegration]] - `method` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
+- [[asyncio_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPProxyIntegration
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

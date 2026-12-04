@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: ".record_activity"
+community: "CollaboratorActivityTracker"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/record_activity
+  - community/CollaboratorActivityTracker
 ---
 
 # .record_activity()
@@ -19,4 +19,4 @@ tags:
 - [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
 - [[_is_fixture_uid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/record_activity
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

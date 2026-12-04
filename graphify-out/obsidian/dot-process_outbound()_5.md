@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "AuditChain"
-location: "L1048"
+community: "test_forward_stream.py"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/test_forward_streampy
 ---
 
 # .process_outbound()
 
 ## Connections
-- [[dot-_maybe_record_trust_violation()]] - `calls` [EXTRACTED]
-- [[dot-_process_outbound_core()]] - `calls` [EXTRACTED]
-- [[Any_71]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `references` [EXTRACTED]
-- [[Process an outbound response through the security pipeline. Thin wrapper around…]] - `rationale_for` [EXTRACTED]
-- [[SecurityPipeline]] - `method` [EXTRACTED]
+- [[_BlockingPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

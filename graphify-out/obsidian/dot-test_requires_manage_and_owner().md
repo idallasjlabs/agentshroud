@@ -12,7 +12,7 @@ tags:
 # .test_requires_manage_and_owner()
 
 ## Connections
-- [[FakeCaller_1]] - `calls` [EXTRACTED]
+- [[FakeCaller]] - `calls` [EXTRACTED]
 - [[TestEdgeKill]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

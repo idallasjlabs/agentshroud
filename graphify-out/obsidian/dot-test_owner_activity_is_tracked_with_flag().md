@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_owner_activity_is_tracked_with_flag"
+community: "FakeRBAC"
 location: "L5633"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_owner_activity_is_tracked_with_flag
+  - community/FakeRBAC
 ---
 
 # .test_owner_activity_is_tracked_with_flag()
@@ -16,10 +16,10 @@ tags:
 - [[Owner messages are recorded in the tracker with is_owner=True.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[__init__()_12]] - `contains` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[__init__()_16]] - `contains` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 - [[record_activity()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_owner_activity_is_tracked_with_flag
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

@@ -12,8 +12,8 @@ tags:
 # .test_dry_run_touches_nothing()
 
 ## Connections
-- [[TestMain]] - `method` [EXTRACTED]
+- [[TestMain_1]] - `method` [EXTRACTED]
 - [[_explode()]] - `indirect_call` [INFERRED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_35]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/main

@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-ci.md
 
 ## Connections
-- [[Skill ci_6]] - `contains` [EXTRACTED]
+- [[Skill ci_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-cimd

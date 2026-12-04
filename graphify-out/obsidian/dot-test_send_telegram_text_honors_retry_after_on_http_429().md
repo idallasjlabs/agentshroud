@@ -15,9 +15,9 @@ tags:
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_send_telegram_text should honor Telegram retry_after when rate limited.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_sleep()_2]] - `indirect_call` [INFERRED]
-- [[fake_urlopen()_79]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[fake_sleep()]] - `indirect_call` [INFERRED]
+- [[fake_urlopen()_50]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_21]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "get_sbom"
+community: "get_trivy_summary"
 location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_sbom
+  - community/get_trivy_summary
 ---
 
 # .test_returns_none_for_empty_dir()
 
 ## Connections
 - [[TestGetSbom]] - `method` [EXTRACTED]
-- [[get_sbom()_1]] - `calls` [EXTRACTED]
+- [[get_sbom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_sbom
+#graphify/code #graphify/EXTRACTED #community/get_trivy_summary

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Any"
+community: "aggregate_results"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/aggregate_results
 ---
 
 # .test_not_run_when_no_report()
@@ -15,4 +15,4 @@ tags:
 - [[TestGetClamavSummary]] - `method` [EXTRACTED]
 - [[get_clamav_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/aggregate_results

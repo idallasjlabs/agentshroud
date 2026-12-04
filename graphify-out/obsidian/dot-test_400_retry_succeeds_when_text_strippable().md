@@ -12,10 +12,10 @@ tags:
 # .test_400_retry_succeeds_when_text_strippable()
 
 ## Connections
-- [[dot-_make_proxy()_4]] - `calls` [EXTRACTED]
+- [[dot-_make_proxy()_2]] - `calls` [EXTRACTED]
 - [[First sendMessage returns 400 'can't parse entities'; retry with plain text…]] - `rationale_for` [EXTRACTED]
 - [[TestTelegram400Retry]] - `method` [EXTRACTED]
 - [[_fake_urlopen()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTelegram400Retry

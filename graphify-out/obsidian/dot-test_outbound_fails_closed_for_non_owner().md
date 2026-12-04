@@ -15,7 +15,7 @@ tags:
 - [[If pipeline crashes, non-owner messages must be blocked.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[process_outbound()_22]] - `contains` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
+- [[process_outbound()_9]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

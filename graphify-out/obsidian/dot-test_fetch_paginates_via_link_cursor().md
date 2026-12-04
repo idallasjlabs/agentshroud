@@ -15,11 +15,11 @@ tags:
 - [[TestFetch]] - `method` [EXTRACTED]
 - [[__enter__()_5]] - `contains` [EXTRACTED]
 - [[__exit__()_5]] - `contains` [EXTRACTED]
-- [[__init__()_26]] - `contains` [EXTRACTED]
+- [[__init__()_23]] - `contains` [EXTRACTED]
 - [[_adv()]] - `calls` [EXTRACTED]
 - [[_fake_urlopen()_6]] - `contains` [EXTRACTED]
 - [[_fake_urlopen()_9]] - `indirect_call` [INFERRED]
 - [[_sync()]] - `calls` [EXTRACTED]
-- [[read()_12]] - `contains` [EXTRACTED]
+- [[read()_10]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_fetch_paginates_via_link_cursor

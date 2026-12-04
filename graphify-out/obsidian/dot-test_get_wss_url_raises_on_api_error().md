@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[TestSlackSocketClient]] - `method` [EXTRACTED]
-- [[__aenter__()_1]] - `contains` [EXTRACTED]
-- [[__aexit__()_1]] - `contains` [EXTRACTED]
+- [[__aenter__()_5]] - `contains` [EXTRACTED]
+- [[__aexit__()_5]] - `contains` [EXTRACTED]
 - [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - `rationale_for` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
-- [[post()]] - `contains` [EXTRACTED]
+- [[asyncio_80]] - `references` [EXTRACTED]
+- [[post()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

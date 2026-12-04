@@ -15,6 +15,6 @@ tags:
 - [[An actively-failing job since redeploy must block soak even if other jobs…]] - `rationale_for` [EXTRACTED]
 - [[TestClassify_2]] - `method` [EXTRACTED]
 - [[_job()]] - `calls` [EXTRACTED]
-- [[classify()_2]] - `calls` [INFERRED]
+- [[classify()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/classify

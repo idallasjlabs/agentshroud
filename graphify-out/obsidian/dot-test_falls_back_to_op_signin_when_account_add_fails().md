@@ -16,7 +16,7 @@ tags:
 - [[_get_gmail_app_password()]] - `calls` [EXTRACTED]
 - [[fake_path()_1]] - `contains` [EXTRACTED]
 - [[fake_path()_2]] - `indirect_call` [INFERRED]
-- [[fake_run()_4]] - `contains` [EXTRACTED]
-- [[fake_run()_5]] - `indirect_call` [INFERRED]
+- [[fake_run()_3]] - `contains` [EXTRACTED]
+- [[fake_run()_4]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_get_gmail_app_password

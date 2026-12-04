@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_blocklist.py"
+source_file: "gateway/tests/test_heuristic_classifier.py"
 type: "code"
-community: "DNSBlocklist"
-location: "L131"
+community: "HeuristicClassifier"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/HeuristicClassifier
 ---
 
 # .test_empty_text()
 
 ## Connections
-- [[TestLoadFromText]] - `method` [EXTRACTED]
+- [[TestHeuristicClassifier]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

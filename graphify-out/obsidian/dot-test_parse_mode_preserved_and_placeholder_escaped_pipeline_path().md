@@ -16,7 +16,7 @@ tags:
 - [[PII redaction via the pipeline path must not strip parse_mode either (owner,…]] - `rationale_for` [EXTRACTED]
 - [[TestParseModeStrippedAfterPIIRedaction]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 - [[process_outbound()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestParseModeStrippedAfterPIIRedaction

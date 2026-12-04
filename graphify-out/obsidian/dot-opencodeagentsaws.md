@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/aws.md
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_6]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "BrowserSecurityGuard"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/BrowserSecurityGuard
 ---
 
 # .test_https_allowed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCredentialProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "make_httpx_fetcher"
+community: "_FakeStreamResponse"
 location: "L361"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_httpx_fetcher
+  - community/_FakeStreamResponse
 ---
 
 # .test_secure_stream_kwargs_are_pinned()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_patch_stream()]] - `calls` [EXTRACTED]
 - [[TestMakeHttpxFetcher]] - `method` [EXTRACTED]
-- [[_FakeStreamResponse_1]] - `calls` [EXTRACTED]
+- [[_FakeStreamResponse]] - `calls` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher
+#graphify/code #graphify/EXTRACTED #community/_FakeStreamResponse

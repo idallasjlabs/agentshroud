@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "daily_cve_report.py"
-location: "L144"
+community: "test_daily_cve_report.py"
+location: "L1448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/test_daily_cve_reportpy
 ---
 
 # .test_returns_false_when_file_missing()
 
 ## Connections
-- [[TestAlreadySentToday]] - `method` [EXTRACTED]
-- [[_already_sent_today()]] - `calls` [EXTRACTED]
+- [[TestAlreadyIngestedGhsaToday]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy
