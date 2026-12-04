@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "code"
-community: "Community 455"
+community: "test_collaborator_tracker.py"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_455
+  - community/test_collaborator_trackerpy
 ---
 
 # test_test_user_prefix_blocked()
@@ -16,4 +16,4 @@ tags:
 - [[UIDs matching test_user prefix must be silently dropped.]] - `rationale_for` [EXTRACTED]
 - [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_455
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy

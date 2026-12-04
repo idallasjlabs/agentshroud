@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e_watchtower.py"
+source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 7"
-location: "L54"
+community: "PIIConfig"
+location: "L70"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_7
+  - graphify/EXTRACTED
+  - community/PIIConfig
 ---
 
 # trust_manager()
 
 ## Connections
-- [[TrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_17]] - `references` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
+- [[fixture_3]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

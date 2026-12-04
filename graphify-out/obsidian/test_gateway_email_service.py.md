@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "Community 207"
+community: "GatewayEmailService"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/GatewayEmailService
 ---
 
 # test_gateway_email_service.py
@@ -19,8 +19,8 @@ tags:
 - [[Tests for GatewayEmailService (SCRUM-77). The transport is injected, so no test…]] - `rationale_for` [EXTRACTED]
 - [[_FakeSmtp]] - `contains` [EXTRACTED]
 - [[_service()]] - `contains` [EXTRACTED]
-- [[auth_dep()_3]] - `imports` [EXTRACTED]
+- [[auth_dep()_2]] - `imports` [EXTRACTED]
 - [[email_service.py]] - `imports_from` [EXTRACTED]
 - [[test_sender_property()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

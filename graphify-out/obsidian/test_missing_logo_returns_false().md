@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_collaborator_greeter.py"
 type: "code"
-community: "Community 161"
+community: "test_collaborator_greeter.py"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/test_collaborator_greeterpy
 ---
 
 # test_missing_logo_returns_false()
 
 ## Connections
 - [[CollaboratorGreeter]] - `uses` [INFERRED]
-- [[asyncio_9]] - `references` [EXTRACTED]
+- [[asyncio_30]] - `references` [EXTRACTED]
 - [[test_collaborator_greeter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

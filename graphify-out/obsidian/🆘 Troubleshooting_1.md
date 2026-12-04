@@ -1,18 +1,18 @@
 ---
 source_file: "docs/reference/PREREQUISITES.md"
 type: "document"
-community: "Community 442"
+community: "AgentShroud Prerequisites"
 location: "L640"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_442
+  - community/AgentShroud_Prerequisites
 ---
 
 # 🆘 Troubleshooting
 
 ## Connections
 - [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
-- [[Common Issues_1]] - `contains` [EXTRACTED]
+- [[Common Issues_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_442
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Prerequisites

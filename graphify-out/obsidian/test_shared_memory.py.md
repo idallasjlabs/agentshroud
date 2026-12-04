@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "Community 31"
+community: "SharedMemoryManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/SharedMemoryManager
 ---
 
 # test_shared_memory.py
@@ -28,7 +28,7 @@ tags:
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[session_mgr()]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[smm()_1]] - `contains` [EXTRACTED]
-- [[tmp_workspace()_2]] - `contains` [EXTRACTED]
+- [[smm()]] - `contains` [EXTRACTED]
+- [[tmp_workspace()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

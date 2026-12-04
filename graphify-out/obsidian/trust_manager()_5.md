@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_a2a_integration.py"
+source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "Community 430"
-location: "L85"
+community: "TrustLevel"
+location: "L74"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_430
+  - graphify/EXTRACTED
+  - community/TrustLevel
 ---
 
 # trust_manager()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_142]] - `references` [EXTRACTED]
-- [[test_a2a_integration.py]] - `contains` [EXTRACTED]
+- [[fixture_115]] - `references` [EXTRACTED]
+- [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

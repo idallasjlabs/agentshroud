@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 2765"
+community: "web/api.py (POST /api/intel/reports)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2765
+  - community/web/apipy_POST_/api/intel/reports
 ---
 
 # web/api.py (POST /api/intel/reports)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2765
+#graphify/code #graphify/EXTRACTED #community/web/apipy_POST_/api/intel/reports

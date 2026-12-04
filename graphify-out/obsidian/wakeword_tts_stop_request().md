@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "Community 173"
+community: "wakeword.c"
 location: "L503"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_173
+  - graphify/EXTRACTED
+  - community/wakewordc
 ---
 
 # wakeword_tts_stop_request()
@@ -15,4 +15,4 @@ tags:
 - [[_touch_pressed()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/wakewordc

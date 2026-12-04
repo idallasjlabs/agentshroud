@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "Community 0"
+community: "ApprovalRequest"
 location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ApprovalRequest
 ---
 
 # test_submit_does_not_deadlock_on_hung_websocket_client()
@@ -15,7 +15,7 @@ tags:
 - [[ApprovalRequest]] - `uses` [INFERRED]
 - [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.…]] - `rationale_for` [EXTRACTED]
 - [[_HangingWebSocket]] - `calls` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
+- [[asyncio_22]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

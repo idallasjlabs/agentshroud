@@ -1,25 +1,24 @@
 ---
-source_file: "gateway/proxy/url_analyzer.py"
-type: "code"
-community: "Community 1093"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md"
+type: "document"
+community: "url_analyzer.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1093
+  - community/url_analyzerpy
 ---
 
 # url_analyzer.py
 
 ## Connections
-- [[Enum_6]] - `imports_from` [EXTRACTED]
-- [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - `rationale_for` [EXTRACTED]
-- [[URLAnalysisResult]] - `contains` [EXTRACTED]
-- [[URLAnalyzer]] - `contains` [EXTRACTED]
-- [[URLFinding]] - `contains` [EXTRACTED]
-- [[URLVerdict]] - `contains` [EXTRACTED]
-- [[_looks_like_base64()]] - `contains` [EXTRACTED]
-- [[test_url_analyzer.py]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_28]] - `contains` [EXTRACTED]
+- [[Function Details_47]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_50]] - `contains` [EXTRACTED]
+- [[Purpose_184]] - `contains` [EXTRACTED]
+- [[Related_54]] - `contains` [EXTRACTED]
+- [[Responsibilities_54]] - `contains` [EXTRACTED]
+- [[SSRF Detection Coverage]] - `contains` [EXTRACTED]
+- [[url_analyzer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1093
+#graphify/document #graphify/EXTRACTED #community/url_analyzerpy

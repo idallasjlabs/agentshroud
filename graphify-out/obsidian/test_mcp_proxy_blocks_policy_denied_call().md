@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "load_config"
 location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/load_config
 ---
 
 # test_mcp_proxy_blocks_policy_denied_call()
@@ -16,8 +16,8 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[The engine wired into MCPProxy blocks a denied call before dispatch — the fake…]] - `rationale_for` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_boom()_21]] - `indirect_call` [INFERRED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
+- [[_boom()_8]] - `indirect_call` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/load_config

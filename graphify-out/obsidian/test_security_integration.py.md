@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 276"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/PIIConfig
 ---
 
 # test_security_integration.py
@@ -31,23 +31,23 @@ tags:
 - [[Security Module Integration Tests — full pipeline end-to-end.]] - `rationale_for` [EXTRACTED]
 - [[TrustLevel_1]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
-- [[approval_queue()_1]] - `contains` [EXTRACTED]
-- [[asyncio_82]] - `imports` [EXTRACTED]
+- [[approval_queue()]] - `contains` [EXTRACTED]
+- [[asyncio_2]] - `imports` [EXTRACTED]
 - [[drift_detector.py]] - `imports_from` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_filter()]] - `contains` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_config.py]] - `imports_from` [EXTRACTED]
+- [[egress_filter()_1]] - `contains` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
 - [[encrypted_store()]] - `contains` [EXTRACTED]
 - [[encrypted_store.py]] - `imports_from` [EXTRACTED]
 - [[full_pipeline_config()]] - `contains` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ledger()_2]] - `contains` [EXTRACTED]
-- [[ledger.py_2]] - `imports_from` [EXTRACTED]
+- [[ledger()]] - `contains` [EXTRACTED]
+- [[ledger.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard()]] - `contains` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_3]] - `contains` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[sanitizer()_2]] - `contains` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `contains` [EXTRACTED]
 - [[test_egress_blocks_unauthorized_after_trust_check()]] - `contains` [EXTRACTED]
 - [[test_encrypted_store_in_pipeline()]] - `contains` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[test_pipeline_selective_modules()]] - `contains` [EXTRACTED]
 - [[test_response_credential_blocking()]] - `contains` [EXTRACTED]
 - [[test_trust_insufficient_action_blocked()]] - `contains` [EXTRACTED]
-- [[trust_manager()_2]] - `contains` [EXTRACTED]
+- [[trust_manager()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

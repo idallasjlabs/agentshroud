@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/verify.sh"
 type: "code"
-community: "Community 2256"
+community: "verify.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2256
+  - community/verifysh
 ---
 
 # verify.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[verify.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2256
+#graphify/code #graphify/EXTRACTED #community/verifysh

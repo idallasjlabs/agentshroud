@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "Community 47"
+community: "soc/models.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/soc/modelspy
 ---
 
 # test_soc_websocket.py
 
 ## Connections
 - [[SOCWebSocketHandler]] - `imports` [EXTRACTED]
-- [[Severity]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[TestCoerceToWSEvent]] - `contains` [EXTRACTED]
 - [[TestSOCWebSocketHandlerImport]] - `contains` [EXTRACTED]
 - [[TestSubscriptionFilter]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[socmodels.py]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

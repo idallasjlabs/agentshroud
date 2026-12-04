@@ -1,11 +1,11 @@
 ---
 source_file: "docker-compose.secure.yml"
 type: "code"
-community: "Community 1955"
+community: "internal network (isolated, internal:true)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1955
+  - community/internal_network_isolated_internaltrue
 ---
 
 # wazuh service (proxy-mode HIDS sidecar)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[internal network (isolated, internaltrue)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1955
+#graphify/code #graphify/EXTRACTED #community/internal_network_isolated_internaltrue

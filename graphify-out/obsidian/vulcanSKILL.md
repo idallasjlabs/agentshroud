@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Community 1279"
+community: "Vulcan — Subject Matter Auditor"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1279
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # vulcan/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1279
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

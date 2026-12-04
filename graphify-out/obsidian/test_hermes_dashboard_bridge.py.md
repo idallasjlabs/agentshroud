@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_dashboard_bridge.py"
 type: "code"
-community: "Community 757"
+community: "TestRewriteRequestHeaders"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_757
+  - community/TestRewriteRequestHeaders
 ---
 
 # test_hermes_dashboard_bridge.py
@@ -18,4 +18,4 @@ tags:
 - [[bridge_module()]] - `contains` [EXTRACTED]
 - [[relay_module()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_757
+#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

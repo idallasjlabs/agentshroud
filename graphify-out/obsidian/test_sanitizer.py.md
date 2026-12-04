@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 119"
+community: "test_sanitizer.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test_sanitizerpy
 ---
 
 # test_sanitizer.py
@@ -17,7 +17,7 @@ tags:
 - [[Tests for PII sanitizer]] - `rationale_for` [EXTRACTED]
 - [[_FakeAnalyzer]] - `contains` [EXTRACTED]
 - [[_FakeAnonymizer]] - `contains` [EXTRACTED]
-- [[_FakeRecognizerResult]] - `contains` [EXTRACTED]
+- [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]
 - [[_presidio_sanitizer()]] - `contains` [EXTRACTED]
 - [[_regex_sanitizer()]] - `contains` [EXTRACTED]
 - [[test_block_action_blocks_and_withholds_pii()]] - `contains` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[test_telegram_uid_not_redacted_as_phone()]] - `contains` [EXTRACTED]
 - [[test_uid_inside_parens_preserved()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

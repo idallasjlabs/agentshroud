@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 0"
+community: "test_telegram_proxy_outbound.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # test_telegram_proxy_outbound.py
@@ -41,10 +41,10 @@ tags:
 - [[Tests for TelegramAPIProxy outbound security pipeline integration. Proves that…]] - `rationale_for` [EXTRACTED]
 - [[_make_multipart_body()]] - `contains` [EXTRACTED]
 - [[_make_sanitizer()]] - `contains` [EXTRACTED]
-- [[asyncio_71]] - `imports` [EXTRACTED]
+- [[asyncio_54]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

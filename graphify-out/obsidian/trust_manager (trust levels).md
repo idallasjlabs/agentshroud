@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-03-gateway-components.svg"
 type: "image"
-community: "Community 731"
+community: "TrustManager"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_731
+  - community/TrustManager
 ---
 
 # trust_manager (trust levels)
@@ -14,4 +14,4 @@ tags:
 - [[Security Modules (30+, gateway diagram)]] - `shares_data_with` [EXTRACTED]
 - [[TrustManager_1]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_731
+#graphify/image #graphify/EXTRACTED #community/TrustManager

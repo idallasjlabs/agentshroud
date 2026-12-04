@@ -1,22 +1,22 @@
 ---
 source_file: ".cursor/mcp.json"
 type: "code"
-community: "Community 505"
+community: ".cursor/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_505
+  - community/cursor/mcpjson
 ---
 
 # xmind
 
 ## Connections
-- [[.cursormcp.json]] - `contains` [EXTRACTED]
+- [[dot-cursormcp.json]] - `contains` [EXTRACTED]
 - [[opthomebrewbinnpx]] - `references` [EXTRACTED]
-- [[PATH_6]] - `requires_env` [EXTRACTED]
+- [[PATH_52]] - `requires_env` [EXTRACTED]
 - [[autoOpenFile_1]] - `requires_env` [EXTRACTED]
 - [[outputPath_1]] - `requires_env` [EXTRACTED]
 - [[xmind-generator-mcp]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_505
+#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson
