@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-cursoragentsi-ps]] - document - .cursor/agents/i-ps.md
-- [[1. Change Documentation_3]] - document - .cursor/agents/i-ps.md
-- [[2. Testing Evidence_3]] - document - .cursor/agents/i-ps.md
-- [[3. Backups & Rollback_3]] - document - .cursor/agents/i-ps.md
-- [[4. Blast Radius_10]] - document - .cursor/agents/i-ps.md
-- [[5. Observability_3]] - document - .cursor/agents/i-ps.md
-- [[6. Security_3]] - document - .cursor/agents/i-ps.md
-- [[7. Communication_3]] - document - .cursor/agents/i-ps.md
-- [[8. Service Control Commands_3]] - document - .cursor/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_3]] - document - .cursor/agents/i-ps.md
-- [[If Something Goes Wrong_3]] - document - .cursor/agents/i-ps.md
-- [[Immediate (0–15 min)_3]] - document - .cursor/agents/i-ps.md
-- [[Invoke Before_3]] - document - .cursor/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_3]] - document - .cursor/agents/i-ps.md
-- [[Post-Deployment Verification_3]] - document - .cursor/agents/i-ps.md
-- [[Pre-Deployment Checklist_3]] - document - .cursor/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_3]] - document - .cursor/agents/i-ps.md
-- [[Role_236]] - document - .cursor/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_3]] - document - .cursor/agents/i-ps.md
-- [[Sign-Off_3]] - document - .cursor/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - document - .cursor/agents/i-ps.md
+- [[1. Change Documentation_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[2. Testing Evidence_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[3. Backups & Rollback_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[4. Blast Radius_4]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[5. Observability_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[6. Security_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[7. Communication_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[8. Service Control Commands_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Emergency Stop (P1 Incidents Only)_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[If Something Goes Wrong_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Immediate (0–15 min)_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Invoke Before_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Pause Before Testing (Copy-Paste Ready)_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Post-Deployment Verification_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Pre-Deployment Checklist_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Resume After Testing (MANDATORY)_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Role_182]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Short-Term (15 min – 24 hr)_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Sign-Off_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[hermesskillsi-psSKILL]] - document - docker/config/hermes/skills/i-ps/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +36,9 @@ members: 21
 TABLE source_file, type FROM #community/Pre-Deployment_Checklist
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - degree 7, connects to 1 community

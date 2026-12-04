@@ -20,9 +20,9 @@ members: 17
 - [[E. Full Documentation]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[F. Final Hardening + Release]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[G. Trademark  IP]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Infrastructure_10]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Infrastructure_12]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[MASTER-FEATURE-LIST]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Summary_38]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Summary_36]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[v1.0.0 — Fortress (Polish + Public Release)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[⚠️ STATUS UPDATE — 2026-07-09 (read before the per-item marks below)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 
@@ -34,9 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]]
-- 1 edge to [[_COMMUNITY_v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]]
 - 1 edge to [[_COMMUNITY_Post-v1.0.0 — Deferred]]
+- 1 edge to [[_COMMUNITY_v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]]
+- 1 edge to [[_COMMUNITY_v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]]
 
 ## Top bridge nodes
 - [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - degree 10, connects to 3 communities

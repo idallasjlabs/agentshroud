@@ -9,8 +9,8 @@ members: 18
 
 ## Members
 - [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[CRITICAL Findings_2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[Executive Summary_15]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[CRITICAL Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Executive Summary_13]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[HIGH Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[LOW Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[MEDIUM Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
@@ -23,7 +23,7 @@ members: 18
 - [[R2-M1 Missing `aiohttp` in `requirements.txt`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[R2-M2 WebSocket Endpoints in `webapi.py` Use Full Auth Token (Not Scoped)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[R2-M3 Trivy Downloads Without Checksum Verification (Both Dockerfiles)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
-- [[Recommendations_2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Recommendations_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[Verification of Round 1 Fixes]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 - [[blue-team-assessment-v0.8.0-r2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 

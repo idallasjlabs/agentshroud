@@ -12,7 +12,7 @@ members: 5
 - [[Security & Permissions]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Tool Approval]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Trusted Folders]] - document - .github/COPILOT_CLI_SETUP.md
-- [[URL Access Control]] - document - .github/COPILOT_CLI_SETUP.md
+- [[URL Access Control_1]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

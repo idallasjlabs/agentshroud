@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[8D Root Cause Analysis]] - document - docker/config/openclaw/skills/i-eightd/README.md
-- [[Purpose_48]] - document - docker/config/openclaw/skills/i-eightd/README.md
-- [[Related Skills_14]] - document - docker/config/openclaw/skills/i-eightd/README.md
-- [[Usage_15]] - document - docker/config/openclaw/skills/i-eightd/README.md
-- [[openclawskillsi-eightdREADME]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[8D Root Cause Analysis]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Purpose_50]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Related Skills_14]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Usage_20]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[eightd-root-cause-analysisREADME]] - document - .agents/skills/eightd-root-cause-analysis/README.md
 
 ## Live Query (requires Dataview plugin)
 

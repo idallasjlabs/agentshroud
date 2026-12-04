@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 624"
+community: "TestUserSessionManager"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_624
+  - community/TestUserSessionManager
 ---
 
 # Test the UserSessionManager for per-user isolation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestUserSessionManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_624
+#graphify/rationale #graphify/EXTRACTED #community/TestUserSessionManager

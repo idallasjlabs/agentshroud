@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[MCP Auth Reset (MCPM-AUTH-RESET)]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_51]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_17]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
-- [[Usage_18]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
-- [[openclawskillsi-mcpm-auth-resetREADME]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
+- [[MCP Auth Reset (MCPM-AUTH-RESET)]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Purpose_76]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Related Skills_40]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Usage_46]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[hermesskillsi-mcpm-auth-resetREADME]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
 
 ## Live Query (requires Dataview plugin)
 

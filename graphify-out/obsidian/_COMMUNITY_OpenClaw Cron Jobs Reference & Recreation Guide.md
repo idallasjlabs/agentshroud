@@ -10,8 +10,8 @@ members: 14
 ## Members
 - [[2026-08-24 incident history (for context, not action items)]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
 - [[CVE Triage 3-Job Pipeline]] - rationale - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[How to recreate a job]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[Job index]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
+- [[How to recreate a job_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
+- [[Job index_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
 - [[Known drift from `dockerconfigopenclawcronjobs.json`]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
 - [[Monthly Journal File (optdatamemoriesjournal-YYYY-MM.md)]] - concept - docker/config/hermes/cron/prompts/daily-memory-journal.txt
 - [[NO_REPLY Suppression Token]] - concept - docker/config/openclaw/cron/prompts/cve-triage-report.txt

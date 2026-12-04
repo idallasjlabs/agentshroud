@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "Community 15"
+community: "ServiceManager"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/ServiceManager
 ---
 
 # Thin wrapper around the container engine that produces ServiceDescriptors.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ServiceManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_15
+#graphify/rationale #graphify/EXTRACTED #community/ServiceManager

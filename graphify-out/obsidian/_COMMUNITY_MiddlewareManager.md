@@ -1,26 +1,71 @@
 ---
 type: community
-members: 74
+members: 356
 ---
 
 # MiddlewareManager
 
-**Members:** 74 nodes
+**Members:** 356 nodes
 
 ## Members
-- [[dot-_check_cross_session_access()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_check_rbac_permissions()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_critical_guard_failure()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_enforce_session_isolation()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_extract_file_paths()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_extract_user_id()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_is_owner()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_is_path_allowed_for_user()]] - code - gateway/ingest_api/middleware.py
-- [[dot-_is_tool_call_request()]] - code - gateway/ingest_api/middleware.py
+- [[dot-__init__()_134]] - code - gateway/ingest_api/middleware.py
+- [[dot-__init__()_135]] - code - gateway/security/approval_hardening.py
+- [[dot-__init__()_136]] - code - gateway/security/output_canary.py
+- [[dot-__init__()_137]] - code - gateway/security/path_isolation.py
+- [[dot-__init__()_138]] - code - gateway/security/prompt_protection.py
+- [[dot-__init__()_139]] - code - gateway/security/token_validation.py
+- [[dot-__init__()_140]] - code - gateway/security/xml_leak_filter.py
+- [[dot-_apply_path_rewriting()]] - code - gateway/security/path_isolation.py
+- [[dot-_calculate_similarity()]] - code - gateway/security/prompt_protection.py
+- [[dot-_check()]] - code - gateway/security/file_sandbox.py
+- [[dot-_check_cross_user_access()]] - code - gateway/security/path_isolation.py
+- [[dot-_check_description_parameter_mismatch()]] - code - gateway/security/approval_hardening.py
+- [[dot-_check_misleading_language()]] - code - gateway/security/approval_hardening.py
+- [[dot-_check_parameter_obfuscation()]] - code - gateway/security/approval_hardening.py
+- [[dot-_check_repeat_request_patterns()]] - code - gateway/security/approval_hardening.py
+- [[dot-_cleanup_old_denied_requests()]] - code - gateway/security/approval_hardening.py
+- [[dot-_cleanup_user_directory()]] - code - gateway/security/path_isolation.py
+- [[dot-_compile_detection_patterns()]] - code - gateway/security/prompt_protection.py
+- [[dot-_create_detection_patterns()]] - code - gateway/security/output_canary.py
+- [[dot-_create_invisible_canary()]] - code - gateway/security/output_canary.py
+- [[dot-_create_parameter_fingerprint()]] - code - gateway/security/approval_hardening.py
+- [[dot-_detect_raw_traversal()]] - code - gateway/security/file_sandbox.py
+- [[dot-_ensure_base_directory()]] - code - gateway/security/path_isolation.py
+- [[dot-_ensure_user_directory()]] - code - gateway/security/path_isolation.py
+- [[dot-_format_parameters_with_highlighting()]] - code - gateway/security/approval_hardening.py
+- [[dot-_get_user_temp_dir()]] - code - gateway/security/path_isolation.py
+- [[dot-_is_base_directory_access()]] - code - gateway/security/path_isolation.py
+- [[dot-_is_immutable_file()]] - code - gateway/security/file_sandbox.py
+- [[dot-_load_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[dot-_match_pattern()]] - code - gateway/security/file_sandbox.py
+- [[dot-_matches_allowed_paths()]] - code - gateway/security/file_sandbox.py
+- [[dot-_matches_blocked()]] - code - gateway/security/file_sandbox.py
+- [[dot-_normalize_description()]] - code - gateway/security/approval_hardening.py
 - [[dot-_record_guard_init_failure()]] - code - gateway/ingest_api/middleware.py
-- [[dot-close()]] - code - gateway/ingest_api/middleware.py
+- [[dot-_redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
+- [[dot-_sanitize_user_id()]] - code - gateway/security/path_isolation.py
+- [[dot-_scan_for_canary()]] - code - gateway/security/output_canary.py
+- [[dot-add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[dot-analyze_request()]] - code - gateway/security/approval_hardening.py
+- [[dot-check_read()]] - code - gateway/security/file_sandbox.py
+- [[dot-check_response()]] - code - gateway/security/output_canary.py
+- [[dot-check_write()]] - code - gateway/security/file_sandbox.py
+- [[dot-cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
+- [[dot-cleanup_expired_canaries()]] - code - gateway/security/output_canary.py
+- [[dot-close()_15]] - code - gateway/ingest_api/middleware.py
+- [[dot-close()_16]] - code - gateway/security/token_validation.py
+- [[dot-config()_4]] - code - gateway/tests/test_path_isolation.py
+- [[dot-detect_staging_patterns()]] - code - gateway/security/file_sandbox.py
+- [[dot-end_user_session()]] - code - gateway/security/path_isolation.py
+- [[dot-filter_function_calls_only()]] - code - gateway/security/xml_leak_filter.py
 - [[dot-filter_outbound_response()]] - code - gateway/ingest_api/middleware.py
+- [[dot-filter_response()_1]] - code - gateway/security/xml_leak_filter.py
+- [[dot-format_hardened_message()]] - code - gateway/security/approval_hardening.py
+- [[dot-generate_canary()]] - code - gateway/security/output_canary.py
+- [[dot-get_active_users()]] - code - gateway/security/path_isolation.py
 - [[dot-get_alert_dispatcher()]] - code - gateway/ingest_api/middleware.py
+- [[dot-get_audit_log()_5]] - code - gateway/security/file_sandbox.py
+- [[dot-get_audit_log()_6]] - code - gateway/security/token_validation.py
 - [[dot-get_dns_filter()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_drift_detector()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_enhanced_tool_sanitizer()]] - code - gateway/ingest_api/middleware.py
@@ -28,60 +73,297 @@ members: 74
 - [[dot-get_multi_turn_tracker()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_network_validator()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_output_canary()]] - code - gateway/ingest_api/middleware.py
-- [[dot-get_rbac_manager()]] - code - gateway/ingest_api/middleware.py
+- [[dot-get_protection_stats()]] - code - gateway/security/prompt_protection.py
+- [[dot-get_security_violations()]] - code - gateway/security/file_sandbox.py
+- [[dot-get_stats()_13]] - code - gateway/security/approval_hardening.py
+- [[dot-get_stats()_14]] - code - gateway/security/path_isolation.py
+- [[dot-get_status()_2]] - code - gateway/security/output_canary.py
+- [[dot-get_temp_files()]] - code - gateway/security/file_sandbox.py
 - [[dot-get_tool_chain_analyzer()]] - code - gateway/ingest_api/middleware.py
-- [[dot-process_request()]] - code - gateway/ingest_api/middleware.py
-- [[dot-process_tool_result()]] - code - gateway/ingest_api/middleware.py
+- [[dot-get_user_temp_path()]] - code - gateway/security/path_isolation.py
+- [[dot-is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
+- [[dot-manager()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-record_denied_request()]] - code - gateway/security/approval_hardening.py
+- [[dot-record_network_activity()]] - code - gateway/security/file_sandbox.py
+- [[dot-register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[dot-register_user_session()]] - code - gateway/security/path_isolation.py
+- [[dot-rewrite_path()]] - code - gateway/security/path_isolation.py
+- [[dot-scan()_3]] - code - gateway/security/file_sandbox.py
+- [[dot-scan_command_injection()]] - code - gateway/security/xml_leak_filter.py
+- [[dot-scan_response()_2]] - code - gateway/security/prompt_protection.py
 - [[dot-scan_tool_result()]] - code - gateway/ingest_api/middleware.py
-- [[dot-set_config()]] - code - gateway/ingest_api/middleware.py
-- [[dot-setup_method()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_all_module_attrs_exist_after_init()]] - code - gateway/tests/test_docs_accuracy.py
-- [[dot-test_defaults()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-test_denied_with_reason()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-test_endpoint_reports_no_key_collisions_and_high_total()]] - code - gateway/tests/test_docs_accuracy.py
+- [[dot-setup_method()_18]] - code - gateway/tests/test_output_canary.py
+- [[dot-setup_method()_19]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-temp_dir()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_basic_result()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_block_cross_user_access()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_canary_cleanup()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_canary_generation_per_session()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_clean_response_passes()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_clean_response_passes_through()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_clean_text_passes()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_cooldown_disabled_when_feature_disabled()]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-test_custom_config()_1]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-test_custom_config()_2]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_deception_detection_disabled()]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-test_default_config()_4]] - code - gateway/tests/test_approval_hardening.py
+- [[dot-test_default_config()_5]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_default_mode_is_enforce()_3]] - code - gateway/tests/test_round2_hardening.py
+- [[dot-test_detection_patterns_creation()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_different_sessions_get_different_canaries()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_empty_text_returns_clean()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_file_path_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_file_sandbox_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[dot-test_file_sandbox_mcp_write()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_full_init_success_and_getters()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_function_calls_xml_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_get_stats()_2]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_incident_logging()]] - code - gateway/tests/test_output_canary.py
 - [[dot-test_init_all_modules_fail_falls_back_to_none()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-test_manage_modules_endpoint_uses_the_same_registry()]] - code - gateway/tests/test_docs_accuracy.py
-- [[dot-test_middleware_set_config()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_middleware_set_config_disabled()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_middleware_set_config_missing()]] - code - gateway/tests/test_tool_result_pii.py
-- [[Any]] - code
-- [[Check RBAC permissions for the request.]] - rationale - gateway/ingest_api/middleware.py
-- [[Check for unauthorized cross-session access attempts. Implementation note…]] - rationale - gateway/ingest_api/middleware.py
-- [[Check if a file path is allowed for a user to access.]] - rationale - gateway/ingest_api/middleware.py
-- [[Check if user_id is the system owner via RBAC config (single source of truth).]] - rationale - gateway/ingest_api/middleware.py
-- [[Enforce per-user, per-bot session isolation rules. Each (user_id, bot_id) pair…]] - rationale - gateway/ingest_api/middleware.py
-- [[Exception]] - code
-- [[Execute the real endpoint against a fully-populated app_state and verify it…]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[Extract potential file paths from message content.]] - rationale - gateway/ingest_api/middleware.py
-- [[Extract user ID from request data.]] - rationale - gateway/ingest_api/middleware.py
+- [[dot-test_initialization()_5]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_invisible_canary_creation()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_leaked_canary_detected_in_response()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_partial_canary_match_handling()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_path_isolation_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[dot-test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_project_files_allowed()]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_python_eval_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_quick_function_calls_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_session_without_canary_returns_safe_result()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_shell_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_sql_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_status_reporting()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_tmp_write_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_unicode_normalization_resistance()]] - code - gateway/tests/test_output_canary.py
+- [[dot-test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_workspace_read_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_workspace_write_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
+- [[dot-test_zero_width_character_detection()]] - code - gateway/tests/test_output_canary.py
+- [[dot-xml_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
+- [[Add bot container hostnames to the infrastructure detection patterns. Called at…]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry. Args name Identifier for this content…]] - rationale - gateway/security/prompt_protection.py
+- [[Analyze an approval request for potential deception or social engineering.…]] - rationale - gateway/security/approval_hardening.py
+- [[Anti-social-engineering hardening for approval queue.]] - rationale - gateway/security/approval_hardening.py
+- [[Any_49]] - code
+- [[Any_50]] - code
+- [[Any_52]] - code
+- [[Apply path rewriting rules to isolate paths per user.]] - rationale - gateway/security/path_isolation.py
+- [[ApprovalHardening]] - code - gateway/security/approval_hardening.py
+- [[ApprovalHardeningConfig]] - code - gateway/security/approval_hardening.py
+- [[Batch F5 exit criterion verify ALL core security modules default to enforce…]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[Browser Security Module - Detects social engineering in web content. Provides…]] - rationale - gateway/security/browser_security.py
+- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[CanaryConfig_1]] - code - gateway/security/output_canary.py
+- [[CanaryResult_1]] - code - gateway/security/output_canary.py
+- [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for mismatch between description and actual parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for obfuscated or encoded parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for patterns indicating repeat request attempts.]] - rationale - gateway/security/approval_hardening.py
+- [[Check if a similar request is still in cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Check if path is trying to access another user's isolated namespace. Returns…]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is trying to access the base AgentShroud directory.]] - rationale - gateway/security/path_isolation.py
+- [[Check if path is within any allowed pattern.]] - rationale - gateway/security/file_sandbox.py
+- [[Check if path matches any blocked pattern.]] - rationale - gateway/security/file_sandbox.py
+- [[Check if response contains the session's canary (prompt leakage detected).…]] - rationale - gateway/security/output_canary.py
+- [[Check if this is an immutable security file by name.]] - rationale - gateway/security/file_sandbox.py
+- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
+- [[Clean up old canaries to prevent memory leaks. Args max_age_seconds Maximum…]] - rationale - gateway/security/output_canary.py
+- [[Clean up old denied requests beyond cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Close the audit-log database connection.]] - rationale - gateway/security/token_validation.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
+- [[Configuration for approval queue hardening.]] - rationale - gateway/security/approval_hardening.py
+- [[Configuration for path isolation system.]] - rationale - gateway/security/path_isolation.py
+- [[Configuration for the Output Canary System.]] - rationale - gateway/security/output_canary.py
+- [[Create a PromptProtection instance for testing.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Create a fingerprint for request parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Create an invisible version of the canary using various techniques. Args…]] - rationale - gateway/security/output_canary.py
+- [[Create base agentshroud temp directory if it doesn't exist.]] - rationale - gateway/security/path_isolation.py
+- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create regex patterns to detect the canary in responses. Args base_canary…]] - rationale - gateway/security/output_canary.py
+- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create test configuration._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Detect path traversal attempts in raw input before normalization.]] - rationale - gateway/security/file_sandbox.py
+- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Enhanced pattern matching for file paths.]] - rationale - gateway/security/file_sandbox.py
+- [[Ensure user's isolated directory exists.]] - rationale - gateway/security/path_isolation.py
+- [[Even blocked paths are allowed in monitor mode (just flagged).]] - rationale - gateway/tests/test_file_sandbox.py
+- [[Exception_16]] - code
+- [[FileOperation]] - code - gateway/security/file_sandbox.py
+- [[FileSandbox]] - code - gateway/security/file_sandbox.py
+- [[FileSandbox in enforce mode with strict separation.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[FileSandboxConfig]] - code - gateway/security/file_sandbox.py
+- [[FileVerdict]] - code - gateway/security/file_sandbox.py
+- [[Filter outbound response content to remove sensitive information. Args…]] - rationale - gateway/security/xml_leak_filter.py
 - [[Filter outbound response to remove sensitive XML and path information. Args…]] - rationale - gateway/ingest_api/middleware.py
-- [[Get the RBAC manager for external access.]] - rationale - gateway/ingest_api/middleware.py
+- [[Filter to remove sensitive XML and path information from outbound responses.]] - rationale - gateway/security/xml_leak_filter.py
+- [[FilterResult_1]] - code - gateway/security/xml_leak_filter.py
+- [[Format an approval message with hardening measures applied.]] - rationale - gateway/security/approval_hardening.py
+- [[Format parameters with risk highlighting.]] - rationale - gateway/security/approval_hardening.py
+- [[Generate and store a canary for this session. Args session_id Unique session…]] - rationale - gateway/security/output_canary.py
+- [[Get a path within the user's isolated temp directory.]] - rationale - gateway/security/path_isolation.py
+- [[Get all flagged operations that indicate security violations.]] - rationale - gateway/security/file_sandbox.py
+- [[Get set of currently active users.]] - rationale - gateway/security/path_isolation.py
+- [[Get statistics about approval hardening.]] - rationale - gateway/security/approval_hardening.py
+- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[Get the isolated temp directory path for a user.]] - rationale - gateway/security/path_isolation.py
+- [[Initialize all security modules.]] - rationale - gateway/ingest_api/middleware.py
+- [[Initialize prompt protection system. Args config Configuration dictionary…]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - rationale - gateway/security/output_canary.py
+- [[Initialize the filter with predefined patterns.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
+- [[MCP file writes should go through sandbox.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Main Output Canary System for detecting prompt leakage. This system generates…]] - rationale - gateway/security/output_canary.py
+- [[Main system prompt protection engine. Maintains fingerprints of sensitive…]] - rationale - gateway/security/prompt_protection.py
+- [[Manages per-user path isolation for temporary files and directories.]] - rationale - gateway/security/path_isolation.py
 - [[Manages the P1 security middleware modules.]] - rationale - gateway/ingest_api/middleware.py
+- [[Middleware Manager - P1 Security Hardening Orchestrates security modules for…]] - rationale - gateway/ingest_api/middleware.py
+- [[Middleware manager for request processing tests.]] - rationale - gateway/tests/test_privilege_separation.py
 - [[MiddlewareManager]] - code - gateway/ingest_api/middleware.py
-- [[MiddlewareResult]] - code - gateway/ingest_api/middleware.py
-- [[Process request through all middleware modules.]] - rationale - gateway/ingest_api/middleware.py
-- [[Process tool result through PII sanitization before it reaches agent Args…]] - rationale - gateway/ingest_api/middleware.py
+- [[Normalize description by removing misleading language.]] - rationale - gateway/security/approval_hardening.py
+- [[Output Canary System for AgentShroud Gateway Detects prompt leakage by…]] - rationale - gateway/security/output_canary.py
+- [[OutputCanary]] - code - gateway/security/output_canary.py
+- [[PIIFinding]] - code - gateway/security/file_sandbox.py
+- [[PIIScanResult]] - code - gateway/security/file_sandbox.py
+- [[PathIsolationConfig]] - code - gateway/security/path_isolation.py
+- [[PathIsolationManager]] - code - gateway/security/path_isolation.py
+- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
+- [[Pattern_1]] - code
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
+- [[Quick filter that only removes function call XML (for performance). Args…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Record a denied request for cooldown tracking.]] - rationale - gateway/security/approval_hardening.py
 - [[Record a guard __init__ exception so the request path can fail closed. For…]] - rationale - gateway/ingest_api/middleware.py
-- [[Result from middleware processing.]] - rationale - gateway/ingest_api/middleware.py
-- [[Return True only when the request contains actual tool calls or tool results.…]] - rationale - gateway/ingest_api/middleware.py
-- [[Return the name of a failed critical guard, or None if all healthy. Uses…]] - rationale - gateway/ingest_api/middleware.py
+- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[RedactionResult_1]] - code - gateway/security/prompt_protection.py
+- [[Register a new user session and create their isolated directory.]] - rationale - gateway/security/path_isolation.py
+- [[Result from XML leak filtering.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
+- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
+- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
+- [[Return canary status for dashboard. Args session_id Session identifier…]] - rationale - gateway/security/output_canary.py
+- [[Rewrite a path to isolate it to the user's namespace. Args path Original file…]] - rationale - gateway/security/path_isolation.py
+- [[Sample protected content for testing.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Sandbox with separation of privilege enforcement.]] - rationale - gateway/tests/test_privilege_separation.py
+- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
+- [[Scan outbound text for command  code injection patterns. Does NOT modify the…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Scan response text for a specific canary. Args session_id Session identifier…]] - rationale - gateway/security/output_canary.py
+- [[Scan text for protected content and return redacted version. Args text The…]] - rationale - gateway/security/prompt_protection.py
 - [[Scan tool result for injection attempts and return sanitized content. Args…]] - rationale - gateway/ingest_api/middleware.py
-- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
-- [[Set up test environment.]] - rationale - gateway/tests/test_rbac.py
+- [[Set up test fixtures._3]] - rationale - gateway/tests/test_output_canary.py
+- [[Set up test fixtures._4]] - rationale - gateway/tests/test_xml_leak_filter.py
 - [[Shutdown middleware background tasks cleanly.]] - rationale - gateway/ingest_api/middleware.py
-- [[Test middleware configuration setup]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test middleware configuration with disabled tool result PII]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test middleware configuration with missing tool_result_pii config]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[StagingPattern]] - code - gateway/security/file_sandbox.py
+- [[System Prompt Protection for AgentShroud Gateway Prevents extraction of system…]] - rationale - gateway/security/prompt_protection.py
+- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test canary status reporting for dashboard.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cases for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test cases for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test cleanup of expired canaries.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test cooldown is disabled when feature is disabled.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test default configuration values._1]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test default configuration values._2]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test detection of canaries with zero-width characters.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test ending user session.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting active users.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting statistics.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting user temp path.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test handling of partial canary matches.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test manager initialization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation manager.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for tmp files.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for nested tmp paths.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test paths that don't need rewriting.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test removal of file paths from responses.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of function call XML blocks.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test that active user directories are not cleaned up.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that already isolated paths are not double-rewritten.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that canaries work with different Unicode representations.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that clean responses pass through unchanged.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test that clean responses pass without detection.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that deception detection can be disabled.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that detection patterns are created correctly.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that different sessions get different canaries.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that incidents are logged when enabled.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that invisible canaries are created properly.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that leaked canaries are detected in responses.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that sessions without canaries return safe results.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test that unique canaries are generated per session.]] - rationale - gateway/tests/test_output_canary.py
+- [[Test the performance-optimized function calls only filter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
+- [[TestCommandInjectionScan]] - code - gateway/tests/test_xml_leak_filter.py
+- [[TestFileSandboxDefaultEnforce]] - code - gateway/tests/test_round2_hardening.py
 - [[TestInit]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestManageModulesEndpointAccuracy]] - code - gateway/tests/test_docs_accuracy.py
-- [[TestMiddlewareResult]] - code - gateway/tests/test_middleware_coverage.py
-- [[The endpoint's P1 section must be generated from ALL_MODULE_ATTRS, not a…]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[Verify managemodules enumerates every module MiddlewareManager wires.…]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[asyncio]] - code
-- [[process_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[process_request()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[process_request()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestNormalFileOperations]] - code - gateway/tests/test_file_sandbox.py
+- [[TestOutputCanary]] - code - gateway/tests/test_output_canary.py
+- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
+- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
+- [[TestXMLLeakFilter]] - code - gateway/tests/test_xml_leak_filter.py
+- [[Tests for System Prompt Protection module.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Tests for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Tests for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
+- [[TokenValidator]] - code - gateway/security/token_validation.py
+- [[XML Leak Filter — prevent sensitive XML and path information from leaking in…]] - rationale - gateway/security/xml_leak_filter.py
+- [[XMLLeakFilter]] - code - gateway/security/xml_leak_filter.py
+- [[any_51]] - code
+- [[browser_security.py]] - code - gateway/security/browser_security.py
+- [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
+- [[enforcement-audit-script.py]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[fail()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[file_sandbox.py]] - code - gateway/security/file_sandbox.py
+- [[fixture_86]] - code
+- [[fixture_87]] - code
+- [[fixture_88]] - code
+- [[fixture_89]] - code
+- [[middleware.py]] - code - gateway/ingest_api/middleware.py
+- [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
+- [[ok()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[output_canary.py]] - code - gateway/security/output_canary.py
+- [[patch_4]] - code
+- [[patch_5]] - code
+- [[path_isolation.py]] - code - gateway/security/path_isolation.py
+- [[prompt_protection()]] - code - gateway/tests/test_prompt_protection.py
+- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[run()_3]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[sample_protected_content()]] - code - gateway/tests/test_prompt_protection.py
+- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
+- [[test_all_modules_enforce.py]] - code - gateway/tests/test_all_modules_enforce.py
+- [[test_output_canary.py]] - code - gateway/tests/test_output_canary.py
+- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
+- [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
+- [[test_prompt_protection.py]] - code - gateway/tests/test_prompt_protection.py
+- [[test_xml_leak_filter.py]] - code - gateway/tests/test_xml_leak_filter.py
+- [[warn()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[xml_leak_filter.py]] - code - gateway/security/xml_leak_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -91,58 +373,93 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_ingest_apimodels.py]]
-- 8 edges to [[_COMMUNITY_RBACConfig]]
-- 8 edges to [[_COMMUNITY_middleware.py]]
-- 5 edges to [[_COMMUNITY_test_middleware_coverage.py]]
-- 5 edges to [[_COMMUNITY_socrouter.py]]
-- 4 edges to [[_COMMUNITY_UserSessionManager]]
-- 4 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
-- 4 edges to [[_COMMUNITY_FileSandbox]]
+- 22 edges to [[_COMMUNITY_PIIConfig]]
+- 20 edges to [[_COMMUNITY_ContextGuard]]
+- 19 edges to [[_COMMUNITY_TestApprovalHardening]]
+- 17 edges to [[_COMMUNITY_RBACConfig]]
+- 13 edges to [[_COMMUNITY_MiddlewareResult]]
+- 12 edges to [[_COMMUNITY_test_file_sandbox.py]]
+- 10 edges to [[_COMMUNITY_GitGuard]]
+- 10 edges to [[_COMMUNITY_SubagentMonitor]]
+- 9 edges to [[_COMMUNITY_EgressEvent]]
+- 9 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 9 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 8 edges to [[_COMMUNITY_UserSessionManager]]
+- 8 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 8 edges to [[_COMMUNITY_BrowserSecurityGuard]]
+- 8 edges to [[_COMMUNITY_socrouter.py]]
+- 7 edges to [[_COMMUNITY_lifespan.py]]
+- 7 edges to [[_COMMUNITY_test_security_audit.py]]
+- 7 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 7 edges to [[_COMMUNITY_deep_security_test]]
+- 5 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 5 edges to [[_COMMUNITY_TokenError]]
+- 4 edges to [[_COMMUNITY_OAuthSecurityValidator]]
+- 4 edges to [[_COMMUNITY_test_docs_accuracy.py]]
+- 4 edges to [[_COMMUNITY_ResourceGuard]]
+- 4 edges to [[_COMMUNITY_TestPromptProtection]]
+- 4 edges to [[_COMMUNITY_SecurityConfig]]
+- 4 edges to [[_COMMUNITY_TestFileSandbox]]
+- 4 edges to [[_COMMUNITY_test_middleware_coverage.py]]
+- 4 edges to [[_COMMUNITY_LogSanitizer]]
+- 4 edges to [[_COMMUNITY_SessionManager]]
+- 4 edges to [[_COMMUNITY_ServerConfig]]
+- 4 edges to [[_COMMUNITY_AgentRegistry]]
+- 4 edges to [[_COMMUNITY_MultiTurnTracker]]
+- 4 edges to [[_COMMUNITY_NetworkValidator]]
+- 4 edges to [[_COMMUNITY_ToolChainAnalyzer]]
 - 4 edges to [[_COMMUNITY_PromptGuard]]
-- 4 edges to [[_COMMUNITY_asyncio]]
-- 3 edges to [[_COMMUNITY_run]]
+- 3 edges to [[_COMMUNITY_CredentialInjector]]
+- 3 edges to [[_COMMUNITY_AlertDispatcher]]
+- 3 edges to [[_COMMUNITY_KillSwitchConfig]]
 - 3 edges to [[_COMMUNITY__FakeRBAC]]
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 3 edges to [[_COMMUNITY_test_docs_accuracy.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_LogSanitizer]]
-- 2 edges to [[_COMMUNITY_SubagentMonitor]]
-- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 2 edges to [[_COMMUNITY_DNSFilterConfig]]
-- 2 edges to [[_COMMUNITY_EgressEvent]]
-- 2 edges to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_MetadataGuard]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
-- 1 edge to [[_COMMUNITY_GitGuard]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
-- 1 edge to [[_COMMUNITY_SessionManager]]
-- 1 edge to [[_COMMUNITY_TokenValidator]]
-- 1 edge to [[_COMMUNITY_ServerConfig]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 1 edge to [[_COMMUNITY_AlertDispatcher]]
-- 1 edge to [[_COMMUNITY_ApprovalHardening]]
-- 1 edge to [[_COMMUNITY_ApprovalHardeningConfig]]
-- 1 edge to [[_COMMUNITY_CredentialInjector]]
-- 1 edge to [[_COMMUNITY_DriftDetector]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
-- 1 edge to [[_COMMUNITY_NetworkValidator]]
-- 1 edge to [[_COMMUNITY_TestAuth_1]]
-- 1 edge to [[_COMMUNITY_OutputCanary]]
-- 1 edge to [[_COMMUNITY_PathIsolationManager]]
-- 1 edge to [[_COMMUNITY_ToolChainAnalyzer]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizerConfig]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
-- 1 edge to [[_COMMUNITY_SecurityPipeline]]
-- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 3 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
+- 3 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_MemoryLifecycleManager]]
+- 3 edges to [[_COMMUNITY_DriftDetector]]
+- 3 edges to [[_COMMUNITY_KeyRotationManager]]
+- 3 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 3 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
+- 3 edges to [[_COMMUNITY_TestContextGuard]]
+- 3 edges to [[_COMMUNITY_EgressFilter]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_TestInfoLeakage]]
+- 2 edges to [[_COMMUNITY_SecurityPipeline]]
+- 2 edges to [[_COMMUNITY_CanaryTripwire]]
+- 2 edges to [[_COMMUNITY_GatewayConfig]]
+- 2 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 2 edges to [[_COMMUNITY_AuditStore]]
+- 2 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 2 edges to [[_COMMUNITY_multi_turn_tracker.py]]
+- 2 edges to [[_COMMUNITY_MemoryLifecycleConfig]]
+- 2 edges to [[_COMMUNITY_KeyRotationConfig]]
+- 2 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_TestReadAccess]]
+- 1 edge to [[_COMMUNITY_TestAgentShroudSourceCodeProtection]]
+- 1 edge to [[_COMMUNITY_TestConfigurationProtection]]
+- 1 edge to [[_COMMUNITY_TestSystemPathProtection]]
+- 1 edge to [[_COMMUNITY_TestWorkspaceAccessPreserved]]
+- 1 edge to [[_COMMUNITY_TestSecurityViolationLogging]]
+- 1 edge to [[_COMMUNITY_TestEdgeCases]]
+- 1 edge to [[_COMMUNITY_TestPatternMatching]]
+- 1 edge to [[_COMMUNITY_TestUserSessionManager]]
+- 1 edge to [[_COMMUNITY_TestMiddlewareSessionEnforcement]]
+- 1 edge to [[_COMMUNITY__make_token]]
+- 1 edge to [[_COMMUNITY_TestSecurityPolicyProtection]]
+- 1 edge to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_normalize_input]]
+- 1 edge to [[_COMMUNITY_CredentialInjectorConfig]]
+- 1 edge to [[_COMMUNITY_test_alert_dispatcher_retry.py]]
+- 1 edge to [[_COMMUNITY_drift_detector.py]]
+- 1 edge to [[_COMMUNITY_check_command]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[MiddlewareManager]] - degree 115, connects to 43 communities
-- [[MiddlewareResult]] - degree 20, connects to 7 communities
-- [[dot-process_request()]] - degree 15, connects to 2 communities
-- [[TestManageModulesEndpointAccuracy]] - degree 8, connects to 2 communities
-- [[dot-set_config()]] - degree 4, connects to 2 communities
+- [[middleware.py]] - degree 98, connects to 49 communities
+- [[MiddlewareManager]] - degree 115, connects to 41 communities
+- [[dot-__init__()_134]] - degree 42, connects to 27 communities
+- [[test_all_modules_enforce.py]] - degree 40, connects to 17 communities
+- [[run()_3]] - degree 36, connects to 17 communities

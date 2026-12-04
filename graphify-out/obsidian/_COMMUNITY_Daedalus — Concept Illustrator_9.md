@@ -1,24 +1,18 @@
 ---
 type: community
-members: 11
+members: 5
 ---
 
 # Daedalus — Concept Illustrator
 
-**Members:** 11 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_9]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Input Requirements_67]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Output Format_100]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Persona_51]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Quality Checklist_59]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Role_245]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[System Prompt_51]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[architecture.puml (PlantUML)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[diagramsREADME_7]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[flow.mmd (Mermaid)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[hermesskillsi-daedalusSKILL]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Daedalus — Concept Illustrator_9]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Purpose_73]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Related Skills_37]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[Usage_43]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[hermesskillsi-daedalusREADME]] - document - docker/config/hermes/skills/i-daedalus/README.md
 
 ## Live Query (requires Dataview plugin)
 

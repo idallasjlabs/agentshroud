@@ -1,20 +1,25 @@
 ---
-source_file: "gateway/security/git_guard.py"
+source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "Community 111"
-location: "L26"
+community: "test_mcp_proxy.py"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/test_mcp_proxypy
 ---
 
 # ThreatLevel
 
 ## Connections
-- [[Enum_26]] - `inherits` [EXTRACTED]
-- [[Threat levels for detected issues.]] - `rationale_for` [EXTRACTED]
-- [[git_guard.py]] - `contains` [EXTRACTED]
-- [[str_14]] - `inherits` [EXTRACTED]
+- [[dot-highest_threat()]] - `references` [EXTRACTED]
+- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[TestInjectionDetection]] - `uses` [INFERRED]
+- [[TestPIIDetection_1]] - `uses` [INFERRED]
+- [[TestThreatLevelCalc]] - `uses` [INFERRED]
+- [[Threat level classification.]] - `rationale_for` [EXTRACTED]
+- [[mcp_inspector.py]] - `contains` [EXTRACTED]
+- [[proxy__init__.py]] - `imports` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

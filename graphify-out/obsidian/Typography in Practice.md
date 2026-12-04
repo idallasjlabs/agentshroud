@@ -1,19 +1,19 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1961"
+community: "Typography in Practice"
 location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1961
+  - community/Typography_in_Practice
 ---
 
 # Typography in Practice
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Hierarchy]] - `contains` [EXTRACTED]
 - [[Readability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1961
+#graphify/document #graphify/EXTRACTED #community/Typography_in_Practice

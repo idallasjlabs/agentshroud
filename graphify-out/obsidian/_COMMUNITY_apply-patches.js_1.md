@@ -14,9 +14,9 @@ members: 12
 - [[Patch 2 Telegram Binding]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Patch 3 Telegram Bot Token (if $TELEGRAM_BOT_TOKEN is set)]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Patches Applied]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
-- [[Purpose_59]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
-- [[Related Notes_17]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
-- [[Usage_20]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Purpose_7]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Related Notes_7]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Usage_1]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Why Required]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[apply-patches.js_1]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[apply-patches.js]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[apply-patches.js]] - degree 2, connects to 1 community

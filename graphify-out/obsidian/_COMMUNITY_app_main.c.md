@@ -27,9 +27,9 @@ members: 41
 - [[audio_preinit()]] - code - firmware/voice-terminal/main/audio.c
 - [[audio_set_volume()]] - code - firmware/voice-terminal/main/audio.c
 - [[audio_volume_tick()]] - code - firmware/voice-terminal/main/audio.c
+- [[esp_err_t_3]] - code
 - [[esp_err_t_4]] - code
-- [[esp_err_t_5]] - code
-- [[esp_event_base_t_1]] - code
+- [[esp_event_base_t]] - code
 - [[face_emotion_t]] - code
 - [[lv_display_t]] - code
 - [[lv_obj_t]] - code

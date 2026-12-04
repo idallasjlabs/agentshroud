@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_147]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Related Skills_77]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[System Audit Documentation_1]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[Usage_87]] - document - docker/config/openclaw/skills/i-sad/README.md
-- [[openclawskillsi-sadREADME]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[Purpose_85]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Related Skills_49]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[System Audit Documentation_1]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Usage_55]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[hermesskillsi-sadREADME]] - document - docker/config/hermes/skills/i-sad/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/System_Audit_Documentation
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
+
+## Top bridge nodes
+- [[System Audit Documentation_1]] - degree 5, connects to 1 community

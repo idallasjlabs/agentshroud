@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Mnemosyne — Retention Engineer
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_7]] - document - .agents/skills/mnemosyne/README.md
-- [[Purpose_110]] - document - .agents/skills/mnemosyne/README.md
-- [[Related Skills_40]] - document - .agents/skills/mnemosyne/README.md
-- [[Usage_50]] - document - .agents/skills/mnemosyne/README.md
-- [[mnemosyneREADME]] - document - .agents/skills/mnemosyne/README.md
+- [[dot-opencodeagentsmnemosyne]] - document - .opencode/agents/mnemosyne.md
+- [[Input Requirements_45]] - document - .opencode/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_7]] - document - .opencode/agents/mnemosyne.md
+- [[Output Format_53]] - document - .opencode/agents/mnemosyne.md
+- [[Persona_45]] - document - .opencode/agents/mnemosyne.md
+- [[Quality Checklist_45]] - document - .opencode/agents/mnemosyne.md
+- [[Role_90]] - document - .opencode/agents/mnemosyne.md
+- [[System Prompt_45]] - document - .opencode/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

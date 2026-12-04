@@ -1,20 +1,22 @@
 ---
-source_file: "gateway/tests/test_mcp_permissions.py"
+source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "Community 1873"
-location: "L392"
+community: "SessionManager"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1873
+  - community/SessionManager
 ---
 
 # TestRateLimiting
 
 ## Connections
-- [[.test_no_limit_always_allowed()]] - `method` [EXTRACTED]
-- [[.test_rate_limit_enforced()_2]] - `method` [EXTRACTED]
-- [[.test_rate_limit_per_agent()]] - `method` [EXTRACTED]
-- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
+- [[dot-test_different_ips_not_rate_limited()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_exceeded()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_resets_after_window()]] - `method` [EXTRACTED]
+- [[RateLimitExceeded]] - `uses` [INFERRED]
+- [[SessionManager]] - `uses` [INFERRED]
+- [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1873
+#graphify/code #graphify/EXTRACTED #community/SessionManager

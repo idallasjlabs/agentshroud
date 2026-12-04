@@ -1,23 +1,17 @@
 ---
-source_file: ".github/agents/i-browser.agent.md"
+source_file: ".agents/agents/graphify.md"
 type: "document"
-community: "Community 325"
-location: "L60"
+community: "What You Must Do When Invoked"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
-- [[Click Element_6]] - `contains` [EXTRACTED]
-- [[Extract Data_6]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - `contains` [EXTRACTED]
-- [[Fill Form_5]] - `contains` [EXTRACTED]
-- [[Navigate to URL_6]] - `contains` [EXTRACTED]
-- [[Take Screenshot_6]] - `contains` [EXTRACTED]
+- [[graphify_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_325
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

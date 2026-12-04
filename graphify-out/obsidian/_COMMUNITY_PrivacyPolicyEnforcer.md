@@ -8,14 +8,14 @@ members: 66
 **Members:** 66 nodes
 
 ## Members
-- [[dot-__init__()_12]] - code - gateway/security/privacy_policy.py
+- [[dot-__init__()_205]] - code - gateway/security/privacy_policy.py
 - [[dot-_get_role_value()]] - code - gateway/security/privacy_policy.py
 - [[dot-_user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
 - [[dot-contains_private_data()]] - code - gateway/security/privacy_policy.py
 - [[dot-default()]] - code - gateway/security/privacy_policy.py
-- [[dot-filter_response()_1]] - code - gateway/security/privacy_policy.py
-- [[dot-from_dict()_1]] - code - gateway/security/privacy_policy.py
-- [[dot-from_dict()_2]] - code - gateway/security/privacy_policy.py
+- [[dot-filter_response()_2]] - code - gateway/security/privacy_policy.py
+- [[dot-from_dict()_10]] - code - gateway/security/privacy_policy.py
+- [[dot-from_dict()_11]] - code - gateway/security/privacy_policy.py
 - [[dot-is_service_allowed()]] - code - gateway/security/privacy_policy.py
 - [[dot-should_alert()]] - code - gateway/security/privacy_policy.py
 - [[dot-should_audit()]] - code - gateway/security/privacy_policy.py
@@ -44,7 +44,7 @@ members: 66
 - [[dot-test_should_not_alert_owner()]] - code - gateway/tests/test_privacy_policy.py
 - [[dot-test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
 - [[dot-test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
-- [[Enum_7]] - code
+- [[Enum_32]] - code
 - [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
 - [[Parse from a YAMLdict representation. Example YAML privacy services gmail…]] - rationale - gateway/security/privacy_policy.py
 - [[Privacy Policy Enforcer (v0.9.0 Tranche 2) Admin-defined configuration…]] - rationale - gateway/security/privacy_policy.py
@@ -66,13 +66,13 @@ members: 66
 - [[TestResponseFiltering]] - code - gateway/tests/test_privacy_policy.py
 - [[TestServiceAccessControl]] - code - gateway/tests/test_privacy_policy.py
 - [[Tests for gatewaysecurityprivacy_policy.py — V9-T2 Privacy policy…]] - rationale - gateway/tests/test_privacy_policy.py
-- [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
+- [[_make_rbac()_1]] - code - gateway/tests/test_privacy_policy.py
 - [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
-- [[enforcer()]] - code - gateway/tests/test_privacy_policy.py
-- [[fixture_13]] - code
+- [[enforcer()_3]] - code - gateway/tests/test_privacy_policy.py
+- [[fixture_128]] - code
 - [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
-- [[rbac()]] - code - gateway/tests/test_privacy_policy.py
-- [[str_4]] - code
+- [[rbac()_6]] - code - gateway/tests/test_privacy_policy.py
+- [[str_17]] - code
 - [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
 
 ## Live Query (requires Dataview plugin)
@@ -90,7 +90,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[test_privacy_policy.py]] - degree 18, connects to 2 communities
-- [[_make_rbac()]] - degree 8, connects to 2 communities
+- [[_make_rbac()_1]] - degree 8, connects to 2 communities
 - [[dot-default()]] - degree 7, connects to 2 communities
 - [[PrivacyPolicyEnforcer]] - degree 23, connects to 1 community
 - [[PrivacyPolicy]] - degree 13, connects to 1 community

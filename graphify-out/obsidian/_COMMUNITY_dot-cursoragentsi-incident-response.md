@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-incident-response]] - document - .cursor/agents/i-incident-response.md
-- [[Skill incident-response_4]] - document - .cursor/agents/i-incident-response.md
+- [[Skill incident-response_2]] - document - .cursor/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

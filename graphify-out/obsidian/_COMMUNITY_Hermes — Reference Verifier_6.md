@@ -10,12 +10,12 @@ members: 8
 ## Members
 - [[dot-opencodeagentshermes]] - document - .opencode/agents/hermes.md
 - [[Hermes — Reference Verifier_6]] - document - .opencode/agents/hermes.md
-- [[Input Requirements_47]] - document - .opencode/agents/hermes.md
-- [[Output Format_62]] - document - .opencode/agents/hermes.md
-- [[Persona_41]] - document - .opencode/agents/hermes.md
-- [[Quality Checklist_47]] - document - .opencode/agents/hermes.md
-- [[Role_113]] - document - .opencode/agents/hermes.md
-- [[System Prompt_41]] - document - .opencode/agents/hermes.md
+- [[Input Requirements_44]] - document - .opencode/agents/hermes.md
+- [[Output Format_52]] - document - .opencode/agents/hermes.md
+- [[Persona_44]] - document - .opencode/agents/hermes.md
+- [[Quality Checklist_44]] - document - .opencode/agents/hermes.md
+- [[Role_89]] - document - .opencode/agents/hermes.md
+- [[System Prompt_44]] - document - .opencode/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

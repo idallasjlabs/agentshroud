@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[API key]] - document - skills/openclaw/openai-whisper-api/SKILL.md
 - [[OpenAI Whisper API (curl)]] - document - skills/openclaw/openai-whisper-api/SKILL.md
-- [[Quick start_4]] - document - skills/openclaw/openai-whisper-api/SKILL.md
+- [[Quick start_5]] - document - skills/openclaw/openai-whisper-api/SKILL.md
 - [[Useful flags_1]] - document - skills/openclaw/openai-whisper-api/SKILL.md
 - [[openai-whisper-apiSKILL]] - document - skills/openclaw/openai-whisper-api/SKILL.md
 

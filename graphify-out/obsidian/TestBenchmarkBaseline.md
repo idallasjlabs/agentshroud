@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "Community 0"
+community: "PIIConfig"
 location: "L352"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # TestBenchmarkBaseline
 
 ## Connections
-- [[.pipeline()]] - `method` [EXTRACTED]
-- [[.test_write_baseline_json()]] - `method` [EXTRACTED]
+- [[dot-pipeline()]] - `method` [EXTRACTED]
+- [[dot-test_write_baseline_json()]] - `method` [EXTRACTED]
 - [[Collect and write benchmark baselines to .benchmarksbaseline-v1.0.0.json.]] - `rationale_for` [EXTRACTED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
@@ -22,4 +22,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/PIIConfig

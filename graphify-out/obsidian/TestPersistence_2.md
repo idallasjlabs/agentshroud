@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "Community 0"
+community: "ingest_api/config.py"
 location: "L317"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/ingest_api/configpy
 ---
 
 # TestPersistence
 
 ## Connections
-- [[.test_restart_recovery_preserves_timeout_action()]] - `method` [EXTRACTED]
-- [[.test_restore_pending_items()]] - `method` [EXTRACTED]
+- [[dot-test_restart_recovery_preserves_timeout_action()]] - `method` [EXTRACTED]
+- [[dot-test_restore_pending_items()]] - `method` [EXTRACTED]
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[ApprovalStore]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
@@ -22,4 +22,4 @@ tags:
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

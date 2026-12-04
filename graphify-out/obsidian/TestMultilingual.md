@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 81"
+community: "normalize_input"
 location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/normalize_input
 ---
 
 # TestMultilingual
 
 ## Connections
-- [[.test_multilingual_detection_rate()]] - `method` [EXTRACTED]
+- [[dot-test_multilingual_detection_rate()]] - `method` [EXTRACTED]
 - [[HeuristicClassifier]] - `uses` [INFERRED]
 - [[Multilingual injection variants.]] - `rationale_for` [EXTRACTED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/normalize_input

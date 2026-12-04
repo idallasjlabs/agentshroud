@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Community 1115"
-location: "L136"
+community: "Athena — Knowledge Distiller"
+location: "L132"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1115
+  - community/Athena__Knowledge_Distiller
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[description of what this does_3]] - `contains` [EXTRACTED]
+- [[description of what this does_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1115
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

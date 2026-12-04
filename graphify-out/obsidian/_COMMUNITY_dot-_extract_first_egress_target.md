@@ -44,7 +44,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 3 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 
 ## Top bridge nodes
 - [[dot-_extract_first_egress_target()]] - degree 25, connects to 2 communities

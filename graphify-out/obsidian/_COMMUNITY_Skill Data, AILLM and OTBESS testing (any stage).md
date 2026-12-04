@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[Owned testing types_1]] - document - .agents/skills/i-data-ai-ot/SKILL.md
 - [[Skill Data, AILLM and OTBESS testing (any stage)]] - document - .agents/skills/i-data-ai-ot/SKILL.md
-- [[Steps_1]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[Steps_2]] - document - .agents/skills/i-data-ai-ot/SKILL.md
 - [[i-data-ai-otSKILL]] - document - .agents/skills/i-data-ai-ot/SKILL.md
 
 ## Live Query (requires Dataview plugin)

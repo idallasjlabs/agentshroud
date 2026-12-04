@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Mnemosyne — Retention Engineer
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Input Requirements_64]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Mnemosyne — Retention Engineer_10]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Output Format_94]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Persona_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Quality Checklist_56]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[Role_224]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[System Prompt_48]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
-- [[hermesskillsi-mnemosyneSKILL]] - document - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_10]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Purpose_104]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Related Skills_68]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[Usage_74]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
+- [[openclawskillsi-mnemosyneREADME]] - document - docker/config/openclaw/skills/i-mnemosyne/README.md
 
 ## Live Query (requires Dataview plugin)
 

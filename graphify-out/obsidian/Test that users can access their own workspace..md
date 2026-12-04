@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 668"
+community: "TestMiddlewareSessionEnforcement"
 location: "L450"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_668
+  - community/TestMiddlewareSessionEnforcement
 ---
 
 # Test that users can access their own workspace.
 
 ## Connections
-- [[.test_middleware_own_workspace_allowed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_middleware_own_workspace_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_668
+#graphify/rationale #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement

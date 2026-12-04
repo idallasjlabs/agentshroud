@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 457"
+community: "KeyRotationManager"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/KeyRotationManager
 ---
 
 # Validate a credential. Returns: tuple: (is_valid, message)
 
 ## Connections
-- [[.validate()]] - `rationale_for` [EXTRACTED]
+- [[dot-validate()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_457
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

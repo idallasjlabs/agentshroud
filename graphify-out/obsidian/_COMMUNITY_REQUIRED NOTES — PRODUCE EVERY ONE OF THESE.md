@@ -12,7 +12,7 @@ members: 31
 - [[Linking]] - document - docker/config/hermes/skills/i-sav/SKILL.md
 - [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT]] - document - docker/config/hermes/skills/i-sav/SKILL.md
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[OUTPUT FORMAT_70]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[OUTPUT FORMAT_63]] - document - docker/config/hermes/skills/i-sav/SKILL.md
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]] - document - docker/config/hermes/skills/i-sav/SKILL.md
 - [[System Audit Vault (Obsidian)]] - document - docker/config/hermes/skills/i-sav/SKILL.md
 - [[Tags]] - document - docker/config/hermes/skills/i-sav/SKILL.md

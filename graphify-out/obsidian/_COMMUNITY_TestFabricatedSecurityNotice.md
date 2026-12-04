@@ -1,18 +1,17 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # TestFabricatedSecurityNotice
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[dot-_has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
-- [[dot-setup_method()_31]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
-- [[dot-test_case_insensitive()_3]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_case_insensitive()_2]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
@@ -49,4 +48,3 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[TestFabricatedSecurityNotice]] - degree 19, connects to 1 community
-- [[dot-setup_method()_31]] - degree 2, connects to 1 community

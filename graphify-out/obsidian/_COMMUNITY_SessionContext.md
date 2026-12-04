@@ -27,7 +27,7 @@ members: 22
 - [[Normalize query for repeated query detection.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Score agent response for potential leaks.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Score message based on disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[SessionContext_1]] - code - gateway/security/multi_turn_tracker.py
+- [[SessionContext]] - code - gateway/security/multi_turn_tracker.py
 - [[Track a message and response pair for disclosure analysis. Args session_id…]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Trigger alert callbacks.]] - rationale - gateway/security/multi_turn_tracker.py
 
@@ -45,6 +45,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[dot-_add_disclosure_event()]] - degree 8, connects to 2 communities
 - [[dot-_trigger_alert()]] - degree 5, connects to 2 communities
-- [[SessionContext_1]] - degree 10, connects to 1 community
+- [[SessionContext]] - degree 10, connects to 1 community
 - [[dot-_analyze_user_message()]] - degree 7, connects to 1 community
 - [[dot-track_message()]] - degree 7, connects to 1 community

@@ -9,7 +9,7 @@ members: 16
 
 ## Members
 - [[0. Identity, timeline, and environment reality (discovered, not assumed)]] - document - reports/upgrade-2026-09-21.md
-- [[1. Summary line_2]] - document - reports/upgrade-2026-09-21.md
+- [[1. Summary line_9]] - document - reports/upgrade-2026-09-21.md
 - [[10. Verification evidence]] - document - reports/upgrade-2026-09-21.md
 - [[11. Rollback instructions]] - document - reports/upgrade-2026-09-21.md
 - [[12. Time spent]] - document - reports/upgrade-2026-09-21.md

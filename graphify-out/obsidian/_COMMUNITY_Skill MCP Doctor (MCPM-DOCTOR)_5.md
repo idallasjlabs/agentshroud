@@ -21,11 +21,11 @@ members: 19
 - [[Issue GitHub MCP authentication failed_5]] - document - .github/agents/i-mcpm-doctor.agent.md
 - [[Issue npx not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
 - [[Issue uvx not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Output Format_108]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Related Skills_132]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Role_260]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Output Format_87]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Related Skills_109]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Role_211]] - document - .github/agents/i-mcpm-doctor.agent.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[When to Invoke_21]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[When to Invoke_20]] - document - .github/agents/i-mcpm-doctor.agent.md
 - [[i-mcpm-doctor.agent]] - document - .github/agents/i-mcpm-doctor.agent.md
 
 ## Live Query (requires Dataview plugin)

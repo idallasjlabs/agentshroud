@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[1. Schema Validation_2]] - document - .github/agents/i-data.agent.md
-- [[2. Partition Coverage_2]] - document - .github/agents/i-data.agent.md
-- [[3. Data Quality Checks_2]] - document - .github/agents/i-data.agent.md
-- [[4. Cross-Site Comparison_2]] - document - .github/agents/i-data.agent.md
-- [[Critical Cost Control_2]] - document - .github/agents/i-data.agent.md
-- [[Role_70]] - document - .github/agents/i-data.agent.md
-- [[Skill Data Validation (DATA-VAL)_2]] - document - .github/agents/i-data.agent.md
-- [[Test Data Validation Pattern_2]] - document - .github/agents/i-data.agent.md
-- [[Validation Layers_2]] - document - .github/agents/i-data.agent.md
-- [[i-data.agent]] - document - .github/agents/i-data.agent.md
+- [[dot-cursoragentsi-data]] - document - .cursor/agents/i-data.md
+- [[1. Schema Validation_2]] - document - .cursor/agents/i-data.md
+- [[2. Partition Coverage_2]] - document - .cursor/agents/i-data.md
+- [[3. Data Quality Checks_2]] - document - .cursor/agents/i-data.md
+- [[4. Cross-Site Comparison_2]] - document - .cursor/agents/i-data.md
+- [[Critical Cost Control_2]] - document - .cursor/agents/i-data.md
+- [[Role_32]] - document - .cursor/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)_2]] - document - .cursor/agents/i-data.md
+- [[Test Data Validation Pattern_2]] - document - .cursor/agents/i-data.md
+- [[Validation Layers_2]] - document - .cursor/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 

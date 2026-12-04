@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_6]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Coverage Types_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Episode Closing_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Exam Weight Integration_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Gleim Unit Mapping_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Input Requirements_54]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Mandatory Acronym Expansion_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Output Format_88]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Persona_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Quality Checklist_52]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Role_175]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[System Prompt_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template_18]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[openclawskillsi-atlasSKILL]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[dot-cursoragentsatlas]] - document - .cursor/agents/atlas.md
+- [[Atlas — Curriculum Architect_6]] - document - .cursor/agents/atlas.md
+- [[CPA Curriculum Frontmatter Addition_3]] - document - .cursor/agents/atlas.md
+- [[Coverage Types_3]] - document - .cursor/agents/atlas.md
+- [[Episode Closing_3]] - document - .cursor/agents/atlas.md
+- [[Exam Weight Integration_3]] - document - .cursor/agents/atlas.md
+- [[Gleim Unit Mapping_3]] - document - .cursor/agents/atlas.md
+- [[Input Requirements_67]] - document - .cursor/agents/atlas.md
+- [[Mandatory Acronym Expansion_3]] - document - .cursor/agents/atlas.md
+- [[OKE Channel — CPA Exam Context_3]] - document - .cursor/agents/atlas.md
+- [[Output Format_100]] - document - .cursor/agents/atlas.md
+- [[Persona_59]] - document - .cursor/agents/atlas.md
+- [[Quality Checklist_59]] - document - .cursor/agents/atlas.md
+- [[Role_231]] - document - .cursor/agents/atlas.md
+- [[System Prompt_59]] - document - .cursor/agents/atlas.md
+- [[User Prompt Template_27]] - document - .cursor/agents/atlas.md
+- [[User Prompt Template — OKE Channel_3]] - document - .cursor/agents/atlas.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +32,3 @@ members: 17
 TABLE source_file, type FROM #community/Atlas__Curriculum_Architect
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Atlas — Curriculum Architect_6]] - degree 11, connects to 1 community

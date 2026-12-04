@@ -33,8 +33,8 @@ members: 28
 - [[Tests for POST credentialsop-proxy endpoint (P2 credential isolation).]] - rationale - gateway/tests/test_op_proxy.py
 - [[The vault has no item literally titled Brave Search API Key — the real item…]] - rationale - gateway/tests/test_op_proxy.py
 - [[_is_op_reference_allowed()]] - code - gateway/ingest_api/main.py
-- [[client()_16]] - code - gateway/tests/test_op_proxy.py
-- [[fixture_112]] - code
+- [[client()_15]] - code - gateway/tests/test_op_proxy.py
+- [[fixture_91]] - code
 - [[test_op_proxy.py]] - code - gateway/tests/test_op_proxy.py
 
 ## Live Query (requires Dataview plugin)
@@ -45,10 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
+- [[test_op_proxy.py]] - degree 8, connects to 2 communities
 - [[_is_op_reference_allowed()]] - degree 13, connects to 1 community
-- [[test_op_proxy.py]] - degree 8, connects to 1 community
-- [[client()_16]] - degree 3, connects to 1 community
+- [[client()_15]] - degree 3, connects to 1 community
 - [[dot-test_requires_auth()_2]] - degree 3, connects to 1 community

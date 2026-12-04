@@ -1,11 +1,11 @@
 ---
 type: community
-members: 92
+members: 93
 ---
 
 # PipelineAction
 
-**Members:** 92 nodes
+**Members:** 93 nodes
 
 ## Members
 - [[dot-test_agent_isolation_module()]] - code - gateway/tests/test_security_audit.py
@@ -14,32 +14,32 @@ members: 92
 - [[dot-test_clamav_parse_infected()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_parse_clean_output()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_parse_empty_output()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_parse_has_timestamp()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_parse_empty_output()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_parse_has_timestamp()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_parse_infected_files_details()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_parse_infected_output()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_parse_scanner_name()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_parse_scanner_name()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_parse_signatures()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_run_not_found()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_security_toolchain_clamav()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_security_toolchain_wazuh()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_summary_clean()_3]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_summary_error()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_summary_clean()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_summary_error()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_summary_infected()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_update_db_not_found()]] - code - gateway/tests/test_security_toolchain.py
-- [[Any_30]] - code
+- [[Any_6]] - code
 - [[Build a minimal SecurityPipeline with passthrough PII + optional clamav.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[ClamAV scan_bytes returns error → fail-open CRITICAL log, FORWARD.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[Clean base64 payload → FORWARD.]] - rationale - gateway/tests/test_clamav_pipeline.py
-- [[Enum_22]] - code
-- [[Generate a summary dict suitable for the health report. Args report Parsed…_1]] - rationale - gateway/security/clamav_scanner.py
+- [[Enum_1]] - code
+- [[Generate a summary dict suitable for the health report. Args report Parsed…]] - rationale - gateway/security/clamav_scanner.py
 - [[Malware-infected base64 payload → BLOCK with signature in block_reason.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[No clamav_scanner configured → step skipped, no error.]] - rationale - gateway/tests/test_clamav_pipeline.py
 - [[Parse clamscan output into structured results. Args output Raw stdout from…]] - rationale - gateway/security/clamav_scanner.py
-- [[Path_33]] - code
+- [[Path_3]] - code
 - [[PipelineAction]] - code - gateway/proxy/pipeline.py
 - [[Run ClamAV scan and return parsed results. Args target Directory or file to…]] - rationale - gateway/security/clamav_scanner.py
 - [[Save a ClamAV report to the log directory.]] - rationale - gateway/security/clamav_scanner.py
@@ -62,21 +62,22 @@ members: 92
 - [[_passthrough()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[_run_capture()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[_timeout_wait_for()]] - code - gateway/tests/test_clamav_pipeline.py
-- [[asyncio_30]] - code
-- [[clamav_scanner.py_2]] - code - gateway/security/clamav_scanner.py
+- [[asyncio_10]] - code
+- [[clamav_scanner.py]] - code - gateway/security/clamav_scanner.py
 - [[clamd_available()]] - code - gateway/security/clamav_scanner.py
 - [[clamd_sock_path()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - rationale - gateway/security/clamav_scanner.py
-- [[fake_run()_3]] - code - gateway/tests/test_clamav_pipeline.py
-- [[fixture_56]] - code
-- [[generate_summary()_2]] - code - gateway/security/clamav_scanner.py
-- [[parametrize_12]] - code
+- [[fake_run()]] - code - gateway/tests/test_clamav_pipeline.py
+- [[fixture_12]] - code
+- [[generate_summary()]] - code - gateway/security/clamav_scanner.py
+- [[parametrize_3]] - code
 - [[parse_clamscan_output()]] - code - gateway/security/clamav_scanner.py
+- [[pipeline.py]] - code - gateway/proxy/pipeline.py
 - [[preferred_scan_binary()]] - code - gateway/security/clamav_scanner.py
 - [[run_clamscan()]] - code - gateway/security/clamav_scanner.py
-- [[save_report()_1]] - code - gateway/security/clamav_scanner.py
+- [[save_report()]] - code - gateway/security/clamav_scanner.py
 - [[scan_bytes()]] - code - gateway/security/clamav_scanner.py
-- [[str_11]] - code
+- [[str]] - code
 - [[test_apt_repo_signatures_are_verified()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[test_clamav_comes_from_proposed_updates_and_nothing_else_does()]] - code - gateway/tests/test_clamav_pipeline.py
 - [[test_clamav_pipeline.py]] - code - gateway/tests/test_clamav_pipeline.py
@@ -109,26 +110,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 13 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 8 edges to [[_COMMUNITY_SecurityPipeline]]
 - 8 edges to [[_COMMUNITY_test_security_toolchain.py]]
 - 7 edges to [[_COMMUNITY_AsyncMock]]
-- 7 edges to [[_COMMUNITY_SecurityPipeline]]
-- 6 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 4 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 4 edges to [[_COMMUNITY_ResourceGuard]]
+- 5 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 5 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 4 edges to [[_COMMUNITY_test_security_audit.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_test_telegram_pipeline.py]]
+- 3 edges to [[_COMMUNITY_TestOutboundInfoFilter]]
+- 3 edges to [[_COMMUNITY_AuditChain]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 3 edges to [[_COMMUNITY_run_trivy_scan]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_telegram_pipeline.py]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
 - 2 edges to [[_COMMUNITY_NetworkValidator]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_TrustLevel]]
+- 2 edges to [[_COMMUNITY_WebProxy]]
 - 1 edge to [[_COMMUNITY_AgentRegistry]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 - 1 edge to [[_COMMUNITY_dot-_relay]]
-- 1 edge to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_test_canary.py]]
+- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
+- 1 edge to [[_COMMUNITY_test_redteam_probes.py]]
 
 ## Top bridge nodes
-- [[PipelineAction]] - degree 35, connects to 5 communities
-- [[clamav_scanner.py_2]] - degree 13, connects to 4 communities
+- [[pipeline.py]] - degree 28, connects to 17 communities
+- [[PipelineAction]] - degree 35, connects to 6 communities
+- [[clamav_scanner.py]] - degree 13, connects to 4 communities
 - [[run_clamscan()]] - degree 11, connects to 4 communities
 - [[TestContainerSecurity]] - degree 14, connects to 3 communities
-- [[test_clamav_pipeline.py]] - degree 34, connects to 2 communities

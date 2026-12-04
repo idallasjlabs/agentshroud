@@ -9,7 +9,7 @@ members: 15
 
 ## Members
 - [[_svc_container()]] - code - scripts/post-deploy-check.sh
-- [[check()_16]] - code - scripts/post-deploy-check.sh
+- [[check()_17]] - code - scripts/post-deploy-check.sh
 - [[deployment-mode.sh]] - code - scripts/lib/deployment-mode.sh
 - [[deployment-mode.sh script]] - code - scripts/lib/deployment-mode.sh
 - [[deployment_edge_funnel_enabled()]] - code - scripts/lib/deployment-mode.sh

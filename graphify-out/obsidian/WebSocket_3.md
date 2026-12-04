@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/ApprovalRequest
 ---
 
 # WebSocket
 
 ## Connections
-- [[.connect()_2]] - `references` [EXTRACTED]
-- [[.disconnect()_1]] - `references` [EXTRACTED]
+- [[dot-connect()]] - `references` [EXTRACTED]
+- [[dot-disconnect()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

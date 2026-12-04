@@ -10,7 +10,7 @@ members: 20
 ## Members
 - [[dot-test_convenience_function()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_custom_config()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[dot-test_default_config()_6]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_default_config()_8]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_performance_with_large_content()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_realistic_web_scraping_result()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Configuration for tool result markdown sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
@@ -18,7 +18,7 @@ members: 20
 - [[Integration tests for the sanitizer.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test ToolResultSanitizerConfig.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test custom configuration.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test default configuration values._4]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test default configuration values._5]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test performance with large content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test sanitizing a realistic web scraping result.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test the convenience sanitize_tool_result function.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
@@ -39,12 +39,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_ToolResultSanitizer]]
 - 3 edges to [[_COMMUNITY_TestToolResultSanitizer]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_dot-setup_method]]
 
 ## Top bridge nodes
-- [[ToolResultSanitizerConfig]] - degree 17, connects to 5 communities
+- [[ToolResultSanitizerConfig]] - degree 17, connects to 4 communities
 - [[test_tool_result_sanitizer_enhanced.py]] - degree 7, connects to 2 communities
 - [[tool_result_sanitizer_enhanced.py]] - degree 5, connects to 2 communities
 - [[TestIntegration_1]] - degree 6, connects to 1 community

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 92"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/serverpy
 ---
 
-# websocket
+# WebSocket
 
 ## Connections
-- [[soc_websocket()]] - `references` [EXTRACTED]
+- [[_keepalive()]] - `references` [EXTRACTED]
+- [[_send_state()]] - `references` [EXTRACTED]
+- [[voice_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/serverpy

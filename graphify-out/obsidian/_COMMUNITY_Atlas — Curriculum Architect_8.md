@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_9]] - document - .agents/skills/atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Coverage Types_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Episode Closing_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Exam Weight Integration_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Gleim Unit Mapping_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Input Requirements_78]] - document - .agents/skills/atlas/SKILL.md
-- [[Mandatory Acronym Expansion_6]] - document - .agents/skills/atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Output Format_120]] - document - .agents/skills/atlas/SKILL.md
-- [[Persona_62]] - document - .agents/skills/atlas/SKILL.md
-- [[Quality Checklist_70]] - document - .agents/skills/atlas/SKILL.md
-- [[Role_287]] - document - .agents/skills/atlas/SKILL.md
-- [[System Prompt_62]] - document - .agents/skills/atlas/SKILL.md
-- [[User Prompt Template_30]] - document - .agents/skills/atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_6]] - document - .agents/skills/atlas/SKILL.md
-- [[atlasSKILL]] - document - .agents/skills/atlas/SKILL.md
+- [[Atlas — Curriculum Architect_8]] - document - .github/agents/i-atlas.agent.md
+- [[CPA Curriculum Frontmatter Addition_5]] - document - .github/agents/i-atlas.agent.md
+- [[Coverage Types_5]] - document - .github/agents/i-atlas.agent.md
+- [[Episode Closing_5]] - document - .github/agents/i-atlas.agent.md
+- [[Exam Weight Integration_5]] - document - .github/agents/i-atlas.agent.md
+- [[Gleim Unit Mapping_5]] - document - .github/agents/i-atlas.agent.md
+- [[Input Requirements_69]] - document - .github/agents/i-atlas.agent.md
+- [[Mandatory Acronym Expansion_5]] - document - .github/agents/i-atlas.agent.md
+- [[OKE Channel — CPA Exam Context_5]] - document - .github/agents/i-atlas.agent.md
+- [[Output Format_102]] - document - .github/agents/i-atlas.agent.md
+- [[Persona_61]] - document - .github/agents/i-atlas.agent.md
+- [[Quality Checklist_61]] - document - .github/agents/i-atlas.agent.md
+- [[Role_236]] - document - .github/agents/i-atlas.agent.md
+- [[System Prompt_61]] - document - .github/agents/i-atlas.agent.md
+- [[User Prompt Template_29]] - document - .github/agents/i-atlas.agent.md
+- [[User Prompt Template — OKE Channel_5]] - document - .github/agents/i-atlas.agent.md
+- [[i-atlas.agent]] - document - .github/agents/i-atlas.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -9,13 +9,13 @@ members: 24
 
 ## Members
 - [[dot-cursoragentsi-odev]] - document - .cursor/agents/i-odev.md
-- [[Guardrails_33]] - document - .cursor/agents/i-odev.md
-- [[Invocation_17]] - document - .cursor/agents/i-odev.md
+- [[Guardrails_19]] - document - .cursor/agents/i-odev.md
+- [[Invocation_10]] - document - .cursor/agents/i-odev.md
 - [[Jira ticket — every development batch gets one_9]] - document - .cursor/agents/i-odev.md
 - [[Mode A — Single task_9]] - document - .cursor/agents/i-odev.md
 - [[Mode B — Comprehensive review sweep_11]] - document - .cursor/agents/i-odev.md
 - [[Reviewers and fixer available to you_9]] - document - .cursor/agents/i-odev.md
-- [[Role_214]] - document - .cursor/agents/i-odev.md
+- [[Role_164]] - document - .cursor/agents/i-odev.md
 - [[Skill OpenClaw Dev Workflow (ODEV)_4]] - document - .cursor/agents/i-odev.md
 - [[Step 1 — Sync and confirm clean state_9]] - document - .cursor/agents/i-odev.md
 - [[Step 10 — Notify the owner_9]] - document - .cursor/agents/i-odev.md

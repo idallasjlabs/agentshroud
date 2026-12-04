@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "rationale"
-community: "Community 126"
+community: "SecureBrowser"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/SecureBrowser
 ---
 
 # Validate URL against allowlist/blocklist Security: This is the primary URL…
 
 ## Connections
-- [[._validate_url()]] - `rationale_for` [EXTRACTED]
+- [[dot-_validate_url()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_126
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

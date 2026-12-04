@@ -15,17 +15,17 @@ members: 20
 - [[5. Update the Module Matrix]] - document - docs/claude-security-audit-prompt.md
 - [[Additional Security Components]] - document - docs/claude-security-audit-prompt.md
 - [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - document - docs/claude-security-audit-prompt.md
-- [[Architecture_9]] - document - docs/claude-security-audit-prompt.md
+- [[Architecture_8]] - document - docs/claude-security-audit-prompt.md
 - [[Collaborator Access Control Tests]] - document - docs/claude-security-audit-prompt.md
 - [[Context for Claude]] - document - docs/claude-security-audit-prompt.md
 - [[Fixed Findings]] - document - docs/claude-security-audit-prompt.md
 - [[Key Files to Review]] - document - docs/claude-security-audit-prompt.md
 - [[Known Findings (Blue Team Assessment + Steve Hay's Review)]] - document - docs/claude-security-audit-prompt.md
 - [[Open Findings]] - document - docs/claude-security-audit-prompt.md
-- [[Output Format_77]] - document - docs/claude-security-audit-prompt.md
+- [[Output Format_78]] - document - docs/claude-security-audit-prompt.md
 - [[Steve Hay's Specific Findings]] - document - docs/claude-security-audit-prompt.md
 - [[The 34 Security Modules]] - document - docs/claude-security-audit-prompt.md
-- [[What is AgentShroud_3]] - document - docs/claude-security-audit-prompt.md
+- [[What is AgentShroud_4]] - document - docs/claude-security-audit-prompt.md
 - [[Your Tasks]] - document - docs/claude-security-audit-prompt.md
 - [[claude-security-audit-prompt]] - document - docs/claude-security-audit-prompt.md
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "Community 272"
+community: "AuditChain"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/AuditChain
 ---
 
 # The in-memory window must be bounded; full history lives in SQLite.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditChainBounded]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_272
+#graphify/rationale #graphify/EXTRACTED #community/AuditChain

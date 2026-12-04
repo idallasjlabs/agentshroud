@@ -8,14 +8,14 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-__init__()_199]] - code - gateway/security/audit_store.py
+- [[dot-__init__()_181]] - code - gateway/security/audit_store.py
 - [[dot-_generate_event_id()]] - code - gateway/security/audit_store.py
 - [[dot-compute_content_hash()]] - code - gateway/security/audit_store.py
 - [[dot-compute_entry_hash()]] - code - gateway/security/audit_store.py
 - [[dot-test_content_hash()]] - code - gateway/tests/test_audit_export.py
 - [[dot-test_entry_hash_chain()]] - code - gateway/tests/test_audit_export.py
 - [[dot-test_event_creation()]] - code - gateway/tests/test_audit_export.py
-- [[dot-to_dict()_12]] - code - gateway/security/audit_store.py
+- [[dot-to_dict()_9]] - code - gateway/security/audit_store.py
 - [[AuditEvent]] - code - gateway/security/audit_store.py
 - [[Compute SHA-256 hash of event content (excluding hashes).]] - rationale - gateway/security/audit_store.py
 - [[Compute entry hash including previous hash (chain).]] - rationale - gateway/security/audit_store.py
@@ -43,10 +43,10 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_AuditStore]]
 - 3 edges to [[_COMMUNITY_dot-test_concurrent_log_event_two_connections_keeps_linear_chain]]
 - 2 edges to [[_COMMUNITY_AuditExportConfig]]
-- 2 edges to [[_COMMUNITY_asyncio_6]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
+- 2 edges to [[_COMMUNITY_asyncio_5]]
+- 2 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
 - 1 edge to [[_COMMUNITY_TestAuditStore]]
-- 1 edge to [[_COMMUNITY_aiosqlite]]
+- 1 edge to [[_COMMUNITY_test_edge_pipeline.py]]
 
 ## Top bridge nodes
 - [[test_audit_export.py]] - degree 14, connects to 6 communities

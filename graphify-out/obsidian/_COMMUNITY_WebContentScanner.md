@@ -1,22 +1,23 @@
 ---
 type: community
-members: 51
+members: 59
 ---
 
 # WebContentScanner
 
-**Members:** 51 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[dot-__init__()_134]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-__init__()_114]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-_scan_encoded_payloads()]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-_scan_hidden_content()]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-_scan_pii()]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-_scan_prompt_injection()]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-_scan_xml_dtd()]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-_scan_zero_width()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-_triage()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-flagged()_2]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-scan()_4]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-scan()_2]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_case_insensitive()_1]] - code - gateway/tests/test_xml_dtd_control.py
@@ -27,9 +28,12 @@ members: 51
 - [[dot-test_external_dtd_reference_detected()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_finding_severity_is_critical()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_json_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[dot-test_libxml2_dtd_uaf_classifies_as_xxe_not_dos()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_plain_html_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_plain_xml_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[dot-test_unrelated_classes_unchanged()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_web_proxy_blocks_on_dangerous_xml()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[dot-test_xxe_class_is_covered_by_the_gateway_control()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[A document with no DTD is untouched — this must not break feeds.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[A single finding from content scanning.]] - rationale - gateway/proxy/web_content_scanner.py
 - [[An attacker controls the Content-Type header, so sniff the body.]] - rationale - gateway/tests/test_xml_dtd_control.py
@@ -37,10 +41,11 @@ members: 51
 - [[Detect DTDentity constructs that drive XML parser memory-safety bugs. Flags…]] - rationale - gateway/proxy/web_content_scanner.py
 - [[Detect zero-width character sequences (steganographic attacks).]] - rationale - gateway/proxy/web_content_scanner.py
 - [[Entity declarations carry both XXE and billion-laughs.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Enum_33]] - code
+- [[Enum_22]] - code
 - [[FindingSeverity]] - code - gateway/proxy/web_content_scanner.py
 - [[Gateway XML DTDentity control — CLAUDE.md 0.05 arm 2. CVE-2026-6653 is a use-…]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[HTML5's bare !DOCTYPE html has no internal subset and is harmless.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[It calls itself DoS; the generic DOS profile is containment-only. Left as DOS…]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[No internal subset, but still pulls a remote DTD.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[Proves enforcement, not just detection.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[Result of scanning web content.]] - rationale - gateway/proxy/web_content_scanner.py
@@ -53,12 +58,15 @@ members: 51
 - [[ScanResult_2]] - code - gateway/proxy/web_content_scanner.py
 - [[TestDangerousXMLDetection]] - code - gateway/tests/test_xml_dtd_control.py
 - [[TestDangerousXMLIsBlockedNotFlagged]] - code - gateway/tests/test_xml_dtd_control.py
+- [[TestTriageClassLevelCoverage]] - code - gateway/tests/test_xml_dtd_control.py
 - [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[The distinction this whole control rests on.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The durable statement is at the CLASS level, not per-CVE. A register entry…]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The new rule runs first, so prove it does not swallow neighbours.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[WebContentScanner]] - code - gateway/proxy/web_content_scanner.py
-- [[str_17]] - code
+- [[str_9]] - code
 - [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
-- [[web_content_scanner.py_2]] - code - gateway/proxy/web_content_scanner.py
+- [[web_content_scanner.py]] - code - gateway/proxy/web_content_scanner.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,12 +76,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_WebProxy]]
+- 4 edges to [[_COMMUNITY_WebProxy]]
 - 2 edges to [[_COMMUNITY__t]]
-- 1 edge to [[_COMMUNITY_TestTriageClassLevelCoverage]]
-- 1 edge to [[_COMMUNITY_EgressEvent]]
 
 ## Top bridge nodes
-- [[WebContentScanner]] - degree 20, connects to 3 communities
-- [[web_content_scanner.py_2]] - degree 7, connects to 1 community
-- [[test_xml_dtd_control.py]] - degree 7, connects to 1 community
+- [[WebContentScanner]] - degree 20, connects to 2 communities
+- [[web_content_scanner.py]] - degree 7, connects to 1 community

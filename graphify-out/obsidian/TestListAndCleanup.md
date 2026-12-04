@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 1100"
+community: "TestListAndCleanup"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1100
+  - community/TestListAndCleanup
 ---
 
 # TestListAndCleanup
 
 ## Connections
-- [[.test_cleanup_expired_removes_and_returns_count()]] - `method` [EXTRACTED]
-- [[.test_get_active_delegations_excludes_expired()]] - `method` [EXTRACTED]
-- [[.test_get_delegations_for_user()]] - `method` [EXTRACTED]
-- [[.test_no_active_delegations_initially()]] - `method` [EXTRACTED]
+- [[dot-test_cleanup_expired_removes_and_returns_count()]] - `method` [EXTRACTED]
+- [[dot-test_get_active_delegations_excludes_expired()]] - `method` [EXTRACTED]
+- [[dot-test_get_delegations_for_user()]] - `method` [EXTRACTED]
+- [[dot-test_no_active_delegations_initially()]] - `method` [EXTRACTED]
 - [[DelegationPrivilege]] - `uses` [INFERRED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1100
+#graphify/code #graphify/EXTRACTED #community/TestListAndCleanup

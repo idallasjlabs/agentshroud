@@ -31,7 +31,7 @@ members: 40
 - [[MCP Proxy Tool Authorization]] - document - docs/security/access-control-matrix.md
 - [[Monitoring and Audit]] - document - docs/security/access-control-matrix.md
 - [[Operator (operator)]] - document - docs/security/access-control-matrix.md
-- [[Overview_11]] - document - docs/security/access-control-matrix.md
+- [[Overview_17]] - document - docs/security/access-control-matrix.md
 - [[Permission Matrix]] - document - docs/security/access-control-matrix.md
 - [[RBAC Role Definitions]] - document - docs/security/access-control-matrix.md
 - [[Recovery Timeframes]] - document - docs/security/access-control-matrix.md

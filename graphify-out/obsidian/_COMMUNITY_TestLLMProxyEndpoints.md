@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_FileSandbox]]
+- 1 edge to [[_COMMUNITY_GitGuard]]
 
 ## Top bridge nodes
 - [[TestLLMProxyEndpoints]] - degree 4, connects to 1 community

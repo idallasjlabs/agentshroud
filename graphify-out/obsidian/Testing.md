@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
+source_file: ".llm_settings/git-hooks/README.md"
 type: "document"
-community: "Community 750"
-location: "L63"
+community: "Git Hooks for Secret Protection"
+location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_750
+  - community/Git_Hooks_for_Secret_Protection
 ---
 
 # Testing
 
 ## Connections
-- [[Gateway Python Dependencies (`gatewayrequirements.txt`)]] - `contains` [EXTRACTED]
+- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_750
+#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection

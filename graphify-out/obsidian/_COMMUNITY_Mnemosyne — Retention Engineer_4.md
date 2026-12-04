@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Input Requirements_42]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Mnemosyne — Retention Engineer_4]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Output Format_57]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Persona_36]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Quality Checklist_42]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Role_108]] - document - .github/agents/i-mnemosyne.agent.md
-- [[System Prompt_36]] - document - .github/agents/i-mnemosyne.agent.md
-- [[i-mnemosyne.agent]] - document - .github/agents/i-mnemosyne.agent.md
+- [[Input Requirements_36]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Mnemosyne — Retention Engineer_4]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Output Format_44]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Persona_36]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Quality Checklist_36]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[Role_81]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[System Prompt_36]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
+- [[openclawskillsi-mnemosyneSKILL]] - document - docker/config/openclaw/skills/i-mnemosyne/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

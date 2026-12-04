@@ -17,7 +17,7 @@ members: 16
 - [[dot-test_x_api_key_stripped_and_bearer_plus_beta_injected()]] - code - gateway/tests/test_credential_injector.py
 - [[Caller-supplied anthropic-version (e.g. a newer beta date) must not be…]] - rationale - gateway/tests/test_credential_injector.py
 - [[Existing anthropic-beta values are kept; oauth-2025-04-20 is appended once.]] - rationale - gateway/tests/test_credential_injector.py
-- [[Path_65]] - code
+- [[Path_71]] - code
 - [[TestOAuthInjection]] - code - gateway/tests/test_credential_injector.py
 - [[Verify gateway-side OAuth-token translation for the Anthropic path. Root cause…]] - rationale - gateway/tests/test_credential_injector.py
 - [[anthropic-version is required on every v1messages call; the gateway adds it…]] - rationale - gateway/tests/test_credential_injector.py
@@ -33,8 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
 - 2 edges to [[_COMMUNITY_CredentialInjector]]
+- 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
 - 1 edge to [[_COMMUNITY_test_credential_injector.py]]
 
 ## Top bridge nodes

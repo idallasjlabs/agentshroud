@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[frame.sh]] - code - skills/openclaw/video-frames/scripts/frame.sh
 - [[frame.sh script]] - code - skills/openclaw/video-frames/scripts/frame.sh
-- [[usage()_7]] - code - skills/openclaw/video-frames/scripts/frame.sh
+- [[usage()_8]] - code - skills/openclaw/video-frames/scripts/frame.sh
 
 ## Live Query (requires Dataview plugin)
 

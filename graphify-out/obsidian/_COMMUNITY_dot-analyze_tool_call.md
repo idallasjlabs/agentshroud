@@ -36,7 +36,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_ToolChainAnalyzer]]
 - 5 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
 - 2 edges to [[_COMMUNITY_ChainPattern]]
-- 1 edge to [[_COMMUNITY_Any_1]]
+- 1 edge to [[_COMMUNITY_Any]]
 
 ## Top bridge nodes
 - [[dot-analyze_tool_call()]] - degree 9, connects to 3 communities

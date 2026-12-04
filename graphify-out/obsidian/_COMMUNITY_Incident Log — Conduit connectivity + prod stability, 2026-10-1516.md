@@ -8,7 +8,7 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[Context]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Context_13]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
 - [[Daily Brief backfill — in progress, not complete]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
 - [[Fixes (all verified live)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
 - [[Fixes applied (liveruntime, working as of 0550 EDT)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md

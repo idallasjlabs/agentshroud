@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_7]] - document - docker/config/hermes/skills/i-apollo/README.md
-- [[Purpose_118]] - document - docker/config/hermes/skills/i-apollo/README.md
-- [[Related Skills_48]] - document - docker/config/hermes/skills/i-apollo/README.md
-- [[Usage_58]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Apollo — Audio Systems Producer_1]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Purpose_69]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Related Skills_33]] - document - docker/config/hermes/skills/i-apollo/README.md
+- [[Usage_39]] - document - docker/config/hermes/skills/i-apollo/README.md
 - [[hermesskillsi-apolloREADME]] - document - docker/config/hermes/skills/i-apollo/README.md
 
 ## Live Query (requires Dataview plugin)

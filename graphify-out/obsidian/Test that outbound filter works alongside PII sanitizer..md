@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 7"
+community: "TestOutboundInfoFilter"
 location: "L604"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/TestOutboundInfoFilter
 ---
 
 # Test that outbound filter works alongside PII sanitizer.
 
 ## Connections
-- [[.test_with_pii_sanitizer_compatibility()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_with_pii_sanitizer_compatibility()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

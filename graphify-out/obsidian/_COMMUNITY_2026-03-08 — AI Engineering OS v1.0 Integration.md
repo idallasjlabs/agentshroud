@@ -21,9 +21,9 @@ members: 21
 - [[Rollback Reference]] - document - .llm_settings/UPGRADE_LOG.md
 - [[Skills Renamed (all 58)]] - document - .llm_settings/UPGRADE_LOG.md
 - [[Source]] - document - .llm_settings/UPGRADE_LOG.md
-- [[Summary_49]] - document - .llm_settings/UPGRADE_LOG.md
-- [[Summary_50]] - document - .llm_settings/UPGRADE_LOG.md
-- [[Summary_51]] - document - .llm_settings/UPGRADE_LOG.md
+- [[Summary]] - document - .llm_settings/UPGRADE_LOG.md
+- [[Summary_1]] - document - .llm_settings/UPGRADE_LOG.md
+- [[Summary_2]] - document - .llm_settings/UPGRADE_LOG.md
 - [[Three-Way Config Sync]] - document - .llm_settings/UPGRADE_LOG.md
 - [[UPGRADE_LOG]] - document - .llm_settings/UPGRADE_LOG.md
 - [[Upgrade Log]] - document - .llm_settings/UPGRADE_LOG.md

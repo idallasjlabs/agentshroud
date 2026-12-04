@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 1112"
+community: "test_telegram_proxy_outbound.py"
 location: "L4739"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1112
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # TestPendingNoticeIncludesEgressSection
 
 ## Connections
-- [[.test_pending_includes_egress_entries()]] - `method` [EXTRACTED]
+- [[dot-test_pending_includes_egress_entries()]] - `method` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[_send_owner_pending_notice must append Pending Egress Requests when queue non-…]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1112
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

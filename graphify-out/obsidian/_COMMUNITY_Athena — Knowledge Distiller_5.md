@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-opencodeagentsathena]] - document - .opencode/agents/athena.md
-- [[description of what this does_5]] - document - .opencode/agents/athena.md
-- [[Athena — Knowledge Distiller_5]] - document - .opencode/agents/athena.md
-- [[Input Requirements_15]] - document - .opencode/agents/athena.md
-- [[Output Format_29]] - document - .opencode/agents/athena.md
-- [[Persona_9]] - document - .opencode/agents/athena.md
-- [[Quality Checklist_15]] - document - .opencode/agents/athena.md
-- [[Role_56]] - document - .opencode/agents/athena.md
-- [[System Prompt_9]] - document - .opencode/agents/athena.md
-- [[User Prompt Template_8]] - document - .opencode/agents/athena.md
-- [[cheatsheet_5]] - document - .opencode/agents/athena.md
-- [[show_notes_5]] - document - .opencode/agents/athena.md
+- [[description of what this does_5]] - document - .github/agents/i-athena.agent.md
+- [[Athena — Knowledge Distiller_5]] - document - .github/agents/i-athena.agent.md
+- [[Input Requirements_5]] - document - .github/agents/i-athena.agent.md
+- [[Output Format_12]] - document - .github/agents/i-athena.agent.md
+- [[Persona_5]] - document - .github/agents/i-athena.agent.md
+- [[Quality Checklist_5]] - document - .github/agents/i-athena.agent.md
+- [[Role_16]] - document - .github/agents/i-athena.agent.md
+- [[System Prompt_5]] - document - .github/agents/i-athena.agent.md
+- [[User Prompt Template_5]] - document - .github/agents/i-athena.agent.md
+- [[cheatsheet_5]] - document - .github/agents/i-athena.agent.md
+- [[i-athena.agent]] - document - .github/agents/i-athena.agent.md
+- [[show_notes_5]] - document - .github/agents/i-athena.agent.md
 
 ## Live Query (requires Dataview plugin)
 

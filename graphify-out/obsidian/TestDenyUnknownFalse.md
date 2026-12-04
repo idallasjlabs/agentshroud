@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # TestDenyUnknownFalse
 
 ## Connections
-- [[.test_collaborator_can_use_unknown_tool_when_not_denied()]] - `method` [EXTRACTED]
-- [[.test_private_tool_still_blocked_even_when_deny_unknown_false()]] - `method` [EXTRACTED]
+- [[dot-test_collaborator_can_use_unknown_tool_when_not_denied()]] - `method` [EXTRACTED]
+- [[dot-test_private_tool_still_blocked_even_when_deny_unknown_false()]] - `method` [EXTRACTED]
 - [[ToolACLConfig]] - `uses` [INFERRED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

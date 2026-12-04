@@ -1,16 +1,15 @@
 ---
 type: community
-members: 75
+members: 73
 ---
 
 # MCPToolCall
 
-**Members:** 75 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[dot-__post_init__()]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-__post_init__()_1]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-_execute_tool_call()]] - code - gateway/proxy/mcp_proxy.py
+- [[dot-__post_init__()_8]] - code - gateway/proxy/mcp_proxy.py
+- [[dot-__post_init__()_9]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-test_admin_private_data_not_redacted_for_owner()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_admin_private_data_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_audit_entry_created()]] - code - gateway/tests/test_mcp_proxy.py
@@ -37,7 +36,7 @@ members: 75
 - [[dot-test_private_redaction_emits_privacy_event()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_private_tool_violation_emits_event()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_processing_time_recorded()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_rate_limit_enforced()]] - code - gateway/tests/test_mcp_proxy.py
+- [[dot-test_rate_limit_enforced()_1]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_read_only_agent_can_read()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_read_only_agent_denied_execute()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_result_audit_logged()]] - code - gateway/tests/test_mcp_proxy.py
@@ -47,10 +46,9 @@ members: 75
 - [[dot-test_stats_tracking()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_tool_call_generates_id_and_timestamp()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_tool_result_timestamp_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_proxy.py
+- [[dot-test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_workspace_contributor_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
 - [[A policy-permitted call passes the policy gate (inspectionpermission layers…]] - rationale - gateway/tests/test_mcp_policy.py
-- [[Actually execute the tool call against the MCP server.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[MCPToolCall]] - code - gateway/proxy/mcp_proxy.py
 - [[MCPToolResult]] - code - gateway/proxy/mcp_proxy.py
 - [[Mix of allowed, blocked, and result entries all in one chain.]] - rationale - gateway/tests/test_mcp_proxy.py
@@ -69,19 +67,19 @@ members: 75
 - [[TestProxyRateLimiting]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestProxyResultProcessing]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestProxyStats]] - code - gateway/tests/test_mcp_proxy.py
-- [[__init__()]] - code - gateway/tests/test_mcp_proxy.py
+- [[__init__()_18]] - code - gateway/tests/test_mcp_proxy.py
 - [[_fake_execute()]] - code - gateway/tests/test_mcp_proxy.py
 - [[_fake_execute()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[_ok()]] - code - gateway/tests/test_mcp_policy.py
-- [[asyncio_2]] - code
-- [[check_async()]] - code - gateway/tests/test_mcp_proxy.py
-- [[check_async()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_2]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_3]] - code - gateway/tests/test_mcp_proxy.py
+- [[_ok()_1]] - code - gateway/tests/test_mcp_policy.py
+- [[asyncio_71]] - code
+- [[check_async()_61]] - code - gateway/tests/test_mcp_proxy.py
+- [[check_async()_62]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_4]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_5]] - code - gateway/tests/test_mcp_proxy.py
+- [[emit()_6]] - code - gateway/tests/test_mcp_proxy.py
+- [[emit()_7]] - code - gateway/tests/test_mcp_proxy.py
+- [[emit()_8]] - code - gateway/tests/test_mcp_proxy.py
+- [[emit()_9]] - code - gateway/tests/test_mcp_proxy.py
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - code - gateway/tests/test_mcp_policy.py
 
 ## Live Query (requires Dataview plugin)
@@ -92,19 +90,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 8 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 4 edges to [[_COMMUNITY_make_proxy]]
+- 18 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 15 edges to [[_COMMUNITY_MCPProxy]]
+- 9 edges to [[_COMMUNITY_test_mcp_proxy_coverage.py]]
+- 8 edges to [[_COMMUNITY_load_config]]
 - 4 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 4 edges to [[_COMMUNITY_dot-_extract_egress_targets]]
-- 3 edges to [[_COMMUNITY_TestMCPProxyIntegration]]
-- 3 edges to [[_COMMUNITY_MCPInspector]]
 - 3 edges to [[_COMMUNITY_MCPAuditTrail]]
-- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 3 edges to [[_COMMUNITY_MCPPermissionManager]]
+- 2 edges to [[_COMMUNITY_mcp_proxy.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
 - [[MCPToolCall]] - degree 59, connects to 7 communities
-- [[MCPToolResult]] - degree 37, connects to 5 communities
-- [[TestProxyInterception]] - degree 12, connects to 3 communities
-- [[dot-test_egress_allows_non_url_tool_call()]] - degree 9, connects to 3 communities
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - degree 8, connects to 3 communities
+- [[MCPToolResult]] - degree 37, connects to 6 communities
+- [[TestProxyInterception]] - degree 12, connects to 4 communities
+- [[dot-test_egress_allows_non_url_tool_call()]] - degree 9, connects to 4 communities
+- [[dot-test_egress_denied_blocks_url_tool_call()]] - degree 8, connects to 4 communities

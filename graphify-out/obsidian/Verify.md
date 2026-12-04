@@ -1,17 +1,17 @@
 ---
-source_file: "docker/QUICKSTART.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Community 1839"
-location: "L150"
+community: "9. Gmail (workspace-mcp, many accounts)"
+location: "L505"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1839
+  - community/9_Gmail_workspace-mcp_many_accounts
 ---
 
 # Verify
 
 ## Connections
-- [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - `contains` [EXTRACTED]
+- [[9. Gmail (workspace-mcp, many accounts)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1839
+#graphify/document #graphify/EXTRACTED #community/9_Gmail_workspace-mcp_many_accounts

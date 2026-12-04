@@ -10,8 +10,8 @@ members: 15
 ## Members
 - [[AgentShroud Minimal Docker Compose]] - document - examples/docker-compose.minimal.yml
 - [[AgentShroud Production Docker Compose]] - document - examples/docker-compose.production.yml
-- [[Container management_1]] - document - examples/docker-commands.md
-- [[Container status]] - document - examples/docker-commands.md
+- [[Container management_2]] - document - examples/docker-commands.md
+- [[Container status_1]] - document - examples/docker-commands.md
 - [[Debugging read-only filesystem errors]] - document - examples/docker-commands.md
 - [[Docker Commands Reference]] - document - examples/docker-commands.md
 - [[Exec into containers]] - document - examples/docker-commands.md

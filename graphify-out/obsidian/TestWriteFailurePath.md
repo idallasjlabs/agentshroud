@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "Community 31"
+community: "RBACConfig"
 location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/RBACConfig
 ---
 
 # TestWriteFailurePath
 
 ## Connections
-- [[.test_group_write_io_failure_returns_false()]] - `method` [EXTRACTED]
-- [[.test_user_write_io_failure_returns_false()]] - `method` [EXTRACTED]
+- [[dot-test_group_write_io_failure_returns_false()]] - `method` [EXTRACTED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `method` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

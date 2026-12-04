@@ -9,10 +9,10 @@ members: 7
 
 ## Members
 - [[Feedback Guidelines_4]] - document - .github/agents/i-cr.agent.md
-- [[Output Format_67]] - document - .github/agents/i-cr.agent.md
+- [[Output Format_59]] - document - .github/agents/i-cr.agent.md
 - [[Production-Specific Review Checks_4]] - document - .github/agents/i-cr.agent.md
 - [[Review Principles_4]] - document - .github/agents/i-cr.agent.md
-- [[Role_123]] - document - .github/agents/i-cr.agent.md
+- [[Role_101]] - document - .github/agents/i-cr.agent.md
 - [[Skill Code Review (CR)_4]] - document - .github/agents/i-cr.agent.md
 - [[i-cr.agent]] - document - .github/agents/i-cr.agent.md
 

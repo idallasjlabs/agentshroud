@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # AgentShroud Brand Guidelines
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud Brand Guidelines_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Brand Personality]] - document - branding/guidelines/brand-guidelines.md
-- [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
-- [[Contact]] - document - branding/guidelines/brand-guidelines.md
-- [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Files]] - document - branding/guidelines/brand-guidelines.md
-- [[Voice & Tone_2]] - document - branding/guidelines/brand-guidelines.md
-- [[Writing Style]] - document - branding/guidelines/brand-guidelines.md
-- [[brand-guidelines]] - document - branding/guidelines/brand-guidelines.md
+- [[AgentShroud Brand Guidelines_1]] - document - branding/README.md
+- [[Available Formats]] - document - branding/README.md
+- [[Brand Colors]] - document - branding/README.md
+- [[Color Palette]] - document - branding/README.md
+- [[Directory Structure_3]] - document - branding/README.md
+- [[Do's]] - document - branding/README.md
+- [[Don'ts]] - document - branding/README.md
+- [[File Formats]] - document - branding/README.md
+- [[Logo Usage_2]] - document - branding/README.md
+- [[Logos]] - document - branding/README.md
+- [[Need Help_1]] - document - branding/README.md
+- [[Primary Color]] - document - branding/README.md
+- [[Typography_1]] - document - branding/README.md
+- [[Usage Guidelines_2]] - document - branding/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Brand Applications]]
-- 1 edge to [[_COMMUNITY_Brand Approval Process]]
-- 1 edge to [[_COMMUNITY_Press Kit]]
-- 1 edge to [[_COMMUNITY_Co-Branding Guidelines]]
-- 1 edge to [[_COMMUNITY_Animation Guidelines]]
-- 1 edge to [[_COMMUNITY_Brand Identity]]
-- 1 edge to [[_COMMUNITY_Logo Usage]]
-- 1 edge to [[_COMMUNITY_Color Usage]]
-- 1 edge to [[_COMMUNITY_Typography in Practice]]
+- 1 edge to [[_COMMUNITY_AgentShroud Primary Logo]]
 
 ## Top bridge nodes
-- [[AgentShroud Brand Guidelines_1]] - degree 13, connects to 9 communities
+- [[AgentShroud Brand Guidelines_1]] - degree 8, connects to 1 community

@@ -9,12 +9,12 @@ members: 27
 
 ## Members
 - [[dot-ompagentsi-mm]] - document - .omp/agents/i-mm.md
-- [[Anti-Patterns to Flag_39]] - document - .omp/agents/i-mm.md
+- [[Anti-Patterns to Flag_27]] - document - .omp/agents/i-mm.md
 - [[Brainstorming Session Map_6]] - document - .omp/agents/i-mm.md
 - [[Core Discipline Frame → Structure → Generate → Validate_6]] - document - .omp/agents/i-mm.md
 - [[Curriculum Design (with `i-atlas`)_6]] - document - .omp/agents/i-mm.md
 - [[Decision Tree Map_6]] - document - .omp/agents/i-mm.md
-- [[Dependencies_31]] - document - .omp/agents/i-mm.md
+- [[Dependencies_22]] - document - .omp/agents/i-mm.md
 - [[Example FODL Pipeline Overview_6]] - document - .omp/agents/i-mm.md
 - [[Export and Sharing Conventions_6]] - document - .omp/agents/i-mm.md
 - [[Hierarchy Design — Outline First_6]] - document - .omp/agents/i-mm.md
@@ -28,11 +28,11 @@ members: 27
 - [[Markmap Source Format_6]] - document - .omp/agents/i-mm.md
 - [[Outline Template_6]] - document - .omp/agents/i-mm.md
 - [[Project Planning Map_6]] - document - .omp/agents/i-mm.md
-- [[Role_191]] - document - .omp/agents/i-mm.md
-- [[Rules_41]] - document - .omp/agents/i-mm.md
+- [[Role_149]] - document - .omp/agents/i-mm.md
+- [[Rules_28]] - document - .omp/agents/i-mm.md
 - [[Skill Mindmap Architect (MM)_6]] - document - .omp/agents/i-mm.md
 - [[Use Case Patterns_6]] - document - .omp/agents/i-mm.md
-- [[Validation Checklist_11]] - document - .omp/agents/i-mm.md
+- [[Validation Checklist_7]] - document - .omp/agents/i-mm.md
 - [[When to Use Mindmaps vs Other Formats_6]] - document - .omp/agents/i-mm.md
 - [[XMind Generation via MCP_6]] - document - .omp/agents/i-mm.md
 

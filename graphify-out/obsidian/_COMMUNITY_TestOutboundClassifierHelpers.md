@@ -72,15 +72,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 7 edges to [[_COMMUNITY_dot-_filter_outbound]]
-- 7 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 7 edges to [[_COMMUNITY_normalize_input]]
+- 5 edges to [[_COMMUNITY_dot-_filter_outbound]]
 - 3 edges to [[_COMMUNITY_dot-_extract_first_egress_target]]
-- 3 edges to [[_COMMUNITY_asyncio]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
+- 3 edges to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
+- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 
 ## Top bridge nodes
+- [[dot-_apply_outbound_status_notices()]] - degree 9, connects to 4 communities
 - [[TestOutboundClassifierHelpers]] - degree 24, connects to 3 communities
 - [[dot-_contains_high_risk_collaborator_leakage()]] - degree 11, connects to 3 communities
-- [[dot-_apply_outbound_status_notices()]] - degree 9, connects to 3 communities
+- [[dot-_check_collaborator_leakage()]] - degree 8, connects to 3 communities
 - [[dot-_looks_like_filename_reference()]] - degree 6, connects to 3 communities
-- [[dot-_contains_internal_approval_banner()]] - degree 17, connects to 2 communities

@@ -17,7 +17,7 @@ members: 10
 - [[dot-test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
 - [[SCRUM-107 the `bots` top-level key must be allowed through PUT apiconfig,…]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[TestConfig]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestConfig_1]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,4 +30,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY__engine]]
 
 ## Top bridge nodes
-- [[TestConfig]] - degree 9, connects to 1 community
+- [[TestConfig_1]] - degree 9, connects to 1 community

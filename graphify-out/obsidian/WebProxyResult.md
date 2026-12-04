@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 1016"
+community: "TestWebProxySecurityIntegration"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1016
+  - community/TestWebProxySecurityIntegration
 ---
 
 # WebProxyResult
 
 ## Connections
-- [[.check_request()]] - `calls` [EXTRACTED]
-- [[.flagged()]] - `method` [EXTRACTED]
-- [[.scan_response()_1]] - `calls` [EXTRACTED]
-- [[.to_dict()]] - `method` [EXTRACTED]
+- [[dot-check_request()]] - `calls` [EXTRACTED]
+- [[dot-flagged()_1]] - `method` [EXTRACTED]
+- [[dot-scan_response()]] - `calls` [EXTRACTED]
+- [[dot-to_dict()_4]] - `method` [EXTRACTED]
 - [[Result of proxying a web request.]] - `rationale_for` [EXTRACTED]
 - [[TestWebProxySecurityIntegration]] - `uses` [INFERRED]
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1016
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

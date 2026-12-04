@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]]
+- 1 edge to [[_COMMUNITY_Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass._1]]
 
 ## Top bridge nodes
 - [[8) CODEX CLI CONFIGURATION]] - degree 3, connects to 1 community

@@ -8,14 +8,14 @@ members: 81
 **Members:** 81 nodes
 
 ## Members
-- [[dot-__init__()_193]] - code - gateway/security/agent_isolation.py
-- [[dot-__init__()_194]] - code - gateway/security/agent_isolation.py
-- [[dot-from_dict()_10]] - code - gateway/security/agent_isolation.py
+- [[dot-__init__()_147]] - code - gateway/security/agent_isolation.py
+- [[dot-__init__()_148]] - code - gateway/security/agent_isolation.py
+- [[dot-from_dict()_9]] - code - gateway/security/agent_isolation.py
 - [[dot-generate_compose()]] - code - gateway/security/agent_isolation.py
-- [[dot-get()_1]] - code - gateway/security/agent_isolation.py
+- [[dot-get()_2]] - code - gateway/security/agent_isolation.py
 - [[dot-list_agents()]] - code - gateway/security/agent_isolation.py
 - [[dot-register()]] - code - gateway/security/agent_isolation.py
-- [[dot-setup_method()_35]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_21]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
 - [[dot-test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
 - [[dot-test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
@@ -52,14 +52,14 @@ members: 81
 - [[dot-test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-to_dict()_11]] - code - gateway/security/agent_isolation.py
+- [[dot-to_dict()_8]] - code - gateway/security/agent_isolation.py
 - [[dot-unregister()]] - code - gateway/security/agent_isolation.py
 - [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
 - [[AgentRegistry]] - code - gateway/security/agent_isolation.py
 - [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
 - [[ContainerConfig]] - code - gateway/security/agent_isolation.py
 - [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
-- [[Enum_40]] - code
+- [[Enum_25]] - code
 - [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
 - [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
 - [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
@@ -84,9 +84,9 @@ members: 81
 - [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
 - [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
-- [[agent_isolation.py_2]] - code - gateway/security/agent_isolation.py
+- [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
 - [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[str_24]] - code
+- [[str_11]] - code
 - [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
 - [[test_security_hardening.py]] - code - gateway/tests/test_security_hardening.py
 
@@ -99,29 +99,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_lifespan.py]]
+- 6 edges to [[_COMMUNITY_PromptGuard]]
 - 5 edges to [[_COMMUNITY_EncryptedStore]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
 - 4 edges to [[_COMMUNITY_dot-verify_shared_nothing]]
-- 4 edges to [[_COMMUNITY_prompt_guard.py]]
-- 4 edges to [[_COMMUNITY_UserSessionManager]]
-- 3 edges to [[_COMMUNITY_TrustManager]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_EgressFilter]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 4 edges to [[_COMMUNITY_SharedMemoryManager]]
 - 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 2 edges to [[_COMMUNITY_DriftDetector]]
+- 2 edges to [[_COMMUNITY_EgressFilter]]
 - 2 edges to [[_COMMUNITY_TrustLevel]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_TestPromptGuardEvasion]]
+- 2 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 2 edges to [[_COMMUNITY_DriftDetector]]
 - 1 edge to [[_COMMUNITY_PipelineAction]]
-- 1 edge to [[_COMMUNITY_EgressAction]]
-- 1 edge to [[_COMMUNITY_TestEgressFilter]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_TestEgressSSRF]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_drift_detector.py]]
 
 ## Top bridge nodes
-- [[test_security_hardening.py]] - degree 36, connects to 13 communities
-- [[AgentRegistry]] - degree 50, connects to 4 communities
-- [[agent_isolation.py_2]] - degree 11, connects to 4 communities
+- [[test_security_hardening.py]] - degree 36, connects to 11 communities
+- [[agent_isolation.py]] - degree 11, connects to 4 communities
+- [[AgentRegistry]] - degree 50, connects to 3 communities
 - [[IsolationVerifier]] - degree 37, connects to 2 communities
 - [[ContainerConfig]] - degree 22, connects to 2 communities

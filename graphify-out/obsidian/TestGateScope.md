@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "code"
-community: "Community 57"
+community: "NetworkValidator"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/NetworkValidator
 ---
 
 # TestGateScope
 
 ## Connections
-- [[.test_clean_compose_yields_zero_critical()]] - `method` [EXTRACTED]
-- [[.test_privileged_service_is_critical()]] - `method` [EXTRACTED]
+- [[dot-test_clean_compose_yields_zero_critical()]] - `method` [EXTRACTED]
+- [[dot-test_privileged_service_is_critical()]] - `method` [EXTRACTED]
 - [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - `rationale_for` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

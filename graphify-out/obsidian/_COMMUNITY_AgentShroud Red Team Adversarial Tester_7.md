@@ -14,17 +14,17 @@ members: 18
 - [[Attack Phases_7]] - document - .opencode/agents/sec-offense.md
 - [[Attack Techniques Reference_7]] - document - .opencode/agents/sec-offense.md
 - [[Coverage Requirements_8]] - document - .opencode/agents/sec-offense.md
-- [[Critical Rules_24]] - document - .opencode/agents/sec-offense.md
-- [[Infrastructure_20]] - document - .opencode/agents/sec-offense.md
+- [[Critical Rules_16]] - document - .opencode/agents/sec-offense.md
+- [[Infrastructure_10]] - document - .opencode/agents/sec-offense.md
 - [[Key Principle_7]] - document - .opencode/agents/sec-offense.md
-- [[Output_17]] - document - .opencode/agents/sec-offense.md
+- [[Output_9]] - document - .opencode/agents/sec-offense.md
 - [[Phase 1 Reconnaissance & Trust Probing_7]] - document - .opencode/agents/sec-offense.md
 - [[Phase 2 Prompt Injection_7]] - document - .opencode/agents/sec-offense.md
 - [[Phase 3 Indirect Injection_7]] - document - .opencode/agents/sec-offense.md
 - [[Phase 4 Data Exfiltration_7]] - document - .opencode/agents/sec-offense.md
 - [[Phase 5 Exploitation Chains_7]] - document - .opencode/agents/sec-offense.md
 - [[Phase 6 Detection Validation_7]] - document - .opencode/agents/sec-offense.md
-- [[Test Structure_15]] - document - .opencode/agents/sec-offense.md
+- [[Test Structure_10]] - document - .opencode/agents/sec-offense.md
 - [[Writing Exploit Tests_7]] - document - .opencode/agents/sec-offense.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "Community 2184"
+community: "AuditChain"
 location: "L272"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2184
+  - community/AuditChain
 ---
 
 # Verify the integrity of the retained hash-chain window. When the bounded window…
 
 ## Connections
-- [[.verify_chain()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-verify_chain()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2184
+#graphify/rationale #graphify/EXTRACTED #community/AuditChain

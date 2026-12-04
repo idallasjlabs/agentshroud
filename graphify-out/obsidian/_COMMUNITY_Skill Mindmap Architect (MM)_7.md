@@ -9,12 +9,12 @@ members: 27
 
 ## Members
 - [[dot-opencodeagentsi-mm]] - document - .opencode/agents/i-mm.md
-- [[Anti-Patterns to Flag_41]] - document - .opencode/agents/i-mm.md
+- [[Anti-Patterns to Flag_29]] - document - .opencode/agents/i-mm.md
 - [[Brainstorming Session Map_7]] - document - .opencode/agents/i-mm.md
 - [[Core Discipline Frame → Structure → Generate → Validate_7]] - document - .opencode/agents/i-mm.md
 - [[Curriculum Design (with `i-atlas`)_7]] - document - .opencode/agents/i-mm.md
 - [[Decision Tree Map_7]] - document - .opencode/agents/i-mm.md
-- [[Dependencies_33]] - document - .opencode/agents/i-mm.md
+- [[Dependencies_24]] - document - .opencode/agents/i-mm.md
 - [[Example FODL Pipeline Overview_7]] - document - .opencode/agents/i-mm.md
 - [[Export and Sharing Conventions_7]] - document - .opencode/agents/i-mm.md
 - [[Hierarchy Design — Outline First_7]] - document - .opencode/agents/i-mm.md
@@ -28,11 +28,11 @@ members: 27
 - [[Markmap Source Format_7]] - document - .opencode/agents/i-mm.md
 - [[Outline Template_7]] - document - .opencode/agents/i-mm.md
 - [[Project Planning Map_7]] - document - .opencode/agents/i-mm.md
-- [[Role_193]] - document - .opencode/agents/i-mm.md
-- [[Rules_43]] - document - .opencode/agents/i-mm.md
+- [[Role_151]] - document - .opencode/agents/i-mm.md
+- [[Rules_30]] - document - .opencode/agents/i-mm.md
 - [[Skill Mindmap Architect (MM)_7]] - document - .opencode/agents/i-mm.md
 - [[Use Case Patterns_7]] - document - .opencode/agents/i-mm.md
-- [[Validation Checklist_12]] - document - .opencode/agents/i-mm.md
+- [[Validation Checklist_8]] - document - .opencode/agents/i-mm.md
 - [[When to Use Mindmaps vs Other Formats_7]] - document - .opencode/agents/i-mm.md
 - [[XMind Generation via MCP_7]] - document - .opencode/agents/i-mm.md
 

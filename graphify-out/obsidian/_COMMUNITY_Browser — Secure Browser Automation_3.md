@@ -8,36 +8,36 @@ members: 30
 **Members:** 30 nodes
 
 ## Members
-- [[Action requires approval but none granted_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Browser timeout_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[CAPTCHA detected_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Rate limit exceeded_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[URL not in allowlist_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[1. Always Specify Risk Level_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[2. Use Allowlisting Liberally_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[3. Take Screenshots for Audit Trail_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[4. Handle CAPTCHAs Gracefully_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[5. Never Extract Credentials_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Approval Integration_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Audit Logging_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Best Practices_3]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Browser — Secure Browser Automation_3]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Click Element_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Core Security Principles_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Example Apple ID Creation (Semi-Automated)_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Extract Data_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Fetch JavaScript-Heavy Page (Node.js)]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Fill Form]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Limitations_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Navigate to URL_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Risk Levels_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Security Architecture_3]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Security Configuration_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Security Guarantees_2]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Take Screenshot_1]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Troubleshooting_14]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Usage_97]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[hermesskillsi-browserSKILL]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Action requires approval but none granted_1]] - document - .agents/agents/browser.md
+- [[Browser timeout_2]] - document - .agents/agents/browser.md
+- [[CAPTCHA detected_2]] - document - .agents/agents/browser.md
+- [[Rate limit exceeded_1]] - document - .agents/agents/browser.md
+- [[URL not in allowlist_2]] - document - .agents/agents/browser.md
+- [[dot-agentsagentsbrowser]] - document - .agents/agents/browser.md
+- [[1. Always Specify Risk Level_1]] - document - .agents/agents/browser.md
+- [[2. Use Allowlisting Liberally_1]] - document - .agents/agents/browser.md
+- [[3. Take Screenshots for Audit Trail_1]] - document - .agents/agents/browser.md
+- [[4. Handle CAPTCHAs Gracefully_1]] - document - .agents/agents/browser.md
+- [[5. Never Extract Credentials_1]] - document - .agents/agents/browser.md
+- [[Approval Integration_1]] - document - .agents/agents/browser.md
+- [[Audit Logging_1]] - document - .agents/agents/browser.md
+- [[Best Practices_9]] - document - .agents/agents/browser.md
+- [[Browser — Secure Browser Automation_3]] - document - .agents/agents/browser.md
+- [[Click Element_1]] - document - .agents/agents/browser.md
+- [[Core Security Principles_1]] - document - .agents/agents/browser.md
+- [[Example Apple ID Creation (Semi-Automated)_1]] - document - .agents/agents/browser.md
+- [[Extract Data_1]] - document - .agents/agents/browser.md
+- [[Fetch JavaScript-Heavy Page (Node.js)]] - document - .agents/agents/browser.md
+- [[Fill Form]] - document - .agents/agents/browser.md
+- [[Limitations_2]] - document - .agents/agents/browser.md
+- [[Navigate to URL_1]] - document - .agents/agents/browser.md
+- [[Risk Levels_1]] - document - .agents/agents/browser.md
+- [[Security Architecture_1]] - document - .agents/agents/browser.md
+- [[Security Configuration_1]] - document - .agents/agents/browser.md
+- [[Security Guarantees_2]] - document - .agents/agents/browser.md
+- [[Take Screenshot_1]] - document - .agents/agents/browser.md
+- [[Troubleshooting_31]] - document - .agents/agents/browser.md
+- [[Usage_100]] - document - .agents/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

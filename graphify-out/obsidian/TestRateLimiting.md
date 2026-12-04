@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_dns_filter.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "Community 56"
-location: "L161"
+community: "PermissionLevel"
+location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/PermissionLevel
 ---
 
 # TestRateLimiting
 
 ## Connections
-- [[.test_burst_queries_flagged()]] - `method` [EXTRACTED]
-- [[.test_normal_rate_not_flagged()]] - `method` [EXTRACTED]
-- [[test_dns_filter.py]] - `contains` [EXTRACTED]
+- [[dot-test_no_limit_always_allowed()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_enforced()]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_per_agent()]] - `method` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

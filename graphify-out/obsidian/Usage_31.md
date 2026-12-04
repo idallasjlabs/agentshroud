@@ -1,17 +1,17 @@
 ---
-source_file: "src/interfaces/README.md"
+source_file: ".agents/skills/mnemosyne/README.md"
 type: "document"
-community: "Community 1531"
-location: "L7"
+community: "Mnemosyne — Retention Engineer"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1531
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Usage
 
 ## Connections
-- [[Control Center]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1531
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

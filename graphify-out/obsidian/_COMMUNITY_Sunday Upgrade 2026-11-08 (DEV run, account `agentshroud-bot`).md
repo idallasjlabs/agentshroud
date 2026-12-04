@@ -8,15 +8,15 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[1. Summary line_10]] - document - reports/upgrade-2026-11-08.md
+- [[1. Summary line_8]] - document - reports/upgrade-2026-11-08.md
 - [[1a. Upstream discovery (scriptsdiscover_upstream_versions.py --json, 2026-11-08 030x ET)]] - document - reports/upgrade-2026-11-08.md
 - [[2. Environment mapping_10]] - document - reports/upgrade-2026-11-08.md
 - [[3. Upgrade table_5]] - document - reports/upgrade-2026-11-08.md
 - [[3a. Per-component change report_4]] - document - reports/upgrade-2026-11-08.md
-- [[3b. Not updated this run — plan for the week_4]] - document - reports/upgrade-2026-11-08.md
-- [[4. Security findings_9]] - document - reports/upgrade-2026-11-08.md
+- [[3b. Not updated this run — plan for the week_2]] - document - reports/upgrade-2026-11-08.md
+- [[4. Security findings_10]] - document - reports/upgrade-2026-11-08.md
 - [[5. Verification evidence_9]] - document - reports/upgrade-2026-11-08.md
-- [[6. Breaking changes  needs human_4]] - document - reports/upgrade-2026-11-08.md
+- [[6. Breaking changes  needs human_3]] - document - reports/upgrade-2026-11-08.md
 - [[7. Rollback instructions_6]] - document - reports/upgrade-2026-11-08.md
 - [[8. Time spent_6]] - document - reports/upgrade-2026-11-08.md
 - [[Addendum 2 — on-demand relaunch (0802 ET start, `clock window none`)]] - document - reports/upgrade-2026-11-08.md

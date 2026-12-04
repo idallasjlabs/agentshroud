@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-sdlc]] - document - .agents/agents/i-sdlc.md
-- [[Skill sdlc_2]] - document - .agents/agents/i-sdlc.md
+- [[Skill sdlc_1]] - document - .agents/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1476"
+community: "Troubleshooting"
 location: "L852"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1476
+  - community/Troubleshooting
 ---
 
 # Tests Failing
 
 ## Connections
-- [[Troubleshooting_6]] - `contains` [EXTRACTED]
+- [[Troubleshooting_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1476
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "Community 1581"
+community: "ToolResultSanitizer.sanitize_tool_result"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1581
+  - community/ToolResultSanitizersanitize_tool_result
 ---
 
 # ToolResultSanitizer.sanitize_tool_result
@@ -16,4 +16,4 @@ tags:
 - [[ToolResultSanitizer._log_redaction_audit]] - `calls` [EXTRACTED]
 - [[ToolResultSanitizer._reconstruct_result]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1581
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizersanitize_tool_result

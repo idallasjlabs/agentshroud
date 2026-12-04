@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "Community 272"
+community: "AuditChain"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/AuditChain
 ---
 
 # Tests for the SHA-256 hash chain.
 
 ## Connections
-- [[TestAuditChain_1]] - `rationale_for` [EXTRACTED]
+- [[TestAuditChain]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_272
+#graphify/rationale #graphify/EXTRACTED #community/AuditChain

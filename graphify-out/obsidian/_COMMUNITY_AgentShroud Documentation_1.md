@@ -23,14 +23,14 @@ members: 23
 - [[License_8]] - document - docs/archive/README.md
 - [[Our Solution Isolation Layers]] - document - docs/archive/README.md
 - [[Project Philosophy]] - document - docs/archive/README.md
-- [[Quick Reference_15]] - document - docs/archive/README.md
+- [[Quick Reference_17]] - document - docs/archive/README.md
 - [[SECURITY-ANALYSIS_1]] - document - docs/archive/README.md
-- [[SESSION-SUMMARY]] - document - docs/archive/README.md
+- [[SESSION-SUMMARY_1]] - document - docs/archive/README.md
 - [[Service Accounts]] - document - docs/archive/README.md
 - [[Support Channels]] - document - docs/archive/README.md
 - [[The Core Problem]] - document - docs/archive/README.md
 - [[The Mantra]] - document - docs/archive/README.md
-- [[Version History]] - document - docs/archive/README.md
+- [[Version History_1]] - document - docs/archive/README.md
 
 ## Live Query (requires Dataview plugin)
 

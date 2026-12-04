@@ -1,22 +1,18 @@
 ---
 type: community
-members: 9
+members: 5
 ---
 
 # Vulcan — Subject Matter Auditor
 
-**Members:** 9 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Input Requirements_73]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Output Format_115]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Persona_57]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Quality Checklist_65]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Role_279]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[System Prompt_57]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[User Prompt Template_25]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_10]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[hermesskillsi-vulcanSKILL]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Purpose_120]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Related Skills_84]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Usage_90]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Vulcan — Subject Matter Auditor_9]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[openclawskillsi-vulcanREADME]] - document - docker/config/openclaw/skills/i-vulcan/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +20,3 @@ members: 9
 TABLE source_file, type FROM #community/Vulcan__Subject_Matter_Auditor
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Vulcan — Subject Matter Auditor_10]] - degree 9, connects to 1 community

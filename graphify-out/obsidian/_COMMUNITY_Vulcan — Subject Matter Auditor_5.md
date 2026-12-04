@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-ompagentsvulcan]] - document - .omp/agents/vulcan.md
-- [[Input Requirements_27]] - document - .omp/agents/vulcan.md
-- [[Output Format_42]] - document - .omp/agents/vulcan.md
-- [[Persona_21]] - document - .omp/agents/vulcan.md
-- [[Quality Checklist_27]] - document - .omp/agents/vulcan.md
-- [[Role_90]] - document - .omp/agents/vulcan.md
-- [[System Prompt_21]] - document - .omp/agents/vulcan.md
-- [[User Prompt Template_14]] - document - .omp/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_5]] - document - .omp/agents/vulcan.md
+- [[Input Requirements_21]] - document - .github/agents/i-vulcan.agent.md
+- [[Output Format_29]] - document - .github/agents/i-vulcan.agent.md
+- [[Persona_21]] - document - .github/agents/i-vulcan.agent.md
+- [[Quality Checklist_21]] - document - .github/agents/i-vulcan.agent.md
+- [[Role_62]] - document - .github/agents/i-vulcan.agent.md
+- [[System Prompt_21]] - document - .github/agents/i-vulcan.agent.md
+- [[User Prompt Template_13]] - document - .github/agents/i-vulcan.agent.md
+- [[Vulcan — Subject Matter Auditor_5]] - document - .github/agents/i-vulcan.agent.md
+- [[i-vulcan.agent]] - document - .github/agents/i-vulcan.agent.md
 
 ## Live Query (requires Dataview plugin)
 

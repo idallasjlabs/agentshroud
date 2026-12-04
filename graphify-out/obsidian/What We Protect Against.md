@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Community 353"
+community: "SecureBrowser Security Policies"
 location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/SecureBrowser_Security_Policies
 ---
 
 # What We Protect Against
 
 ## Connections
-- [[Threat Model_16]] - `contains` [EXTRACTED]
+- [[Threat Model_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

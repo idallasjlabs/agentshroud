@@ -14,10 +14,10 @@ members: 42
 - [[dot-test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[dot-test_edge_cases()_4]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[dot-test_edge_cases()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[dot-test_initialization()_5]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[dot-test_initialization()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
@@ -47,7 +47,7 @@ members: 42
 - [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestToolChainAnalyzer]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[failing_callback()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[working_callback()]] - code - gateway/tests/test_tool_chain_analyzer.py
 
@@ -63,4 +63,4 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_ToolChainAnalyzer]]
 
 ## Top bridge nodes
-- [[TestToolChainAnalyzer_1]] - degree 27, connects to 2 communities
+- [[TestToolChainAnalyzer]] - degree 27, connects to 2 communities

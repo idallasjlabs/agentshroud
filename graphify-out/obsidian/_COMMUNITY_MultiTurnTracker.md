@@ -8,7 +8,7 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-__init__()_160]] - code - gateway/security/multi_turn_tracker.py
+- [[dot-__init__()_182]] - code - gateway/security/multi_turn_tracker.py
 - [[dot-_cleanup_old_sessions()]] - code - gateway/security/multi_turn_tracker.py
 - [[dot-_compile_detection_patterns()_1]] - code - gateway/security/multi_turn_tracker.py
 - [[dot-add_alert_callback()_2]] - code - gateway/security/multi_turn_tracker.py
@@ -17,7 +17,7 @@ members: 22
 - [[dot-reset_session()_1]] - code - gateway/security/multi_turn_tracker.py
 - [[dot-test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[Add a callback function for alerts.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Any_66]] - code
+- [[Any_70]] - code
 - [[Compile regex patterns for detecting disclosure categories.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Configuration for alert thresholds.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Get global tracking statistics.]] - rationale - gateway/security/multi_turn_tracker.py
@@ -40,16 +40,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_SessionContext]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
 - 3 edges to [[_COMMUNITY_TestResponseConsistency]]
-- 3 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 3 edges to [[_COMMUNITY_multi_turn_tracker.py]]
 - 2 edges to [[_COMMUNITY_TestMultiTurnTracker]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
 - 1 edge to [[_COMMUNITY_ConsistencyScore]]
 
 ## Top bridge nodes
-- [[MultiTurnTracker]] - degree 31, connects to 8 communities
+- [[MultiTurnTracker]] - degree 31, connects to 7 communities
 - [[ThresholdConfig]] - degree 3, connects to 1 community
 - [[dot-_cleanup_old_sessions()]] - degree 3, connects to 1 community
 - [[dot-test_disabled_tracker()]] - degree 3, connects to 1 community

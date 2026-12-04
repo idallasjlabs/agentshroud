@@ -9,12 +9,12 @@ members: 8
 
 ## Members
 - [[Hermes — Reference Verifier_3]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Input Requirements_37]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Output Format_52]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Persona_31]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Quality Checklist_37]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[Role_102]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
-- [[System Prompt_31]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Input Requirements_33]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Output Format_41]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Persona_33]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Quality Checklist_33]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[Role_78]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
+- [[System Prompt_33]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
 - [[hermesskillsi-hermesSKILL]] - document - docker/config/hermes/skills/i-hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)

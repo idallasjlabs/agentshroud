@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "rationale"
-community: "Community 228"
+community: "MCPAuditTrail"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/MCPAuditTrail
 ---
 
 # Verify integrity of the retained MCP audit hash-chain window. Anchors at the…
 
 ## Connections
-- [[.verify_chain()]] - `rationale_for` [EXTRACTED]
+- [[dot-verify_chain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_228
+#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail

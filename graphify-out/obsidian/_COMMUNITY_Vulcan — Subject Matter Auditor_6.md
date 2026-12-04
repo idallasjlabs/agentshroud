@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-opencodeagentsvulcan]] - document - .opencode/agents/vulcan.md
-- [[Input Requirements_28]] - document - .opencode/agents/vulcan.md
-- [[Output Format_43]] - document - .opencode/agents/vulcan.md
-- [[Persona_22]] - document - .opencode/agents/vulcan.md
-- [[Quality Checklist_28]] - document - .opencode/agents/vulcan.md
-- [[Role_93]] - document - .opencode/agents/vulcan.md
-- [[System Prompt_22]] - document - .opencode/agents/vulcan.md
-- [[User Prompt Template_15]] - document - .opencode/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_6]] - document - .opencode/agents/vulcan.md
+- [[dot-ompagentsvulcan]] - document - .omp/agents/vulcan.md
+- [[Input Requirements_22]] - document - .omp/agents/vulcan.md
+- [[Output Format_30]] - document - .omp/agents/vulcan.md
+- [[Persona_22]] - document - .omp/agents/vulcan.md
+- [[Quality Checklist_22]] - document - .omp/agents/vulcan.md
+- [[Role_65]] - document - .omp/agents/vulcan.md
+- [[System Prompt_22]] - document - .omp/agents/vulcan.md
+- [[User Prompt Template_14]] - document - .omp/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_6]] - document - .omp/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 

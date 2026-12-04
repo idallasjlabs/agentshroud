@@ -25,7 +25,7 @@ members: 20
 - [[Tests for Version Manager API Routes.]] - rationale - gateway/tests/test_version_routes.py
 - [[Use a temporary DB for all tests.]] - rationale - gateway/tests/test_version_routes.py
 - [[client()_21]] - code - gateway/tests/test_version_routes.py
-- [[fixture_136]] - code
+- [[fixture_143]] - code
 - [[test_version_routes.py]] - code - gateway/tests/test_version_routes.py
 - [[tmp_version_db()]] - code - gateway/tests/test_version_routes.py
 
@@ -43,4 +43,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[test_version_routes.py]] - degree 7, connects to 3 communities
-- [[fixture_136]] - degree 3, connects to 1 community
+- [[fixture_143]] - degree 3, connects to 1 community

@@ -10,12 +10,12 @@ members: 8
 ## Members
 - [[dot-ompagentshermes]] - document - .omp/agents/hermes.md
 - [[Hermes — Reference Verifier_5]] - document - .omp/agents/hermes.md
-- [[Input Requirements_44]] - document - .omp/agents/hermes.md
-- [[Output Format_59]] - document - .omp/agents/hermes.md
-- [[Persona_38]] - document - .omp/agents/hermes.md
-- [[Quality Checklist_44]] - document - .omp/agents/hermes.md
-- [[Role_110]] - document - .omp/agents/hermes.md
-- [[System Prompt_38]] - document - .omp/agents/hermes.md
+- [[Input Requirements_41]] - document - .omp/agents/hermes.md
+- [[Output Format_49]] - document - .omp/agents/hermes.md
+- [[Persona_41]] - document - .omp/agents/hermes.md
+- [[Quality Checklist_41]] - document - .omp/agents/hermes.md
+- [[Role_86]] - document - .omp/agents/hermes.md
+- [[System Prompt_41]] - document - .omp/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

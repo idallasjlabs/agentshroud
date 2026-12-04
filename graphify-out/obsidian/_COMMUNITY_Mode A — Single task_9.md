@@ -8,13 +8,13 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[Guardrails_34]] - document - .github/agents/i-hdev.agent.md
-- [[Invocation_18]] - document - .github/agents/i-hdev.agent.md
+- [[Guardrails_20]] - document - .github/agents/i-hdev.agent.md
+- [[Invocation_11]] - document - .github/agents/i-hdev.agent.md
 - [[Jira ticket — every development batch gets one_10]] - document - .github/agents/i-hdev.agent.md
 - [[Mode A — Single task_10]] - document - .github/agents/i-hdev.agent.md
 - [[Mode B — Comprehensive review sweep_12]] - document - .github/agents/i-hdev.agent.md
 - [[Reviewers and fixer available to you_10]] - document - .github/agents/i-hdev.agent.md
-- [[Role_215]] - document - .github/agents/i-hdev.agent.md
+- [[Role_165]] - document - .github/agents/i-hdev.agent.md
 - [[Skill Hermes Dev Workflow (HDEV)_5]] - document - .github/agents/i-hdev.agent.md
 - [[Step 1 — Sync and confirm clean state_10]] - document - .github/agents/i-hdev.agent.md
 - [[Step 10 — Notify the owner_10]] - document - .github/agents/i-hdev.agent.md

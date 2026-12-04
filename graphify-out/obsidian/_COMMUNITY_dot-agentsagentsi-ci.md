@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-ci]] - document - .agents/agents/i-ci.md
-- [[Skill ci_1]] - document - .agents/agents/i-ci.md
+- [[Skill ci_2]] - document - .agents/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

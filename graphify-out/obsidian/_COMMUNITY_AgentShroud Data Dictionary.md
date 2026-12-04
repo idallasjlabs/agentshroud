@@ -35,8 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Himalaya Email CLI]]
 - 1 edge to [[_COMMUNITY_SecurityFinding]]
+- 1 edge to [[_COMMUNITY_Himalaya Email CLI]]
 
 ## Top bridge nodes
 - [[AgentShroud Data Dictionary]] - degree 9, connects to 1 community

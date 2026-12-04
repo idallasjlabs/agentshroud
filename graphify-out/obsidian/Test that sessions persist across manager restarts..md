@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 107"
+community: "UserSessionManager"
 location: "L582"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/UserSessionManager
 ---
 
 # Test that sessions persist across manager restarts.
 
 ## Connections
-- [[.test_session_persistence()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_session_persistence()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

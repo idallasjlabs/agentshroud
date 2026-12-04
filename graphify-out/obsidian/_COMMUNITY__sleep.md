@@ -27,7 +27,7 @@ members: 42
 - [[TestGhsaIngestSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[TestUpstreamCveCheckSchedulerRetry]] - code - gateway/tests/test_daily_cve_report.py
 - [[_already_ingested_ghsa_today returns False on a malformed sentinel.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[_boom()_20]] - code - gateway/tests/test_daily_cve_report.py
+- [[_boom()_7]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_all_agents()_1]] - code - gateway/tests/test_daily_cve_report.py
 - [[_fake_all_agents()_2]] - code - gateway/tests/test_daily_cve_report.py
@@ -43,13 +43,13 @@ members: 42
 - [[_sleep()_5]] - code - gateway/tests/test_daily_cve_report.py
 - [[_sleep()_6]] - code - gateway/tests/test_daily_cve_report.py
 - [[_sleep_then_cancel()]] - code - gateway/tests/test_daily_cve_report.py
-- [[now()]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_1]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_2]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_3]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_4]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_5]] - code - gateway/tests/test_daily_cve_report.py
 - [[now()_6]] - code - gateway/tests/test_daily_cve_report.py
+- [[now()_7]] - code - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,7 +59,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_asyncio_1]]
+- 8 edges to [[_COMMUNITY_asyncio_4]]
 - 3 edges to [[_COMMUNITY_test_daily_cve_report.py]]
 - 3 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
 - 1 edge to [[_COMMUNITY_list_cve_agents]]

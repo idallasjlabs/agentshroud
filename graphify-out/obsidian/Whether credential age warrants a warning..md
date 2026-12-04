@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 23"
+community: "CredentialInfo"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/CredentialInfo
 ---
 
 # Whether credential age warrants a warning.
 
 ## Connections
-- [[.should_warn()]] - `rationale_for` [EXTRACTED]
+- [[dot-should_warn()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/CredentialInfo

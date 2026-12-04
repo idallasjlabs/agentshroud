@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 99"
+community: "TestOutboundClassifierHelpers"
 location: "L4677"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/TestOutboundClassifierHelpers
 ---
 
 # TestInternalBannerMatcher
 
 ## Connections
-- [[.test_false_on_empty_string()]] - `method` [EXTRACTED]
-- [[.test_false_on_non_string()]] - `method` [EXTRACTED]
-- [[.test_no_false_positive_on_domain_mention()]] - `method` [EXTRACTED]
-- [[.test_no_false_positive_on_generic_llm_response()]] - `method` [EXTRACTED]
-- [[.test_true_on_callback_token()]] - `method` [EXTRACTED]
-- [[.test_true_on_deny_token()]] - `method` [EXTRACTED]
-- [[.test_true_on_real_egress_banner_header()]] - `method` [EXTRACTED]
+- [[dot-test_false_on_empty_string()]] - `method` [EXTRACTED]
+- [[dot-test_false_on_non_string()]] - `method` [EXTRACTED]
+- [[dot-test_no_false_positive_on_domain_mention()]] - `method` [EXTRACTED]
+- [[dot-test_no_false_positive_on_generic_llm_response()]] - `method` [EXTRACTED]
+- [[dot-test_true_on_callback_token()]] - `method` [EXTRACTED]
+- [[dot-test_true_on_deny_token()]] - `method` [EXTRACTED]
+- [[dot-test_true_on_real_egress_banner_header()]] - `method` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[_contains_internal_approval_banner must only fire on real egress banners.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

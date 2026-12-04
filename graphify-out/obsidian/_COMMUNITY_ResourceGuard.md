@@ -1,22 +1,22 @@
 ---
 type: community
-members: 139
+members: 133
 ---
 
 # ResourceGuard
 
-**Members:** 139 nodes
+**Members:** 133 nodes
 
 ## Members
 - [[dot-__del__()]] - code - gateway/security/resource_guard.py
-- [[dot-__init__()_148]] - code - gateway/security/resource_guard.py
+- [[dot-__init__()_53]] - code - gateway/security/resource_guard.py
 - [[dot-_alert_high_usage()]] - code - gateway/security/resource_guard.py
 - [[dot-_check_system_resources()]] - code - gateway/security/resource_guard.py
 - [[dot-_cleanup_expired_usage()]] - code - gateway/security/resource_guard.py
 - [[dot-_get_disk_io_stats()]] - code - gateway/security/resource_guard.py
 - [[dot-_monitor_resources()]] - code - gateway/security/resource_guard.py
 - [[dot-_start_monitoring_task()]] - code - gateway/security/resource_guard.py
-- [[dot-add_alert_callback()_1]] - code - gateway/security/resource_guard.py
+- [[dot-add_alert_callback()]] - code - gateway/security/resource_guard.py
 - [[dot-check_cpu_limit()]] - code - gateway/security/resource_guard.py
 - [[dot-check_disk_write_limit()]] - code - gateway/security/resource_guard.py
 - [[dot-check_memory_limit()]] - code - gateway/security/resource_guard.py
@@ -25,11 +25,11 @@ members: 139
 - [[dot-cleanup_temp_files()]] - code - gateway/security/resource_guard.py
 - [[dot-get_usage_stats()]] - code - gateway/security/resource_guard.py
 - [[dot-register_temp_file()]] - code - gateway/security/resource_guard.py
-- [[dot-setup_method()_28]] - code - gateway/tests/test_resource_guard.py
+- [[dot-setup_method()_9]] - code - gateway/tests/test_resource_guard.py
 - [[dot-start_request_tracking()]] - code - gateway/security/resource_guard.py
-- [[dot-stop()_9]] - code - gateway/security/resource_guard.py
+- [[dot-stop()_3]] - code - gateway/security/resource_guard.py
 - [[dot-stop_monitoring()]] - code - gateway/security/resource_guard.py
-- [[dot-teardown_method()_7]] - code - gateway/tests/test_resource_guard.py
+- [[dot-teardown_method()_1]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_check_cpu_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
 - [[dot-test_check_disk_write_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
@@ -39,8 +39,6 @@ members: 139
 - [[dot-test_check_resource_under_limit_passes()]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_cleanup_keeps_fresh_agents()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[dot-test_cleanup_removes_stale_agents()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[dot-test_cleanup_tolerates_missing_file()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[dot-test_cleanup_unlinks_existing_and_clears_registry()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[dot-test_cpu_limit_check()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_disabled_when_threshold_zero()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[dot-test_disk_write_limit()]] - code - gateway/tests/test_security_audit.py
@@ -50,8 +48,6 @@ members: 139
 - [[dot-test_multiple_agents_isolated()]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_passes_with_sufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[dot-test_prompt_guard_large_input()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_register_blocks_over_limit()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[dot-test_register_under_limit()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[dot-test_rejects_insufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[dot-test_request_count_limiting()]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_resource_guard_config()]] - code - gateway/tests/test_resource_guard.py
@@ -67,7 +63,7 @@ members: 139
 - [[128k token request at 4 bytestoken KV cache triggers rejection at 4096 MB…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[A single over-threshold sample followed by an under-threshold sample is…]] - rationale - gateway/tests/test_resource_guard.py
 - [[Add a callback function to be called when resource alerts are triggered.]] - rationale - gateway/security/resource_guard.py
-- [[Any_61]] - code
+- [[Any_21]] - code
 - [[Background task to monitor resource usage and trigger alerts.]] - rationale - gateway/security/resource_guard.py
 - [[Behavior tests for ResourceGuard per-agent limit checks and VRAM pre-flight.…]] - rationale - gateway/tests/test_resource_guard_limits.py
 - [[Best-effort cleanup for test contexts that don't call stop().]] - rationale - gateway/security/resource_guard.py
@@ -80,7 +76,7 @@ members: 139
 - [[Clean up temporary files for an agent.]] - rationale - gateway/security/resource_guard.py
 - [[Configuration for resource limits.]] - rationale - gateway/security/resource_guard.py
 - [[Current resource usage metrics.]] - rationale - gateway/security/resource_guard.py
-- [[Exception_15]] - code
+- [[Exception_6]] - code
 - [[Get current disk IO statistics.]] - rationale - gateway/security/resource_guard.py
 - [[Get current usage statistics.]] - rationale - gateway/security/resource_guard.py
 - [[Get the global resource guard instance, creating it lazily on first call.]] - rationale - gateway/security/resource_guard.py
@@ -118,7 +114,6 @@ members: 139
 - [[TestResourceGuardLifecycle]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceGuardWiring]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceProtection]] - code - gateway/tests/test_security_audit.py
-- [[TestTempFiles]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestVramHeadroom]] - code - gateway/tests/test_resource_guard_limits.py
 - [[Tests for Resource Exhaustion Guard]] - rationale - gateway/tests/test_resource_guard.py
 - [[The lifespan must stop the background monitor task on shutdown.]] - rationale - gateway/tests/test_resource_guard_wiring.py
@@ -127,13 +122,13 @@ members: 139
 - [[VRAMHeadroomError]] - code - gateway/security/resource_guard.py
 - [[VRAMHeadroomError must be a distinct exception, not a subclass of…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Verify resource check methods return False (deny) on exception.]] - rationale - gateway/tests/test_round2_hardening.py
-- [[asyncio_61]] - code
-- [[asyncio_62]] - code
+- [[asyncio_25]] - code
+- [[asyncio_26]] - code
 - [[check_vram_headroom raises VRAMHeadroomError when estimated VRAM exceeds budget.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[fixture_108]] - code
+- [[fixture_33]] - code
 - [[get_resource_guard()]] - code - gateway/security/resource_guard.py
-- [[guard()_4]] - code - gateway/tests/test_resource_guard_limits.py
-- [[patch_7]] - code
+- [[guard()_1]] - code - gateway/tests/test_resource_guard_limits.py
+- [[patch_1]] - code
 - [[resource_guard.py]] - code - gateway/security/resource_guard.py
 - [[setup_resource_guard()]] - code - gateway/security/resource_guard.py
 - [[stop() should cancel background monitor cleanly.]] - rationale - gateway/tests/test_resource_guard.py
@@ -145,7 +140,6 @@ members: 139
 - [[test_resource_guard_vram_headroom_check_disabled_when_threshold_zero()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_resource_guard_wiring.py]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
 - [[test_vram_headroom_error_is_not_resource_warning()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
@@ -158,50 +152,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_LLMProxy]]
 - 5 edges to [[_COMMUNITY_deep_security_test]]
-- 5 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_FileSandbox]]
-- 4 edges to [[_COMMUNITY_SubagentMonitor]]
-- 4 edges to [[_COMMUNITY_PipelineAction]]
-- 4 edges to [[_COMMUNITY_PromptGuard]]
-- 4 edges to [[_COMMUNITY_TestAuth_1]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
 - 3 edges to [[_COMMUNITY_TestResourceGuardAlertBridge]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_SessionManager]]
-- 2 edges to [[_COMMUNITY_patch_1]]
-- 2 edges to [[_COMMUNITY_DNSFilterConfig]]
-- 2 edges to [[_COMMUNITY_MetadataGuard]]
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_AlertDispatcher]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_EgressPolicy]]
-- 1 edge to [[_COMMUNITY_ContainerSnapshot]]
-- 1 edge to [[_COMMUNITY_TokenValidator]]
-- 1 edge to [[_COMMUNITY_EgressEvent]]
-- 1 edge to [[_COMMUNITY_TestSupplyChain]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 1 edge to [[_COMMUNITY_TestPIIDetection_1]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_GitGuard]]
-- 1 edge to [[_COMMUNITY_DriftDetector]]
-- 1 edge to [[_COMMUNITY_ServerConfig]]
-- 1 edge to [[_COMMUNITY_TestFileSandbox]]
-- 1 edge to [[_COMMUNITY_NetworkValidator]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_TestPromptGuard]]
-- 1 edge to [[_COMMUNITY_LogSanitizer]]
-- 1 edge to [[_COMMUNITY_TestContextGuard]]
-- 1 edge to [[_COMMUNITY_run_trivy_scan]]
-- 1 edge to [[_COMMUNITY_run_canary]]
-- 1 edge to [[_COMMUNITY_FalcoAlertWatcher]]
-- 1 edge to [[_COMMUNITY_parse_trivy_output]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
-- 1 edge to [[_COMMUNITY_get_wazuh_summary]]
+- 2 edges to [[_COMMUNITY_GitGuard]]
+- 2 edges to [[_COMMUNITY_SubagentMonitor]]
+- 2 edges to [[_COMMUNITY_PromptGuard]]
+- 2 edges to [[_COMMUNITY_patch_1]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_TestTempFiles]]
 
 ## Top bridge nodes
-- [[test_security_audit.py]] - degree 54, connects to 36 communities
 - [[ResourceGuard]] - degree 59, connects to 7 communities
-- [[ResourceLimits]] - degree 29, connects to 3 communities
-- [[TestResourceProtection]] - degree 16, connects to 3 communities
+- [[ResourceLimits]] - degree 29, connects to 4 communities
+- [[TestResourceProtection]] - degree 16, connects to 4 communities
+- [[test_resource_guard_limits.py]] - degree 13, connects to 2 communities
 - [[resource_guard.py]] - degree 11, connects to 2 communities

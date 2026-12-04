@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-incident-responseSKILL]] - document - .agents/skills/i-incident-response/SKILL.md
-- [[Skill incident-response]] - document - .agents/skills/i-incident-response/SKILL.md
+- [[Skill incident-response_1]] - document - .agents/skills/i-incident-response/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

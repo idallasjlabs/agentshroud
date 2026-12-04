@@ -1,43 +1,21 @@
 ---
-source_file: "gateway/tests/test_tool_chain_analyzer.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "Community 192"
-location: "L36"
+community: "_tool_req"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/_tool_req
 ---
 
 # TestToolChainAnalyzer
 
 ## Connections
-- [[.test_alert_callbacks()_1]] - `method` [EXTRACTED]
-- [[.test_approval_system()]] - `method` [EXTRACTED]
-- [[.test_basic_tool_call_tracking()]] - `method` [EXTRACTED]
-- [[.test_chain_length_limits()]] - `method` [EXTRACTED]
-- [[.test_config_file_to_outbound()]] - `method` [EXTRACTED]
-- [[.test_credential_to_outbound_blocking()]] - `method` [EXTRACTED]
-- [[.test_custom_patterns()_1]] - `method` [EXTRACTED]
-- [[.test_disabled_analyzer()]] - `method` [EXTRACTED]
-- [[.test_edge_cases()_4]] - `method` [EXTRACTED]
-- [[.test_exec_to_network_pattern()]] - `method` [EXTRACTED]
-- [[.test_global_stats()_1]] - `method` [EXTRACTED]
-- [[.test_initialization()_5]] - `method` [EXTRACTED]
-- [[.test_normal_tool_sequences_allowed()]] - `method` [EXTRACTED]
-- [[.test_pattern_configuration()]] - `method` [EXTRACTED]
-- [[.test_rapid_file_enumeration()]] - `method` [EXTRACTED]
-- [[.test_read_to_http_exfiltration()]] - `method` [EXTRACTED]
-- [[.test_read_to_message_exfiltration()]] - `method` [EXTRACTED]
-- [[.test_risk_score_calculation()]] - `method` [EXTRACTED]
-- [[.test_session_cleanup()_1]] - `method` [EXTRACTED]
-- [[.test_session_stats()_1]] - `method` [EXTRACTED]
-- [[.test_time_window_expiry()]] - `method` [EXTRACTED]
-- [[ChainAction]] - `uses` [INFERRED]
-- [[ChainMatch]] - `uses` [INFERRED]
-- [[RiskLevel_6]] - `uses` [INFERRED]
-- [[Test cases for ToolChainAnalyzer class.]] - `rationale_for` [EXTRACTED]
-- [[ToolChainAnalyzer]] - `uses` [INFERRED]
-- [[test_tool_chain_analyzer.py]] - `contains` [EXTRACTED]
+- [[dot-test_allowed_chain_passes()]] - `method` [EXTRACTED]
+- [[dot-test_analyzer_exception_fails_closed()]] - `method` [EXTRACTED]
+- [[dot-test_blocked_with_chain_match()]] - `method` [EXTRACTED]
+- [[dot-test_blocked_without_chain_match()]] - `method` [EXTRACTED]
+- [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_192
+#graphify/code #graphify/EXTRACTED #community/_tool_req

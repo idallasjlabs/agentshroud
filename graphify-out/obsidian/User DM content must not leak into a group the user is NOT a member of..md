@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "Community 31"
+community: "TestGroupMemoryInvisibleFromDM"
 location: "L165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/TestGroupMemoryInvisibleFromDM
 ---
 
 # User DM content must not leak into a group the user is NOT a member of.
 
 ## Connections
-- [[.test_user_dm_write_invisible_from_other_group()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_user_dm_write_invisible_from_other_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/TestGroupMemoryInvisibleFromDM

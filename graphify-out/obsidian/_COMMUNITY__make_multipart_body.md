@@ -30,12 +30,12 @@ members: 28
 - [[Without a pipeline, the sanitizer fallback still redacts caption PII.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[_make_multipart_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[process_outbound must run on multipart caption text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_5]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_7]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_8]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_10]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_11]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_12]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_13]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_14]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_15]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,11 +46,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY__make_sanitizer]]
-- 9 edges to [[_COMMUNITY_asyncio_5]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
+- 9 edges to [[_COMMUNITY_asyncio_7]]
+- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_BlockingPipeline]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
-- 1 edge to [[_COMMUNITY_TestOutboundScanUnification]]
 
 ## Top bridge nodes
 - [[dot-test_multipart_pipeline_block_non_owner()]] - degree 7, connects to 3 communities

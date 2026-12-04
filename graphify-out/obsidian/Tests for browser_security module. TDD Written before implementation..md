@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "rationale"
-community: "Community 25"
+community: "BrowserSecurityGuard"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/BrowserSecurityGuard
 ---
 
 # Tests for browser_security module. TDD: Written before implementation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_browser_security.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_25
+#graphify/rationale #graphify/EXTRACTED #community/BrowserSecurityGuard

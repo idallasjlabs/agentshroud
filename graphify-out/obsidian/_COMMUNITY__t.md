@@ -13,7 +13,7 @@ members: 63
 - [[dot-test_apply_writes_registry_and_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[dot-test_classification_is_deterministic()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[dot-test_confidence_is_bounded()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[dot-test_dry_run_writes_nothing()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[dot-test_dry_run_writes_nothing()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[dot-test_gap_report_reflects_full_registry_not_just_this_runs_delta()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[dot-test_gap_report_renders_and_lists_gaps()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[dot-test_gaps_are_honest_not_mitigated_or_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
@@ -59,7 +59,7 @@ members: 63
 - [[TestConsumeFieldEdge]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[TestDefenseLayerVocabulary]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[TestDriverIsolation]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[TestMain_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestMain]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[TestRewrite]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[TestTriageEntry]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[TestVersion]] - code - gateway/tests/test_triage_cve_mitigations.py
@@ -67,7 +67,7 @@ members: 63
 - [[_entry()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[_not_yet_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[_startup_scanner()]] - code - gateway/ingest_api/lifespan.py
-- [[_store_result()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_store_result()]] - code - gateway/ingest_api/lifespan.py
 - [[_t()]] - code - gateway/tests/test_triage_cve_mitigations.py
 - [[parametrize_14]] - code
 - [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
@@ -82,7 +82,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_WebContentScanner]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_asyncio_1]]
+- 1 edge to [[_COMMUNITY_asyncio_4]]
 
 ## Top bridge nodes
 - [[_t()]] - degree 46, connects to 1 community

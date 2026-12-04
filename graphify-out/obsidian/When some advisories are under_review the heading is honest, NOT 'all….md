@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_generate_cve_page.py"
 type: "rationale"
-community: "Community 139"
+community: "_make_cve"
 location: "L161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/_make_cve
 ---
 
 # When some advisories are under_review the heading is honest, NOT 'all…
 
 ## Connections
-- [[.test_under_review_in_heading_not_all_mitigated()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_under_review_in_heading_not_all_mitigated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_139
+#graphify/rationale #graphify/EXTRACTED #community/_make_cve

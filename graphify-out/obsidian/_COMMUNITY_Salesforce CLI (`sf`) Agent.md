@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-agentsagentssf]] - document - .agents/agents/sf.md
-- [[Auth Preflight (run FIRST, before any other `sf` command)]] - document - .agents/agents/sf.md
-- [[Command Map]] - document - .agents/agents/sf.md
-- [[Data investigation]] - document - .agents/agents/sf.md
-- [[Failed deploy triage]] - document - .agents/agents/sf.md
-- [[Identity]] - document - .agents/agents/sf.md
-- [[Operating Rules (non-negotiable)]] - document - .agents/agents/sf.md
-- [[Output Format_12]] - document - .agents/agents/sf.md
-- [[Risks]] - document - .agents/agents/sf.md
-- [[Safe deploy]] - document - .agents/agents/sf.md
-- [[Salesforce CLI (`sf`) Agent]] - document - .agents/agents/sf.md
-- [[Verify the Environment]] - document - .agents/agents/sf.md
-- [[Workflows]] - document - .agents/agents/sf.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)]] - document - .github/agents/i-sf.agent.md
+- [[Command Map]] - document - .github/agents/i-sf.agent.md
+- [[Data investigation]] - document - .github/agents/i-sf.agent.md
+- [[Failed deploy triage]] - document - .github/agents/i-sf.agent.md
+- [[Identity]] - document - .github/agents/i-sf.agent.md
+- [[Operating Rules (non-negotiable)]] - document - .github/agents/i-sf.agent.md
+- [[Output Format_1]] - document - .github/agents/i-sf.agent.md
+- [[Risks]] - document - .github/agents/i-sf.agent.md
+- [[Safe deploy]] - document - .github/agents/i-sf.agent.md
+- [[Salesforce CLI (`sf`) Agent]] - document - .github/agents/i-sf.agent.md
+- [[Verify the Environment]] - document - .github/agents/i-sf.agent.md
+- [[Workflows]] - document - .github/agents/i-sf.agent.md
+- [[i-sf.agent]] - document - .github/agents/i-sf.agent.md
 
 ## Live Query (requires Dataview plugin)
 

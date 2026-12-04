@@ -26,7 +26,7 @@ members: 22
 - [[Pinned Vendor Versions Single Source of Truth (dockerversions.env)]] - rationale - .github/workflows/update-cve-page.yml
 - [[Reporting a Vulnerability]] - document - SECURITY.md
 - [[Response Timeline]] - document - SECURITY.md
-- [[Security Architecture]] - document - SECURITY.md
+- [[Security Architecture_11]] - document - SECURITY.md
 - [[Security Scanning]] - document - SECURITY.md
 - [[Supported Versions]] - document - SECURITY.md
 - [[Upstream Agent CVE Tracking]] - document - SECURITY.md
@@ -39,12 +39,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud™ README]]
-- 1 edge to [[_COMMUNITY_75 Security Modules]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ Brand Guidelines_1]]
+- 1 edge to [[_COMMUNITY_README]]
 - 1 edge to [[_COMMUNITY_AgentShroud Operations Cheat Sheet]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ Brand Guidelines]]
 
 ## Top bridge nodes
-- [[AgentShroud™ Security Policy]] - degree 14, connects to 2 communities
+- [[AgentShroud™ Security Policy]] - degree 13, connects to 2 communities
 - [[Kill Switch Operations]] - degree 2, connects to 1 community
-- [[7-Layer Security Architecture]] - degree 2, connects to 1 community

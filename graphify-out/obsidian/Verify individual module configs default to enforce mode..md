@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "rationale"
-community: "Community 25"
+community: "SubagentMonitor"
 location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/SubagentMonitor
 ---
 
 # Verify individual module configs default to enforce mode.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestModuleConfigDefaults]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_25
+#graphify/rationale #graphify/EXTRACTED #community/SubagentMonitor

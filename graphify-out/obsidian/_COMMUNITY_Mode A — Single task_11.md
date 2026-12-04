@@ -9,13 +9,13 @@ members: 24
 
 ## Members
 - [[dot-ompagentsi-hdev]] - document - .omp/agents/i-hdev.md
-- [[Guardrails_36]] - document - .omp/agents/i-hdev.md
-- [[Invocation_20]] - document - .omp/agents/i-hdev.md
+- [[Guardrails_22]] - document - .omp/agents/i-hdev.md
+- [[Invocation_13]] - document - .omp/agents/i-hdev.md
 - [[Jira ticket — every development batch gets one_12]] - document - .omp/agents/i-hdev.md
 - [[Mode A — Single task_12]] - document - .omp/agents/i-hdev.md
 - [[Mode B — Comprehensive review sweep_14]] - document - .omp/agents/i-hdev.md
 - [[Reviewers and fixer available to you_12]] - document - .omp/agents/i-hdev.md
-- [[Role_217]] - document - .omp/agents/i-hdev.md
+- [[Role_167]] - document - .omp/agents/i-hdev.md
 - [[Skill Hermes Dev Workflow (HDEV)_6]] - document - .omp/agents/i-hdev.md
 - [[Step 1 — Sync and confirm clean state_12]] - document - .omp/agents/i-hdev.md
 - [[Step 10 — Notify the owner_12]] - document - .omp/agents/i-hdev.md

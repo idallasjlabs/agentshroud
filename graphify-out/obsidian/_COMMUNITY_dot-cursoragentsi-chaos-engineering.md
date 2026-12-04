@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-chaos-engineering]] - document - .cursor/agents/i-chaos-engineering.md
-- [[Skill chaos-engineering_4]] - document - .cursor/agents/i-chaos-engineering.md
+- [[Skill chaos-engineering_2]] - document - .cursor/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "Community 0"
+community: "PIIConfig"
 location: "L440"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # TestRealWorldScenarios
 
 ## Connections
-- [[.test_email_content_scanning()]] - `method` [EXTRACTED]
-- [[.test_icloud_contact_scanning()]] - `method` [EXTRACTED]
+- [[dot-test_email_content_scanning()]] - `method` [EXTRACTED]
+- [[dot-test_icloud_contact_scanning()]] - `method` [EXTRACTED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RedactionDetail]] - `uses` [INFERRED]
-- [[RedactionResult_1]] - `uses` [INFERRED]
+- [[RedactionResult]] - `uses` [INFERRED]
 - [[Test realistic tool result scenarios]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/PIIConfig

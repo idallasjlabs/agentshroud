@@ -22,10 +22,10 @@ members: 20
 - [[H.2 Pause Step Functions Before Testing_7]] - document - .opencode/agents/i-qa.md
 - [[H.3 Database Tables for Test Data_7]] - document - .opencode/agents/i-qa.md
 - [[H.4 Cleanup Verification Checklist_7]] - document - .opencode/agents/i-qa.md
-- [[Objective_13]] - document - .opencode/agents/i-qa.md
-- [[Output Format_104]] - document - .opencode/agents/i-qa.md
+- [[Objective_15]] - document - .opencode/agents/i-qa.md
+- [[Output Format_81]] - document - .opencode/agents/i-qa.md
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_7]] - document - .opencode/agents/i-qa.md
-- [[Role_249]] - document - .opencode/agents/i-qa.md
+- [[Role_194]] - document - .opencode/agents/i-qa.md
 - [[Skill Quality Assurance (QA)_7]] - document - .opencode/agents/i-qa.md
 - [[Testing Hierarchy_7]] - document - .opencode/agents/i-qa.md
 

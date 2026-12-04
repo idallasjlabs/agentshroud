@@ -10,7 +10,7 @@ members: 13
 ## Members
 - [[Dashboard Access]] - document - docs/setup/setup-guide.md
 - [[Development (local testing)]] - document - docs/setup/setup-guide.md
-- [[Health Check_2]] - document - docs/setup/setup-guide.md
+- [[Health Check]] - document - docs/setup/setup-guide.md
 - [[Production (background daemon)]] - document - docs/setup/setup-guide.md
 - [[Production with Restart Policy]] - document - docs/setup/setup-guide.md
 - [[Proxy Mode (Default)]] - document - docs/setup/setup-guide.md

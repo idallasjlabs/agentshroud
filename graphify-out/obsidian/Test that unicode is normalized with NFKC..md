@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "rationale"
-community: "Community 61"
+community: "TestMetadataGuard"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/TestMetadataGuard
 ---
 
 # Test that unicode is normalized with NFKC.
 
 ## Connections
-- [[.test_sanitize_filename_normalizes_unicode()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_sanitize_filename_normalizes_unicode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/TestMetadataGuard
