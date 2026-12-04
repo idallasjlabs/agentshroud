@@ -1,19 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/managementpy
 ---
 
 # get
 
 ## Connections
-- [[dashboard_stats()]] - `references` [EXTRACTED]
-- [[dashboard_ws_token()]] - `references` [EXTRACTED]
-- [[get_collaborators()]] - `references` [EXTRACTED]
-- [[serve_dashboard()]] - `references` [EXTRACTED]
+- [[approvals()]] - `references` [EXTRACTED]
+- [[audit()]] - `references` [EXTRACTED]
+- [[collaborators()]] - `references` [EXTRACTED]
+- [[credentials_health()]] - `references` [EXTRACTED]
+- [[credentials_status()]] - `references` [EXTRACTED]
+- [[dashboard()]] - `references` [EXTRACTED]
+- [[dashboard_main()]] - `references` [EXTRACTED]
+- [[falco_dashboard()]] - `references` [EXTRACTED]
+- [[get_egress_allowlist()]] - `references` [EXTRACTED]
+- [[killswitch()]] - `references` [EXTRACTED]
+- [[modules()]] - `references` [EXTRACTED]
+- [[security_overview()]] - `references` [EXTRACTED]
+- [[ssh()]] - `references` [EXTRACTED]
+- [[wazuh_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/managementpy

@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-mcpm-doctor/README.md"
 type: "document"
-community: "Community 1673"
+community: "MCP Doctor (MCPM-DOCTOR)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1673
+  - community/MCP_Doctor_MCPM-DOCTOR
 ---
 
 # hermes/skills/i-mcpm-doctor/README.md
 
 ## Connections
-- [[MCP Doctor (MCPM-DOCTOR)_1]] - `contains` [EXTRACTED]
+- [[MCP Doctor (MCPM-DOCTOR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1673
+#graphify/document #graphify/EXTRACTED #community/MCP_Doctor_MCPM-DOCTOR

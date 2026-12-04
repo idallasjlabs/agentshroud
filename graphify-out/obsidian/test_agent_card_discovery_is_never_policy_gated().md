@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 43"
+community: "A2AProxy"
 location: "L372"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/A2AProxy
 ---
 
 # test_agent_card_discovery_is_never_policy_gated()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[GET .well-knownagent-card.json must pass through with NO authpeer…]] - `rationale_for` [EXTRACTED]
-- [[_StubForwarder_1]] - `references` [EXTRACTED]
-- [[asyncio_88]] - `references` [EXTRACTED]
+- [[_StubForwarder_2]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

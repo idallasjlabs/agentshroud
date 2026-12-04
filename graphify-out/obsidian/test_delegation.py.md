@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 1100"
+community: "test_delegation.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1100
+  - community/test_delegationpy
 ---
 
 # test_delegation.py
@@ -25,6 +25,6 @@ tags:
 - [[TestSerialization]] - `contains` [EXTRACTED]
 - [[Tests for gatewaysecuritydelegation.py — V9-T1 Owner-away privilege…]] - `rationale_for` [EXTRACTED]
 - [[delegation.py]] - `imports_from` [EXTRACTED]
-- [[mgr()]] - `contains` [EXTRACTED]
+- [[mgr()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1100
+#graphify/code #graphify/EXTRACTED #community/test_delegationpy

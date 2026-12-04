@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 55"
-location: "L964"
+community: "ingest_api/config.py"
+location: "L102"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_55
+  - graphify/INFERRED
+  - community/ingest_api/configpy
 ---
 
 # emit()
 
 ## Connections
-- [[.test_session_store_parameter_violation_blocks_non_owner()]] - `contains` [EXTRACTED]
+- [[edge()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

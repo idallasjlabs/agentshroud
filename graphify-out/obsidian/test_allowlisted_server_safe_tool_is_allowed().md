@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "load_config"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/load_config
 ---
 
 # test_allowlisted_server_safe_tool_is_allowed()
@@ -16,4 +16,4 @@ tags:
 - [[MCPPolicyEngine]] - `uses` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/load_config

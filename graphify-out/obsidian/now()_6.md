@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 157"
-location: "L1976"
+community: "_sleep"
+location: "L1929"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/_sleep
 ---
 
 # now()
 
 ## Connections
-- [[.test_zero_new_cves_marks_checked_immediately()]] - `contains` [EXTRACTED]
+- [[dot-test_undelivered_new_cves_retries_not_marked_checked()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/_sleep

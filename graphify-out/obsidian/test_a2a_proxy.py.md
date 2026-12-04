@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 43"
+community: "A2AProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/A2AProxy
 ---
 
 # test_a2a_proxy.py
@@ -21,14 +21,14 @@ tags:
 - [[DifferentialPIIDetector]] - `imports` [EXTRACTED]
 - [[Tests for the A2A (Agent-to-Agent) inbound proxy interceptor (SCRUM-129).…]] - `rationale_for` [EXTRACTED]
 - [[_StubAuditStore]] - `contains` [EXTRACTED]
-- [[_StubForwarder_1]] - `contains` [EXTRACTED]
+- [[_StubForwarder_2]] - `contains` [EXTRACTED]
 - [[_base_policy_engine()]] - `contains` [EXTRACTED]
-- [[_jsonrpc()_1]] - `contains` [EXTRACTED]
+- [[_jsonrpc()_2]] - `contains` [EXTRACTED]
 - [[_redact_message_text()]] - `imports` [EXTRACTED]
 - [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 - [[a2a_proxy.py]] - `imports_from` [EXTRACTED]
 - [[forwarder()_1]] - `contains` [EXTRACTED]
-- [[proxy()_3]] - `contains` [EXTRACTED]
+- [[proxy()]] - `contains` [EXTRACTED]
 - [[test_agent_card_discovery_is_never_policy_gated()]] - `contains` [EXTRACTED]
 - [[test_agent_card_discovery_is_still_audited()]] - `contains` [EXTRACTED]
 - [[test_extract_text_concatenates_text_parts()]] - `contains` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[test_resolve_peer_id_uses_constant_time_comparison()]] - `contains` [EXTRACTED]
 - [[test_resolve_peer_id_whitespace_only_token_returns_none()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

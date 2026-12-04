@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 9"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[client()_5]] - `references` [EXTRACTED]
-- [[holder()]] - `references` [EXTRACTED]
-- [[ks_engine()]] - `references` [EXTRACTED]
-- [[state()]] - `references` [EXTRACTED]
+- [[approval_queue()_1]] - `references` [EXTRACTED]
+- [[queue_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

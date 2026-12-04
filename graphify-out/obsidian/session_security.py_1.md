@@ -1,24 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
 type: "document"
-community: "Community 772"
-location: "L10"
+community: "Function Details"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_772
+  - community/Function_Details
 ---
 
-# session_security.py
+# session_security.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_28]] - `contains` [EXTRACTED]
-- [[Function Details_41]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_44]] - `contains` [EXTRACTED]
-- [[Purpose_163]] - `contains` [EXTRACTED]
-- [[Related_45]] - `contains` [EXTRACTED]
-- [[Responsibilities_48]] - `contains` [EXTRACTED]
-- [[Threat Model_18]] - `contains` [EXTRACTED]
-- [[session_security.py]] - `contains` [EXTRACTED]
+- [[session_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_772
+#graphify/document #graphify/EXTRACTED #community/Function_Details

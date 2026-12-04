@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "document"
-community: "Community 647"
+community: "hermes/SOUL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/hermes/SOULmd
 ---
 
 # hermes/SOUL.md
@@ -17,8 +17,8 @@ tags:
 - [[AgentShroud Hermes — System Identity_2]] - `contains` [EXTRACTED]
 - [[EgressFilter_1]] - `references` [EXTRACTED]
 - [[Isaiah Jefferson (Owner)]] - `references` [EXTRACTED]
-- [[OpenClaw_2]] - `references` [EXTRACTED]
-- [[PII Sanitizer_1]] - `references` [EXTRACTED]
+- [[OpenClaw_3]] - `references` [EXTRACTED]
+- [[PII Sanitizer_2]] - `references` [EXTRACTED]
 - [[TrustManager_1]] - `references` [EXTRACTED]
 - [[agentshroud-ssh-exec.sh helper]] - `references` [EXTRACTED]
 - [[marvin (lab host)]] - `references` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[tirith command-safety scanner]] - `references` [EXTRACTED]
 - [[trillian (lab host)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_647
+#graphify/document #graphify/EXTRACTED #community/hermes/SOULmd

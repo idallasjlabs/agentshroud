@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[router()_2]] - `references` [EXTRACTED]
-- [[router_config()]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

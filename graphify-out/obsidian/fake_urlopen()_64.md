@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
-location: "L703"
+community: ".test_collaborator_help_uses_local_notice"
+location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/test_collaborator_help_uses_local_notice
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_owner_revoke_command_persists_pause_to_disk()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_help_uses_local_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_help_uses_local_notice

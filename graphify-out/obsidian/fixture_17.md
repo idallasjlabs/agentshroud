@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "test_trust_manager.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_trust_managerpy
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()]] - `references` [EXTRACTED]
-- [[pipeline()]] - `references` [EXTRACTED]
-- [[sanitizer()]] - `references` [EXTRACTED]
-- [[trust_manager()]] - `references` [EXTRACTED]
+- [[manager()]] - `references` [EXTRACTED]
+- [[strict_config()]] - `references` [EXTRACTED]
+- [[strict_manager()]] - `references` [EXTRACTED]
+- [[trust_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

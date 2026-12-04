@@ -1,20 +1,20 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "plan_remediation"
 location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/plan_remediation
 ---
 
 # load_registry()
 
 ## Connections
-- [[Any_57]] - `references` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
 - [[Import the committed OpenClaw registry.]] - `rationale_for` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_25]] - `calls` [EXTRACTED]
+- [[main()_37]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

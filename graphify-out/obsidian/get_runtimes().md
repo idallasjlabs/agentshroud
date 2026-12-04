@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "Community 488"
+community: "installer.py"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_488
+  - community/installerpy
 ---
 
 # get_runtimes()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Get available runtimes with recommendations.]] - `rationale_for` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
-- [[get_4]] - `references` [EXTRACTED]
+- [[get_6]] - `references` [EXTRACTED]
 - [[get_security_comparison()]] - `calls` [EXTRACTED]
-- [[installer.py]] - `contains` [EXTRACTED]
+- [[installer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_488
+#graphify/code #graphify/EXTRACTED #community/installerpy

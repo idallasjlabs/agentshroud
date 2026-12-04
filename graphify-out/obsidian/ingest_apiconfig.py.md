@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "ingest_api/config.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ingest_api/configpy
 ---
 
 # ingest_api/config.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueueConfig]] - `contains` [EXTRACTED]
-- [[AuditExportConfig]] - `contains` [EXTRACTED]
+- [[AuditExportConfig_1]] - `contains` [EXTRACTED]
 - [[BotConfig]] - `imports` [EXTRACTED]
 - [[ChannelsConfig]] - `contains` [EXTRACTED]
 - [[GatewayConfig]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[PIIConfig]] - `contains` [EXTRACTED]
 - [[RouterConfig]] - `contains` [EXTRACTED]
 - [[SSHConfig]] - `imports` [EXTRACTED]
-- [[SecurityConfig_3]] - `contains` [EXTRACTED]
+- [[SecurityConfig_4]] - `contains` [EXTRACTED]
 - [[SecurityModuleConfig]] - `contains` [EXTRACTED]
 - [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[ToolRiskConfig]] - `contains` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiauth.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apirouter.py]] - `imports_from` [EXTRACTED]
-- [[ledger.py_2]] - `imports_from` [EXTRACTED]
+- [[ledger.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[load_config()]] - `contains` [EXTRACTED]
 - [[profiles.py]] - `imports_from` [EXTRACTED]
@@ -49,13 +49,15 @@ tags:
 - [[queue.py]] - `imports_from` [EXTRACTED]
 - [[reload_config()]] - `contains` [EXTRACTED]
 - [[resolve_config_path()]] - `contains` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[secrets.py]] - `imports` [EXTRACTED]
 - [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_approval_queue.py]] - `imports_from` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports_from` [EXTRACTED]
 - [[test_audit_chain.py]] - `imports_from` [EXTRACTED]
+- [[test_block_credentials.py]] - `imports_from` [EXTRACTED]
 - [[test_canary.py]] - `imports_from` [EXTRACTED]
 - [[test_config.py]] - `imports_from` [EXTRACTED]
 - [[test_config_hot_reload.py]] - `imports_from` [EXTRACTED]
@@ -84,4 +86,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

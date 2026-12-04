@@ -1,19 +1,19 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "scripts/soak_status.py"
 type: "code"
-community: "Community 126"
-location: "L409"
+community: "classify"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/classify
 ---
 
 # main()
 
 ## Connections
-- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser]] - `calls` [EXTRACTED]
-- [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
+- [[check-soak-status.sh]] - `references` [EXTRACTED]
+- [[classify()]] - `calls` [EXTRACTED]
+- [[soak_status.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/classify

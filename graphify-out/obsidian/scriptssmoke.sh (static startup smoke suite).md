@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/smoke.sh"
 type: "code"
-community: "Community 2852"
+community: "scripts/smoke.sh (static startup smoke suite)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2852
+  - community/scripts/smokesh_static_startup_smoke_suite
 ---
 
 # scripts/smoke.sh (static startup smoke suite)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2852
+#graphify/code #graphify/EXTRACTED #community/scripts/smokesh_static_startup_smoke_suite

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 1756"
-location: "L342"
+community: "test_soc_router_coverage.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1756
+  - community/test_soc_router_coveragepy
 ---
 
 # list_services()
 
 ## Connections
-- [[.test_maps_container_status_and_health()]] - `contains` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1756
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

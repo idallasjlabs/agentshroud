@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "Community 0"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/PIIConfig
 ---
 
 # test_enforce_defaults.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `imports` [EXTRACTED]
-- [[SecurityConfig_3]] - `imports` [EXTRACTED]
+- [[SecurityConfig_4]] - `imports` [EXTRACTED]
 - [[SecurityModuleConfig]] - `imports` [EXTRACTED]
 - [[Test enforce-by-default functionality for core security modules.]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[get_module_mode()]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

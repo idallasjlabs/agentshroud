@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/soc/modelspy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
+- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

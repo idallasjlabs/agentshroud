@@ -17,7 +17,7 @@ tags:
 - [[dot-_check_thresholds()]] - `calls` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()]] - `calls` [EXTRACTED]
 - [[MultiTurnTracker]] - `method` [EXTRACTED]
-- [[SessionContext_1]] - `calls` [EXTRACTED]
+- [[SessionContext]] - `calls` [EXTRACTED]
 - [[Track a message and response pair for disclosure analysis. Args session_id…]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionContext

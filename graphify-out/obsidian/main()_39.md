@@ -1,26 +1,26 @@
 ---
-source_file: "cli/src/main.rs"
+source_file: ".llm_settings/scripts/session-prompt-setup.sh"
 type: "code"
-community: "main.rs"
-location: "L631"
+community: "session-prompt-setup.sh"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/session-prompt-setupsh
 ---
 
 # main()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [EXTRACTED]
-- [[dot-new()]] - `calls` [EXTRACTED]
-- [[dot-ok()_2]] - `calls` [EXTRACTED]
-- [[dot-post()_2]] - `calls` [EXTRACTED]
-- [[Result]] - `references` [EXTRACTED]
-- [[main.rs]] - `contains` [EXTRACTED]
-- [[print_output()]] - `calls` [EXTRACTED]
-- [[resolve_token()]] - `calls` [EXTRACTED]
-- [[run_approvals_decide()]] - `calls` [EXTRACTED]
-- [[run_approvals_list()]] - `calls` [EXTRACTED]
+- [[_hdr()]] - `calls` [EXTRACTED]
+- [[_info()]] - `calls` [EXTRACTED]
+- [[_inject_all()]] - `calls` [EXTRACTED]
+- [[_ok()_2]] - `calls` [EXTRACTED]
+- [[_parse_args()]] - `calls` [EXTRACTED]
+- [[_remove_all()]] - `calls` [EXTRACTED]
+- [[_resolve_prompt_file()]] - `calls` [EXTRACTED]
+- [[_warn()]] - `calls` [EXTRACTED]
+- [[session-prompt-setup.sh]] - `defines` [EXTRACTED]
+- [[session-prompt-setup.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh

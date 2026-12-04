@@ -1,21 +1,17 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "document"
-community: "Community 441"
+community: "AgentShroud Project Terminology"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_441
+  - community/AgentShroud_Project_Terminology
 ---
 
-# Glossary
+# glossary.md
 
 ## Connections
-- [[AgentShroud Project Terminology]] - `contains` [EXTRACTED]
-- [[Operational Terms]] - `contains` [EXTRACTED]
-- [[Security Terms]] - `contains` [EXTRACTED]
-- [[Technical Abbreviations]] - `contains` [EXTRACTED]
-- [[glossary]] - `contains` [EXTRACTED]
+- [[Glossary_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_441
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Project_Terminology

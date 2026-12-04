@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "Community 1"
+community: "test_main_simple.py"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_main_simplepy
 ---
 
 # test_approval_request_valid()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
 - [[Test ApprovalRequest with valid data]] - `rationale_for` [EXTRACTED]
-- [[asyncio_25]] - `references` [EXTRACTED]
+- [[asyncio_43]] - `references` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

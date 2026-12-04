@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L496"
+community: ".test_healthcheck_with_zero_width_char_is_handled_locally"
+location: "L4827"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/test_healthcheck_with_zero_width_char_is_handled_locally
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_owner_collabs_command_shows_named_roster()]] - `contains` [EXTRACTED]
+- [[dot-test_healthcheck_with_zero_width_char_is_handled_locally()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/test_healthcheck_with_zero_width_char_is_handled_locally

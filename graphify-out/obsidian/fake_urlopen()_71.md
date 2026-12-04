@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L4716"
+community: "FakeRBAC"
+location: "L4565"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/FakeRBAC
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_plain_model_question_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_healthcheck_is_handled_locally()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

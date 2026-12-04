@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/bear-notes/SKILL.md"
 type: "concept"
-community: "Community 1136"
+community: "Bear Notes"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1136
+  - community/Bear_Notes
 ---
 
 # grizzly CLI (Bear notes)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[bear-notesSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1136
+#graphify/concept #graphify/EXTRACTED #community/Bear_Notes

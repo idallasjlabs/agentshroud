@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 190"
+community: "SSHConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/SSHConfig
 ---
 
 # fixture
 
 ## Connections
-- [[_no_enable_env()]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
+- [[ssh_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/SSHConfig

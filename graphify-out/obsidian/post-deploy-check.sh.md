@@ -1,23 +1,23 @@
 ---
 source_file: "scripts/post-deploy-check.sh"
 type: "code"
-community: "Community 902"
+community: "deployment-mode.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_902
+  - community/deployment-modesh
 ---
 
 # post-deploy-check.sh
 
 ## Connections
 - [[_svc_container()]] - `defines` [EXTRACTED]
-- [[check()_15]] - `defines` [EXTRACTED]
+- [[check()_17]] - `defines` [EXTRACTED]
 - [[check-soak-status.sh]] - `references` [EXTRACTED]
 - [[deployment-mode.sh]] - `imports_from` [INFERRED]
 - [[post-deploy-check.sh script]] - `contains` [EXTRACTED]
 - [[run_test()]] - `semantically_similar_to` [INFERRED]
 - [[update-agentshroud.sh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_902
+#graphify/code #graphify/EXTRACTED #community/deployment-modesh

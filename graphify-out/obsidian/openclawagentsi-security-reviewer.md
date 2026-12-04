@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 1278"
+community: "Security Review (SEC)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1278
+  - community/Security_Review_SEC
 ---
 
 # openclaw/agents/i-security-reviewer.md
@@ -15,4 +15,4 @@ tags:
 - [[Security Review (SEC)]] - `contains` [EXTRACTED]
 - [[security-reviewer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1278
+#graphify/document #graphify/EXTRACTED #community/Security_Review_SEC

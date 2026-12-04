@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 54"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/PIIConfig
 ---
 
 # fixture
 
 ## Connections
-- [[prompt_protection()]] - `references` [EXTRACTED]
-- [[sample_protected_content()]] - `references` [EXTRACTED]
+- [[sanitizer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 712"
+community: "GroupRole"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/GroupRole
 ---
 
 # str
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel_6]] - `inherits` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_712
+#graphify/code #graphify/EXTRACTED #community/GroupRole

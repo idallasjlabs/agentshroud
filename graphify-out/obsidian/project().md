@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "Community 13"
+community: "TeamsConfig"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/TeamsConfig
 ---
 
 # project()
 
 ## Connections
 - [[ProjectConfig]] - `uses` [INFERRED]
-- [[fixture_25]] - `references` [EXTRACTED]
+- [[fixture_23]] - `references` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

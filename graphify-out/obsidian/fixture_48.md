@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1421"
+community: "TestEgressTelegramNotify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1421
+  - community/TestEgressTelegramNotify
 ---
 
 # fixture
 
 ## Connections
-- [[.registry()]] - `references` [EXTRACTED]
+- [[dot-notifier()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1421
+#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "Community 0"
+community: "ingest_api/config.py"
 location: "L396"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/ingest_api/configpy
 ---
 
 # enhanced_mfa_queue()
@@ -17,7 +17,7 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[MFAGuard]] - `uses` [INFERRED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
-- [[fixture_140]] - `references` [EXTRACTED]
+- [[fixture_119]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

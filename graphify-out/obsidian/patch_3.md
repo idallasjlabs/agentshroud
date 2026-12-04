@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 85"
+community: "TestApprovalHardening"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/TestApprovalHardening
 ---
 
 # patch
 
 ## Connections
-- [[.test_incident_logging()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
+- [[dot-test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
+- [[dot-test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

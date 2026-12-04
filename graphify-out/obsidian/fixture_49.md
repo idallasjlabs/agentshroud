@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "ConfigIntegrityMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/ConfigIntegrityMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_4]] - `references` [EXTRACTED]
-- [[monitor()_1]] - `references` [EXTRACTED]
-- [[monitor_config()_2]] - `references` [EXTRACTED]
-- [[strict_config()_2]] - `references` [EXTRACTED]
-- [[strict_monitor()]] - `references` [EXTRACTED]
+- [[dirs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

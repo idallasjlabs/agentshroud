@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/session-logs/SKILL.md"
 type: "document"
-community: "Community 775"
+community: "Common Queries"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_775
+  - community/Common_Queries
 ---
 
 # session-logs
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Common Queries]] - `contains` [EXTRACTED]
 - [[Fast text-only hint (low noise)]] - `contains` [EXTRACTED]
-- [[Location]] - `contains` [EXTRACTED]
-- [[Structure]] - `contains` [EXTRACTED]
-- [[Tips]] - `contains` [EXTRACTED]
-- [[Trigger]] - `contains` [EXTRACTED]
+- [[Location_1]] - `contains` [EXTRACTED]
+- [[Structure_1]] - `contains` [EXTRACTED]
+- [[Tips_3]] - `contains` [EXTRACTED]
+- [[Trigger_4]] - `contains` [EXTRACTED]
 - [[session-logsSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_775
+#graphify/document #graphify/EXTRACTED #community/Common_Queries

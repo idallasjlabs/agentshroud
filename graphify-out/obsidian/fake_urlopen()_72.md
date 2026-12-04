@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L5569"
+community: "FakeRBAC"
+location: "L6851"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/FakeRBAC
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_self_diagnose_dedupe_handles_missing_update_id_different_messages()]] - `contains` [EXTRACTED]
+- [[dot-test_rate_limit_notice_mentions_configured_limit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

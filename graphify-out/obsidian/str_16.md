@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 6"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # str
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[InjectionAction]] - `inherits` [EXTRACTED]
+- [[InjectionSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

@@ -2,7 +2,7 @@
 source_file: "gateway/skills/manifest.py"
 type: "code"
 community: ".from_source"
-location: "L125"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .to_dict()
 
 ## Connections
-- [[dot-to_json()]] - `calls` [EXTRACTED]
-- [[SkillsManifest]] - `method` [EXTRACTED]
+- [[ManifestEntry]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/from_source

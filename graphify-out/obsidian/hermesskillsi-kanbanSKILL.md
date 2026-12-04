@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-kanban/SKILL.md"
 type: "document"
-community: "Community 2132"
+community: "hermes/skills/i-kanban/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2132
+  - community/hermes/skills/i-kanban/SKILLmd
 ---
 
 # hermes/skills/i-kanban/SKILL.md
 
 ## Connections
-- [[Skill kanban_1]] - `contains` [EXTRACTED]
+- [[Skill kanban_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2132
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-kanban/SKILLmd

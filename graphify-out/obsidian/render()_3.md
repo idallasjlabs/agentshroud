@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
+community: "sync-cve-registry.py"
 location: "L310"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_64
+  - graphify/EXTRACTED
+  - community/sync-cve-registrypy
 ---
 
 # render()
@@ -17,4 +17,4 @@ tags:
 - [[_insert_into_list()]] - `calls` [EXTRACTED]
 - [[append_ghsa_entries()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

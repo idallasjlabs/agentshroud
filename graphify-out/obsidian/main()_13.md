@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "Community 133"
+community: "SecureBrowser"
 location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/SecureBrowser
 ---
 
 # main()
@@ -16,4 +16,4 @@ tags:
 - [[SecureBrowser_3]] - `calls` [EXTRACTED]
 - [[securebrowserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

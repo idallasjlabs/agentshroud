@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 1"
+community: "ingest_api/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/ingest_api/mainpy
 ---
 
 # ingest_api/main.py
@@ -15,7 +15,7 @@ tags:
 - [[Action]] - `imports` [EXTRACTED]
 - [[ApprovalMode]] - `imports` [EXTRACTED]
 - [[ApprovalRequest]] - `imports` [EXTRACTED]
-- [[AuditExportConfig_1]] - `imports` [EXTRACTED]
+- [[AuditExportConfig]] - `imports` [EXTRACTED]
 - [[AuditExporter]] - `imports` [EXTRACTED]
 - [[CollaboratorGreeter]] - `imports` [EXTRACTED]
 - [[ContainerSnapshot]] - `imports` [EXTRACTED]
@@ -51,6 +51,7 @@ tags:
 - [[Session]] - `imports` [EXTRACTED]
 - [[SlackAPIProxy]] - `imports` [EXTRACTED]
 - [[TelegramAPIProxy]] - `imports` [EXTRACTED]
+- [[TokenValidator]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[UpdateReplayBuffer]] - `imports` [EXTRACTED]
 - [[_build_activity_entries_from_contributor_logs()]] - `imports` [EXTRACTED]
@@ -68,9 +69,9 @@ tags:
 - [[add_blocked_domain()]] - `contains` [EXTRACTED]
 - [[api.py_2]] - `imports_from` [EXTRACTED]
 - [[approval.py]] - `imports_from` [EXTRACTED]
-- [[auth_dep()_3]] - `contains` [EXTRACTED]
+- [[auth_dep()_2]] - `contains` [EXTRACTED]
 - [[build_correlation_summary()]] - `imports` [EXTRACTED]
-- [[clamav_scanner.py_2]] - `imports_from` [EXTRACTED]
+- [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
 - [[collaborator_greeter.py]] - `imports_from` [EXTRACTED]
 - [[conftest.py]] - `imports_from` [EXTRACTED]
 - [[container_security_profile()]] - `contains` [EXTRACTED]
@@ -116,7 +117,7 @@ tags:
 - [[lifespan()]] - `imports` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[limit_request_body()]] - `contains` [EXTRACTED]
-- [[list_agents()_1]] - `contains` [EXTRACTED]
+- [[list_agents()]] - `contains` [EXTRACTED]
 - [[list_blocked_domains()]] - `contains` [EXTRACTED]
 - [[list_blocked_message_quarantine()]] - `contains` [EXTRACTED]
 - [[list_blocked_outbound_quarantine()]] - `contains` [EXTRACTED]
@@ -130,17 +131,17 @@ tags:
 - [[log_requests()]] - `contains` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
 - [[management.py]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy_endpoint()]] - `contains` [EXTRACTED]
 - [[mcp_result_endpoint()]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[ollama_api_proxy()]] - `contains` [EXTRACTED]
 - [[op_proxy()]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[preferred_scan_binary()]] - `imports` [EXTRACTED]
 - [[privacy_audit()]] - `contains` [EXTRACTED]
 - [[privacy_policy_status()]] - `contains` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[proxy.py]] - `imports_from` [EXTRACTED]
 - [[proxy_status()]] - `contains` [EXTRACTED]
 - [[pydantic]] - `imports_from` [EXTRACTED]
@@ -158,11 +159,11 @@ tags:
 - [[run_cis_benchmark()]] - `contains` [EXTRACTED]
 - [[run_clamav_scan()]] - `contains` [EXTRACTED]
 - [[run_openscap_scan()]] - `contains` [EXTRACTED]
-- [[run_trivy_scan()_2]] - `contains` [EXTRACTED]
+- [[run_trivy_scan()]] - `contains` [EXTRACTED]
 - [[scanner_history()]] - `contains` [EXTRACTED]
 - [[security_headers_middleware()]] - `contains` [EXTRACTED]
 - [[security_health_report()]] - `contains` [EXTRACTED]
-- [[set_user_role()_1]] - `contains` [EXTRACTED]
+- [[set_user_role()]] - `contains` [EXTRACTED]
 - [[slack_api_proxy()]] - `contains` [EXTRACTED]
 - [[slack_proxy.py]] - `imports_from` [EXTRACTED]
 - [[slack_ws_relay()]] - `contains` [EXTRACTED]
@@ -179,7 +180,7 @@ tags:
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[system_control()]] - `contains` [EXTRACTED]
 - [[telegram_api_proxy()]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 - [[telegram_replay.py]] - `imports_from` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `imports_from` [EXTRACTED]
 - [[test_channel_ownership.py]] - `imports_from` [EXTRACTED]
@@ -203,8 +204,8 @@ tags:
 - [[test_v1_models_synthetic.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[verify_killswitch()]] - `contains` [EXTRACTED]
-- [[version_routes.py_2]] - `imports_from` [EXTRACTED]
+- [[version_routes.py]] - `imports_from` [EXTRACTED]
 - [[wazuh_alerts()]] - `contains` [EXTRACTED]
-- [[wazuh_client.py_2]] - `imports_from` [EXTRACTED]
+- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

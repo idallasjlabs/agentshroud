@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "GatewayConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/GatewayConfig
 ---
 
 # fixture
 
 ## Connections
-- [[proxy()_1]] - `references` [EXTRACTED]
-- [[ssh_config()_1]] - `references` [EXTRACTED]
+- [[auth_headers()_4]] - `references` [EXTRACTED]
+- [[client()_11]] - `references` [EXTRACTED]
+- [[ssh_config()_2]] - `references` [EXTRACTED]
+- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/GatewayConfig

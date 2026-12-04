@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 43"
+community: "A2AProxy"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/A2AProxy
 ---
 
 # forwarder()
 
 ## Connections
-- [[_StubForwarder_1]] - `calls` [EXTRACTED]
-- [[fixture_141]] - `references` [EXTRACTED]
+- [[_StubForwarder_2]] - `calls` [EXTRACTED]
+- [[fixture_95]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

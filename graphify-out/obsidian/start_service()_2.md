@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 22"
-location: "L368"
+community: "test_soc_router_coverage.py"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/test_soc_router_coveragepy
 ---
 
 # start_service()
 
 ## Connections
-- [[.from_env()_1]] - `calls` [EXTRACTED]
-- [[RuntimeConfig]] - `uses` [INFERRED]
-- [[Start a specific service container.]] - `rationale_for` [EXTRACTED]
-- [[_get_engine()]] - `calls` [EXTRACTED]
-- [[_validate_service_name()]] - `calls` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[post_7]] - `references` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

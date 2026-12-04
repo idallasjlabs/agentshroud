@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 177"
+community: "test_security_toolchain.py"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/test_security_toolchainpy
 ---
 
 # read_alerts()
 
 ## Connections
-- [[.test_read_alerts_missing_dir()]] - `calls` [EXTRACTED]
-- [[Any_4]] - `references` [EXTRACTED]
-- [[Path]] - `references` [EXTRACTED]
+- [[dot-test_read_alerts_missing_dir()]] - `calls` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
+- [[Path_26]] - `references` [EXTRACTED]
 - [[Read Falco alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
-- [[datetime]] - `references` [EXTRACTED]
+- [[datetime_3]] - `references` [EXTRACTED]
 - [[falco_alerts()]] - `calls` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 - [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

@@ -1,21 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 80"
+community: "_no_owner_mirror"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/_no_owner_mirror
 ---
 
 # fixture
 
 ## Connections
-- [[audit()]] - `references` [EXTRACTED]
-- [[config()_3]] - `references` [EXTRACTED]
-- [[inspector()]] - `references` [EXTRACTED]
-- [[passthrough_proxy()]] - `references` [EXTRACTED]
-- [[proxy()]] - `references` [EXTRACTED]
-- [[strict_inspector()]] - `references` [EXTRACTED]
+- [[_no_owner_mirror()]] - `references` [EXTRACTED]
+- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/_no_owner_mirror

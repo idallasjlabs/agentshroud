@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 55"
-location: "L792"
+community: "MCPToolCall"
+location: "L899"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/MCPToolCall
 ---
 
 # emit()
 
 ## Connections
-- [[.test_private_redaction_emits_privacy_event()]] - `contains` [EXTRACTED]
+- [[dot-test_private_parameter_violation_blocks_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

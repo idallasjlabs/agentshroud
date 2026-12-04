@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 349"
+community: "_run_4b"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/_run_4b
 ---
 
 # skipif
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TestHealthCheckWazuhStep]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/_run_4b

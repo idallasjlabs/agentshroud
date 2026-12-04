@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_session_manager.py"
+source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 148"
-location: "L20"
+community: "mgr"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/mgr
 ---
 
 # mgr()
 
 ## Connections
-- [[Create a UserSessionManager with a temp base workspace and an owner.]] - `rationale_for` [EXTRACTED]
-- [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_58]] - `references` [EXTRACTED]
-- [[test_session_manager.py]] - `contains` [EXTRACTED]
+- [[DelegationManager]] - `uses` [INFERRED]
+- [[In-memory delegation manager (no disk IO).]] - `rationale_for` [EXTRACTED]
+- [[fixture_64]] - `references` [EXTRACTED]
+- [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/mgr

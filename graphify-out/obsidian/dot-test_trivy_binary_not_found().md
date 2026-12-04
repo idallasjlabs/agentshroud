@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestContainerSecurity]] - `method` [EXTRACTED]
-- [[run_trivy_scan()]] - `calls` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PipelineAction

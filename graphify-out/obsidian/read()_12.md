@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "tests/startup_smoke/test_wire_llm_settings.js"
 type: "code"
-community: "Community 717"
-location: "L522"
+community: "test_wire_llm_settings.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_717
+  - community/test_wire_llm_settingsjs
 ---
 
 # read()
 
 ## Connections
-- [[.test_fetch_paginates_via_link_cursor()]] - `contains` [EXTRACTED]
+- [[readHermesMcpServers()]] - `calls` [EXTRACTED]
+- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_717
+#graphify/code #graphify/EXTRACTED #community/test_wire_llm_settingsjs

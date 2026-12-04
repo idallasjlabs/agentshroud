@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
+source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "code"
-community: "Community 296"
-location: "L237"
+community: "jira_dev_ticket.py"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/jira_dev_ticketpy
 ---
 
 # resolve_cloud_id()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Resolve a site domain to its Atlassian cloud ID via the public, unauthenticated…]] - `rationale_for` [EXTRACTED]
 - [[build_tenant_info_url()]] - `calls` [EXTRACTED]
-- [[jira_weekly_review.py]] - `contains` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[fetch_credentials()]] - `calls` [EXTRACTED]
+- [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy

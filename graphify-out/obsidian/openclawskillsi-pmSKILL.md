@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 653"
+community: "Skill: Project Management (PM)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_653
+  - community/Skill_Project_Management_PM
 ---
 
 # openclaw/skills/i-pm/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Project Management (PM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_653
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

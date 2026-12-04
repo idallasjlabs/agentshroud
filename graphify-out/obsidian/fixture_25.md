@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 13"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[project()]] - `references` [EXTRACTED]
-- [[teams()_2]] - `references` [EXTRACTED]
+- [[dot-approval_queue()]] - `references` [EXTRACTED]
+- [[dot-mock_app_state()]] - `references` [EXTRACTED]
+- [[dot-mock_auth()]] - `references` [EXTRACTED]
+- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/fixture

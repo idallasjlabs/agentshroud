@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 663"
+community: "test_soc_router_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_663
+  - community/test_soc_router_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[.client()_7]] - `references` [EXTRACTED]
+- [[client()_20]] - `references` [EXTRACTED]
+- [[holder()_1]] - `references` [EXTRACTED]
+- [[ks_engine()]] - `references` [EXTRACTED]
+- [[state()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_663
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

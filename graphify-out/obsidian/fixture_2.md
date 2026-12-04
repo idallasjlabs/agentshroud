@@ -1,16 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1324"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1324
+  - community/PIIConfig
 ---
 
 # fixture
 
 ## Connections
-- [[client()]] - `references` [EXTRACTED]
+- [[dot-guard()]] - `references` [EXTRACTED]
+- [[dot-ledger()]] - `references` [EXTRACTED]
+- [[dot-ledger()_1]] - `references` [EXTRACTED]
+- [[dot-pipeline()]] - `references` [EXTRACTED]
+- [[dot-pipeline()_1]] - `references` [EXTRACTED]
+- [[dot-sanitizer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1324
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

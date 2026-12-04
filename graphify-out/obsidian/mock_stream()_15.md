@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "Community 124"
-location: "L1428"
+community: "test_voice_latency_guard.py"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/test_voice_latency_guardpy
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
-- [[_sse_body()]] - `calls` [EXTRACTED]
-- [[test_ws_one_sentence_reply_unchanged()]] - `contains` [EXTRACTED]
+- [[test_call_agent_records_latency_on_read_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[TestRunAndSendCveReport]] - `method` [EXTRACTED]
-- [[_fake_send()_6]] - `contains` [EXTRACTED]
-- [[_fake_send()_5]] - `indirect_call` [INFERRED]
+- [[_fake_send()_9]] - `contains` [EXTRACTED]
+- [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[_make_error_report()]] - `calls` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 - [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

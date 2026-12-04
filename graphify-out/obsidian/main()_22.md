@@ -1,17 +1,20 @@
 ---
-source_file: "scripts/list_registry_ghsa_ids.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 64"
-location: "L32"
+community: "test_edge_service_routes.py"
+location: "L513"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/test_edge_service_routespy
 ---
 
 # main()
 
 ## Connections
-- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
+- [[create_app()]] - `calls` [EXTRACTED]
+- [[edge_app.py]] - `contains` [EXTRACTED]
+- [[settings_from_env()]] - `calls` [EXTRACTED]
+- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

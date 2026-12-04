@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 55"
-location: "L879"
+community: "asyncio"
+location: "L354"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/asyncio
 ---
 
 # emit()
 
 ## Connections
-- [[.test_private_tool_violation_emits_event()]] - `contains` [EXTRACTED]
+- [[dot-test_emits_egress_event_to_event_bus()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/asyncio

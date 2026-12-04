@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 264"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # openclaw/skills/i-aws/SKILL.md
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_264
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

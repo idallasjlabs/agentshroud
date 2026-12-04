@@ -1,31 +1,27 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
-type: "code"
-community: "Community 2"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
+type: "document"
+community: "ledger.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/ledgerpy
 ---
 
 # ledger.py
 
 ## Connections
-- [[DataLedger]] - `contains` [EXTRACTED]
-- [[LedgerConfig]] - `imports` [EXTRACTED]
-- [[LedgerEntry]] - `imports` [EXTRACTED]
-- [[LedgerQueryResponse]] - `imports` [EXTRACTED]
-- [[aiosqlite]] - `imports` [EXTRACTED]
-- [[conftest.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
-- [[test_audit_chain.py]] - `imports_from` [EXTRACTED]
-- [[test_performance.py]] - `imports_from` [EXTRACTED]
-- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
+- [[Config Keys Read_5]] - `contains` [EXTRACTED]
+- [[Database Schema_2]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_7]] - `contains` [EXTRACTED]
+- [[Function Details_24]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_5]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_27]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_6]] - `contains` [EXTRACTED]
+- [[Purpose_148]] - `contains` [EXTRACTED]
+- [[Related_31]] - `contains` [EXTRACTED]
+- [[Responsibilities_31]] - `contains` [EXTRACTED]
+- [[ledger.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/document #graphify/EXTRACTED #community/ledgerpy

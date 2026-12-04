@@ -15,6 +15,6 @@ tags:
 - [[Collaborator form payloads should get protected notice, not suppression.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

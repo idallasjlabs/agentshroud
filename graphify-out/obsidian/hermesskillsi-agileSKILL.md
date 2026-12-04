@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-agile/SKILL.md"
 type: "document"
-community: "Community 2122"
+community: "hermes/skills/i-agile/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2122
+  - community/hermes/skills/i-agile/SKILLmd
 ---
 
 # hermes/skills/i-agile/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill agile_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2122
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-agile/SKILLmd

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 13"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/PipelineAction
 ---
 
 # fixture
 
 ## Connections
-- [[teams()]] - `references` [EXTRACTED]
+- [[clamd_sock_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

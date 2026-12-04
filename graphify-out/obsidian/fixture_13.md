@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 70"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/URLAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[default_policy()]] - `references` [EXTRACTED]
-- [[enforcer()]] - `references` [EXTRACTED]
-- [[rbac()]] - `references` [EXTRACTED]
+- [[analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

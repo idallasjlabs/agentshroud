@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 398"
+community: "asyncio"
 location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/asyncio
 ---
 
 # get_pending_requests()
 
 ## Connections
-- [[.test_unknown_domain_allowed_when_approved()]] - `contains` [EXTRACTED]
+- [[dot-test_unknown_domain_allowed_when_approved()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_398
+#graphify/code #graphify/EXTRACTED #community/asyncio

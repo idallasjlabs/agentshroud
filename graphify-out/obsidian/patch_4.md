@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1492"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1492
+  - community/MiddlewareManager
 ---
 
 # patch
 
 ## Connections
-- [[.test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
-- [[.test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
-- [[.test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1492
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

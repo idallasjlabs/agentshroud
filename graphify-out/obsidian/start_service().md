@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 8"
-location: "L613"
+community: "api.py"
+location: "L368"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_8
+  - graphify/EXTRACTED
+  - community/apipy
 ---
 
 # start_service()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[AuditResult]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[ServiceManager]] - `uses` [INFERRED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[dot-from_env()_1]] - `calls` [EXTRACTED]
+- [[RuntimeConfig]] - `uses` [INFERRED]
+- [[Start a specific service container.]] - `rationale_for` [EXTRACTED]
+- [[_get_engine()]] - `calls` [EXTRACTED]
+- [[_validate_service_name()]] - `calls` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
+- [[post_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/apipy

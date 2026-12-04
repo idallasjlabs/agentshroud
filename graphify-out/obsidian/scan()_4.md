@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "Community 6"
+community: "ContextGuard"
 location: "L239"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/ContextGuard
 ---
 
 # scan()
 
 ## Connections
-- [[.test_prompt_guard_concurrent_scans()]] - `indirect_call` [INFERRED]
+- [[dot-test_prompt_guard_concurrent_scans()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/ContextGuard

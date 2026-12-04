@@ -1,27 +1,24 @@
 ---
-source_file: "gateway/security/health_report.py"
-type: "code"
-community: "Community 178"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/health_report.py.md"
+type: "document"
+community: "Function Details"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Function_Details
 ---
 
 # health_report.py
 
 ## Connections
-- [[calculate_overall_score()]] - `contains` [EXTRACTED]
-- [[calculate_tool_score()]] - `contains` [EXTRACTED]
-- [[format_report()]] - `contains` [EXTRACTED]
-- [[generate_report()]] - `contains` [EXTRACTED]
-- [[get_trend()]] - `contains` [EXTRACTED]
-- [[init_db()]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[save_to_history()]] - `contains` [EXTRACTED]
-- [[score_to_grade()]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_11]] - `contains` [EXTRACTED]
+- [[Function Details_18]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_21]] - `contains` [EXTRACTED]
+- [[Purpose_141]] - `contains` [EXTRACTED]
+- [[Related_25]] - `contains` [EXTRACTED]
+- [[Responsibilities_25]] - `contains` [EXTRACTED]
+- [[Threat Model_12]] - `contains` [EXTRACTED]
+- [[health_report.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/document #graphify/EXTRACTED #community/Function_Details

@@ -1,18 +1,18 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 59"
+community: "main.rs"
 location: "L585"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/mainrs
 ---
 
 # run_approvals_decide()
 
 ## Connections
-- [[.post()_2]] - `calls` [EXTRACTED]
+- [[dot-post()_2]] - `calls` [EXTRACTED]
 - [[GatewayClient_1]] - `references` [EXTRACTED]
 - [[Result]] - `references` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[decide_errors_on_409_conflict()]] - `calls` [EXTRACTED]
 - [[deny_sends_false_and_formats()]] - `calls` [EXTRACTED]
 - [[format_decision()]] - `calls` [EXTRACTED]
-- [[main()_38]] - `calls` [EXTRACTED]
+- [[main()_40]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/mainrs

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "SSHProxy"
+community: "SSHResult"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/SSHResult
 ---
 
 # .test_ssh_exec_cwd_accepted_and_forwarded()
@@ -16,4 +16,4 @@ tags:
 - [[TestSSHExec]] - `method` [EXTRACTED]
 - [[cwd is validated and passed to proxy.execute().]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/SSHResult

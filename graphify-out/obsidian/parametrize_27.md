@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 276"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/test_soc_edgepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_declared_mode_and_drift()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

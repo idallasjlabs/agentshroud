@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 124"
+community: "mock_stream"
 location: "L1216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/mock_stream
 ---
 
 # mock_stream()
@@ -16,4 +16,4 @@ tags:
 - [[_sse_body()]] - `calls` [EXTRACTED]
 - [[test_call_agent_stream_posts_to_forward_stream_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/mock_stream

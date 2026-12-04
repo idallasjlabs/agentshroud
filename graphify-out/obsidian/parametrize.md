@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 590"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_590
+  - community/PIIConfig
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
-- [[.test_pulse_off_passes()]] - `references` [EXTRACTED]
+- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_590
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

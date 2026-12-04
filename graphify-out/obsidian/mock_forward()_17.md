@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_gemini_via_openai_path.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 1166"
-location: "L35"
+community: "test_llm_proxy_failover.py"
+location: "L527"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1166
+  - graphify/EXTRACTED
+  - community/test_llm_proxy_failoverpy
 ---
 
 # mock_forward()
 
 ## Connections
-- [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - `indirect_call` [INFERRED]
-- [[test_proxy_rewrites_gemini_via_openai_path()]] - `indirect_call` [INFERRED]
+- [[test_proxy_failover_gemini_tools_passthrough()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1166
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

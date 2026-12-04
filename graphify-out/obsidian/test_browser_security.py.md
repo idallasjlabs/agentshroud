@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "Community 25"
+community: "BrowserSecurityGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/BrowserSecurityGuard
 ---
 
 # test_browser_security.py
@@ -17,6 +17,6 @@ tags:
 - [[TestSocialEngineeringDetection]] - `contains` [EXTRACTED]
 - [[TestURLReputation]] - `contains` [EXTRACTED]
 - [[Tests for browser_security module. TDD Written before implementation.]] - `rationale_for` [EXTRACTED]
-- [[guard()_1]] - `contains` [EXTRACTED]
+- [[guard()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

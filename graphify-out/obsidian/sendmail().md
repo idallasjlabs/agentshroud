@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "Community 1588"
+community: ".test_default_transport_is_smtp_ssl"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1588
+  - community/test_default_transport_is_smtp_ssl
 ---
 
 # sendmail()
 
 ## Connections
-- [[.test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
+- [[dot-test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1588
+#graphify/code #graphify/EXTRACTED #community/test_default_transport_is_smtp_ssl

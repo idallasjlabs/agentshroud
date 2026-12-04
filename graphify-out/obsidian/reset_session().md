@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
+community: "FakeRBAC"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/FakeRBAC
 ---
 
 # reset_session()
 
 ## Connections
-- [[.test_start_resets_multi_turn_tracker_for_collaborator()]] - `contains` [EXTRACTED]
+- [[dot-test_start_resets_multi_turn_tracker_for_collaborator()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

@@ -1,25 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 49"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/routerpy
 ---
 
 # str
 
 ## Connections
-- [[AuditResult]] - `inherits` [EXTRACTED]
-- [[EgressStatus]] - `inherits` [EXTRACTED]
-- [[HealthStatus]] - `inherits` [EXTRACTED]
-- [[Platform]] - `inherits` [EXTRACTED]
-- [[RiskLevel_5]] - `inherits` [EXTRACTED]
-- [[SCLInterface]] - `inherits` [EXTRACTED]
-- [[ServiceStatus]] - `inherits` [EXTRACTED]
-- [[Severity]] - `inherits` [EXTRACTED]
-- [[UserRole]] - `inherits` [EXTRACTED]
-- [[WSEventType]] - `inherits` [EXTRACTED]
+- [[Action]] - `inherits` [EXTRACTED]
+- [[Resource]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "make_proxy"
+community: "test_mcp_proxy_coverage.py"
 location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/test_mcp_proxy_coveragepy
 ---
 
 # .wait_for_decision()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxy_coveragepy

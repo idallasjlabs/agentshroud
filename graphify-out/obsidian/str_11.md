@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/AgentRegistry
 ---
 
 # str
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

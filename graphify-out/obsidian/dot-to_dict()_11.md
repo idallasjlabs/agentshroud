@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "AgentRegistry"
-location: "L74"
+community: "plan_remediation"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/plan_remediation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[AgentRegistry]] - `method` [EXTRACTED]
-- [[Serialize registry to dict.]] - `rationale_for` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
+- [[RemediationPlan]] - `method` [EXTRACTED]
+- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

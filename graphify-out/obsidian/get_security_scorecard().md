@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L2697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # get_security_scorecard()
 
 ## Connections
-- [[.test_bot_id_calls_compute_bot_scorecard()]] - `calls` [EXTRACTED]
-- [[.test_no_bot_id_calls_global_scorecard()]] - `calls` [EXTRACTED]
+- [[dot-test_bot_id_calls_compute_bot_scorecard()]] - `calls` [EXTRACTED]
+- [[dot-test_no_bot_id_calls_global_scorecard()]] - `calls` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
 - [[Container Security Scorecard — 12-domain maturity assessment. Standards basis…]] - `rationale_for` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[compute_bot_scorecard()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

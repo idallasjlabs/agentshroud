@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1494"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1494
+  - community/PermissionLevel
 ---
 
 # fixture
 
 ## Connections
-- [[injector()]] - `references` [EXTRACTED]
-- [[secrets_dir()]] - `references` [EXTRACTED]
+- [[config()]] - `references` [EXTRACTED]
+- [[mgr()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1494
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

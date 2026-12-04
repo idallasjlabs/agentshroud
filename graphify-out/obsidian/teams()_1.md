@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_workspace_manager.py"
+source_file: "gateway/tests/test_group_config.py"
 type: "code"
-community: "Community 65"
-location: "L74"
+community: "TeamsConfig"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/TeamsConfig
 ---
 
 # teams()
 
 ## Connections
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_22]] - `references` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
+- [[fixture_24]] - `references` [EXTRACTED]
+- [[test_group_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

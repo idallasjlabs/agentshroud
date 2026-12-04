@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1093"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1093
+  - community/PermissionLevel
 ---
 
 # str
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[MCPTransport]] - `inherits` [EXTRACTED]
+- [[PermissionLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1093
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

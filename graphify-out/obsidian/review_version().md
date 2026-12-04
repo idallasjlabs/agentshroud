@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "code"
-community: "Community 753"
+community: "version_routes.py"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/version_routespy
 ---
 
 # review_version()
 
 ## Connections
-- [[Any_71]] - `references` [EXTRACTED]
+- [[Any_82]] - `references` [EXTRACTED]
 - [[Perform security review for a target version (no approval needed).]] - `rationale_for` [EXTRACTED]
 - [[VersionRequest]] - `references` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
 - [[security_review()]] - `calls` [EXTRACTED]
-- [[version_routes.py_2]] - `contains` [EXTRACTED]
+- [[version_routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/version_routespy

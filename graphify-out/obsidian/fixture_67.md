@@ -1,24 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 401"
+community: "KeyVault"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_401
+  - community/KeyVault
 ---
 
 # fixture
 
 ## Connections
-- [[.middleware_manager()]] - `references` [EXTRACTED]
-- [[.mock_forwarder()]] - `references` [EXTRACTED]
-- [[.mock_pipeline()]] - `references` [EXTRACTED]
-- [[.session_manager()]] - `references` [EXTRACTED]
-- [[.session_manager()_1]] - `references` [EXTRACTED]
-- [[.temp_workspace()]] - `references` [EXTRACTED]
-- [[.temp_workspace()_1]] - `references` [EXTRACTED]
-- [[.temp_workspace()_2]] - `references` [EXTRACTED]
-- [[.temp_workspace()_3]] - `references` [EXTRACTED]
+- [[config()_2]] - `references` [EXTRACTED]
+- [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_401
+#graphify/code #graphify/EXTRACTED #community/KeyVault

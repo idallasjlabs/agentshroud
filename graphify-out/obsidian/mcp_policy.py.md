@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "load_config"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/load_config
 ---
 
 # mcp_policy.py
 
 ## Connections
-- [[Enum_27]] - `imports_from` [EXTRACTED]
+- [[Enum_23]] - `imports_from` [EXTRACTED]
 - [[MCP (Model Context Protocol) security policy engine (SCRUM-84). The enforcement…]] - `rationale_for` [EXTRACTED]
 - [[MCPPolicyAction]] - `contains` [EXTRACTED]
 - [[MCPPolicyConfig]] - `contains` [EXTRACTED]
 - [[MCPPolicyDecision]] - `contains` [EXTRACTED]
 - [[MCPPolicyEngine]] - `contains` [EXTRACTED]
 - [[RBACConfig]] - `imports` [EXTRACTED]
-- [[_norm()]] - `contains` [EXTRACTED]
+- [[_norm()_1]] - `contains` [EXTRACTED]
 - [[record_decision()]] - `imports` [EXTRACTED]
 - [[test_mcp_policy.py]] - `imports_from` [EXTRACTED]
 - [[test_mcp_policy_default_failclosed.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/load_config

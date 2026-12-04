@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "code"
-community: "Community 13"
+community: "TeamsConfig"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/TeamsConfig
 ---
 
 # format_rmfromgroup_success()
 
 ## Connections
-- [[._handle_rmfromgroup_command()]] - `calls` [EXTRACTED]
-- [[.test_rmfromgroup_success()]] - `calls` [EXTRACTED]
+- [[dot-_handle_rmfromgroup_command()]] - `calls` [EXTRACTED]
+- [[dot-test_rmfromgroup_success()]] - `calls` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

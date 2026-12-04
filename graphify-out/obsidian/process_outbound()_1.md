@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_forward_stream.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 93"
-location: "L266"
+community: ".test_form_outbound_pipeline_called_when_available"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/test_form_outbound_pipeline_called_when_available
 ---
 
 # process_outbound()
 
 ## Connections
-- [[test_filtered_stream_redaction_applies_to_released_sentence()]] - `contains` [EXTRACTED]
+- [[dot-test_form_outbound_pipeline_called_when_available()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/test_form_outbound_pipeline_called_when_available

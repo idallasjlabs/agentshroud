@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - `rationale_for` [EXTRACTED]
-- [[TestPIIDetection_2]] - `method` [EXTRACTED]
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[asyncio_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_gmail_credential_retrieval.py"
+source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Community 429"
-location: "L131"
+community: "main"
+location: "L212"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_429
+  - graphify/INFERRED
+  - community/main
 ---
 
 # fake_run()
 
 ## Connections
-- [[.test_uses_existing_session_when_op_read_succeeds()]] - `contains` [EXTRACTED]
-- [[_completed()]] - `calls` [EXTRACTED]
+- [[dot-test_ssh_runner_uses_subprocess()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_429
+#graphify/code #graphify/INFERRED #community/main

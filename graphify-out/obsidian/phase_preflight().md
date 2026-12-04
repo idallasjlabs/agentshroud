@@ -1,27 +1,29 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
-location: "L453"
+community: "sunday-upgrade-apply.sh"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-upgrade-applysh
 ---
 
 # phase_preflight()
 
 ## Connections
 - [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
+- [[_buildable_service_images()]] - `calls` [EXTRACTED]
 - [[_docker_free_gb()]] - `calls` [EXTRACTED]
 - [[_mutating()]] - `calls` [EXTRACTED]
 - [[_wait_for_docker()]] - `calls` [EXTRACTED]
-- [[die()_1]] - `calls` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
-- [[log()_1]] - `calls` [EXTRACTED]
+- [[die()_3]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
+- [[log()_11]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
-- [[warn()_2]] - `calls` [EXTRACTED]
+- [[sunday_build_space_needed_gb()]] - `calls` [EXTRACTED]
+- [[warn()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

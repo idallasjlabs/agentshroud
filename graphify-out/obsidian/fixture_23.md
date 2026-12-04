@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 15"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/TeamsConfig
 ---
 
 # fixture
 
 ## Connections
-- [[.mgr_with_engine()]] - `references` [EXTRACTED]
+- [[project()]] - `references` [EXTRACTED]
+- [[teams()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

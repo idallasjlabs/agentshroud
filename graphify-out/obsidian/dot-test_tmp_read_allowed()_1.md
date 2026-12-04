@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "TestFileSandbox"
-location: "L542"
+community: "MiddlewareManager"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/MiddlewareManager
 ---
 
 # .test_tmp_read_allowed()
 
 ## Connections
-- [[Reading from tmp should be allowed.]] - `rationale_for` [EXTRACTED]
-- [[TestFileSandbox]] - `method` [EXTRACTED]
+- [[TestNormalFileOperations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

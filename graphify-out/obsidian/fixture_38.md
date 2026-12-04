@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 21"
+community: "test_group_rbac.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_group_rbacpy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_2]] - `references` [EXTRACTED]
-- [[mgr()_1]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_1]] - `references` [EXTRACTED]
+- [[teams()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/test_group_rbacpy

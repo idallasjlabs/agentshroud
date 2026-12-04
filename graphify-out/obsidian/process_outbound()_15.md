@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 1998"
-location: "L265"
+community: "_make_multipart_body"
+location: "L5165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1998
+  - community/_make_multipart_body
 ---
 
 # process_outbound()
 
 ## Connections
-- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - `contains` [EXTRACTED]
+- [[dot-test_multipart_text_field_scanned_when_no_caption()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1998
+#graphify/code #graphify/EXTRACTED #community/_make_multipart_body

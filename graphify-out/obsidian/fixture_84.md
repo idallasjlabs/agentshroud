@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 0"
+community: "SharedMemoryManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/SharedMemoryManager
 ---
 
 # fixture
 
 ## Connections
-- [[env()]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
+- [[session_mgr()]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

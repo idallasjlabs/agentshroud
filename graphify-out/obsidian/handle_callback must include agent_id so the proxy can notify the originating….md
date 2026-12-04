@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_telegram_notify.py"
 type: "rationale"
-community: "Community 182"
+community: "TestEgressTelegramNotify"
 location: "L209"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/TestEgressTelegramNotify
 ---
 
 # handle_callback must include agent_id so the proxy can notify the originating…
 
 ## Connections
-- [[.test_handle_callback_returns_agent_id()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_handle_callback_returns_agent_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_182
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

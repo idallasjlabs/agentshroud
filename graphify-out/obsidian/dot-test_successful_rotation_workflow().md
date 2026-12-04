@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "TestKeyRotationWorkflow"
+community: "test_key_rotation.py"
 location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotationWorkflow
+  - community/test_key_rotationpy
 ---
 
 # .test_successful_rotation_workflow()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test complete successful rotation workflow.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `method` [EXTRACTED]
-- [[asyncio_52]] - `references` [EXTRACTED]
+- [[asyncio_86]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotationWorkflow
+#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy

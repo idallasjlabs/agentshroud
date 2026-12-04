@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/security/canary.py"
 type: "code"
-community: "AuditChain"
-location: "L88"
+community: "test_canary.py"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/test_canarypy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_71]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `method` [EXTRACTED]
+- [[Any_74]] - `references` [EXTRACTED]
+- [[CanaryResult_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

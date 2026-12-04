@@ -12,7 +12,7 @@ tags:
 # .test_zero_when_nothing_present()
 
 ## Connections
-- [[TestScoreImageIntegrity]] - `method` [EXTRACTED]
+- [[TestScoreImageIntegrity_1]] - `method` [EXTRACTED]
 - [[_mock_missing_dir()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_mock_dir_with_files

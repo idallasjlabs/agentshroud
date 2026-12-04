@@ -1,21 +1,22 @@
 ---
-source_file: "gateway/ingest_api/routes/approval.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 1"
-location: "L110"
+community: "soc/router.py"
+location: "L1661"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/soc/routerpy
 ---
 
 # list_pending_approvals()
 
 ## Connections
-- [[AuthRequired]] - `references` [EXTRACTED]
-- [[List all pending approval requests Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[Request_1]] - `references` [EXTRACTED]
-- [[approval.py]] - `contains` [EXTRACTED]
-- [[get_1]] - `references` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

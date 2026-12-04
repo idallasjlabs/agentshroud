@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-test-architect/SKILL.md"
 type: "document"
-community: "Community 1808"
+community: "Skill: Test architecture (Plan stage)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1808
+  - community/Skill_Test_architecture_Plan_stage
 ---
 
 # i-test-architect/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Test architecture (Plan stage)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1808
+#graphify/document #graphify/EXTRACTED #community/Skill_Test_architecture_Plan_stage

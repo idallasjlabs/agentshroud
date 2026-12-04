@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "Community 655"
+community: "start-agentshroud.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_655
+  - community/start-agentshroudsh
 ---
 
 # start-agentshroud.sh script
@@ -16,6 +16,7 @@ tags:
 - [[_dns_warmup_probe()]] - `calls` [EXTRACTED]
 - [[_enforce_sandbox_cap()]] - `calls` [EXTRACTED]
 - [[_poll_openclaw_ready()]] - `calls` [EXTRACTED]
+- [[_ps_select()]] - `calls` [EXTRACTED]
 - [[_read_hc_secret()]] - `calls` [EXTRACTED]
 - [[_read_secret_file()]] - `calls` [EXTRACTED]
 - [[_reap_exited_sandboxes()]] - `calls` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[op_proxy_read_with_retry()]] - `calls` [EXTRACTED]
 - [[start-agentshroud.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_655
+#graphify/code #graphify/EXTRACTED #community/start-agentshroudsh

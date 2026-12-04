@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-value-stream-mapping/SKILL.md"
 type: "document"
-community: "Community 2153"
+community: "openclaw/skills/i-value-stream-mapping/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2153
+  - community/openclaw/skills/i-value-stream-mapping/SKILLmd
 ---
 
 # openclaw/skills/i-value-stream-mapping/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill value-stream-mapping_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2153
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-value-stream-mapping/SKILLmd

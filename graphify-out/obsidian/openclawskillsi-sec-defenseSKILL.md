@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 853"
+community: "AgentShroud Blue Team Security Auditor"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_853
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # openclaw/skills/i-sec-defense/SKILL.md
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_8]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_853
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

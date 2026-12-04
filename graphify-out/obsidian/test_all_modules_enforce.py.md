@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "Community 25"
+community: "MiddlewareManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/MiddlewareManager
 ---
 
 # test_all_modules_enforce.py
@@ -28,7 +28,7 @@ tags:
 - [[PathIsolationConfig]] - `imports` [EXTRACTED]
 - [[PathIsolationManager]] - `imports` [EXTRACTED]
 - [[PromptGuard]] - `imports` [EXTRACTED]
-- [[SecurityConfig_3]] - `imports` [EXTRACTED]
+- [[SecurityConfig_4]] - `imports` [EXTRACTED]
 - [[SecurityModuleConfig]] - `imports` [EXTRACTED]
 - [[SubagentMonitorConfig]] - `imports` [EXTRACTED]
 - [[TestGetModuleModeEnforceDefault]] - `contains` [EXTRACTED]
@@ -38,9 +38,9 @@ tags:
 - [[ToolChainAnalyzer]] - `imports` [EXTRACTED]
 - [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
-- [[dns_filter.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_monitor.py_2]] - `imports_from` [EXTRACTED]
+- [[dns_filter.py]] - `imports_from` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
+- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
 - [[file_sandbox.py]] - `imports_from` [EXTRACTED]
 - [[get_module_mode()]] - `imports` [EXTRACTED]
 - [[git_guard.py]] - `imports_from` [EXTRACTED]
@@ -49,8 +49,8 @@ tags:
 - [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
 - [[output_canary.py]] - `imports_from` [EXTRACTED]
 - [[path_isolation.py]] - `imports_from` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
-- [[subagent_monitor.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[subagent_monitor.py]] - `imports_from` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

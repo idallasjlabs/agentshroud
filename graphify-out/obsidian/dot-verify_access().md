@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "EdgeStore"
+community: "test_edge_e2e_sdk.py"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .verify_access()
@@ -17,4 +17,4 @@ tags:
 - [[TokenService]] - `method` [EXTRACTED]
 - [[_decode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

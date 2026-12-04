@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
+source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 10"
-location: "L51"
+community: "PIIConfig"
+location: "L91"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_10
+  - graphify/EXTRACTED
+  - community/PIIConfig
 ---
 
 # ledger()
 
 ## Connections
-- [[CrossBotTrustLedger]] - `uses` [INFERRED]
-- [[TrustDecayPolicy]] - `uses` [INFERRED]
-- [[fixture_33]] - `references` [EXTRACTED]
-- [[test_cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[LedgerConfig]] - `uses` [INFERRED]
+- [[fixture_3]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

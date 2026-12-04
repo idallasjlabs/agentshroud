@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 221"
+community: "test_file_sandbox.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/test_file_sandboxpy
 ---
 
 # fixture
 
 ## Connections
-- [[.client()_6]] - `references` [EXTRACTED]
-- [[guard()_2]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy

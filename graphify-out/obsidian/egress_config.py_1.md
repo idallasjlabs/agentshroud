@@ -1,26 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
 type: "document"
-community: "Community 865"
-location: "L10"
+community: "egress_config.py"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_865
+  - community/egress_configpy
 ---
 
-# egress_config.py
+# egress_config.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_11]] - `contains` [EXTRACTED]
-- [[Default Allowlist]] - `contains` [EXTRACTED]
-- [[Default Denylist Categories]] - `contains` [EXTRACTED]
-- [[Function Details_19]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_21]] - `contains` [EXTRACTED]
-- [[Purpose_22]] - `contains` [EXTRACTED]
-- [[Related_21]] - `contains` [EXTRACTED]
-- [[Responsibilities_21]] - `contains` [EXTRACTED]
-- [[Threat Model_7]] - `contains` [EXTRACTED]
-- [[egress_config.py]] - `contains` [EXTRACTED]
+- [[egress_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_865
+#graphify/document #graphify/EXTRACTED #community/egress_configpy

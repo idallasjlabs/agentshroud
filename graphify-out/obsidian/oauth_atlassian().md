@@ -12,7 +12,7 @@ tags:
 # oauth_atlassian()
 
 ## Connections
-- [[_http_request()]] - `calls` [EXTRACTED]
+- [[_http_request()_1]] - `calls` [EXTRACTED]
 - [[_pkce_pair()]] - `calls` [EXTRACTED]
 - [[_start_callback_server()]] - `calls` [EXTRACTED]
 - [[_wait_for_callback()]] - `calls` [EXTRACTED]

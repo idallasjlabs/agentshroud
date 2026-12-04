@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 430"
+community: "normalize_input"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/normalize_input
 ---
 
 # parametrize
 
 ## Connections
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
+- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
+- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/normalize_input

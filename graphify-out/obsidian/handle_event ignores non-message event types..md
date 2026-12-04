@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "rationale"
-community: "Community 44"
+community: "_make_proxy"
 location: "L503"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/_make_proxy
 ---
 
 # handle_event ignores non-message event types.
 
 ## Connections
-- [[.test_non_message_event_ignored()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_non_message_event_ignored()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_44
+#graphify/rationale #graphify/EXTRACTED #community/_make_proxy

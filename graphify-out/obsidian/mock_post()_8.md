@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L135"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # mock_post()
@@ -17,4 +17,4 @@ tags:
 - [[test_forward_to_agent_unexpected_error()]] - `indirect_call` [INFERRED]
 - [[test_forward_uses_chat_path()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/AgentTarget

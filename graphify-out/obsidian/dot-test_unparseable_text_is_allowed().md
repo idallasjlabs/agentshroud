@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_round2_hardening.py"
+source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "deep_security_test"
-location: "L104"
+community: "test_env_guard_class.py"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/test_env_guard_classpy
 ---
 
 # .test_unparseable_text_is_allowed()
 
 ## Connections
-- [[EnvironmentGuard]] - `calls` [EXTRACTED]
-- [[TestEnvGuardFailOpen]] - `method` [EXTRACTED]
+- [[TestCheckCommandExecution]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

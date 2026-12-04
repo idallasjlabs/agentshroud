@@ -1,17 +1,24 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 9"
-location: "L91"
+community: "soc/router.py"
+location: "L613"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_9
+  - graphify/INFERRED
+  - community/soc/routerpy
 ---
 
 # start_service()
 
 ## Connections
-- [[_make_service_manager()]] - `contains` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[AuditResult]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[SCLCaller]] - `uses` [INFERRED]
+- [[ServiceManager]] - `uses` [INFERRED]
+- [[_log_audit()]] - `calls` [EXTRACTED]
+- [[post_9]] - `references` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/INFERRED #community/soc/routerpy

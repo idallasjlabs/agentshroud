@@ -1,22 +1,23 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 22"
-location: "L871"
+community: "cli/main.py"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/cli/mainpy
 ---
 
 # get_logs()
 
 ## Connections
-- [[Retrieve container logs with optional filtering.]] - `rationale_for` [EXTRACTED]
-- [[_bot_service_names()]] - `calls` [EXTRACTED]
-- [[_get_engine()]] - `calls` [EXTRACTED]
-- [[_validate_service_name()]] - `calls` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[get_7]] - `references` [EXTRACTED]
+- [[Get container logs for a service.]] - `rationale_for` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[argument]] - `references` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[command_9]] - `references` [EXTRACTED]
+- [[option_1]] - `references` [EXTRACTED]
+- [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

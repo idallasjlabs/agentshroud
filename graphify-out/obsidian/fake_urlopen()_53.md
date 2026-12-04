@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 11"
-location: "L5334"
+community: ".test_collaborator_web_access_imperative_with_url_queues_owner_approval"
+location: "L2092"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/test_collaborator_web_access_imperative_with_url_queues_owner_approval
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_healthcheck_local_notice_dedupe_with_missing_update_id_same_message()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/ingest_api/mainpy
 ---
 
 # get
 
 ## Connections
-- [[list_pending_approvals()_1]] - `references` [EXTRACTED]
+- [[dashboard_stats()]] - `references` [EXTRACTED]
+- [[dashboard_ws_token()]] - `references` [EXTRACTED]
+- [[get_collaborators()]] - `references` [EXTRACTED]
+- [[serve_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

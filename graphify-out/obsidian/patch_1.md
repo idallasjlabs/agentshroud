@@ -1,25 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 875"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_875
+  - community/ResourceGuard
 ---
 
 # patch
 
 ## Connections
-- [[.test_run_binary_not_found()]] - `references` [EXTRACTED]
-- [[.test_run_empty_stdout_is_error_not_clean()]] - `references` [EXTRACTED]
-- [[.test_run_image_scan_type()]] - `references` [EXTRACTED]
-- [[.test_run_nonzero_exit_code_is_error()]] - `references` [EXTRACTED]
-- [[.test_run_not_found()]] - `references` [EXTRACTED]
-- [[.test_run_parse_error()]] - `references` [EXTRACTED]
-- [[.test_run_success()]] - `references` [EXTRACTED]
-- [[.test_run_timeout()]] - `references` [EXTRACTED]
-- [[.test_run_whitespace_only_stdout_is_error()]] - `references` [EXTRACTED]
-- [[.test_update_db_not_found()]] - `references` [EXTRACTED]
+- [[dot-test_brief_spike_below_debounce_does_not_alert()]] - `references` [EXTRACTED]
+- [[dot-test_system_resource_monitoring_alerts_after_debounce()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_875
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

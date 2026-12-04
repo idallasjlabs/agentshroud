@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 12"
+community: "_wrap_response"
 location: "L8139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/_wrap_response
 ---
 
 # fake_notice()
 
 ## Connections
-- [[.test_unlock_clears_suspended_drop_cooldown()]] - `contains` [EXTRACTED]
+- [[dot-test_unlock_clears_suspended_drop_cooldown()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

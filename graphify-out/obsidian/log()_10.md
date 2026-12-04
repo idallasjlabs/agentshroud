@@ -1,18 +1,22 @@
 ---
-source_file: "docker/scripts/security-report-retention.sh"
+source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 1979"
-location: "L20"
+community: "sunday-scan.sh"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1979
+  - community/sunday-scansh
 ---
 
 # log()
 
 ## Connections
-- [[security-report-retention.sh]] - `defines` [EXTRACTED]
-- [[security-report-retention.sh script]] - `calls` [EXTRACTED]
+- [[_sunday_load_ignore_register()]] - `calls` [EXTRACTED]
+- [[_sunday_refresh_db_logged()]] - `calls` [EXTRACTED]
+- [[sunday-scan.sh]] - `defines` [EXTRACTED]
+- [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
+- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
+- [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1979
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

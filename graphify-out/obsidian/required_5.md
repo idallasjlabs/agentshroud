@@ -2,7 +2,7 @@
 source_file: "config/inbound-edge/schema.json"
 type: "code"
 community: "properties"
-location: "L41"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # required
 
 ## Connections
-- [[limits]] - `contains` [EXTRACTED]
+- [[auth]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/properties

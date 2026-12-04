@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 437"
+community: "ModeRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_437
+  - community/ModeRequest
 ---
 
 # put
@@ -14,4 +14,4 @@ tags:
 - [[set_mode()]] - `references` [EXTRACTED]
 - [[update_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_437
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

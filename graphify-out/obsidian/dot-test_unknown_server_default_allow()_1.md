@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_mcp_permissions.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "TestServerAccess"
-location: "L158"
+community: "MCPToolCall"
+location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestServerAccess
+  - community/MCPToolCall
 ---
 
 # .test_unknown_server_default_allow()
 
 ## Connections
-- [[TestServerAccess]] - `method` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
+- [[TestAllowDenyList]] - `method` [EXTRACTED]
+- [[asyncio_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestServerAccess
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

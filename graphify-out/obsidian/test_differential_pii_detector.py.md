@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "Community 1019"
+community: "test_differential_pii_detector.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1019
+  - community/test_differential_pii_detectorpy
 ---
 
 # test_differential_pii_detector.py
@@ -30,4 +30,4 @@ tags:
 - [[detector()]] - `contains` [EXTRACTED]
 - [[differential_pii_detector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1019
+#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 461"
+community: "._run_proxy"
 location: "L480"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_461
+  - graphify/EXTRACTED
+  - community/_run_proxy
 ---
 
 # request()
 
 ## Connections
-- [[._run_proxy()]] - `contains` [EXTRACTED]
+- [[dot-_run_proxy()]] - `contains` [EXTRACTED]
 - [[_FakeResp]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_461
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

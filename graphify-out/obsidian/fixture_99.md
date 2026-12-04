@@ -1,20 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 490"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_490
+  - community/ToolChainAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[.analyzer()]] - `references` [EXTRACTED]
-- [[.analyzer()_1]] - `references` [EXTRACTED]
-- [[.analyzer()_2]] - `references` [EXTRACTED]
+- [[dot-analyzer()]] - `references` [EXTRACTED]
+- [[dot-analyzer()_1]] - `references` [EXTRACTED]
+- [[dot-analyzer()_2]] - `references` [EXTRACTED]
 - [[mock_alert_callback()_1]] - `references` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_490
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

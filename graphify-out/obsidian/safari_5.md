@@ -1,20 +1,20 @@
 ---
 source_file: ".pi/mcp.json"
 type: "code"
-community: "Community 524"
+community: ".pi/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_524
+  - community/pi/mcpjson
 ---
 
 # safari
 
 ## Connections
-- [[.pimcp.json]] - `contains` [EXTRACTED]
+- [[dot-pimcp.json]] - `contains` [EXTRACTED]
 - [[opthomebrewbinnpx_4]] - `references` [EXTRACTED]
-- [[PATH_10]] - `requires_env` [EXTRACTED]
+- [[PATH_57]] - `requires_env` [EXTRACTED]
 - [[safari-mcp_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_524
+#graphify/code #graphify/EXTRACTED #community/pi/mcpjson

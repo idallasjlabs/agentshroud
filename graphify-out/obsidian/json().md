@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 1502"
-location: "L253"
+community: "AgentTarget"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1502
+  - community/AgentTarget
 ---
 
 # json()
 
 ## Connections
-- [[._fake_aiohttp()]] - `contains` [EXTRACTED]
+- [[test_forward_uses_chat_path()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1502
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

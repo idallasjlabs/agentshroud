@@ -1,23 +1,23 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 128"
+community: "SecureBrowser"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/SecureBrowser
 ---
 
 # hermes/skills/i-browser/scripts/browse.py
 
 ## Connections
-- [[Enum_17]] - `imports_from` [EXTRACTED]
+- [[Enum_8]] - `imports_from` [EXTRACTED]
 - [[RiskLevel_2]] - `contains` [EXTRACTED]
 - [[SecureBrowser_1]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_1]] - `rationale_for` [EXTRACTED]
 - [[SecurityConfig_1]] - `contains` [EXTRACTED]
 - [[SecurityError_1]] - `contains` [EXTRACTED]
-- [[main()_11]] - `contains` [EXTRACTED]
+- [[main()_9]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

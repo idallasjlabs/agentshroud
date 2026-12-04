@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/playback_logic.h"
 type: "code"
-community: "Community 320"
+community: "test_playback_state.c"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/test_playback_statec
 ---
 
 # playback_logic.h
@@ -18,4 +18,4 @@ tags:
 - [[playback_gate_should_open()]] - `contains` [EXTRACTED]
 - [[test_playback_state.c]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/test_playback_statec

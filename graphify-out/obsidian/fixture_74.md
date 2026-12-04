@@ -1,13 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2726"
+community: "make_httpx_fetcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2726
+  - community/make_httpx_fetcher
 ---
 
 # fixture
 
-#graphify/code #graphify/EXTRACTED #community/Community_2726
+## Connections
+- [[client()_14]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

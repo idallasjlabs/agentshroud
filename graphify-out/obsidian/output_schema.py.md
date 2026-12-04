@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_schema.py"
 type: "code"
-community: "Community 231"
+community: "OutputSchemaEnforcer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_231
+  - community/OutputSchemaEnforcer
 ---
 
 # output_schema.py
@@ -18,4 +18,4 @@ tags:
 - [[SchemaValidationResult]] - `contains` [EXTRACTED]
 - [[test_output_schema.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_231
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

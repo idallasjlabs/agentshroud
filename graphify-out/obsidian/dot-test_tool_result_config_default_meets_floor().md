@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "PIIConfig"
 location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/PIIConfig
 ---
 
 # .test_tool_result_config_default_meets_floor()
@@ -15,4 +15,4 @@ tags:
 - [[TestConfidenceFloor]] - `method` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

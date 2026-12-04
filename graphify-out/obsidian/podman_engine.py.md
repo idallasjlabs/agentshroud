@@ -1,17 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/podman_engine.py.md"
-type: "document"
-community: "Community 794"
+source_file: "gateway/runtime/podman_engine.py"
+type: "code"
+community: "DockerEngine"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_794
+  - community/DockerEngine
 ---
 
-# podman_engine.py.md
+# podman_engine.py
 
 ## Connections
-- [[podman_engine.py_1]] - `contains` [EXTRACTED]
+- [[ContainerEngine]] - `imports` [EXTRACTED]
+- [[ContainerInfo]] - `imports` [EXTRACTED]
+- [[PodmanEngine]] - `contains` [EXTRACTED]
+- [[engine.py]] - `imports_from` [EXTRACTED]
+- [[runtime__init__.py]] - `re_exports` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_794
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

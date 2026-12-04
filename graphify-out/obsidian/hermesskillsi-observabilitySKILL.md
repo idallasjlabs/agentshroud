@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-observability/SKILL.md"
 type: "document"
-community: "Community 2134"
+community: "hermes/skills/i-observability/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2134
+  - community/hermes/skills/i-observability/SKILLmd
 ---
 
 # hermes/skills/i-observability/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill observability_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2134
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-observability/SKILLmd

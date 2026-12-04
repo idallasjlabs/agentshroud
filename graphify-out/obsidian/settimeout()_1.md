@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 15"
+community: "TestCheckClamd"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/TestCheckClamd
 ---
 
 # settimeout()
 
 ## Connections
-- [[.test_running_via_proc_scan()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_proc_scan()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/TestCheckClamd

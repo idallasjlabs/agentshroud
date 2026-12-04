@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestClamAVRun]] - `method` [EXTRACTED]
-- [[patch_1]] - `references` [EXTRACTED]
+- [[patch_6]] - `references` [EXTRACTED]
 - [[update_virus_db()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PipelineAction

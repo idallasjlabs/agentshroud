@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 5"
+community: "RBACConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # rbac_config.py
 
 ## Connections
-- [[Enum_10]] - `imports_from` [EXTRACTED]
+- [[Enum_28]] - `imports_from` [EXTRACTED]
 - [[Group]] - `contains` [EXTRACTED]
 - [[GroupRegistry]] - `contains` [EXTRACTED]
 - [[RBAC Configuration - Role-Based Access Control Configuration Defines user roles…]] - `rationale_for` [EXTRACTED]
@@ -31,17 +31,17 @@ tags:
 - [[load_paused_collaborator_ids()]] - `contains` [EXTRACTED]
 - [[load_persisted_collaborators()]] - `contains` [EXTRACTED]
 - [[load_removed_collaborator_ids()]] - `contains` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[pause_collaborator()]] - `contains` [EXTRACTED]
 - [[persist_approved_collaborator()]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[privacy_policy.py]] - `imports_from` [EXTRACTED]
 - [[rbac.py]] - `imports_from` [EXTRACTED]
 - [[revoke_approved_collaborator()]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
 - [[socauth.py]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_group_isolation.py]] - `imports_from` [EXTRACTED]
 - [[test_group_rbac.py]] - `imports_from` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `imports_from` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[tool_acl.py]] - `imports_from` [EXTRACTED]
 - [[unpause_collaborator()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

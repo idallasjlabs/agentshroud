@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 849"
+community: "AgentShroud Blue Team Security Auditor"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_849
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # hermes/skills/i-sec-defense/SKILL.md
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_7]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_849
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

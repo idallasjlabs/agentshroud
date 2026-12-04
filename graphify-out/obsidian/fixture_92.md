@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 18"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/IntelReportStore
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()]] - `references` [EXTRACTED]
-- [[client()_13]] - `references` [EXTRACTED]
+- [[dot-store()_1]] - `references` [EXTRACTED]
+- [[dot-store_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

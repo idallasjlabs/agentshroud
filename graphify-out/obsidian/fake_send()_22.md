@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1111"
-location: "L7978"
+community: "asyncio"
+location: "L7667"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1111
+  - community/asyncio
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_collaborator_blocked_command_always_gets_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_local_whoami_owner_uses_owner_fallback_on_send_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1111
+#graphify/code #graphify/EXTRACTED #community/asyncio
