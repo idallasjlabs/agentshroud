@@ -212,15 +212,16 @@ ARG OP_CLI_MIN_VERSION=2.43.0
 # a trust-everything flag for an apt 2.6 arm64/bookworm gpgv bug; trixie's apt verifies
 # correctly (OpenClaw dropped it 2026-09-24), so it is gone here too.
 #
-# ClamAV comes from trixie-proposed-updates: trixie's 1.4.3 carries CVE-2026-20213..20216
-# (crafted PE/FSG/7z/InstallShield files, which is exactly what this container scans), and
-# the fix 1.4.6+dfsg-1~deb13u1 is only in proposed-updates until the next point release.
-# The pin keeps every other package on stable. Drop both once trixie ships >= 1.4.6.
+# ClamAV comes from forky (Debian testing): trixie's 1.4.6 (stable AND proposed-updates) is
+# still vulnerable to the CVE-2026-76xxx batch (XAR/OLE2/UPX/CHM/InstallShield parsers, which is
+# exactly what this container scans); fixed upstream in 1.4.7 (2026-11-18) and in forky 1.4.7+dfsg-1
+# only. The pin pulls clamav* plus libpcre2-8-0 (libclamav12 needs >= 10.47); apt adds libxml2-16
+# on its own. Everything else stays on stable. Drop the pin once trixie ships >= 1.4.7.
 RUN mkdir -p /apt-dl/partial \
-    && printf 'Types: deb\nURIs: http://deb.debian.org/debian\nSuites: trixie-proposed-updates\nComponents: main\nSigned-By: /usr/share/keyrings/debian-archive-keyring.gpg\n' \
-        > /etc/apt/sources.list.d/debian-proposed-updates.sources \
-    && printf 'Package: *\nPin: release a=trixie-proposed-updates\nPin-Priority: 1\n\nPackage: clamav* clamdscan libclamav*\nPin: release a=trixie-proposed-updates\nPin-Priority: 990\n' \
-        > /etc/apt/preferences.d/clamav-proposed-updates \
+    && printf 'Types: deb\nURIs: http://deb.debian.org/debian\nSuites: forky\nComponents: main\nSigned-By: /usr/share/keyrings/debian-archive-keyring.gpg\n' \
+        > /etc/apt/sources.list.d/debian-forky.sources \
+    && printf 'Package: *\nPin: release n=forky\nPin-Priority: 1\n\nPackage: clamav* clamdscan libclamav* libpcre2-8-0\nPin: release n=forky\nPin-Priority: 990\n' \
+        > /etc/apt/preferences.d/clamav-forky \
     && apt-get update \
     && apt-get -o Dir::Cache::archives=/apt-dl upgrade -y \
     && apt-get -o Dir::Cache::archives=/apt-dl install -y --no-install-recommends \
