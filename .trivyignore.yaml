@@ -43,3 +43,59 @@ vulnerabilities:
       outbound SSH from a proxied agent is subject to the gateway's egress
       filter and approval queue. Re-review when Debian ships a fix.
     expiredAt: 2026-12-24
+
+  # --- Added 2026-12-06 (Sunday dev run). Evidence: Debian security tracker
+  # --- fetched 2026-12-06; trivy DB scan of baseline images e6edc6a00ff5
+  # --- (hermes) and a97912526043 (voice-gateway) showing the same findings
+  # --- were ALREADY present before this run's pin bumps.
+  - id: CVE-2026-139281
+    statement: >-
+      Linux kernel netfilter IPv6 fragment-offset truncation. Reported against
+      the linux-libc-dev package in agentshroud/hermes (6.12.118-1). Debian
+      tracker 2026-12-06: trixie and trixie-security vulnerable, fixed only in
+      forky/sid 7.3.6-1 — no stable fix. Not reachable from the image:
+      linux-libc-dev ships only userspace UAPI headers (/usr/include,
+      /usr/lib/linux/uapi; 0 kernel modules, no kernel image, verified with
+      dpkg -L in the image); containers execute on the Colima VM kernel, which
+      is outside this image. Residual: VM kernel patch level is host tooling,
+      reported separately. No gateway control claimed for this class.
+    expiredAt: 2026-12-20
+
+  - id: CVE-2026-143060
+    statement: >-
+      Linux kernel ksmbd DACL evaluation. Same package/finding as
+      CVE-2026-139281 (linux-libc-dev headers only in agentshroud/hermes).
+      Debian tracker 2026-12-06: unfixed in every release incl. sid. ksmbd is
+      a kernel server module; the image carries headers only, and no SMB server
+      runs in it. No gateway control claimed.
+    expiredAt: 2026-12-20
+
+  - id: CVE-2026-143150
+    statement: >-
+      Linux kernel TCP Fast Open request_sock use-after-free. Same
+      package/finding as CVE-2026-139281 (headers only, agentshroud/hermes).
+      Debian tracker 2026-12-06: unfixed in trixie, forky and sid. The flaw is
+      in the running kernel, not the header package; affects the Colima VM
+      kernel regardless of image contents. No gateway control claimed.
+    expiredAt: 2026-12-20
+
+  - id: CVE-2026-115490
+    statement: >-
+      mbedtls TLS 1.3 client completes handshake without keying material
+      (libmbedcrypto16 3.6.6-0.1~deb13u1 in the voice-gateway image, pulled in
+      only by librist4 as an ffmpeg dependency — verified by dpkg Depends scan).
+      Debian tracker 2026-12-06: unfixed in trixie, forky and sid (upstream
+      fix in mbedtls 3.6.8). Reachability: requires ffmpeg to open a
+      RIST/TLS network input; voice_gateway/*.py contains no ffmpeg/rist
+      invocation (grep 2026-12-06) — ffmpeg is installed for faster-whisper
+      local audio decoding. No gateway control claimed beyond the existing
+      egress filter. Re-review when Debian ships 3.6.8.
+    expiredAt: 2026-12-20
+
+  - id: CVE-2026-116375
+    statement: >-
+      mbedtls TLS 1.3 HelloRetryRequest can bypass SNI-based client
+      authentication (server-side feature). Same package, dependency path and
+      reachability as CVE-2026-115490; the voice-gateway runs no mbedtls TLS
+      server. Debian tracker 2026-12-06: unfixed in trixie/forky/sid.
+    expiredAt: 2026-12-20
