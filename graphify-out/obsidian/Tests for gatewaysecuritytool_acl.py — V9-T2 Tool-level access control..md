@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "Community 5"
+community: "RBACConfig"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # Tests for gateway/security/tool_acl.py — V9-T2: Tool-level access control.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_tool_acl.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

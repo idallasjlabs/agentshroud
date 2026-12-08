@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "rationale"
-community: "Community 122"
+community: "EnvelopeSigner"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/EnvelopeSigner
 ---
 
 # Tests for EnvelopeSigner (C46 — Signed Instruction Envelopes).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_instruction_envelope.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_122
+#graphify/rationale #graphify/EXTRACTED #community/EnvelopeSigner

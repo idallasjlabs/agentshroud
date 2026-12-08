@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "rationale"
-community: "Community 119"
+community: "test_sanitizer.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test_sanitizerpy
 ---
 
 # Tests for PII sanitizer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_sanitizer.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_119
+#graphify/rationale #graphify/EXTRACTED #community/test_sanitizerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "rationale"
-community: "Community 1235"
+community: "test_agentshroud_manager.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/test_agentshroud_managerpy
 ---
 
 # Tests for OpenClaw Version Manager.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_agentshroud_manager.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1235
+#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy

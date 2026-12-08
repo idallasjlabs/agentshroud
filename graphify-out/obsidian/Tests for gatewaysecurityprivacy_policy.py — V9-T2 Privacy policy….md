@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privacy_policy.py"
 type: "rationale"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Tests for gateway/security/privacy_policy.py — V9-T2: Privacy policy…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_privacy_policy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

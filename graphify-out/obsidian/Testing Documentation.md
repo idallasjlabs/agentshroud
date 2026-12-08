@@ -1,12 +1,12 @@
 ---
 source_file: "docs/testing/README.md"
 type: "document"
-community: "Community 1862"
+community: "Testing Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1862
+  - community/Testing_Documentation
 ---
 
 # Testing Documentation
@@ -16,4 +16,4 @@ tags:
 - [[Planned Documents_6]] - `contains` [EXTRACTED]
 - [[testingREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1862
+#graphify/document #graphify/EXTRACTED #community/Testing_Documentation

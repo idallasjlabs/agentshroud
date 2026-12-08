@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 5"
+community: "RBACConfig"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # TestViewerAccess
 
 ## Connections
-- [[.test_viewer_blocked_from_admin_tool()]] - `method` [EXTRACTED]
-- [[.test_viewer_blocked_from_private_tool()]] - `method` [EXTRACTED]
+- [[dot-test_viewer_blocked_from_admin_tool()]] - `method` [EXTRACTED]
+- [[dot-test_viewer_blocked_from_private_tool()]] - `method` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_credential_isolation.py"
 type: "rationale"
-community: "Community 247"
+community: "test_credential_isolation.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/test_credential_isolationpy
 ---
 
 # Tests for credential isolation — R-10, R-11, R-12. Verifies: - Gateway is the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_credential_isolation.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_247
+#graphify/rationale #graphify/EXTRACTED #community/test_credential_isolationpy

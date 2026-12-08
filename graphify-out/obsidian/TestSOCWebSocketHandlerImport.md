@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "Community 47"
+community: "SOCWebSocketHandler"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/SOCWebSocketHandler
 ---
 
 # TestSOCWebSocketHandlerImport
 
 ## Connections
-- [[.test_import()]] - `method` [EXTRACTED]
-- [[.test_instantiate()]] - `method` [EXTRACTED]
+- [[dot-test_import()_1]] - `method` [EXTRACTED]
+- [[dot-test_instantiate()]] - `method` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[test_soc_websocket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "Community 56"
+community: "web_proxy.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/web_proxypy
 ---
 
 # Tests for DNS exfiltration prevention.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dns_filter.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/web_proxypy

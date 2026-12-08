@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "Community 31"
+community: "test_shared_memory.py"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/test_shared_memorypy
 ---
 
 # TestTopicScopedMemory
 
 ## Connections
-- [[.test_topic_scoped_excludes_non_matching_project_scoped_group()]] - `method` [EXTRACTED]
-- [[.test_topic_scoped_includes_local_only_group()]] - `method` [EXTRACTED]
-- [[.test_topic_scoped_returns_matching_group()]] - `method` [EXTRACTED]
+- [[dot-test_topic_scoped_excludes_non_matching_project_scoped_group()]] - `method` [EXTRACTED]
+- [[dot-test_topic_scoped_includes_local_only_group()]] - `method` [EXTRACTED]
+- [[dot-test_topic_scoped_returns_matching_group()]] - `method` [EXTRACTED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/test_shared_memorypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "rationale"
-community: "Community 246"
+community: "DraftEntry"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/DraftEntry
 ---
 
 # Tests for the citation verifier (SCRUM-75). The verifier ENFORCES that every…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_citation_verifier.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_246
+#graphify/rationale #graphify/EXTRACTED #community/DraftEntry
