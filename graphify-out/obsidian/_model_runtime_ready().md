@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "Community 655"
-location: "L724"
+community: "start-agentshroud.sh"
+location: "L757"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_655
+  - community/start-agentshroudsh
 ---
 
 # _model_runtime_ready()
@@ -15,4 +15,4 @@ tags:
 - [[_poll_openclaw_ready()]] - `calls` [EXTRACTED]
 - [[start-agentshroud.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_655
+#graphify/code #graphify/EXTRACTED #community/start-agentshroudsh

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 26"
+community: "A2APolicyEngine"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/A2APolicyEngine
 ---
 
 # _method_of()
 
 ## Connections
-- [[.enforce()_1]] - `calls` [EXTRACTED]
-- [[.evaluate()_1]] - `calls` [EXTRACTED]
+- [[dot-enforce()]] - `calls` [EXTRACTED]
+- [[dot-evaluate()]] - `calls` [EXTRACTED]
 - [[A2AMethod]] - `calls` [EXTRACTED]
 - [[Accept either the enum or its string value (JSON-RPC payloads arrive as plain…]] - `rationale_for` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

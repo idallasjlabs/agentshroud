@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 212"
+community: "_mock_forward"
 location: "L2192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/_mock_forward
 ---
 
 # _mock_forward()
 
 ## Connections
-- [[.test_proxy_request_suppresses_duplicate_system_startup_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_proxy_request_suppresses_duplicate_system_startup_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/_mock_forward

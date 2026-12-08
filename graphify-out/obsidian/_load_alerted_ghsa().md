@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "daily_cve_report.py"
 location: "L778"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/daily_cve_reportpy
 ---
 
 # _load_alerted_ghsa()
@@ -16,4 +16,4 @@ tags:
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[run_upstream_cve_check()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy

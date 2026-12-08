@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L8291"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_16
+  - community/TelegramAPIProxy
 ---
 
 # _read_chunks()
 
 ## Connections
-- [[._forward_file_download()]] - `indirect_call` [INFERRED]
+- [[dot-_forward_file_download()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_16
+#graphify/code #graphify/INFERRED #community/TelegramAPIProxy

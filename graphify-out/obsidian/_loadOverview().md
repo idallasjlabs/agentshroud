@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 42"
+community: "soc.js"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/socjs
 ---
 
 # _loadOverview()
@@ -18,4 +18,4 @@ tags:
 - [[_setText()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/socjs

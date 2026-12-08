@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_image_verifier.py"
 type: "code"
-community: "Community 542"
+community: "test_image_verifier.py"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_542
+  - community/test_image_verifierpy
 ---
 
 # _instant_wait_for()
@@ -17,4 +17,4 @@ tags:
 - [[test_cosign_success()]] - `indirect_call` [INFERRED]
 - [[test_image_verifier.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_542
+#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy
