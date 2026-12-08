@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2022"
+community: "TestOutboundPipelineIntegration"
 location: "L82"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2022
+  - community/TestOutboundPipelineIntegration
 ---
 
 # When pipeline is set, process_outbound must be called on outbound messages.
 
 ## Connections
-- [[.test_outbound_pipeline_called_when_available()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_outbound_pipeline_called_when_available()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2022
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

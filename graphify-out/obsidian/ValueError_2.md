@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "ScanResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/ScanResult
 ---
 
 # ValueError
 
 ## Connections
-- [[ProfileError]] - `inherits` [EXTRACTED]
+- [[SkillScanError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -1,18 +1,18 @@
 ---
 source_file: "docs/security/ws-e-audit-v1.2.md"
 type: "document"
-community: "Community 787"
+community: "WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_787
+  - community/WS-E_Security_Audit__AgentShroud_v12_Gateway__OpenClaw__Hermes
 ---
 
 # WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)
 
 ## Connections
-- [[Executive Summary_11]] - `contains` [EXTRACTED]
+- [[Executive Summary_15]] - `contains` [EXTRACTED]
 - [[Part 1 — Blue-Team Posture Review (SCRUM-72)]] - `contains` [EXTRACTED]
 - [[Part 2 — Red-Team Attack Run (SCRUM-73)]] - `contains` [EXTRACTED]
 - [[Part 3 — Fix-or-Accept Closure (SCRUM-74)]] - `contains` [EXTRACTED]
@@ -22,9 +22,9 @@ tags:
 - [[RT-6 — Owner-Identity Spoofing via forward body (FIXED)]] - `references` [EXTRACTED]
 - [[Risk Callouts]] - `contains` [EXTRACTED]
 - [[Trust Level]] - `references` [EXTRACTED]
-- [[Verification Steps]] - `contains` [EXTRACTED]
+- [[Verification Steps_1]] - `contains` [EXTRACTED]
 - [[gatewayproxypipeline.py (inboundoutbound guard chain)]] - `references` [EXTRACTED]
 - [[rbac.py (5-level RBAC hierarchy)]] - `references` [EXTRACTED]
 - [[ws-e-audit-v1.2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_787
+#graphify/document #graphify/EXTRACTED #community/WS-E_Security_Audit__AgentShroud_v12_Gateway__OpenClaw__Hermes

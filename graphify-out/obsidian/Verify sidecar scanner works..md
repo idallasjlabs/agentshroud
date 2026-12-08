@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "Community 17"
+community: "SidecarScanner"
 location: "L497"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/SidecarScanner
 ---
 
 # Verify sidecar scanner works.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_sidecar_scanner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/SidecarScanner

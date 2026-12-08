@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
+source_file: "docs/security/cve-mitigation-matrix.md"
 type: "document"
-community: "Community 196"
-location: "L220"
+community: "AgentShroud™ CVE Mitigation Matrix"
+location: "L489"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/AgentShroud_CVE_Mitigation_Matrix
 ---
 
 # Verification
 
 ## Connections
-- [[P5 Wire SecurityPipeline to forward]] - `contains` [EXTRACTED]
+- [[AgentShroud™ CVE Mitigation Matrix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_196
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix

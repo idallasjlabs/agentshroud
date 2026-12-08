@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt"
 type: "document"
-community: "Community 2504"
+community: "Weekly Hermes Stability Report"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2504
+  - community/Weekly_Hermes_Stability_Report
 ---
 
 # Weekly Hermes Stability Report
 
-#graphify/document #graphify/EXTRACTED #community/Community_2504
+#graphify/document #graphify/EXTRACTED #community/Weekly_Hermes_Stability_Report

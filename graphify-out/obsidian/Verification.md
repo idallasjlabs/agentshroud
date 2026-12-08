@@ -1,17 +1,17 @@
 ---
-source_file: "docs/governance/BRANCH_PROTECTION.md"
+source_file: "docs/planning/redteam/00-information-disclosure.md"
 type: "document"
-community: "Community 1615"
-location: "L39"
+community: "Add information filtering to prevent agent self-disclosure"
+location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1615
+  - community/Add_information_filtering_to_prevent_agent_self-disclosure
 ---
 
 # Verification
 
 ## Connections
-- [[GitHub Branch Protection — `main`]] - `contains` [EXTRACTED]
+- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1615
+#graphify/document #graphify/EXTRACTED #community/Add_information_filtering_to_prevent_agent_self-disclosure
