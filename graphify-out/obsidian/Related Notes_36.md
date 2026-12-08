@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/pytest.ini.md"
+source_file: "docs/vault/05 - Dependencies/openclaw.md"
 type: "document"
-community: "Community 1310"
-location: "L58"
+community: "OpenClaw"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/OpenClaw
 ---
 
 # Related Notes
 
 ## Connections
-- [[pytest.ini_1]] - `contains` [EXTRACTED]
+- [[OpenClaw_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1310
+#graphify/document #graphify/EXTRACTED #community/OpenClaw

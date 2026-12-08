@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-auth-reset.md"
+source_file: ".opencode/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 283"
+community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
 location: "L223"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
 ---
 
 # Related Skills
 
 ## Connections
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - `contains` [EXTRACTED]
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET

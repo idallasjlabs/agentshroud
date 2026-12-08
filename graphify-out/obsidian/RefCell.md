@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 59"
+community: "main.rs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/mainrs
 ---
 
 # RefCell
@@ -14,4 +14,4 @@ tags:
 - [[FakeTransport]] - `references` [EXTRACTED]
 - [[main.rs]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/mainrs

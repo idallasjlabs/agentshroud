@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "rationale"
-community: "Community 0"
+community: ".sanitize_tool_result"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/sanitize_tool_result
 ---
 
 # Reconstruct the tool result with sanitized content
 
 ## Connections
-- [[._reconstruct_result()]] - `rationale_for` [EXTRACTED]
+- [[dot-_reconstruct_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/sanitize_tool_result

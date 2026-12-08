@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 25"
+community: "WebProxy"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/WebProxy
 ---
 
 # RateLimiter
 
 ## Connections
-- [[.__init__()_158]] - `method` [EXTRACTED]
-- [[.__init__()_56]] - `calls` [EXTRACTED]
-- [[.check()_5]] - `method` [EXTRACTED]
-- [[.reset()_2]] - `method` [EXTRACTED]
-- [[.test_rate_limiter_reset()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_187]] - `calls` [EXTRACTED]
+- [[dot-__init__()_227]] - `method` [EXTRACTED]
+- [[dot-check()_6]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `method` [EXTRACTED]
+- [[dot-test_rate_limiter_reset()]] - `calls` [EXTRACTED]
 - [[Simple in-memory per-domain rate limiter using sliding window.]] - `rationale_for` [EXTRACTED]
-- [[TestRateLimiting_2]] - `uses` [INFERRED]
+- [[TestRateLimiting_3]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/WebProxy

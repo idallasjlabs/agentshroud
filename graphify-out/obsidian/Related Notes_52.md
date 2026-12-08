@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/installer.py.md"
+source_file: "docs/vault/06 - Containers & Services/networks.md"
 type: "document"
-community: "Community 1477"
-location: "L42"
+community: "Docker Networks"
+location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1477
+  - community/Docker_Networks
 ---
 
 # Related Notes
 
 ## Connections
-- [[installer.py_2]] - `contains` [EXTRACTED]
+- [[Docker Networks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1477
+#graphify/document #graphify/EXTRACTED #community/Docker_Networks

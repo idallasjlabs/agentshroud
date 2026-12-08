@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 174"
+community: "_wrap_response"
 location: "L3868"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/_wrap_response
 ---
 
 # Rate-limit notice should retry without Markdown when parse-mode send fails.
 
 ## Connections
-- [[.test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_174
+#graphify/rationale #graphify/EXTRACTED #community/_wrap_response

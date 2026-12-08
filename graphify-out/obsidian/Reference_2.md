@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md"
+source_file: "docker/README.md"
 type: "document"
-community: "Community 340"
-location: "L220"
+community: "AgentShroud Docker Configuration"
+location: "L462"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # Reference
 
 ## Connections
-- [[Skills by Category_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_340
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

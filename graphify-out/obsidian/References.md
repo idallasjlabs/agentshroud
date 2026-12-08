@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/himalaya/SKILL.md"
+source_file: "docs/archive/SECURITY-ANALYSIS.md"
 type: "document"
-community: "Community 786"
-location: "L29"
+community: "AgentShroud Security Analysis & Hardening"
+location: "L492"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_786
+  - community/AgentShroud_Security_Analysis__Hardening
 ---
 
 # References
 
 ## Connections
-- [[Himalaya Email CLI]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_786
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening
