@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "Community 56"
+community: "web_proxy.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/web_proxypy
 ---
 
 # strict_filter()
 
 ## Connections
 - [[DNSFilter]] - `uses` [INFERRED]
-- [[fixture_35]] - `references` [EXTRACTED]
+- [[fixture_115]] - `references` [EXTRACTED]
 - [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

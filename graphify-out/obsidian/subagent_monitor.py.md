@@ -1,17 +1,26 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md"
-type: "document"
-community: "Community 749"
+source_file: "gateway/security/subagent_monitor.py"
+type: "code"
+community: "SubagentMonitor"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_749
+  - community/SubagentMonitor
 ---
 
-# subagent_monitor.py.md
+# subagent_monitor.py
 
 ## Connections
-- [[subagent_monitor.py_1]] - `contains` [EXTRACTED]
+- [[Enum_36]] - `imports_from` [EXTRACTED]
+- [[SubagentEvent]] - `contains` [EXTRACTED]
+- [[SubagentEventType]] - `contains` [EXTRACTED]
+- [[SubagentInfo]] - `contains` [EXTRACTED]
+- [[SubagentMonitor]] - `contains` [EXTRACTED]
+- [[SubagentMonitorConfig]] - `contains` [EXTRACTED]
+- [[ToolCheckResult]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
+- [[test_subagent_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_749
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

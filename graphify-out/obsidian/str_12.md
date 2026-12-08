@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 188"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/MCPPolicyEngine
 ---
 
 # str
 
 ## Connections
-- [[Decision]] - `inherits` [EXTRACTED]
+- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

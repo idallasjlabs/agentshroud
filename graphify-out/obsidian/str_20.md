@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 137"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/PrivacyPolicyEnforcer
 ---
 
 # str
 
 ## Connections
-- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[ServicePrivacy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

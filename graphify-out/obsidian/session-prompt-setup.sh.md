@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[SENTINEL_BEGIN]] - `defines` [EXTRACTED]
 - [[SENTINEL_END]] - `defines` [EXTRACTED]
-- [[TARGETS_1]] - `defines` [EXTRACTED]
+- [[TARGETS]] - `defines` [EXTRACTED]
 - [[_fail()]] - `defines` [EXTRACTED]
 - [[_hdr()]] - `defines` [EXTRACTED]
 - [[_info()]] - `defines` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[_strip_block()]] - `defines` [EXTRACTED]
 - [[_usage()]] - `defines` [EXTRACTED]
 - [[_warn()]] - `defines` [EXTRACTED]
-- [[main()_40]] - `defines` [EXTRACTED]
+- [[main()_39]] - `defines` [EXTRACTED]
 - [[session-prompt-setup.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh

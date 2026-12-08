@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 70"
+community: "EgressFilterConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/EgressFilterConfig
 ---
 
 # str
 
 ## Connections
-- [[ServicePrivacy]] - `inherits` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

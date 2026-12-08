@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "Community 2"
+community: "lifespan.py"
 location: "L19"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_2
+  - graphify/EXTRACTED
+  - community/lifespanpy
 ---
 
 # ssh_config()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[SSHConfig]] - `uses` [INFERRED]
 - [[SSHHostConfig]] - `uses` [INFERRED]
-- [[fixture_61]] - `references` [EXTRACTED]
+- [[fixture_8]] - `references` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

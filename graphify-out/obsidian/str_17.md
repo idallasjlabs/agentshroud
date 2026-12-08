@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 274"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/web_proxypy
 ---
 
 # str
 
 ## Connections
-- [[FindingSeverity]] - `inherits` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_274
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

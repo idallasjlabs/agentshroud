@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L2334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # soc_correlation()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[Cross-signal SOC correlation summary.]] - `rationale_for` [EXTRACTED]
 - [[build_correlation_summary()]] - `calls` [EXTRACTED]
-- [[get_8]] - `references` [EXTRACTED]
+- [[get]] - `references` [EXTRACTED]
 - [[get_risk_score()]] - `indirect_call` [INFERRED]
 - [[get_soc_correlation()]] - `indirect_call` [INFERRED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

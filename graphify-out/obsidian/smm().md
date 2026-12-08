@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 347"
+community: "test_security_regressions_v1_2.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/test_security_regressions_v1_2py
 ---
 
 # smm()
 
 ## Connections
 - [[SharedMemoryManager]] - `uses` [INFERRED]
-- [[fixture_66]] - `references` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_347
+#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

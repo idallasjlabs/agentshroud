@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-supply-chain.md"
 type: "document"
-community: "Community 844"
+community: "Features"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_844
+  - community/Features
 ---
 
 # security-supply-chain.md
@@ -16,4 +16,4 @@ tags:
 - [[Wazuh CVE-2025-24016 (CVSS 9.9)]] - `references` [EXTRACTED]
 - [[container-policy]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_844
+#graphify/document #graphify/EXTRACTED #community/Features

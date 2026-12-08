@@ -1,22 +1,22 @@
 ---
-source_file: "docker/scripts/security-scan.sh"
+source_file: "scripts/security-scan.sh"
 type: "code"
-community: "Community 1382"
+community: "scripts/security-scan.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1382
+  - community/scripts/security-scansh
 ---
 
 # security-scan.sh script
 
 ## Connections
-- [[dockerscriptssecurity-scan.sh]] - `contains` [EXTRACTED]
-- [[log()_4]] - `calls` [EXTRACTED]
-- [[run_clamav()]] - `calls` [EXTRACTED]
-- [[run_oscap()]] - `calls` [EXTRACTED]
-- [[run_sbom()]] - `calls` [EXTRACTED]
-- [[run_trivy()]] - `calls` [EXTRACTED]
+- [[error()]] - `calls` [EXTRACTED]
+- [[info()_1]] - `calls` [EXTRACTED]
+- [[require_tool()]] - `calls` [EXTRACTED]
+- [[scriptssecurity-scan.sh]] - `contains` [EXTRACTED]
+- [[success()]] - `calls` [EXTRACTED]
+- [[warn()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1382
+#graphify/code #graphify/EXTRACTED #community/scripts/security-scansh

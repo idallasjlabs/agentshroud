@@ -1,18 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
-type: "document"
-community: "Community 1087"
+source_file: "gateway/ingest_api/ssh_config.py"
+type: "code"
+community: "lifespan.py"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1087
+  - community/lifespanpy
 ---
 
-# ssh_config.py.md
+# ssh_config.py
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
-- [[ssh_config.py_1]] - `contains` [EXTRACTED]
+- [[SSHConfig]] - `contains` [EXTRACTED]
+- [[SSHHostConfig]] - `contains` [EXTRACTED]
+- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
+- [[proxy.py]] - `imports_from` [EXTRACTED]
+- [[pydantic]] - `imports_from` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
+- [[test_ssh_proxy.py]] - `imports_from` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1087
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

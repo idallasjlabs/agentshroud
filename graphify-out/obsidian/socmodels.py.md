@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 49"
+community: "soc/models.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/modelspy
 ---
 
 # soc/models.py
@@ -17,10 +17,10 @@ tags:
 - [[ContributorRecord]] - `contains` [EXTRACTED]
 - [[EgressRequest_1]] - `contains` [EXTRACTED]
 - [[EgressStatus]] - `contains` [EXTRACTED]
-- [[Enum_33]] - `imports_from` [EXTRACTED]
+- [[Enum_28]] - `imports_from` [EXTRACTED]
 - [[HealthStatus]] - `contains` [EXTRACTED]
 - [[Platform]] - `contains` [EXTRACTED]
-- [[ResourceUsage_1]] - `contains` [EXTRACTED]
+- [[ResourceUsage]] - `contains` [EXTRACTED]
 - [[RiskLevel_5]] - `contains` [EXTRACTED]
 - [[SCLConfirmationRequired]] - `contains` [EXTRACTED]
 - [[SCLError]] - `contains` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[SecurityEvent]] - `contains` [EXTRACTED]
 - [[ServiceDescriptor]] - `contains` [EXTRACTED]
 - [[ServiceStatus]] - `contains` [EXTRACTED]
-- [[Severity]] - `contains` [EXTRACTED]
+- [[Severity_1]] - `contains` [EXTRACTED]
 - [[UserRole]] - `contains` [EXTRACTED]
 - [[WSEvent]] - `contains` [EXTRACTED]
 - [[WSEventType]] - `contains` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[test_soc_websocket.py]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

@@ -1,25 +1,24 @@
 ---
-source_file: "gateway/runtime/security.py"
-type: "code"
-community: "Community 22"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
+type: "document"
+community: "security.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/securitypy
 ---
 
 # security.py
 
 ## Connections
-- [[SecurityFeature]] - `contains` [EXTRACTED]
-- [[_validate_runtime()]] - `contains` [EXTRACTED]
-- [[api.py_2]] - `imports_from` [EXTRACTED]
-- [[get_features_for_runtime()]] - `contains` [EXTRACTED]
-- [[get_missing_features()]] - `contains` [EXTRACTED]
-- [[get_security_comparison()]] - `contains` [EXTRACTED]
-- [[get_security_options()]] - `contains` [EXTRACTED]
-- [[installer.py]] - `imports_from` [EXTRACTED]
-- [[warn_missing_features()]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_29]] - `contains` [EXTRACTED]
+- [[Function Details_48]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_51]] - `contains` [EXTRACTED]
+- [[Purpose_185]] - `contains` [EXTRACTED]
+- [[Related_55]] - `contains` [EXTRACTED]
+- [[Responsibilities_55]] - `contains` [EXTRACTED]
+- [[Security Feature Registry]] - `contains` [EXTRACTED]
+- [[security.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/document #graphify/EXTRACTED #community/securitypy

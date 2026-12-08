@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
+community: "sunday-upgrade-apply.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/sunday-upgrade-applysh
 ---
 
 # sunday-upgrade-apply.sh
@@ -15,7 +15,7 @@ tags:
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - `defines` [EXTRACTED]
 - [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - `rationale_for` [EXTRACTED]
 - [[Exit 50 build failed and rollback failed (stack may be degraded)]] - `references` [EXTRACTED]
-- [[PATH_1]] - `defines` [EXTRACTED]
+- [[PATH_69]] - `defines` [EXTRACTED]
 - [[Refuse to build with uncommitted changes in build context]] - `rationale_for` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-14 (dev account)]] - `references` [EXTRACTED]
@@ -24,6 +24,7 @@ tags:
 - [[_attempt_rollback()]] - `defines` [EXTRACTED]
 - [[_build_context_paths()]] - `defines` [EXTRACTED]
 - [[_build_one_service()]] - `defines` [EXTRACTED]
+- [[_buildable_service_images()]] - `defines` [EXTRACTED]
 - [[_buildable_services()]] - `defines` [EXTRACTED]
 - [[_capture_pins()]] - `defines` [EXTRACTED]
 - [[_container_is_up()]] - `defines` [EXTRACTED]
@@ -31,6 +32,7 @@ tags:
 - [[_docker_free_gb()]] - `defines` [EXTRACTED]
 - [[_ensure_build_space()]] - `defines` [EXTRACTED]
 - [[_hermes_container()]] - `defines` [EXTRACTED]
+- [[_mark_phase()]] - `defines` [EXTRACTED]
 - [[_mutating()]] - `defines` [EXTRACTED]
 - [[_openclaw_container()]] - `defines` [EXTRACTED]
 - [[_prune_build_cache()]] - `defines` [EXTRACTED]
@@ -50,20 +52,21 @@ tags:
 - [[check_openclaw()]] - `conceptually_related_to` [INFERRED]
 - [[container-runtime.sh]] - `imports_from` [INFERRED]
 - [[dev-result-date.json dev-prod handoff contract]] - `shares_data_with` [EXTRACTED]
-- [[die()_1]] - `defines` [EXTRACTED]
-- [[err()]] - `defines` [EXTRACTED]
-- [[log()_1]] - `defines` [EXTRACTED]
+- [[die()_3]] - `defines` [EXTRACTED]
+- [[err()_2]] - `defines` [EXTRACTED]
+- [[log()_11]] - `defines` [EXTRACTED]
 - [[phase_apply()]] - `defines` [EXTRACTED]
 - [[phase_baseline()]] - `defines` [EXTRACTED]
 - [[phase_discover()]] - `defines` [EXTRACTED]
 - [[phase_preflight()]] - `defines` [EXTRACTED]
 - [[phase_scan()]] - `defines` [EXTRACTED]
 - [[phase_verify()]] - `defines` [EXTRACTED]
+- [[sunday-scan.sh]] - `imports_from` [INFERRED]
 - [[sunday-upgrade-apply.sh script]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[upgrade-2026-10-18]] - `references` [EXTRACTED]
 - [[versions.env]] - `imports_from` [INFERRED]
-- [[warn()_2]] - `defines` [EXTRACTED]
+- [[warn()_6]] - `defines` [EXTRACTED]
 - [[write_handoff()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

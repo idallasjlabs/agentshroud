@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/__init__.py"
 type: "code"
-community: "Community 2192"
+community: "skills/__init__.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2192
+  - community/skills/__init__py
 ---
 
 # skills/__init__.py
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud skills package — manifest sync for skillsagentsMCP configs.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2192
+#graphify/code #graphify/EXTRACTED #community/skills/__init__py

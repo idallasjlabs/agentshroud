@@ -1,24 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
 type: "document"
-community: "Community 933"
-location: "L10"
+community: "security.py"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_933
+  - community/securitypy
 ---
 
-# security.py
+# security.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_16]] - `contains` [EXTRACTED]
-- [[Function Details_27]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_29]] - `contains` [EXTRACTED]
-- [[Purpose_37]] - `contains` [EXTRACTED]
-- [[Related_29]] - `contains` [EXTRACTED]
-- [[Responsibilities_29]] - `contains` [EXTRACTED]
-- [[Security Feature Registry]] - `contains` [EXTRACTED]
-- [[security.py]] - `contains` [EXTRACTED]
+- [[security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_933
+#graphify/document #graphify/EXTRACTED #community/securitypy
