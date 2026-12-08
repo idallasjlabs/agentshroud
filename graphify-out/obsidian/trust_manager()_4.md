@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_e2e_proxy.py"
+source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "Community 17"
-location: "L57"
+community: "ToolACLEnforcer"
+location: "L74"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_17
+  - graphify/EXTRACTED
+  - community/ToolACLEnforcer
 ---
 
 # trust_manager()
 
 ## Connections
-- [[TrustConfig]] - `uses` [INFERRED]
+- [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_89]] - `references` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
+- [[fixture_119]] - `references` [EXTRACTED]
+- [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

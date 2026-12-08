@@ -28,7 +28,7 @@ members: 21
 - [[Result of a permission check.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Run all permission checks in order. Returns first failure or final success.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Track rate limit state for a tool+agent combo.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[_walk()]] - code - gateway/proxy/mcp_permissions.py
+- [[_walk()_1]] - code - gateway/proxy/mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 

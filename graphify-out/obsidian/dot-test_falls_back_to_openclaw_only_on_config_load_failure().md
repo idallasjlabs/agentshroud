@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "test_soc_services_coverage.py"
+community: "ServiceManager"
 location: "L512"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_services_coveragepy
+  - community/ServiceManager
 ---
 
 # .test_falls_back_to_openclaw_only_on_config_load_failure()
 
 ## Connections
 - [[TestKnownServices]] - `method` [EXTRACTED]
-- [[_boom()_28]] - `contains` [EXTRACTED]
-- [[_boom()_23]] - `indirect_call` [INFERRED]
+- [[_boom()_6]] - `contains` [EXTRACTED]
+- [[_boom()_5]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_services_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

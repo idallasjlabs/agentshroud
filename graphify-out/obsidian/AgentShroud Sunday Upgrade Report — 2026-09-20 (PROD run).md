@@ -1,18 +1,18 @@
 ---
 source_file: "reports/upgrade-2026-09-20.md"
 type: "document"
-community: "Community 414"
+community: "AgentShroud Sunday Upgrade Report — 2026-09-20 (PROD run)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_414
+  - community/AgentShroud_Sunday_Upgrade_Report__2026-09-20_PROD_run
 ---
 
 # AgentShroud Sunday Upgrade Report — 2026-09-20 (PROD run)
 
 ## Connections
-- [[1. Summary line_11]] - `contains` [EXTRACTED]
+- [[1. Summary line_8]] - `contains` [EXTRACTED]
 - [[10. Jira tracking]] - `contains` [EXTRACTED]
 - [[11. Verification evidence_1]] - `contains` [EXTRACTED]
 - [[12. Breaking changes  manual follow-ups_1]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[Sunday Upgrade Report — 2026-09-20 (PROD run, full)]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-06]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_414
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Sunday_Upgrade_Report__2026-09-20_PROD_run

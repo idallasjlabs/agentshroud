@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "lifespan.py"
 location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/lifespanpy
 ---
 
 # AuditExportConfig
 
 ## Connections
-- [[.model_post_init()_1]] - `method` [EXTRACTED]
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[dot-model_post_init()]] - `method` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[Configuration for compliance audit export functionality.]] - `rationale_for` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

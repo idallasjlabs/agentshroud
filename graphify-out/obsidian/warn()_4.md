@@ -1,19 +1,29 @@
 ---
-source_file: "scripts/check-vendor-compat.sh"
+source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 113"
-location: "L57"
+community: "sunday-scan.sh"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/sunday-scansh
 ---
 
 # warn()
 
 ## Connections
-- [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
-- [[check_hermes()]] - `calls` [EXTRACTED]
-- [[check_openclaw()]] - `calls` [EXTRACTED]
+- [[_sunday_load_ignore_register()]] - `calls` [EXTRACTED]
+- [[_sunday_refresh_db_logged()]] - `calls` [EXTRACTED]
+- [[_sunday_trivy_json()]] - `calls` [EXTRACTED]
+- [[_sunday_warn_expiring_acceptances()]] - `calls` [EXTRACTED]
+- [[sunday-scan.sh]] - `defines` [EXTRACTED]
+- [[sunday_deadline_epoch()]] - `calls` [EXTRACTED]
+- [[sunday_ensure_trivy()]] - `calls` [EXTRACTED]
+- [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
+- [[sunday_resolve_scan_image()]] - `calls` [EXTRACTED]
+- [[sunday_restore_stack()]] - `calls` [EXTRACTED]
+- [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
+- [[sunday_stop_apply()]] - `calls` [EXTRACTED]
+- [[sunday_wait_docker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

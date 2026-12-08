@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 46"
+community: "test_dashboard_endpoints.py"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/test_dashboard_endpointspy
 ---
 
 # test_logs_recent_requires_auth()
 
 ## Connections
-- [[asyncio_80]] - `references` [EXTRACTED]
+- [[asyncio_57]] - `references` [EXTRACTED]
 - [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

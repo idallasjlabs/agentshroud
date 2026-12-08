@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 2"
+community: ".submit"
 location: "L304"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/submit
 ---
 
 # Check all pending items and expire those past timeout Returns: List of expired…
 
 ## Connections
-- [[._expire_stale()]] - `rationale_for` [EXTRACTED]
+- [[dot-_expire_stale()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/submit

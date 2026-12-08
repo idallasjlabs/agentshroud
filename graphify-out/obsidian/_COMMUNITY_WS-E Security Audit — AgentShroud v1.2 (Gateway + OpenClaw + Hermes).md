@@ -9,7 +9,7 @@ members: 16
 
 ## Members
 - [[Dead-code  unwired security modules surfaced (No-Security-Theater flags)]] - document - docs/security/ws-e-audit-v1.2.md
-- [[Executive Summary_12]] - document - docs/security/ws-e-audit-v1.2.md
+- [[Executive Summary_15]] - document - docs/security/ws-e-audit-v1.2.md
 - [[IEC 62443 risk justification for ACCEPTED items]] - document - docs/security/ws-e-audit-v1.2.md
 - [[MFA note]] - document - docs/security/ws-e-audit-v1.2.md
 - [[Part 1 — Blue-Team Posture Review (SCRUM-72)]] - document - docs/security/ws-e-audit-v1.2.md
@@ -19,7 +19,7 @@ members: 16
 - [[RT-6 — Owner-Identity Spoofing via forward body (FIXED)]] - rationale - docs/security/ws-e-audit-v1.2.md
 - [[Risk Callouts]] - document - docs/security/ws-e-audit-v1.2.md
 - [[Trust Level]] - concept - docs/project/glossary.md
-- [[Verification Steps]] - document - docs/security/ws-e-audit-v1.2.md
+- [[Verification Steps_1]] - document - docs/security/ws-e-audit-v1.2.md
 - [[WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)]] - document - docs/security/ws-e-audit-v1.2.md
 - [[gatewayproxypipeline.py (inboundoutbound guard chain)]] - code - gateway/proxy/pipeline.py
 - [[rbac.py (5-level RBAC hierarchy)]] - code - gateway/security/rbac.py
@@ -33,8 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Part 2 — Red-Team Attack Run (SCRUM-73)]]
 - 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_Part 2 — Red-Team Attack Run (SCRUM-73)]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
 
 ## Top bridge nodes

@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
+source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "AgentRegistry"
-location: "L79"
+community: "PrivacyPolicyEnforcer"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/PrivacyPolicyEnforcer
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_serialization()]] - `calls` [EXTRACTED]
-- [[dot-test_serialization_roundtrip()]] - `calls` [EXTRACTED]
-- [[AgentRegistry]] - `method` [EXTRACTED]
-- [[ContainerConfig]] - `calls` [EXTRACTED]
-- [[Deserialize registry from dict.]] - `rationale_for` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
+- [[ServicePolicy]] - `method` [EXTRACTED]
+- [[ServicePrivacy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

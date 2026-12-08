@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "Community 1"
+community: "test_dashboard.py"
 location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_dashboardpy
 ---
 
 # test_build_egress_live_snapshot_enriches_pending_metrics()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[_build_egress_live_snapshot()]] - `calls` [EXTRACTED]
 - [[_get_recent()]] - `indirect_call` [INFERRED]
-- [[asyncio_18]] - `references` [EXTRACTED]
+- [[asyncio_26]] - `references` [EXTRACTED]
 - [[get_emergency_status()]] - `contains` [EXTRACTED]
 - [[get_log()]] - `contains` [EXTRACTED]
 - [[get_pending_requests()]] - `contains` [EXTRACTED]
 - [[get_stats()]] - `contains` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

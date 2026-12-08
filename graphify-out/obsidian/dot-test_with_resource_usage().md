@@ -12,7 +12,7 @@ tags:
 # .test_with_resource_usage()
 
 ## Connections
-- [[ResourceUsage_1]] - `calls` [EXTRACTED]
+- [[ResourceUsage]] - `calls` [EXTRACTED]
 - [[ServiceDescriptor]] - `calls` [EXTRACTED]
 - [[TestServiceDescriptor]] - `method` [EXTRACTED]
 

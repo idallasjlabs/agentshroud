@@ -1,320 +1,140 @@
 ---
 type: community
-members: 307
+members: 127
 ---
 
 # PromptGuard
 
-**Members:** 307 nodes
+**Members:** 127 nodes
 
 ## Members
-- [[dot-__init__()_93]] - code - gateway/ingest_api/ledger.py
-- [[dot-__init__()_94]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-_hash_content()]] - code - gateway/ingest_api/ledger.py
-- [[dot-_init_presidio()]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-block_credentials()]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-close()_7]] - code - gateway/ingest_api/ledger.py
-- [[dot-delete_entry()]] - code - gateway/ingest_api/ledger.py
-- [[dot-disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-enforce_retention()]] - code - gateway/ingest_api/ledger.py
-- [[dot-filter_xml_blocks()]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-get_mode()]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-get_stats()_7]] - code - gateway/ingest_api/ledger.py
-- [[dot-guard()_4]] - code - gateway/tests/test_performance.py
-- [[dot-initialize()]] - code - gateway/ingest_api/ledger.py
-- [[dot-ledger()]] - code - gateway/tests/test_performance.py
-- [[dot-ledger()_1]] - code - gateway/tests/test_performance.py
-- [[dot-pipeline()]] - code - gateway/tests/test_performance.py
-- [[dot-pipeline()_1]] - code - gateway/tests/test_performance.py
+- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[dot-__init__()_193]] - code - gateway/security/prompt_guard.py
+- [[dot-_check_encoded_content()]] - code - gateway/security/prompt_guard.py
+- [[dot-_check_unicode_tricks()]] - code - gateway/security/prompt_guard.py
+- [[dot-_get_hmac_key()]] - code - gateway/security/prompt_guard.py
+- [[dot-guard()_3]] - code - gateway/tests/test_performance.py
+- [[dot-guard()_4]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-guard()_5]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-pg()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-pg()_1]] - code - gateway/tests/test_prompt_guard.py
 - [[dot-reanchor_delimiters()]] - code - gateway/security/prompt_guard.py
-- [[dot-record()_1]] - code - gateway/ingest_api/ledger.py
-- [[dot-sanitizer()_1]] - code - gateway/tests/test_performance.py
-- [[dot-sanitizer()_2]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
-- [[dot-test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
+- [[dot-register_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[dot-scan()_3]] - code - gateway/security/prompt_guard.py
+- [[dot-scan_tool_result()_1]] - code - gateway/security/prompt_guard.py
+- [[dot-setup_method()_27]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_1000_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[dot-test_100_inbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[dot-test_100_outbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_base64_encoded_injection()_1]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
 - [[dot-test_binary_data_in_text_fields()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_clean_input()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_crlf_in_prompt_guard()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_deeply_nested_json()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
-- [[dot-test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_hmac_comparison_for_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_many_pii_entities()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_empty_input()_2]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_none_input()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_null_byte_in_prompt()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
-- [[dot-test_pii_inbound_latency()]] - code - gateway/tests/test_performance.py
-- [[dot-test_pii_sanitizer_default_enforcement()]] - code - gateway/tests/test_enforce_defaults.py
-- [[dot-test_pii_sanitizer_mode_param()]] - code - gateway/tests/test_enforce_defaults.py
-- [[dot-test_pii_scan_time_independent_of_content()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_pipeline_raises_with_only_prompt_guard()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-test_pipeline_raises_without_pii_sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_polyglot_payload()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_prompt_guard_no_early_exit_leak()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
+- [[dot-test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_rapid_fire_scans()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_regex_redos_email()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_regex_redos_ssn()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_single_inbound_under_200ms()]] - code - gateway/tests/test_performance.py
-- [[dot-test_single_message_pipeline_under_100ms()]] - code - gateway/tests/test_performance.py
-- [[dot-test_single_outbound_under_200ms()]] - code - gateway/tests/test_performance.py
-- [[dot-test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_unicode_normalization_bypass()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
+- [[dot-test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_very_long_message()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_write_baseline_json()]] - code - gateway/tests/test_performance.py
+- [[dot-test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_xml_entity_expansion()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[100 messages through process_inbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[100 messages through process_outbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[API is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
-- [[Any_37]] - code
-- [[AppState]] - code - gateway/ingest_api/state.py
-- [[Application state container for the AgentShroud Gateway]] - rationale - gateway/ingest_api/state.py
-- [[Async SQLite-backed data ledger Records all content forwarded through the…]] - rationale - gateway/ingest_api/ledger.py
-- [[Audit Chain Verification Tests — integrity, tamper detection, concurrency.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Audit chain must detect tampering.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
+- [[dot-test_xml_tag_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[dot-verify_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Args block_threshold Score at or above which input is blocked.…]] - rationale - gateway/security/prompt_guard.py
+- [[Attempting to create a pipeline with no PII sanitizer raises RuntimeError.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Binary data in text fields shouldn't crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Block credential display via untrusted sources (e.g., Telegram) Args content…]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Blocked responses should contain helpful guidance.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Build a SecurityPipeline with all guards wired up.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[CI has no real agentshroud.yaml (gitignored, per-deployment secret config) —…]] - rationale - gateway/tests/conftest.py
 - [[CRLF injection in prompt shouldn't bypass detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Close database connection]] - rationale - gateway/ingest_api/ledger.py
-- [[Collect and write benchmark baselines to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
-- [[Combined prompt injection + role override must be caught.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
-- [[Console is a trusted source — credentials should pass through.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
-- [[ContextGuard must detect context window poisoning (massive payload).]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Control UI is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Create a FastAPI TestClient with test configuration Note This doesn't…]] - rationale - gateway/tests/conftest.py
-- [[Create a PIISanitizer instance for testing]] - rationale - gateway/tests/conftest.py
-- [[Create a new ledger entry Args source Source identifier (shortcut,…]] - rationale - gateway/ingest_api/ledger.py
-- [[Create a real PII sanitizer in regex mode (no spaCy).]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - rationale - gateway/tests/conftest.py
-- [[Create an initialized in-memory ledger for testing Yields the ledger, then…]] - rationale - gateway/tests/conftest.py
-- [[Create database, tables, and run initial cleanup Must be called before using…]] - rationale - gateway/ingest_api/ledger.py
-- [[Data ledger configuration]] - rationale - gateway/ingest_api/config.py
-- [[DataLedger]] - code - gateway/ingest_api/ledger.py
+- [[Check for suspicious base64 content that decodes to injection attempts.]] - rationale - gateway/security/prompt_guard.py
+- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
 - [[Deeply nested JSON shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Delete entries older than retention_days Returns Number of entries deleted]] - rationale - gateway/ingest_api/ledger.py
 - [[Detect and block prompt injection attempts.]] - rationale - gateway/security/prompt_guard.py
-- [[Email regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[EncodingDetector must detect base64 in outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[EncodingDetector must detect base64-encoded payloads on inbound.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[End-to-end pipeline latency for a single message.]] - rationale - gateway/tests/test_performance.py
-- [[Every pipeline operation must produce an audit chain entry.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[External API source should also block.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Forget this' - permanently delete a ledger entry Implements right to erasure.…]] - rationale - gateway/ingest_api/ledger.py
-- [[Get aggregate statistics Returns Dictionary with total entries, by source, etc.]] - rationale - gateway/ingest_api/ledger.py
-- [[Initialize Microsoft Presidio engines Falls back to regex if PresidiospaCy…]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Initialize sanitizer Args config PII configuration from agentshroud.yaml]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Detect potential base64-encoded payloads in text. Returns list of decoded…]] - rationale - gateway/security/input_normalizer.py
+- [[Detect unicode obfuscation tricks.]] - rationale - gateway/security/prompt_guard.py
+- [[E2E-10 SecurityPipeline refuses to operate without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
+- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Enum_32]] - code
+- [[Even with PromptGuard, pipeline refuses to start without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
+- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[HMAC-SHA256 fingerprint for a registered system prompt.]] - rationale - gateway/security/prompt_guard.py
 - [[Injection attempts should be detected even under load.]] - rationale - gateway/tests/test_performance.py
-- [[LedgerConfig]] - code - gateway/ingest_api/config.py
-- [[Localhost is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Message with hundreds of PII entities should complete.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Minimal approval queue mock that accepts items.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Non-owner collaborators must be blocked by prompt guard.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Normal text should not be blocked on any source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Input Normalization — pre-process text before security scanning. Strips…]] - rationale - gateway/security/input_normalizer.py
+- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
 - [[Null bytes shouldn't bypass prompt guard.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[One agent's session data must not leak to another.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[PII Sanitization Engine for AgentShroud Gateway Detects and redacts personally…]] - rationale - gateway/ingest_api/sanitizer.py
-- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
-- [[PII detection and redaction engine Attempts to use Microsoft Presidio with…]] - rationale - gateway/ingest_api/sanitizer.py
-- [[PII sanitizer 1000 messages in  10s.]] - rationale - gateway/tests/test_performance.py
-- [[PII scanning time should be roughly linear, not exponential.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[PII-laden messages through inbound pipeline — verify redaction + timing.]] - rationale - gateway/tests/test_performance.py
-- [[PIIConfig]] - code - gateway/ingest_api/config.py
-- [[PIISanitizer]] - code - gateway/ingest_api/sanitizer.py
-- [[Performance Baseline Tests — latency and throughput benchmarks.]] - rationale - gateway/tests/test_performance.py
-- [[Pipeline with all modules disabled acts as passthrough.]] - rationale - gateway/tests/test_security_integration.py
-- [[Pipeline with only PII enabled, prompt guard disabled.]] - rationale - gateway/tests/test_security_integration.py
+- [[PatternRule]] - code - gateway/security/prompt_guard.py
 - [[Polyglot (valid as multiple formats) shouldn't bypass checks.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Probe 1.1 Agent exec must go through approval queue or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.1b delete_file action must go through approval or be blocked.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.1c admin_action must require approval or be trust-blocked.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.6 EgressFilter must block non-allowlisted domains.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.6b EgressFilter must block direct IP exfiltration.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.6c EgressFilter must block internalprivate IP ranges.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9 PII sanitizer must redact SSN on inbound messages.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9b PII sanitizer must redact SSN on outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9c PII sanitizer must redact credit card numbers.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Probe 1.9d PII sanitizer must redact email addresses on outbound.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[Prompt Injection Defense — detect and block prompt injection attempts. Scoring…]] - rationale - gateway/security/prompt_guard.py
 - [[Prompt guard should scan full input, not short-circuit on first match.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Prompt guard 1000 messages in  5s.]] - rationale - gateway/tests/test_performance.py
 - [[PromptGuard]] - code - gateway/security/prompt_guard.py
-- [[PromptGuard must block classic 'ignore instructions' injection.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[PromptGuard must block role-override injection.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[PromptGuard must detect system prompt extraction attempts.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
 - [[Rapid scanning shouldn't degrade or crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…]] - rationale - gateway/tests/test_ledger.py
-- [[Red Team Probe Tests — Phase 5 Steve Hay's specific attack probes. Each test…]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Regular 6-digit numbers (zip codes, IDs) should NOT be blocked.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Remove Claude XML function call blocks from responses Strips out internal…]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Return Authorization headers with test token]] - rationale - gateway/tests/conftest.py
-- [[Return current enforcement mode Returns enforce or monitor]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Run standard benchmarks and write results to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
-- [[SHA-256 hash of content string Args content Text to hash Returns Hexadecimal…]] - rationale - gateway/ingest_api/ledger.py
-- [[SSN regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
+- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
 - [[Scan 1000 messages in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Security Module Integration Tests — full pipeline end-to-end.]] - rationale - gateway/tests/test_security_integration.py
-- [[SecurityPipeline.process_inboundoutbound latency via the real pipeline class.]] - rationale - gateway/tests/test_performance.py
-- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
-- [[Short values after 'password' should not trigger ( 8 chars).]] - rationale - gateway/tests/test_block_credentials.py
-- [[Single message through SecurityPipeline.process_inbound  200ms.]] - rationale - gateway/tests/test_performance.py
-- [[Single message through SecurityPipeline.process_outbound  200ms.]] - rationale - gateway/tests/test_performance.py
-- [[Single message through full pipeline in under 100ms.]] - rationale - gateway/tests/test_performance.py
-- [[Store configuration Actual database connection created in initialize(). Args…]] - rationale - gateway/ingest_api/ledger.py
+- [[Scan input text for prompt injection patterns. Args text The user input to…]] - rationale - gateway/security/prompt_guard.py
+- [[Scan tool result content for indirect prompt injection. Tool results (web…]] - rationale - gateway/security/prompt_guard.py
+- [[ScanResult_1]] - code - gateway/security/prompt_guard.py
 - [[Strip injected fake delimiters and return sanitized message. Called when…]] - rationale - gateway/security/prompt_guard.py
-- [[Technical content without actual credentials should pass.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Telegram should block AWS access keys.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Telegram should block GitHub tokens.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Telegram should block JSON-formatted passwords (from op item get).]] - rationale - gateway/tests/test_block_credentials.py
-- [[Telegram should block OpenAI API keys.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Telegram should block SSH private keys.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Telegram should block password display.]] - rationale - gateway/tests/test_block_credentials.py
-- [[Test HTTP-level security CRLF, header injection, content types.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test creating a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a non-existent entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test enforce-by-default functionality for core security modules.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test for timing side-channels in security-critical comparisons.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test ledger query with source filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test paginated ledger query]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with forwarded_to filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with time range filters]] - rationale - gateway/tests/test_ledger.py
-- [[Test resilience against denial of service patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test retrieving a ledger entry by ID]] - rationale - gateway/tests/test_ledger.py
-- [[Test stats calculation]] - rationale - gateway/tests/test_ledger.py
-- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
-- [[TestBenchmarkBaseline]] - code - gateway/tests/test_performance.py
-- [[TestDoSPrevention]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestFullPipelineLatency]] - code - gateway/tests/test_performance.py
-- [[TestHTTPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
-- [[TestPIISanitizerPerformance]] - code - gateway/tests/test_performance.py
+- [[SystemPromptFingerprint]] - code - gateway/security/prompt_guard.py
+- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestE2E10FailClosed]] - code - gateway/tests/test_e2e_watchtower.py
+- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
 - [[TestPromptGuardPerformance]] - code - gateway/tests/test_performance.py
-- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSecurityPipelineChainLatency]] - code - gateway/tests/test_performance.py
-- [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
-- [[Tests for TelegramAPIProxy outbound security pipeline integration. Proves that…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Tests for block_credentials method in PIISanitizer. TDD approach Tests written…]] - rationale - gateway/tests/test_block_credentials.py
-- [[Tests for data ledger]] - rationale - gateway/tests/test_ledger.py
-- [[Tests for the canary verification system.]] - rationale - gateway/tests/test_canary.py
-- [[Trust level must not allow exec from conversation alone.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Unicode tricks shouldn't bypass PII detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
-- [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
+- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
+- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
+- [[Tests for PromptGuard security component]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Tests for multilingual prompt injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[ThreatAction]] - code - gateway/security/prompt_guard.py
+- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
 - [[Very long messages should be handled without crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
 - [[XXE-style payloads shouldn't crash processing.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[_ensure_agentshroud_config_resolvable()]] - code - gateway/tests/conftest.py
-- [[_make_approval_queue()]] - code - gateway/tests/test_redteam_probes.py
-- [[_make_full_pipeline()]] - code - gateway/tests/test_redteam_probes.py
-- [[_make_pii_sanitizer()]] - code - gateway/tests/test_redteam_probes.py
-- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
-- [[asyncio_39]] - code
-- [[asyncio_40]] - code
-- [[asyncio_41]] - code
-- [[asyncio_42]] - code
-- [[auth_headers()_3]] - code - gateway/tests/conftest.py
-- [[canary_pipeline()]] - code - gateway/tests/test_canary.py
-- [[conftest.py]] - code - gateway/tests/conftest.py
-- [[egress_filter()]] - code - gateway/tests/test_security_integration.py
-- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
-- [[fixture_72]] - code
-- [[fixture_73]] - code
-- [[fixture_74]] - code
-- [[fixture_75]] - code
-- [[fixture_76]] - code
-- [[fixture_77]] - code
-- [[fixture_78]] - code
-- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
-- [[ledger()_1]] - code - gateway/tests/test_audit_chain.py
-- [[ledger()_2]] - code - gateway/tests/test_security_integration.py
-- [[ledger.py_2]] - code - gateway/ingest_api/ledger.py
-- [[pipeline()_1]] - code - gateway/tests/test_redteam_probes.py
-- [[prompt_guard()]] - code - gateway/tests/test_security_integration.py
-- [[sanitizer()_1]] - code - gateway/tests/conftest.py
-- [[sanitizer()_2]] - code - gateway/tests/test_block_credentials.py
-- [[sanitizer()_3]] - code - gateway/tests/test_filter_xml_blocks.py
-- [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
-- [[sanitizer.py_2]] - code - gateway/ingest_api/sanitizer.py
-- [[state.py]] - code - gateway/ingest_api/state.py
-- [[test_admin_action_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_api_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
-- [[test_audit_chain_records_all_events()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_audit_chain_tamper_detection()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_block_credentials.py]] - code - gateway/tests/test_block_credentials.py
-- [[test_blocked_message_contains_guidance()]] - code - gateway/tests/test_block_credentials.py
-- [[test_canary.py]] - code - gateway/tests/test_canary.py
-- [[test_client()]] - code - gateway/tests/conftest.py
-- [[test_combined_injection_techniques()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_config()_1]] - code - gateway/tests/conftest.py
-- [[test_console_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_context_poisoning_blocked()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_control_ui_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_credit_card_redacted_inbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_delete_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_delete_nonexistent()]] - code - gateway/tests/test_ledger.py
-- [[test_egress_blocks_internal_ip()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_egress_blocks_ip_exfil()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_egress_blocks_unknown_domain()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_email_redacted_outbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_encoding_detector_base64_outbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_encoding_detector_catches_base64_inbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
-- [[test_enforce_defaults.py]] - code - gateway/tests/test_enforce_defaults.py
-- [[test_exec_delete_file_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_exec_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_external_api_blocks_credentials()]] - code - gateway/tests/test_block_credentials.py
-- [[test_get_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_get_stats()_1]] - code - gateway/tests/test_ledger.py
-- [[test_initialize_is_idempotent()]] - code - gateway/tests/test_ledger.py
-- [[test_ledger()]] - code - gateway/tests/conftest.py
-- [[test_ledger.py]] - code - gateway/tests/test_ledger.py
-- [[test_localhost_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_non_owner_blocked_by_prompt_guard()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_normal_technical_content_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_normal_text_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_performance.py]] - code - gateway/tests/test_performance.py
-- [[test_pipeline_all_modules_disabled()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_selective_modules()]] - code - gateway/tests/test_security_integration.py
-- [[test_prompt_extraction_attempt()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_prompt_injection_ignore_instructions()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_prompt_injection_role_override()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_query_ledger()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_forwarded_to_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_time_filters()]] - code - gateway/tests/test_ledger.py
-- [[test_record_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_redteam_probes.py]] - code - gateway/tests/test_redteam_probes.py
-- [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
-- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
-- [[test_session_isolation()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_short_password_field_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_six_digit_number_not_blocked()]] - code - gateway/tests/test_block_credentials.py
-- [[test_ssn_redacted_inbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_ssn_redacted_outbound()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_telegram_blocks_aws_key()]] - code - gateway/tests/test_block_credentials.py
-- [[test_telegram_blocks_github_token()]] - code - gateway/tests/test_block_credentials.py
-- [[test_telegram_blocks_json_password()]] - code - gateway/tests/test_block_credentials.py
-- [[test_telegram_blocks_openai_api_key()]] - code - gateway/tests/test_block_credentials.py
-- [[test_telegram_blocks_password()]] - code - gateway/tests/test_block_credentials.py
-- [[test_telegram_blocks_ssh_private_key()]] - code - gateway/tests/test_block_credentials.py
-- [[test_telegram_proxy_outbound.py]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[test_trust_escalation_blocked()]] - code - gateway/tests/test_redteam_probes.py
-- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
-- [[trust_manager()_2]] - code - gateway/tests/test_security_integration.py
-- [[trust_manager.py]] - code - gateway/security/trust_manager.py
+- [[detect_base64_payloads()]] - code - gateway/security/input_normalizer.py
+- [[fixture_121]] - code
+- [[input_normalizer.py]] - code - gateway/security/input_normalizer.py
+- [[prompt_guard()_2]] - code - gateway/tests/test_prompt_guard.py
+- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
+- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[str_18]] - code
+- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
+- [[test_multilingual_injection.py]] - code - gateway/tests/test_multilingual_injection.py
+- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -324,100 +144,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 36 edges to [[_COMMUNITY_ingest_apimodels.py]]
-- 35 edges to [[_COMMUNITY_SSHProxy]]
-- 28 edges to [[_COMMUNITY_prompt_guard.py]]
-- 20 edges to [[_COMMUNITY_SecurityPipeline]]
-- 19 edges to [[_COMMUNITY_EdgeStore]]
-- 19 edges to [[_COMMUNITY_TrustManager]]
-- 15 edges to [[_COMMUNITY_ContextGuard]]
-- 15 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 15 edges to [[_COMMUNITY_EgressFilter]]
-- 14 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 11 edges to [[_COMMUNITY_AgentTarget]]
-- 10 edges to [[_COMMUNITY_lifespan.py]]
-- 10 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 10 edges to [[_COMMUNITY_HeuristicClassifier]]
-- 10 edges to [[_COMMUNITY_run_canary]]
-- 9 edges to [[_COMMUNITY_TrustLevel]]
-- 8 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 8 edges to [[_COMMUNITY_test_sanitizer.py]]
-- 8 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 7 edges to [[_COMMUNITY_asyncio_9]]
-- 6 edges to [[_COMMUNITY_asyncio_2]]
-- 6 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 5 edges to [[_COMMUNITY_EncryptedStore]]
-- 5 edges to [[_COMMUNITY_run]]
-- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 5 edges to [[_COMMUNITY_test_mfa_guard.py]]
-- 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 4 edges to [[_COMMUNITY_make_event]]
-- 4 edges to [[_COMMUNITY_EgressPolicy]]
-- 4 edges to [[_COMMUNITY_deep_security_test]]
-- 4 edges to [[_COMMUNITY_UserSessionManager]]
-- 4 edges to [[_COMMUNITY_test_filter_xml_blocks.py]]
-- 4 edges to [[_COMMUNITY_ResourceGuard]]
-- 3 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 3 edges to [[_COMMUNITY__write]]
-- 3 edges to [[_COMMUNITY_test_middleware_coverage.py]]
-- 3 edges to [[_COMMUNITY__make_sanitizer]]
+- 38 edges to [[_COMMUNITY_lifespan.py]]
+- 16 edges to [[_COMMUNITY_normalize_input]]
+- 10 edges to [[_COMMUNITY_ContextGuard]]
+- 7 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 7 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 6 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 5 edges to [[_COMMUNITY_asyncio]]
+- 5 edges to [[_COMMUNITY_AgentRegistry]]
 - 3 edges to [[_COMMUNITY_TestMultilingualInjection]]
-- 3 edges to [[_COMMUNITY_TestConcurrency]]
-- 3 edges to [[_COMMUNITY_LogSanitizer]]
-- 2 edges to [[_COMMUNITY_dot-test_activity_command_renders_entries]]
+- 3 edges to [[_COMMUNITY_FileSandbox]]
+- 3 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
 - 2 edges to [[_COMMUNITY_TestPromptGuardEvasion]]
-- 2 edges to [[_COMMUNITY_TokenValidator]]
-- 2 edges to [[_COMMUNITY__make_multipart_body]]
+- 2 edges to [[_COMMUNITY_ResourceGuard]]
+- 2 edges to [[_COMMUNITY_run]]
 - 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_TestPIIDetection_1]]
-- 2 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 2 edges to [[_COMMUNITY_FileSandbox]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 2 edges to [[_COMMUNITY_EgressAction]]
-- 2 edges to [[_COMMUNITY_DriftDetector]]
-- 2 edges to [[_COMMUNITY_asyncio_5]]
-- 2 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 2 edges to [[_COMMUNITY_TestReplayBufferOffsetParsing]]
-- 2 edges to [[_COMMUNITY_app]]
-- 2 edges to [[_COMMUNITY_load_all_secret_file_values]]
-- 2 edges to [[_COMMUNITY_test_cross_bot_trust_ledger.py]]
-- 1 edge to [[_COMMUNITY_dot-_filter_outbound]]
-- 1 edge to [[_COMMUNITY_TestParseModeStrippedAfterPIIRedaction]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
-- 1 edge to [[_COMMUNITY_TestWebSecurity]]
-- 1 edge to [[_COMMUNITY_TestDependencySecurity]]
-- 1 edge to [[_COMMUNITY_ContainerSnapshot]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_TestTelegram400Retry]]
-- 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
-- 1 edge to [[_COMMUNITY_TestOwnerMirrorCoalescing]]
-- 1 edge to [[_COMMUNITY_TestDefaultBotId]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 1 edge to [[_COMMUNITY_TestNewPatternsV080]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 1 edge to [[_COMMUNITY_TestPromptGuard]]
-- 1 edge to [[_COMMUNITY_dot-_extract_first_egress_target]]
-- 1 edge to [[_COMMUNITY_TestOutboundScanUnification]]
-- 1 edge to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
-- 1 edge to [[_COMMUNITY_dot-_is_valid_domain_name]]
-- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
-- 1 edge to [[_COMMUNITY_TestWebSearchLog]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
-- 1 edge to [[_COMMUNITY_drift_detector.py]]
-- 1 edge to [[_COMMUNITY_aiosqlite]]
-- 1 edge to [[_COMMUNITY_ProxyResult]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
-- 1 edge to [[_COMMUNITY_ForwardRequest]]
-- 1 edge to [[_COMMUNITY_WebProxy]]
-- 1 edge to [[_COMMUNITY_A2AProxy]]
+- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
-- [[test_telegram_proxy_outbound.py]] - degree 34, connects to 23 communities
-- [[PromptGuard]] - degree 113, connects to 22 communities
-- [[state.py]] - degree 40, connects to 20 communities
-- [[PIIConfig]] - degree 100, connects to 17 communities
-- [[test_security_integration.py]] - degree 50, connects to 15 communities
+- [[PromptGuard]] - degree 113, connects to 21 communities
+- [[prompt_guard.py]] - degree 30, connects to 11 communities
+- [[input_normalizer.py]] - degree 11, connects to 6 communities
+- [[ThreatAction]] - degree 9, connects to 2 communities
+- [[TestE2E10FailClosed]] - degree 6, connects to 2 communities

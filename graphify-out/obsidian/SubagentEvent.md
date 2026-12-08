@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "Community 74"
+community: "SubagentMonitor"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/SubagentMonitor
 ---
 
 # SubagentEvent
 
 ## Connections
-- [[._log_event()]] - `calls` [EXTRACTED]
-- [[.get_audit_log()_3]] - `references` [EXTRACTED]
-- [[.get_flagged_events()]] - `references` [EXTRACTED]
+- [[dot-_log_event()]] - `calls` [EXTRACTED]
+- [[dot-get_audit_log()_8]] - `references` [EXTRACTED]
+- [[dot-get_flagged_events()]] - `references` [EXTRACTED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
-- [[subagent_monitor.py_2]] - `contains` [EXTRACTED]
+- [[subagent_monitor.py]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/oracle.md"
+source_file: ".cursor/agents/i-cr.md"
 type: "document"
-community: "Community 1359"
-location: "L10"
+community: "Skill: Code Review (CR)"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1359
+  - community/Skill_Code_Review_CR
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1359
+#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1111"
-location: "L8000"
+community: "._make_proxy"
+location: "L8347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1111
+  - community/_make_proxy
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_suspended_user_receives_drop_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1111
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

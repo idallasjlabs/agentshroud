@@ -1,17 +1,17 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "rationale"
-community: "Community 364"
+community: "ControlCenter"
 location: "L305"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_364
+  - community/ControlCenter
 ---
 
 # Draw SSH hosts status screen
 
 ## Connections
-- [[.draw_ssh_hosts()]] - `rationale_for` [EXTRACTED]
+- [[dot-draw_ssh_hosts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_364
+#graphify/rationale #graphify/EXTRACTED #community/ControlCenter

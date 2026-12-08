@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "rationale"
-community: "Community 269"
+community: "make_httpx_fetcher"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/make_httpx_fetcher
 ---
 
 # Production fetcher: stream the URL and hash the body as proof-of-source.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[make_httpx_fetcher()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_269
+#graphify/rationale #graphify/EXTRACTED #community/make_httpx_fetcher

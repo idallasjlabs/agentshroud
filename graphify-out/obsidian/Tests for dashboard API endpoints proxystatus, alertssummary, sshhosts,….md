@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "rationale"
-community: "Community 46"
+community: "test_dashboard_endpoints.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/test_dashboard_endpointspy
 ---
 
 # Tests for dashboard API endpoints: proxy/status, alerts/summary, ssh/hosts,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_endpoints.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_46
+#graphify/rationale #graphify/EXTRACTED #community/test_dashboard_endpointspy

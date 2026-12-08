@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[First Boot]] - `contains` [EXTRACTED]
 - [[Gateway Usage]] - `contains` [EXTRACTED]
-- [[Installation_1]] - `contains` [EXTRACTED]
-- [[Purpose_86]] - `contains` [EXTRACTED]
-- [[Related Notes_59]] - `contains` [EXTRACTED]
+- [[Installation]] - `contains` [EXTRACTED]
+- [[Purpose_33]] - `contains` [EXTRACTED]
+- [[Related Notes_49]] - `contains` [EXTRACTED]
 - [[clamav]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ClamAV

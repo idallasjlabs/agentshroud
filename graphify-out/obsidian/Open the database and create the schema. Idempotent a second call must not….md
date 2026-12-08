@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # Open the database and create the schema. Idempotent: a second call must not…
 
 ## Connections
-- [[.initialize()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-initialize()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

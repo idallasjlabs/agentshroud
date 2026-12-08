@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_encoding_detector.py"
 type: "code"
-community: "TestPromptGuard"
-location: "L298"
+community: "test_redteam_probes.py"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/test_redteam_probespy
 ---
 
 # .test_empty_input()
 
 ## Connections
-- [[TestPromptGuard_1]] - `method` [EXTRACTED]
+- [[TestEncodingDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

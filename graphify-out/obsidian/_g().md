@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 1499"
+community: "TestStreamingProxyStatusPropagation"
 location: "L816"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1499
+  - community/TestStreamingProxyStatusPropagation
 ---
 
 # _g()
 
 ## Connections
-- [[._gen()]] - `contains` [EXTRACTED]
+- [[dot-_gen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1499
+#graphify/code #graphify/EXTRACTED #community/TestStreamingProxyStatusPropagation

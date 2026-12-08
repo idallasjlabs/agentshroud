@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "Community 396"
+community: "middleware.py"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_396
+  - community/middlewarepy
 ---
 
 # Enforce size limit for MEMORY.md file.
 
 ## Connections
-- [[.enforce_memory_md_size_limit()]] - `rationale_for` [EXTRACTED]
+- [[dot-enforce_memory_md_size_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_396
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

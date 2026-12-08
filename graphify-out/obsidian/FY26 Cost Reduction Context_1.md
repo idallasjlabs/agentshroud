@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 254"
-location: "L153"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # FY26 Cost Reduction Context
@@ -19,4 +19,4 @@ tags:
 - [[Savings Levers (Ranked by Impact)_1]] - `contains` [EXTRACTED]
 - [[Target 40% Full-Year Reduction on Global Services Resources_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_254
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

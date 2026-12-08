@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 198"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/test_edge_service_routespy
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_has_services_key()]] - `references` [EXTRACTED]
-- [[.test_valid_yaml()]] - `references` [EXTRACTED]
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

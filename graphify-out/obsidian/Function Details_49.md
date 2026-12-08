@@ -1,25 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
 type: "document"
-community: "Community 706"
-location: "L41"
+community: "canary.py"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/canarypy
 ---
 
 # Function Details
 
 ## Connections
-- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - `contains` [EXTRACTED]
-- [[KeyLeakDetector.scan_outbound(text)]] - `contains` [EXTRACTED]
-- [[KeyVault.check_value_match(text)]] - `contains` [EXTRACTED]
-- [[KeyVault.get_audit_log()]] - `contains` [EXTRACTED]
-- [[KeyVault.get_key(name, agent_id)]] - `contains` [EXTRACTED]
-- [[KeyVault.redact(text)]] - `contains` [EXTRACTED]
-- [[KeyVault.rotate_key(name, new_value)]] - `contains` [EXTRACTED]
-- [[KeyVault.store_key(name, value, scopes)]] - `contains` [EXTRACTED]
-- [[key_vault.py_2]] - `contains` [EXTRACTED]
+- [[CanaryResult.to_dict()]] - `contains` [EXTRACTED]
+- [[canary.py_2]] - `contains` [EXTRACTED]
+- [[run_canary(pipeline, forwarder)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_706
+#graphify/document #graphify/EXTRACTED #community/canarypy

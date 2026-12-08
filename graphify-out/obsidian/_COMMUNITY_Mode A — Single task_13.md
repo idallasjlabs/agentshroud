@@ -9,13 +9,13 @@ members: 24
 
 ## Members
 - [[dot-opencodeagentsi-hdev]] - document - .opencode/agents/i-hdev.md
-- [[Guardrails_38]] - document - .opencode/agents/i-hdev.md
-- [[Invocation_22]] - document - .opencode/agents/i-hdev.md
+- [[Guardrails_24]] - document - .opencode/agents/i-hdev.md
+- [[Invocation_15]] - document - .opencode/agents/i-hdev.md
 - [[Jira ticket — every development batch gets one_14]] - document - .opencode/agents/i-hdev.md
 - [[Mode A — Single task_14]] - document - .opencode/agents/i-hdev.md
 - [[Mode B — Comprehensive review sweep_16]] - document - .opencode/agents/i-hdev.md
 - [[Reviewers and fixer available to you_14]] - document - .opencode/agents/i-hdev.md
-- [[Role_219]] - document - .opencode/agents/i-hdev.md
+- [[Role_169]] - document - .opencode/agents/i-hdev.md
 - [[Skill Hermes Dev Workflow (HDEV)_7]] - document - .opencode/agents/i-hdev.md
 - [[Step 1 — Sync and confirm clean state_14]] - document - .opencode/agents/i-hdev.md
 - [[Step 10 — Notify the owner_14]] - document - .opencode/agents/i-hdev.md

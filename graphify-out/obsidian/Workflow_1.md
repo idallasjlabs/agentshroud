@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md"
+source_file: "skills/openclaw/1password/SKILL.md"
 type: "document"
-community: "Community 338"
-location: "L183"
+community: "1Password CLI"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_338
+  - community/1Password_CLI
 ---
 
 # Workflow
 
 ## Connections
-- [[Skills by Category]] - `contains` [EXTRACTED]
+- [[1Password CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_338
+#graphify/document #graphify/EXTRACTED #community/1Password_CLI

@@ -24,7 +24,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY__wrap_response]]
-- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_asyncio_4]]
 
 ## Top bridge nodes
 - [[dot-test_egress_callback_from_collaborator_is_rejected()]] - degree 8, connects to 2 communities

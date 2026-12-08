@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "Community 75"
+community: "ApprovalRequest"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/ApprovalRequest
 ---
 
 # GroupApprovalRouter wired with a mock Telegram send function.
 
 ## Connections
-- [[router()]] - `rationale_for` [EXTRACTED]
+- [[router()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_75
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

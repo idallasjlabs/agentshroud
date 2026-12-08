@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "Community 46"
+community: "AlertTelegramRelay"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/AlertTelegramRelay
 ---
 
 # _do_send()
 
 ## Connections
-- [[._spawn_send()]] - `contains` [EXTRACTED]
+- [[dot-_spawn_send()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

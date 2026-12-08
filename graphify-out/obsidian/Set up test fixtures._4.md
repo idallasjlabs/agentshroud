@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_web_proxy_security.py"
+source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "Community 94"
-location: "L63"
+community: "run"
+location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/run
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setUp()]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_25]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_94
+#graphify/rationale #graphify/EXTRACTED #community/run

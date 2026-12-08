@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "rationale"
-community: "Community 228"
+community: "MCPAuditTrail"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/MCPAuditTrail
 ---
 
 # Audit trail for MCP tool calls, integrated with SHA-256 hash chain.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPAuditTrail]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_228
+#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail

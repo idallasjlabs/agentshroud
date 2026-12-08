@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 type: "document"
-community: "Community 242"
+community: "CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
 ---
 
 # Method 2: Control UI (With Approval)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🔐 How to Access Credentials Securely]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_242
+#graphify/document #graphify/EXTRACTED #community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd

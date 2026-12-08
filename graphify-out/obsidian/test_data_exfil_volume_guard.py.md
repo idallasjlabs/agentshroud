@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "Community 176"
+community: "DataExfilVolumeGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/DataExfilVolumeGuard
 ---
 
 # test_data_exfil_volume_guard.py
@@ -27,7 +27,7 @@ tags:
 - [[test_cumulative_cap_blocks_when_crossed()]] - `contains` [EXTRACTED]
 - [[test_cumulative_is_per_session()]] - `contains` [EXTRACTED]
 - [[test_disabled_never_blocks()_1]] - `contains` [EXTRACTED]
-- [[test_get_stats()_2]] - `contains` [EXTRACTED]
+- [[test_get_stats()]] - `contains` [EXTRACTED]
 - [[test_pipeline_allows_small_response()]] - `contains` [EXTRACTED]
 - [[test_pipeline_blocks_and_downstream_not_reached()_1]] - `contains` [EXTRACTED]
 - [[test_pipeline_fail_closed_for_non_owner_on_error()]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_single_response_over_cap_blocks()]] - `contains` [EXTRACTED]
 - [[test_under_single_cap_allows()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

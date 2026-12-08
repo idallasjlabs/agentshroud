@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "Community 2"
+community: "lifespan.py"
 location: "L402"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/lifespanpy
 ---
 
 # Close database connection
 
 ## Connections
-- [[.close()_6]] - `rationale_for` [EXTRACTED]
+- [[dot-close()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

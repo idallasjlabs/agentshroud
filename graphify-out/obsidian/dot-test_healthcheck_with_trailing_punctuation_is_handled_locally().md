@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "PassthroughPipeline"
+community: "_make_update"
 location: "L4750"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/_make_update
 ---
 
 # .test_healthcheck_with_trailing_punctuation_is_handled_locally()
@@ -18,8 +18,8 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_57]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[fake_urlopen()_28]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/_make_update

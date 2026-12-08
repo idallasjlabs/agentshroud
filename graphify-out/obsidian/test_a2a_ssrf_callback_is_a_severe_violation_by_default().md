@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "Community 180"
+community: "ToolACLEnforcer"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/ToolACLEnforcer
 ---
 
 # test_a2a_ssrf_callback_is_a_severe_violation_by_default()
@@ -17,4 +17,4 @@ tags:
 - [[ViolationType]] - `uses` [INFERRED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

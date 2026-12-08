@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-tdd.md
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

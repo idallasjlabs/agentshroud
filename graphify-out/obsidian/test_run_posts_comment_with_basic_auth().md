@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_jira_weekly_review.py"
 type: "code"
-community: "Community 219"
+community: "test_jira_weekly_review.py"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/test_jira_weekly_reviewpy
 ---
 
 # test_run_posts_comment_with_basic_auth()
@@ -16,4 +16,4 @@ tags:
 - [[_get_fn_stub()]] - `indirect_call` [INFERRED]
 - [[test_jira_weekly_review.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/test_jira_weekly_reviewpy

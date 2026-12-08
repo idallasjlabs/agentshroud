@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "KeyRotationConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/KeyRotationConfig
 ---
 
 # Enum
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[RotationStatus]] - `inherits` [EXTRACTED]
+- [[key_rotation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

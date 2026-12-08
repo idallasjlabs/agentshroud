@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # _real_queue()
@@ -17,8 +17,8 @@ tags:
 - [[Build a REAL EnhancedApprovalQueue with a default ToolRiskConfig. The default…]] - `rationale_for` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
 - [[ToolRiskConfig]] - `calls` [EXTRACTED]
-- [[_run()_7]] - `calls` [EXTRACTED]
-- [[_run()_8]] - `calls` [EXTRACTED]
+- [[_run()_3]] - `calls` [EXTRACTED]
+- [[_run()_4]] - `calls` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

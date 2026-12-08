@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "test_privilege_separation.py"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/test_privilege_separationpy
 ---
 
 # Sandbox with separation of privilege enforcement.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[strict_sandbox()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy

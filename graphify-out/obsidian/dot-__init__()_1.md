@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/security/xml_leak_filter.py"
+source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "run"
-location: "L50"
+community: "lifespan.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/lifespanpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize the filter with predefined patterns.]] - `rationale_for` [EXTRACTED]
-- [[XMLLeakFilter]] - `method` [EXTRACTED]
+- [[dot-_init_presidio()]] - `calls` [EXTRACTED]
+- [[Initialize sanitizer Args config PII configuration from agentshroud.yaml]] - `rationale_for` [EXTRACTED]
+- [[PIIConfig]] - `references` [EXTRACTED]
+- [[PIISanitizer]] - `method` [EXTRACTED]
+- [[load_all_secret_file_values()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

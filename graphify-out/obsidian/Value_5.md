@@ -1,31 +1,17 @@
 ---
-source_file: ""
-type: "code"
-community: "Community 59"
+source_file: "docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md"
+type: "document"
+community: "OPENCLAW_SANDBOX_MODE"
+location: "L15"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/OPENCLAW_SANDBOX_MODE
 ---
 
 # Value
 
 ## Connections
-- [[.get()_3]] - `references` [EXTRACTED]
-- [[.get()_4]] - `references` [EXTRACTED]
-- [[.post()_1]] - `references` [EXTRACTED]
-- [[.post()_2]] - `references` [EXTRACTED]
-- [[.request()_2]] - `references` [EXTRACTED]
-- [[.request()_3]] - `references` [EXTRACTED]
-- [[.request()_4]] - `references` [EXTRACTED]
-- [[FakeTransport]] - `references` [EXTRACTED]
-- [[format_approvals()]] - `references` [EXTRACTED]
-- [[format_cves()]] - `references` [EXTRACTED]
-- [[format_decision()]] - `references` [EXTRACTED]
-- [[format_deploy_status()]] - `references` [EXTRACTED]
-- [[format_status()]] - `references` [EXTRACTED]
-- [[json_str()]] - `references` [EXTRACTED]
-- [[print_output()]] - `references` [EXTRACTED]
-- [[render_output_lines()]] - `references` [EXTRACTED]
+- [[OPENCLAW_DISABLE_HOST_FILESYSTEM_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/document #graphify/EXTRACTED #community/OPENCLAW_SANDBOX_MODE

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "rationale"
-community: "Community 72"
+community: "cli/main.py"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/cli/mainpy
 ---
 
 # Restart a service container.
 
 ## Connections
-- [[restart_service()_3]] - `rationale_for` [EXTRACTED]
+- [[restart_service()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_72
+#graphify/rationale #graphify/EXTRACTED #community/cli/mainpy

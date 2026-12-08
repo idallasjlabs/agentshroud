@@ -13,7 +13,7 @@ members: 10
 - [[button_event_t]] - code
 - [[button_handle_t]] - code
 - [[button_handle_t_1]] - code
-- [[esp_err_t_1]] - code
+- [[esp_err_t]] - code
 - [[iot_button_delete()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
 - [[iot_button_register_cb()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
 - [[test_playback_statestubsbspesp-bsp.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h

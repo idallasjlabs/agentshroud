@@ -15,8 +15,8 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[If the pipeline wants to redact inside blocks JSON, delivery is blocked…]] - `rationale_for` [EXTRACTED]
 - [[TestMultiFieldOutboundScanning]] - `method` [EXTRACTED]
-- [[_make_proxy()_1]] - `calls` [EXTRACTED]
-- [[asyncio_38]] - `references` [EXTRACTED]
+- [[_make_proxy()_3]] - `calls` [EXTRACTED]
+- [[asyncio_56]] - `references` [EXTRACTED]
 - [[scan()_2]] - `contains` [EXTRACTED]
 - [[scan()_1]] - `indirect_call` [INFERRED]
 

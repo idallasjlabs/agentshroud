@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestUpstreamAlertDedup]] - `method` [EXTRACTED]
 - [[_flaky_send()]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup

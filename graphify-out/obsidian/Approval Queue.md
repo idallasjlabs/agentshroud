@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Community 859"
-location: "L169"
+community: "Features"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_859
+  - community/Features
 ---
 
 # Approval Queue
 
 ## Connections
-- [[Data Integrity After Crash]] - `contains` [EXTRACTED]
+- [[Features_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_859
+#graphify/document #graphify/EXTRACTED #community/Features

@@ -1,16 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 57"
+community: "GroupWorkspaceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/GroupWorkspaceManager
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-proxy()]] - `references` [EXTRACTED]
+- [[manager()_4]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
+- [[session_manager()_4]] - `references` [EXTRACTED]
+- [[shared_memory()_2]] - `references` [EXTRACTED]
+- [[teams()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

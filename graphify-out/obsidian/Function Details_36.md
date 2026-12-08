@@ -1,21 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
 type: "document"
-community: "Community 1089"
-location: "L31"
+community: "web_content_scanner.py"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1089
+  - community/web_content_scannerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[HTTPForwarder.forward(path, body, headers, method)]] - `contains` [EXTRACTED]
-- [[HTTPForwarder.get_stats()]] - `contains` [EXTRACTED]
-- [[HTTPForwarder.health_check()]] - `contains` [EXTRACTED]
-- [[HTTPForwarder.set_response_handler(handler)]] - `contains` [EXTRACTED]
-- [[forwarder.py_1]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_encoded_payloads(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_hidden_content(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_pii(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_prompt_injection(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner._scan_zero_width(content, result)]] - `contains` [EXTRACTED]
+- [[WebContentScanner.scan(content, content_type)]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1089
+#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy

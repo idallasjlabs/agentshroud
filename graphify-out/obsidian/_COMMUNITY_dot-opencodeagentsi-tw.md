@@ -10,11 +10,11 @@ members: 26
 ## Members
 - [[dot-opencodeagentsi-tw]] - document - .opencode/agents/i-tw.md
 - [[API  Function Reference_7]] - document - .opencode/agents/i-tw.md
-- [[Anti-Patterns to Flag_48]] - document - .opencode/agents/i-tw.md
+- [[Anti-Patterns to Flag_37]] - document - .opencode/agents/i-tw.md
 - [[Architecture Decision Record (ADR)_7]] - document - .opencode/agents/i-tw.md
 - [[Changelog Entry_7]] - document - .opencode/agents/i-tw.md
 - [[Core Discipline Understand → Structure → Write → Validate_7]] - document - .opencode/agents/i-tw.md
-- [[Dependencies_40]] - document - .opencode/agents/i-tw.md
+- [[Dependencies_32]] - document - .opencode/agents/i-tw.md
 - [[Document Structure_7]] - document - .opencode/agents/i-tw.md
 - [[Document-Type Patterns_7]] - document - .opencode/agents/i-tw.md
 - [[Expected output_7]] - document - .opencode/agents/i-tw.md
@@ -24,12 +24,12 @@ members: 26
 - [[If not → escalate to field team via ops-alerts_7]] - document - .opencode/agents/i-tw.md
 - [[Query the control DB_7]] - document - .opencode/agents/i-tw.md
 - [[README — Entry Point for a Repo or Service_7]] - document - .opencode/agents/i-tw.md
-- [[Role_208]] - document - .opencode/agents/i-tw.md
-- [[Rules_50]] - document - .opencode/agents/i-tw.md
+- [[Role_160]] - document - .opencode/agents/i-tw.md
+- [[Rules_38]] - document - .opencode/agents/i-tw.md
 - [[Runbook — Operational Decision Tree_7]] - document - .opencode/agents/i-tw.md
 - [[Skill Technical Writer (TW)_7]] - document - .opencode/agents/i-tw.md
-- [[Validation Checklist_18]] - document - .opencode/agents/i-tw.md
-- [[Voice & Tone_10]] - document - .opencode/agents/i-tw.md
+- [[Validation Checklist_15]] - document - .opencode/agents/i-tw.md
+- [[Voice & Tone_8]] - document - .opencode/agents/i-tw.md
 - [[What Belongs Where_7]] - document - .opencode/agents/i-tw.md
 - [[Writing Style Rules_7]] - document - .opencode/agents/i-tw.md
 - [[INFO Extracted 1,204 records → s3my-bucketlanding..._7]] - document - .opencode/agents/i-tw.md

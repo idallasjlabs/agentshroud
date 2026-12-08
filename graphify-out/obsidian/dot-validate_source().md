@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ForwardRequest"
+community: "AgentTarget"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/AgentTarget
 ---
 
 # .validate_source()
 
 ## Connections
 - [[ForwardRequest]] - `method` [EXTRACTED]
-- [[field_validator_2]] - `references` [EXTRACTED]
+- [[field_validator_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

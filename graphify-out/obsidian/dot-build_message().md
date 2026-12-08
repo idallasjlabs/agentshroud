@@ -12,7 +12,7 @@ tags:
 # .build_message()
 
 ## Connections
-- [[dot-send()]] - `calls` [EXTRACTED]
+- [[dot-send()_1]] - `calls` [EXTRACTED]
 - [[Build the MIME message string (multipartalternative). For HTML mail the plain…]] - `rationale_for` [EXTRACTED]
 - [[GatewayEmailService]] - `method` [EXTRACTED]
 

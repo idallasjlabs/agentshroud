@@ -1,27 +1,27 @@
 ---
-source_file: ".github/agents/i-ab.agent.md"
+source_file: ".cursor/agents/i-ab.md"
 type: "document"
-community: "Community 884"
-location: "L11"
+community: "Skill: Audit Branch (AB) — Merge Regression Detection"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_884
+  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
 ---
 
 # Skill: Audit Branch (AB) — Merge Regression Detection
 
 ## Connections
-- [[Guardrails_4]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-ab]] - `contains` [EXTRACTED]
+- [[Guardrails_30]] - `contains` [EXTRACTED]
 - [[Invocation Forms_2]] - `contains` [EXTRACTED]
 - [[Jira  PR Comment Format_2]] - `contains` [EXTRACTED]
-- [[Role_19]] - `contains` [EXTRACTED]
+- [[Role_252]] - `contains` [EXTRACTED]
 - [[Step 1 — Verify the script exists_2]] - `contains` [EXTRACTED]
 - [[Step 2 — Determine the target_2]] - `contains` [EXTRACTED]
 - [[Step 3 — Run the audit script_2]] - `contains` [EXTRACTED]
 - [[Step 4 — Triage each finding_2]] - `contains` [EXTRACTED]
 - [[Step 5 — Classify findings_2]] - `contains` [EXTRACTED]
 - [[Step 6 — Output the report_2]] - `contains` [EXTRACTED]
-- [[i-ab.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_884
+#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection

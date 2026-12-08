@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 109"
+community: "ConfigIntegrityMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/ConfigIntegrityMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[clamd_sock_path()]] - `references` [EXTRACTED]
+- [[dirs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

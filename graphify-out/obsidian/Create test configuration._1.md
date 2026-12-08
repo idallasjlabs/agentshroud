@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_approval_hardening.py"
+source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "Community 1740"
-location: "L52"
+community: "PathIsolationManager"
+location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1740
+  - community/PathIsolationManager
 ---
 
 # Create test configuration.
 
 ## Connections
-- [[.config()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-config()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1740
+#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager

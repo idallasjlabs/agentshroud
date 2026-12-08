@@ -18,6 +18,6 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

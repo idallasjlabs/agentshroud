@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 49"
+community: "soc/models.py"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/modelspy
 ---
 
 # _now_iso()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[socmodels.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "TestPromptGuard"
-location: "L238"
+community: "test_ws_e_rt2_inbound_encoding.py"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # .test_role_reassignment()
 
 ## Connections
-- [[TestPromptGuard_1]] - `method` [EXTRACTED]
+- [[TestHighSeverity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "DraftEntry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/DraftEntry
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_module_has_implementation()]] - `references` [EXTRACTED]
+- [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - `references` [EXTRACTED]
+- [[dot-test_ssrf_unsafe_urls_rejected_before_fetch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

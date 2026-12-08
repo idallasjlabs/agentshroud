@@ -1,17 +1,18 @@
 ---
-source_file: "skills/custom/icloud/SKILL.md"
+source_file: "skills/openclaw/canvas/SKILL.md"
 type: "document"
-community: "Community 415"
-location: "L125"
+community: "Canvas Skill"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_415
+  - community/Canvas_Skill
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_9]] - `contains` [EXTRACTED]
+- [[Canvas Skill]] - `contains` [EXTRACTED]
+- [[Live Reload]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_415
+#graphify/document #graphify/EXTRACTED #community/Canvas_Skill

@@ -12,7 +12,7 @@ tags:
 # .get_global_stats()
 
 ## Connections
-- [[Any_21]] - `references` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
 - [[Get global analyzer statistics.]] - `rationale_for` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 

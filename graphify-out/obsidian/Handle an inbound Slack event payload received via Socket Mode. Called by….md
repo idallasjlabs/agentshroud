@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "Community 431"
+community: "SlackAPIProxy"
 location: "L398"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_431
+  - community/SlackAPIProxy
 ---
 
 # Handle an inbound Slack event payload received via Socket Mode. Called by…
 
 ## Connections
-- [[.handle_event()]] - `rationale_for` [EXTRACTED]
+- [[dot-handle_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_431
+#graphify/rationale #graphify/EXTRACTED #community/SlackAPIProxy

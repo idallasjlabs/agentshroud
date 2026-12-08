@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_FileSandbox]]
 
 ## Top bridge nodes

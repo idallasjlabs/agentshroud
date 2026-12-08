@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 662"
+community: "test_lifespan_prune.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/test_lifespan_prunepy
 ---
 
 # parametrize
@@ -15,4 +15,4 @@ tags:
 - [[test_is_fixture_uid_blocks_test_user_prefix()]] - `references` [EXTRACTED]
 - [[test_is_fixture_uid_passes_real_uids()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_662
+#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy

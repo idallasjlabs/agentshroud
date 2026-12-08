@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/tool_result_sanitizer.py"
+source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "ingest_api/models.py"
-location: "L28"
+community: "KeyVault"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/KeyVault
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_40]] - `references` [EXTRACTED]
-- [[PIIConfig]] - `references` [EXTRACTED]
-- [[ToolResultPIIConfig]] - `method` [EXTRACTED]
+- [[KeyVault]] - `method` [EXTRACTED]
+- [[KeyVaultConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/KeyVault

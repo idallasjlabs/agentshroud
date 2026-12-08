@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "rationale"
-community: "Community 22"
+community: "RuntimeConfig"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/RuntimeConfig
 ---
 
 # Resolve rootless setting based on runtime.
 
 ## Connections
-- [[.effective_rootless()]] - `rationale_for` [EXTRACTED]
+- [[dot-effective_rootless()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_22
+#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig

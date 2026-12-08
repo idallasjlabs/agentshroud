@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "Community 67"
+community: "deep_security_test"
 location: "L345"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/deep_security_test
 ---
 
 # Record a detected environment leakage.
 
 ## Connections
-- [[._record_leakage()]] - `rationale_for` [EXTRACTED]
+- [[dot-_record_leakage()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/deep_security_test

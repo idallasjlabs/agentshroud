@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Community 5"
+community: "RBACConfig"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # User roles in AgentShroud RBAC system. Hierarchy (highest to lowest): OWNER >…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Role]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

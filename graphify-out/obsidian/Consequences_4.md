@@ -1,21 +1,20 @@
 ---
-source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
+source_file: "docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md"
 type: "document"
-community: "Community 779"
-location: "L63"
+community: "ADR-004: API Keys Never in Agent Container"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_779
+  - community/ADR-004_API_Keys_Never_in_Agent_Container
 ---
 
 # Consequences
 
 ## Connections
-- [[ADR-001 Transparent Proxy vs Agent Modification]] - `contains` [EXTRACTED]
-- [[Mitigation Strategies]] - `contains` [EXTRACTED]
-- [[Negative Consequences_3]] - `contains` [EXTRACTED]
-- [[Positive Consequences_3]] - `contains` [EXTRACTED]
-- [[Risk Assessment]] - `contains` [EXTRACTED]
+- [[ADR-004 API Keys Never in Agent Container]] - `contains` [EXTRACTED]
+- [[Mitigation_2]] - `contains` [EXTRACTED]
+- [[Negative Consequences_4]] - `contains` [EXTRACTED]
+- [[Positive Consequences_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_779
+#graphify/document #graphify/EXTRACTED #community/ADR-004_API_Keys_Never_in_Agent_Container

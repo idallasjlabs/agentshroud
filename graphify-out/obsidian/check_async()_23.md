@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 4"
-location: "L6494"
+community: "TestOutboundPipelineIntegration"
+location: "L2974"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/TestOutboundPipelineIntegration
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_scheme_relative_url_queues_https_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "Community 34"
+community: "PathIsolationManager"
 location: "L244"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/PathIsolationManager
 ---
 
 # Clean up abandoned user directories based on max age.
 
 ## Connections
-- [[.cleanup_abandoned_directories()]] - `rationale_for` [EXTRACTED]
+- [[dot-cleanup_abandoned_directories()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager

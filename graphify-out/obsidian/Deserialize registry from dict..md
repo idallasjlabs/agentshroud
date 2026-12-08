@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: "Community 38"
+community: "AgentRegistry"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/AgentRegistry
 ---
 
 # Deserialize registry from dict.
 
 ## Connections
-- [[.from_dict()_10]] - `rationale_for` [EXTRACTED]
+- [[dot-from_dict()_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry

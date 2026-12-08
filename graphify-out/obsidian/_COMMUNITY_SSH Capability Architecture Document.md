@@ -12,9 +12,9 @@ members: 15
 - [[Approval-Required Commands]] - document - docs/ssh-capability.md
 - [[Architecture_11]] - document - docs/ssh-capability.md
 - [[Auto-Approved Commands]] - document - docs/ssh-capability.md
-- [[Components_1]] - document - docs/ssh-capability.md
+- [[Components_2]] - document - docs/ssh-capability.md
 - [[Denied Commands]] - document - docs/ssh-capability.md
-- [[Overview_27]] - document - docs/ssh-capability.md
+- [[Overview_47]] - document - docs/ssh-capability.md
 - [[Request Flow]] - document - docs/ssh-capability.md
 - [[RequestResponse Models (`gatewayingest_apimodels.py`)]] - document - docs/ssh-capability.md
 - [[SSH Capability Architecture Document]] - document - docs/ssh-capability.md

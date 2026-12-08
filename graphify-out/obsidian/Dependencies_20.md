@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-bs/SKILL.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 648"
-location: "L297"
+community: "Skill: Mindmap Architect (MM)"
+location: "L342"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_648
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # Dependencies
 
 ## Connections
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_1]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_648
+#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

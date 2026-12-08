@@ -1,19 +1,19 @@
 ---
 source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 341"
+community: "API Keys Setup Guide"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_341
+  - community/API_Keys_Setup_Guide
 ---
 
 # API Keys Setup Guide
 
 ## Connections
-- [[Overview_17]] - `contains` [EXTRACTED]
-- [[Quick Reference_14]] - `contains` [EXTRACTED]
+- [[Overview_26]] - `contains` [EXTRACTED]
+- [[Quick Reference_15]] - `contains` [EXTRACTED]
 - [[SETUP_API_KEYS]] - `contains` [EXTRACTED]
 - [[Security Notes_4]] - `contains` [EXTRACTED]
 - [[Step 1 Save API Keys to Secret Files]] - `contains` [EXTRACTED]
@@ -24,6 +24,6 @@ tags:
 - [[Step 6 Add Telegram Bot]] - `contains` [EXTRACTED]
 - [[Step 7 Test the Bot]] - `contains` [EXTRACTED]
 - [[Summary Checklist]] - `contains` [EXTRACTED]
-- [[Troubleshooting_44]] - `contains` [EXTRACTED]
+- [[Troubleshooting_41]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_341
+#graphify/document #graphify/EXTRACTED #community/API_Keys_Setup_Guide

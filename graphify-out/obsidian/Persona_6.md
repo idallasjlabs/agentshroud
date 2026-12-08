@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Community 1065"
-location: "L16"
+community: "Athena — Knowledge Distiller"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1065
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Persona
 
 ## Connections
-- [[Athena — Knowledge Distiller_2]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1065
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

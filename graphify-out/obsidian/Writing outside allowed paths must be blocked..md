@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 279"
+community: "TestFileSandbox"
 location: "L563"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/TestFileSandbox
 ---
 
 # Writing outside allowed paths must be blocked.
 
 ## Connections
-- [[.test_write_outside_allowed_blocked()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_write_outside_allowed_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_279
+#graphify/rationale #graphify/EXTRACTED #community/TestFileSandbox

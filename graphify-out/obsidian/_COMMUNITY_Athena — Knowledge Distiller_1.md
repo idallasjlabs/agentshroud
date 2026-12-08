@@ -10,13 +10,13 @@ members: 12
 ## Members
 - [[description of what this does_1]] - document - .agents/skills/athena/SKILL.md
 - [[Athena — Knowledge Distiller_1]] - document - .agents/skills/athena/SKILL.md
-- [[Input Requirements_11]] - document - .agents/skills/athena/SKILL.md
-- [[Output Format_24]] - document - .agents/skills/athena/SKILL.md
-- [[Persona_5]] - document - .agents/skills/athena/SKILL.md
-- [[Quality Checklist_11]] - document - .agents/skills/athena/SKILL.md
-- [[Role_52]] - document - .agents/skills/athena/SKILL.md
-- [[System Prompt_5]] - document - .agents/skills/athena/SKILL.md
-- [[User Prompt Template_4]] - document - .agents/skills/athena/SKILL.md
+- [[Input Requirements_1]] - document - .agents/skills/athena/SKILL.md
+- [[Output Format_7]] - document - .agents/skills/athena/SKILL.md
+- [[Persona_1]] - document - .agents/skills/athena/SKILL.md
+- [[Quality Checklist_1]] - document - .agents/skills/athena/SKILL.md
+- [[Role_12]] - document - .agents/skills/athena/SKILL.md
+- [[System Prompt_1]] - document - .agents/skills/athena/SKILL.md
+- [[User Prompt Template_1]] - document - .agents/skills/athena/SKILL.md
 - [[athenaSKILL]] - document - .agents/skills/athena/SKILL.md
 - [[cheatsheet_1]] - document - .agents/skills/athena/SKILL.md
 - [[show_notes_1]] - document - .agents/skills/athena/SKILL.md

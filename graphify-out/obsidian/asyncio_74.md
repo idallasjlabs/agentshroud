@@ -1,26 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1"
+community: "test_hermes_forwarder_drops_non_http"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_hermes_forwarder_drops_non_http
 ---
 
 # asyncio
 
 ## Connections
-- [[test_extremely_long_content()]] - `references` [EXTRACTED]
-- [[test_false_positive_patterns()]] - `references` [EXTRACTED]
-- [[test_malformed_json_metadata()]] - `references` [EXTRACTED]
-- [[test_multiple_same_type_pii()]] - `references` [EXTRACTED]
-- [[test_nested_pii_patterns()]] - `references` [EXTRACTED]
-- [[test_null_bytes_in_content()]] - `references` [EXTRACTED]
-- [[test_special_characters_in_pii()]] - `references` [EXTRACTED]
-- [[test_sql_injection_attempt()]] - `references` [EXTRACTED]
-- [[test_unicode_content()]] - `references` [EXTRACTED]
-- [[test_very_large_content()]] - `references` [EXTRACTED]
-- [[test_xss_attempt()]] - `references` [EXTRACTED]
+- [[test_hermes_forwarder_drops_non_http()]] - `references` [EXTRACTED]
+- [[test_telegram_executor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http

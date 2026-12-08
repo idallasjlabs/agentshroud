@@ -1,18 +1,18 @@
 ---
 source_file: "skills/openclaw/openai-image-gen/scripts/gen.py"
 type: "code"
-community: "Community 1268"
+community: "gen.py"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1268
+  - community/genpy
 ---
 
 # request_images()
 
 ## Connections
 - [[gen.py]] - `contains` [EXTRACTED]
-- [[main()_21]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1268
+#graphify/code #graphify/EXTRACTED #community/genpy

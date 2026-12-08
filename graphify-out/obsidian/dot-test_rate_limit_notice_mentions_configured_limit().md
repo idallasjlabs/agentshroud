@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Rate-limit notice must reflect configured collaborator limit.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_10]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[fake_urlopen()_68]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

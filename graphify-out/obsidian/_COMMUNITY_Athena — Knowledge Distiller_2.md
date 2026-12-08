@@ -11,13 +11,13 @@ members: 12
 - [[dot-cursoragentsathena]] - document - .cursor/agents/athena.md
 - [[description of what this does_2]] - document - .cursor/agents/athena.md
 - [[Athena — Knowledge Distiller_2]] - document - .cursor/agents/athena.md
-- [[Input Requirements_12]] - document - .cursor/agents/athena.md
-- [[Output Format_26]] - document - .cursor/agents/athena.md
-- [[Persona_6]] - document - .cursor/agents/athena.md
-- [[Quality Checklist_12]] - document - .cursor/agents/athena.md
-- [[Role_53]] - document - .cursor/agents/athena.md
-- [[System Prompt_6]] - document - .cursor/agents/athena.md
-- [[User Prompt Template_5]] - document - .cursor/agents/athena.md
+- [[Input Requirements_2]] - document - .cursor/agents/athena.md
+- [[Output Format_9]] - document - .cursor/agents/athena.md
+- [[Persona_2]] - document - .cursor/agents/athena.md
+- [[Quality Checklist_2]] - document - .cursor/agents/athena.md
+- [[Role_13]] - document - .cursor/agents/athena.md
+- [[System Prompt_2]] - document - .cursor/agents/athena.md
+- [[User Prompt Template_2]] - document - .cursor/agents/athena.md
 - [[cheatsheet_2]] - document - .cursor/agents/athena.md
 - [[show_notes_2]] - document - .cursor/agents/athena.md
 

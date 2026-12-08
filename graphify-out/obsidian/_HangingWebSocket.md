@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/tests/test_approval_queue.py"
+source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "Community 0"
-location: "L492"
+community: "EnhancedApprovalQueue"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # _HangingWebSocket
 
 ## Connections
-- [[.send_json()]] - `method` [EXTRACTED]
-- [[A WebSocket stand-in whose send_json never returns — models a dead client…]] - `rationale_for` [EXTRACTED]
-- [[test_approval_queue.py]] - `contains` [EXTRACTED]
+- [[dot-send_json()]] - `method` [EXTRACTED]
+- [[A WebSocket stand-in whose send_json never returns. Models a real-world dead…]] - `rationale_for` [EXTRACTED]
 - [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `calls` [EXTRACTED]
+- [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

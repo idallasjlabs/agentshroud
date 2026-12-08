@@ -1,24 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
 type: "document"
-community: "Community 931"
-location: "L37"
+community: "sanitizer.py"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_931
+  - community/sanitizerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[ConnectionPool.get_or_create(server_name, config)]] - `contains` [EXTRACTED]
-- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - `contains` [EXTRACTED]
-- [[MCPProxy.check_approval_required(tool_call)]] - `contains` [EXTRACTED]
-- [[MCPProxy.get_stats()]] - `contains` [EXTRACTED]
-- [[MCPProxy.process_tool_call(tool_call, execute)]] - `contains` [EXTRACTED]
-- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - `contains` [EXTRACTED]
-- [[StdioConnection.send_request(method, params)]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py]] - `contains` [EXTRACTED]
+- [[_sanitize_presidio(content)]] - `contains` [EXTRACTED]
+- [[_sanitize_regex(content)]] - `contains` [EXTRACTED]
+- [[block_credentials(content, source)]] - `contains` [EXTRACTED]
+- [[filter_xml_blocks(content)]] - `contains` [EXTRACTED]
+- [[sanitize(content)]] - `contains` [EXTRACTED]
+- [[sanitizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_931
+#graphify/document #graphify/EXTRACTED #community/sanitizerpy

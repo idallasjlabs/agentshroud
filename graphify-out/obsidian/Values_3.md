@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/LOG_LEVEL.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1482"
-location: "L15"
+community: "Brand Identity"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1482
+  - community/Brand_Identity
 ---
 
 # Values
 
 ## Connections
-- [[LOG_LEVEL_1]] - `contains` [EXTRACTED]
+- [[Brand Identity]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1482
+#graphify/document #graphify/EXTRACTED #community/Brand_Identity

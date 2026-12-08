@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: "TestOutboundPipelineIntegration"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_outbound_fails_closed_for_non_owner()
@@ -15,7 +15,7 @@ tags:
 - [[If pipeline crashes, non-owner messages must be blocked.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[process_outbound()_22]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[process_outbound()_8]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

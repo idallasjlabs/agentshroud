@@ -15,7 +15,7 @@ tags:
 - [[dot-_redact_pii()]] - `calls` [EXTRACTED]
 - [[dot-_scan_value()]] - `calls` [EXTRACTED]
 - [[dot-_should_block()]] - `calls` [EXTRACTED]
-- [[Any_77]] - `references` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
 - [[Inspect an outgoing tool call for security threats.]] - `rationale_for` [EXTRACTED]
 - [[InspectionResult]] - `calls` [EXTRACTED]
 - [[MCPInspector]] - `method` [EXTRACTED]

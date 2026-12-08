@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
 type: "rationale"
-community: "Community 129"
+community: "SecureBrowser"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/SecureBrowser
 ---
 
 # Validate URL against allowlist/blocklist Security: This is the primary URL…
 
 ## Connections
-- [[._validate_url()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-_validate_url()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_129
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

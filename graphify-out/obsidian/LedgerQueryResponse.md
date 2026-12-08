@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # LedgerQueryResponse
 
 ## Connections
-- [[.query()]] - `references` [EXTRACTED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[dot-query()]] - `references` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[DataLedger]] - `uses` [INFERRED]
 - [[Paginated ledger query results]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
-- [[ledger.py_2]] - `imports` [EXTRACTED]
+- [[ledger.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

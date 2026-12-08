@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/hermes/skills/i-pm/README.md"
+source_file: ".agents/skills/i-qa/README.md"
 type: "document"
-community: "Community 1677"
+community: "Quality Assurance (SKILL)"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1677
+  - community/Quality_Assurance_SKILL
 ---
 
 # Purpose
 
 ## Connections
-- [[Project Management (PM)]] - `contains` [EXTRACTED]
+- [[Quality Assurance (QA)_1]] - `contains` [EXTRACTED]
+- [[Quality Assurance (SKILL)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1677
+#graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "Community 824"
+community: "AgentShroud Security Assessment — v0.8.0"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/AgentShroud_Security_Assessment__v080
 ---
 
 # CRITICAL-2: No request body size limits on API models
 
 ## Connections
-- [[Critical Findings]] - `contains` [EXTRACTED]
+- [[Critical Findings_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Assessment__v080

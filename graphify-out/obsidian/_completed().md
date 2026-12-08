@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "Community 429"
+community: "_get_gmail_app_password"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_429
+  - community/_get_gmail_app_password
 ---
 
 # _completed()
 
 ## Connections
-- [[.test_returns_none_when_all_paths_fail()]] - `calls` [EXTRACTED]
+- [[dot-test_returns_none_when_all_paths_fail()]] - `calls` [EXTRACTED]
 - [[CompletedProcess_6]] - `references` [EXTRACTED]
+- [[fake_run()_1]] - `calls` [EXTRACTED]
+- [[fake_run()_2]] - `calls` [EXTRACTED]
+- [[fake_run()_3]] - `calls` [EXTRACTED]
 - [[fake_run()_4]] - `calls` [EXTRACTED]
-- [[fake_run()_5]] - `calls` [EXTRACTED]
-- [[fake_run()_6]] - `calls` [EXTRACTED]
-- [[fake_run()_7]] - `calls` [EXTRACTED]
 - [[test_gmail_credential_retrieval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_429
+#graphify/code #graphify/EXTRACTED #community/_get_gmail_app_password

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "rationale"
-community: "Community 753"
+community: "test_agentshroud_manager.py"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/test_agentshroud_managerpy
 ---
 
 # Downgrade to a previous version. Requires approval_id unless dry_run.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[downgrade_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_753
+#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy

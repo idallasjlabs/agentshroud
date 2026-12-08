@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-08-30-20260830-2009.md"
 type: "document"
-community: "Community 413"
+community: "AgentShroud Weekly Upgrade Report — 2026-08-30"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_413
+  - community/AgentShroud_Weekly_Upgrade_Report__2026-08-30
 ---
 
 # AgentShroud Weekly Upgrade Report — 2026-08-30
@@ -19,17 +19,17 @@ tags:
 - [[13. Rollback instructions]] - `contains` [EXTRACTED]
 - [[14. Time spent]] - `contains` [EXTRACTED]
 - [[2. Environment mapping_8]] - `contains` [EXTRACTED]
-- [[3. Upgrade table_4]] - `contains` [EXTRACTED]
-- [[4. Security findings_6]] - `contains` [EXTRACTED]
+- [[3. Upgrade table_3]] - `contains` [EXTRACTED]
+- [[4. Security findings_8]] - `contains` [EXTRACTED]
 - [[5. Verification evidence_7]] - `contains` [EXTRACTED]
-- [[6. Breaking changes  manual follow-ups_4]] - `contains` [EXTRACTED]
-- [[7. Rollback instructions_5]] - `contains` [EXTRACTED]
-- [[8. Time spent_5]] - `contains` [EXTRACTED]
+- [[6. Breaking changes  manual follow-ups_3]] - `contains` [EXTRACTED]
+- [[7. Rollback instructions_2]] - `contains` [EXTRACTED]
+- [[8. Time spent_2]] - `contains` [EXTRACTED]
 - [[9. Upgrade table]] - `contains` [EXTRACTED]
 - [[Appendix first-pass abort evidence (0734–0826 ET, superseded)]] - `contains` [EXTRACTED]
-- [[Run history]] - `contains` [EXTRACTED]
+- [[Run history_1]] - `contains` [EXTRACTED]
 - [[SecurityFinding_1]] - `contains` [EXTRACTED]
 - [[upgrade-2026-08-30-20260830-2009]] - `contains` [EXTRACTED]
 - [[upgrade-2026-08-30]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_413
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Weekly_Upgrade_Report__2026-08-30

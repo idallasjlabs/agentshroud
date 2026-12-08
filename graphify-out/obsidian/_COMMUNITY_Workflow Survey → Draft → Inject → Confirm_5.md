@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-opencodeagentsi-session-prompt]] - document - .opencode/agents/i-session-prompt.md
-- [[Re-injection Command (for reference)_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Role_49]] - document - .opencode/agents/i-session-prompt.md
-- [[Rules_9]] - document - .opencode/agents/i-session-prompt.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 1 — Survey the Repo_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 2 — Answer Six Questions_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 3 — Write SESSION_PROMPT_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 4 — Write the File_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 5 — Inject into All Three LLMs_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Step 6 — Confirm_5]] - document - .opencode/agents/i-session-prompt.md
-- [[Trigger_6]] - document - .opencode/agents/i-session-prompt.md
-- [[Workflow Survey → Draft → Inject → Confirm_5]] - document - .opencode/agents/i-session-prompt.md
+- [[dot-cursoragentsi-session-prompt]] - document - .cursor/agents/i-session-prompt.md
+- [[Re-injection Command (for reference)_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Role_282]] - document - .cursor/agents/i-session-prompt.md
+- [[Rules_62]] - document - .cursor/agents/i-session-prompt.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 1 — Survey the Repo_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 2 — Answer Six Questions_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 3 — Write SESSION_PROMPT_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 4 — Write the File_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 5 — Inject into All Three LLMs_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 6 — Confirm_5]] - document - .cursor/agents/i-session-prompt.md
+- [[Trigger_7]] - document - .cursor/agents/i-session-prompt.md
+- [[Workflow Survey → Draft → Inject → Confirm_5]] - document - .cursor/agents/i-session-prompt.md
 
 ## Live Query (requires Dataview plugin)
 

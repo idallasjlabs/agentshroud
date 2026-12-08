@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-bdd/SKILL.md
 
 ## Connections
-- [[Skill bdd]] - `contains` [EXTRACTED]
+- [[Skill bdd_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

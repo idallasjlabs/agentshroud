@@ -15,7 +15,7 @@ tags:
 - [[Embedded web_fetch JSON should still queue interactive egress approval.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[check_async()_36]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[check_async()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_embedded_web_fetch_json_queues_approval_when_available

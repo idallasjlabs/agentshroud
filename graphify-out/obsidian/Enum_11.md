@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 343"
+community: "TestWebProxySecurityIntegration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Enum
 
 ## Connections
-- [[ModificationSource]] - `inherits` [EXTRACTED]
-- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
+- [[MockEgressChannel]] - `inherits` [EXTRACTED]
+- [[MockThreatLevel]] - `inherits` [EXTRACTED]
+- [[test_web_proxy_security.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_343
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

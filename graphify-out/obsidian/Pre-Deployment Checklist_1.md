@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-ps/SKILL.md"
+source_file: ".agents/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 566"
-location: "L20"
+community: "Pre-Deployment Checklist"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_566
+  - community/Pre-Deployment_Checklist
 ---
 
 # Pre-Deployment Checklist
@@ -15,11 +15,11 @@ tags:
 - [[1. Change Documentation_1]] - `contains` [EXTRACTED]
 - [[2. Testing Evidence_1]] - `contains` [EXTRACTED]
 - [[3. Backups & Rollback_1]] - `contains` [EXTRACTED]
-- [[4. Blast Radius_8]] - `contains` [EXTRACTED]
+- [[4. Blast Radius_2]] - `contains` [EXTRACTED]
 - [[5. Observability_1]] - `contains` [EXTRACTED]
 - [[6. Security_1]] - `contains` [EXTRACTED]
 - [[7. Communication_1]] - `contains` [EXTRACTED]
 - [[8. Service Control Commands_1]] - `contains` [EXTRACTED]
 - [[Skill Production Safety Checklist (PROD-SAFETY)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_566
+#graphify/document #graphify/EXTRACTED #community/Pre-Deployment_Checklist

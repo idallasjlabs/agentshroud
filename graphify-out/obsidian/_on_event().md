@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "Community 47"
+community: "SOCWebSocketHandler"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_47
+  - community/SOCWebSocketHandler
 ---
 
 # _on_event()
 
 ## Connections
-- [[._event_fan_out()]] - `indirect_call` [INFERRED]
+- [[dot-_event_fan_out()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_47
+#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

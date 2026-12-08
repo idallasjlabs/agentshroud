@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "Community 1101"
+community: "DifferentialPIIDetector"
 location: "L217"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1101
+  - community/DifferentialPIIDetector
 ---
 
 # _analyze()
 
 ## Connections
-- [[._detector_with_fake()]] - `indirect_call` [INFERRED]
+- [[dot-_detector_with_fake()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1101
+#graphify/code #graphify/INFERRED #community/DifferentialPIIDetector

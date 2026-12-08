@@ -12,6 +12,6 @@ tags:
 # .agents/skills/graphify/references/exports.md
 
 ## Connections
-- [[graphify reference extra exports and benchmark_2]] - `contains` [EXTRACTED]
+- [[graphify reference extra exports and benchmark_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

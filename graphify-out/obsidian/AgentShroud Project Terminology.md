@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "document"
-community: "Community 441"
+community: "AgentShroud Project Terminology"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_441
+  - community/AgentShroud_Project_Terminology
 ---
 
 # AgentShroud Project Terminology
@@ -17,8 +17,8 @@ tags:
 - [[C]] - `contains` [EXTRACTED]
 - [[D]] - `contains` [EXTRACTED]
 - [[E]] - `contains` [EXTRACTED]
-- [[F]] - `contains` [EXTRACTED]
-- [[Glossary]] - `contains` [EXTRACTED]
+- [[F_1]] - `contains` [EXTRACTED]
+- [[Glossary_1]] - `contains` [EXTRACTED]
 - [[H]] - `contains` [EXTRACTED]
 - [[I]] - `contains` [EXTRACTED]
 - [[K]] - `contains` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[W]] - `contains` [EXTRACTED]
 - [[Z]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_441
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Project_Terminology

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "rationale"
-community: "Community 517"
+community: "SessionManager"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_517
+  - community/SessionManager
 ---
 
 # Generate a single-use, time-bound nonce for an instruction. Format:…
 
 ## Connections
-- [[.generate_instruction_nonce()]] - `rationale_for` [EXTRACTED]
+- [[dot-generate_instruction_nonce()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_517
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

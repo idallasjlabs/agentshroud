@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L189"
+community: "EdgeStore"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EdgeStore
 ---
 
 # .load_authorization_code()
 
 ## Connections
-- [[AuthorizationCode]] - `references` [EXTRACTED]
-- [[GatewayBackedProvider]] - `method` [EXTRACTED]
-- [[OAuthClientInformationFull]] - `references` [EXTRACTED]
+- [[Any_43]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

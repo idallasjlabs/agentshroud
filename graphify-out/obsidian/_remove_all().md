@@ -17,7 +17,7 @@ tags:
 - [[_ok()_2]] - `calls` [EXTRACTED]
 - [[_strip_block()]] - `calls` [EXTRACTED]
 - [[_warn()]] - `calls` [EXTRACTED]
-- [[main()_40]] - `calls` [EXTRACTED]
+- [[main()_39]] - `calls` [EXTRACTED]
 - [[session-prompt-setup.sh]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh

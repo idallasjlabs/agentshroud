@@ -1,29 +1,29 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "Community 509"
+community: "main.py"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_509
+  - community/mainpy
 ---
 
 # main.py
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_10]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_3]] - `contains` [EXTRACTED]
 - [[Key Dependencies — Modules Wired at Init]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_9]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_2]] - `contains` [EXTRACTED]
 - [[Lifespan  Startup]] - `contains` [EXTRACTED]
 - [[Middleware (applied to all requests, outermost first)]] - `contains` [EXTRACTED]
-- [[Overview_28]] - `contains` [EXTRACTED]
+- [[Overview_37]] - `contains` [EXTRACTED]
 - [[POST forward — 5-Step Security Pipeline]] - `contains` [EXTRACTED]
-- [[Related_49]] - `contains` [EXTRACTED]
-- [[Security Notes_7]] - `contains` [EXTRACTED]
+- [[Related_12]] - `contains` [EXTRACTED]
+- [[Security Notes_6]] - `contains` [EXTRACTED]
 - [[Static Mounts]] - `contains` [EXTRACTED]
 - [[WebSocket Endpoints]] - `contains` [EXTRACTED]
 - [[main.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_509
+#graphify/document #graphify/EXTRACTED #community/mainpy

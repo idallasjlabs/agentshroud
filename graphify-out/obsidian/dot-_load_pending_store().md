@@ -12,7 +12,7 @@ tags:
 # ._load_pending_store()
 
 ## Connections
-- [[dot-__init__()_221]] - `calls` [EXTRACTED]
+- [[dot-__init__()_194]] - `calls` [EXTRACTED]
 - [[ApprovalQueue]] - `method` [EXTRACTED]
 - [[Load queue items from store file when present.]] - `rationale_for` [EXTRACTED]
 

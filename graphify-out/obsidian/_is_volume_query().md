@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 167"
+community: "server.py"
 location: "L657"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/serverpy
 ---
 
 # _is_volume_query()
@@ -17,4 +17,4 @@ tags:
 - [[server.py]] - `contains` [EXTRACTED]
 - [[voice_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/serverpy

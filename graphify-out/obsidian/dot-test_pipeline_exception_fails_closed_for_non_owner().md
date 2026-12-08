@@ -15,8 +15,8 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestInboundPipelineExceptionNonOwner]] - `method` [EXTRACTED]
 - [[_getUpdates_response()]] - `calls` [EXTRACTED]
-- [[_make_proxy()_3]] - `calls` [EXTRACTED]
+- [[_make_proxy()_2]] - `calls` [EXTRACTED]
 - [[_make_update()_2]] - `calls` [EXTRACTED]
-- [[asyncio_68]] - `references` [EXTRACTED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_telegram_pipelinepy

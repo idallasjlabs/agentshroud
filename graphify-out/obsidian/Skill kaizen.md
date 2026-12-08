@@ -1,18 +1,18 @@
 ---
-source_file: ".agents/skills/i-kaizen/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-kaizen/SKILL.md"
 type: "document"
-community: "Community 98"
-location: "L6"
+community: "openclaw/skills/i-cr/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # Skill: kaizen
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-kaizenSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-kaizenSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

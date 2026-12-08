@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 18"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/BrowserSecurityGuard
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()_1]] - `references` [EXTRACTED]
-- [[client()_14]] - `references` [EXTRACTED]
+- [[guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

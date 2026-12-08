@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 15"
-location: "L383"
+community: "test_soc_router_coverage.py"
+location: "L401"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_15
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_falls_back_to_openclaw_only_on_config_load_failure()]] - `indirect_call` [INFERRED]
-- [[.test_internal_probe_failure_keeps_container_descriptors()]] - `indirect_call` [INFERRED]
-- [[.test_resolution_failure_returns_none()]] - `indirect_call` [INFERRED]
+- [[test_risk_summary_fallback_on_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

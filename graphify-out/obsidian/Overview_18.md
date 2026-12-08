@@ -1,17 +1,17 @@
 ---
-source_file: "docs/api/api-reference.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "Community 1134"
-location: "L5"
+community: "2. AWS RDS MCP Server"
+location: "L593"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1134
+  - community/2_AWS_RDS_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud v1.3.0_1]] - `contains` [EXTRACTED]
+- [[2. AWS RDS MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1134
+#graphify/document #graphify/EXTRACTED #community/2_AWS_RDS_MCP_Server

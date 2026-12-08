@@ -1,18 +1,19 @@
 ---
-source_file: "docker/bots/hermes/docker_proxy_relay.py"
+source_file: "scripts/soak_status.py"
 type: "code"
-community: "Community 1462"
-location: "L82"
+community: "classify"
+location: "L76"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_1462
+  - graphify/EXTRACTED
+  - community/classify
 ---
 
 # main()
 
 ## Connections
-- [[_handle()_2]] - `indirect_call` [INFERRED]
-- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
+- [[check-soak-status.sh]] - `references` [EXTRACTED]
+- [[classify()]] - `calls` [EXTRACTED]
+- [[soak_status.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1462
+#graphify/code #graphify/EXTRACTED #community/classify

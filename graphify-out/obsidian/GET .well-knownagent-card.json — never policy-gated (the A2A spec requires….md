@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "rationale"
-community: "Community 43"
+community: "A2AProxy"
 location: "L352"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/A2AProxy
 ---
 
 # GET /.well-known/agent-card.json — never policy-gated (the A2A spec requires…
 
 ## Connections
-- [[.process_agent_card_request()]] - `rationale_for` [EXTRACTED]
+- [[dot-process_agent_card_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/A2AProxy

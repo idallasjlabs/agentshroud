@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2250"
+community: "asyncio"
 location: "L707"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2250
+  - community/asyncio
 ---
 
 # Threshold status disclosures should normalize to collaborator policy-block…
 
 ## Connections
-- [[.test_collaborator_security_monitoring_threshold_notice_is_normalized_json()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_security_monitoring_threshold_notice_is_normalized_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2250
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 485"
+community: "SessionManager"
 location: "L378"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_485
+  - community/SessionManager
 ---
 
 # Test authentication and authorization enforcement.
 
 ## Connections
-- [[TestAuth_1]] - `rationale_for` [EXTRACTED]
+- [[TestAuth]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_485
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

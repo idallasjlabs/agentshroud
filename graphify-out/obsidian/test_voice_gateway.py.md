@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 29"
+community: "test_voice_gateway.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/test_voice_gatewaypy
 ---
 
 # test_voice_gateway.py
@@ -28,7 +28,7 @@ tags:
 - [[_reset_reply_resume()]] - `contains` [EXTRACTED]
 - [[_run_disconnect_test()]] - `contains` [EXTRACTED]
 - [[_sse_body()]] - `contains` [EXTRACTED]
-- [[asyncio_50]] - `imports` [EXTRACTED]
+- [[asyncio_45]] - `imports` [EXTRACTED]
 - [[normalize_for_speech()]] - `imports` [EXTRACTED]
 - [[server.py]] - `imports_from` [EXTRACTED]
 - [[split_for_speech()]] - `imports` [EXTRACTED]
@@ -129,4 +129,4 @@ tags:
 - [[test_ws_volume_query_unknown_state_intercepted()]] - `contains` [EXTRACTED]
 - [[tts.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

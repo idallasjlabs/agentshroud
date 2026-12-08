@@ -1,20 +1,18 @@
 ---
-source_file: "docker/bots/hermes/dashboard_bridge.py"
+source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "Community 1142"
-location: "L89"
+community: "test_edge_service_routes.py"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1142
+  - community/test_edge_service_routespy
 ---
 
 # _pipe()
 
 ## Connections
-- [[StreamReader_1]] - `references` [EXTRACTED]
-- [[StreamWriter_1]] - `references` [EXTRACTED]
 - [[_handle()_4]] - `calls` [EXTRACTED]
-- [[dashboard_bridge.py]] - `contains` [EXTRACTED]
+- [[start_edge_forwarder()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1142
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

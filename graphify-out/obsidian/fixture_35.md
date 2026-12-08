@@ -1,22 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 56"
+community: "TestNvdAppend"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/TestNvdAppend
 ---
 
 # fixture
 
 ## Connections
-- [[.dns_filter()]] - `references` [EXTRACTED]
-- [[default_config()_1]] - `references` [EXTRACTED]
-- [[dns_filter()]] - `references` [EXTRACTED]
-- [[monitor_config()]] - `references` [EXTRACTED]
-- [[monitor_filter()]] - `references` [EXTRACTED]
-- [[strict_config()]] - `references` [EXTRACTED]
-- [[strict_filter()]] - `references` [EXTRACTED]
+- [[dot-registry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/TestNvdAppend

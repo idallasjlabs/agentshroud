@@ -12,6 +12,6 @@ tags:
 # .test_pii_in_url_flagged()
 
 ## Connections
-- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[TestPIIDetection_2]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

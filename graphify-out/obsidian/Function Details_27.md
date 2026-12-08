@@ -1,22 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md"
 type: "document"
-community: "Community 933"
-location: "L36"
+community: "Function Details"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_933
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[_validate_runtime(runtime)]] - `contains` [EXTRACTED]
-- [[get_features_for_runtime(runtime)]] - `contains` [EXTRACTED]
-- [[get_missing_features(runtime)]] - `contains` [EXTRACTED]
-- [[get_security_options(runtime)]] - `contains` [EXTRACTED]
-- [[security.py_1]] - `contains` [EXTRACTED]
-- [[warn_missing_features(runtime)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_agent_server_access(agent_id, server_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_all(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_rate_limit(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_tool_permission(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.get_trust_level(agent_id)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.set_trust_level(agent_id, level)]] - `contains` [EXTRACTED]
+- [[mcp_permissions.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_933
+#graphify/document #graphify/EXTRACTED #community/Function_Details

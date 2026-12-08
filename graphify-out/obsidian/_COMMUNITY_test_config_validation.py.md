@@ -17,7 +17,7 @@ members: 12
 - [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
 - [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
 - [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[parametrize_3]] - code
+- [[parametrize_7]] - code
 - [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
 - [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
 
@@ -30,11 +30,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_TestMinimalConfig]]
-- 1 edge to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
-- 1 edge to [[_COMMUNITY_ForwardRequest]]
-- 1 edge to [[_COMMUNITY_TestParanoidConfig]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_TestConfigValidation]]
+- 1 edge to [[_COMMUNITY_TestParanoidConfig]]
+- 1 edge to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
 - [[test_config_validation.py]] - degree 9, connects to 6 communities

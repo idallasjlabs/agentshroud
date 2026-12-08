@@ -13,10 +13,10 @@ members: 17
 - [[Contributing to AgentShroud™]] - document - CONTRIBUTING.md
 - [[Development Scripts]] - document - scripts/README.md
 - [[Development Setup]] - document - CONTRIBUTING.md
-- [[Implementation Status_2]] - document - scripts/README.md
+- [[Implementation Status_1]] - document - scripts/README.md
 - [[Maintenance Scripts]] - document - scripts/README.md
 - [[Pull Request Process]] - document - CONTRIBUTING.md
-- [[Questions_2]] - document - CONTRIBUTING.md
+- [[Questions]] - document - CONTRIBUTING.md
 - [[Requirements]] - document - CONTRIBUTING.md
 - [[Response SLA]] - document - CONTRIBUTING.md
 - [[Scripts (to be implemented throughout development)]] - document - scripts/README.md
@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud™ README]]
+- 1 edge to [[_COMMUNITY_README]]
 
 ## Top bridge nodes
 - [[Contributing to AgentShroud™]] - degree 9, connects to 1 community

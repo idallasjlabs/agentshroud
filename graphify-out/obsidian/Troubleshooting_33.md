@@ -1,17 +1,22 @@
 ---
-source_file: "docs/integrations/voice-terminal-esp32-s3.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Community 551"
-location: "L295"
+community: "Browser — Secure Browser Automation"
+location: "L283"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_551
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_3]] - `contains` [EXTRACTED]
+- [[Browser timeout_4]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_4]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_3]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_4]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_551
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

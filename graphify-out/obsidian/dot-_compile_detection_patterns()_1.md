@@ -12,7 +12,7 @@ tags:
 # ._compile_detection_patterns()
 
 ## Connections
-- [[dot-__init__()_160]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
 - [[Compile regex patterns for detecting disclosure categories.]] - `rationale_for` [EXTRACTED]
 - [[MultiTurnTracker]] - `method` [EXTRACTED]
 

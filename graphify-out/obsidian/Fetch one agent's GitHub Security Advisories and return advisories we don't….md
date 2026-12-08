@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 434"
+community: "test_daily_cve_report.py"
 location: "L519"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_434
+  - community/test_daily_cve_reportpy
 ---
 
 # Fetch one agent's GitHub Security Advisories and return advisories we don't…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check_upstream_cves()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_434
+#graphify/rationale #graphify/EXTRACTED #community/test_daily_cve_reportpy

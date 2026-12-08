@@ -1,17 +1,17 @@
 ---
-source_file: "docs/reference/PREREQUISITES.md"
+source_file: "docs/TEAM.md"
 type: "document"
-community: "Community 1261"
-location: "L221"
+community: "AgentShroud Development Team — Agile Structure"
+location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1261
+  - community/AgentShroud_Development_Team__Agile_Structure
 ---
 
 # Hardware
 
 ## Connections
-- [[💻 System Requirements]] - `contains` [EXTRACTED]
+- [[Development Environment_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1261
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Development_Team__Agile_Structure

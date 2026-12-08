@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "Community 1932"
+community: "Summary"
 location: "L447"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1932
+  - community/Summary
 ---
 
 # Key Changes (2026-04-08)
 
 ## Connections
-- [[Summary_32]] - `contains` [EXTRACTED]
+- [[Summary_20]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1932
+#graphify/document #graphify/EXTRACTED #community/Summary

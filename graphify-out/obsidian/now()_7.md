@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_audit_archive.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 146"
-location: "L50"
+community: "_sleep"
+location: "L1976"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/_sleep
 ---
 
 # now()
 
 ## Connections
-- [[fixture_100]] - `references` [EXTRACTED]
-- [[test_audit_archive.py]] - `contains` [EXTRACTED]
+- [[dot-test_zero_new_cves_marks_checked_immediately()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/_sleep

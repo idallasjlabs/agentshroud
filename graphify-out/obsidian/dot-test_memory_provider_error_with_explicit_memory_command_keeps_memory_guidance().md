@@ -15,6 +15,6 @@ tags:
 - [[Explicit memory-search command context should keep memory-specific remediation…]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_memory_provider_error_with_explicit_memory_command_keeps_memory_guidance

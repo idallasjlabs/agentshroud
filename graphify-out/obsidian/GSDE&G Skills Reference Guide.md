@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "Community 2566"
+community: "GSDE&G Skills Reference Guide"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2566
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # GSDE&G Skills Reference Guide
 
-#graphify/document #graphify/EXTRACTED #community/Community_2566
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Community 695"
-location: "L142"
+community: "Socrates — Dialogue Architect"
+location: "L144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_695
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Dialogue Adaptations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_695
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

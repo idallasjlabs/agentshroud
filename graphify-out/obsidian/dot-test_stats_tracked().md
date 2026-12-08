@@ -12,6 +12,6 @@ tags:
 # .test_stats_tracked()
 
 ## Connections
-- [[TestStats]] - `method` [EXTRACTED]
+- [[TestStats_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebProxy

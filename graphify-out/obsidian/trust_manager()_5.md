@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_a2a_integration.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 430"
-location: "L85"
+community: "test_redteam_probes.py"
+location: "L54"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_430
+  - graphify/EXTRACTED
+  - community/test_redteam_probespy
 ---
 
 # trust_manager()
 
 ## Connections
-- [[ProgressiveTrustConfig]] - `uses` [INFERRED]
+- [[TrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_142]] - `references` [EXTRACTED]
-- [[test_a2a_integration.py]] - `contains` [EXTRACTED]
+- [[fixture_129]] - `references` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

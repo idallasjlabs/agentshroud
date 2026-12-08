@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: ".get"
-location: "L182"
+community: "AgentRegistry"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get
+  - community/AgentRegistry
 ---
 
 # .get()
 
 ## Connections
-- [[dot-_path()]] - `calls` [EXTRACTED]
-- [[dot-_valid_id()]] - `calls` [EXTRACTED]
-- [[dot-list()]] - `calls` [EXTRACTED]
-- [[Any_90]] - `references` [EXTRACTED]
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
+- [[ContainerConfig]] - `references` [EXTRACTED]
+- [[Get container config for an agent.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

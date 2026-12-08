@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # _handle
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Relays 127.0.0.1HERMES_DOCKER_RELAY_PORT - docker-socket-proxy2375. Hermes's…]] - rationale - docker/bots/hermes/docker_proxy_relay.py
+- [[Read up to the end of the request's header block (rnrn). Returns…]] - rationale - docker/bots/hermes/dashboard_bridge.py
+- [[Relays 0.0.0.0HERMES_DASHBOARD_BRIDGE_PORT - 127.0.0.1HERMES_DASHBOARD_PORT.…]] - rationale - docker/bots/hermes/dashboard_bridge.py
+- [[Rewrite the Host header to `new_host` and normalize Connection framing.…]] - rationale - docker/bots/hermes/dashboard_bridge.py
 - [[StreamReader]] - code
 - [[StreamWriter]] - code
-- [[_handle()_2]] - code - docker/bots/hermes/docker_proxy_relay.py
-- [[_pump()]] - code - docker/bots/hermes/docker_proxy_relay.py
-- [[docker_proxy_relay.py]] - code - docker/bots/hermes/docker_proxy_relay.py
-- [[main()_9]] - code - docker/bots/hermes/docker_proxy_relay.py
+- [[_handle()]] - code - docker/bots/hermes/dashboard_bridge.py
+- [[_pipe()]] - code - docker/bots/hermes/dashboard_bridge.py
+- [[_read_request_headers()]] - code - docker/bots/hermes/dashboard_bridge.py
+- [[dashboard_bridge.py]] - code - docker/bots/hermes/dashboard_bridge.py
+- [[main()_3]] - code - docker/bots/hermes/dashboard_bridge.py
+- [[rewrite_request_headers()]] - code - docker/bots/hermes/dashboard_bridge.py
 
 ## Live Query (requires Dataview plugin)
 

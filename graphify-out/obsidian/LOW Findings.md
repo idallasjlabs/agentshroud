@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md"
 type: "document"
-community: "Community 571"
+community: "Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)"
 location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_571
+  - community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_3_Final
 ---
 
 # LOW Findings
@@ -19,4 +19,4 @@ tags:
 - [[R3-L5 Backup Files Contain Pre-Hardening Code]] - `contains` [EXTRACTED]
 - [[Round 3 New Findings]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_571
+#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_3_Final

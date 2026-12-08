@@ -13,7 +13,7 @@ members: 15
 - [[Components (to be implemented in Week 2)]] - document - dashboard/README.md
 - [[DOCKER-VPN-NETWORKING]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[DataLedger Component (Forwarded Content Viewer)]] - concept - dashboard/README.md
-- [[Implementation Status_1]] - document - dashboard/README.md
+- [[Implementation Status]] - document - dashboard/README.md
 - [[KillSwitch Component (Emergency Halt)]] - concept - dashboard/README.md
 - [[MemoryViewer Component (MEMORY.md Browser)]] - concept - dashboard/README.md
 - [[NetworkInspector Component (Outbound Request Monitor)]] - concept - dashboard/README.md
@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Features]]
+- 1 edge to [[_COMMUNITY_Features_1]]
 - 1 edge to [[_COMMUNITY_Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility]]
 
 ## Top bridge nodes

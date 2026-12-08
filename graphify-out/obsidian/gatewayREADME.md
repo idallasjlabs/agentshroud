@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/README.md"
 type: "document"
-community: "Community 504"
+community: "Features"
 location: "L1"
 tags:
   - graphify/document
-  - graphify/AMBIGUOUS
-  - community/Community_504
+  - graphify/EXTRACTED
+  - community/Features
 ---
 
 # gateway/README.md
@@ -15,4 +15,4 @@ tags:
 - [[Dependency Graph]] - `conceptually_related_to` [AMBIGUOUS]
 - [[Gateway Layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/AMBIGUOUS #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Features

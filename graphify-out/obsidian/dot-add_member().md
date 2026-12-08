@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "GroupRegistry"
+community: "TelegramAPIProxy"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRegistry
+  - community/TelegramAPIProxy
 ---
 
 # .add_member()
@@ -16,4 +16,4 @@ tags:
 - [[GroupRegistry]] - `method` [EXTRACTED]
 - [[_persist_groups()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRegistry
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

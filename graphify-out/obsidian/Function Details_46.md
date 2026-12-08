@@ -1,21 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md"
 type: "document"
-community: "Community 703"
-location: "L43"
+community: "Function Details"
+location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_703
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[AlertDispatcher._send_notification(alert)]] - `contains` [EXTRACTED]
-- [[AlertDispatcher.cleanup_seen()]] - `contains` [EXTRACTED]
-- [[AlertDispatcher.dispatch(alert)]] - `contains` [EXTRACTED]
-- [[AlertDispatcher.get_digest(clear)]] - `contains` [EXTRACTED]
-- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
+- [[ConnectionPool.get_or_create(server_name, config)]] - `contains` [EXTRACTED]
+- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - `contains` [EXTRACTED]
+- [[MCPProxy.check_approval_required(tool_call)]] - `contains` [EXTRACTED]
+- [[MCPProxy.get_stats()]] - `contains` [EXTRACTED]
+- [[MCPProxy.process_tool_call(tool_call, execute)]] - `contains` [EXTRACTED]
+- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - `contains` [EXTRACTED]
+- [[StdioConnection.send_request(method, params)]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_703
+#graphify/document #graphify/EXTRACTED #community/Function_Details

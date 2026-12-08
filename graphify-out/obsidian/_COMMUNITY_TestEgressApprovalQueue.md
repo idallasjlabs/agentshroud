@@ -8,7 +8,7 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[dot-test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_approval.py
+- [[dot-test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_approval.py
 - [[dot-test_denylist_persistence()]] - code - gateway/tests/test_egress_approval.py
 - [[dot-test_emergency_block_all_denies_requests()]] - code - gateway/tests/test_egress_approval.py
 - [[dot-test_log_external_decision_basic()]] - code - gateway/tests/test_egress_approval.py
@@ -43,14 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_asyncio_7]]
+- 12 edges to [[_COMMUNITY_asyncio_11]]
 - 6 edges to [[_COMMUNITY_ApprovalMode]]
 - 2 edges to [[_COMMUNITY_fixture]]
 - 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
 
 ## Top bridge nodes
 - [[TestEgressApprovalQueue]] - degree 28, connects to 4 communities
-- [[dot-test_cleanup_expired_requests()]] - degree 4, connects to 2 communities
+- [[dot-test_cleanup_expired_requests()_1]] - degree 4, connects to 2 communities
 - [[dot-test_denylist_persistence()]] - degree 3, connects to 1 community
 - [[dot-test_emergency_block_all_denies_requests()]] - degree 3, connects to 1 community
 - [[dot-test_session_rules_not_persisted()]] - degree 3, connects to 1 community

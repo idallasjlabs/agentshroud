@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "Community 539"
+community: "AgentShroud Security Scripts Reference"
 location: "L222"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_539
+  - community/AgentShroud_Security_Scripts_Reference
 ---
 
 # Daily Security Check (cron)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Automation Examples]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_539
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Scripts_Reference

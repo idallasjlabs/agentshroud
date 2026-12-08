@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 18"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/PromptGuard
 ---
 
 # fixture
 
 ## Connections
-- [[client()_18]] - `references` [EXTRACTED]
+- [[dot-guard()_4]] - `references` [EXTRACTED]
+- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[dot-pg()]] - `references` [EXTRACTED]
+- [[dot-pg()_1]] - `references` [EXTRACTED]
+- [[prompt_guard()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

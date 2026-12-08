@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/SECURITY_PLAN.md"
 type: "document"
-community: "Community 528"
+community: "AgentShroud Security Hardening Plan"
 location: "L342"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_528
+  - community/AgentShroud_Security_Hardening_Plan
 ---
 
 # Current State (2026-02-24)
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[AgentShroud Security Hardening Plan]] - `contains` [EXTRACTED]
 - [[Architecture_6]] - `contains` [EXTRACTED]
-- [[Endpoints]] - `contains` [EXTRACTED]
+- [[Endpoints_1]] - `contains` [EXTRACTED]
 - [[Module Status Summary]] - `contains` [EXTRACTED]
-- [[PII Detection_1]] - `contains` [EXTRACTED]
+- [[PII Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_528
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Hardening_Plan

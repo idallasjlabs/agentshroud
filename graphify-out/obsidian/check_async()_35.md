@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 35"
-location: "L3530"
+community: "_wrap_response"
+location: "L6600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_malformed_hyphen_domain_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

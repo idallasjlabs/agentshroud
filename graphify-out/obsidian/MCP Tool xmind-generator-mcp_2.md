@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-mm.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Community 365"
+community: "Skill: Mindmap Architect (MM)"
 location: "L131"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_365
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # MCP Tool: xmind-generator-mcp
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[XMind Generation via MCP_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_365
+#graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

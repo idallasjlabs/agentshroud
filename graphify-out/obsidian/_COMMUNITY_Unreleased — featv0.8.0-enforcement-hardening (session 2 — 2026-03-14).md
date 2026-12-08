@@ -8,11 +8,11 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Added_14]] - document - CHANGELOG.md
-- [[Changed_9]] - document - CHANGELOG.md
-- [[Fixed_13]] - document - CHANGELOG.md
-- [[Summary_30]] - document - CHANGELOG.md
-- [[Tests_4]] - document - CHANGELOG.md
+- [[Added_5]] - document - CHANGELOG.md
+- [[Changed_7]] - document - CHANGELOG.md
+- [[Fixed_6]] - document - CHANGELOG.md
+- [[Summary_18]] - document - CHANGELOG.md
+- [[Tests_2]] - document - CHANGELOG.md
 - [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 1021"
+community: "EgressRule"
 location: "L628"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1021
+  - community/EgressRule
 ---
 
 # Append an entry to the capped decision audit log (CC-40).
 
 ## Connections
-- [[._append_decision()]] - `rationale_for` [EXTRACTED]
+- [[dot-_append_decision()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1021
+#graphify/rationale #graphify/EXTRACTED #community/EgressRule

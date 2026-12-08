@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "Community 437"
+community: "set_mode"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_437
+  - community/set_mode
 ---
 
 # Auto-revert task sets mode back to enforce after delay.
 
 ## Connections
-- [[.test_auto_revert_restores_enforce()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_auto_revert_restores_enforce()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_437
+#graphify/rationale #graphify/EXTRACTED #community/set_mode

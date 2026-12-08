@@ -1,72 +1,27 @@
 ---
 type: community
-members: 218
+members: 38
 ---
 
 # SSHProxy
 
-**Members:** 218 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-__init__()_84]] - code - gateway/ssh_proxy/proxy.py
+- [[dot-__init__()_32]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-execute()]] - code - gateway/ssh_proxy/proxy.py
-- [[dot-expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
-- [[dot-expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
 - [[dot-is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
-- [[dot-no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[dot-test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_absolute_path_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_backtick_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_content_at_exact_cap_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_dotdot_traversal_from_absolute_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_dotdot_traversal_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_execute_nonzero_exit()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_execute_success()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_execute_timeout()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_execute_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_home_tilde_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_is_auto_approved_no()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_is_auto_approved_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_is_auto_approved_yes()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_non_auto_approved_executes_directly()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_null_byte_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_pipe_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_prefix_collision_sibling_dir_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_relative_path_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ssh_disabled_config()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_ssh_exec_auto_approved()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_cwd_accepted_and_forwarded()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_cwd_invalid_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_cwd_none_forwards_none()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_cwd_relative_path_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_denied_command()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_injection_attempt()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_no_auth()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_requires_approval()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_exec_unknown_host()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_history()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_unknown_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_validate_auto_approve_exact_only()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_allowed()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_validate_command_backslash_n_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_validate_command_carriage_return_injection()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_denied()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_validate_command_dollar_brace_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_validate_command_dollar_var_injection()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_global_denied()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_injection_blocked_and()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_injection_blocked_backticks()]] - code - gateway/tests/test_ssh_proxy.py
@@ -74,158 +29,23 @@ members: 218
 - [[dot-test_validate_command_injection_blocked_or()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_injection_blocked_pipe()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_injection_blocked_semicolon()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_validate_command_newline_injection()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_empty_command()]] - code - gateway/tests/test_ssh_proxy.py
-- [[dot-test_whitespace_only_path_rejected_at_proxy_layer()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_absolute_path_prefix_collision_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_denial_is_audited()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_disallowed_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_empty_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_no_auth()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_oserror_from_subprocess()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_path_traversal_dotdot_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_remote_command_is_identical_across_calls()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_remote_failure_returns_200_with_success_false()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_sends_path_and_content_via_stdin()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_ssh_disabled_returns_503()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_success_and_denial_both_create_distinct_ledger_entries()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_success_creates_matching_ledger_entry()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_timeout()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_unknown_host_raises()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-test_write_file_valid_round_trip()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-validate_command()]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
-- [[dot-validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-write_file()]] - code - gateway/ssh_proxy/proxy.py
-- [[A directory that shares the root as a raw string prefix but is not actually…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[A host not present in the SSH allowlist is rejected with 404.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[A sibling directory that merely shares the root as a string prefix (no ''…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Absolute path outside the approved root is rejected.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
-- [[Auto-approve must be exact match, not prefix (Finding 3)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[BaseModel_7]] - code
-- [[Both outcomes append to the SAME audit trail — a denial is not silently dropped…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Check if a command is auto-approved (no human approval needed). Auto-approve…]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
-- [[Decoded content exceeding the ~500KB cap is rejected with 413, and…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Denied write attempts are logged to the ledger for audit (no raw content stored…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Direct unit coverage of validate_write_file()'s own empty-path guard (the…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Gap coverage confirm a real audit-ledger row is created for BOTH a successful…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Gap coverage prove the 'content is DATA, not a shell string' design goal…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[If the remote script exits 0 but its stdout isn't a parseable integer,…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Malformed base64 is rejected at the Pydantic model layer (422), never silently…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Mirrors sshexec a nonzero remote exit code is surfaced in the 200 response…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Omitting cwd passes cwd=None to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Result of a structured SSH file-write operation (SSHProxy.write_file())]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Result of an SSH command execution]] - rationale - gateway/ssh_proxy/proxy.py
 - [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
-- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
-- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
-- [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
-- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
 - [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
-- [[SSHResult]] - code - gateway/ssh_proxy/proxy.py
-- [[SSHWriteResult]] - code - gateway/ssh_proxy/proxy.py
-- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
-- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
-- [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
-- [[TestExecute]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestSSHExec]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHHistory]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHProxyValidateWriteFile]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHProxyWriteFileTransport]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
 - [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestSSHWriteFileEndpoint]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
-- [[Tests for POST sshwrite_file — structured (non-shell-string) file writes.…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Tests for SSH API endpoints]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Tests for SSH Proxy module]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Tests for v0.2.0 peer review security fixes Covers - CRITICAL-1 SSH…]] - rationale - gateway/tests/test_security_fixes.py
-- [[The remote command string must not vary with request content — proving it…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
 - [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Unit tests for SSHProxy.validate_write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Unit tests for SSHProxy.write_file() — verifies pathcontent travel as DATA…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[Valid request SSHProxy.write_file() is invoked with decoded pathcontent…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Validate a command against allowdeny lists and injection patterns. Returns…]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Validate a remote working-directory path. Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Validate a structured sshwrite_file request (host, path, content). Returns…]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
-- [[When require_approval=false, non-auto-approved commands execute directly.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Write file content to a remote host via structured (non-shell-string)…]] - rationale - gateway/ssh_proxy/proxy.py
-- [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[asyncio_31]] - code
-- [[asyncio_32]] - code
-- [[auth_headers()_1]] - code - gateway/tests/test_ssh_endpoints.py
-- [[auth_headers()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[client()_10]] - code - gateway/tests/test_security_fixes.py
-- [[client()_11]] - code - gateway/tests/test_ssh_endpoints.py
-- [[client()_12]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[communicate()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[communicate()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[communicate()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[communicate()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[communicate()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[cwd is validated and passed to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[cwd must be an absolute path.]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[cwd with shell metacharacters is rejected before execution.]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[fake_create_subprocess_exec()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fake_create_subprocess_exec()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fake_create_subprocess_exec()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fake_create_subprocess_exec()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fake_create_subprocess_exec()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fake_create_subprocess_exec()_5]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[field_validator_1]] - code
-- [[fixture_59]] - code
-- [[fixture_60]] - code
-- [[fixture_61]] - code
-- [[fixture_62]] - code
-- [[kill()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[kill()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[kill()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[kill()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[kill()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[mock_create_subprocess()]] - code - gateway/tests/test_security_fixes.py
-- [[proxy()_1]] - code - gateway/tests/test_ssh_proxy.py
-- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
-- [[ssh binary missing  spawn failure surfaces as exit_code=-1 with the OSError…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[ssh_config()_1]] - code - gateway/tests/test_ssh_proxy.py
-- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[ssh_config.py_2]] - code - gateway/ingest_api/ssh_config.py
-- [[ssh_proxy__init__.py]] - code - gateway/ssh_proxy/__init__.py
-- [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
-- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
-- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
-- [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
-- [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[wait()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[wait()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[wait()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[wait()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[wait()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -235,25 +55,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_PromptGuard]]
-- 15 edges to [[_COMMUNITY_AgentTarget]]
-- 12 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 8 edges to [[_COMMUNITY_test_mfa_guard.py]]
-- 8 edges to [[_COMMUNITY_asyncio_4]]
-- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 6 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 5 edges to [[_COMMUNITY_app]]
-- 4 edges to [[_COMMUNITY_AsyncMock]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_test_dashboard.py]]
-- 1 edge to [[_COMMUNITY_TestWebSocketHandshakeAuth]]
+- 22 edges to [[_COMMUNITY_lifespan.py]]
+- 14 edges to [[_COMMUNITY__b64]]
+- 7 edges to [[_COMMUNITY_dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes]]
+- 7 edges to [[_COMMUNITY_TestInjectionNewline]]
+- 5 edges to [[_COMMUNITY_TestExecute]]
+- 2 edges to [[_COMMUNITY_dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_SSHResult]]
+- 1 edge to [[_COMMUNITY_SSHWriteResult]]
+- 1 edge to [[_COMMUNITY_dot-validate_write_file]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 - 1 edge to [[_COMMUNITY_make_event]]
-- 1 edge to [[_COMMUNITY_ingest_apimodels.py]]
-- 1 edge to [[_COMMUNITY_management.py]]
 
 ## Top bridge nodes
-- [[test_ssh_write_file_endpoint.py]] - degree 33, connects to 6 communities
-- [[test_ssh_endpoints.py]] - degree 32, connects to 6 communities
-- [[dot-no_approval_client()]] - degree 15, connects to 6 communities
-- [[SSHProxy]] - degree 90, connects to 5 communities
-- [[test_security_fixes.py]] - degree 21, connects to 5 communities
+- [[SSHProxy]] - degree 90, connects to 11 communities
+- [[TestValidateCommand]] - degree 14, connects to 1 community
+- [[TestSSHValidateCwd]] - degree 9, connects to 1 community
+- [[TestIsAutoApproved]] - degree 5, connects to 1 community
+- [[dot-execute()]] - degree 3, connects to 1 community

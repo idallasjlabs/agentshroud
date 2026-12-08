@@ -9,10 +9,10 @@ members: 23
 
 ## Members
 - [[AgentShroud Security Hardening Plan]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Architecture_7]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Architecture_6]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[Current State (2026-02-24)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[Current State (v0.7.0 → All Phases Complete)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Endpoints]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Endpoints_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[Execution Order]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[FINAL Network Lockdown Activation ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[GitHub Workflow]] - document - docs/planning/v0.8/SECURITY_PLAN.md
@@ -25,7 +25,7 @@ members: 23
 - [[P3 Channel Ownership — Telegram + Email ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[P4 Wire MCP Proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[P5 Wire SecurityPipeline to forward ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[PII Detection_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[PII Detection]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[Roadmap_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[SECURITY_PLAN]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 - [[Threat Coverage Matrix]] - document - docs/planning/v0.8/SECURITY_PLAN.md

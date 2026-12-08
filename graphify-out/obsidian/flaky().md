@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "Community 135"
+community: "test_alert_dispatcher_retry.py"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_135
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # flaky()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_succeeds_after_one_transient_failure()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_135
+#graphify/code #graphify/INFERRED #community/test_alert_dispatcher_retrypy

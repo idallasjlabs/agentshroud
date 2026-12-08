@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "Community 103"
+community: "_stub_client"
 location: "L651"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_103
+  - community/_stub_client
 ---
 
 # missing_dep()
 
 ## Connections
-- [[.test_tail_import_error_prints_message()]] - `indirect_call` [INFERRED]
+- [[dot-test_tail_import_error_prints_message()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_103
+#graphify/code #graphify/INFERRED #community/_stub_client

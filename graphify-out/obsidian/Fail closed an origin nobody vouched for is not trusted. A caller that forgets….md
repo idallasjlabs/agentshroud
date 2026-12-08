@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "Community 883"
+community: "TestOriginAwareAuthorization"
 location: "L391"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_883
+  - community/TestOriginAwareAuthorization
 ---
 
 # Fail closed: an origin nobody vouched for is not trusted. A caller that forgets…
 
 ## Connections
-- [[.test_unknown_origin_defaults_to_unverified()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_unknown_origin_defaults_to_unverified()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_883
+#graphify/rationale #graphify/EXTRACTED #community/TestOriginAwareAuthorization

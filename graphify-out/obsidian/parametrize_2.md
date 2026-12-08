@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 882"
+community: "test_hermes_model_resolver.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_882
+  - community/test_hermes_model_resolverpy
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_insert_adds_exactly_n_entries_and_still_parses()]] - `references` [EXTRACTED]
-- [[.test_string_literals_match_black_quote_preference()]] - `references` [EXTRACTED]
+- [[test_provider_for_model()]] - `references` [EXTRACTED]
+- [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_882
+#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy

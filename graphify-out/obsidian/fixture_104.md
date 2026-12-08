@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "test_privilege_separation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/test_privilege_separationpy
 ---
 
 # fixture
 
 ## Connections
-- [[router()_1]] - `references` [EXTRACTED]
+- [[enforce_config()]] - `references` [EXTRACTED]
+- [[middleware_manager()]] - `references` [EXTRACTED]
+- [[strict_sandbox()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

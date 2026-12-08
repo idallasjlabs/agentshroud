@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/audit_store.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "AuditEvent"
-location: "L89"
+community: "plan_remediation"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditEvent
+  - community/plan_remediation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[AuditEvent]] - `method` [EXTRACTED]
-- [[Convert to dictionary representation.]] - `rationale_for` [EXTRACTED]
+- [[Any_87]] - `references` [EXTRACTED]
+- [[RemediationPlan]] - `method` [EXTRACTED]
+- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditEvent
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

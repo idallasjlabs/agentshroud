@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".github/agents/i-gg.agent.md"
 type: "document"
-community: "Community 1180"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1180
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1180
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

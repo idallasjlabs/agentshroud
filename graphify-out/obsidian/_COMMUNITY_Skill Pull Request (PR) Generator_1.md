@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-cursoragentsi-pr]] - document - .cursor/agents/i-pr.md
-- [[Constraints_1]] - document - .cursor/agents/i-pr.md
-- [[Content Requirements_1]] - document - .cursor/agents/i-pr.md
-- [[Header_1]] - document - .cursor/agents/i-pr.md
-- [[Objective_1]] - document - .cursor/agents/i-pr.md
-- [[Role_81]] - document - .cursor/agents/i-pr.md
-- [[Safety_2]] - document - .cursor/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_1]] - document - .cursor/agents/i-pr.md
-- [[Technical Detail_1]] - document - .cursor/agents/i-pr.md
+- [[dot-agentsskillsi-prSKILL]] - document - .agents/skills/i-pr/SKILL.md
+- [[Constraints_2]] - document - .agents/skills/i-pr/SKILL.md
+- [[Content Requirements_1]] - document - .agents/skills/i-pr/SKILL.md
+- [[Header_1]] - document - .agents/skills/i-pr/SKILL.md
+- [[Objective_1]] - document - .agents/skills/i-pr/SKILL.md
+- [[Role_49]] - document - .agents/skills/i-pr/SKILL.md
+- [[Safety_2]] - document - .agents/skills/i-pr/SKILL.md
+- [[Skill Pull Request (PR) Generator_1]] - document - .agents/skills/i-pr/SKILL.md
+- [[Technical Detail_1]] - document - .agents/skills/i-pr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +24,9 @@ members: 9
 TABLE source_file, type FROM #community/Skill_Pull_Request_PR_Generator
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Skill Pull Request (PR) Generator_1]] - degree 6, connects to 1 community

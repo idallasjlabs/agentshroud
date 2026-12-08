@@ -1,11 +1,11 @@
 ---
 type: community
-members: 63
+members: 65
 ---
 
 # sunday-upgrade-apply.sh
 
-**Members:** 63 nodes
+**Members:** 65 nodes
 
 ## Members
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - code - scripts/sunday-upgrade-apply.sh
@@ -14,7 +14,7 @@ members: 63
 - [[COMPOSE_CMD]] - code - scripts/sunday-upgrade-apply.sh
 - [[Compose profile gating (voicehermesfull)]] - rationale - scripts/asb
 - [[HEAD_AT_START]] - code - scripts/sunday-upgrade-apply.sh
-- [[PATH_9]] - code - scripts/sunday-upgrade-apply.sh
+- [[PATH_69]] - code - scripts/sunday-upgrade-apply.sh
 - [[PROJECT (compose project name)]] - code - scripts/asb
 - [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - concept - tests/startup_smoke/test_bot_boot_static.sh
@@ -28,6 +28,7 @@ members: 63
 - [[_attempt_rollback()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_build_context_paths()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_build_one_service()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_buildable_service_images()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_buildable_services()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_capture_pins()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_container_is_up()]] - code - scripts/sunday-upgrade-apply.sh
@@ -35,6 +36,7 @@ members: 63
 - [[_docker_free_gb()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_ensure_build_space()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_hermes_container()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_mark_phase()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_mutating()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_openclaw_container()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_prune_build_cache()]] - code - scripts/sunday-upgrade-apply.sh
@@ -54,10 +56,10 @@ members: 63
 - [[asb up fullhermes]] - code - scripts/asb
 - [[check_noop_gate()]] - code - scripts/sunday-upgrade-apply.sh
 - [[detects HEAD moving mid-run]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[die()_1]] - code - scripts/sunday-upgrade-apply.sh
-- [[err()]] - code - scripts/sunday-upgrade-apply.sh
+- [[die()_3]] - code - scripts/sunday-upgrade-apply.sh
+- [[err()_2]] - code - scripts/sunday-upgrade-apply.sh
 - [[head-guard function extraction (line-number sed)]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[log()_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[log()_11]] - code - scripts/sunday-upgrade-apply.sh
 - [[no-baseline case returns success]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[phase_apply build loop calls the guard every iteration]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[phase_apply()]] - code - scripts/sunday-upgrade-apply.sh
@@ -69,7 +71,7 @@ members: 63
 - [[sunday-upgrade-apply main sequence]] - code - scripts/sunday-upgrade-apply.sh
 - [[sunday-upgrade-apply.sh]] - code - scripts/sunday-upgrade-apply.sh
 - [[sunday-upgrade-apply.sh script]] - code - scripts/sunday-upgrade-apply.sh
-- [[warn()_2]] - code - scripts/sunday-upgrade-apply.sh
+- [[warn()_6]] - code - scripts/sunday-upgrade-apply.sh
 - [[write_handoff()]] - code - scripts/sunday-upgrade-apply.sh
 
 ## Live Query (requires Dataview plugin)
@@ -80,16 +82,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_upgrade-2026-09-21]]
-- 9 edges to [[_COMMUNITY_sunday-scan.sh]]
-- 5 edges to [[_COMMUNITY_check-vendor-compat.sh]]
+- 15 edges to [[_COMMUNITY_sunday-scan.sh]]
+- 13 edges to [[_COMMUNITY_upgrade-2026-09-21]]
+- 4 edges to [[_COMMUNITY_check-vendor-compat.sh]]
 - 2 edges to [[_COMMUNITY_plan_remediation]]
 - 2 edges to [[_COMMUNITY_container-runtime.sh]]
-- 2 edges to [[_COMMUNITY_upgrade-2026-10-12]]
+- 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]]
 
 ## Top bridge nodes
-- [[sunday-upgrade-apply.sh]] - degree 57, connects to 6 communities
-- [[sunday-upgrade-apply.sh script]] - degree 28, connects to 2 communities
-- [[phase_apply()]] - degree 25, connects to 1 community
-- [[sunday-upgrade-apply main sequence]] - degree 19, connects to 1 community
-- [[check_noop_gate()]] - degree 12, connects to 1 community
+- [[sunday-upgrade-apply.sh]] - degree 56, connects to 6 communities
+- [[sunday-upgrade-apply.sh script]] - degree 30, connects to 2 communities
+- [[phase_baseline()]] - degree 15, connects to 2 communities
+- [[phase_preflight()]] - degree 13, connects to 2 communities
+- [[phase_apply()]] - degree 27, connects to 1 community

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/runtime/docker_engine.py"
+source_file: "gateway/runtime/engine.py"
 type: "code"
-community: "DockerEngine"
-location: "L48"
+community: "ContainerEngine"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/ContainerEngine
 ---
 
 # .pull()
 
 ## Connections
-- [[dot-_cmd()]] - `calls` [EXTRACTED]
-- [[DockerEngine]] - `method` [EXTRACTED]
+- [[ContainerEngine]] - `method` [EXTRACTED]
+- [[Pull an image from a registry.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/ContainerEngine

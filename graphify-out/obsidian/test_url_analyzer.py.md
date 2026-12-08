@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_url_analyzer.py"
 type: "code"
-community: "Community 1248"
+community: "URLAnalyzer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1248
+  - community/URLAnalyzer
 ---
 
 # test_url_analyzer.py
@@ -23,6 +23,6 @@ tags:
 - [[URLVerdict]] - `imports` [EXTRACTED]
 - [[_looks_like_base64()]] - `imports` [EXTRACTED]
 - [[analyzer()]] - `contains` [EXTRACTED]
-- [[url_analyzer.py_2]] - `imports_from` [EXTRACTED]
+- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1248
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

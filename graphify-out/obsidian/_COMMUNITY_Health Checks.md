@@ -19,7 +19,7 @@ members: 13
 - [[Health Checks]] - document - docs/vault/08 - Runbooks/Health Checks.md
 - [[Ledger Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
 - [[Monitoring Script]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Related Notes_13]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Related Notes_5]] - document - docs/vault/08 - Runbooks/Health Checks.md
 - [[Security Health Report]] - document - docs/vault/08 - Runbooks/Health Checks.md
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[Health Checks]] - degree 2, connects to 1 community

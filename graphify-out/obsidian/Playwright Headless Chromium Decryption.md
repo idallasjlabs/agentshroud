@@ -1,11 +1,11 @@
 ---
 source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "concept"
-community: "Community 1473"
+community: "BROWSER_FETCH_SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1473
+  - community/BROWSER_FETCH_SKILLmd
 ---
 
 # Playwright Headless Chromium Decryption
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BROWSER_FETCH_SKILL]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1473
+#graphify/concept #graphify/EXTRACTED #community/BROWSER_FETCH_SKILLmd

@@ -1,21 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 22"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/soc/modelspy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ConfigUpdate]] - `inherits` [EXTRACTED]
-- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
-- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
-- [[KillSwitchAction]] - `inherits` [EXTRACTED]
-- [[ModeRequest]] - `inherits` [EXTRACTED]
-- [[UpdateRequest]] - `inherits` [EXTRACTED]
+- [[AuditLogEntry]] - `inherits` [EXTRACTED]
+- [[ContributorRecord]] - `inherits` [EXTRACTED]
+- [[EgressRequest_1]] - `inherits` [EXTRACTED]
+- [[ResourceUsage]] - `inherits` [EXTRACTED]
+- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
+- [[SCLError]] - `inherits` [EXTRACTED]
+- [[SecurityEvent]] - `inherits` [EXTRACTED]
+- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
+- [[WSEvent]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

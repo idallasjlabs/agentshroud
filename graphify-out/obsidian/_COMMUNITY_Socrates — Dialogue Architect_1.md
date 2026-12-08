@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_116]] - document - .agents/skills/socrates/README.md
-- [[Related Skills_46]] - document - .agents/skills/socrates/README.md
-- [[Socrates — Dialogue Architect_1]] - document - .agents/skills/socrates/README.md
-- [[Usage_56]] - document - .agents/skills/socrates/README.md
-- [[socratesREADME]] - document - .agents/skills/socrates/README.md
+- [[Purpose_87]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Related Skills_51]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Socrates — Dialogue Architect_1]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Usage_59]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[hermesskillsi-socratesREADME]] - document - docker/config/hermes/skills/i-socrates/README.md
 
 ## Live Query (requires Dataview plugin)
 

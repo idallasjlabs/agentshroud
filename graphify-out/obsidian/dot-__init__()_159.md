@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "WebProxy"
-location: "L100"
+community: "A2APolicyConfig"
+location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/A2APolicyConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[RateLimiter_1]] - `method` [EXTRACTED]
+- [[A2APolicyConfig]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

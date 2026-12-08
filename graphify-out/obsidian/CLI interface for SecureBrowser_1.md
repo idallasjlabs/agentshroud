@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "rationale"
-community: "Community 128"
+community: "SecureBrowser"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/SecureBrowser
 ---
 
 # CLI interface for SecureBrowser
 
 ## Connections
-- [[main()_11]] - `rationale_for` [EXTRACTED]
+- [[main()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_128
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

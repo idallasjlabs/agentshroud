@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1164"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1164
+  - community/EnvelopeSigner
 ---
 
 # fixture
 
 ## Connections
-- [[client()_4]] - `references` [EXTRACTED]
+- [[signer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1164
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

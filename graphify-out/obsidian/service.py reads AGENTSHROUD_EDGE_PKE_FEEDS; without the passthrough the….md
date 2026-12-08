@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "rationale"
-community: "Community 76"
+community: "test_edge_network_isolation.py"
 location: "L460"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/test_edge_network_isolationpy
 ---
 
 # service.py reads AGENTSHROUD_EDGE_PKE_FEEDS; without the passthrough the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_gateway_receives_pke_feed_list()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_76
+#graphify/rationale #graphify/EXTRACTED #community/test_edge_network_isolationpy

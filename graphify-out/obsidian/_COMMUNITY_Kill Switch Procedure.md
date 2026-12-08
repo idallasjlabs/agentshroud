@@ -19,7 +19,7 @@ members: 13
 - [[Method 3 Script]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 - [[Method 4 Docker Direct (Last Resort)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 - [[Post-Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Related Notes_14]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Related Notes_6]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 - [[When to Use]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[Kill Switch Procedure]] - degree 10, connects to 1 community

@@ -9,13 +9,13 @@ members: 24
 
 ## Members
 - [[dot-opencodeagentsi-odev]] - document - .opencode/agents/i-odev.md
-- [[Guardrails_39]] - document - .opencode/agents/i-odev.md
-- [[Invocation_23]] - document - .opencode/agents/i-odev.md
+- [[Guardrails_25]] - document - .opencode/agents/i-odev.md
+- [[Invocation_16]] - document - .opencode/agents/i-odev.md
 - [[Jira ticket — every development batch gets one_15]] - document - .opencode/agents/i-odev.md
 - [[Mode A — Single task_15]] - document - .opencode/agents/i-odev.md
 - [[Mode B — Comprehensive review sweep_17]] - document - .opencode/agents/i-odev.md
 - [[Reviewers and fixer available to you_15]] - document - .opencode/agents/i-odev.md
-- [[Role_220]] - document - .opencode/agents/i-odev.md
+- [[Role_170]] - document - .opencode/agents/i-odev.md
 - [[Skill OpenClaw Dev Workflow (ODEV)_7]] - document - .opencode/agents/i-odev.md
 - [[Step 1 — Sync and confirm clean state_15]] - document - .opencode/agents/i-odev.md
 - [[Step 10 — Notify the owner_15]] - document - .opencode/agents/i-odev.md

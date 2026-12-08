@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "MCPToolCall"
-location: "L615"
+community: "TestRateLimiting"
+location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/TestRateLimiting
 ---
 
 # .test_rate_limit_enforced()
 
 ## Connections
-- [[MCPToolCall]] - `calls` [EXTRACTED]
-- [[TestProxyRateLimiting]] - `method` [EXTRACTED]
-- [[asyncio_2]] - `references` [EXTRACTED]
+- [[TestRateLimiting]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/TestRateLimiting

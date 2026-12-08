@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2205"
+community: "OutboundInfoFilter"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2205
+  - community/OutboundInfoFilter
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[.setup_method()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_16]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2205
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

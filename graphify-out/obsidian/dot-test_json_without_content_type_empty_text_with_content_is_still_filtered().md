@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: "TestOutboundPipelineIntegration"
 location: "L2009"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_json_without_content_type_empty_text_with_content_is_still_filtered()
@@ -15,6 +15,6 @@ tags:
 - [[Missing content-type + empty text must not bypass content filtering (json path).]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

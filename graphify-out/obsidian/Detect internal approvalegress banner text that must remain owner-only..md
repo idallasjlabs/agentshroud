@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 99"
+community: "TestOutboundClassifierHelpers"
 location: "L2668"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Detect internal approval/egress banner text that must remain owner-only.
 
 ## Connections
-- [[._contains_internal_approval_banner()]] - `rationale_for` [EXTRACTED]
+- [[dot-_contains_internal_approval_banner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_99
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

@@ -1,18 +1,18 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
+community: "sync-cve-registry.py"
 location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/sync-cve-registrypy
 ---
 
 # process_ghsa_advisories()
 
 ## Connections
-- [[Any_77]] - `references` [EXTRACTED]
+- [[Any_76]] - `references` [EXTRACTED]
 - [[Diff advisories against an agent's OWN registry and build under_review…]] - `rationale_for` [EXTRACTED]
 - [[_ghsa_cvss_score()]] - `calls` [EXTRACTED]
 - [[_ghsa_patched_version()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[sync_agent_ghsa()]] - `calls` [EXTRACTED]
 - [[triage_agent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

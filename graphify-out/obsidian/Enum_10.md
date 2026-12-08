@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 5"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `inherits` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

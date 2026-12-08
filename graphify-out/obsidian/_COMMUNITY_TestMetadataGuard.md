@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_headers_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_metadata_exception_non_blocking()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestMetadataGuard_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestMetadataGuard]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,6 +24,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_middleware_coverage.py]]
 
 ## Top bridge nodes
-- [[TestMetadataGuard_1]] - degree 3, connects to 1 community
+- [[TestMetadataGuard]] - degree 3, connects to 1 community
 - [[dot-test_headers_sanitized()]] - degree 2, connects to 1 community
 - [[dot-test_metadata_exception_non_blocking()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_consent_framework.py"
 type: "code"
-community: "Community 456"
+community: "ServerConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_456
+  - community/ServerConfig
 ---
 
 # test_consent_framework.py
@@ -19,4 +19,4 @@ tags:
 - [[Tests for consent_framework module - MCP server config validation. TDD Written…]] - `rationale_for` [EXTRACTED]
 - [[framework()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_456
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

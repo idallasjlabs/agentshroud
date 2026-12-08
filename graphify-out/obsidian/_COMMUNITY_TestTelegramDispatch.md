@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
 
 ## Top bridge nodes

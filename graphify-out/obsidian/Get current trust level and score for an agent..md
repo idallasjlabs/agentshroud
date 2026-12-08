@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 518"
+community: "TrustManager"
 location: "L177"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/TrustManager
 ---
 
 # Get current trust level and score for an agent.
 
 ## Connections
-- [[.get_trust()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_trust()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

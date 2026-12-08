@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "TestAgentsRegistry"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/TestAgentsRegistry
 ---
 
 # .test_explicit_mode_filters_rows()
@@ -15,4 +15,4 @@ tags:
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
 - [[_bot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/TestAgentsRegistry

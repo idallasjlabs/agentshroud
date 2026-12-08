@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "EdgeOAuthService"
+community: "EdgeStore"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/EdgeStore
 ---
 
 # ._say()
@@ -15,4 +15,4 @@ tags:
 - [[dot-consent_submit()]] - `calls` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

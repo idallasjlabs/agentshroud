@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/github/SKILL.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 955"
-location: "L159"
+community: "xurl — Agent Skill Reference"
+location: "L453"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_955
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # Notes
 
 ## Connections
-- [[GitHub Skill]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_955
+#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

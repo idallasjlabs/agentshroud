@@ -1,27 +1,24 @@
 ---
 type: community
-members: 79
+members: 70
 ---
 
 # GroupWorkspaceManager
 
-**Members:** 79 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[dot-__init__()_26]] - code - gateway/security/group_workspace.py
-- [[dot-_is_owner()_1]] - code - gateway/security/group_workspace.py
+- [[dot-__init__()_202]] - code - gateway/security/group_workspace.py
+- [[dot-_is_owner()]] - code - gateway/security/group_workspace.py
 - [[dot-_require_memory()]] - code - gateway/security/group_workspace.py
 - [[dot-append_dm_memory()]] - code - gateway/security/group_workspace.py
 - [[dot-append_group_memory()]] - code - gateway/security/group_workspace.py
 - [[dot-can_access()]] - code - gateway/security/group_workspace.py
 - [[dot-dm_workspace_id()]] - code - gateway/security/group_workspace.py
 - [[dot-group_workspace_id()]] - code - gateway/security/group_workspace.py
-- [[dot-proxy()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-read_dm_memory()]] - code - gateway/security/group_workspace.py
 - [[dot-read_group_memory()]] - code - gateway/security/group_workspace.py
 - [[dot-resolve_workspace()]] - code - gateway/security/group_workspace.py
-- [[dot-test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
@@ -29,13 +26,10 @@ members: 79
 - [[dot-test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
@@ -43,9 +37,6 @@ members: 79
 - [[dot-test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[dot-test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
 - [[dot-test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
@@ -59,6 +50,7 @@ members: 79
 - [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
 - [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
 - [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Group workspace manager — SCRUM-67 WS-A. Turns a Telegram GROUP into a shared…]] - rationale - gateway/security/group_workspace.py
 - [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
 - [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
 - [[PermissionError]] - code
@@ -70,22 +62,21 @@ members: 79
 - [[Resolved workspacecontext identity for a single inbound message. Attributes…]] - rationale - gateway/security/group_workspace.py
 - [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
 - [[Return True if user_id may access the workspace for ``group_chat_id``. A DM…]] - rationale - gateway/security/group_workspace.py
-- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
 - [[TDD — SCRUM-67 WS-A Group workspace manager. Enforces that a Telegram GROUP…]] - rationale - gateway/tests/test_group_workspace_manager.py
 - [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
 - [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
 - [[WorkspaceContext]] - code - gateway/security/group_workspace.py
-- [[fixture_22]] - code
-- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[rbac()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[session_manager()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[teams()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[fixture_126]] - code
+- [[group_workspace.py]] - code - gateway/security/group_workspace.py
+- [[manager()_4]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()_4]] - code - gateway/tests/test_group_workspace_manager.py
+- [[session_manager()_4]] - code - gateway/tests/test_group_workspace_manager.py
+- [[shared_memory()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
 - [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
 
 ## Live Query (requires Dataview plugin)
@@ -96,15 +87,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_RBACConfig]]
-- 7 edges to [[_COMMUNITY_UserSessionManager]]
-- 5 edges to [[_COMMUNITY_TeamsConfig]]
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
+- 8 edges to [[_COMMUNITY_TeamsConfig]]
+- 5 edges to [[_COMMUNITY_UserSessionManager]]
+- 5 edges to [[_COMMUNITY_RBACConfig]]
+- 4 edges to [[_COMMUNITY_SharedMemoryManager]]
+- 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_TestInboundChokepointWiring]]
 
 ## Top bridge nodes
-- [[test_group_workspace_manager.py]] - degree 25, connects to 4 communities
-- [[GroupWorkspaceManager]] - degree 30, connects to 3 communities
-- [[TestInboundChokepointWiring]] - degree 11, connects to 1 community
-- [[GroupAccessDenied]] - degree 8, connects to 1 community
+- [[test_group_workspace_manager.py]] - degree 25, connects to 6 communities
+- [[group_workspace.py]] - degree 11, connects to 4 communities
+- [[GroupWorkspaceManager]] - degree 30, connects to 2 communities
 - [[TestDefensiveGuards]] - degree 7, connects to 1 community
+- [[fixture_126]] - degree 6, connects to 1 community

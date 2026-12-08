@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/app_main.c"
 type: "code"
-community: "Community 320"
+community: "app_main.c"
 location: "L409"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_320
+  - community/app_mainc
 ---
 
 # _on_vg_state()
@@ -17,6 +17,6 @@ tags:
 - [[wakeword_triggered()]] - `calls` [INFERRED]
 - [[wakeword_tts_playing()]] - `calls` [INFERRED]
 - [[wakeword_tts_stop_requested()]] - `calls` [INFERRED]
-- [[ws_vg_state_t_1]] - `references` [EXTRACTED]
+- [[ws_vg_state_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_320
+#graphify/code #graphify/INFERRED #community/app_mainc

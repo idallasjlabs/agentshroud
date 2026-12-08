@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "rationale"
-community: "Community 132"
+community: "FakeKeychain"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/FakeKeychain
 ---
 
 # Owner workflow: keygen | <keychain>; <keychain> | sign — key never in argv or…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSigningCli]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_132
+#graphify/rationale #graphify/EXTRACTED #community/FakeKeychain

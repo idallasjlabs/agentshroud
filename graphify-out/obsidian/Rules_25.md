@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-ux.md"
+source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 293"
-location: "L32"
+community: "Skill: UI Expert (UI)"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Skill_UI_Expert_UI
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/vulcan.md"
+source_file: ".agents/agents/i-cr.md"
 type: "document"
-community: "Community 1343"
-location: "L9"
+community: "Skill: Code Review (CR)"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1343
+  - community/Skill_Code_Review_CR
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1343
+#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

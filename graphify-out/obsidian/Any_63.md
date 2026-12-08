@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 24"
+community: "DockerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/DockerEngine
 ---
 
 # Any
 
 ## Connections
-- [[build_edge_service()]] - `references` [EXTRACTED]
+- [[dot-inspect()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

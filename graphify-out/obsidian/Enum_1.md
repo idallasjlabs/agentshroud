@@ -1,17 +1,19 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: ""
 type: "code"
-community: "Community 784"
-location: "L12"
+community: "ApprovalMode"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_784
+  - community/ApprovalMode
 ---
 
-# enum
+# Enum
 
 ## Connections
-- [[support]] - `contains` [EXTRACTED]
+- [[ApprovalMode]] - `inherits` [EXTRACTED]
+- [[ApprovalResult]] - `inherits` [EXTRACTED]
+- [[RiskLevel]] - `inherits` [EXTRACTED]
+- [[egress_approval.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_784
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

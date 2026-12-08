@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "Community 759"
+community: "TestAtomicRegistryWrites"
 location: "L364"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_759
+  - community/TestAtomicRegistryWrites
 ---
 
 # An empty registry file must not crash construction.
 
 ## Connections
-- [[.test_load_tolerates_empty_registry()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_load_tolerates_empty_registry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_759
+#graphify/rationale #graphify/EXTRACTED #community/TestAtomicRegistryWrites

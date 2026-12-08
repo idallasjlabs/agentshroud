@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 256"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # aws/SKILL.md
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_2]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

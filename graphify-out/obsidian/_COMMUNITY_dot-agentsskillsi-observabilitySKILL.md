@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-observabilitySKILL]] - document - .agents/skills/i-observability/SKILL.md
-- [[Skill observability]] - document - .agents/skills/i-observability/SKILL.md
+- [[Skill observability_1]] - document - .agents/skills/i-observability/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

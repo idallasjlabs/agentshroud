@@ -15,7 +15,7 @@ tags:
 - [[dot-_fake_urlopen_factory()]] - `calls` [EXTRACTED]
 - [[TestForwardToTelegramTimeouts]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 - [[sendMessage and similar calls must use a 15s urlopen timeout.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestReplayBufferOffsetParsing

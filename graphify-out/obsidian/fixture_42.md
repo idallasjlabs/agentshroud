@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 323"
+community: "TestSkillsReloadEndpoint"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/TestSkillsReloadEndpoint
 ---
 
 # fixture
 
 ## Connections
-- [[_no_owner_mirror()]] - `references` [EXTRACTED]
-- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
+- [[dot-client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint

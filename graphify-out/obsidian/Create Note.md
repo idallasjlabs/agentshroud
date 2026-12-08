@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: ".agents/agents/icloud.md"
 type: "document"
-community: "Community 376"
-location: "L111"
+community: "iCloud Services"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_376
+  - community/iCloud_Services
 ---
 
 # Create Note
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Notes Operations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_376
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

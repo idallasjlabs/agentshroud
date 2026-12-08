@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "Community 250"
+community: "test_soc_egress_endpoints.py"
 location: "L508"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/test_soc_egress_endpointspy
 ---
 
 # test_soc_scanners_recent_empty()
 
 ## Connections
 - [[Returns empty result when scanner_result_history is empty.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_250
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 0"
+community: "RedactionResult"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/RedactionResult
 ---
 
 # Sanitize using regex patterns (fallback mode) Detects: - US_SSN: XXX-XX-XXXX -…
 
 ## Connections
-- [[._sanitize_regex()]] - `rationale_for` [EXTRACTED]
+- [[dot-_sanitize_regex()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/RedactionResult

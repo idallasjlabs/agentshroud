@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-tw/SKILL.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 420"
-location: "L202"
+community: ".cursor/agents/i-tw.md"
+location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_420
+  - community/cursor/agents/i-twmd
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_1]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_420
+#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-twmd

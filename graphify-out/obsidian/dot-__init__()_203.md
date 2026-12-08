@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L44"
+community: "deep_security_test"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/deep_security_test
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeCaller_1]] - `method` [EXTRACTED]
+- [[EnvironmentGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

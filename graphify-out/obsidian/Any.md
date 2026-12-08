@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 34"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/lifespanpy
 ---
 
-# any
+# Any
 
 ## Connections
-- [[.get_stats()_13]] - `references` [EXTRACTED]
+- [[dot-get_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

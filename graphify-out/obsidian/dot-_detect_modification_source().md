@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-_is_in_write_window()]] - `calls` [EXTRACTED]
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
+- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
 - [[Attempt to detect the source of a file modification. Detection strategy (in…]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
 - [[ModificationSource]] - `references` [EXTRACTED]
-- [[Path_22]] - `references` [EXTRACTED]
+- [[Path_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/middlewarepy

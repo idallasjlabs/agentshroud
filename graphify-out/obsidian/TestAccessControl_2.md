@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 220"
+community: "test_scanner_integration_coverage.py"
 location: "L725"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_220
+  - community/test_scanner_integration_coveragepy
 ---
 
 # TestAccessControl
 
 ## Connections
-- [[.test_full_stack_with_review_evidence()]] - `method` [EXTRACTED]
-- [[.test_missing_rbac_zero()]] - `method` [EXTRACTED]
+- [[dot-test_full_stack_with_review_evidence()]] - `method` [EXTRACTED]
+- [[dot-test_missing_rbac_zero()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_220
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

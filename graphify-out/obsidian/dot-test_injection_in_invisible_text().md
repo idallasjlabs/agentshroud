@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "TestHiddenContent"
+community: "WebProxy"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHiddenContent
+  - community/WebProxy
 ---
 
 # .test_injection_in_invisible_text()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHiddenContent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHiddenContent
+#graphify/code #graphify/EXTRACTED #community/WebProxy

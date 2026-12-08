@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 714"
+community: "middleware.py"
 location: "L341"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/middlewarepy
 ---
 
 # Test complete lifecycle maintenance run.
 
 ## Connections
-- [[.test_lifecycle_maintenance()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_lifecycle_maintenance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_714
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

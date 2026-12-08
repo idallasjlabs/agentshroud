@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_failover.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 82"
-location: "L756"
+community: "test_http_proxy_coverage.py"
+location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/test_http_proxy_coveragepy
 ---
 
 # read()
 
 ## Connections
-- [[test_forward_request_slow_read_does_not_block_event_loop()]] - `contains` [EXTRACTED]
+- [[test_relay_and_scan_idle_timeout_no_data_no_scan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

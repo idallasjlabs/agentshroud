@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "code"
-community: "Community 179"
+community: "HeuristicClassifier"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/HeuristicClassifier
 ---
 
 # heuristic_classifier.py
@@ -18,4 +18,4 @@ tags:
 - [[test_adversarial_injection.py]] - `imports_from` [EXTRACTED]
 - [[test_heuristic_classifier.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

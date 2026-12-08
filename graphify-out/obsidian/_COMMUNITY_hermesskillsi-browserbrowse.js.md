@@ -10,9 +10,9 @@ members: 6
 ## Members
 - [[appendLog()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
 - [[browserFetch()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[fs_3]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[fs_2]] - code - docker/config/hermes/skills/i-browser/browse.js
 - [[hermesskillsi-browserbrowse.js]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[path_30]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[path_23]] - code - docker/config/hermes/skills/i-browser/browse.js
 - [[{ chromium }_1]] - code - docker/config/hermes/skills/i-browser/browse.js
 
 ## Live Query (requires Dataview plugin)

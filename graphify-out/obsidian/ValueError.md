@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1321"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1321
+  - community/DelegationPrivilege
 ---
 
 # ValueError
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DelegationError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1321
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

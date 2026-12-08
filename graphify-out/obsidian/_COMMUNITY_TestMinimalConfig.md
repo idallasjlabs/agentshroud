@@ -16,10 +16,10 @@ members: 13
 - [[dot-test_has_gateway_port()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_has_log_level()]] - code - gateway/tests/test_config_validation.py
 - [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
-- [[Path_6]] - code
+- [[Path_14]] - code
 - [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
 - [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
-- [[fixture_11]] - code
+- [[fixture_29]] - code
 - [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)

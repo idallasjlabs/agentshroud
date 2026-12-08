@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "rationale"
-community: "Community 579"
+community: "SessionManager"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_579
+  - community/SessionManager
 ---
 
 # Session Security Module - Secure session management for MCP gateway. Provides…
 
 ## Connections
-- [[session_security.py_2]] - `rationale_for` [EXTRACTED]
+- [[session_security.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_579
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

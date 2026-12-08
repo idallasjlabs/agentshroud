@@ -1,24 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 401"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_401
+  - community/test_mcp_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[.middleware_manager()]] - `references` [EXTRACTED]
-- [[.mock_forwarder()]] - `references` [EXTRACTED]
-- [[.mock_pipeline()]] - `references` [EXTRACTED]
-- [[.session_manager()]] - `references` [EXTRACTED]
-- [[.session_manager()_1]] - `references` [EXTRACTED]
-- [[.temp_workspace()]] - `references` [EXTRACTED]
-- [[.temp_workspace()_1]] - `references` [EXTRACTED]
-- [[.temp_workspace()_2]] - `references` [EXTRACTED]
-- [[.temp_workspace()_3]] - `references` [EXTRACTED]
+- [[audit()_1]] - `references` [EXTRACTED]
+- [[config()_2]] - `references` [EXTRACTED]
+- [[inspector()]] - `references` [EXTRACTED]
+- [[passthrough_proxy()]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
+- [[strict_inspector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_401
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

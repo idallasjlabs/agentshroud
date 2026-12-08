@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_151]] - document - docker/config/openclaw/skills/i-sec/README.md
-- [[Related Skills_81]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Purpose_115]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Related Skills_79]] - document - docker/config/openclaw/skills/i-sec/README.md
 - [[Security Review (SEC)_1]] - document - docker/config/openclaw/skills/i-sec/README.md
-- [[Usage_91]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Usage_87]] - document - docker/config/openclaw/skills/i-sec/README.md
 - [[openclawskillsi-secREADME]] - document - docker/config/openclaw/skills/i-sec/README.md
 
 ## Live Query (requires Dataview plugin)

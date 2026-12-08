@@ -17,6 +17,6 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[_mock_forward()_8]] - `contains` [EXTRACTED]
 - [[_mock_forward()_4]] - `indirect_call` [INFERRED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_mock_forward

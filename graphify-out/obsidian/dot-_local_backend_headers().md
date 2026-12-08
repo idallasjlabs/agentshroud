@@ -18,7 +18,7 @@ tags:
 - [[dot-proxy_messages_streaming()]] - `calls` [EXTRACTED]
 - [[Inject per-backend auth for local backends that require it. Unlike LM Studio …]] - `rationale_for` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 - [[test_local_backend_headers_does_not_mutate_input()]] - `calls` [EXTRACTED]
 - [[test_local_backend_headers_injects_bearer_token_for_omlx()]] - `calls` [EXTRACTED]
 - [[test_local_backend_headers_no_auth_for_fieldflare()]] - `calls` [EXTRACTED]

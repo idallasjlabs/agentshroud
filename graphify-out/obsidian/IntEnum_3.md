@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "ScanResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/ScanResult
 ---
 
 # IntEnum
 
 ## Connections
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[Recommendation]] - `inherits` [EXTRACTED]
+- [[Severity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/ScanResult

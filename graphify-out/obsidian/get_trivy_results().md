@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L2763"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # get_trivy_results()
@@ -16,8 +16,8 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[Return the latest Trivy vulnerability scan results. Trivy scans are run at…]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[get]] - `references` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

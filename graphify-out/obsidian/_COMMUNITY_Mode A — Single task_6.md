@@ -9,13 +9,13 @@ members: 24
 
 ## Members
 - [[dot-agentsagentsi-odev]] - document - .agents/agents/i-odev.md
-- [[Guardrails_31]] - document - .agents/agents/i-odev.md
-- [[Invocation_15]] - document - .agents/agents/i-odev.md
+- [[Guardrails_17]] - document - .agents/agents/i-odev.md
+- [[Invocation_8]] - document - .agents/agents/i-odev.md
 - [[Jira ticket — every development batch gets one_7]] - document - .agents/agents/i-odev.md
 - [[Mode A — Single task_7]] - document - .agents/agents/i-odev.md
 - [[Mode B — Comprehensive review sweep_9]] - document - .agents/agents/i-odev.md
 - [[Reviewers and fixer available to you_7]] - document - .agents/agents/i-odev.md
-- [[Role_210]] - document - .agents/agents/i-odev.md
+- [[Role_162]] - document - .agents/agents/i-odev.md
 - [[Skill OpenClaw Dev Workflow (ODEV)_3]] - document - .agents/agents/i-odev.md
 - [[Step 1 — Sync and confirm clean state_7]] - document - .agents/agents/i-odev.md
 - [[Step 10 — Notify the owner_7]] - document - .agents/agents/i-odev.md

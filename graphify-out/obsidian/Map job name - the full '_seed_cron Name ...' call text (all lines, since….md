@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_cron_seed.py"
 type: "rationale"
-community: "Community 462"
+community: "test_hermes_cron_seed.py"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_462
+  - community/test_hermes_cron_seedpy
 ---
 
 # Map job name -> the full '_seed_cron "Name" ...' call text (all lines, since…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_parse_seed_cron_calls_from_sh()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_462
+#graphify/rationale #graphify/EXTRACTED #community/test_hermes_cron_seedpy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "rationale"
-community: "Community 7"
+community: "lifespan.py"
 location: "L1700"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/lifespanpy
 ---
 
 # Set global observatory mode for all security modules. Args: mode: "monitor" or…
 
 ## Connections
-- [[.set_global_mode()]] - `rationale_for` [EXTRACTED]
+- [[dot-set_global_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

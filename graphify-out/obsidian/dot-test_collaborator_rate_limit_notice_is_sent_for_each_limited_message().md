@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "RateLimiter"
+community: ".test_collaborator_rate_limit_notice_is_sent_for_each_limited_message"
 location: "L3775"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/test_collaborator_rate_limit_notice_is_sent_for_each_limited_message
 ---
 
 # .test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()
@@ -19,8 +19,8 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 - [[fake_rate_notice()]] - `contains` [EXTRACTED]
 - [[fake_rate_notice()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_rate_limit_notice_is_sent_for_each_limited_message

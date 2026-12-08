@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/container-net-diag.sh"
 type: "code"
-community: "Community 1215"
+community: "container-net-diag.sh"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1215
+  - community/container-net-diagsh
 ---
 
 # tcp_test()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[container-net-diag.sh]] - `defines` [EXTRACTED]
 - [[container-net-diag.sh script]] - `calls` [EXTRACTED]
-- [[fail()_1]] - `calls` [EXTRACTED]
+- [[fail()_2]] - `calls` [EXTRACTED]
 - [[has()]] - `calls` [EXTRACTED]
-- [[pass()]] - `calls` [EXTRACTED]
+- [[pass()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1215
+#graphify/code #graphify/EXTRACTED #community/container-net-diagsh

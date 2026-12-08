@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L104"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # _raise_connect()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_health_check_offline_agent()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/AgentTarget

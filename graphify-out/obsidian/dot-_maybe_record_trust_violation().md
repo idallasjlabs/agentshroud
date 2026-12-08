@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "AuditChain"
+community: "PipelineResult"
 location: "L1636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/PipelineResult
 ---
 
 # ._maybe_record_trust_violation()
 
 ## Connections
-- [[dot-process_inbound()_8]] - `calls` [EXTRACTED]
-- [[dot-process_outbound()_5]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_6]] - `calls` [EXTRACTED]
+- [[dot-process_outbound()_3]] - `calls` [EXTRACTED]
 - [[PipelineResult]] - `references` [EXTRACTED]
 - [[Record a trust-score violation and propagate cross-bot decay. Called once,…]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/PipelineResult

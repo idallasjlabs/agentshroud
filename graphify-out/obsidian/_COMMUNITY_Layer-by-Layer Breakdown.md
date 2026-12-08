@@ -21,8 +21,8 @@ members: 17
 - [[9. Proxy Routing]] - document - docs/vault/01 - Architecture/Data Flow.md
 - [[Data Flow_1]] - document - docs/vault/01 - Architecture/Data Flow.md
 - [[Layer-by-Layer Breakdown]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Overview_37]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Related Notes_74]] - document - docs/vault/01 - Architecture/Data Flow.md
+- [[Overview_45]] - document - docs/vault/01 - Architecture/Data Flow.md
+- [[Related Notes_63]] - document - docs/vault/01 - Architecture/Data Flow.md
 - [[Request Flow Diagram]] - document - docs/vault/01 - Architecture/Data Flow.md
 - [[Response Path]] - document - docs/vault/01 - Architecture/Data Flow.md
 
@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[Data Flow_1]] - degree 6, connects to 1 community

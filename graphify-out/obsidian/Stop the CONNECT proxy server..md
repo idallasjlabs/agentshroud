@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "Community 32"
+community: "HTTPConnectProxy"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/HTTPConnectProxy
 ---
 
 # Stop the CONNECT proxy server.
 
 ## Connections
-- [[.stop()_12]] - `rationale_for` [EXTRACTED]
+- [[dot-stop()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy

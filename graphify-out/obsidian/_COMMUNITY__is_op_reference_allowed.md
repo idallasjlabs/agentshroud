@@ -19,7 +19,7 @@ members: 28
 - [[dot-test_malformed_reference_returns_422()]] - code - gateway/tests/test_op_proxy.py
 - [[dot-test_missing_op_prefix_blocked()]] - code - gateway/tests/test_op_proxy.py
 - [[dot-test_op_subprocess_failure_returns_502()]] - code - gateway/tests/test_op_proxy.py
-- [[dot-test_path_traversal_blocked()_1]] - code - gateway/tests/test_op_proxy.py
+- [[dot-test_path_traversal_blocked()]] - code - gateway/tests/test_op_proxy.py
 - [[dot-test_path_traversal_returns_403()]] - code - gateway/tests/test_op_proxy.py
 - [[dot-test_requires_auth()_2]] - code - gateway/tests/test_op_proxy.py
 - [[dot-test_valid_reference_returns_value()]] - code - gateway/tests/test_op_proxy.py
@@ -33,8 +33,8 @@ members: 28
 - [[Tests for POST credentialsop-proxy endpoint (P2 credential isolation).]] - rationale - gateway/tests/test_op_proxy.py
 - [[The vault has no item literally titled Brave Search API Key — the real item…]] - rationale - gateway/tests/test_op_proxy.py
 - [[_is_op_reference_allowed()]] - code - gateway/ingest_api/main.py
-- [[client()_16]] - code - gateway/tests/test_op_proxy.py
-- [[fixture_112]] - code
+- [[client()_15]] - code - gateway/tests/test_op_proxy.py
+- [[fixture_98]] - code
 - [[test_op_proxy.py]] - code - gateway/tests/test_op_proxy.py
 
 ## Live Query (requires Dataview plugin)
@@ -45,10 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
+- [[test_op_proxy.py]] - degree 8, connects to 2 communities
 - [[_is_op_reference_allowed()]] - degree 13, connects to 1 community
-- [[test_op_proxy.py]] - degree 8, connects to 1 community
-- [[client()_16]] - degree 3, connects to 1 community
+- [[client()_15]] - degree 3, connects to 1 community
 - [[dot-test_requires_auth()_2]] - degree 3, connects to 1 community

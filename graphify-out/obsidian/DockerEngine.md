@@ -1,47 +1,47 @@
 ---
 source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "Community 487"
+community: "DockerEngine"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/DockerEngine
 ---
 
 # DockerEngine
 
 ## Connections
-- [[.__init__()_81]] - `method` [EXTRACTED]
-- [[._cmd()]] - `method` [EXTRACTED]
-- [[.build()]] - `method` [EXTRACTED]
-- [[.compose_down()]] - `method` [EXTRACTED]
-- [[.compose_up()]] - `method` [EXTRACTED]
-- [[.exec()]] - `method` [EXTRACTED]
-- [[.health_check()]] - `method` [EXTRACTED]
-- [[.inspect()]] - `method` [EXTRACTED]
-- [[.logs()]] - `method` [EXTRACTED]
-- [[.network_create()]] - `method` [EXTRACTED]
-- [[.network_rm()]] - `method` [EXTRACTED]
-- [[.pause()]] - `method` [EXTRACTED]
-- [[.ps()_1]] - `method` [EXTRACTED]
-- [[.pull()]] - `method` [EXTRACTED]
-- [[.push()]] - `method` [EXTRACTED]
-- [[.rm()]] - `method` [EXTRACTED]
-- [[.run()_2]] - `method` [EXTRACTED]
-- [[.setup_method()_16]] - `calls` [EXTRACTED]
-- [[.stop()_6]] - `method` [EXTRACTED]
-- [[.unpause()]] - `method` [EXTRACTED]
-- [[.volume_create()]] - `method` [EXTRACTED]
-- [[.volume_rm()]] - `method` [EXTRACTED]
+- [[dot-__init__()_175]] - `method` [EXTRACTED]
+- [[dot-_cmd()_1]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `method` [EXTRACTED]
+- [[dot-compose_down()_2]] - `method` [EXTRACTED]
+- [[dot-compose_up()_2]] - `method` [EXTRACTED]
+- [[dot-exec()_2]] - `method` [EXTRACTED]
+- [[dot-health_check()_3]] - `method` [EXTRACTED]
+- [[dot-inspect()_2]] - `method` [EXTRACTED]
+- [[dot-logs()_2]] - `method` [EXTRACTED]
+- [[dot-network_create()_2]] - `method` [EXTRACTED]
+- [[dot-network_rm()_2]] - `method` [EXTRACTED]
+- [[dot-pause()_2]] - `method` [EXTRACTED]
+- [[dot-ps()_1]] - `method` [EXTRACTED]
+- [[dot-pull()_2]] - `method` [EXTRACTED]
+- [[dot-push()_3]] - `method` [EXTRACTED]
+- [[dot-rm()_2]] - `method` [EXTRACTED]
+- [[dot-run()_9]] - `method` [EXTRACTED]
+- [[dot-setup_method()_23]] - `calls` [EXTRACTED]
+- [[dot-stop()_6]] - `method` [EXTRACTED]
+- [[dot-unpause()_2]] - `method` [EXTRACTED]
+- [[dot-volume_create()_2]] - `method` [EXTRACTED]
+- [[dot-volume_rm()_2]] - `method` [EXTRACTED]
 - [[Container engine backed by the Docker CLI.]] - `rationale_for` [EXTRACTED]
 - [[ContainerEngine]] - `inherits` [EXTRACTED]
 - [[ContainerInfo]] - `uses` [INFERRED]
 - [[TestDockerEngine]] - `uses` [INFERRED]
 - [[TestGetEngine]] - `uses` [INFERRED]
-- [[docker_engine.py_2]] - `contains` [EXTRACTED]
+- [[docker_engine.py]] - `contains` [EXTRACTED]
 - [[get_engine()]] - `uses` [INFERRED]
 - [[runtime__init__.py]] - `imports` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_487
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

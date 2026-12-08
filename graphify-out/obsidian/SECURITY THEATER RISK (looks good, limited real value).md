@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-03.md"
 type: "document"
-community: "Community 318"
+community: "3. Brutally Honest Self-Assessment"
 location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/3_Brutally_Honest_Self-Assessment
 ---
 
 # SECURITY THEATER RISK (looks good, limited real value)
 
 ## Connections
-- [[2. Security Value Audit_2]] - `contains` [EXTRACTED]
+- [[2. Security Value Audit_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_318
+#graphify/document #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

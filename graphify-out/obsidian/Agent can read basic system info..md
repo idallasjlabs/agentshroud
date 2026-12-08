@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "test_privilege_separation.py"
 location: "L218"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/test_privilege_separationpy
 ---
 
 # Agent can read basic system info.
 
 ## Connections
-- [[.test_system_info_read_allowed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_system_info_read_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy

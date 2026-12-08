@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "PipelineAction"
+community: "run_trivy_scan"
 location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/run_trivy_scan
 ---
 
 # .test_run_not_found()
 
 ## Connections
 - [[TestClamAVRun]] - `method` [EXTRACTED]
-- [[patch_1]] - `references` [EXTRACTED]
+- [[patch_6]] - `references` [EXTRACTED]
 - [[run_clamscan()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/run_trivy_scan

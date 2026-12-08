@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 119"
+community: "test_sanitizer.py"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test_sanitizerpy
 ---
 
 # _FakeRecognizerResult
 
 ## Connections
-- [[.__init__()_43]] - `method` [EXTRACTED]
-- [[.analyze()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()_20]] - `method` [EXTRACTED]
+- [[dot-analyze()_1]] - `calls` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

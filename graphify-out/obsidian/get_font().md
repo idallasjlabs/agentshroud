@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate_branding_assets.py"
 type: "code"
-community: "Community 573"
+community: "generate_branding_assets.py"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_573
+  - community/generate_branding_assetspy
 ---
 
 # get_font()
@@ -19,4 +19,4 @@ tags:
 - [[generate_feature_icons()]] - `calls` [EXTRACTED]
 - [[generate_presentation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_573
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

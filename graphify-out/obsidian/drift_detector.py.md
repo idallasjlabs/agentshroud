@@ -1,23 +1,18 @@
 ---
-source_file: "gateway/security/drift_detector.py"
-type: "code"
-community: "Community 276"
+source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
+type: "document"
+community: "drift_detector.py"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/drift_detectorpy
 ---
 
-# drift_detector.py
+# drift_detector.py.md
 
 ## Connections
-- [[ContainerSnapshot]] - `contains` [EXTRACTED]
-- [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - `rationale_for` [EXTRACTED]
-- [[DriftAlert]] - `contains` [EXTRACTED]
-- [[DriftDetector]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
-- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
+- [[Data Flow]] - `references` [EXTRACTED]
+- [[drift_detector.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/drift_detectorpy

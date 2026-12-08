@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/apollo.md"
+source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 906"
-location: "L10"
+community: "Daedalus — Concept Illustrator"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_906
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_906
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

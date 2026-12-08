@@ -1,21 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "test_env_guard_class.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/test_env_guard_classpy
 ---
 
 # fixture
 
 ## Connections
-- [[.disabled_client()]] - `references` [EXTRACTED]
-- [[.no_approval_client()]] - `references` [EXTRACTED]
-- [[auth_headers()_1]] - `references` [EXTRACTED]
-- [[client()_11]] - `references` [EXTRACTED]
-- [[ssh_config()]] - `references` [EXTRACTED]
-- [[test_config_with_ssh()]] - `references` [EXTRACTED]
+- [[guard()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

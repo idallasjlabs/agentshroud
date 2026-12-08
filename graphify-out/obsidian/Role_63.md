@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-data.md"
+source_file: ".omp/agents/i-gg.md"
 type: "document"
-community: "Community 1193"
-location: "L10"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1193
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1193
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

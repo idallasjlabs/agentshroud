@@ -1,23 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1171"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1171
+  - community/A2APolicyConfig
 ---
 
 # asyncio
 
 ## Connections
-- [[.test_auto_revert_restores_enforce()]] - `references` [EXTRACTED]
-- [[.test_auto_revert_timer_logic()]] - `references` [EXTRACTED]
-- [[.test_get_observatory_mode_endpoint()]] - `references` [EXTRACTED]
-- [[.test_observatory_mode_state_initialization()]] - `references` [EXTRACTED]
-- [[.test_revert_task_created_on_put()]] - `references` [EXTRACTED]
-- [[.test_second_put_cancels_previous_task()]] - `references` [EXTRACTED]
-- [[.test_set_observatory_mode_endpoint()]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
+- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `references` [EXTRACTED]
+- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `references` [EXTRACTED]
+- [[test_task_ownership_violation_records_a2a_violation_type()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1171
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

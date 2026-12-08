@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2220"
+community: "TestOutboundInfoFilter"
 location: "L469"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2220
+  - community/TestOutboundInfoFilter
 ---
 
 # Test against realistic attack scenarios.
 
 ## Connections
-- [[.test_comprehensive_attack_scenarios()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_comprehensive_attack_scenarios()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2220
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter

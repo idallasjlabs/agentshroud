@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 543"
+community: "SessionContext"
 location: "L301"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_543
+  - community/SessionContext
 ---
 
 # Normalize query for repeated query detection.
 
 ## Connections
-- [[._normalize_query()]] - `rationale_for` [EXTRACTED]
+- [[dot-_normalize_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_543
+#graphify/rationale #graphify/EXTRACTED #community/SessionContext

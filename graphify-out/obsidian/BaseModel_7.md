@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "RuntimeConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/RuntimeConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[SSHConfig]] - `inherits` [EXTRACTED]
-- [[SSHHostConfig]] - `inherits` [EXTRACTED]
+- [[ConfigUpdate]] - `inherits` [EXTRACTED]
+- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
+- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
+- [[KillSwitchAction]] - `inherits` [EXTRACTED]
+- [[ModeRequest]] - `inherits` [EXTRACTED]
+- [[UpdateRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/RuntimeConfig

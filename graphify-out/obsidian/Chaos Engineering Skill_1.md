@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-chaos-engineering/SKILL.md"
 type: "document"
-community: "Community 2524"
+community: "Chaos Engineering Skill"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2524
+  - community/Chaos_Engineering_Skill
 ---
 
 # Chaos Engineering Skill
 
-#graphify/document #graphify/EXTRACTED #community/Community_2524
+#graphify/document #graphify/EXTRACTED #community/Chaos_Engineering_Skill

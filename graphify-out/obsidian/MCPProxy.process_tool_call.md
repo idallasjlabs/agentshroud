@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 2657"
+community: "MCPProxy.process_tool_call"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2657
+  - community/MCPProxyprocess_tool_call
 ---
 
 # MCPProxy.process_tool_call
 
-#graphify/code #graphify/EXTRACTED #community/Community_2657
+#graphify/code #graphify/EXTRACTED #community/MCPProxyprocess_tool_call

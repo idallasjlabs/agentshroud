@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_api_contract_fuzz.py"
 type: "code"
-community: "Community 9"
-location: "L135"
+community: "test_api_contract_fuzz.py"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/test_api_contract_fuzzpy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_28]] - `references` [EXTRACTED]
-- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_21]] - `references` [EXTRACTED]
+- [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy

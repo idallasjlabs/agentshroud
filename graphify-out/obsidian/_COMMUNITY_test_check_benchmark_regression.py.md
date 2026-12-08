@@ -12,8 +12,8 @@ members: 21
 - [[The shipped baseline must carry every mean key the checker gates on.]] - rationale - gateway/tests/test_check_benchmark_regression.py
 - [[_current()]] - code - gateway/tests/test_check_benchmark_regression.py
 - [[_load_checker()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[_run()_13]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[parametrize_26]] - code
+- [[_run()_8]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[parametrize_27]] - code
 - [[test_baseline_missing_mean_key_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
 - [[test_batch_metric_regression_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
 - [[test_check_benchmark_regression.py]] - code - gateway/tests/test_check_benchmark_regression.py

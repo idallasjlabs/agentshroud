@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestT9Abuse]] - `method` [EXTRACTED]
 - [[_text()]] - `calls` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 - [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

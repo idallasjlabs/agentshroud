@@ -15,7 +15,7 @@ tags:
 - [[Owner-ID-redacted form text must still reach the pipeline scan. Regression the…]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundScanUnification]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[process_outbound()_19]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[process_outbound()_18]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundScanUnification

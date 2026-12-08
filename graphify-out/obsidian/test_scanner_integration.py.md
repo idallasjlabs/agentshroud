@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 233"
+community: "test_scanner_integration.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/test_scanner_integrationpy
 ---
 
 # test_scanner_integration.py
@@ -24,16 +24,16 @@ tags:
 - [[TestLoadLatestJson_1]] - `contains` [EXTRACTED]
 - [[TestScoreComplianceAuditing_1]] - `contains` [EXTRACTED]
 - [[TestScoreContainerHardening_1]] - `contains` [EXTRACTED]
-- [[TestScoreImageIntegrity_1]] - `contains` [EXTRACTED]
+- [[TestScoreImageIntegrity]] - `contains` [EXTRACTED]
 - [[TestScoreIncidentResponse_1]] - `contains` [EXTRACTED]
 - [[TestScoreLoggingMonitoring_1]] - `contains` [EXTRACTED]
-- [[TestScoreMalwareDefense_1]] - `contains` [EXTRACTED]
+- [[TestScoreMalwareDefense]] - `contains` [EXTRACTED]
 - [[TestScoreNetworkSegmentation_1]] - `contains` [EXTRACTED]
 - [[TestScoreRuntimeProtection_1]] - `contains` [EXTRACTED]
 - [[TestScoreSecretsManagement_1]] - `contains` [EXTRACTED]
 - [[TestScoreSecureDevelopment]] - `contains` [EXTRACTED]
-- [[TestScoreSupplyChain_1]] - `contains` [EXTRACTED]
-- [[TestScoreVulnerabilityManagement_1]] - `contains` [EXTRACTED]
+- [[TestScoreSupplyChain]] - `contains` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement]] - `contains` [EXTRACTED]
 - [[Tests for gatewaysecurityscanner_integration.py — V9-T3 Scanner Aggregation.…]] - `rationale_for` [EXTRACTED]
 - [[_clamav_clean()]] - `contains` [EXTRACTED]
 - [[_clamav_infected()]] - `contains` [EXTRACTED]
@@ -70,10 +70,10 @@ tags:
 - [[get_clamav_summary()]] - `imports` [EXTRACTED]
 - [[get_falco_summary()]] - `imports` [EXTRACTED]
 - [[get_openscap_summary()]] - `imports` [EXTRACTED]
-- [[get_sbom()_1]] - `imports` [EXTRACTED]
+- [[get_sbom()]] - `imports` [EXTRACTED]
 - [[get_trivy_image_summaries()]] - `imports` [EXTRACTED]
 - [[get_trivy_summary()]] - `imports` [EXTRACTED]
 - [[get_wazuh_summary()]] - `imports` [EXTRACTED]
 - [[scanner_integration.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 81"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/soc/modelspy
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_classic_payloads_individually()]] - `references` [EXTRACTED]
-- [[.test_classifier_flags_payloads()]] - `references` [EXTRACTED]
-- [[.test_high_confidence_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Community 1235"
+community: "test_agentshroud_manager.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/test_agentshroud_managerpy
 ---
 
 # agentshroud_manager.py
@@ -22,6 +22,6 @@ tags:
 - [[security_review()]] - `contains` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `imports_from` [EXTRACTED]
 - [[upgrade()]] - `contains` [EXTRACTED]
-- [[version_routes.py_2]] - `imports_from` [EXTRACTED]
+- [[version_routes.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1235
+#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy

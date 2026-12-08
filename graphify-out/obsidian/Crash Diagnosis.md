@@ -1,20 +1,20 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "Community 660"
+community: "Crash Recovery"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_660
+  - community/Crash_Recovery
 ---
 
 # Crash Diagnosis
 
 ## Connections
-- [[Crash Recovery_2]] - `contains` [EXTRACTED]
+- [[Crash Recovery_1]] - `contains` [EXTRACTED]
 - [[OOM Kill (Exit Code 137)_1]] - `contains` [EXTRACTED]
 - [[Python Exception (Exit Code 1)]] - `contains` [EXTRACTED]
 - [[Segfault (Exit Code 139)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_660
+#graphify/document #graphify/EXTRACTED #community/Crash_Recovery

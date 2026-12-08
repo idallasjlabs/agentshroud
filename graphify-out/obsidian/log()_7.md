@@ -1,17 +1,22 @@
 ---
-source_file: "tests/startup_smoke/test_sunday_upgrade_head_guard.sh"
+source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 1790"
-location: "L44"
+community: "sunday-scan.sh"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1790
+  - community/sunday-scansh
 ---
 
 # log()
 
 ## Connections
-- [[test_sunday_upgrade_head_guard.sh]] - `defines` [EXTRACTED]
+- [[_sunday_load_ignore_register()]] - `calls` [EXTRACTED]
+- [[_sunday_refresh_db_logged()]] - `calls` [EXTRACTED]
+- [[sunday-scan.sh]] - `defines` [EXTRACTED]
+- [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
+- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
+- [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1790
+#graphify/code #graphify/EXTRACTED #community/sunday-scansh

@@ -1,33 +1,23 @@
 ---
-source_file: "scripts/sunday-upgrade-apply.sh"
+source_file: "docker/scripts/security-scan.sh"
 type: "code"
-community: "Community 77"
-location: "L139"
+community: "docker/scripts/security-scan.sh"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/docker/scripts/security-scansh
 ---
 
 # log()
 
 ## Connections
-- [[_agent_selfcheck()]] - `calls` [EXTRACTED]
-- [[_attempt_rollback()]] - `calls` [EXTRACTED]
-- [[_build_one_service()]] - `calls` [EXTRACTED]
-- [[_prune_build_cache()]] - `calls` [EXTRACTED]
-- [[_record_head()]] - `calls` [EXTRACTED]
-- [[_wait_for_docker()]] - `calls` [EXTRACTED]
-- [[check_noop_gate()]] - `calls` [EXTRACTED]
-- [[head-guard function extraction (line-number sed)]] - `references` [EXTRACTED]
-- [[phase_apply()]] - `calls` [EXTRACTED]
-- [[phase_baseline()]] - `calls` [EXTRACTED]
-- [[phase_discover()]] - `calls` [EXTRACTED]
-- [[phase_preflight()]] - `calls` [EXTRACTED]
-- [[phase_scan()]] - `calls` [EXTRACTED]
-- [[phase_verify()]] - `calls` [EXTRACTED]
-- [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
-- [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
-- [[write_handoff()]] - `calls` [EXTRACTED]
+- [[alert_if_critical()]] - `calls` [EXTRACTED]
+- [[dockerscriptssecurity-scan.sh]] - `defines` [EXTRACTED]
+- [[run_clamav()]] - `calls` [EXTRACTED]
+- [[run_oscap()]] - `calls` [EXTRACTED]
+- [[run_sbom()]] - `calls` [EXTRACTED]
+- [[run_trivy()]] - `calls` [EXTRACTED]
+- [[security-scan.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/docker/scripts/security-scansh

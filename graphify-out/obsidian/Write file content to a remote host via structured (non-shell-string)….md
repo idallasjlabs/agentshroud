@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "rationale"
-community: "Community 1023"
+community: "SSHProxy"
 location: "L283"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1023
+  - community/SSHProxy
 ---
 
 # Write file content to a remote host via structured (non-shell-string)…
 
 ## Connections
-- [[.write_file()]] - `rationale_for` [EXTRACTED]
+- [[dot-write_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1023
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

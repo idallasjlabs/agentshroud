@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 947"
-location: "L134"
+community: "mock_stream"
+location: "L1481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_947
+  - community/mock_stream
 ---
 
 # __init__()
 
 ## Connections
-- [[.test_init_wires_explicit_nlp_engine_when_model_present()]] - `contains` [EXTRACTED]
+- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_947
+#graphify/code #graphify/EXTRACTED #community/mock_stream

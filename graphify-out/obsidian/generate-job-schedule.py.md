@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-job-schedule.py"
 type: "code"
-community: "Community 1263"
+community: "generate-job-schedule.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1263
+  - community/generate-job-schedulepy
 ---
 
 # generate-job-schedule.py
@@ -18,7 +18,7 @@ tags:
 - [[fmt_ts()]] - `contains` [EXTRACTED]
 - [[load_hermes_jobs()]] - `contains` [EXTRACTED]
 - [[load_openclaw_jobs()]] - `contains` [EXTRACTED]
-- [[main()_37]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
 - [[render_html()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1263
+#graphify/code #graphify/EXTRACTED #community/generate-job-schedulepy

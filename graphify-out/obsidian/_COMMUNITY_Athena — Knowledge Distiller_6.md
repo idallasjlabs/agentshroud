@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # Athena — Knowledge Distiller
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_6]] - document - .agents/skills/athena/README.md
-- [[Purpose_95]] - document - .agents/skills/athena/README.md
-- [[Related Skills_25]] - document - .agents/skills/athena/README.md
-- [[Usage_34]] - document - .agents/skills/athena/README.md
-- [[athenaREADME]] - document - .agents/skills/athena/README.md
+- [[dot-ompagentsathena]] - document - .omp/agents/athena.md
+- [[description of what this does_6]] - document - .omp/agents/athena.md
+- [[Athena — Knowledge Distiller_6]] - document - .omp/agents/athena.md
+- [[Input Requirements_6]] - document - .omp/agents/athena.md
+- [[Output Format_13]] - document - .omp/agents/athena.md
+- [[Persona_6]] - document - .omp/agents/athena.md
+- [[Quality Checklist_6]] - document - .omp/agents/athena.md
+- [[Role_17]] - document - .omp/agents/athena.md
+- [[System Prompt_6]] - document - .omp/agents/athena.md
+- [[User Prompt Template_6]] - document - .omp/agents/athena.md
+- [[cheatsheet_6]] - document - .omp/agents/athena.md
+- [[show_notes_6]] - document - .omp/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 

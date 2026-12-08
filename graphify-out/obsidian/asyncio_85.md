@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 669"
+community: "test_anthropic_openai_translator.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_669
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_hermes_forwarder_drops_non_http()]] - `references` [EXTRACTED]
-- [[test_telegram_executor.py]] - `imports` [EXTRACTED]
+- [[test_proxy_failover_on_post_retry_429()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_669
+#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

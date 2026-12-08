@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "Community 7"
+community: "outbound_filter.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/outbound_filterpy
 ---
 
 # InfoCategory
 
 ## Connections
-- [[.__init__()_22]] - `calls` [EXTRACTED]
-- [[._is_allowed_for_trust()]] - `references` [EXTRACTED]
+- [[dot-__init__()_54]] - `calls` [EXTRACTED]
+- [[dot-_is_allowed_for_trust()]] - `references` [EXTRACTED]
 - [[Categories of information that may need filtering.]] - `rationale_for` [EXTRACTED]
-- [[Enum_8]] - `inherits` [EXTRACTED]
+- [[Enum_6]] - `inherits` [EXTRACTED]
 - [[TestFabricatedSecurityNotice]] - `uses` [INFERRED]
 - [[outbound_filter.py]] - `contains` [EXTRACTED]
 - [[test_outbound_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/outbound_filterpy

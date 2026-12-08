@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Owner wants to SEE a Hermes report even with 0 new advisories.]] - `rationale_for` [EXTRACTED]
 - [[TestPerAgentUpstreamChecks]] - `method` [EXTRACTED]
-- [[_fake_send()_3]] - `contains` [EXTRACTED]
-- [[_fake_send()_5]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[_fake_send()_6]] - `contains` [EXTRACTED]
+- [[_fake_send()_8]] - `indirect_call` [INFERRED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

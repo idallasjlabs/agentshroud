@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/sec-defense.md
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "Community 0"
+community: "lifespan.py"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/lifespanpy
 ---
 
 # test_client()
@@ -16,6 +16,6 @@ tags:
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[app()]] - `indirect_call` [INFERRED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_72]] - `references` [EXTRACTED]
+- [[fixture]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

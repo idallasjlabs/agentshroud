@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 9"
-location: "L2079"
+community: "ServiceManager"
+location: "L383"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_9
+  - graphify/INFERRED
+  - community/ServiceManager
 ---
 
 # _boom()
 
 ## Connections
-- [[test_cve_report_error()]] - `contains` [EXTRACTED]
+- [[dot-test_falls_back_to_openclaw_only_on_config_load_failure()]] - `indirect_call` [INFERRED]
+- [[dot-test_internal_probe_failure_keeps_container_descriptors()]] - `indirect_call` [INFERRED]
+- [[dot-test_resolution_failure_returns_none()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/INFERRED #community/ServiceManager

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
 type: "document"
-community: "Community 1005"
-location: "L69"
+community: "telegram_proxy.py"
+location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1005
+  - community/telegram_proxypy
 ---
 
 # Configuration / Environment Variables
 
 ## Connections
-- [[compose_generator.py_2]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1005
+#graphify/document #graphify/EXTRACTED #community/telegram_proxypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 22"
+community: "RuntimeConfig"
 location: "L610"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/RuntimeConfig
 ---
 
 # Rollback a named bot container to the previous image tag.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rollback_bot()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_22
+#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig

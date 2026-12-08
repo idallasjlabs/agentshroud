@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 10"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/test_edge_network_isolationpy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_4]] - `references` [EXTRACTED]
-- [[strict_config()_3]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy

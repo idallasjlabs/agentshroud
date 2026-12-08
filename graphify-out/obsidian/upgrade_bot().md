@@ -1,27 +1,25 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 8"
-location: "L3068"
+community: "RuntimeConfig"
+location: "L579"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/RuntimeConfig
 ---
 
 # upgrade_bot()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[In-place openclaw upgrade runs npm install -g inside the bot container. No…]] - `rationale_for` [EXTRACTED]
-- [[JSONResponse]] - `references` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[ServiceActionRequest]] - `references` [EXTRACTED]
-- [[_confirmation_required()]] - `calls` [EXTRACTED]
-- [[_docker_exec_bot()]] - `calls` [EXTRACTED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[dot-from_env()_1]] - `calls` [EXTRACTED]
+- [[RuntimeConfig]] - `uses` [INFERRED]
+- [[UpdateRequest]] - `references` [EXTRACTED]
+- [[Upgrade a named bot container.]] - `rationale_for` [EXTRACTED]
+- [[_get_engine()]] - `calls` [EXTRACTED]
+- [[_resolve_bot_container()]] - `calls` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
+- [[post_3]] - `references` [EXTRACTED]
+- [[upgrade_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/RuntimeConfig

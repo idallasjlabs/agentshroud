@@ -1,26 +1,21 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: "docker/config/hermes/skills/i-atlas/README.md"
 type: "document"
-community: "Community 763"
-location: "L7"
+community: "Atlas — Curriculum Architect"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_763
+  - community/Atlas__Curriculum_Architect
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[.ompagentsatlas]] - `contains` [EXTRACTED]
-- [[Input Requirements_1]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
-- [[Output Format_1]] - `contains` [EXTRACTED]
-- [[Persona_1]] - `contains` [EXTRACTED]
-- [[Quality Checklist_1]] - `contains` [EXTRACTED]
-- [[Role_3]] - `contains` [EXTRACTED]
-- [[System Prompt_1]] - `contains` [EXTRACTED]
-- [[User Prompt Template_1]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel_1]] - `contains` [EXTRACTED]
+- [[Purpose_71]] - `contains` [EXTRACTED]
+- [[Related Skills_35]] - `contains` [EXTRACTED]
+- [[Usage_43]] - `contains` [EXTRACTED]
+- [[hermesskillsi-atlasREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_763
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

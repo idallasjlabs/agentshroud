@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "rationale"
-community: "Community 1323"
+community: "test_agentshroud_manager.py"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1323
+  - community/test_agentshroud_managerpy
 ---
 
 # Check the currently installed OpenClaw version.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check_current_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1323
+#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy

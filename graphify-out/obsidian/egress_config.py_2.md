@@ -1,32 +1,26 @@
 ---
-source_file: "gateway/security/egress_config.py"
-type: "code"
-community: "Community 137"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
+type: "document"
+community: "egress_config.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/egress_configpy
 ---
 
 # egress_config.py
 
 ## Connections
-- [[EgressFilterConfig]] - `contains` [EXTRACTED]
-- [[citation_verifier.py]] - `imports_from` [EXTRACTED]
-- [[domain_matches()]] - `contains` [EXTRACTED]
-- [[egress_approval.py]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
-- [[feed_hosts.py]] - `imports_from` [EXTRACTED]
-- [[get_egress_config()]] - `contains` [EXTRACTED]
-- [[http_proxy.py]] - `imports_from` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[management.py]] - `imports_from` [EXTRACTED]
-- [[set_egress_config()]] - `contains` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_egress_enforce.py]] - `imports_from` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports_from` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports_from` [EXTRACTED]
-- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_24]] - `contains` [EXTRACTED]
+- [[Default Allowlist]] - `contains` [EXTRACTED]
+- [[Default Denylist Categories]] - `contains` [EXTRACTED]
+- [[Function Details_38]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_41]] - `contains` [EXTRACTED]
+- [[Purpose_174]] - `contains` [EXTRACTED]
+- [[Related_45]] - `contains` [EXTRACTED]
+- [[Responsibilities_45]] - `contains` [EXTRACTED]
+- [[Threat Model_20]] - `contains` [EXTRACTED]
+- [[egress_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/document #graphify/EXTRACTED #community/egress_configpy

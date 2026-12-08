@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/browser-fetch/browser-fetch.js"
 type: "code"
-community: "Community 1620"
+community: "browser-fetch.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1620
+  - community/browser-fetchjs
 ---
 
 # { chromium }
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[browser-fetch.js_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1620
+#graphify/code #graphify/EXTRACTED #community/browser-fetchjs

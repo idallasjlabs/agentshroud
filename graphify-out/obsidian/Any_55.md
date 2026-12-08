@@ -1,20 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 355"
+community: "WebhookReceiver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/WebhookReceiver
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_137]] - `references` [EXTRACTED]
-- [[._token()]] - `references` [EXTRACTED]
-- [[.call()]] - `references` [EXTRACTED]
-- [[.exchange_identity_assertion()]] - `references` [EXTRACTED]
-- [[.revoke_token()_1]] - `references` [EXTRACTED]
+- [[dot-_extract_message()]] - `references` [EXTRACTED]
+- [[dot-_extract_user_id()]] - `references` [EXTRACTED]
+- [[dot-_extract_username()]] - `references` [EXTRACTED]
+- [[dot-_prepare_session_payload()]] - `references` [EXTRACTED]
+- [[dot-_replace_message()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_14]] - `references` [EXTRACTED]
+- [[dot-process_webhook()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/WebhookReceiver

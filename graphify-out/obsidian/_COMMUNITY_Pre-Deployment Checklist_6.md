@@ -12,7 +12,7 @@ members: 21
 - [[1. Change Documentation_6]] - document - .omp/agents/i-ps.md
 - [[2. Testing Evidence_6]] - document - .omp/agents/i-ps.md
 - [[3. Backups & Rollback_6]] - document - .omp/agents/i-ps.md
-- [[4. Blast Radius_13]] - document - .omp/agents/i-ps.md
+- [[4. Blast Radius_7]] - document - .omp/agents/i-ps.md
 - [[5. Observability_6]] - document - .omp/agents/i-ps.md
 - [[6. Security_6]] - document - .omp/agents/i-ps.md
 - [[7. Communication_6]] - document - .omp/agents/i-ps.md
@@ -25,7 +25,7 @@ members: 21
 - [[Post-Deployment Verification_6]] - document - .omp/agents/i-ps.md
 - [[Pre-Deployment Checklist_6]] - document - .omp/agents/i-ps.md
 - [[Resume After Testing (MANDATORY)_6]] - document - .omp/agents/i-ps.md
-- [[Role_241]] - document - .omp/agents/i-ps.md
+- [[Role_185]] - document - .omp/agents/i-ps.md
 - [[Short-Term (15 min – 24 hr)_6]] - document - .omp/agents/i-ps.md
 - [[Sign-Off_6]] - document - .omp/agents/i-ps.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_6]] - document - .omp/agents/i-ps.md

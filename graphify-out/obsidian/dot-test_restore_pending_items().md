@@ -17,6 +17,6 @@ tags:
 - [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
 - [[Test that pending items are restored after restart.]] - `rationale_for` [EXTRACTED]
 - [[TestPersistence_2]] - `method` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
+- [[asyncio_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/SessionManager
 ---
 
 # Any
 
 ## Connections
-- [[_decode()]] - `references` [EXTRACTED]
-- [[verify_signature_only()]] - `references` [EXTRACTED]
+- [[dot-validate_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/SessionManager

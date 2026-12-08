@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 158"
-location: "L2004"
+community: "asyncio"
+location: "L573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/asyncio
 ---
 
 # _fake_send()
 
 ## Connections
-- [[.test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_second_check_does_not_resend()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/asyncio

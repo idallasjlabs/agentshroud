@@ -12,7 +12,7 @@ tags:
 # .to_dict()
 
 ## Connections
-- [[Any_3]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[WebProxyResult]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebProxyResult

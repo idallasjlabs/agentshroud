@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "ReportStore"
-location: "L66"
+community: "ApprovalHardeningConfig"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/ApprovalHardeningConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[ApprovalHardening]] - `method` [EXTRACTED]
+- [[ApprovalHardeningConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportStore
+#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig

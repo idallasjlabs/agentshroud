@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-sdlc.md
 
 ## Connections
-- [[Skill sdlc_7]] - `contains` [EXTRACTED]
+- [[Skill sdlc_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-sdlcmd

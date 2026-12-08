@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_raw_web_fetch_json_punycode_domain_does_not_queue_approval"
+community: "asyncio"
 location: "L3493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_raw_web_fetch_json_punycode_domain_does_not_queue_approval
+  - community/asyncio
 ---
 
 # .test_raw_web_fetch_json_punycode_domain_does_not_queue_approval()
@@ -15,7 +15,7 @@ tags:
 - [[PunycodeIDN domains should be rejected from approval queue.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[check_async()_56]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[check_async()_58]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_punycode_domain_does_not_queue_approval
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-sec.md"
+source_file: ".github/agents/i-sec.agent.md"
 type: "document"
-community: "Community 972"
-location: "L31"
+community: "Skill: Security Review (SEC)"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_972
+  - community/Skill_Security_Review_SEC
 ---
 
 # Layer 2: Container Security
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Review Layers]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_972
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

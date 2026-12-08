@@ -15,6 +15,6 @@ tags:
 - [[dot-_default_send()]] - `calls` [EXTRACTED]
 - [[GroupApprovalRouter._default_send returns {ok True} without raising.]] - `rationale_for` [EXTRACTED]
 - [[TestGroupApprovalRouterDefaultSend]] - `method` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_83]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 5"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/MCPPolicyEngine
 ---
 
 # fixture
 
 ## Connections
-- [[acl_config()]] - `references` [EXTRACTED]
-- [[enforcer()_1]] - `references` [EXTRACTED]
-- [[group_role_resolver()]] - `references` [EXTRACTED]
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[teams()_4]] - `references` [EXTRACTED]
+- [[engine()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

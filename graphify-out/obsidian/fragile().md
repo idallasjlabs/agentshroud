@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 47"
+community: "test_soc_realtime_coverage.py"
 location: "L705"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_47
+  - community/test_soc_realtime_coveragepy
 ---
 
 # fragile()
 
 ## Connections
-- [[.test_fan_out_survives_coerce_exception()]] - `indirect_call` [INFERRED]
+- [[dot-test_fan_out_survives_coerce_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_47
+#graphify/code #graphify/INFERRED #community/test_soc_realtime_coveragepy

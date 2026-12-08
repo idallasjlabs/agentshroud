@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Community 145"
+community: "Step-by-Step Deployment"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Step-by-Step_Deployment
 ---
 
 # Prerequisites
@@ -18,4 +18,4 @@ tags:
 - [[Software Dependencies]] - `contains` [EXTRACTED]
 - [[System Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_145
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

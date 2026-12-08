@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "lifespan.py"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/lifespanpy
 ---
 
 # load_config()
 
 ## Connections
-- [[.test_configured_servers_are_allowlisted_by_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_allows_known_server_under_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
-- [[.test_explicit_policy_section_is_not_overridden()]] - `calls` [EXTRACTED]
-- [[.test_mcp_proxy_data_defaults_to_empty_when_absent()]] - `calls` [EXTRACTED]
-- [[.test_mcp_proxy_data_parsed_from_yaml()]] - `calls` [EXTRACTED]
-- [[.test_missing_section_yields_deny_by_default_policy()]] - `calls` [EXTRACTED]
-- [[.test_no_mcp_section_still_deny_by_default()]] - `calls` [EXTRACTED]
-- [[.test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - `calls` [EXTRACTED]
-- [[.test_proxy_allowed_domains_parsed_from_yaml()]] - `calls` [EXTRACTED]
+- [[dot-test_configured_servers_are_allowlisted_by_default()]] - `calls` [EXTRACTED]
+- [[dot-test_engine_allows_known_server_under_default()]] - `calls` [EXTRACTED]
+- [[dot-test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
+- [[dot-test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
+- [[dot-test_explicit_policy_section_is_not_overridden()]] - `calls` [EXTRACTED]
+- [[dot-test_mcp_proxy_data_defaults_to_empty_when_absent()]] - `calls` [EXTRACTED]
+- [[dot-test_mcp_proxy_data_parsed_from_yaml()]] - `calls` [EXTRACTED]
+- [[dot-test_missing_section_yields_deny_by_default_policy()]] - `calls` [EXTRACTED]
+- [[dot-test_no_mcp_section_still_deny_by_default()]] - `calls` [EXTRACTED]
+- [[dot-test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - `calls` [EXTRACTED]
+- [[dot-test_proxy_allowed_domains_parsed_from_yaml()]] - `calls` [EXTRACTED]
 - [[ApprovalQueueConfig]] - `calls` [EXTRACTED]
 - [[AuditExportConfig]] - `calls` [EXTRACTED]
 - [[BotConfig]] - `calls` [EXTRACTED]
@@ -31,10 +31,10 @@ tags:
 - [[LedgerConfig]] - `calls` [EXTRACTED]
 - [[Load and validate configuration from agentshroud.yaml Search order 1. Explicit…]] - `rationale_for` [EXTRACTED]
 - [[PIIConfig]] - `calls` [EXTRACTED]
-- [[Path_11]] - `references` [EXTRACTED]
+- [[Path]] - `references` [EXTRACTED]
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[SSHConfig]] - `calls` [EXTRACTED]
-- [[SecurityConfig_3]] - `calls` [EXTRACTED]
+- [[SecurityConfig_4]] - `calls` [EXTRACTED]
 - [[TeamsConfig]] - `calls` [EXTRACTED]
 - [[ToolRiskConfig]] - `calls` [EXTRACTED]
 - [[_bot_service_names()]] - `calls` [EXTRACTED]
@@ -42,11 +42,11 @@ tags:
 - [[_entity_type_mapping()]] - `calls` [EXTRACTED]
 - [[_get_default_bot_dockerfile()]] - `calls` [EXTRACTED]
 - [[_known_services()]] - `calls` [EXTRACTED]
-- [[_load()_1]] - `calls` [EXTRACTED]
+- [[_load()]] - `calls` [EXTRACTED]
 - [[_load_config()]] - `calls` [EXTRACTED]
 - [[_resolve_bot_container()]] - `calls` [EXTRACTED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
-- [[api.py_2]] - `imports` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `calls` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

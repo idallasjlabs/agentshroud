@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-ti/SKILL.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Community 537"
-location: "L301"
+community: "Skill: UI Expert (UI)"
+location: "L393"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_537
+  - community/Skill_UI_Expert_UI
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_1]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_537
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

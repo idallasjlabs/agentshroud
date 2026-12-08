@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-_token()]] - `calls` [EXTRACTED]
-- [[dot-authorize()_1]] - `calls` [EXTRACTED]
-- [[dot-register_client()_1]] - `calls` [EXTRACTED]
+- [[dot-authorize()]] - `calls` [EXTRACTED]
+- [[dot-register_client()]] - `calls` [EXTRACTED]
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 - [[GatewayError]] - `references` [EXTRACTED]
 

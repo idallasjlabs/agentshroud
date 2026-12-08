@@ -16,7 +16,7 @@ tags:
 - [[dot-_quarantine_outbound_block()]] - `calls` [EXTRACTED]
 - [[Best-effort async event emission for quarantine actions.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[_app_state()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

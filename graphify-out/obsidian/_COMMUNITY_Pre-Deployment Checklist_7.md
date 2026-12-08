@@ -12,7 +12,7 @@ members: 21
 - [[1. Change Documentation_7]] - document - .opencode/agents/i-ps.md
 - [[2. Testing Evidence_7]] - document - .opencode/agents/i-ps.md
 - [[3. Backups & Rollback_7]] - document - .opencode/agents/i-ps.md
-- [[4. Blast Radius_14]] - document - .opencode/agents/i-ps.md
+- [[4. Blast Radius_8]] - document - .opencode/agents/i-ps.md
 - [[5. Observability_7]] - document - .opencode/agents/i-ps.md
 - [[6. Security_7]] - document - .opencode/agents/i-ps.md
 - [[7. Communication_7]] - document - .opencode/agents/i-ps.md
@@ -25,7 +25,7 @@ members: 21
 - [[Post-Deployment Verification_7]] - document - .opencode/agents/i-ps.md
 - [[Pre-Deployment Checklist_7]] - document - .opencode/agents/i-ps.md
 - [[Resume After Testing (MANDATORY)_7]] - document - .opencode/agents/i-ps.md
-- [[Role_242]] - document - .opencode/agents/i-ps.md
+- [[Role_186]] - document - .opencode/agents/i-ps.md
 - [[Short-Term (15 min – 24 hr)_7]] - document - .opencode/agents/i-ps.md
 - [[Sign-Off_7]] - document - .opencode/agents/i-ps.md
 - [[Skill Production Safety Checklist (PROD-SAFETY)_7]] - document - .opencode/agents/i-ps.md

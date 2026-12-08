@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/socrates.md"
+source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
-community: "Community 684"
-location: "L90"
+community: "Socrates — Dialogue Architect"
+location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_684
+  - community/Socrates__Dialogue_Architect
 ---
 
 # ElevenLabs v3 Audio Tags
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_684
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

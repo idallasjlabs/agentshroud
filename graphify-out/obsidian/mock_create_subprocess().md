@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "Community 27"
+community: "lifespan.py"
 location: "L87"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_27
+  - community/lifespanpy
 ---
 
 # mock_create_subprocess()
 
 ## Connections
-- [[.test_ssh_command_uses_strict_checking()]] - `indirect_call` [INFERRED]
+- [[dot-test_ssh_command_uses_strict_checking()]] - `indirect_call` [INFERRED]
 - [[AsyncMock]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_27
+#graphify/code #graphify/INFERRED #community/lifespanpy

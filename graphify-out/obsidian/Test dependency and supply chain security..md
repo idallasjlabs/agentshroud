@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 1244"
+community: "TestDependencySecurity"
 location: "L628"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1244
+  - community/TestDependencySecurity
 ---
 
 # Test dependency and supply chain security.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDependencySecurity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1244
+#graphify/rationale #graphify/EXTRACTED #community/TestDependencySecurity

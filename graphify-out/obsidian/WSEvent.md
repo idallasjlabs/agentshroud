@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 47"
+community: "soc/models.py"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/soc/modelspy
 ---
 
 # WSEvent
 
 ## Connections
-- [[._send_event()]] - `references` [EXTRACTED]
-- [[.test_construction()]] - `calls` [EXTRACTED]
-- [[.test_send_event_serializes()]] - `calls` [EXTRACTED]
-- [[.test_send_event_swallows_transport_error()]] - `calls` [EXTRACTED]
-- [[.test_wsevent_passthrough()]] - `calls` [EXTRACTED]
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[dot-_send_event()]] - `references` [EXTRACTED]
+- [[dot-test_construction()_2]] - `calls` [EXTRACTED]
+- [[dot-test_send_event_serializes()]] - `calls` [EXTRACTED]
+- [[dot-test_send_event_swallows_transport_error()]] - `calls` [EXTRACTED]
+- [[dot-test_wsevent_passthrough()]] - `calls` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[TestCoerceToWSEventExtra]] - `uses` [INFERRED]
 - [[TestSendEventAndKeepalive]] - `uses` [INFERRED]
@@ -28,4 +28,4 @@ tags:
 - [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

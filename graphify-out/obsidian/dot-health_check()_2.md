@@ -12,7 +12,7 @@ tags:
 # .health_check()
 
 ## Connections
-- [[dot-_cmd()_1]] - `calls` [EXTRACTED]
+- [[dot-_cmd()]] - `calls` [EXTRACTED]
 - [[PodmanEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PodmanEngine

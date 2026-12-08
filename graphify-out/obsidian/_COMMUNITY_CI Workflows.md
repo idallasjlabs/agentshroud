@@ -12,8 +12,8 @@ members: 7
 - [[Coverage Threshold]] - document - docs/vault/03 - Configuration/ci-workflows.md
 - [[Expected Pipeline (Inferred)]] - document - docs/vault/03 - Configuration/ci-workflows.md
 - [[Key Test Command]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Purpose_82]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Related Notes_53]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Purpose_30]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Related Notes_44]] - document - docs/vault/03 - Configuration/ci-workflows.md
 - [[ci-workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
 
 ## Live Query (requires Dataview plugin)

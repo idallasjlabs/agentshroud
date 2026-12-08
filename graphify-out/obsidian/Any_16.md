@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 85"
+community: ".__init__"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/__init__
 ---
 
 # Any
 
 ## Connections
-- [[._scan_for_canary()]] - `references` [EXTRACTED]
-- [[.get_status()]] - `references` [EXTRACTED]
+- [[dot-__init__()_54]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/__init__

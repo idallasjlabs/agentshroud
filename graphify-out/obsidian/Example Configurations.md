@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/setup-guide.md"
+source_file: "README.md"
 type: "document"
-community: "Community 1731"
-location: "L617"
+community: "README.md"
+location: "L467"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1731
+  - community/READMEmd
 ---
 
 # Example Configurations
 
 ## Connections
-- [[Configuration Reference]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1731
+#graphify/document #graphify/EXTRACTED #community/READMEmd

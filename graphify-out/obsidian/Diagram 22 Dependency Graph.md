@@ -1,13 +1,13 @@
 ---
 source_file: "docs/diagrams/images/diagram-22-dependency-graph.svg"
 type: "image"
-community: "Community 2592"
+community: "Diagram 22: Dependency Graph"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_2592
+  - community/Diagram_22_Dependency_Graph
 ---
 
 # Diagram 22: Dependency Graph
 
-#graphify/image #graphify/EXTRACTED #community/Community_2592
+#graphify/image #graphify/EXTRACTED #community/Diagram_22_Dependency_Graph

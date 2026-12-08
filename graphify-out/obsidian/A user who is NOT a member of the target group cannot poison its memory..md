@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "Community 1031"
+community: "test_shared_memory_write_acl.py"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1031
+  - community/test_shared_memory_write_aclpy
 ---
 
 # A user who is NOT a member of the target group cannot poison its memory.
 
 ## Connections
-- [[.test_non_member_write_is_blocked()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_non_member_write_is_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1031
+#graphify/rationale #graphify/EXTRACTED #community/test_shared_memory_write_aclpy

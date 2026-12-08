@@ -1,17 +1,21 @@
 ---
-source_file: ""
-type: "code"
-community: "Community 89"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "ingest_api/main.py"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/ingest_api/mainpy
 ---
 
 # FastAPI
 
 ## Connections
-- [[_make_app()]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports_from` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose]] - `contains` [EXTRACTED]
+- [[Related Notes]] - `contains` [EXTRACTED]
+- [[Where Used]] - `contains` [EXTRACTED]
+- [[fastapi]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/document #graphify/EXTRACTED #community/ingest_api/mainpy

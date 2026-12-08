@@ -1,16 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 199"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_3]] - `references` [EXTRACTED]
+- [[dot-guard()_1]] - `references` [EXTRACTED]
+- [[dot-guard()_2]] - `references` [EXTRACTED]
+- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
+- [[dot-sandbox()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
+- [[dot-store()]] - `references` [EXTRACTED]
+- [[dot-token_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 32"
+community: "HTTPConnectProxy"
 location: "L682"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/HTTPConnectProxy
 ---
 
 # test_clamav_scans_use_dedicated_single_thread_executor()
@@ -16,4 +16,4 @@ tags:
 - [[clamscan runs must never share the default executor with LLM upstream calls…]] - `rationale_for` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

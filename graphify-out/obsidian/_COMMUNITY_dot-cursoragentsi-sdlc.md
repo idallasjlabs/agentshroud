@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-sdlc]] - document - .cursor/agents/i-sdlc.md
-- [[Skill sdlc_3]] - document - .cursor/agents/i-sdlc.md
+- [[Skill sdlc_2]] - document - .cursor/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

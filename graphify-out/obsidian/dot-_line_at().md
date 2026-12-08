@@ -12,7 +12,7 @@ tags:
 # ._line_at()
 
 ## Connections
-- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_file()]] - `calls` [EXTRACTED]
 - [[dot-test_line_at_out_of_range_returns_empty()]] - `calls` [EXTRACTED]
 - [[SkillGuard]] - `method` [EXTRACTED]
 

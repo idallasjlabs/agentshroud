@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "Community 3"
+community: "EdgeStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/EdgeStore
 ---
 
 # inbound_edge/store.py
@@ -19,6 +19,7 @@ tags:
 - [[call_pipeline.py]] - `imports_from` [EXTRACTED]
 - [[edge_jwt.py]] - `imports_from` [EXTRACTED]
 - [[oauth_service.py]] - `imports_from` [EXTRACTED]
+- [[secrets.py]] - `imports` [EXTRACTED]
 - [[service.py]] - `imports_from` [EXTRACTED]
 - [[test_edge_approvals.py]] - `imports_from` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `imports_from` [EXTRACTED]
@@ -27,4 +28,4 @@ tags:
 - [[test_edge_pipeline.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

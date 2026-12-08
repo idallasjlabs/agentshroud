@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-mc/SKILL.md"
+source_file: ".agents/agents/i-mc.md"
 type: "document"
-community: "Community 98"
-location: "L53"
+community: "GSDE&G Development Master Checklist"
+location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # Emergency Hotfix
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

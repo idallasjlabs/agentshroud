@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 52
 ---
 
 # upgrade-2026-09-21.md
 
-**Members:** 60 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[Baseline phase logs PASS with 0 images captured]] - concept - reports/upgrade-2026-09-22.md
@@ -24,7 +24,6 @@ members: 60
 - [[Lima ssh.config lacks keepalive directives]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
 - [[Local Trivy scan failures (DB mirror timeouts, local-image 401 fallback)]] - concept - reports/upgrade-2026-09-22.md
 - [[No-op gate false negative baseline captured after pin commits]] - concept - reports/upgrade-2026-09-25.md
-- [[PATH_8]] - code - scripts/sunday-upgrade.sh
 - [[Prod promotion blocked dev tested an unmerged branch]] - concept - reports/upgrade-2026-10-11.md
 - [[Refuse to build with uncommitted changes in build context]] - rationale - reports/upgrade-2026-09-22.md
 - [[Running dev images predate committed Dockerfile bumps]] - concept - reports/upgrade-2026-09-23.md
@@ -39,12 +38,7 @@ members: 60
 - [[Vendor supply-chain freshness gate (npm min-release-age  uv exclude-newer)]] - rationale - reports/upgrade-2026-09-21.md
 - [[Verify the executable line, not the commit message]] - rationale - reports/upgrade-2026-09-21.md
 - [[Wrapper 180-min timeout vs session cannot self-terminate]] - concept - reports/upgrade-2026-09-26.md
-- [[_notify_on_exit()]] - code - scripts/sunday-upgrade.sh
-- [[_other_run_live()]] - code - scripts/sunday-upgrade.sh
 - [[_read_running_version_str]] - code - scripts/triage-cve-mitigations.py
-- [[_return_to_main()]] - code - scripts/sunday-upgrade.sh
-- [[_session_guard()]] - code - scripts/sunday-upgrade.sh
-- [[_switch_to_main()]] - code - scripts/sunday-upgrade.sh
 - [[check-soak-status.sh]] - code - scripts/check-soak-status.sh
 - [[check-soak-status.sh script]] - code - scripts/check-soak-status.sh
 - [[check-version-pins-parity.sh]] - code - scripts/check-version-pins-parity.sh
@@ -52,8 +46,6 @@ members: 60
 - [[dev-result-date.json dev-prod handoff contract]] - concept - reports/upgrade-2026-09-21.md
 - [[dockerd self-DoS on unpruned dangling image backlog (782-1240 images)]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
 - [[falcoctl 0.14.2 requires Go = 1.27 (GOTOOLCHAIN=local)]] - concept - reports/upgrade-2026-09-22.md
-- [[sunday-upgrade.sh]] - code - scripts/sunday-upgrade.sh
-- [[sunday-upgrade.sh script]] - code - scripts/sunday-upgrade.sh
 - [[sync-cve-registry NVD append writes to wrong registry constant]] - concept - reports/upgrade-2026-09-26.md
 - [[upgrade-2026-09-20-dev]] - document - reports/upgrade-2026-09-20-dev.md
 - [[upgrade-2026-09-21]] - document - reports/upgrade-2026-09-21.md
@@ -77,14 +69,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_sunday-upgrade-apply.sh]]
+- 13 edges to [[_COMMUNITY_sunday-upgrade-apply.sh]]
 - 5 edges to [[_COMMUNITY_discover_upstream_versions.py]]
-- 4 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
 - 4 edges to [[_COMMUNITY_sync-cve-registry.py]]
-- 3 edges to [[_COMMUNITY_upgrade-2026-10-12]]
-- 3 edges to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-27, 0800 ET verification pass (DEV run, session 2)]]
+- 4 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
+- 3 edges to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]]
 - 3 edges to [[_COMMUNITY_check-vendor-compat.sh]]
 - 1 edge to [[_COMMUNITY_classify_1]]
+- 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)]]
+- 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]]
 - 1 edge to [[_COMMUNITY_deployment-mode.sh]]
 - 1 edge to [[_COMMUNITY_AgentShroud Weekly Upgrade — 2026-09-20 (DEV run, account agentshroud-bot)]]
 - 1 edge to [[_COMMUNITY_AgentShroud Weekly Upgrade — 2026-09-21 (DEV run, account agentshroud-bot)]]
@@ -93,15 +86,14 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-23 1400 ET (DEV run, afternoon continuation)]]
 - 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-25 (DEV run)]]
 - 1 edge to [[_COMMUNITY_Final report]]
-- 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)]]
-- 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]]
 - 1 edge to [[_COMMUNITY_cve-mitigation-matrix]]
+- 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-04 — DEV run (agentshroud-bot, 0300 ET)]]
 - 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-11 — DEV run (agentshroud-bot, 0300 ET)]]
 - 1 edge to [[_COMMUNITY_plan_remediation]]
 
 ## Top bridge nodes
-- [[upgrade-2026-09-21]] - degree 16, connects to 4 communities
-- [[upgrade-2026-09-25]] - degree 11, connects to 3 communities
-- [[upgrade-2026-09-26]] - degree 9, connects to 3 communities
+- [[upgrade-2026-09-21]] - degree 15, connects to 4 communities
 - [[check-soak-status.sh]] - degree 8, connects to 3 communities
 - [[upgrade-2026-09-20-dev]] - degree 8, connects to 3 communities
+- [[upgrade-2026-09-22]] - degree 13, connects to 2 communities
+- [[upgrade-2026-09-27]] - degree 11, connects to 2 communities

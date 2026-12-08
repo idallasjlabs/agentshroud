@@ -1,24 +1,27 @@
 ---
-source_file: "gateway/ingest_api/ssh_config.py"
-type: "code"
-community: "Community 2"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
+type: "document"
+community: "ssh_config.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/ssh_configpy
 ---
 
 # ssh_config.py
 
 ## Connections
-- [[SSHConfig]] - `contains` [EXTRACTED]
-- [[SSHHostConfig]] - `contains` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[proxy.py]] - `imports_from` [EXTRACTED]
-- [[pydantic]] - `imports_from` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
+- [[Config Keys Read_1]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_1]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_5]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
+- [[Purpose_8]] - `contains` [EXTRACTED]
+- [[Related_6]] - `contains` [EXTRACTED]
+- [[Responsibilities_5]] - `contains` [EXTRACTED]
+- [[SSHConfig Fields]] - `contains` [EXTRACTED]
+- [[SSHHostConfig Fields]] - `contains` [EXTRACTED]
+- [[ssh_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/document #graphify/EXTRACTED #community/ssh_configpy

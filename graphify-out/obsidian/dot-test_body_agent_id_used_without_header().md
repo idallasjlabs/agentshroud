@@ -15,6 +15,6 @@ tags:
 - [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
 - [[_capture()_5]] - `contains` [EXTRACTED]
 - [[_capture()_6]] - `indirect_call` [INFERRED]
-- [[asyncio_27]] - `references` [EXTRACTED]
+- [[asyncio_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

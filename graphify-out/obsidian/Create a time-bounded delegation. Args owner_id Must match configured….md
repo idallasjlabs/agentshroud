@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "Community 1018"
+community: "DelegationPrivilege"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1018
+  - community/DelegationPrivilege
 ---
 
 # Create a time-bounded delegation. Args: owner_id: Must match configured…
 
 ## Connections
-- [[.delegate()]] - `rationale_for` [EXTRACTED]
+- [[dot-delegate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1018
+#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege

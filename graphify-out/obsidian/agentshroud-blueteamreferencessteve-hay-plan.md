@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/agentshroud-blueteam/references/steve-hay-plan.md"
 type: "document"
-community: "Community 2349"
+community: "agentshroud-blueteam/references/steve-hay-plan.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2349
+  - community/agentshroud-blueteam/references/steve-hay-planmd
 ---
 
 # agentshroud-blueteam/references/steve-hay-plan.md
 
 ## Connections
-- [[plan_3]] - `contains` [EXTRACTED]
+- [[plan_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2349
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/references/steve-hay-planmd

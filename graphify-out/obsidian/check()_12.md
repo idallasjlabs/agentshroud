@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_openclaw_photo.sh"
+source_file: "tests/startup_smoke/test_openclaw_readiness_retry.sh"
 type: "code"
-community: "Community 2053"
-location: "L10"
+community: "test_openclaw_readiness_retry.sh"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2053
+  - community/test_openclaw_readiness_retrysh
 ---
 
 # check()
 
 ## Connections
-- [[test_openclaw_photo.sh]] - `defines` [EXTRACTED]
-- [[test_openclaw_photo.sh script]] - `calls` [EXTRACTED]
+- [[test_openclaw_readiness_retry.sh]] - `defines` [EXTRACTED]
+- [[test_openclaw_readiness_retry.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2053
+#graphify/code #graphify/EXTRACTED #community/test_openclaw_readiness_retrysh

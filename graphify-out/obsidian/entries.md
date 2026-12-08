@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/manifest.json"
 type: "code"
-community: "Community 1831"
+community: "hermes/manifest.json"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1831
+  - community/hermes/manifestjson
 ---
 
 # entries
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hermesmanifest.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1831
+#graphify/code #graphify/EXTRACTED #community/hermes/manifestjson

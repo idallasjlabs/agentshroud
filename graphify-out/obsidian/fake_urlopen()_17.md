@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_failover.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 82"
-location: "L115"
+community: "_make_update"
+location: "L3455"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_82
+  - graphify/EXTRACTED
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[test_forward_request_default_still_retries_429()]] - `indirect_call` [INFERRED]
-- [[test_forward_request_interactive_header_skips_retries()]] - `indirect_call` [INFERRED]
-- [[test_forward_request_slow_http_error_read_does_not_block_event_loop()]] - `indirect_call` [INFERRED]
-- [[test_forward_request_slow_read_does_not_block_event_loop()]] - `indirect_call` [INFERRED]
+- [[dot-test_collaborator_self_modification_policy_question_gets_safe_guidance()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/_make_update

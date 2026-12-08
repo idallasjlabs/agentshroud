@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Function Details
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Function Details_8]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Key Classes  Functions_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_agent_server_access(agent_id, server_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_all(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_rate_limit(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.check_tool_permission(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.get_trust_level(agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[MCPPermissionManager.set_trust_level(agent_id, level)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Purpose_11]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Related_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Responsibilities_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Trust Level Reference]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[mcp_permissions.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[mcp_permissions.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Configuration  Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Function Details_18]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Key Classes  Functions_21]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Purpose_141]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Related_25]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Responsibilities_25]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[calculate_tool_score(summary)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[format_report(report)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[generate_report(summaries, db_path, save_history)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[get_trend(days, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[health_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[health_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[init_db(db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[save_to_history(score, grade, details, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[score_to_grade(score)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 
 ## Live Query (requires Dataview plugin)
 

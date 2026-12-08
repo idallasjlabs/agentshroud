@@ -1,16 +1,16 @@
 ---
-source_file: ".agents/skills/i-gitops/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-gitops/SKILL.md"
 type: "document"
-community: "Community 976"
+community: "GIT-GUARD Skill Definition"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_976
+  - community/GIT-GUARD_Skill_Definition
 ---
 
 # gitops Skill (stub)
 
 ## Connections
-- [[GIT-GUARD Skill]] - `conceptually_related_to` [INFERRED]
+- [[GIT-GUARD Skill Definition]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_976
+#graphify/document #graphify/INFERRED #community/GIT-GUARD_Skill_Definition

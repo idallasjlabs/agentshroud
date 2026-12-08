@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 45"
-location: "L4861"
+community: "_wrap_response"
+location: "L2944"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/_wrap_response
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_healthcheck_word_with_punctuation_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_file_metadata_question_gets_safe_info()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

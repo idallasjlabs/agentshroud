@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 1548"
+community: "i-ps SKILL (Production Safety Checklist / PROD-SAFETY)"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_1548
+  - community/i-ps_SKILL_Production_Safety_Checklist_/_PROD-SAFETY
 ---
 
 # i-ps SKILL (Production Safety Checklist / PROD-SAFETY)
@@ -15,4 +15,4 @@ tags:
 - [[i-ps README (Production Safety Checklist)]] - `references` [INFERRED]
 - [[i-qa SKILL (Quality Assurance  QA)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_1548
+#graphify/document #graphify/INFERRED #community/i-ps_SKILL_Production_Safety_Checklist_/_PROD-SAFETY

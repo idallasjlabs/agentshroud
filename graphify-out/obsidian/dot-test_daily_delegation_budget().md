@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestT3Writes]] - `method` [EXTRACTED]
-- [[_profile()]] - `calls` [EXTRACTED]
+- [[_profile()_2]] - `calls` [EXTRACTED]
 - [[_text()]] - `calls` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

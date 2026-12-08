@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
 type: "document"
-community: "Community 337"
+community: "AgentShroud™ — Project Knowledge Base"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/AgentShroud__Project_Knowledge_Base
 ---
 
 # The Solution
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Why AgentShroud Exists]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_337
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Project_Knowledge_Base

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "rationale"
-community: "Community 430"
+community: "A2APolicyConfig"
 location: "L47"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/A2APolicyConfig
 ---
 
 # Minimal JSON-RPC 2.0 responder standing in for a real A2A peer. Explicitly NOT…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[A2APeerTestDouble]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_430
+#graphify/rationale #graphify/EXTRACTED #community/A2APolicyConfig

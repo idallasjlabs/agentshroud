@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 location: "L447"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # test_websocket_notifications()
@@ -17,7 +17,7 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[Test that approval events are generated for WebSocket notification.]] - `rationale_for` [EXTRACTED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
-- [[asyncio_48]] - `references` [EXTRACTED]
+- [[asyncio_37]] - `references` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/EnhancedApprovalQueue

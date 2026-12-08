@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "web_proxy.py"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/web_proxypy
 ---
 
 # .dns_filter()
@@ -15,6 +15,6 @@ tags:
 - [[DNSFilter]] - `calls` [EXTRACTED]
 - [[DNSFilterConfig]] - `calls` [EXTRACTED]
 - [[TestDNSRebinding]] - `method` [EXTRACTED]
-- [[fixture_35]] - `references` [EXTRACTED]
+- [[fixture_115]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

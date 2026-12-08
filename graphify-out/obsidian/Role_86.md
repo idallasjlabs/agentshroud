@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pr.agent.md"
+source_file: ".omp/agents/hermes.md"
 type: "document"
-community: "Community 1336"
-location: "L13"
+community: "Hermes — Reference Verifier"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1336
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1336
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

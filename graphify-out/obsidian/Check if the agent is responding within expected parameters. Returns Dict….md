@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Community 423"
+community: "Any"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/Any
 ---
 
 # Check if the agent is responding within expected parameters. Returns: Dict…
 
 ## Connections
-- [[.heartbeat_check()]] - `rationale_for` [EXTRACTED]
+- [[dot-heartbeat_check()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/Any

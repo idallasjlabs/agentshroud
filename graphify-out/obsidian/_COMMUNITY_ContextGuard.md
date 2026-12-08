@@ -1,15 +1,15 @@
 ---
 type: community
-members: 93
+members: 95
 ---
 
 # ContextGuard
 
-**Members:** 93 nodes
+**Members:** 95 nodes
 
 ## Members
-- [[dot-__init__()_73]] - code - gateway/security/context_guard.py
-- [[dot-__init__()_74]] - code - gateway/security/context_integrity.py
+- [[dot-__init__()_66]] - code - gateway/security/context_guard.py
+- [[dot-__init__()_67]] - code - gateway/security/context_integrity.py
 - [[dot-_detect_hidden_instructions()]] - code - gateway/security/context_guard.py
 - [[dot-_detect_instruction_injection()]] - code - gateway/security/context_guard.py
 - [[dot-_detect_rapid_context_growth()]] - code - gateway/security/context_guard.py
@@ -17,7 +17,7 @@ members: 93
 - [[dot-analyze_message()]] - code - gateway/security/context_guard.py
 - [[dot-get_segment_provenance()]] - code - gateway/security/context_guard.py
 - [[dot-get_session_risk_level()]] - code - gateway/security/context_guard.py
-- [[dot-guard()_2]] - code - gateway/tests/test_context_guard.py
+- [[dot-guard()]] - code - gateway/tests/test_context_guard.py
 - [[dot-record_segment()]] - code - gateway/security/context_guard.py
 - [[dot-score_context()]] - code - gateway/security/context_integrity.py
 - [[dot-tag_segment()]] - code - gateway/security/context_guard.py
@@ -26,6 +26,7 @@ members: 93
 - [[dot-test_deeply_nested_context_attacks()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
 - [[dot-test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
+- [[dot-test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
 - [[dot-test_few_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
 - [[dot-test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
@@ -46,7 +47,7 @@ members: 93
 - [[dot-test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
 - [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
 - [[Analyze a message for context poisoning attempts. Args session_id Session…]] - rationale - gateway/security/context_guard.py
-- [[Any_29]] - code
+- [[Any_19]] - code
 - [[Check if message should be allowed, with detailed findings. Args text Message…]] - rationale - gateway/security/context_guard.py
 - [[Compute a 0.0–1.0 integrity score for the given context segments. Args…]] - rationale - gateway/security/context_integrity.py
 - [[Context Integrity Scoring — C21 Computes a rolling 0.0–1.0 integrity score for…]] - rationale - gateway/security/context_integrity.py
@@ -65,6 +66,7 @@ members: 93
 - [[Detected context window attack attempt.]] - rationale - gateway/security/context_guard.py
 - [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
 - [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Get risk level for a session based on detected attacks.]] - rationale - gateway/security/context_guard.py
 - [[Get the global context guard instance.]] - rationale - gateway/security/context_guard.py
 - [[Guard against context window poisoning attacks.]] - rationale - gateway/security/context_guard.py
@@ -94,8 +96,8 @@ members: 93
 - [[check_message()]] - code - gateway/security/context_guard.py
 - [[context_guard.py]] - code - gateway/security/context_guard.py
 - [[context_integrity.py]] - code - gateway/security/context_integrity.py
-- [[fixture_53]] - code
-- [[fixture_54]] - code
+- [[fixture_47]] - code
+- [[fixture_48]] - code
 - [[get_context_guard()]] - code - gateway/security/context_guard.py
 - [[guard()]] - code - gateway/tests/test_context_integrity.py
 - [[scorer()]] - code - gateway/tests/test_context_integrity.py
@@ -110,27 +112,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_PromptGuard]]
-- 4 edges to [[_COMMUNITY_FileSandbox]]
-- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 3 edges to [[_COMMUNITY_prompt_guard.py]]
+- 10 edges to [[_COMMUNITY_PromptGuard]]
+- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 6 edges to [[_COMMUNITY_FileSandbox]]
+- 6 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
 - 2 edges to [[_COMMUNITY_EgressPolicy]]
 - 2 edges to [[_COMMUNITY_run]]
 - 2 edges to [[_COMMUNITY_deep_security_test]]
-- 2 edges to [[_COMMUNITY_TestConcurrency]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 2 edges to [[_COMMUNITY_normalize_input]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
 - 1 edge to [[_COMMUNITY_TestContextGuard]]
-- 1 edge to [[_COMMUNITY_HeuristicClassifier]]
+- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_LogSanitizer]]
 
 ## Top bridge nodes
-- [[ContextGuard]] - degree 44, connects to 12 communities
-- [[context_guard.py]] - degree 16, connects to 6 communities
-- [[TestMCPSecurity]] - degree 12, connects to 3 communities
-- [[test_context_integrity.py]] - degree 12, connects to 2 communities
-- [[context_integrity.py]] - degree 9, connects to 2 communities
+- [[ContextGuard]] - degree 44, connects to 11 communities
+- [[context_guard.py]] - degree 16, connects to 5 communities
+- [[TestMCPSecurity]] - degree 12, connects to 4 communities
+- [[dot-test_empty_inputs_everywhere()]] - degree 5, connects to 3 communities
+- [[ContextIntegrityScorer]] - degree 8, connects to 2 communities

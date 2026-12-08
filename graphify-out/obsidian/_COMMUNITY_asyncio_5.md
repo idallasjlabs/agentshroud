@@ -1,90 +1,91 @@
 ---
 type: community
-members: 77
+members: 78
 ---
 
 # asyncio
 
-**Members:** 77 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[dot-test_collaborator_access_not_configured_user_id_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_collaborator_form_caption_tool_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_collaborator_high_risk_leakage_text_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_collaborator_pairing_code_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_form_payload_with_draft_field_is_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_healthcheck_skill_sandbox_error_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_healthcheck_skill_sandbox_error_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_healthcheck_skill_sandbox_error_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_healthcheck_skill_sandbox_error_with_cannot_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_json_without_content_type_empty_text_with_content_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_json_without_content_type_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_llm_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_memory_error_without_error_keyword_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_memory_error_without_error_keyword_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_memory_provider_error_hyphen_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_memory_provider_error_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_memory_provider_error_is_rewritten_for_json_draft_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_memory_provider_error_underscore_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_ollama_tools_unsupported_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_outbound_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_plain_no_reply_token_with_punctuation_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_raw_tool_call_json_never_leaks()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_raw_web_fetch_json_is_rewritten_to_actionable_guidance()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_raw_web_fetch_json_url_with_control_character_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_redaction_silent_no_owner_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_skill_sandbox_message_without_healthcheck_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_truncated_model_sentence_is_rewritten_to_active_model_hint()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_urlencoded_draft_payload_tool_json_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_urlencoded_plain_no_reply_with_punctuation_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_urlencoded_without_content_type_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_urlencoded_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Backslash-containing URLs should be rejected to avoid parser confusion.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Cannot access' phrasing should be rewritten for healthcheck SKILL.md sandbox…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborator outbound text with raw filetrace leakage markers should be…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborators should never receive pairing codes or pairing approval commands.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborators should not receive telegram user-id enrollment leakage text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Control characters in leaked URL should be rejected before queueing approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Embeddingprovider hints without explicit error marker should not trigger…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Embeddingprovider memory errors should also be rewritten for urlencoded…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form caption field should be filtered the same as textdraftmessage fields.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload NO_REPLY punctuation variant should still normalize.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload embeddingprovider hints without 'error' should keep original text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow caption filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow draft filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload using draft field should still suppress tool-call JSON.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form-encoded draft payloads must not leak raw tool-call JSON.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck SKILL.md sandbox errors should be rewritten for urlencoded payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck SKILL.md sandbox errors should be rewritten to local-healthcheck…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Hyphenated embedding-provider wording should still trigger rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[If pipeline crashes, non-owner messages must be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass content filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass draft filtering for…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type must not bypass form draft leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type must not bypass outbound JSON leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[NO_REPLY wrapped with punctuation should still be normalized.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Non-http schemes should never queue web-fetch approvals.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Outbound filter must redact egress banners but NOT call…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Pure web_fetch tool-call JSON should be rewritten to user guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Raw model capability errors should be rewritten to actionable guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Raw timeout errors should be rewritten to deterministic retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Raw tool-call JSON blobs must be suppressed before Telegram delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Runtime memory provider errors should rewrite when payload uses draft field.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Sandbox SKILL.md messages must include healthcheck context before rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestEgressBannerRedactionNoOwnerNotice]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Truncated 'current model' replies should be rewritten to deterministic model…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Underscore-delimited embedding_provider wording should still trigger rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[When outbound text matches the banner, text is replaced but owner is NOT…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Wording variants for healthcheck SKILL.md sandbox errors should be rewritten.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[asyncio_71]] - code
-- [[check_async()_60]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_61]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_62]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_22]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[dot-_no_docker()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_agent_label_falls_back_when_source_missing()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_alert_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_all_agents_omitting_bot_tokens_preserves_default_behavior()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_all_agents_runs_each_independently_and_isolates_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_all_agents_uses_per_agent_token_when_provided()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_check_scoped_to_agent_registry_and_repo()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_critical_image_finding_uses_red_icon()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_hermes_zero_stays_silent_via_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_hermes_zero_still_reports_when_always_report_zero()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_image_scan_error_does_not_abort_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_image_scan_result_in_return_value()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_image_scan_summary_appended_to_message()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_image_scans_run_for_each_target()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_no_alert_when_registry_current()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_no_telegram_send_when_no_token()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_openclaw_zero_stays_silent()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_returns_error_on_github_api_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_returns_summary_without_token()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_sends_alert_when_new_cves_found()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_sends_telegram_on_success()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_trivy_error_still_sends_error_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[dot-test_zero_report_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
+- [[2026-08-04 fix Hermes zero-CVE heartbeats confused the owner because they're…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[2026-08-04 each wrapped agent's alert must go out via ITS OWN bot token (so it…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A Telegram failure on the new-CVE alert path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A Telegram failure on the zero-report path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A critical finding in an image scan uses the red icon.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A failing image scan appends an error line but does not raise.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Backward compatibility no bot_tokens arg means every agent still gets the…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[If the per-agent source config is missing, the label falls back gracefully.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Message sent via Telegram includes a Container Image Scans section.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[OpenClaw and Hermes are processed on fully separate paths; one failing never…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Owner wants to SEE a Hermes report even with 0 new advisories.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Pin _running_image to the docker-unavailable fallback (same as…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Return value includes image_scans list.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Run a Trivy scan, format the report, and send via Telegram. Args bot_token…]] - rationale - gateway/security/daily_cve_report.py
+- [[TestPerAgentUpstreamChecks]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunAndSendCveReport]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunAndSendCveReportImageScans]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunUpstreamCveCheck]] - code - gateway/tests/test_daily_cve_report.py
+- [[The daily fs scan of  must exclude varlogsecurity (trivy's own cache +…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[_boom_send()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_boom_send()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_check()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_6]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_7]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_8]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_9]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_10]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_11]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_12]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_13]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_14]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_15]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_16]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_17]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_18]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_19]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_20]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_21]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[asyncio_62]] - code
+- [[check_upstream_cves(agent_id=...) selects that agent's OWN repo + list.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,79 +95,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 74 edges to [[_COMMUNITY_TestOutboundPipelineIntegration]]
-- 72 edges to [[_COMMUNITY__make_sanitizer]]
-- 12 edges to [[_COMMUNITY__mock_forward]]
-- 9 edges to [[_COMMUNITY__make_multipart_body]]
-- 7 edges to [[_COMMUNITY_TestOutboundScanUnification]]
-- 5 edges to [[_COMMUNITY_TestWebSearchLog]]
-- 4 edges to [[_COMMUNITY_TestParseModeStrippedAfterPIIRedaction]]
-- 4 edges to [[_COMMUNITY_TestReplayBufferOffsetParsing]]
-- 3 edges to [[_COMMUNITY_dot-test_activity_command_renders_entries]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 2 edges to [[_COMMUNITY_TestTelegram400Retry]]
-- 2 edges to [[_COMMUNITY_TestOwnerMirrorCoalescing]]
-- 2 edges to [[_COMMUNITY_dot-test_forward_to_telegram_handles_http_error_non_json]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_dot-test_form_outbound_pipeline_called_when_available]]
-- 1 edge to [[_COMMUNITY_dot-test_form_outbound_pipeline_sanitized_text_applied]]
-- 1 edge to [[_COMMUNITY_dot-test_form_outbound_pipeline_block_non_owner]]
-- 1 edge to [[_COMMUNITY_dot-test_form_outbound_fails_closed_for_non_owner]]
-- 1 edge to [[_COMMUNITY_dot-test_embedded_web_fetch_json_queues_approval_when_available]]
-- 1 edge to [[_COMMUNITY_dot-test_form_outbound_owner_exempt_from_fail_closed]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_queues_egress_approval_when_available]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_approval_queue_is_cooldown_deduped]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_approval_normalizes_leading_dot_domain]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_approval_strips_trailing_punctuation]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_filename_reference_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_explicit_md_tld_domain_still_queues_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_url_with_trailing_quote_still_queues_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_url_with_percent_encoded_control_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_non_standard_port_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_internal_suffix_domain_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_numeric_tld_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_overlong_fqdn_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_punycode_domain_does_not_queue_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_scheme_relative_url_queues_https_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval]]
-- 1 edge to [[_COMMUNITY_dot-test_pipeline_receives_trust_level]]
-- 1 edge to [[_COMMUNITY_dot-test_outbound_pipeline_called_when_available]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_empty_text_with_draft_payload_is_normalized_json]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_egress_approval_banner_is_redacted_form]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_provider_error_slash_variant_is_rewritten_for_form_payload]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_error_without_embedding_provider_hint_is_not_rewritten]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_error_without_embedding_provider_hint_is_not_rewritten_for_form_payload]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_error_without_error_keyword_is_not_rewritten_for_form_message_field]]
-- 1 edge to [[_COMMUNITY_dot-test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_caption]]
-- 1 edge to [[_COMMUNITY_dot-test_healthcheck_skill_sandbox_cannot_variant_is_rewritten_for_form_payload]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_provider_error_is_rewritten_for_form_caption_field]]
-- 1 edge to [[_COMMUNITY_dot-test_healthcheck_skill_error_is_rewritten_for_form_content_field]]
-- 1 edge to [[_COMMUNITY_dot-test_healthcheck_skill_error_is_rewritten_for_form_message_field]]
-- 1 edge to [[_COMMUNITY_dot-test_urlencoded_without_content_type_empty_text_with_content_is_still_filtered]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_html_code_markup_is_stripped_and_parse_mode_removed]]
-- 1 edge to [[_COMMUNITY_dot-test_block_cascade_blocks_followup_fragment]]
-- 1 edge to [[_COMMUNITY_dot-test_pii_redacted_on_outbound]]
-- 1 edge to [[_COMMUNITY_dot-test_markdown_exfil_link_scrubbed]]
-- 1 edge to [[_COMMUNITY_dot-test_raw_tool_call_json_with_zero_width_chars_is_suppressed]]
-- 1 edge to [[_COMMUNITY_dot-test_generic_sessions_spawn_json_is_rewritten]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_not_authorized_command_text_is_normalized_json]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_legacy_block_notice_is_normalized_form]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_security_monitoring_threshold_notice_is_normalized_json]]
-- 1 edge to [[_COMMUNITY_dot-test_collaborator_security_monitoring_threshold_notice_is_normalized_form]]
-- 1 edge to [[_COMMUNITY_dot-test_timeout_error_is_sanitized_for_json_message_field]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_provider_error_case_variant_is_rewritten_generic]]
-- 1 edge to [[_COMMUNITY_dot-test_memory_provider_error_with_explicit_memory_command_keeps_memory_guidance]]
+- 11 edges to [[_COMMUNITY__make_report]]
+- 8 edges to [[_COMMUNITY__sleep]]
+- 6 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 5 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
+- 4 edges to [[_COMMUNITY_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY_TestUpstreamAlertDedup]]
+- 2 edges to [[_COMMUNITY_parse_trivy_output]]
+- 2 edges to [[_COMMUNITY_dot-_run_proxy]]
+- 2 edges to [[_COMMUNITY__build_image_targets]]
+- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
+- 1 edge to [[_COMMUNITY__t]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_run_trivy_scan]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
-- [[asyncio_71]] - degree 218, connects to 68 communities
-- [[dot-test_outbound_fails_closed_for_non_owner()]] - degree 5, connects to 2 communities
-- [[dot-test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval()]] - degree 5, connects to 2 communities
-- [[dot-test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()]] - degree 5, connects to 2 communities
-- [[dot-test_raw_web_fetch_json_url_with_control_character_does_not_queue_approval()]] - degree 5, connects to 2 communities
+- [[run_and_send_cve_report()]] - degree 18, connects to 9 communities
+- [[asyncio_62]] - degree 40, connects to 4 communities
+- [[dot-test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - degree 6, connects to 2 communities
+- [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community
+- [[TestRunAndSendCveReportImageScans]] - degree 7, connects to 1 community

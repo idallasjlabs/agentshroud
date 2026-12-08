@@ -1,18 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
+source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "document"
-community: "Community 506"
-location: "L137"
+community: "AgentShroud Weekly Upgrade — 2026-09-06"
+location: "L185"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_506
+  - community/AgentShroud_Weekly_Upgrade__2026-09-06
 ---
 
 # GitHub-hosted findings
 
 ## Connections
-- [[Security Findings_1]] - `contains` [EXTRACTED]
-- [[SecurityFinding_1]] - `contains` [EXTRACTED]
+- [[Security Findings_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_506
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Weekly_Upgrade__2026-09-06

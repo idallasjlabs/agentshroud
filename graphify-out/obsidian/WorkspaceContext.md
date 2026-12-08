@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: "Community 65"
+community: "GroupWorkspaceManager"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/GroupWorkspaceManager
 ---
 
 # WorkspaceContext
 
 ## Connections
-- [[.resolve_workspace()]] - `calls` [EXTRACTED]
+- [[dot-resolve_workspace()]] - `calls` [EXTRACTED]
 - [[Resolved workspacecontext identity for a single inbound message. Attributes…]] - `rationale_for` [EXTRACTED]
 - [[group_workspace.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

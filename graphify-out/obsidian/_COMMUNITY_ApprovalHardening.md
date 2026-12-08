@@ -17,11 +17,11 @@ members: 25
 - [[dot-_normalize_description()]] - code - gateway/security/approval_hardening.py
 - [[dot-analyze_request()]] - code - gateway/security/approval_hardening.py
 - [[dot-format_hardened_message()]] - code - gateway/security/approval_hardening.py
-- [[dot-get_stats()_11]] - code - gateway/security/approval_hardening.py
+- [[dot-get_stats()_15]] - code - gateway/security/approval_hardening.py
 - [[dot-is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
 - [[Analyze an approval request for potential deception or social engineering.…]] - rationale - gateway/security/approval_hardening.py
 - [[Anti-social-engineering hardening for approval queue.]] - rationale - gateway/security/approval_hardening.py
-- [[Any_52]] - code
+- [[Any_57]] - code
 - [[ApprovalHardening]] - code - gateway/security/approval_hardening.py
 - [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
 - [[Check for mismatch between description and actual parameters.]] - rationale - gateway/security/approval_hardening.py
@@ -46,14 +46,14 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_test_approval_hardening.py]]
 - 3 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
 - 2 edges to [[_COMMUNITY_run]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestApprovalHardening]]
-- 1 edge to [[_COMMUNITY_dot-config_1]]
+- 1 edge to [[_COMMUNITY_dot-config]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
 - [[ApprovalHardening]] - degree 26, connects to 7 communities
-- [[Any_52]] - degree 10, connects to 1 community
+- [[Any_57]] - degree 10, connects to 1 community
 - [[dot-analyze_request()]] - degree 9, connects to 1 community
 - [[dot-_check_repeat_request_patterns()]] - degree 6, connects to 1 community
 - [[dot-_check_description_parameter_mismatch()]] - degree 5, connects to 1 community

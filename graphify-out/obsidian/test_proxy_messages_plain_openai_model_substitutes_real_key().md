@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 36"
+community: "test_llm_proxy.py"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/test_llm_proxypy
 ---
 
 # test_proxy_messages_plain_openai_model_substitutes_real_key()
@@ -17,8 +17,8 @@ tags:
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_fake_forward()_1]] - `contains` [EXTRACTED]
 - [[_fake_forward()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_63]] - `references` [EXTRACTED]
-- [[fake_open()_2]] - `indirect_call` [INFERRED]
+- [[asyncio_47]] - `references` [EXTRACTED]
+- [[fake_open()_1]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

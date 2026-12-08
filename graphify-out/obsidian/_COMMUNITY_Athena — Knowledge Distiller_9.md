@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Athena — Knowledge Distiller
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[description of what this does_6]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Athena — Knowledge Distiller_9]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Input Requirements_65]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Output Format_96]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Persona_49]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Quality Checklist_57]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Role_238]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[System Prompt_49]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[User Prompt Template_19]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[cheatsheet_7]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[hermesskillsi-athenaSKILL]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[show_notes_6]] - document - docker/config/hermes/skills/i-athena/SKILL.md
+- [[Athena — Knowledge Distiller_9]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Purpose_70]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Related Skills_34]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Usage_42]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[hermesskillsi-athenaREADME]] - document - docker/config/hermes/skills/i-athena/README.md
 
 ## Live Query (requires Dataview plugin)
 

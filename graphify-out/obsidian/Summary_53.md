@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "SecurityFinding"
-location: "L3"
+community: "Summary"
+location: "L404"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecurityFinding
+  - community/Summary
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Weekly Upgrade — 2026-09-06_1]] - `contains` [EXTRACTED]
+- [[1.2.4 — releasev1.2.4 (2026-06-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecurityFinding
+#graphify/document #graphify/EXTRACTED #community/Summary

@@ -12,8 +12,8 @@ tags:
 # ._load_integrity_database()
 
 ## Connections
-- [[dot-__init__()_40]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
+- [[dot-__init__()_141]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_6]] - `calls` [EXTRACTED]
 - [[Load integrity database from disk.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
 

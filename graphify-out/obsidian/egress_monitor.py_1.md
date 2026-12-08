@@ -1,26 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/egress_monitor.py.md"
 type: "document"
-community: "Community 867"
-location: "L10"
+community: "egress_monitor.py"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_867
+  - community/egress_monitorpy
 ---
 
-# egress_monitor.py
+# egress_monitor.py.md
 
 ## Connections
-- [[Alert Actions]] - `contains` [EXTRACTED]
-- [[Configuration  Environment Variables_12]] - `contains` [EXTRACTED]
-- [[Default Thresholds]] - `contains` [EXTRACTED]
-- [[Function Details_21]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_23]] - `contains` [EXTRACTED]
-- [[Purpose_24]] - `contains` [EXTRACTED]
-- [[Related_23]] - `contains` [EXTRACTED]
-- [[Responsibilities_23]] - `contains` [EXTRACTED]
-- [[Threat Model_9]] - `contains` [EXTRACTED]
-- [[egress_monitor.py]] - `contains` [EXTRACTED]
+- [[egress_monitor.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_867
+#graphify/document #graphify/EXTRACTED #community/egress_monitorpy

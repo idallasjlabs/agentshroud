@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/prompt-injection-assessment-2026-02-25.md"
 type: "document"
-community: "Community 770"
+community: "Critical Findings"
 location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_770
+  - community/Critical_Findings
 ---
 
 # Critical Findings
@@ -18,4 +18,4 @@ tags:
 - [[4. No Semantic Understanding (Severity MEDIUM)]] - `contains` [EXTRACTED]
 - [[Prompt Injection Assessment — AgentShroud v0.7.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_770
+#graphify/document #graphify/EXTRACTED #community/Critical_Findings

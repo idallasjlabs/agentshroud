@@ -1,35 +1,35 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 26"
+community: "A2APolicyEngine"
 location: "L382"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/A2APolicyEngine
 ---
 
 # A2APolicyEngine
 
 ## Connections
-- [[.__init__()_223]] - `references` [EXTRACTED]
-- [[.__init__()_225]] - `method` [EXTRACTED]
-- [[._decide()_1]] - `method` [EXTRACTED]
-- [[._tier_for()_1]] - `method` [EXTRACTED]
-- [[.enforce()_1]] - `method` [EXTRACTED]
-- [[.evaluate()_1]] - `method` [EXTRACTED]
-- [[.test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
-- [[.test_configured_allowlist_still_works_alongside_fail_closed_default()]] - `calls` [EXTRACTED]
-- [[.test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - `calls` [EXTRACTED]
-- [[.test_from_dict_empty_dict_is_fail_closed()]] - `calls` [EXTRACTED]
-- [[.test_from_dict_none_is_fail_closed()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_156]] - `references` [EXTRACTED]
+- [[dot-__init__()_159]] - `method` [EXTRACTED]
+- [[dot-_decide()]] - `method` [EXTRACTED]
+- [[dot-_tier_for()]] - `method` [EXTRACTED]
+- [[dot-enforce()]] - `method` [EXTRACTED]
+- [[dot-evaluate()]] - `method` [EXTRACTED]
+- [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
+- [[dot-test_configured_allowlist_still_works_alongside_fail_closed_default()]] - `calls` [EXTRACTED]
+- [[dot-test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - `calls` [EXTRACTED]
+- [[dot-test_from_dict_empty_dict_is_fail_closed()]] - `calls` [EXTRACTED]
+- [[dot-test_from_dict_none_is_fail_closed()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[Decides allow  deny  require-approval for inbound A2A requests. Usage…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
 - [[_base_policy_engine()]] - `calls` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[engine()_1]] - `uses` [INFERRED]
+- [[engine()]] - `uses` [INFERRED]
 - [[test_a2a_integration.py]] - `imports` [EXTRACTED]
 - [[test_a2a_policy.py]] - `imports` [EXTRACTED]
 - [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
@@ -72,4 +72,4 @@ tags:
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `uses` [INFERRED]
 - [[test_unknown_peer_is_denied_by_default()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/A2APolicyEngine

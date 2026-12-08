@@ -1,20 +1,20 @@
 ---
 source_file: "skills/openclaw/model-usage/scripts/model_usage.py"
 type: "code"
-community: "Community 608"
+community: "model_usage.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_608
+  - community/model_usagepy
 ---
 
 # load_payload()
 
 ## Connections
-- [[Any_60]] - `references` [EXTRACTED]
-- [[main()_28]] - `calls` [EXTRACTED]
+- [[Any_75]] - `references` [EXTRACTED]
+- [[main()_32]] - `calls` [EXTRACTED]
 - [[model_usage.py]] - `contains` [EXTRACTED]
 - [[run_codexbar_cost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_608
+#graphify/code #graphify/EXTRACTED #community/model_usagepy

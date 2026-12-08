@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 254"
-location: "L177"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L175"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Infrastructure You Must Know
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FY26 Cost Reduction Context_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_254
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

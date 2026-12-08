@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Community 423"
+community: "Any"
 location: "L210"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/Any
 ---
 
 # Detect unusual patterns that might indicate rogue behavior. Args: tool_calls:…
 
 ## Connections
-- [[.anomaly_detection()]] - `rationale_for` [EXTRACTED]
+- [[dot-anomaly_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/Any

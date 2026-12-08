@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
+source_file: ".agents/skills/i-cr/README.md"
 type: "document"
-community: "Community 1004"
-location: "L12"
+community: "Code Review (CR)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1004
+  - community/Code_Review_CR
 ---
 
 # Purpose
 
 ## Connections
-- [[web_proxy.py_1]] - `contains` [EXTRACTED]
+- [[Code Review (CR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1004
+#graphify/document #graphify/EXTRACTED #community/Code_Review_CR

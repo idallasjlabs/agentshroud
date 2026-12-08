@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_runtime_engines.py"
+source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "patch"
-location: "L781"
+community: "TestSkillsReloadEndpoint"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/TestSkillsReloadEndpoint
 ---
 
 # .client()
 
 ## Connections
-- [[TestInstallerAPI]] - `method` [EXTRACTED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[Path_76]] - `references` [EXTRACTED]
+- [[TestClient]] - `references` [EXTRACTED]
+- [[TestSkillsReloadEndpoint]] - `method` [EXTRACTED]
+- [[fixture_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint

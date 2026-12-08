@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/differential_pii_detector.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "test_differential_pii_detector.py"
-location: "L279"
+community: "A2APolicyEngine"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/A2APolicyEngine
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[DifferentialPIIConfig]] - `method` [EXTRACTED]
+- [[A2APolicyConfig]] - `method` [EXTRACTED]
+- [[_norm()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

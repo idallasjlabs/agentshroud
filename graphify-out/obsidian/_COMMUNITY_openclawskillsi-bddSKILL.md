@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill bdd_4]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
+- [[Skill bdd_3]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
 - [[openclawskillsi-bddSKILL]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)

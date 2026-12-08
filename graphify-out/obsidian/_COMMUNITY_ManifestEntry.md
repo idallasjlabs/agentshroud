@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # ManifestEntry
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
 - [[dot-by_name()]] - code - gateway/skills/manifest.py
@@ -13,10 +13,11 @@ members: 11
 - [[dot-test_hash_changes_when_content_changes()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_hash_is_sha256_of_content()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[dot-to_dict()_4]] - code - gateway/skills/manifest.py
+- [[dot-to_dict()_2]] - code - gateway/skills/manifest.py
 - [[A single item in the skills manifest.]] - rationale - gateway/skills/manifest.py
 - [[Build a ManifestEntry by reading path from disk.]] - rationale - gateway/skills/manifest.py
 - [[ManifestEntry]] - code - gateway/skills/manifest.py
+- [[Path_8]] - code
 - [[TestManifestEntry]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[_sha256()]] - code - gateway/tests/test_skills_manifest_sync.py
 
@@ -28,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_dot-from_source]]
+- 14 edges to [[_COMMUNITY_dot-from_source]]
 
 ## Top bridge nodes
 - [[ManifestEntry]] - degree 7, connects to 1 community
 - [[dot-from_file()]] - degree 7, connects to 1 community
 - [[TestManifestEntry]] - degree 5, connects to 1 community
+- [[Path_8]] - degree 5, connects to 1 community
 - [[_sha256()]] - degree 4, connects to 1 community
-- [[dot-test_hash_is_sha256_of_content()]] - degree 4, connects to 1 community

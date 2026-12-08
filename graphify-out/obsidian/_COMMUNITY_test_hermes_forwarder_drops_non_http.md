@@ -11,10 +11,10 @@ members: 19
 - [[Hermes API forwarder must include an HTTP-method peek to drop non-HTTP…]] - rationale - gateway/tests/test_telegram_executor.py
 - [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - rationale - gateway/tests/test_telegram_executor.py
 - [[Regression guards for gateway lifespan startup fixes. Covers -…]] - rationale - gateway/tests/test_telegram_executor.py
-- [[__init__()_22]] - code - gateway/tests/test_telegram_executor.py
+- [[__init__()_19]] - code - gateway/tests/test_telegram_executor.py
 - [[_fake_open_connection()]] - code - gateway/tests/test_telegram_executor.py
 - [[_fake_reader_factory()]] - code - gateway/tests/test_telegram_executor.py
-- [[asyncio_85]] - code
+- [[asyncio_74]] - code
 - [[close()_3]] - code - gateway/tests/test_telegram_executor.py
 - [[close()_4]] - code - gateway/tests/test_telegram_executor.py
 - [[drain()]] - code - gateway/tests/test_telegram_executor.py

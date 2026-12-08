@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 26"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/chatbot/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[engine()_1]] - `references` [EXTRACTED]
+- [[app()_1]] - `references` [EXTRACTED]
+- [[client()_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

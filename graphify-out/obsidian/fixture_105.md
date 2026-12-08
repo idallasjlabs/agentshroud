@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/A2AProxy
 ---
 
 # fixture
 
 ## Connections
-- [[router()_2]] - `references` [EXTRACTED]
-- [[router_config()]] - `references` [EXTRACTED]
+- [[forwarder()_1]] - `references` [EXTRACTED]
+- [[proxy()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

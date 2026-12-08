@@ -13,7 +13,7 @@ members: 7
 - [[Core Behaviors_2]] - document - docker/config/hermes/SOUL.md
 - [[Owner_2]] - document - docker/config/hermes/SOUL.md
 - [[Remote Hosts (SSH via gateway)_2]] - document - docker/config/hermes/SOUL.md
-- [[Trademark Notice_3]] - document - docker/config/hermes/SOUL.md
+- [[Trademark Notice_2]] - document - docker/config/hermes/SOUL.md
 - [[Your Role_2]] - document - docker/config/hermes/SOUL.md
 
 ## Live Query (requires Dataview plugin)

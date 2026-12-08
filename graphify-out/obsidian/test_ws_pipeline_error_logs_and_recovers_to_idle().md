@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 29"
+community: "test_voice_gateway.py"
 location: "L1751"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_29
+  - graphify/EXTRACTED
+  - community/test_voice_gatewaypy
 ---
 
 # test_ws_pipeline_error_logs_and_recovers_to_idle()
@@ -17,4 +17,4 @@ tags:
 - [[_failing_transcribe()]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

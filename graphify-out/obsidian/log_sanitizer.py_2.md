@@ -1,21 +1,25 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
-type: "code"
-community: "Community 78"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
+type: "document"
+community: "log_sanitizer.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/log_sanitizerpy
 ---
 
 # log_sanitizer.py
 
 ## Connections
-- [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - `rationale_for` [EXTRACTED]
-- [[LogSanitizer]] - `contains` [EXTRACTED]
-- [[install_log_sanitizer()]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[test_log_sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_30]] - `contains` [EXTRACTED]
+- [[Function Details_50]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_53]] - `contains` [EXTRACTED]
+- [[Pattern Taxonomy]] - `contains` [EXTRACTED]
+- [[Purpose_187]] - `contains` [EXTRACTED]
+- [[Related_57]] - `contains` [EXTRACTED]
+- [[Responsibilities_57]] - `contains` [EXTRACTED]
+- [[Threat Model_28]] - `contains` [EXTRACTED]
+- [[log_sanitizer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Network Topology.md"
 type: "document"
-community: "Community 1355"
+community: "Network Topology"
 location: "L70"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1355
+  - community/Network_Topology
 ---
 
 # Hostname Resolution
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Network Topology_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1355
+#graphify/document #graphify/EXTRACTED #community/Network_Topology

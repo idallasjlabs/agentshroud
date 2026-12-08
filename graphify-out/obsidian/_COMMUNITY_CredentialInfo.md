@@ -1,16 +1,15 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # CredentialInfo
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[dot-age_days()]] - code - gateway/security/key_rotation.py
 - [[dot-is_in_grace_period()]] - code - gateway/security/key_rotation.py
-- [[dot-register_credential()]] - code - gateway/security/key_rotation.py
 - [[dot-should_rotate()]] - code - gateway/security/key_rotation.py
 - [[dot-should_warn()]] - code - gateway/security/key_rotation.py
 - [[dot-test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
@@ -20,7 +19,6 @@ members: 23
 - [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
 - [[CredentialInfo]] - code - gateway/security/key_rotation.py
 - [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
-- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
 - [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test credential information tracking.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
@@ -30,7 +28,6 @@ members: 23
 - [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
-- [[datetime_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,15 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_test_key_rotation.py]]
+- 8 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 5 edges to [[_COMMUNITY_TestKeyRotationManager]]
-- 4 edges to [[_COMMUNITY_asyncio_3]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 2 edges to [[_COMMUNITY_TestKeyRotationWorkflow]]
+- 4 edges to [[_COMMUNITY_test_key_rotation.py]]
+- 3 edges to [[_COMMUNITY_asyncio_2]]
+- 1 edge to [[_COMMUNITY_KeyRotationManager]]
 
 ## Top bridge nodes
-- [[CredentialInfo]] - degree 25, connects to 4 communities
-- [[TestCredentialInfo]] - degree 8, connects to 1 community
-- [[dot-register_credential()]] - degree 5, connects to 1 community
+- [[CredentialInfo]] - degree 25, connects to 5 communities
+- [[TestCredentialInfo]] - degree 8, connects to 2 communities
 - [[dot-test_should_rotate()]] - degree 4, connects to 1 community
 - [[dot-test_should_warn()]] - degree 4, connects to 1 community
+- [[dot-should_rotate()]] - degree 3, connects to 1 community

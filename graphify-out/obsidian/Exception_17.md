@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1159"
+community: "test_resource_guard_limits.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1159
+  - community/test_resource_guard_limitspy
 ---
 
 # Exception
 
 ## Connections
-- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1159
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

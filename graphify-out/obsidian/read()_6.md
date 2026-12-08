@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 461"
-location: "L525"
+community: "asyncio"
+location: "L8792"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_461
+  - community/asyncio
 ---
 
 # read()
 
 ## Connections
-- [[.test_short_text_passes_through_unchanged()]] - `contains` [EXTRACTED]
+- [[dot-test_forward_file_download_aborts_at_size_limit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_461
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sec-defense/SKILL.md"
+source_file: ".agents/agents/sec-defense.md"
 type: "document"
-community: "Community 835"
-location: "L20"
+community: "AgentShroud Blue Team Security Auditor"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_835
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Heat Map Legend
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Methodology_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_835
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

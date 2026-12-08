@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "rationale"
-community: "Community 18"
+community: "AgentTarget"
 location: "L97"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/AgentTarget
 ---
 
 # Verify that the resolved target.name is used as agent_id in pipeline calls.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAgentIdPropagatedFromTarget]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_18
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

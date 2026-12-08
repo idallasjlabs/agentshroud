@@ -32,7 +32,7 @@ members: 27
 - [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - document - docs/papers/agentshroud-whitepaper.md
 - [[Architecture Overview_3]] - document - docs/api/integration-guide.md
 - [[Completed Phases]] - document - docs/papers/agentshroud-whitepaper.md
-- [[Executive Summary_7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Executive Summary_8]] - document - docs/papers/agentshroud-whitepaper.md
 - [[Future Phases (Planned)]] - document - docs/papers/agentshroud-whitepaper.md
 - [[agentshroud-whitepaper]] - document - docs/papers/agentshroud-whitepaper.md
 
@@ -45,13 +45,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_4. Compliance & Standards Alignment]]
+- 1 edge to [[_COMMUNITY_9. Deep Security Hardening (v0.9.0)]]
+- 1 edge to [[_COMMUNITY_OpenSCAP]]
+- 1 edge to [[_COMMUNITY_4. Defense-in-Depth Container Security]]
 - 1 edge to [[_COMMUNITY_1. The Problem Unsecured AI Agents]]
 - 1 edge to [[_COMMUNITY_6. Competitive Landscape]]
-- 1 edge to [[_COMMUNITY_OpenSCAP]]
 - 1 edge to [[_COMMUNITY_Local LLM Support — Implementation Review]]
 - 1 edge to [[_COMMUNITY_3. Security Controls]]
-- 1 edge to [[_COMMUNITY_4. Defense-in-Depth Container Security]]
-- 1 edge to [[_COMMUNITY_9. Deep Security Hardening (v0.9.0)]]
 - 1 edge to [[_COMMUNITY_10. Security Supply Chain Analysis]]
 
 ## Top bridge nodes

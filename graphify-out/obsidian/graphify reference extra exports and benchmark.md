@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/references/exports.md"
+source_file: "docker/config/openclaw/skills/graphify/references/exports.md"
 type: "document"
-community: "Community 449"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_449
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # graphify reference: extra exports and benchmark
@@ -18,7 +18,7 @@ tags:
 - [[Step 7c - GraphML export (only if --graphml flag)]] - `contains` [EXTRACTED]
 - [[Step 7d - MCP server (only if --mcp flag)]] - `contains` [EXTRACTED]
 - [[Step 8 - Token reduction benchmark (only if total_words  5000)]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesexports]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
+- [[openclawskillsgraphifyreferencesexports]] - `contains` [EXTRACTED]
+- [[openclawskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_449
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

@@ -12,10 +12,10 @@ tags:
 # .opencode/agents/sav.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
-- [[Crash Recovery_1]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
+- [[Crash Recovery]] - `references` [EXTRACTED]
 - [[Data Flow]] - `references` [EXTRACTED]
-- [[Error Index]] - `references` [EXTRACTED]
+- [[Error Index_1]] - `references` [EXTRACTED]
 - [[Startup Sequence_1]] - `references` [EXTRACTED]
 - [[System Audit Vault (Obsidian)_7]] - `contains` [EXTRACTED]
 

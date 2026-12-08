@@ -19,7 +19,7 @@ members: 12
 - [[Generate and store a canary for this session. Args session_id Unique session…]] - rationale - gateway/security/output_canary.py
 - [[Main Output Canary System for detecting prompt leakage. This system generates…]] - rationale - gateway/security/output_canary.py
 - [[OutputCanary]] - code - gateway/security/output_canary.py
-- [[Pattern_3]] - code
+- [[Pattern]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +30,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_CanaryConfig]]
-- 3 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 3 edges to [[_COMMUNITY_dot-_scan_for_canary]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_output_canary.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_FileSandbox]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 1 edge to [[_COMMUNITY_TestOutputCanary]]
 
 ## Top bridge nodes
-- [[OutputCanary]] - degree 21, connects to 7 communities
+- [[OutputCanary]] - degree 21, connects to 8 communities
 - [[dot-test_output_canary_instantiates()]] - degree 2, connects to 1 community

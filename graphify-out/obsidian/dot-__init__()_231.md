@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_a2a_integration.py"
+source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "A2APeerTestDouble"
-location: "L55"
+community: "test_security_audit.py"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APeerTestDouble
+  - community/test_security_auditpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APeerTestDouble]] - `method` [EXTRACTED]
+- [[dot-_init_db()_2]] - `calls` [EXTRACTED]
+- [[DriftDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 583"
+community: "_make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_583
+  - community/_make_proxy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_missing_expected_metric_exits_nonzero()]] - `references` [EXTRACTED]
+- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - `references` [EXTRACTED]
+- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_583
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

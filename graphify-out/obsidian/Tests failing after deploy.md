@@ -1,17 +1,17 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "Community 658"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
 location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_658
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # Tests failing after deploy
 
 ## Connections
-- [[Troubleshooting_54]] - `contains` [EXTRACTED]
+- [[Troubleshooting_59]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_658
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

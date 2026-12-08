@@ -1,26 +1,24 @@
 ---
-source_file: "gateway/security/oauth_security.py"
-type: "code"
-community: "Community 105"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/oauth_security.py.md"
+type: "document"
+community: "Function Details"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Function_Details
 ---
 
 # oauth_security.py
 
 ## Connections
-- [[ConfusedDeputyError]] - `contains` [EXTRACTED]
-- [[OAuth Security Module - Prevents confused deputy attacks on MCP OAuth proxy…]] - `rationale_for` [EXTRACTED]
-- [[OAuthError]] - `contains` [EXTRACTED]
-- [[OAuthRequest]] - `contains` [EXTRACTED]
-- [[OAuthSecurityValidator]] - `contains` [EXTRACTED]
-- [[PKCEViolation]] - `contains` [EXTRACTED]
-- [[RedirectMismatch]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
-- [[test_oauth_security.py]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_13]] - `contains` [EXTRACTED]
+- [[Function Details_21]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_24]] - `contains` [EXTRACTED]
+- [[Purpose_144]] - `contains` [EXTRACTED]
+- [[Related_28]] - `contains` [EXTRACTED]
+- [[Responsibilities_28]] - `contains` [EXTRACTED]
+- [[Threat Model_15]] - `contains` [EXTRACTED]
+- [[oauth_security.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/document #graphify/EXTRACTED #community/Function_Details

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-icloud/scripts/calendar.js"
 type: "code"
-community: "Community 1208"
+community: "hermes/skills/i-icloud/scripts/calendar.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1208
+  - community/hermes/skills/i-icloud/scripts/calendarjs
 ---
 
 # createEvent()
@@ -15,4 +15,4 @@ tags:
 - [[hermesskillsi-icloudscriptscalendar.js]] - `contains` [EXTRACTED]
 - [[makeRequest()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1208
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-icloud/scripts/calendarjs

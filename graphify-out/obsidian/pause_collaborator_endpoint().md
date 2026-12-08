@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 8"
+community: "soc/router.py"
 location: "L942"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # pause_collaborator_endpoint()
@@ -18,7 +18,7 @@ tags:
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
 - [[pause_collaborator()]] - `calls` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
+- [[post_9]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

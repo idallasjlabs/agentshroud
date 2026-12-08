@@ -1,22 +1,17 @@
 ---
-source_file: "skills/openclaw/canvas/SKILL.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 446"
-location: "L86"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L364"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_446
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Workflow
 
 ## Connections
-- [[1. Create HTML content]] - `contains` [EXTRACTED]
-- [[2. Find your canvas host URL]] - `contains` [EXTRACTED]
-- [[3. Find connected nodes]] - `contains` [EXTRACTED]
-- [[4. Present content]] - `contains` [EXTRACTED]
-- [[5. Navigate, snapshot, or hide]] - `contains` [EXTRACTED]
-- [[Canvas Skill]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_446
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

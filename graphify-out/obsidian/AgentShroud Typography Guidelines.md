@@ -1,12 +1,12 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "document"
-community: "Community 985"
+community: "AgentShroud Typography Guidelines"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_985
+  - community/AgentShroud_Typography_Guidelines
 ---
 
 # AgentShroud Typography Guidelines
@@ -19,6 +19,6 @@ tags:
 - [[Platform-Specific]] - `contains` [EXTRACTED]
 - [[Type Scale]] - `contains` [EXTRACTED]
 - [[Usage Guidelines_3]] - `contains` [EXTRACTED]
-- [[typography]] - `contains` [EXTRACTED]
+- [[typography_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_985
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines

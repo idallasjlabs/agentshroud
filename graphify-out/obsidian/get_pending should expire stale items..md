@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "rationale"
-community: "Community 0"
+community: "ApprovalRequest"
 location: "L115"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ApprovalRequest
 ---
 
 # get_pending should expire stale items.
 
 ## Connections
-- [[.test_get_pending_expires_stale()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_get_pending_expires_stale()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

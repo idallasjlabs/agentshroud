@@ -1,19 +1,18 @@
 ---
-source_file: "docs/project/legal/TRADEMARK.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Community 1283"
-location: "L1"
+community: "AgentShroud™ Brand Guidelines"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1283
+  - community/AgentShroud_Brand_Guidelines
 ---
 
-# TRADEMARK.md
+# Trademark
 
 ## Connections
-- [[BRAND]] - `references` [EXTRACTED]
-- [[CONTRIBUTING]] - `references` [EXTRACTED]
-- [[Trademark Notice_2]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Security Policy]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1283
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

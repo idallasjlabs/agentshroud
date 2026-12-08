@@ -12,7 +12,7 @@ tags:
 # .tail()
 
 ## Connections
-- [[Any_82]] - `references` [EXTRACTED]
+- [[Any_56]] - `references` [EXTRACTED]
 - [[LogBuffer]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

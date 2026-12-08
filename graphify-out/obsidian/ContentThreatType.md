@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 1399"
+community: "middleware.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1399
+  - community/middlewarepy
 ---
 
 # ContentThreatType
 
 ## Connections
-- [[Enum_12]] - `inherits` [EXTRACTED]
+- [[Enum_25]] - `inherits` [EXTRACTED]
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[Types of content threats detected in memory files.]] - `rationale_for` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1399
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestDlpFloor]] - `method` [EXTRACTED]
 - [[_variant()]] - `calls` [EXTRACTED]
-- [[_write()_2]] - `calls` [EXTRACTED]
+- [[_write()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_write

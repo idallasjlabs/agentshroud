@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 111"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/GroupRoleResolver
 ---
 
 # str
 
 ## Connections
-- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

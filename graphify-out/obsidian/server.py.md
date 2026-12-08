@@ -1,19 +1,19 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 167"
+community: "server.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/serverpy
 ---
 
 # server.py
 
 ## Connections
-- [[Enum_1]] - `imports_from` [EXTRACTED]
-- [[FastAPI]] - `imports_from` [EXTRACTED]
+- [[Enum_14]] - `imports_from` [EXTRACTED]
+- [[FastAPI_2]] - `imports_from` [EXTRACTED]
 - [[Voice Gateway — FastAPI app exposing GET health and WebSocket voice. Per-…]] - `rationale_for` [EXTRACTED]
 - [[_State]] - `contains` [EXTRACTED]
 - [[__main__.py]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[voice_endpoint()]] - `contains` [EXTRACTED]
 - [[voice_gateway__init__.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/serverpy

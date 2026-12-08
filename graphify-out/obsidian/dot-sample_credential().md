@@ -15,6 +15,6 @@ tags:
 - [[Create a sample credential for testing.]] - `rationale_for` [EXTRACTED]
 - [[CredentialInfo]] - `calls` [EXTRACTED]
 - [[TestKeyRotationManager]] - `method` [EXTRACTED]
-- [[fixture_135]] - `references` [EXTRACTED]
+- [[fixture_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager

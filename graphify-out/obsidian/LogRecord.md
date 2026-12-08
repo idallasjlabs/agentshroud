@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/ingest_api/mainpy
 ---
 
 # LogRecord
 
 ## Connections
-- [[.filter()]] - `references` [EXTRACTED]
+- [[dot-emit()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

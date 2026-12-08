@@ -1,18 +1,19 @@
 ---
-source_file: "docs/architecture/WORKSPACE_USAGE.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 169"
-location: "L17"
+community: "AgentShroud Security Architecture"
+location: "L528"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Quick Reference
 
 ## Connections
-- [[OpenClaw Workspace Usage Guide]] - `contains` [EXTRACTED]
-- [[Using the Helper Script]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
+- [[Emergency Procedures]] - `contains` [EXTRACTED]
+- [[Security Checklist_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

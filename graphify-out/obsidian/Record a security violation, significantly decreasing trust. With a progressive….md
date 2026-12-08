@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 518"
+community: "TrustManager"
 location: "L227"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/TrustManager
 ---
 
 # Record a security violation, significantly decreasing trust. With a progressive…
 
 ## Connections
-- [[.record_violation()]] - `rationale_for` [EXTRACTED]
+- [[dot-record_violation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 124"
+community: "mock_stream"
 location: "L1204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/mock_stream
 ---
 
 # test_call_agent_stream_posts_to_forward_stream_endpoint()
 
 ## Connections
 - [[_call_agent_stream must POST to forwardstream with streamtrue, not the old…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_50]] - `references` [EXTRACTED]
+- [[asyncio_45]] - `references` [EXTRACTED]
 - [[mock_stream()_5]] - `contains` [EXTRACTED]
-- [[mock_stream()_12]] - `indirect_call` [INFERRED]
+- [[mock_stream()_8]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/mock_stream

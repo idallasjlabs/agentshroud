@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-report-retention.sh"
 type: "code"
-community: "Community 1979"
+community: "security-report-retention.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1979
+  - community/security-report-retentionsh
 ---
 
 # security-report-retention.sh
@@ -15,4 +15,4 @@ tags:
 - [[log()_10]] - `defines` [EXTRACTED]
 - [[security-report-retention.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1979
+#graphify/code #graphify/EXTRACTED #community/security-report-retentionsh

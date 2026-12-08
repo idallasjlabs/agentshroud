@@ -1,14 +1,14 @@
 ---
 type: community
-members: 77
+members: 76
 ---
 
 # deep_security_test
 
-**Members:** 77 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[dot-__init__()_20]] - code - gateway/security/env_guard.py
+- [[dot-__init__()_203]] - code - gateway/security/env_guard.py
 - [[dot-_contains_env_access_patterns()]] - code - gateway/security/env_guard.py
 - [[dot-_looks_like_credential()]] - code - gateway/security/env_guard.py
 - [[dot-_make_record()]] - code - gateway/tests/test_security_audit.py
@@ -24,7 +24,7 @@ members: 77
 - [[dot-test_aws_key_redaction_via_pattern()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_credit_card_in_logs()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_dns_tunneling_detection()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_env_guard_command_check()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_env_guard_detects_data_access()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_env_guard_monitoring()]] - code - gateway/tests/test_security_audit.py
@@ -35,8 +35,8 @@ members: 77
 - [[dot-test_jwt_redaction()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_natural_language_question_is_allowed()]] - code - gateway/tests/test_round2_hardening.py
 - [[dot-test_ssn_redaction_in_logs()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_unparseable_text_is_allowed()]] - code - gateway/tests/test_round2_hardening.py
-- [[Any_11]] - code
+- [[dot-test_unparseable_text_is_allowed()_1]] - code - gateway/tests/test_round2_hardening.py
+- [[Any_77]] - code
 - [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
 - [[Check if command contains patterns that could access environment.]] - rationale - gateway/security/env_guard.py
 - [[Check if command execution should be blocked to prevent environment leakage.…]] - rationale - gateway/security/env_guard.py
@@ -79,7 +79,6 @@ members: 77
 - [[t_git()]] - code - gateway/ingest_api/main.py
 - [[t_hardening()]] - code - gateway/ingest_api/main.py
 - [[t_keyvault()]] - code - gateway/ingest_api/main.py
-- [[t_metadata()]] - code - gateway/ingest_api/main.py
 - [[t_op()]] - code - gateway/ingest_api/main.py
 - [[t_prompt()]] - code - gateway/ingest_api/main.py
 - [[t_trivy()]] - code - gateway/ingest_api/main.py
@@ -96,23 +95,24 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_FileSandbox]]
 - 6 edges to [[_COMMUNITY_GitGuard]]
-- 5 edges to [[_COMMUNITY_ResourceGuard]]
 - 5 edges to [[_COMMUNITY_LogSanitizer]]
+- 4 edges to [[_COMMUNITY_web_proxy.py]]
 - 4 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 4 edges to [[_COMMUNITY_PromptGuard]]
-- 4 edges to [[_COMMUNITY_DNSFilterConfig]]
-- 3 edges to [[_COMMUNITY_env_guard.py]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 2 edges to [[_COMMUNITY_test_env_guard_class.py]]
-- 2 edges to [[_COMMUNITY_EgressEvent]]
-- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 2 edges to [[_COMMUNITY_TokenValidator]]
-- 2 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_MetadataGuard]]
+- 4 edges to [[_COMMUNITY_test_security_audit.py]]
+- 3 edges to [[_COMMUNITY_ResourceGuard]]
+- 3 edges to [[_COMMUNITY_check_command]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_EgressEvent]]
+- 2 edges to [[_COMMUNITY_TokenValidator]]
 - 2 edges to [[_COMMUNITY_SessionManager]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_PromptGuard]]
+- 2 edges to [[_COMMUNITY_MetadataGuard]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_test_env_guard_class.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
 - [[deep_security_test()]] - degree 48, connects to 14 communities

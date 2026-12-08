@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "Community 71"
+community: "MiddlewareManager"
 location: "L482"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/MiddlewareManager
 ---
 
 # Return the name of a failed critical guard, or None if all healthy. Uses…
 
 ## Connections
-- [[._critical_guard_failure()]] - `rationale_for` [EXTRACTED]
+- [[dot-_critical_guard_failure()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_71
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Normal messages should pass.]] - `rationale_for` [EXTRACTED]
-- [[TestPromptGuard_1]] - `method` [EXTRACTED]
+- [[TestPromptGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

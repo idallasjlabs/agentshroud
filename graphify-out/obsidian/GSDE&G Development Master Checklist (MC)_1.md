@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-mc/README.md"
+source_file: ".agents/skills/i-mc/README.md"
 type: "document"
-community: "Community 1670"
+community: "GSDE&G Development Master Checklist (MC)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1670
+  - community/GSDEG_Development_Master_Checklist_MC
 ---
 
 # GSDE&G Development Master Checklist (MC)
 
 ## Connections
-- [[Purpose_120]] - `contains` [EXTRACTED]
-- [[Related Skills_50]] - `contains` [EXTRACTED]
-- [[Usage_60]] - `contains` [EXTRACTED]
-- [[hermesskillsi-mcREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-mcREADME]] - `contains` [EXTRACTED]
+- [[Purpose_55]] - `contains` [EXTRACTED]
+- [[Related Skills_19]] - `contains` [EXTRACTED]
+- [[Usage_27]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1670
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

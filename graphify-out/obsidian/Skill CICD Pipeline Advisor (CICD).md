@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/openclaw/skills/i-cicd/SKILL.md"
+source_file: ".agents/agents/i-cicd.md"
 type: "document"
-community: "Community 1464"
-location: "L5"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1464
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Skill: CI/CD Pipeline Advisor (CICD)
 
 ## Connections
+- [[dot-agentsagentsi-cicd]] - `contains` [EXTRACTED]
 - [[Deployment Matrix  (Direct to Prod)]] - `contains` [EXTRACTED]
 - [[GitHub Actions Best Practices]] - `contains` [EXTRACTED]
 - [[Quality Gates  (execution order)]] - `contains` [EXTRACTED]
 - [[Review Flags  (block the merge)]] - `contains` [EXTRACTED]
-- [[Role_18]] - `contains` [EXTRACTED]
-- [[openclawskillsi-cicdSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[Role_92]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1464
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

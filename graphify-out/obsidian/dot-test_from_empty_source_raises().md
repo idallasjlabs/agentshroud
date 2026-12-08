@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-from_source()]] - `calls` [EXTRACTED]
 - [[An empty source directory must raise ValueError.]] - `rationale_for` [EXTRACTED]
-- [[Path_74]] - `references` [EXTRACTED]
+- [[Path_76]] - `references` [EXTRACTED]
 - [[TestSkillsManifest]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/from_source

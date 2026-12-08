@@ -1,17 +1,17 @@
 ---
 source_file: "chatbot/test_main.py"
 type: "rationale"
-community: "Community 63"
+community: "chatbot/main.py"
 location: "L167"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/chatbot/mainpy
 ---
 
 # OpenAI AuthenticationError returns 503 without leaking the key.
 
 ## Connections
-- [[.test_openai_auth_error_returns_503()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_openai_auth_error_returns_503()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_63
+#graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy

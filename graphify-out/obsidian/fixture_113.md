@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 360"
+community: "run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_360
+  - community/run
 ---
 
 # fixture
 
 ## Connections
-- [[.store()_1]] - `references` [EXTRACTED]
-- [[.store_dir()]] - `references` [EXTRACTED]
+- [[dot-xml_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_360
+#graphify/code #graphify/EXTRACTED #community/run

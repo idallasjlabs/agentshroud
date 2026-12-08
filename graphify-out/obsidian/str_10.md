@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/A2APolicyEngine
 ---
 
 # str
 
 ## Connections
-- [[SubagentEventType]] - `inherits` [EXTRACTED]
+- [[A2AMethod]] - `inherits` [EXTRACTED]
+- [[A2APolicyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 39"
+community: "EgressFilter"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/EgressFilter
 ---
 
 # Record a time-limited interactive approval for a domain. Called by the Telegram…
 
 ## Connections
-- [[.grant_timed_approval()]] - `rationale_for` [EXTRACTED]
+- [[dot-grant_timed_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_39
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

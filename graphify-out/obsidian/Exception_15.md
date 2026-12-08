@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 344"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/EdgeStore
 ---
 
 # Exception
 
 ## Connections
-- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
+- [[OAuthFailure]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

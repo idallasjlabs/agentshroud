@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "Community 125"
+community: "test_voice_latency_guard.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/test_voice_latency_guardpy
 ---
 
 # test_voice_latency_guard.py
@@ -33,4 +33,4 @@ tags:
 - [[test_voice_forward_metadata_module_default_is_off()]] - `contains` [EXTRACTED]
 - [[test_voice_forward_metadata_on_sets_no_memory_tag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

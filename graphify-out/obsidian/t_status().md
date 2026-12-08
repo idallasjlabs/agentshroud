@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/lib.sh"
 type: "code"
-community: "Community 1051"
+community: "lib.sh"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1051
+  - community/libsh
 ---
 
 # t_status()
@@ -15,4 +15,4 @@ tags:
 - [[lib.sh]] - `defines` [EXTRACTED]
 - [[t_finish()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1051
+#graphify/code #graphify/EXTRACTED #community/libsh

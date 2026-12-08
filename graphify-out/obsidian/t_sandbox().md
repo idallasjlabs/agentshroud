@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 30"
+community: "FileSandbox"
 location: "L3423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/FileSandbox
 ---
 
 # t_sandbox()
@@ -16,4 +16,4 @@ tags:
 - [[FileSandboxConfig]] - `calls` [EXTRACTED]
 - [[deep_security_test()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

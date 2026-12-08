@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "rationale"
-community: "Community 620"
+community: "FalcoAlertWatcher"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_620
+  - community/FalcoAlertWatcher
 ---
 
 # Tests for FalcoAlertWatcher — enforcement bridge from Falco alerts to…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_falco_watcher.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_620
+#graphify/rationale #graphify/EXTRACTED #community/FalcoAlertWatcher

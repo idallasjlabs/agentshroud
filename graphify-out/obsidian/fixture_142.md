@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 430"
+community: "HTTPForwarder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/HTTPForwarder
 ---
 
 # fixture
 
 ## Connections
-- [[test_double_peer()]] - `references` [EXTRACTED]
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[canary_pipeline()]] - `references` [EXTRACTED]
+- [[healthy_forwarder()]] - `references` [EXTRACTED]
+- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/HTTPForwarder

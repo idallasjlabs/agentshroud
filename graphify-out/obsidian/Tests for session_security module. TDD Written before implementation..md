@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "rationale"
-community: "Community 517"
+community: "SessionManager"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_517
+  - community/SessionManager
 ---
 
 # Tests for session_security module. TDD: Written before implementation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_session_security.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_517
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

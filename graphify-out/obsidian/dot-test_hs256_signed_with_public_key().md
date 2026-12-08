@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "TestRejected"
+community: "EdgeStore"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestRejected
+  - community/EdgeStore
 ---
 
 # .test_hs256_signed_with_public_key()
@@ -16,4 +16,4 @@ tags:
 - [[TestRejected]] - `method` [EXTRACTED]
 - [[verify_signature_only()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestRejected
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "KillSwitchError"
-location: "L117"
+community: "test_soc_edge.py"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/test_soc_edgepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_65]] - `calls` [EXTRACTED]
-- [[KillSwitchError]] - `method` [EXTRACTED]
+- [[_Window]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

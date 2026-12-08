@@ -1,16 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_9]] - `references` [EXTRACTED]
+- [[dot-__init__()_125]] - `references` [EXTRACTED]
+- [[dot-_issue()]] - `references` [EXTRACTED]
+- [[dot-authorize()_1]] - `references` [EXTRACTED]
+- [[dot-consent_view()]] - `references` [EXTRACTED]
+- [[dot-exchange_authorization_code()_1]] - `references` [EXTRACTED]
+- [[dot-exchange_refresh_token()_1]] - `references` [EXTRACTED]
+- [[dot-get_client()_1]] - `references` [EXTRACTED]
+- [[dot-load_access_token()_1]] - `references` [EXTRACTED]
+- [[dot-load_authorization_code()_1]] - `references` [EXTRACTED]
+- [[dot-load_refresh_token()_1]] - `references` [EXTRACTED]
+- [[dot-register_client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

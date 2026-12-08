@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/start.sh"
 type: "code"
-community: "Community 257"
+community: "start.sh"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_257
+  - community/startsh
 ---
 
 # _telegram_send_photo()
@@ -16,4 +16,4 @@ tags:
 - [[start.sh]] - `defines` [EXTRACTED]
 - [[start.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_257
+#graphify/code #graphify/EXTRACTED #community/startsh

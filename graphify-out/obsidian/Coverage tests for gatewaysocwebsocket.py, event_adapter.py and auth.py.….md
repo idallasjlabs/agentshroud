@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "rationale"
-community: "Community 5"
+community: "test_soc_realtime_coverage.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/test_soc_realtime_coveragepy
 ---
 
 # Coverage tests for gateway/soc/websocket.py, event_adapter.py and auth.py.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_soc_realtime_coverage.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

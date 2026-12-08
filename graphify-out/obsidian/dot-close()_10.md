@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/approval_queue/store.py"
+source_file: "gateway/inbound_edge/service.py"
 type: "code"
 community: "EnhancedApprovalQueue"
-location: "L57"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .close()
 
 ## Connections
-- [[ApprovalStore]] - `method` [EXTRACTED]
-- [[Close the database connection.]] - `rationale_for` [EXTRACTED]
+- [[EdgeService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

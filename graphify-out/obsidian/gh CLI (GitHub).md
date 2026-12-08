@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/github/SKILL.md"
 type: "concept"
-community: "Community 1179"
+community: "gh-issues/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1179
+  - community/gh-issues/SKILLmd
 ---
 
 # gh CLI (GitHub)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[githubSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1179
+#graphify/concept #graphify/EXTRACTED #community/gh-issues/SKILLmd

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-session-prompt.md"
+source_file: ".github/agents/i-session-prompt.agent.md"
 type: "document"
-community: "Community 973"
-location: "L23"
+community: "Workflow: Survey → Draft → Inject → Confirm"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_973
+  - community/Workflow_Survey__Draft__Inject__Confirm
 ---
 
 # Workflow: Survey → Draft → Inject → Confirm
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 — Inject into All Three LLMs]] - `contains` [EXTRACTED]
 - [[Step 6 — Confirm]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_973
+#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

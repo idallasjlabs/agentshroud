@@ -12,7 +12,7 @@ tags:
 # .test_get_module_mode_with_override()
 
 ## Connections
-- [[SecurityConfig_3]] - `calls` [EXTRACTED]
+- [[SecurityConfig_4]] - `calls` [EXTRACTED]
 - [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `method` [EXTRACTED]
 - [[dict]] - `references` [EXTRACTED]

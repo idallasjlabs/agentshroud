@@ -8,11 +8,11 @@ members: 49
 **Members:** 49 nodes
 
 ## Members
-- [[dot-__init__()_23]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-__init__()_24]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-__init__()_16]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-__init__()_17]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-get_item()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-send_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-stop()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-stop()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-submit_tool_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_approved_decision_allows()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_async_egress_filter_deny_uses_rule_as_reason()]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -54,7 +54,7 @@ members: 49
 - [[TestExecuteToolCall]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestResultProcessingAndLifecycle]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestSanitizeAdminPrivateData]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[check_async()_28]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[check_async()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[make_proxy()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
@@ -68,8 +68,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 16 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 - 4 edges to [[_COMMUNITY_MCPToolCall]]
+- 3 edges to [[_COMMUNITY_asyncio_3]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_EgressAction]]
 - 1 edge to [[_COMMUNITY_MCPAuditTrail]]
 - 1 edge to [[_COMMUNITY_MCPInspector]]
 

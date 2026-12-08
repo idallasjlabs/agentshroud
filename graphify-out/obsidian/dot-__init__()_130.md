@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "services.py"
-location: "L218"
+community: "ScanResult"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicespy
+  - community/ScanResult
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_53]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `method` [EXTRACTED]
+- [[SkillGuard]] - `method` [EXTRACTED]
+- [[_Rule]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicespy
+#graphify/code #graphify/EXTRACTED #community/ScanResult

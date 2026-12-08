@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1016"
+community: "ContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1016
+  - community/ContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[._audit()]] - `references` [EXTRACTED]
-- [[.get_stats()]] - `references` [EXTRACTED]
-- [[.to_dict()]] - `references` [EXTRACTED]
+- [[dot-inspect()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1016
+#graphify/code #graphify/EXTRACTED #community/ContainerEngine

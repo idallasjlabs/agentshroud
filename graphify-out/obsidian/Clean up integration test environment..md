@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 343"
+community: "middleware.py"
 location: "L405"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/middlewarepy
 ---
 
 # Clean up integration test environment.
 
 ## Connections
-- [[.teardown_method()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-teardown_method()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_343
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

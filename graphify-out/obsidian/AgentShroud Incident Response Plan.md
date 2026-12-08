@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/incident-response.md"
 type: "document"
-community: "Community 357"
+community: "AgentShroud Incident Response Plan"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_357
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
 # AgentShroud Incident Response Plan
@@ -22,4 +22,4 @@ tags:
 - [[Post-Incident Activities]] - `contains` [EXTRACTED]
 - [[operationsincident-response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_357
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan

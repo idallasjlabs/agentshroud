@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Community 587"
+community: "MultiHostResult"
 location: "L153"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_587
+  - community/MultiHostResult
 ---
 
 # Render an aligned PASS/FAIL table plus a totals line.
 
 ## Connections
-- [[.render_summary()]] - `rationale_for` [EXTRACTED]
+- [[dot-render_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_587
+#graphify/rationale #graphify/EXTRACTED #community/MultiHostResult

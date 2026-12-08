@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "Community 1"
+community: "Request"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Request
 ---
 
 # limit_request_body rejects chunked bodies over 1MB with 413.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_limit_request_body_chunked_body_over_limit_rejected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/Request

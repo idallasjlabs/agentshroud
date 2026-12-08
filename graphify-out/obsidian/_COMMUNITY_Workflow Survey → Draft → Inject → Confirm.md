@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-agentsagentsi-session-prompt]] - document - .agents/agents/i-session-prompt.md
-- [[Re-injection Command (for reference)]] - document - .agents/agents/i-session-prompt.md
-- [[Role_35]] - document - .agents/agents/i-session-prompt.md
-- [[Rules]] - document - .agents/agents/i-session-prompt.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)]] - document - .agents/agents/i-session-prompt.md
-- [[Step 1 — Survey the Repo]] - document - .agents/agents/i-session-prompt.md
-- [[Step 2 — Answer Six Questions]] - document - .agents/agents/i-session-prompt.md
-- [[Step 3 — Write SESSION_PROMPT]] - document - .agents/agents/i-session-prompt.md
-- [[Step 4 — Write the File]] - document - .agents/agents/i-session-prompt.md
-- [[Step 5 — Inject into All Three LLMs]] - document - .agents/agents/i-session-prompt.md
-- [[Step 6 — Confirm]] - document - .agents/agents/i-session-prompt.md
-- [[Trigger_1]] - document - .agents/agents/i-session-prompt.md
-- [[Workflow Survey → Draft → Inject → Confirm]] - document - .agents/agents/i-session-prompt.md
+- [[Re-injection Command (for reference)]] - document - .github/agents/i-session-prompt.agent.md
+- [[Role_2]] - document - .github/agents/i-session-prompt.agent.md
+- [[Rules]] - document - .github/agents/i-session-prompt.agent.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 1 — Survey the Repo]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 2 — Answer Six Questions]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 3 — Write SESSION_PROMPT]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 4 — Write the File]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 5 — Inject into All Three LLMs]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 6 — Confirm]] - document - .github/agents/i-session-prompt.agent.md
+- [[Trigger]] - document - .github/agents/i-session-prompt.agent.md
+- [[Workflow Survey → Draft → Inject → Confirm]] - document - .github/agents/i-session-prompt.agent.md
+- [[i-session-prompt.agent]] - document - .github/agents/i-session-prompt.agent.md
 
 ## Live Query (requires Dataview plugin)
 

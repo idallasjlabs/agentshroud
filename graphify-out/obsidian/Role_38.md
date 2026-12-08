@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-session-prompt.md"
+source_file: ".github/agents/i-mcpm.agent.md"
 type: "document"
-community: "Community 988"
-location: "L10"
+community: "Available MCP Servers"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_988
+  - community/Available_MCP_Servers
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_1]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_988
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

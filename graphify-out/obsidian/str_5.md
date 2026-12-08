@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1093"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1093
+  - community/test_e2e_proxypy
 ---
 
 # str
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1093
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Already-triaged entries are somebody's assessed verdict — a version bump…]] - `rationale_for` [EXTRACTED]
 - [[TestPlanRemediation]] - `method` [EXTRACTED]
-- [[_entry()_1]] - `calls` [EXTRACTED]
+- [[_entry()]] - `calls` [EXTRACTED]
 - [[plan_remediation()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/plan_remediation

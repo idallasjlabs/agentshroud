@@ -1,17 +1,18 @@
 ---
-source_file: "docs/papers/agentshroud-whitepaper.md"
+source_file: "docs/security/cve-mitigation-matrix.md"
 type: "document"
-community: "Community 371"
-location: "L10"
+community: "AgentShroud™ CVE Mitigation Matrix"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_371
+  - community/AgentShroud_CVE_Mitigation_Matrix
 ---
 
 # Executive Summary
 
 ## Connections
-- [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - `contains` [EXTRACTED]
+- [[AgentShroud™ CVE Mitigation Matrix]] - `contains` [EXTRACTED]
+- [[Application CVEs (OpenClaw  Hermes)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_371
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "Community 135"
+community: "test_security_audit.py"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/test_security_auditpy
 ---
 
 # Remove expired entries from seen IDs cache. Returns: Number of entries removed.
 
 ## Connections
-- [[.cleanup_seen()]] - `rationale_for` [EXTRACTED]
+- [[dot-cleanup_seen()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_135
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

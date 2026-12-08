@@ -24,9 +24,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY__make_sanitizer]]
-- 2 edges to [[_COMMUNITY_asyncio_5]]
+- 2 edges to [[_COMMUNITY_asyncio_7]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
 - [[TestOwnerMirrorCoalescing]] - degree 5, connects to 2 communities

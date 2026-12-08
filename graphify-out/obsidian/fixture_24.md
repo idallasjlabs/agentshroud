@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 230"
+community: "TestKeyRotationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/TestKeyRotationManager
 ---
 
 # fixture
 
 ## Connections
-- [[config()_1]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[dot-manager()]] - `references` [EXTRACTED]
+- [[dot-sample_credential()]] - `references` [EXTRACTED]
+- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager

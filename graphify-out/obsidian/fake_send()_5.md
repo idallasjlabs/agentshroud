@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 12"
-location: "L9302"
+community: "._make_proxy"
+location: "L7667"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/_make_proxy
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_dm_hello_does_not_trigger_probe()]] - `contains` [EXTRACTED]
+- [[dot-test_local_whoami_owner_uses_owner_fallback_on_send_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentRegistry"
+community: "TestInjectionDetection"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/TestInjectionDetection
 ---
 
 # Enum
 
 ## Connections
-- [[IsolationStatus]] - `inherits` [EXTRACTED]
-- [[agent_isolation.py_2]] - `imports_from` [EXTRACTED]
+- [[FindingType]] - `inherits` [EXTRACTED]
+- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
+- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection

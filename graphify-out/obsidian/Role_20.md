@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-crpr.agent.md"
+source_file: ".agents/skills/daedalus/SKILL.md"
 type: "document"
-community: "Community 885"
-location: "L13"
+community: "Daedalus — Concept Illustrator"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_885
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Role
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_885
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

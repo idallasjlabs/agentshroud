@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[AWS Cloud Management & FinOps]] - document - .agents/skills/aws/README.md
-- [[Purpose_97]] - document - .agents/skills/aws/README.md
-- [[Related Skills_27]] - document - .agents/skills/aws/README.md
-- [[Usage_37]] - document - .agents/skills/aws/README.md
+- [[Purpose_47]] - document - .agents/skills/aws/README.md
+- [[Related Skills_11]] - document - .agents/skills/aws/README.md
+- [[Usage_19]] - document - .agents/skills/aws/README.md
 - [[awsREADME]] - document - .agents/skills/aws/README.md
 
 ## Live Query (requires Dataview plugin)

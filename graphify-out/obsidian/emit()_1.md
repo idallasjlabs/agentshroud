@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 55"
-location: "L899"
+community: "EnhancedApprovalQueue"
+location: "L102"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_55
+  - graphify/INFERRED
+  - community/EnhancedApprovalQueue
 ---
 
 # emit()
 
 ## Connections
-- [[.test_private_parameter_violation_blocks_non_owner()]] - `contains` [EXTRACTED]
+- [[edge()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/INFERRED #community/EnhancedApprovalQueue

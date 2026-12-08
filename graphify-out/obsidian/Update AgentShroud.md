@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1732"
+community: "Updating"
 location: "L728"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1732
+  - community/Updating
 ---
 
 # Update AgentShroud
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Updating]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1732
+#graphify/document #graphify/EXTRACTED #community/Updating

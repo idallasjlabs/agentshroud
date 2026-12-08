@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "UserSessionManager"
+community: "WebhookReceiver"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/WebhookReceiver
 ---
 
 # .test_extract_user_id_slack()
 
 ## Connections
-- [[dot-_extract_user_id()_1]] - `calls` [EXTRACTED]
+- [[dot-_extract_user_id()]] - `calls` [EXTRACTED]
 - [[TestWebhookReceiverSlackExtraction]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/WebhookReceiver

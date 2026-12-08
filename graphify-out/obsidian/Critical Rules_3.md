@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-defense.agent.md"
+source_file: ".agents/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 887"
-location: "L147"
+community: "The 8D Investigation Process"
+location: "L475"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_887
+  - community/The_8D_Investigation_Process
 ---
 
 # Critical Rules
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_3]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_887
+#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "_linked"
+community: "EdgeStore"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_linked
+  - community/EdgeStore
 ---
 
 # .test_code_bound_to_client()
@@ -15,4 +15,4 @@ tags:
 - [[TestAuthorizeAndConsent]] - `method` [EXTRACTED]
 - [[_linked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_linked
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

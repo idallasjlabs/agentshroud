@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 943"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_943
+  - community/TrustManager
 ---
 
 # IntEnum
 
 ## Connections
-- [[PIIHitSeverity]] - `inherits` [EXTRACTED]
+- [[BotIncidentSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_943
+#graphify/code #graphify/EXTRACTED #community/TrustManager

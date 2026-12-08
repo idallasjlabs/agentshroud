@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/security/rbac_config.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "UserSessionManager"
-location: "L169"
+community: "_wrap_response"
+location: "L162"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/UserSessionManager
+  - graphify/EXTRACTED
+  - community/_wrap_response
 ---
 
 # .is_owner()
 
 ## Connections
-- [[dot-_is_authorized_group_writer()]] - `indirect_call` [INFERRED]
-- [[dot-_is_owner()_1]] - `indirect_call` [INFERRED]
-- [[dot-append_to_user_memory()]] - `indirect_call` [INFERRED]
-- [[dot-get_merged_memory_for_user()]] - `indirect_call` [INFERRED]
-- [[dot-get_topic_scoped_memory()]] - `indirect_call` [INFERRED]
-- [[Check if user is the owner (any platform).]] - `rationale_for` [EXTRACTED]
-- [[RBACConfig]] - `method` [EXTRACTED]
+- [[FakeRBAC]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

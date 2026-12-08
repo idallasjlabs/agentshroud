@@ -15,6 +15,6 @@ tags:
 - [[Redaction placeholder tokens should be HTML-escaped, not strip parse_mode for…]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

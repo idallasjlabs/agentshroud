@@ -1,26 +1,26 @@
 ---
-source_file: "docker/config/openclaw/workspace/BRAND.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Community 922"
+community: "AgentShroud™ Brand Guidelines"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_922
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # AgentShroud™ Brand Guidelines
 
 ## Connections
-- [[Brand Identity]] - `contains` [EXTRACTED]
+- [[BRAND]] - `contains` [EXTRACTED]
+- [[Brand Identity_1]] - `contains` [EXTRACTED]
 - [[Colors]] - `contains` [EXTRACTED]
 - [[Communication Templates]] - `contains` [EXTRACTED]
 - [[Key Messaging]] - `contains` [EXTRACTED]
-- [[License]] - `contains` [EXTRACTED]
+- [[License_8]] - `contains` [EXTRACTED]
 - [[Logo Usage_1]] - `contains` [EXTRACTED]
 - [[Social Handles]] - `contains` [EXTRACTED]
 - [[Trademark]] - `contains` [EXTRACTED]
-- [[Voice & Tone]] - `contains` [EXTRACTED]
-- [[workspaceBRAND]] - `contains` [EXTRACTED]
+- [[Voice & Tone_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_922
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

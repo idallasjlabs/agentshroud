@@ -12,9 +12,9 @@ tags:
 # .test_header_user_id_overrides_body_agent_id()
 
 ## Connections
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
 - [[_capture()_4]] - `indirect_call` [INFERRED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 - [[x-agentshroud-user-id header must override spoofable body agent_id.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

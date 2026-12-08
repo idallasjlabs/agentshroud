@@ -1,11 +1,11 @@
 ---
 source_file: "AGENTS.md"
 type: "document"
-community: "Community 1357"
+community: "AGENTS.md — Codex CLI Guidance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1357
+  - community/AGENTSmd__Codex_CLI_Guidance
 ---
 
 # Codex Configuration (.codex/config.toml)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AGENTS.md — Codex CLI Guidance]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1357
+#graphify/document #graphify/EXTRACTED #community/AGENTSmd__Codex_CLI_Guidance

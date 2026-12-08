@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # IDENTITY.md - Who I Am
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Competitive Intelligence Protocol]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[IDENTITY.md - Who I Am]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[My Owner]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[My Responsibilities]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[My Role]] - document - docker/config/openclaw/workspace/IDENTITY.md
-- [[workspaceIDENTITY]] - document - docker/config/openclaw/workspace/IDENTITY.md
+- [[Competitive Intelligence Protocol]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[Competitive Intelligence Protocol_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[IDENTITY.md - Who I Am]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[IDENTITY.md - Who I Am_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Owner]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Owner_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Responsibilities]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Responsibilities_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[My Role]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[My Role_1]] - document - docker/config/openclaw/agents/openclaw-identity.md
+- [[hermesagentsopenclaw-identity]] - document - docker/config/hermes/agents/openclaw-identity.md
+- [[openclawagentsopenclaw-identity]] - document - docker/config/openclaw/agents/openclaw-identity.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +27,9 @@ members: 6
 TABLE source_file, type FROM #community/IDENTITYmd_-_Who_I_Am
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_hermesSOUL]]
+
+## Top bridge nodes
+- [[Competitive Intelligence Protocol_1]] - degree 3, connects to 1 community

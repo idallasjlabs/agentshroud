@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/gemini/SKILL.md"
 type: "document"
-community: "Community 2354"
+community: "gemini/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2354
+  - community/gemini/SKILLmd
 ---
 
 # gemini/SKILL.md
 
 ## Connections
-- [[Gemini CLI]] - `contains` [EXTRACTED]
+- [[Gemini CLI_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2354
+#graphify/document #graphify/EXTRACTED #community/gemini/SKILLmd

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_multi_host_test.py"
+source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 666"
-location: "L212"
+community: "test_clamav_pipeline.py"
+location: "L310"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_666
+  - community/test_clamav_pipelinepy
 ---
 
 # fake_run()
 
 ## Connections
-- [[.test_ssh_runner_uses_subprocess()]] - `indirect_call` [INFERRED]
+- [[_run_capture()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_666
+#graphify/code #graphify/INFERRED #community/test_clamav_pipelinepy

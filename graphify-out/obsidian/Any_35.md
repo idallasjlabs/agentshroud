@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 391"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_391
+  - community/make_event
 ---
 
 # Any
 
 ## Connections
-- [[.inspect()_2]] - `references` [EXTRACTED]
+- [[dot-get_recent()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_8]] - `references` [EXTRACTED]
+- [[dot-to_dict()_7]] - `references` [EXTRACTED]
+- [[make_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_391
+#graphify/code #graphify/EXTRACTED #community/make_event

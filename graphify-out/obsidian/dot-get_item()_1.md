@@ -12,7 +12,7 @@ tags:
 # .get_item()
 
 ## Connections
-- [[dot-decide()]] - `calls` [EXTRACTED]
+- [[dot-decide()_1]] - `calls` [EXTRACTED]
 - [[ApprovalQueueItem]] - `references` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
 - [[Fetch a single queue item by ID.]] - `rationale_for` [EXTRACTED]

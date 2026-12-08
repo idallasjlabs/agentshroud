@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_group_workspace_manager.py"
+source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "Community 65"
-location: "L74"
+community: "TeamsConfig"
+location: "L29"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_65
+  - graphify/INFERRED
+  - community/TeamsConfig
 ---
 
 # teams()
 
 ## Connections
+- [[GroupConfig]] - `uses` [INFERRED]
+- [[ProjectConfig]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_22]] - `references` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
+- [[fixture_30]] - `references` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/INFERRED #community/TeamsConfig

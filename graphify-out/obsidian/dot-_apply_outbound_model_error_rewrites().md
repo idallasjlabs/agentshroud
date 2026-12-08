@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
 - [[dot-_rewrite_known_runtime_errors()]] - `calls` [EXTRACTED]
-- [[Any_5]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[Rewrite raw modelruntime error texts to actionable user-facing messages. Pure…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 

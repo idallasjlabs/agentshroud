@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "Community 62"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # TestCleanContent
 
 ## Connections
-- [[.test_clean_tool_output_passes()]] - `method` [EXTRACTED]
-- [[.test_empty_content()]] - `method` [EXTRACTED]
-- [[.test_none_content()]] - `method` [EXTRACTED]
+- [[dot-test_clean_tool_output_passes()]] - `method` [EXTRACTED]
+- [[dot-test_empty_content()]] - `method` [EXTRACTED]
+- [[dot-test_none_content()]] - `method` [EXTRACTED]
 - [[InjectionSeverity]] - `uses` [INFERRED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

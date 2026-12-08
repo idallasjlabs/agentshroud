@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 1318"
+community: "._is_group_message"
 location: "L8914"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1318
+  - community/_is_group_message
 ---
 
 # Unit tests for TelegramAPIProxy._is_group_message().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIsGroupMessage]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1318
+#graphify/rationale #graphify/EXTRACTED #community/_is_group_message

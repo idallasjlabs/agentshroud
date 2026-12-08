@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_anthropic_openai_translator.py"
 type: "rationale"
-community: "Community 79"
+community: "test_anthropic_openai_translator.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # Tests for gateway/proxy/anthropic_openai_translator.py and…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_anthropic_openai_translator.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_79
+#graphify/rationale #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

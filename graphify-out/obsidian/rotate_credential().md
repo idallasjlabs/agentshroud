@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "Community 159"
+community: "rotate_credential"
 location: "L1001"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/rotate_credential
 ---
 
 # rotate_credential()
@@ -18,4 +18,4 @@ tags:
 - [[management.py]] - `contains` [EXTRACTED]
 - [[post_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/rotate_credential

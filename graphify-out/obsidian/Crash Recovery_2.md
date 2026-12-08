@@ -1,25 +1,21 @@
 ---
-source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
+source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Community 660"
-location: "L9"
+community: "Shutdown & Recovery"
+location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_660
+  - community/Shutdown__Recovery
 ---
 
 # Crash Recovery
 
 ## Connections
 - [[Auto-Restart_1]] - `contains` [EXTRACTED]
-- [[Crash Diagnosis]] - `contains` [EXTRACTED]
-- [[Crash Recovery_1]] - `contains` [EXTRACTED]
-- [[Data Recovery]] - `contains` [EXTRACTED]
-- [[Immediate Assessment]] - `contains` [EXTRACTED]
-- [[Post-Recovery Verification]] - `contains` [EXTRACTED]
-- [[Recovery Procedures]] - `contains` [EXTRACTED]
-- [[Recurring Crashes]] - `contains` [EXTRACTED]
-- [[Related Notes_72]] - `contains` [EXTRACTED]
+- [[Detecting a Crash]] - `contains` [EXTRACTED]
+- [[Manual Recovery]] - `contains` [EXTRACTED]
+- [[OOM Recovery]] - `contains` [EXTRACTED]
+- [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_660
+#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 133"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/AgentTarget
 ---
 
 # Exception
 
 ## Connections
-- [[SecurityError_3]] - `inherits` [EXTRACTED]
+- [[global_exception_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

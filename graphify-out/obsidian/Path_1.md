@@ -1,17 +1,16 @@
 ---
-source_file: "tests/startup_smoke/test_apply_patches.js"
+source_file: ""
 type: "code"
-community: "Community 1269"
-location: "L23"
+community: "UserSessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1269
+  - community/UserSessionManager
 ---
 
-# path
+# Path
 
 ## Connections
-- [[test_apply_patches.js]] - `contains` [EXTRACTED]
+- [[dot-__init__()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1269
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

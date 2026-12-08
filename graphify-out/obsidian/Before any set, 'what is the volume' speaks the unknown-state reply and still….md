@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 33"
+community: "asyncio"
 location: "L2761"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/asyncio
 ---
 
 # Before any set, 'what is the volume' speaks the unknown-state reply and still…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_volume_query_unknown_state_intercepted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

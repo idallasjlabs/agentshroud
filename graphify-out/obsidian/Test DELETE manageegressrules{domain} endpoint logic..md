@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 397"
+community: "asyncio"
 location: "L472"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_397
+  - community/asyncio
 ---
 
 # Test DELETE /manage/egress/rules/{domain} endpoint logic.
 
 ## Connections
-- [[.test_remove_egress_rule_endpoint()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_remove_egress_rule_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_397
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

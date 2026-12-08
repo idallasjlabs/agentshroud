@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestMultiBotIsolation"
+community: "TestAtomicRegistryWrites"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/TestAtomicRegistryWrites
 ---
 
 # .test_atomic_save_never_leaves_partial_registry_on_crash()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[If the write to the temp file fails mid-flight, the existing registry on disk…]] - `rationale_for` [EXTRACTED]
 - [[TestAtomicRegistryWrites]] - `method` [EXTRACTED]
-- [[boom()_2]] - `indirect_call` [INFERRED]
+- [[boom()_16]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites

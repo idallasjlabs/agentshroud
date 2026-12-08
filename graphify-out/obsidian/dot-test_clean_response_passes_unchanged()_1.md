@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_pipeline_unit.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L632"
+community: "asyncio"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/asyncio
 ---
 
 # .test_clean_response_passes_unchanged()
 
 ## Connections
-- [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[TestE2E03OutboundPIIRedaction]] - `method` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/asyncio

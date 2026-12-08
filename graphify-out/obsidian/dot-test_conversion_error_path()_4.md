@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
 community: "test_soc_realtime_coverage.py"
-location: "L497"
+location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .test_conversion_error_path()
 
 ## Connections
-- [[TestFromDict]] - `method` [EXTRACTED]
+- [[TestFromPipelineResult]] - `method` [EXTRACTED]
+- [[blocked()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

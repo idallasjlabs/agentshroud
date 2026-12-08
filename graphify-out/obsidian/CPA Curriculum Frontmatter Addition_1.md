@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: ".agents/agents/atlas.md"
 type: "document"
-community: "Community 763"
-location: "L144"
+community: "Atlas — Curriculum Architect"
+location: "L145"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_763
+  - community/Atlas__Curriculum_Architect
 ---
 
 # CPA Curriculum Frontmatter Addition
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_763
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

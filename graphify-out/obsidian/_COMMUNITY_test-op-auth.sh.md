@@ -8,8 +8,8 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[fail()_5]] - code - docker/tests/test-op-auth.sh
-- [[pass()_4]] - code - docker/tests/test-op-auth.sh
+- [[fail()_4]] - code - docker/tests/test-op-auth.sh
+- [[pass()_3]] - code - docker/tests/test-op-auth.sh
 - [[test-op-auth.sh]] - code - docker/tests/test-op-auth.sh
 - [[test-op-auth.sh script]] - code - docker/tests/test-op-auth.sh
 

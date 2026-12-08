@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_citation_verifier.py"
+source_file: "gateway/security/credential_injector.py"
 type: "code"
-community: "DraftEntry"
-location: "L29"
+community: "CredentialInjector"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DraftEntry
+  - community/CredentialInjector
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeFetcher_1]] - `method` [EXTRACTED]
+- [[dot-_load_credentials()]] - `calls` [EXTRACTED]
+- [[dot-_load_default_mappings()]] - `calls` [EXTRACTED]
+- [[CredentialInjector]] - `method` [EXTRACTED]
+- [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DraftEntry
+#graphify/code #graphify/EXTRACTED #community/CredentialInjector

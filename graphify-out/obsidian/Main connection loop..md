@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "rationale"
-community: "Community 47"
+community: "SOCWebSocketHandler"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/SOCWebSocketHandler
 ---
 
 # Main connection loop.
 
 ## Connections
-- [[.run()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-run()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

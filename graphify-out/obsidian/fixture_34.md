@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 121"
+community: "fs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/fs
 ---
 
 # fixture
 
 ## Connections
-- [[buf()]] - `references` [EXTRACTED]
+- [[flags()]] - `references` [EXTRACTED]
+- [[fs()]] - `references` [EXTRACTED]
+- [[tools()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/fs

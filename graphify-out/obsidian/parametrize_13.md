@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 47"
+community: "TestProductionCompose"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/TestProductionCompose
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_string_mapping()]] - `references` [EXTRACTED]
-- [[.test_type_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_has_services_key()]] - `references` [EXTRACTED]
+- [[dot-test_valid_yaml()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

@@ -1,23 +1,23 @@
 ---
 source_file: "docker/config/openclaw/skills/i-oracle/SKILL.md"
 type: "document"
-community: "Community 1379"
+community: "Oracle — Feedback Analyst"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1379
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Oracle — Feedback Analyst
 
 ## Connections
-- [[Input Requirements_40]] - `contains` [EXTRACTED]
-- [[Output Format_55]] - `contains` [EXTRACTED]
-- [[Persona_34]] - `contains` [EXTRACTED]
-- [[Quality Checklist_40]] - `contains` [EXTRACTED]
-- [[Role_105]] - `contains` [EXTRACTED]
-- [[System Prompt_34]] - `contains` [EXTRACTED]
+- [[Input Requirements_37]] - `contains` [EXTRACTED]
+- [[Output Format_45]] - `contains` [EXTRACTED]
+- [[Persona_37]] - `contains` [EXTRACTED]
+- [[Quality Checklist_37]] - `contains` [EXTRACTED]
+- [[Role_82]] - `contains` [EXTRACTED]
+- [[System Prompt_37]] - `contains` [EXTRACTED]
 - [[openclawskillsi-oracleSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1379
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

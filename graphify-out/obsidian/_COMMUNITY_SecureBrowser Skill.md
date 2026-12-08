@@ -9,10 +9,10 @@ members: 43
 
 ## Members
 - [[Approval required but none granted]] - document - skills/custom/securebrowser/README.md
-- [[Browser timeout_1]] - document - skills/custom/securebrowser/README.md
-- [[CAPTCHA detected_1]] - document - skills/custom/securebrowser/README.md
+- [[Browser timeout]] - document - skills/custom/securebrowser/README.md
+- [[CAPTCHA detected]] - document - skills/custom/securebrowser/README.md
 - [[Credential extraction blocked]] - document - skills/custom/securebrowser/README.md
-- [[URL not in allowlist_1]] - document - skills/custom/securebrowser/README.md
+- [[URL not in allowlist]] - document - skills/custom/securebrowser/README.md
 - [[1. Verify Installation]] - document - skills/custom/securebrowser/README.md
 - [[2. Configure Allowlist]] - document - skills/custom/securebrowser/README.md
 - [[3. Test Navigation]] - document - skills/custom/securebrowser/README.md
@@ -20,7 +20,7 @@ members: 43
 - [[Audit Trail]] - document - skills/custom/securebrowser/README.md
 - [[CLI Reference]] - document - skills/custom/securebrowser/README.md
 - [[Click]] - document - skills/custom/securebrowser/README.md
-- [[Configuration_9]] - document - skills/custom/securebrowser/README.md
+- [[Configuration_4]] - document - skills/custom/securebrowser/README.md
 - [[Example 1 Simple Navigation]] - document - skills/custom/securebrowser/README.md
 - [[Example 2 Fill Form (Non-Sensitive)]] - document - skills/custom/securebrowser/README.md
 - [[Example 3 Fill Password (Sensitive)]] - document - skills/custom/securebrowser/README.md
@@ -30,24 +30,24 @@ members: 43
 - [[Full Configuration Example]] - document - skills/custom/securebrowser/README.md
 - [[Integration_2]] - document - skills/custom/securebrowser/README.md
 - [[Key Features_2]] - document - skills/custom/securebrowser/README.md
-- [[License_6]] - document - skills/custom/securebrowser/README.md
-- [[Limitations_1]] - document - skills/custom/securebrowser/README.md
+- [[License_5]] - document - skills/custom/securebrowser/README.md
+- [[Limitations]] - document - skills/custom/securebrowser/README.md
 - [[Navigate]] - document - skills/custom/securebrowser/README.md
-- [[Overview_7]] - document - skills/custom/securebrowser/README.md
+- [[Overview_11]] - document - skills/custom/securebrowser/README.md
 - [[Publishing to ClawHub]] - document - skills/custom/securebrowser/README.md
-- [[Quick Start_5]] - document - skills/custom/securebrowser/README.md
+- [[Quick Start_4]] - document - skills/custom/securebrowser/README.md
 - [[Risk Classification]] - document - skills/custom/securebrowser/README.md
 - [[Screenshot]] - document - skills/custom/securebrowser/README.md
 - [[SecureBrowser Skill]] - document - skills/custom/securebrowser/README.md
-- [[Security Guarantees_1]] - document - skills/custom/securebrowser/README.md
+- [[Security Guarantees]] - document - skills/custom/securebrowser/README.md
 - [[Security Model]] - document - skills/custom/securebrowser/README.md
 - [[Step 1 Package Skill]] - document - skills/custom/securebrowser/README.md
 - [[Step 2 Test Locally]] - document - skills/custom/securebrowser/README.md
 - [[Step 3 Publish]] - document - skills/custom/securebrowser/README.md
-- [[Support_1]] - document - skills/custom/securebrowser/README.md
-- [[Troubleshooting_12]] - document - skills/custom/securebrowser/README.md
-- [[URL Access Control_1]] - document - skills/custom/securebrowser/README.md
-- [[Usage Examples_1]] - document - skills/custom/securebrowser/README.md
+- [[Support]] - document - skills/custom/securebrowser/README.md
+- [[Troubleshooting_5]] - document - skills/custom/securebrowser/README.md
+- [[URL Access Control]] - document - skills/custom/securebrowser/README.md
+- [[Usage Examples_2]] - document - skills/custom/securebrowser/README.md
 - [[With 1Password]] - document - skills/custom/securebrowser/README.md
 - [[With AgentShroud Gateway]] - document - skills/custom/securebrowser/README.md
 - [[securebrowserREADME]] - document - skills/custom/securebrowser/README.md

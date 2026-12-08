@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 345"
+community: "_run_asgi"
 location: "L846"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_345
+  - community/_run_asgi
 ---
 
 # failing_connect()
 
 ## Connections
-- [[.test_upstream_ws_exception_closes_gracefully()]] - `indirect_call` [INFERRED]
+- [[dot-test_upstream_ws_exception_closes_gracefully()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_345
+#graphify/code #graphify/INFERRED #community/_run_asgi

@@ -8,13 +8,13 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Input Requirements_23]] - document - .agents/skills/vulcan/SKILL.md
-- [[Output Format_38]] - document - .agents/skills/vulcan/SKILL.md
+- [[Input Requirements_17]] - document - .agents/skills/vulcan/SKILL.md
+- [[Output Format_25]] - document - .agents/skills/vulcan/SKILL.md
 - [[Persona_17]] - document - .agents/skills/vulcan/SKILL.md
-- [[Quality Checklist_23]] - document - .agents/skills/vulcan/SKILL.md
-- [[Role_79]] - document - .agents/skills/vulcan/SKILL.md
+- [[Quality Checklist_17]] - document - .agents/skills/vulcan/SKILL.md
+- [[Role_50]] - document - .agents/skills/vulcan/SKILL.md
 - [[System Prompt_17]] - document - .agents/skills/vulcan/SKILL.md
-- [[User Prompt Template_10]] - document - .agents/skills/vulcan/SKILL.md
+- [[User Prompt Template_9]] - document - .agents/skills/vulcan/SKILL.md
 - [[Vulcan — Subject Matter Auditor_1]] - document - .agents/skills/vulcan/SKILL.md
 - [[vulcanSKILL]] - document - .agents/skills/vulcan/SKILL.md
 

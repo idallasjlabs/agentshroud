@@ -11,8 +11,8 @@ members: 6
 - [[appendLog()]] - code - .agents/skills/browser/browse.js
 - [[browserbrowse.js]] - code - .agents/skills/browser/browse.js
 - [[browserFetch()]] - code - .agents/skills/browser/browse.js
-- [[fs_2]] - code - .agents/skills/browser/browse.js
-- [[path_29]] - code - .agents/skills/browser/browse.js
+- [[fs_1]] - code - .agents/skills/browser/browse.js
+- [[path_21]] - code - .agents/skills/browser/browse.js
 - [[{ chromium }]] - code - .agents/skills/browser/browse.js
 
 ## Live Query (requires Dataview plugin)

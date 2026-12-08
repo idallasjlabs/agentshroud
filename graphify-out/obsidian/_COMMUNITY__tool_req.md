@@ -21,7 +21,7 @@ members: 15
 - [[dot-test_unblocked_rewrite_allowed()]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestFileSandboxStep]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestPathIsolationStep]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestToolChainAnalyzer]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[_tool_req()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
@@ -39,6 +39,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[_tool_req()]] - degree 13, connects to 2 communities
 - [[TestFileSandboxStep]] - degree 5, connects to 1 community
-- [[TestToolChainAnalyzer]] - degree 5, connects to 1 community
+- [[TestToolChainAnalyzer_1]] - degree 5, connects to 1 community
 - [[TestPathIsolationStep]] - degree 4, connects to 1 community
 - [[dot-test_owner_bypasses_sandbox()]] - degree 3, connects to 1 community

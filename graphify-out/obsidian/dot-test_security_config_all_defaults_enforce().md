@@ -12,7 +12,7 @@ tags:
 # .test_security_config_all_defaults_enforce()
 
 ## Connections
-- [[SecurityConfig_3]] - `calls` [EXTRACTED]
+- [[SecurityConfig_4]] - `calls` [EXTRACTED]
 - [[Test that all core modules default to enforce mode.]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `method` [EXTRACTED]
 

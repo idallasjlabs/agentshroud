@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "Community 95"
+community: "test_security_audit.py"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/test_security_auditpy
 ---
 
 # Compare current config against baseline, return any drift alerts.
 
 ## Connections
-- [[.check_drift()]] - `rationale_for` [EXTRACTED]
+- [[dot-check_drift()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_95
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 18"
+community: "TestRewriteRequestHeaders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/TestRewriteRequestHeaders
 ---
 
 # fixture
 
 ## Connections
-- [[app()]] - `references` [EXTRACTED]
-- [[client()_21]] - `references` [EXTRACTED]
-- [[tmp_version_db()]] - `references` [EXTRACTED]
+- [[bridge_module()]] - `references` [EXTRACTED]
+- [[relay_module()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 12"
-location: "L9342"
+community: "._make_proxy"
+location: "L7645"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/_make_proxy
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_cooldown_suppresses_second_ack()]] - `contains` [EXTRACTED]
+- [[dot-test_local_whoami_collaborator_uses_unavailable_fallback_on_send_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

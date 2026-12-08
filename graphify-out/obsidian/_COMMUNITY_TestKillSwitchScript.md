@@ -26,10 +26,10 @@ members: 23
 - [[dot-test_supports_shutdown_mode()]] - code - gateway/tests/test_killswitch_modes.py
 - [[Kill Switch Tests — verify freeze, shutdown, disconnect modes.]] - rationale - gateway/tests/test_killswitch_modes.py
 - [[Kill switch configuration in example configs.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[TestKillSwitchConfig]] - code - gateway/tests/test_killswitch_modes.py
+- [[TestKillSwitchConfig_1]] - code - gateway/tests/test_killswitch_modes.py
 - [[TestKillSwitchScript]] - code - gateway/tests/test_killswitch_modes.py
 - [[Verify the kill switch script structure and modes.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[fixture_128]] - code
+- [[fixture_112]] - code
 - [[test_killswitch_modes.py]] - code - gateway/tests/test_killswitch_modes.py
 
 ## Live Query (requires Dataview plugin)

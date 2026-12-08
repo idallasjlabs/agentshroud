@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "Community 191"
+community: ".test_dynamic_bot_hostname_redaction"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_191
+  - community/test_dynamic_bot_hostname_redaction
 ---
 
 # Test that dynamically registered bot hostnames are redacted.
 
 ## Connections
-- [[.test_dynamic_bot_hostname_redaction()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_dynamic_bot_hostname_redaction()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_191
+#graphify/rationale #graphify/EXTRACTED #community/test_dynamic_bot_hostname_redaction

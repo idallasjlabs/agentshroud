@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
 type: "rationale"
-community: "Community 129"
+community: "SecureBrowser"
 location: "L400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/SecureBrowser
 ---
 
 # Return complete audit log
 
 ## Connections
-- [[.get_audit_log()_6]] - `rationale_for` [EXTRACTED]
+- [[dot-get_audit_log()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_129
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

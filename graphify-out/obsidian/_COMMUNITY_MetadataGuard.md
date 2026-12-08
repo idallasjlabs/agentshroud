@@ -1,22 +1,22 @@
 ---
 type: community
-members: 71
+members: 72
 ---
 
 # MetadataGuard
 
-**Members:** 71 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[dot-__init__()_85]] - code - gateway/security/metadata_guard.py
+- [[dot-__init__()_196]] - code - gateway/security/metadata_guard.py
 - [[dot-check_for_exif()]] - code - gateway/security/metadata_guard.py
 - [[dot-check_oversized_headers()]] - code - gateway/security/metadata_guard.py
 - [[dot-get_document_tag()]] - code - gateway/security/metadata_guard.py
-- [[dot-guard()_3]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-guard()_6]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-sanitize_filename()]] - code - gateway/security/metadata_guard.py
 - [[dot-sanitize_headers()]] - code - gateway/security/metadata_guard.py
 - [[dot-sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
-- [[dot-setup_method()_17]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-setup_method()_28]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-tag_document()]] - code - gateway/security/metadata_guard.py
 - [[dot-test_all_unicode_control_chars_stripped()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_browser_security_loaded()]] - code - gateway/tests/test_security_audit.py
@@ -30,7 +30,7 @@ members: 71
 - [[dot-test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_internal_ip_patterns_comprehensive()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_metadata_oversized_headers()]] - code - gateway/tests/test_security_audit.py
@@ -73,11 +73,12 @@ members: 71
 - [[Test that unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
 - [[Test that unicode is normalized with NFKC.]] - rationale - gateway/tests/test_metadata_guard.py
 - [[TestDocumentTagging]] - code - gateway/tests/test_metadata_guard.py
-- [[TestMetadataGuard]] - code - gateway/tests/test_metadata_guard.py
+- [[TestMetadataGuard_1]] - code - gateway/tests/test_metadata_guard.py
 - [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
 - [[Tests for Metadata Channel Guard]] - rationale - gateway/tests/test_metadata_guard.py
-- [[fixture_63]] - code
+- [[fixture_123]] - code
 - [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
+- [[t_metadata()]] - code - gateway/ingest_api/main.py
 - [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
@@ -88,18 +89,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_DNSFilterConfig]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
+- 5 edges to [[_COMMUNITY_web_proxy.py]]
 - 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_deep_security_test]]
-- 2 edges to [[_COMMUNITY_ResourceGuard]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
 - 2 edges to [[_COMMUNITY_LogSanitizer]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_OAuthSecurityValidator]]
 - 1 edge to [[_COMMUNITY_EgressEvent]]
-- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_BrowserSecurityGuard]]
 - 1 edge to [[_COMMUNITY_NetworkValidator]]
-- 1 edge to [[_COMMUNITY_TestAuth_1]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[TestNetworkSecurity]] - degree 21, connects to 7 communities

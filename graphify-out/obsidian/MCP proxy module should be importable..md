@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 6"
+community: "ContextGuard"
 location: "L462"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/ContextGuard
 ---
 
 # MCP proxy module should be importable.
 
 ## Connections
-- [[.test_mcp_proxy_module_exists()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_mcp_proxy_module_exists()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

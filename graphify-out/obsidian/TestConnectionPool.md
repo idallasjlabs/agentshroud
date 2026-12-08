@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 location: "L316"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # TestConnectionPool
 
 ## Connections
-- [[.test_get_or_create_by_transport_and_caching()]] - `method` [EXTRACTED]
-- [[.test_stop_all_clears_pool()]] - `method` [EXTRACTED]
+- [[dot-test_get_or_create_by_transport_and_caching()]] - `method` [EXTRACTED]
+- [[dot-test_stop_all_clears_pool()]] - `method` [EXTRACTED]
 - [[ConnectionPool]] - `uses` [INFERRED]
 - [[HttpSseConnection]] - `uses` [INFERRED]
 - [[MCPServerConfig]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_21
+#graphify/code #graphify/INFERRED #community/test_mcp_proxypy

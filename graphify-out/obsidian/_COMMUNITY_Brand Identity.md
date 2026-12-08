@@ -8,9 +8,9 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Brand Identity_2]] - document - branding/guidelines/brand-guidelines.md
+- [[Brand Identity]] - document - branding/guidelines/brand-guidelines.md
 - [[Mission_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Values_4]] - document - branding/guidelines/brand-guidelines.md
+- [[Values_3]] - document - branding/guidelines/brand-guidelines.md
 - [[Vision]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines_1]]
+- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
 
 ## Top bridge nodes
-- [[Brand Identity_2]] - degree 4, connects to 1 community
+- [[Brand Identity]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/container-runtime.sh"
 type: "code"
-community: "Community 1775"
+community: "container-runtime.sh"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1775
+  - community/container-runtimesh
 ---
 
 # detect_container_runtime()
@@ -16,4 +16,4 @@ tags:
 - [[container-runtime.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1775
+#graphify/code #graphify/EXTRACTED #community/container-runtimesh

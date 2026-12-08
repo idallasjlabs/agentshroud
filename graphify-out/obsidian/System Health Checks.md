@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/runbook.md"
 type: "document"
-community: "Community 240"
+community: "AgentShroud Operations Runbook"
 location: "L111"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/AgentShroud_Operations_Runbook
 ---
 
 # System Health Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[2. Health Monitoring]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_240
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Runbook

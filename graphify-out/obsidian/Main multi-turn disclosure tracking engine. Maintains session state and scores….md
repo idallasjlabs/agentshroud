@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 544"
+community: "MultiTurnTracker"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/MultiTurnTracker
 ---
 
 # Main multi-turn disclosure tracking engine. Maintains session state and scores…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MultiTurnTracker]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/MultiTurnTracker

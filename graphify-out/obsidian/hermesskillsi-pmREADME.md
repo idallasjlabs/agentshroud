@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-pm/README.md"
 type: "document"
-community: "Community 1677"
+community: "Project Management (PM)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1677
+  - community/Project_Management_PM
 ---
 
 # hermes/skills/i-pm/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Project Management (PM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1677
+#graphify/document #graphify/EXTRACTED #community/Project_Management_PM

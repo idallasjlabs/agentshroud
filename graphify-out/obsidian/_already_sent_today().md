@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "daily_cve_report.py"
 location: "L491"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/daily_cve_reportpy
 ---
 
 # _already_sent_today()
 
 ## Connections
-- [[.test_returns_false_when_file_missing()_2]] - `calls` [EXTRACTED]
+- [[dot-test_returns_false_when_file_missing()]] - `calls` [EXTRACTED]
 - [[Check if a Trivy report was already sent today (disk-based, secondary to…]] - `rationale_for` [EXTRACTED]
 - [[cve_report_scheduler()]] - `calls` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
-- [[datetime_3]] - `references` [EXTRACTED]
+- [[datetime_5]] - `references` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy

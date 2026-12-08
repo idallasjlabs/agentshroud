@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "ProgressiveLockdown"
-location: "L428"
+community: "EnhancedApprovalQueue"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/EnhancedApprovalQueue
 ---
 
 # .__call__()
 
 ## Connections
-- [[FakeClock_1]] - `method` [EXTRACTED]
+- [[Clock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L41"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # _aiter_lines()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_mock_stream_response()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/AgentTarget

@@ -12,7 +12,7 @@ tags:
 # .test_security_config_dns_filter_enforce()
 
 ## Connections
-- [[SecurityConfig_3]] - `calls` [EXTRACTED]
+- [[SecurityConfig_4]] - `calls` [EXTRACTED]
 - [[TestSecurityConfigDefaults]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

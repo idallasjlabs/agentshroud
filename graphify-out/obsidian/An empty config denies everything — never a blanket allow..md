@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "rationale"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/MCPPolicyEngine
 ---
 
 # An empty config denies everything — never a blanket allow.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_default_deny_posture_when_no_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_28
+#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine

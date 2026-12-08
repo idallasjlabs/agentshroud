@@ -9,7 +9,7 @@ members: 35
 
 ## Members
 - [[dot-_run_sync()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-client()_6]] - code - gateway/tests/test_skill_guard.py
+- [[dot-client()_2]] - code - gateway/tests/test_skill_guard.py
 - [[dot-test_cli_allows_clean_tree_zero()]] - code - gateway/tests/test_skill_guard.py
 - [[dot-test_cli_blocks_dangerous_tree_nonzero()]] - code - gateway/tests/test_skill_guard.py
 - [[dot-test_cli_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
@@ -28,7 +28,7 @@ members: 35
 - [[dot-test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
 - [[CompletedProcess_4]] - code
 - [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_40]] - code
+- [[Path_35]] - code
 - [[TestClient_1]] - code
 - [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
 - [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
@@ -38,9 +38,9 @@ members: 35
 - [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
 - [[_run_scan_cli()]] - code - gateway/tests/test_skill_guard.py
 - [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
+- [[boom()_2]] - code - gateway/tests/test_skill_guard.py
 - [[boom()_3]] - code - gateway/tests/test_skill_guard.py
-- [[boom()_4]] - code - gateway/tests/test_skill_guard.py
-- [[fixture_81]] - code
+- [[fixture_73]] - code
 - [[guard()_2]] - code - gateway/tests/test_skill_guard.py
 - [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
 
@@ -52,12 +52,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_SkillGuard]]
-- 5 edges to [[_COMMUNITY_ScanResult]]
-- 1 edge to [[_COMMUNITY__engine]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_api.py]]
+- 13 edges to [[_COMMUNITY_SkillGuard]]
+- 6 edges to [[_COMMUNITY_ScanResult]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_skill_guard.py]] - degree 29, connects to 5 communities
+- [[test_skill_guard.py]] - degree 29, connects to 3 communities
 - [[guard()_2]] - degree 3, connects to 1 community

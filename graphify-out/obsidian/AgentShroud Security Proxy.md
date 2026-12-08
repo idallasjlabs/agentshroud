@@ -1,18 +1,18 @@
 ---
 source_file: "docs/requirements/use-cases.md"
 type: "document"
-community: "Community 926"
+community: "Use Cases"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_926
+  - community/Use_Cases
 ---
 
 # AgentShroud Security Proxy
 
 ## Connections
-- [[Overview_1]] - `contains` [EXTRACTED]
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Overview_48]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_926
+#graphify/document #graphify/EXTRACTED #community/Use_Cases

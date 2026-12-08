@@ -1,18 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Community 1065"
+community: "Vulcan — Subject Matter Auditor"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1065
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Output Format
 
 ## Connections
-- [[Athena — Knowledge Distiller_2]] - `contains` [EXTRACTED]
-- [[show_notes_2]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1065
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

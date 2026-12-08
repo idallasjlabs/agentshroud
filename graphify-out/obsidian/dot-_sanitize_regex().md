@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "ingest_api/models.py"
+community: "RedactionResult"
 location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/RedactionResult
 ---
 
 # ._sanitize_regex()
@@ -19,4 +19,4 @@ tags:
 - [[RedactionResult_1]] - `references` [EXTRACTED]
 - [[Sanitize using regex patterns (fallback mode) Detects - US_SSN XXX-XX-XXXX -…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/RedactionResult

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-scan_all_monitored_files()]] - `calls` [EXTRACTED]
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
+- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
 - [[Save integrity database to disk.]] - `rationale_for` [EXTRACTED]
 

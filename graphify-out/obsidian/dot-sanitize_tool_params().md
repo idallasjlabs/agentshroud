@@ -12,7 +12,7 @@ tags:
 # .sanitize_tool_params()
 
 ## Connections
-- [[Any_21]] - `references` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
 - [[ParamScanResult]] - `calls` [EXTRACTED]
 - [[Scan tool parameters for injection payloads and return sanitized copy.]] - `rationale_for` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]

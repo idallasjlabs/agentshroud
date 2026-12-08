@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 15"
-location: "L68"
+community: "_wrap_response"
+location: "L5606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/_wrap_response
 ---
 
 # __init__()
 
 ## Connections
-- [[_patch_http_connection()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_activity_is_tracked_for_unknown_user()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

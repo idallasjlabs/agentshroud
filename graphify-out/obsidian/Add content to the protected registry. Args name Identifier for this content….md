@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 54"
+community: "run"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/run
 ---
 
 # Add content to the protected registry. Args: name: Identifier for this content…
 
 ## Connections
-- [[.add_protected_content()]] - `rationale_for` [EXTRACTED]
+- [[dot-add_protected_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/run

@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-gg/SKILL.md"
 type: "document"
-community: "Community 1298"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1298
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # openclaw/skills/i-gg/SKILL.md
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_7]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1298
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

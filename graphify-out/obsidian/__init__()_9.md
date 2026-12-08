@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 1502"
-location: "L263"
+community: "test_dashboard_fallback_when_template_missing"
+location: "L2385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1502
+  - community/test_dashboard_fallback_when_template_missing
 ---
 
 # __init__()
 
 ## Connections
-- [[._fake_aiohttp()]] - `contains` [EXTRACTED]
+- [[test_dashboard_fallback_when_template_missing()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1502
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_fallback_when_template_missing

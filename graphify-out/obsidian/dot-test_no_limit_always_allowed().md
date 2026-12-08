@@ -12,6 +12,6 @@ tags:
 # .test_no_limit_always_allowed()
 
 ## Connections
-- [[TestRateLimiting_1]] - `method` [EXTRACTED]
+- [[TestRateLimiting]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestRateLimiting

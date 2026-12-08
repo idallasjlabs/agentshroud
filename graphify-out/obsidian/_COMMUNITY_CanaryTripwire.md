@@ -8,7 +8,7 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_96]] - code - gateway/security/canary_tripwire.py
+- [[dot-__init__()_61]] - code - gateway/security/canary_tripwire.py
 - [[dot-_check_encoded()]] - code - gateway/security/canary_tripwire.py
 - [[dot-_check_plain()]] - code - gateway/security/canary_tripwire.py
 - [[dot-_normalize()]] - code - gateway/security/canary_tripwire.py
@@ -17,16 +17,16 @@ members: 40
 - [[dot-register_canary()]] - code - gateway/security/canary_tripwire.py
 - [[dot-scan()_1]] - code - gateway/security/canary_tripwire.py
 - [[dot-scan_response()_2]] - code - gateway/security/canary_tripwire.py
-- [[dot-setup_method()_20]] - code - gateway/tests/test_canary_tripwire.py
+- [[dot-setup_method()_9]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_api_key_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_base64_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_case_insensitive()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_code_word_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_counter_increments()]] - code - gateway/tests/test_canary_tripwire.py
-- [[dot-test_custom_config()_2]] - code - gateway/tests/test_canary_tripwire.py
+- [[dot-test_custom_config()_1]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_empty_input()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_no_canaries()]] - code - gateway/tests/test_canary_tripwire.py
-- [[dot-test_normal_content_passes()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[dot-test_normal_content_passes()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_plain_canary_detected()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_reversed_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_rot13_canary()]] - code - gateway/tests/test_canary_tripwire.py
@@ -57,11 +57,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 6 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 3 edges to [[_COMMUNITY_test_redteam_probes.py]]
 - 2 edges to [[_COMMUNITY_run]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[CanaryTripwire]] - degree 28, connects to 4 communities
+- [[CanaryTripwire]] - degree 28, connects to 6 communities
 - [[canary_tripwire.py]] - degree 8, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: ".agents/skills/icloud/SKILL.md"
 type: "document"
-community: "Community 367"
-location: "L149"
+community: "iCloud Services"
+location: "L147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/iCloud_Services
 ---
 
 # "Connection timeout"
 
 ## Connections
-- [[Troubleshooting_46]] - `contains` [EXTRACTED]
+- [[Troubleshooting_43]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_367
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

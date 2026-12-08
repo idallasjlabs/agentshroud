@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1658"
+community: "_canonicalize_ip_literal"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1658
+  - community/_canonicalize_ip_literal
 ---
 
 # IPv4Address
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_int_to_ipv4()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1658
+#graphify/code #graphify/EXTRACTED #community/_canonicalize_ip_literal

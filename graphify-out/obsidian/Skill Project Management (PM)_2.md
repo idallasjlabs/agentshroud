@@ -1,23 +1,23 @@
 ---
-source_file: ".agents/agents/i-pm.md"
+source_file: ".cursor/agents/i-pm.md"
 type: "document"
-community: "Community 636"
+community: "Skill: Project Management (PM)"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_636
+  - community/Skill_Project_Management_PM
 ---
 
 # Skill: Project Management (PM)
 
 ## Connections
-- [[.agentsagentsi-pm]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-pm]] - `contains` [EXTRACTED]
 - [[Continuity Files_2]] - `contains` [EXTRACTED]
 - [[Project Roadmap_2]] - `contains` [EXTRACTED]
 - [[Risk Management_2]] - `contains` [EXTRACTED]
-- [[Role_252]] - `contains` [EXTRACTED]
+- [[Role_203]] - `contains` [EXTRACTED]
 - [[Status Reporting_2]] - `contains` [EXTRACTED]
 - [[Task Coordination_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_636
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

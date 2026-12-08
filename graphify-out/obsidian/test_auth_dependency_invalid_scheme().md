@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "code"
-community: "Community 1"
+community: "test_dashboard.py"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_dashboardpy
 ---
 
 # test_auth_dependency_invalid_scheme()
 
 ## Connections
 - [[Test auth dependency with invalid auth scheme]] - `rationale_for` [EXTRACTED]
-- [[asyncio_69]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
 - [[test_auth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

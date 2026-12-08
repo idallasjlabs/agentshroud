@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/incident-response.md"
 type: "document"
-community: "Community 617"
+community: "Incident Response Playbook — AgentShroud"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_617
+  - community/Incident_Response_Playbook__AgentShroud
 ---
 
 # Incident Response Playbook — AgentShroud
@@ -22,4 +22,4 @@ tags:
 - [[8. Contacts and Escalation]] - `contains` [EXTRACTED]
 - [[securityincident-response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_617
+#graphify/document #graphify/EXTRACTED #community/Incident_Response_Playbook__AgentShroud

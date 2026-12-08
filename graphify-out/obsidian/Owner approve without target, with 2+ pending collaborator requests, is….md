@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 87"
+community: "fake_owner_notice"
 location: "L944"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/fake_owner_notice
 ---
 
 # Owner /approve without target, with 2+ pending collaborator requests, is…
 
 ## Connections
-- [[.test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_87
+#graphify/rationale #graphify/EXTRACTED #community/fake_owner_notice

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/oauth_security.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "TestAuth"
-location: "L55"
+community: "_TrustCaptor"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/_TrustCaptor
 ---
 
 # .__init__()
 
 ## Connections
-- [[OAuthSecurityValidator]] - `method` [EXTRACTED]
+- [[_TrustCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/_TrustCaptor

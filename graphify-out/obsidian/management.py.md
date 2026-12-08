@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "Community 159"
+community: "ingest_api/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/ingest_api/mainpy
 ---
 
 # management.py
@@ -18,15 +18,15 @@ tags:
 - [[EgressFilterConfig]] - `imports` [EXTRACTED]
 - [[KeyRotationConfig]] - `imports` [EXTRACTED]
 - [[KeyRotationManager]] - `imports` [EXTRACTED]
-- [[api.py_2]] - `imports_from` [EXTRACTED]
+- [[api.py]] - `imports_from` [EXTRACTED]
 - [[approvals()]] - `contains` [EXTRACTED]
-- [[audit()_1]] - `contains` [EXTRACTED]
+- [[audit()]] - `contains` [EXTRACTED]
 - [[collaborators()]] - `contains` [EXTRACTED]
 - [[credentials_health()]] - `contains` [EXTRACTED]
 - [[credentials_status()]] - `contains` [EXTRACTED]
 - [[dashboard()]] - `contains` [EXTRACTED]
 - [[dashboard_main()]] - `contains` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_config.py]] - `imports_from` [EXTRACTED]
 - [[falco_dashboard()]] - `contains` [EXTRACTED]
 - [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_egress_allowlist()]] - `contains` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[update_egress_allowlist()]] - `contains` [EXTRACTED]
 - [[wazuh_dashboard()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

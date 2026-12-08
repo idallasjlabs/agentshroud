@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 64"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/sync-cve-registrypy
 ---
 
 # expr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_list_literals()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

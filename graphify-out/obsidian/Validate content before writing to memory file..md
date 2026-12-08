@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "Community 1161"
+community: "middleware.py"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1161
+  - community/middlewarepy
 ---
 
 # Validate content before writing to memory file.
 
 ## Connections
-- [[.validate_memory_write()]] - `rationale_for` [EXTRACTED]
+- [[dot-validate_memory_write()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1161
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

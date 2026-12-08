@@ -23,7 +23,7 @@ members: 17
 - [[Raw password (testing only, not recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
 - [[Signature]] - document - skills/openclaw/himalaya/references/configuration.md
 - [[System keyring (requires keyring feature)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[configuration_4]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[configuration_30]] - document - skills/openclaw/himalaya/references/configuration.md
 - [[iCloud Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/tests/test_path_isolation.py"
+source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: ".config"
-location: "L69"
+community: "TestKeyRotationManager"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/config
+  - community/TestKeyRotationManager
 ---
 
 # .manager()
 
 ## Connections
-- [[Create path isolation manager for testing.]] - `rationale_for` [EXTRACTED]
-- [[PathIsolationManager]] - `calls` [EXTRACTED]
-- [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[fixture_51]] - `references` [EXTRACTED]
+- [[Create a manager with test configuration.]] - `rationale_for` [EXTRACTED]
+- [[KeyRotationConfig]] - `calls` [EXTRACTED]
+- [[KeyRotationManager]] - `calls` [EXTRACTED]
+- [[TestKeyRotationManager]] - `method` [EXTRACTED]
+- [[fixture_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/config
+#graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager

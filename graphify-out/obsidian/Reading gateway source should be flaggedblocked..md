@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "test_privilege_separation.py"
 location: "L231"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/test_privilege_separationpy
 ---
 
 # Reading gateway source should be flagged/blocked.
 
 ## Connections
-- [[.test_gateway_source_read_flagged()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_gateway_source_read_flagged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy

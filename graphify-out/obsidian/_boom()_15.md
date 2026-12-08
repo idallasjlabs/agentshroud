@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "Community 1101"
-location: "L277"
+community: "CronStateMonitor"
+location: "L154"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1101
+  - community/CronStateMonitor
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_presidio_exception_falls_back_to_regex()]] - `indirect_call` [INFERRED]
+- [[dot-test_dispatch_failure_does_not_raise()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1101
+#graphify/code #graphify/INFERRED #community/CronStateMonitor

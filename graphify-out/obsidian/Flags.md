@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/coding-agent/SKILL.md"
 type: "document"
-community: "Community 533"
+community: "Coding Agent (bash-first)"
 location: "L103"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_533
+  - community/Coding_Agent_bash-first
 ---
 
 # Flags
 
 ## Connections
-- [[Codex CLI]] - `contains` [EXTRACTED]
+- [[Codex CLI_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_533
+#graphify/document #graphify/EXTRACTED #community/Coding_Agent_bash-first

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "Community 115"
+community: "ProxyResult"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/ProxyResult
 ---
 
 # _capture()
 
 ## Connections
-- [[.test_body_agent_id_used_when_header_missing()]] - `contains` [EXTRACTED]
+- [[dot-test_body_agent_id_used_when_header_missing()]] - `contains` [EXTRACTED]
 - [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

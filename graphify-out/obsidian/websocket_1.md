@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 92"
+community: "_FakeWSConnect"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/_FakeWSConnect
 ---
 
-# WebSocket
+# websocket
 
 ## Connections
-- [[.__init__()_100]] - `references` [EXTRACTED]
-- [[ws_soc_endpoint()]] - `references` [EXTRACTED]
+- [[hermes_dashboard_ws_proxy()]] - `references` [EXTRACTED]
+- [[slack_ws_relay()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect

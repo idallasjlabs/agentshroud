@@ -1,13 +1,13 @@
 ---
 source_file: "scripts/lib/container-runtime.sh"
 type: "code"
-community: "Community 2789"
+community: "container-runtime.sh (detection shim)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2789
+  - community/container-runtimesh_detection_shim
 ---
 
 # container-runtime.sh (detection shim)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2789
+#graphify/code #graphify/EXTRACTED #community/container-runtimesh_detection_shim

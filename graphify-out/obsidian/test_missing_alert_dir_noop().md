@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "Community 620"
+community: "FalcoAlertWatcher"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_620
+  - community/FalcoAlertWatcher
 ---
 
 # test_missing_alert_dir_noop()
 
 ## Connections
 - [[FalcoAlertWatcher]] - `uses` [INFERRED]
-- [[asyncio_1]] - `references` [EXTRACTED]
+- [[asyncio_73]] - `references` [EXTRACTED]
 - [[test_falco_watcher.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_620
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

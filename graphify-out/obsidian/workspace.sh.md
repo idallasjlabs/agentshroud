@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/workspace.sh"
 type: "code"
-community: "Community 1078"
+community: "workspace.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1078
+  - community/workspacesh
 ---
 
 # workspace.sh
@@ -21,7 +21,7 @@ tags:
 - [[cmd_rm()]] - `defines` [EXTRACTED]
 - [[cmd_shell()]] - `defines` [EXTRACTED]
 - [[cmd_tree()]] - `defines` [EXTRACTED]
-- [[usage()_1]] - `defines` [EXTRACTED]
+- [[usage()]] - `defines` [EXTRACTED]
 - [[workspace.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1078
+#graphify/code #graphify/EXTRACTED #community/workspacesh

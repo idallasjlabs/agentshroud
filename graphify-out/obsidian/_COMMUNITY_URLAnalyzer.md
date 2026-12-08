@@ -8,7 +8,7 @@ members: 65
 **Members:** 65 nodes
 
 ## Members
-- [[dot-__init__()_15]] - code - gateway/proxy/url_analyzer.py
+- [[dot-__init__()_14]] - code - gateway/proxy/url_analyzer.py
 - [[dot-_check_base64()]] - code - gateway/proxy/url_analyzer.py
 - [[dot-_is_private_ip()]] - code - gateway/proxy/url_analyzer.py
 - [[dot-_is_ssrf()]] - code - gateway/proxy/url_analyzer.py
@@ -49,7 +49,7 @@ members: 65
 - [[Data exfiltration patterns in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Edge cases and malformed URLs.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Ensure normal browsing URLs pass through.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Enum_8]] - code
+- [[Enum_2]] - code
 - [[Heuristic does this string look like base64-encoded data]] - rationale - gateway/proxy/url_analyzer.py
 - [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Resolve hostname to IP. Returns None on failure. NOTE DNS rebinding attacks…]] - rationale - gateway/proxy/url_analyzer.py
@@ -69,10 +69,10 @@ members: 65
 - [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
 - [[_looks_like_base64()]] - code - gateway/proxy/url_analyzer.py
 - [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
-- [[fixture_14]] - code
-- [[str_5]] - code
+- [[fixture_18]] - code
+- [[str_1]] - code
 - [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
-- [[url_analyzer.py_2]] - code - gateway/proxy/url_analyzer.py
+- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,12 +82,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_web_proxy.py]]
 - 2 edges to [[_COMMUNITY_TestSSRFDetection]]
-- 1 edge to [[_COMMUNITY_EgressEvent]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
 
 ## Top bridge nodes
 - [[URLAnalyzer]] - degree 13, connects to 2 communities
 - [[test_url_analyzer.py]] - degree 12, connects to 1 community
-- [[url_analyzer.py_2]] - degree 9, connects to 1 community
+- [[url_analyzer.py]] - degree 9, connects to 1 community
 - [[URLVerdict]] - degree 8, connects to 1 community

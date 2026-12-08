@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "Community 7"
+community: "test_redteam_probes.py"
 location: "L429"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_redteam_probespy
 ---
 
 # Owner messages should NOT be blocked when security module crashes (owner…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy

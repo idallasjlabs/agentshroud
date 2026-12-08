@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_cron_state_monitor.py"
+source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Community 84"
-location: "L154"
+community: "run_multi_host"
+location: "L132"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_84
+  - community/run_multi_host
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_dispatch_failure_does_not_raise()]] - `indirect_call` [INFERRED]
+- [[dot-test_runner_exception_marks_unreachable()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_84
+#graphify/code #graphify/INFERRED #community/run_multi_host

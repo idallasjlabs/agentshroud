@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/references/query.md"
+source_file: ".agents/skills/graphify/references/query.md"
 type: "document"
-community: "Community 339"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_339
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # graphify reference: query, path, explain
 
 ## Connections
+- [[dot-agentsskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 - [[For graphify explain_1]] - `contains` [EXTRACTED]
 - [[For graphify path_1]] - `contains` [EXTRACTED]
 - [[Step 0 — Constrained query expansion (REQUIRED before traversal)_1]] - `contains` [EXTRACTED]
 - [[Step 1 — Traversal_1]] - `contains` [EXTRACTED]
-- [[openclawskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_339
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

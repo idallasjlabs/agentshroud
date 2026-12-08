@@ -12,6 +12,6 @@ tags:
 # Return status for /manage/modules endpoint.
 
 ## Connections
-- [[dot-get_status()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-get_status()_3]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/CredentialInjector

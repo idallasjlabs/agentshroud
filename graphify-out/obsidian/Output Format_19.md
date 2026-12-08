@@ -1,17 +1,20 @@
 ---
-source_file: ".omp/agents/i-sec.md"
+source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "Community 1041"
-location: "L83"
+community: "Daedalus — Concept Illustrator"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1041
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Security Review (SEC)_4]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
+- [[architecture.puml (PlantUML)_4]] - `contains` [EXTRACTED]
+- [[diagramsREADME_4]] - `contains` [EXTRACTED]
+- [[flow.mmd (Mermaid)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1041
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

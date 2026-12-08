@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # str
@@ -14,4 +14,4 @@ tags:
 - [[MCPTransport]] - `inherits` [EXTRACTED]
 - [[PermissionLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

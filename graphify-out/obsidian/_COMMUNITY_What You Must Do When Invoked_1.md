@@ -15,9 +15,9 @@ members: 24
 - [[For the commit hook and native CLAUDE.md integration_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Honesty Rules_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Interpreter guard for subcommands_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Part A - Structural extraction for code files_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Part B - Semantic extraction (parallel subagents)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Part C - Merge AST + semantic into final extraction_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Part A - Structural extraction for code files_2]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Part B - Semantic extraction (parallel subagents)_2]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Part C - Merge AST + semantic into final extraction_2]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Step 1 - Ensure graphify is installed_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Step 2 - Detect files_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
@@ -28,7 +28,7 @@ members: 24
 - [[Step 6 - Generate Obsidian vault (opt-in) + HTML_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Step 9 - Save manifest, update cost tracker, clean up, and report_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
-- [[Usage_100]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Usage_112]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[What You Must Do When Invoked_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[What graphify is for_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 - [[openclawskillsgraphifySKILL]] - document - docker/config/openclaw/skills/graphify/SKILL.md

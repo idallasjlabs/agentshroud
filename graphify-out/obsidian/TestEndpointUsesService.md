@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "Community 18"
+community: "app"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/app
 ---
 
 # TestEndpointUsesService
 
 ## Connections
-- [[.test_email_send_routes_through_injectable_service()]] - `method` [EXTRACTED]
+- [[dot-test_email_send_routes_through_injectable_service()]] - `method` [EXTRACTED]
 - [[test_gateway_email_service.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/app

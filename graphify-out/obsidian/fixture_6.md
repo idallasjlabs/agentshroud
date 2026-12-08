@@ -1,16 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 135"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[approval_queue()]] - `references` [EXTRACTED]
+- [[egress_filter()_1]] - `references` [EXTRACTED]
+- [[encrypted_store()]] - `references` [EXTRACTED]
+- [[full_pipeline_config()]] - `references` [EXTRACTED]
+- [[ledger()_1]] - `references` [EXTRACTED]
+- [[prompt_guard()]] - `references` [EXTRACTED]
+- [[sanitizer()_3]] - `references` [EXTRACTED]
+- [[trust_manager()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

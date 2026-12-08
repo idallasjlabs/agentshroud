@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "A2AProxy"
-location: "L199"
+community: "DifferentialPIIDetector"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/DifferentialPIIDetector
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `method` [EXTRACTED]
-- [[_norm()_1]] - `calls` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

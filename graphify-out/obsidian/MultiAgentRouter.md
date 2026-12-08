@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # MultiAgentRouter
 
 ## Connections
-- [[.__init__()_142]] - `method` [EXTRACTED]
-- [[._build_forward_payload()]] - `method` [EXTRACTED]
-- [[.disabled_client()]] - `calls` [EXTRACTED]
-- [[.forward_to_agent()]] - `method` [EXTRACTED]
-- [[.forward_to_agent_stream()]] - `method` [EXTRACTED]
-- [[.health_check()_4]] - `method` [EXTRACTED]
-- [[.list_targets()]] - `method` [EXTRACTED]
-- [[.no_approval_client()]] - `calls` [EXTRACTED]
-- [[.register_bots()]] - `method` [EXTRACTED]
-- [[.resolve_target()]] - `method` [EXTRACTED]
+- [[dot-__init__()_73]] - `method` [EXTRACTED]
+- [[dot-_build_forward_payload()]] - `method` [EXTRACTED]
+- [[dot-disabled_client()]] - `calls` [EXTRACTED]
+- [[dot-forward_to_agent()]] - `method` [EXTRACTED]
+- [[dot-forward_to_agent_stream()]] - `method` [EXTRACTED]
+- [[dot-health_check()_1]] - `method` [EXTRACTED]
+- [[dot-list_targets()]] - `method` [EXTRACTED]
+- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[dot-register_bots()]] - `method` [EXTRACTED]
+- [[dot-resolve_target()]] - `method` [EXTRACTED]
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[AppState]] - `uses` [INFERRED]
 - [[ForwardRequest]] - `uses` [INFERRED]
@@ -29,14 +29,14 @@ tags:
 - [[Routes content to appropriate agent containers Routing priority 1. Explicit…]] - `rationale_for` [EXTRACTED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
-- [[client()_11]] - `uses` [INFERRED]
-- [[client()_12]] - `uses` [INFERRED]
+- [[client()_1]] - `uses` [INFERRED]
+- [[client()_2]] - `uses` [INFERRED]
 - [[ingest_apirouter.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
+- [[router()]] - `uses` [INFERRED]
 - [[router()_1]] - `uses` [INFERRED]
 - [[router()_2]] - `uses` [INFERRED]
-- [[router()_3]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_hermes_and_openclaw_coexist()]] - `uses` [INFERRED]
 - [[test_resolves_hermes_target()]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

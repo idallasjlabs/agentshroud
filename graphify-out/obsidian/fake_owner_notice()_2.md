@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 87"
-location: "L1188"
+community: ".test_stranger_within_limit_triggers_approval_workflow"
+location: "L7740"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/test_stranger_within_limit_triggers_approval_workflow
 ---
 
 # fake_owner_notice()
 
 ## Connections
-- [[.test_owner_addcollab_requires_target()]] - `contains` [EXTRACTED]
+- [[dot-test_stranger_within_limit_triggers_approval_workflow()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow

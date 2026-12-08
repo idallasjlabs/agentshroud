@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/skills/i-cr/SKILL.md"
+source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 98"
-location: "L8"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Skill: Code Review (CR)
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[Feedback Guidelines]] - `contains` [EXTRACTED]
-- [[Output Format_10]] - `contains` [EXTRACTED]
+- [[Output Format_23]] - `contains` [EXTRACTED]
 - [[Production-Specific Review Checks]] - `contains` [EXTRACTED]
 - [[Review Principles]] - `contains` [EXTRACTED]
-- [[Role_25]] - `contains` [EXTRACTED]
+- [[Role_43]] - `contains` [EXTRACTED]
+- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

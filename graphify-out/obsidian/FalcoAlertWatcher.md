@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 620"
+community: "FalcoAlertWatcher"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_620
+  - community/FalcoAlertWatcher
 ---
 
 # FalcoAlertWatcher
 
 ## Connections
-- [[.__init__()_2]] - `method` [EXTRACTED]
-- [[._handle_critical()]] - `method` [EXTRACTED]
-- [[._process_new_alerts()]] - `method` [EXTRACTED]
-- [[.run()]] - `method` [EXTRACTED]
-- [[.stop()]] - `method` [EXTRACTED]
-- [[.test_falco_critical_escalates_instance_shared_with_telegram()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_199]] - `method` [EXTRACTED]
+- [[dot-_handle_critical()]] - `method` [EXTRACTED]
+- [[dot-_process_new_alerts()]] - `method` [EXTRACTED]
+- [[dot-run()_11]] - `method` [EXTRACTED]
+- [[dot-stop()_8]] - `method` [EXTRACTED]
+- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `calls` [EXTRACTED]
 - [[Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.…]] - `rationale_for` [EXTRACTED]
 - [[TestLifespanWiring]] - `uses` [INFERRED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[test_stop_halts_run_loop()]] - `uses` [INFERRED]
 - [[test_warning_alert_not_blocked()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_620
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

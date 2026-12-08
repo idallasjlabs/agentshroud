@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 625"
+community: "TestOutboundScanUnification"
 location: "L5254"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_625
+  - community/TestOutboundScanUnification
 ---
 
 # Owner-ID-redacted form text must still reach the pipeline scan. Regression: the…
 
 ## Connections
-- [[.test_form_owner_id_redaction_continues_to_pipeline_scan()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_form_owner_id_redaction_continues_to_pipeline_scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_625
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundScanUnification

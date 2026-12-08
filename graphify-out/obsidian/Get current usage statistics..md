@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "Community 545"
+community: "._get_disk_io_stats"
 location: "L426"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_545
+  - community/_get_disk_io_stats
 ---
 
 # Get current usage statistics.
 
 ## Connections
-- [[.get_usage_stats()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_usage_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_545
+#graphify/rationale #graphify/EXTRACTED #community/_get_disk_io_stats

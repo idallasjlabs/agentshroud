@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 89"
+community: "ingest_api/main.py"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/ingest_api/mainpy
 ---
 
 # require_auth()
 
 ## Connections
-- [[.test_invalid_token_raises_401()]] - `calls` [EXTRACTED]
-- [[.test_valid_token_authenticates()]] - `calls` [EXTRACTED]
+- [[dot-test_invalid_token_raises_401()]] - `calls` [EXTRACTED]
+- [[dot-test_valid_token_authenticates()]] - `calls` [EXTRACTED]
 - [[HTTPAuthorizationCredentials]] - `references` [EXTRACTED]
 - [[Require valid Bearer token for all management endpoints.]] - `rationale_for` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 - [[verify_token()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

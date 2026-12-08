@@ -1,17 +1,19 @@
 ---
 source_file: "firmware/voice-terminal/main/ui_face.c"
 type: "code"
-community: "Community 173"
+community: "wakeword.c"
 location: "L172"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_173
+  - community/wakewordc
 ---
 
 # _touch_pressed()
 
 ## Connections
+- [[face_animation_pause()]] - `calls` [INFERRED]
+- [[face_set_emotion()]] - `calls` [INFERRED]
 - [[lv_event_t]] - `references` [EXTRACTED]
 - [[ui_face.c]] - `contains` [EXTRACTED]
 - [[vt_remote_log()]] - `calls` [INFERRED]
@@ -22,4 +24,4 @@ tags:
 - [[wakeword_triggered()]] - `calls` [INFERRED]
 - [[wakeword_tts_stop_request()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_173
+#graphify/code #graphify/INFERRED #community/wakewordc

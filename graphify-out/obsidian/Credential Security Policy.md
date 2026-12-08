@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Community 421"
+community: "Credential Security Policy"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Credential_Security_Policy
 ---
 
 # Credential Security Policy
@@ -14,16 +14,16 @@ tags:
 ## Connections
 - [[Access Control (7)]] - `contains` [EXTRACTED]
 - [[Access Control Matrix]] - `contains` [EXTRACTED]
-- [[Audit Logging_3]] - `contains` [EXTRACTED]
+- [[Audit Logging_10]] - `contains` [EXTRACTED]
 - [[Behavior Examples]] - `contains` [EXTRACTED]
 - [[CREDENTIAL-SECURITY-POLICY]] - `contains` [EXTRACTED]
 - [[Emergency Override]] - `contains` [EXTRACTED]
-- [[FAQ_1]] - `contains` [EXTRACTED]
-- [[Implementation Status]] - `contains` [EXTRACTED]
+- [[FAQ_2]] - `contains` [EXTRACTED]
+- [[Implementation Status_2]] - `contains` [EXTRACTED]
 - [[Implementation Steps]] - `contains` [EXTRACTED]
 - [[Implementation Strategy]] - `contains` [EXTRACTED]
 - [[Recommended Configuration (All 4 Options Combined)]] - `contains` [EXTRACTED]
 - [[Security Requirement]] - `contains` [EXTRACTED]
-- [[Summary_34]] - `contains` [EXTRACTED]
+- [[Summary_27]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_421
+#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "rationale"
-community: "Community 586"
+community: "_FakeRBAC"
 location: "L1027"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_586
+  - community/_FakeRBAC
 ---
 
 # A security-critical guard whose constructor RAISES during __init__ must NOT be…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCriticalGuardInitFailClosed]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_586
+#graphify/rationale #graphify/EXTRACTED #community/_FakeRBAC

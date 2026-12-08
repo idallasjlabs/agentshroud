@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 2"
+community: "lifespan.py"
 location: "L354"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/lifespanpy
 ---
 
 # TestSSHRequireApprovalFalse
 
 ## Connections
-- [[.no_approval_client()]] - `method` [EXTRACTED]
-- [[.test_non_auto_approved_executes_directly()]] - `method` [EXTRACTED]
+- [[dot-no_approval_client()]] - `method` [EXTRACTED]
+- [[dot-test_non_auto_approved_executes_directly()]] - `method` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[DataLedger]] - `uses` [INFERRED]
@@ -30,4 +30,4 @@ tags:
 - [[Test require_approval=false executes directly (Finding 5)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/lifespanpy

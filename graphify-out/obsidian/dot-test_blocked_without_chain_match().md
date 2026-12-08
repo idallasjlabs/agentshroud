@@ -12,7 +12,7 @@ tags:
 # .test_blocked_without_chain_match()
 
 ## Connections
-- [[TestToolChainAnalyzer]] - `method` [EXTRACTED]
+- [[TestToolChainAnalyzer_1]] - `method` [EXTRACTED]
 - [[_tool_req()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_tool_req

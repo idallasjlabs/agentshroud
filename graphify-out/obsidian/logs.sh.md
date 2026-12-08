@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/logs.sh"
 type: "code"
-community: "Community 2162"
+community: "logs.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2162
+  - community/logssh
 ---
 
 # logs.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[logs.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2162
+#graphify/code #graphify/EXTRACTED #community/logssh

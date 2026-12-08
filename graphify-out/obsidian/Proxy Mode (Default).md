@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1000"
+community: "Step-by-Step Installation"
 location: "L266"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1000
+  - community/Step-by-Step_Installation
 ---
 
 # Proxy Mode (Default)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 4 Choose Security Mode]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1000
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Installation

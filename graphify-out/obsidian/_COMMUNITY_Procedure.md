@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Procedure
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[0. Preflight (both environments)]] - document - prompts/sunday-upgrade.md
@@ -26,6 +26,7 @@ members: 18
 - [[Procedure]] - document - prompts/sunday-upgrade.md
 - [[THE RUN IS JUDGED ON STATE CHANGE, NOT ON STEPS COMPLETED]] - document - prompts/sunday-upgrade.md
 - [[USE THE DETERMINISTIC SCRIPT — do not improvise these steps]] - document - prompts/sunday-upgrade.md
+- [[sunday-upgrade]] - document - prompts/sunday-upgrade.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +34,3 @@ members: 18
 TABLE source_file, type FROM #community/Procedure
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_upgrade-2026-10-12]]
-
-## Top bridge nodes
-- [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - degree 7, connects to 1 community

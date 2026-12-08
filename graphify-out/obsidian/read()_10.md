@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 32"
-location: "L564"
+community: ".test_fetch_paginates_via_link_cursor"
+location: "L522"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/test_fetch_paginates_via_link_cursor
 ---
 
 # read()
 
 ## Connections
-- [[test_relay_idle_timeout_closes_writer()]] - `contains` [EXTRACTED]
+- [[dot-test_fetch_paginates_via_link_cursor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/test_fetch_paginates_via_link_cursor

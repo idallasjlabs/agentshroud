@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "document"
-community: "Community 691"
+community: "AgentShroud Data Dictionary"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_691
+  - community/AgentShroud_Data_Dictionary
 ---
 
 # Security Management Entities
@@ -16,4 +16,4 @@ tags:
 - [[ApprovalRequest_1]] - `contains` [EXTRACTED]
 - [[TrustLevel_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_691
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Data_Dictionary

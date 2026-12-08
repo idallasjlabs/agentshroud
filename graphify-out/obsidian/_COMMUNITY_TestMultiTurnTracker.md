@@ -14,7 +14,7 @@ members: 44
 - [[dot-test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[dot-test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[dot-test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_edge_cases()_2]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[dot-test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[dot-test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[dot-test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[dot-test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
@@ -43,7 +43,7 @@ members: 44
 - [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test edge cases and error conditions._1]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py

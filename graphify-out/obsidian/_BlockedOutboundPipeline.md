@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "Community 18"
+community: "AgentTarget"
 location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/AgentTarget
 ---
 
 # _BlockedOutboundPipeline
 
 ## Connections
-- [[.process_inbound()_5]] - `method` [EXTRACTED]
-- [[.process_outbound()_3]] - `method` [EXTRACTED]
-- [[.test_blocked_outbound_replaced_with_policy_notice()]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_1]] - `method` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `method` [EXTRACTED]
+- [[dot-test_blocked_outbound_replaced_with_policy_notice()]] - `calls` [EXTRACTED]
 - [[Inbound passes; outbound returns blocked=True with the original text intact.]] - `rationale_for` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

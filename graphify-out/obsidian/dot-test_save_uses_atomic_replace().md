@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestMultiBotIsolation"
+community: "TestAtomicRegistryWrites"
 location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotIsolation
+  - community/TestAtomicRegistryWrites
 ---
 
 # .test_save_uses_atomic_replace()
@@ -16,4 +16,4 @@ tags:
 - [[_save_sessions must go through os.replace(tmp, final), never a partial in-place…]] - `rationale_for` [EXTRACTED]
 - [[spy_replace()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotIsolation
+#graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites

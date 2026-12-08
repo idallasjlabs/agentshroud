@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[TestRunAndSendCveReportImageScans]] - `method` [EXTRACTED]
-- [[_fake_send()_12]] - `contains` [EXTRACTED]
-- [[_fake_send()_5]] - `indirect_call` [INFERRED]
+- [[_fake_send()_15]] - `contains` [EXTRACTED]
+- [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[_fake_trivy_scan()_4]] - `contains` [EXTRACTED]
 - [[_fake_trivy_scan()_5]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 - [[run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

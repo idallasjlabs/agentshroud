@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
+community: "LLMProxy"
 location: "L1858"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/LLMProxy
 ---
 
 # Scan Anthropic tool_use blocks; replace denied tools with a text error block.…
 
 ## Connections
-- [[._enforce_tool_acl()]] - `rationale_for` [EXTRACTED]
+- [[dot-_enforce_tool_acl()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy

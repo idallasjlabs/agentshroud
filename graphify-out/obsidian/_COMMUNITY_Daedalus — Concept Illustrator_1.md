@@ -1,18 +1,24 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Daedalus — Concept Illustrator
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_1]] - document - docker/config/openclaw/skills/i-daedalus/README.md
-- [[Purpose_46]] - document - docker/config/openclaw/skills/i-daedalus/README.md
-- [[Related Skills_12]] - document - docker/config/openclaw/skills/i-daedalus/README.md
-- [[Usage_13]] - document - docker/config/openclaw/skills/i-daedalus/README.md
-- [[openclawskillsi-daedalusREADME]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[Daedalus — Concept Illustrator_1]] - document - .agents/skills/daedalus/SKILL.md
+- [[Input Requirements_9]] - document - .agents/skills/daedalus/SKILL.md
+- [[Output Format_16]] - document - .agents/skills/daedalus/SKILL.md
+- [[Persona_9]] - document - .agents/skills/daedalus/SKILL.md
+- [[Quality Checklist_9]] - document - .agents/skills/daedalus/SKILL.md
+- [[Role_20]] - document - .agents/skills/daedalus/SKILL.md
+- [[System Prompt_9]] - document - .agents/skills/daedalus/SKILL.md
+- [[architecture.puml (PlantUML)_1]] - document - .agents/skills/daedalus/SKILL.md
+- [[daedalusSKILL]] - document - .agents/skills/daedalus/SKILL.md
+- [[diagramsREADME_1]] - document - .agents/skills/daedalus/SKILL.md
+- [[flow.mmd (Mermaid)_1]] - document - .agents/skills/daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +26,3 @@ members: 5
 TABLE source_file, type FROM #community/Daedalus__Concept_Illustrator
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Daedalus — Concept Illustrator_1]] - degree 5, connects to 1 community

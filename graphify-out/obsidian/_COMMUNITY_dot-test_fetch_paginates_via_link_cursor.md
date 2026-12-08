@@ -18,14 +18,14 @@ members: 18
 - [[TestFetch]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[__enter__()_5]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[__exit__()_5]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[__init__()_26]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[__init__()_23]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_fake_urlopen()_5]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_fake_urlopen()_6]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_fake_urlopen()_7]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_fake_urlopen()_8]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_fake_urlopen()_9]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[aquasecuritytrivy 403s the Actions token but serves the public feed.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[read()_12]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[read()_10]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 
 ## Live Query (requires Dataview plugin)
 

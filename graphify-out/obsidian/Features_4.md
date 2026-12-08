@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/README.md"
 type: "document"
-community: "Community 783"
+community: "Browser Extension"
 location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_783
+  - community/Browser_Extension
 ---
 
 # Features
@@ -17,6 +17,6 @@ tags:
 - [[3. Form Fill Request (Reverse Flow)]] - `contains` [EXTRACTED]
 - [[4. Tab Session Exporter]] - `contains` [EXTRACTED]
 - [[5. Reading List Queue]] - `contains` [EXTRACTED]
-- [[Browser Extension]] - `contains` [EXTRACTED]
+- [[Browser Extension_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_783
+#graphify/document #graphify/EXTRACTED #community/Browser_Extension

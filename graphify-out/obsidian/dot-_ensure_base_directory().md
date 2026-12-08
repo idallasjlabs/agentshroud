@@ -12,7 +12,7 @@ tags:
 # ._ensure_base_directory()
 
 ## Connections
-- [[dot-__init__()_174]] - `calls` [EXTRACTED]
+- [[dot-__init__()_140]] - `calls` [EXTRACTED]
 - [[Create base agentshroud temp directory if it doesn't exist.]] - `rationale_for` [EXTRACTED]
 - [[PathIsolationManager]] - `method` [EXTRACTED]
 

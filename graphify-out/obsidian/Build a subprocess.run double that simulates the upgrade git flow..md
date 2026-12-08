@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_api_coverage.py"
 type: "rationale"
-community: "Community 808"
+community: "TestAgentshroudUpdates"
 location: "L666"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_808
+  - community/TestAgentshroudUpdates
 ---
 
 # Build a subprocess.run double that simulates the upgrade git flow.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_gitless_run()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_808
+#graphify/rationale #graphify/EXTRACTED #community/TestAgentshroudUpdates

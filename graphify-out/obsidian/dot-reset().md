@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/module_stats.py"
+source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "test_module_stats.py"
-location: "L72"
+community: "ProgressiveLockdown"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/ProgressiveLockdown
 ---
 
 # .reset()
 
 ## Connections
-- [[ModuleStatsCollector]] - `method` [EXTRACTED]
+- [[Owner command reset lockdown state for a principal. Returns True if existed.]] - `rationale_for` [EXTRACTED]
+- [[ProgressiveLockdown]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 87"
-location: "L830"
+community: "fake_owner_notice"
+location: "L961"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/fake_owner_notice
 ---
 
 # fake_owner_notice()
 
 ## Connections
-- [[.test_owner_approve_command_resolves_pending_username_alias()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/fake_owner_notice

@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Configuration  Environment Variables_18]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Function Details_30]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Key Classes  Functions_32]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Purpose_40]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Related_32]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Responsibilities_32]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Configuration  Environment Variables_31]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Function Details_51]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Purpose_188]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Related_58]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Responsibilities_58]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[Severity Order (for ranking)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Threat Model_29]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[generate_summary(report)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[parse_trivy_output(raw)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[save_report(report, log_dir)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[trivy_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[trivy_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[trivy_report.py]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-opencodeagentsapollo]] - document - .opencode/agents/apollo.md
-- [[API Call Structure_5]] - document - .opencode/agents/apollo.md
-- [[Apollo — Audio Systems Producer_5]] - document - .opencode/agents/apollo.md
-- [[Audio Quality Settings_5]] - document - .opencode/agents/apollo.md
-- [[Error Handling_6]] - document - .opencode/agents/apollo.md
-- [[Input Requirements_9]] - document - .opencode/agents/apollo.md
-- [[Output_5]] - document - .opencode/agents/apollo.md
-- [[Primary API Text-to-Dialogue_5]] - document - .opencode/agents/apollo.md
-- [[Quality Checklist_9]] - document - .opencode/agents/apollo.md
-- [[Quick Mode Create Podcast API_5]] - document - .opencode/agents/apollo.md
-- [[Role_33]] - document - .opencode/agents/apollo.md
-- [[Script Parsing_5]] - document - .opencode/agents/apollo.md
-- [[Technical Specification_5]] - document - .opencode/agents/apollo.md
-- [[Voice Configuration_5]] - document - .opencode/agents/apollo.md
+- [[API Call Structure_5]] - document - .github/agents/i-apollo.agent.md
+- [[Apollo — Audio Systems Producer_8]] - document - .github/agents/i-apollo.agent.md
+- [[Audio Quality Settings_5]] - document - .github/agents/i-apollo.agent.md
+- [[Error Handling_15]] - document - .github/agents/i-apollo.agent.md
+- [[Input Requirements_77]] - document - .github/agents/i-apollo.agent.md
+- [[Output_16]] - document - .github/agents/i-apollo.agent.md
+- [[Primary API Text-to-Dialogue_5]] - document - .github/agents/i-apollo.agent.md
+- [[Quality Checklist_69]] - document - .github/agents/i-apollo.agent.md
+- [[Quick Mode Create Podcast API_5]] - document - .github/agents/i-apollo.agent.md
+- [[Role_271]] - document - .github/agents/i-apollo.agent.md
+- [[Script Parsing_5]] - document - .github/agents/i-apollo.agent.md
+- [[Technical Specification_5]] - document - .github/agents/i-apollo.agent.md
+- [[Voice Configuration_5]] - document - .github/agents/i-apollo.agent.md
+- [[i-apollo.agent]] - document - .github/agents/i-apollo.agent.md
 
 ## Live Query (requires Dataview plugin)
 

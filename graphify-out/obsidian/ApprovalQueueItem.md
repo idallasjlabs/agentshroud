@@ -1,37 +1,37 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # ApprovalQueueItem
 
 ## Connections
-- [[._notify_telegram()]] - `references` [EXTRACTED]
-- [[.decide()]] - `references` [EXTRACTED]
-- [[.decide()_1]] - `references` [EXTRACTED]
-- [[.get_item()_1]] - `references` [EXTRACTED]
-- [[.get_item()_2]] - `references` [EXTRACTED]
-- [[.get_pending()_1]] - `references` [EXTRACTED]
-- [[.get_pending()_2]] - `references` [EXTRACTED]
-- [[.load_all()]] - `references` [EXTRACTED]
-- [[.load_pending()]] - `references` [EXTRACTED]
-- [[.save()_1]] - `references` [EXTRACTED]
-- [[.submit()]] - `references` [EXTRACTED]
-- [[.submit()_1]] - `references` [EXTRACTED]
-- [[.test_store_expires_old_items()]] - `calls` [EXTRACTED]
-- [[.test_store_persists_across_reopen()]] - `calls` [EXTRACTED]
-- [[.test_store_save_and_load()]] - `calls` [EXTRACTED]
-- [[.test_store_update_status()]] - `calls` [EXTRACTED]
+- [[dot-_notify_telegram()]] - `references` [EXTRACTED]
+- [[dot-decide()_1]] - `references` [EXTRACTED]
+- [[dot-decide()]] - `references` [EXTRACTED]
+- [[dot-get_item()_1]] - `references` [EXTRACTED]
+- [[dot-get_item()_2]] - `references` [EXTRACTED]
+- [[dot-get_pending()_1]] - `references` [EXTRACTED]
+- [[dot-get_pending()]] - `references` [EXTRACTED]
+- [[dot-load_all()]] - `references` [EXTRACTED]
+- [[dot-load_pending()]] - `references` [EXTRACTED]
+- [[dot-save()_2]] - `references` [EXTRACTED]
+- [[dot-submit()_1]] - `references` [EXTRACTED]
+- [[dot-submit()]] - `references` [EXTRACTED]
+- [[dot-test_store_expires_old_items()]] - `calls` [EXTRACTED]
+- [[dot-test_store_persists_across_reopen()]] - `calls` [EXTRACTED]
+- [[dot-test_store_save_and_load()]] - `calls` [EXTRACTED]
+- [[dot-test_store_update_status()]] - `calls` [EXTRACTED]
 - [[A pending approval request in the queue]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestApprovalStorePersistence]] - `uses` [INFERRED]
 - [[_make_item()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

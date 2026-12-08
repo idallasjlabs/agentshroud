@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/security/encoding_detector.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L69"
+community: "middleware.py"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/middlewarepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EncodingConfig]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `method` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[dot-_load_write_windows()]] - `calls` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `references` [EXTRACTED]
+- [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[Path_44]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 5"
+community: "RBACConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # test_tool_acl.py
@@ -29,11 +29,11 @@ tags:
 - [[Tests for gatewaysecuritytool_acl.py — V9-T2 Tool-level access control.]] - `rationale_for` [EXTRACTED]
 - [[ToolACLConfig]] - `imports` [EXTRACTED]
 - [[ToolACLEnforcer]] - `imports` [EXTRACTED]
-- [[_make_rbac()_1]] - `contains` [EXTRACTED]
-- [[enforcer()_3]] - `contains` [EXTRACTED]
+- [[_make_rbac()]] - `contains` [EXTRACTED]
+- [[enforcer()_2]] - `contains` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
-- [[rbac()_6]] - `contains` [EXTRACTED]
+- [[rbac()_3]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[tool_acl.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

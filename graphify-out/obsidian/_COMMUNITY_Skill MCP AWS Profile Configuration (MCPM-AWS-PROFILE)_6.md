@@ -14,9 +14,9 @@ members: 36
 - [[dot-ompagentsi-mcpm-aws-profile]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[AWS Profile Basics_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[AWS SSO Configuration_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Best Practices_10]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Best Practices_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Check Current Profile_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_8]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Configuration Files_12]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Configure New Profile_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Default Profile vs Named Profiles_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Initial SSO Setup_6]] - document - .omp/agents/i-mcpm-aws-profile.md
@@ -32,13 +32,13 @@ members: 36
 - [[Option 2 Manual Configuration_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Organization_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Quick Reference_10]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Related Skills_92]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Role_142]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Related Skills_90]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Role_115]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Scenario Development → Production_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Security_22]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Security_17]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Switch AWS Profile for MCP_6]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_26]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Troubleshooting_17]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Use SSO Profile with MCP_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Using AssumeRole for Cross-Account Access_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[View Configured Profiles_6]] - document - .omp/agents/i-mcpm-aws-profile.md

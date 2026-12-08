@@ -1,17 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/apple_engine.py.md"
-type: "document"
-community: "Community 793"
+source_file: "gateway/runtime/apple_engine.py"
+type: "code"
+community: "ContainerEngine"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/ContainerEngine
 ---
 
-# apple_engine.py.md
+# apple_engine.py
 
 ## Connections
-- [[apple_engine.py_1]] - `contains` [EXTRACTED]
+- [[AppleContainerEngine]] - `contains` [EXTRACTED]
+- [[ContainerEngine]] - `imports` [EXTRACTED]
+- [[ContainerInfo]] - `imports` [EXTRACTED]
+- [[engine.py]] - `imports_from` [EXTRACTED]
+- [[runtime__init__.py]] - `re_exports` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_793
+#graphify/code #graphify/EXTRACTED #community/ContainerEngine

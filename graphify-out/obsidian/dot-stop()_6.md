@@ -12,7 +12,7 @@ tags:
 # .stop()
 
 ## Connections
-- [[dot-_cmd()]] - `calls` [EXTRACTED]
+- [[dot-_cmd()_1]] - `calls` [EXTRACTED]
 - [[DockerEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DockerEngine

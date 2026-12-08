@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/APPLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 387"
+community: "Apple Services Setup Guide"
 location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_387
+  - community/Apple_Services_Setup_Guide
 ---
 
 # 📋 Setup Checklist
@@ -18,4 +18,4 @@ tags:
 - [[Test Access]] - `contains` [EXTRACTED]
 - [[iCloud Services_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_387
+#graphify/document #graphify/EXTRACTED #community/Apple_Services_Setup_Guide

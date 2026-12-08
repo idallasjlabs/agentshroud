@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: ".github/agents/i-pr.agent.md"
 type: "document"
-community: "Community 1342"
-location: "L13"
+community: "Skill: Pull Request (PR) Generator"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1342
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Objective
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1342
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

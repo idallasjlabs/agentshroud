@@ -12,7 +12,7 @@ tags:
 # ._load_privacy_policy()
 
 ## Connections
-- [[dot-__init__()_50]] - `calls` [EXTRACTED]
+- [[dot-__init__()_81]] - `calls` [EXTRACTED]
 - [[dot-_recompile_private_data_patterns()]] - `calls` [EXTRACTED]
 - [[Load optional admin-private tool patterns from policy file.]] - `rationale_for` [EXTRACTED]
 - [[MCPPermissionManager]] - `method` [EXTRACTED]

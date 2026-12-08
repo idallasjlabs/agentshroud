@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "rationale"
-community: "Community 100"
+community: "EncryptedStore"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/EncryptedStore
 ---
 
 # Best-effort zeroing of key material using ctypes.memset. Works on bytearray and…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_secure_zero()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_100
+#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

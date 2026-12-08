@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "Community 17"
+community: "HTTPForwarder"
 location: "L524"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/HTTPForwarder
 ---
 
 # Verify forwarder handles errors gracefully.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forwarder_error_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/HTTPForwarder

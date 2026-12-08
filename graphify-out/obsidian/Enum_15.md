@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_e2e_proxypy
 ---
 
 # Enum
 
 ## Connections
-- [[SubagentEventType]] - `inherits` [EXTRACTED]
-- [[subagent_monitor.py_2]] - `imports_from` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
+- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

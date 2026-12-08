@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 437"
+community: "set_mode"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_437
+  - community/set_mode
 ---
 
 # _auto_revert()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[set_mode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_437
+#graphify/code #graphify/EXTRACTED #community/set_mode

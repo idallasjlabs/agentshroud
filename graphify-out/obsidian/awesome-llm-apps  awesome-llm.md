@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.0/RELEASE-ANNOUNCEMENT-v1.0.0.md"
 type: "document"
-community: "Community 470"
+community: "AgentShroud Security Overview v0.8.0"
 location: "L170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_470
+  - community/AgentShroud_Security_Overview_v080
 ---
 
 # awesome-llm-apps / awesome-llm
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Awesome-List PR Templates]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_470
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Overview_v080

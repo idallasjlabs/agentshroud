@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 111"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/AgentRegistry
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
-- [[git_guard.py]] - `imports_from` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

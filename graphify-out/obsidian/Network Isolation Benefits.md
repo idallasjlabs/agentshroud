@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "document"
-community: "Community 909"
+community: "AgentShroud System Architecture Document (SAD)"
 location: "L196"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_909
+  - community/AgentShroud_System_Architecture_Document_SAD
 ---
 
 # Network Isolation Benefits:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Two-Network Docker Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_909
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_System_Architecture_Document_SAD

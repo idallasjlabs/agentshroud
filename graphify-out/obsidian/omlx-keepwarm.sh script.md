@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/omlx-keepwarm.sh"
 type: "code"
-community: "Community 403"
+community: "_call_llm_stream"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/_call_llm_stream
 ---
 
 # omlx-keepwarm.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[omlx-keepwarm.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/_call_llm_stream

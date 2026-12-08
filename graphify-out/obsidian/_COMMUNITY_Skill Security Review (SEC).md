@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-agentsagentsi-sec]] - document - .agents/agents/i-sec.md
-- [[Anti-Patterns to Flag]] - document - .agents/agents/i-sec.md
-- [[Core Principle]] - document - .agents/agents/i-sec.md
-- [[Layer 1 Application Security]] - document - .agents/agents/i-sec.md
-- [[Layer 2 Container Security]] - document - .agents/agents/i-sec.md
-- [[Layer 3 Network Security]] - document - .agents/agents/i-sec.md
-- [[Layer 4 Data Flow Security]] - document - .agents/agents/i-sec.md
-- [[Output Format_11]] - document - .agents/agents/i-sec.md
-- [[Review Layers]] - document - .agents/agents/i-sec.md
-- [[Role_34]] - document - .agents/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model]] - document - .agents/agents/i-sec.md
-- [[Skill Security Review (SEC)]] - document - .agents/agents/i-sec.md
-- [[Verification Commands]] - document - .agents/agents/i-sec.md
+- [[Anti-Patterns to Flag]] - document - .github/agents/i-sec.agent.md
+- [[Core Principle]] - document - .github/agents/i-sec.agent.md
+- [[Layer 1 Application Security]] - document - .github/agents/i-sec.agent.md
+- [[Layer 2 Container Security]] - document - .github/agents/i-sec.agent.md
+- [[Layer 3 Network Security]] - document - .github/agents/i-sec.agent.md
+- [[Layer 4 Data Flow Security]] - document - .github/agents/i-sec.agent.md
+- [[Output Format]] - document - .github/agents/i-sec.agent.md
+- [[Review Layers]] - document - .github/agents/i-sec.agent.md
+- [[Role_1]] - document - .github/agents/i-sec.agent.md
+- [[SecureClaw-Specific Threat Model]] - document - .github/agents/i-sec.agent.md
+- [[Skill Security Review (SEC)]] - document - .github/agents/i-sec.agent.md
+- [[Verification Commands]] - document - .github/agents/i-sec.agent.md
+- [[i-sec.agent]] - document - .github/agents/i-sec.agent.md
 
 ## Live Query (requires Dataview plugin)
 

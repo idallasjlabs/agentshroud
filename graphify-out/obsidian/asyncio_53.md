@@ -1,24 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 244"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_244
+  - community/A2AProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[.test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
-- [[.test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
-- [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
-- [[.test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
-- [[.test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
-- [[.test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
-- [[.test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[.test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[.test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_never_policy_gated()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_still_audited()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_malformed_body_is_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_unknown_token_is_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_244
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

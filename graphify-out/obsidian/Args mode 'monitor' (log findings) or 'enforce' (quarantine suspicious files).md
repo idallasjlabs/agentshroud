@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "Community 111"
+community: "GitGuard"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/GitGuard
 ---
 
 # Args: mode: 'monitor' (log findings) or 'enforce' (quarantine suspicious files)
 
 ## Connections
-- [[.__init__()_115]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_15]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_111
+#graphify/rationale #graphify/EXTRACTED #community/GitGuard

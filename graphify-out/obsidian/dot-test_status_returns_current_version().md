@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[GET status should return current version]] - `rationale_for` [EXTRACTED]
 - [[TestVersionConsistency]] - `method` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

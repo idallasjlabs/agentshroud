@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[check()_14]] - code - tests/startup_smoke/test_openclaw_readiness_retry.sh
+- [[check()_12]] - code - tests/startup_smoke/test_openclaw_readiness_retry.sh
 - [[test_openclaw_readiness_retry.sh]] - code - tests/startup_smoke/test_openclaw_readiness_retry.sh
 - [[test_openclaw_readiness_retry.sh script]] - code - tests/startup_smoke/test_openclaw_readiness_retry.sh
 

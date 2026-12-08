@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "Community 47"
+community: "soc/models.py"
 location: "L135"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_47
+  - graphify/EXTRACTED
+  - community/soc/modelspy
 ---
 
 # TestWSEvent
 
 ## Connections
-- [[.test_construction()]] - `method` [EXTRACTED]
+- [[dot-test_construction()_2]] - `method` [EXTRACTED]
 - [[WSEvent]] - `uses` [INFERRED]
 - [[WSEventType]] - `uses` [INFERRED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

@@ -43,8 +43,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
 - 1 edge to [[_COMMUNITY_Colima & Docker Operations Guide — AgentShroud]]
-- 1 edge to [[_COMMUNITY_hermesSOUL]]
 - 1 edge to [[_COMMUNITY_Hermes Agent — Connection Setup]]
+- 1 edge to [[_COMMUNITY_hermesSOUL]]
 - 1 edge to [[_COMMUNITY_WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)]]
 
 ## Top bridge nodes

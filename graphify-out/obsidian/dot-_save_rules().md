@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add_rule()]] - `calls` [EXTRACTED]
 - [[dot-approve()]] - `calls` [EXTRACTED]
-- [[dot-cleanup_expired()_1]] - `calls` [EXTRACTED]
+- [[dot-cleanup_expired()_3]] - `calls` [EXTRACTED]
 - [[dot-deny()]] - `calls` [EXTRACTED]
 - [[dot-remove_rule()]] - `calls` [EXTRACTED]
 - [[dot-revoke_decision()]] - `calls` [EXTRACTED]

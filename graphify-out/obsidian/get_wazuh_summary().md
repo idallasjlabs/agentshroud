@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1401"
+community: "get_wazuh_summary"
 location: "L744"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1401
+  - community/get_wazuh_summary
 ---
 
 # get_wazuh_summary()
 
 ## Connections
-- [[.test_clean_when_installed_not_running()_1]] - `calls` [EXTRACTED]
-- [[.test_not_run_when_no_alert_dir()_1]] - `calls` [EXTRACTED]
-- [[.test_returns_summary_for_empty_dir()_1]] - `calls` [EXTRACTED]
-- [[Any_65]] - `references` [EXTRACTED]
+- [[dot-test_clean_when_installed_not_running()_2]] - `calls` [EXTRACTED]
+- [[dot-test_not_run_when_no_alert_dir()_1]] - `calls` [EXTRACTED]
+- [[dot-test_returns_summary_for_empty_dir()_1]] - `calls` [EXTRACTED]
+- [[Any_68]] - `references` [EXTRACTED]
 - [[Return latest Wazuh alert summary from the shared alert volume. wazuh-agentd…]] - `rationale_for` [EXTRACTED]
 - [[_is_wazuh_agent_running()]] - `calls` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 - [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1401
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

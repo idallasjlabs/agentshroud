@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AlertDispatcher"
+community: "get_wazuh_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/get_wazuh_summary
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_170]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

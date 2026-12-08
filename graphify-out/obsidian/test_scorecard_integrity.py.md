@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_integrity.py"
 type: "code"
-community: "Community 154"
+community: "test_scorecard_integrity.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/test_scorecard_integritypy
 ---
 
 # test_scorecard_integrity.py
@@ -36,4 +36,4 @@ tags:
 - [[test_vuln_not_run_scores_1()]] - `contains` [EXTRACTED]
 - [[test_vuln_stale_report_scores_1()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

@@ -1,23 +1,24 @@
 ---
-source_file: "gateway/proxy/web_content_scanner.py"
-type: "code"
-community: "Community 274"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
+type: "document"
+community: "web_content_scanner.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/web_content_scannerpy
 ---
 
 # web_content_scanner.py
 
 ## Connections
-- [[ContentFinding]] - `contains` [EXTRACTED]
-- [[Enum_29]] - `imports_from` [EXTRACTED]
-- [[FindingSeverity]] - `contains` [EXTRACTED]
-- [[ScanResult_2]] - `contains` [EXTRACTED]
-- [[WebContentScanner]] - `contains` [EXTRACTED]
-- [[test_xml_dtd_control.py]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_22]] - `contains` [EXTRACTED]
+- [[Function Details_36]] - `contains` [EXTRACTED]
+- [[Injection Pattern Weights]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_39]] - `contains` [EXTRACTED]
+- [[Purpose_172]] - `contains` [EXTRACTED]
+- [[Related_43]] - `contains` [EXTRACTED]
+- [[Responsibilities_43]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_274
+#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy

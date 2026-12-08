@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 49"
+community: "soc/models.py"
 location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/modelspy
 ---
 
 # _engine_health_to_health()
 
 ## Connections
-- [[._describe_service()]] - `calls` [EXTRACTED]
+- [[dot-_describe_service()]] - `calls` [EXTRACTED]
 - [[HealthStatus]] - `uses` [INFERRED]
 - [[services.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

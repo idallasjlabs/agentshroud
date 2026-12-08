@@ -88,7 +88,7 @@ members: 86
 - [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
 - [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
 - [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[asyncio_76]] - code
+- [[asyncio_51]] - code
 - [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
 - [[get_agent_cves()]] - code - gateway/soc/router.py
 - [[get_config()_1]] - code - gateway/soc/router.py
@@ -104,18 +104,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 47 edges to [[_COMMUNITY_socrouter.py]]
+- 15 edges to [[_COMMUNITY_socmodels.py]]
 - 9 edges to [[_COMMUNITY_AsyncMock]]
-- 9 edges to [[_COMMUNITY_Severity]]
 - 6 edges to [[_COMMUNITY_RBACConfig]]
-- 6 edges to [[_COMMUNITY_socmodels.py]]
 - 2 edges to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
 - 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 1 edge to [[_COMMUNITY_Any]]
+- 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
 - 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 43, connects to 6 communities
+- [[test_soc_bots.py]] - degree 43, connects to 5 communities
 - [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
 - [[dot-test_filters_egress_log_by_bot_id()]] - degree 7, connects to 3 communities
 - [[dot-test_filters_events_by_exact_bot_id()]] - degree 7, connects to 3 communities

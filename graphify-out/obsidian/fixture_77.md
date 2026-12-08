@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_edge_service_routespy
 ---
 
 # fixture
 
 ## Connections
-- [[pipeline()_1]] - `references` [EXTRACTED]
+- [[no_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 46"
+community: "AppleContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/AppleContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[.__call__()_11]] - `references` [EXTRACTED]
-- [[.__init__()_166]] - `references` [EXTRACTED]
-- [[._clean_tool()]] - `references` [EXTRACTED]
-- [[._coerce()]] - `references` [EXTRACTED]
-- [[._handle()]] - `references` [EXTRACTED]
+- [[dot-inspect()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

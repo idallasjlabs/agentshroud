@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/canvas_proxy.py"
 type: "code"
-community: "Community 207"
+community: "GatewayEmailService"
 location: "L306"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_207
+  - graphify/EXTRACTED
+  - community/GatewayEmailService
 ---
 
 # upstream_to_client()
 
 ## Connections
-- [[.send()]] - `calls` [INFERRED]
+- [[dot-send()_1]] - `calls` [INFERRED]
 - [[_handle_websocket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

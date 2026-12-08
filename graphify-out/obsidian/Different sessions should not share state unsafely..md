@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 881"
+community: "TestContextGuard"
 location: "L344"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_881
+  - community/TestContextGuard
 ---
 
 # Different sessions should not share state unsafely.
 
 ## Connections
-- [[.test_session_isolation()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_session_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_881
+#graphify/rationale #graphify/EXTRACTED #community/TestContextGuard

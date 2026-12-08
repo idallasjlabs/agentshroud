@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 64"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/soc/routerpy
 ---
 
 # RuntimeError
 
 ## Connections
-- [[SyncError]] - `inherits` [EXTRACTED]
+- [[KillSwitchError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

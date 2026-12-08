@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "rationale"
-community: "Community 13"
+community: "TeamsConfig"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/TeamsConfig
 ---
 
 # Tests for gateway/proxy/collaborator_responses.py — response template…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_collaborator_responses.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_13
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

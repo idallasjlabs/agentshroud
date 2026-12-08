@@ -1,13 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2701"
+community: "ReportIntegrityError"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2701
+  - community/ReportIntegrityError
 ---
 
 # Exception
 
-#graphify/code #graphify/EXTRACTED #community/Community_2701
+## Connections
+- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError

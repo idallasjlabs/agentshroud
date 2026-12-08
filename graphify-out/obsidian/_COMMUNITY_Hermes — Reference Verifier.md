@@ -10,12 +10,12 @@ members: 8
 ## Members
 - [[dot-agentsagentshermes]] - document - .agents/agents/hermes.md
 - [[Hermes — Reference Verifier]] - document - .agents/agents/hermes.md
-- [[Input Requirements_29]] - document - .agents/agents/hermes.md
-- [[Output Format_44]] - document - .agents/agents/hermes.md
-- [[Persona_23]] - document - .agents/agents/hermes.md
-- [[Quality Checklist_29]] - document - .agents/agents/hermes.md
-- [[Role_94]] - document - .agents/agents/hermes.md
-- [[System Prompt_23]] - document - .agents/agents/hermes.md
+- [[Input Requirements_24]] - document - .agents/agents/hermes.md
+- [[Output Format_32]] - document - .agents/agents/hermes.md
+- [[Persona_24]] - document - .agents/agents/hermes.md
+- [[Quality Checklist_24]] - document - .agents/agents/hermes.md
+- [[Role_69]] - document - .agents/agents/hermes.md
+- [[System Prompt_24]] - document - .agents/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

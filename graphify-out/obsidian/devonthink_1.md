@@ -1,18 +1,18 @@
 ---
 source_file: ".cursor/mcp.json"
 type: "code"
-community: "Community 505"
+community: ".cursor/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_505
+  - community/cursor/mcpjson
 ---
 
 # devonthink
 
 ## Connections
-- [[.cursormcp.json]] - `contains` [EXTRACTED]
-- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh]] - `references` [EXTRACTED]
+- [[dot-cursormcp.json]] - `contains` [EXTRACTED]
+- [[dot-llm_settingsmcp-serversdevonthinkmcp-devonthink.sh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_505
+#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson

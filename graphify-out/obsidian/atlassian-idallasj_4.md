@@ -1,18 +1,18 @@
 ---
 source_file: ".omp/mcp.json"
 type: "code"
-community: "Community 523"
+community: ".omp/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_523
+  - community/omp/mcpjson
 ---
 
 # atlassian-idallasj
 
 ## Connections
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_3]] - `references` [EXTRACTED]
-- [[.ompmcp.json]] - `contains` [EXTRACTED]
+- [[dot-llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_3]] - `references` [EXTRACTED]
+- [[dot-ompmcp.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_523
+#graphify/code #graphify/EXTRACTED #community/omp/mcpjson

@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 347"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/test_mcp_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[session_manager()_2]] - `references` [EXTRACTED]
-- [[smm()]] - `references` [EXTRACTED]
-- [[tmp_workspace()_1]] - `references` [EXTRACTED]
-- [[trust_manager()_1]] - `references` [EXTRACTED]
+- [[config()_1]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_347
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_quota_detector.py"
 type: "code"
-community: "Community 245"
+community: "is_overloaded"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/is_overloaded
 ---
 
 # llm_quota_detector.py
@@ -19,8 +19,8 @@ tags:
 - [[is_overloaded()]] - `contains` [EXTRACTED]
 - [[is_quota_exhausted()]] - `contains` [EXTRACTED]
 - [[is_rate_limited_post_retry()]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports_from` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[test_llm_quota_detector.py]] - `imports_from` [EXTRACTED]
 - [[test_rate_limit_failover.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/is_overloaded

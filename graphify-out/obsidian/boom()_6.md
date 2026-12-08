@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "Community 235"
-location: "L717"
+community: "TestCollaboratorPersistence"
+location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/TestCollaboratorPersistence
 ---
 
 # boom()
 
 ## Connections
-- [[.test_pause_returns_false_on_inner_write_error()]] - `contains` [EXTRACTED]
+- [[dot-test_persist_returns_none_on_inner_write_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPersistence

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
+source_file: "README.md"
 type: "document"
-community: "Community 1533"
-location: "L218"
+community: "README.md"
+location: "L122"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1533
+  - community/READMEmd
 ---
 
 # Architecture
 
 ## Connections
-- [[7. Pi-hole DNS Security Layer (Built-In)]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1533
+#graphify/document #graphify/EXTRACTED #community/READMEmd

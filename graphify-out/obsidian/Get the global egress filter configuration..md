@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "rationale"
-community: "Community 137"
+community: "EgressFilterConfig"
 location: "L359"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/EgressFilterConfig
 ---
 
 # Get the global egress filter configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_egress_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_137
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

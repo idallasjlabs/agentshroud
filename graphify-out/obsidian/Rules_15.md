@@ -1,17 +1,17 @@
 ---
-source_file: "AGENTS.md"
+source_file: ".opencode/agents/i-ux.md"
 type: "document"
-community: "Community 971"
-location: "L19"
+community: "Skill: UX Expert (UX)"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_971
+  - community/Skill_UX_Expert_UX
 ---
 
 # Rules
 
 ## Connections
-- [[0) PRIME DIRECTIVE (CODEX ROLE - NON-NEGOTIABLE)]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_971
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

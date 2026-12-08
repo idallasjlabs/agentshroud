@@ -13,8 +13,8 @@ members: 10
 - [[Bot Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Full Stack Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Gateway Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Related Notes_30]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Restart Procedure_1]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Related Notes_19]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Procedure]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Restart Verification]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[When to Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Zero-Downtime Restart (Advanced)]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[Restart Procedure_1]] - degree 10, connects to 1 community
+- [[Restart Procedure]] - degree 10, connects to 1 community

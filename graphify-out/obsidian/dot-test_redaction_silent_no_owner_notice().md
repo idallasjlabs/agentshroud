@@ -15,6 +15,6 @@ tags:
 - [[TestEgressBannerRedactionNoOwnerNotice]] - `method` [EXTRACTED]
 - [[When outbound text matches the banner, text is replaced but owner is NOT…]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

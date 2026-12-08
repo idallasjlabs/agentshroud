@@ -25,7 +25,7 @@ members: 52
 - [[dot-test_kill_needs_exactly_one_target()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_kill_without_confirm_is_not_success()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_restart_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_restart_service_success()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[dot-test_restart_service_success()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_scan()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_scan_invalid_scanner_rejected()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_server_error_exits_nonzero()]] - code - gateway/tests/test_cli_coverage.py
@@ -36,7 +36,7 @@ members: 52
 - [[dot-test_status_json()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_status_table_lists_vendors_and_recent()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_stop_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_stop_service_success()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[dot-test_stop_service_success()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_tail_import_error_prints_message()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_tail_keyboard_interrupt_prints_disconnected()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_tail_runs_stream_and_uses_client_token()]] - code - gateway/tests/test_cli_coverage.py
@@ -58,7 +58,7 @@ members: 52
 - [[fake_tail_ws()]] - code - gateway/tests/test_cli_coverage.py
 - [[interrupted()]] - code - gateway/tests/test_cli_coverage.py
 - [[missing_dep()]] - code - gateway/tests/test_cli_coverage.py
-- [[parametrize_8]] - code
+- [[parametrize_1]] - code
 - [[stdout + stderr regardless of click version (mix_stderr removed in 8.2).]] - rationale - gateway/tests/test_cli_coverage.py
 
 ## Live Query (requires Dataview plugin)

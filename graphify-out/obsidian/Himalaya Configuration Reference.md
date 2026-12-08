@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/himalaya/references/configuration.md"
 type: "document"
-community: "Community 774"
+community: "Himalaya Configuration Reference"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_774
+  - community/Himalaya_Configuration_Reference
 ---
 
 # Himalaya Configuration Reference
@@ -20,7 +20,7 @@ tags:
 - [[Notmuch Backend (local mail)]] - `contains` [EXTRACTED]
 - [[OAuth2 Authentication (for providers that support it)]] - `contains` [EXTRACTED]
 - [[Password Options]] - `contains` [EXTRACTED]
-- [[configuration]] - `contains` [EXTRACTED]
+- [[configuration_30]] - `contains` [EXTRACTED]
 - [[iCloud Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_774
+#graphify/document #graphify/EXTRACTED #community/Himalaya_Configuration_Reference

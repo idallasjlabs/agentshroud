@@ -1,13 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2759"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2759
+  - community/archive_old_events
 ---
 
 # fixture
 
-#graphify/code #graphify/EXTRACTED #community/Community_2759
+## Connections
+- [[now()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "Community 46"
+community: "AlertTelegramRelay"
 location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_46
+  - community/AlertTelegramRelay
 ---
 
 # AlertTelegramRelay
 
 ## Connections
-- [[.__call__()_11]] - `method` [EXTRACTED]
-- [[.__init__()_166]] - `method` [EXTRACTED]
-- [[._clean_tool()]] - `method` [EXTRACTED]
-- [[._coerce()]] - `method` [EXTRACTED]
-- [[._dedup_key()]] - `method` [EXTRACTED]
-- [[._handle()]] - `method` [EXTRACTED]
-- [[._spawn_send()]] - `method` [EXTRACTED]
-- [[.flush()]] - `method` [EXTRACTED]
+- [[dot-__call__()_12]] - `method` [EXTRACTED]
+- [[dot-__init__()_169]] - `method` [EXTRACTED]
+- [[dot-_clean_tool()]] - `method` [EXTRACTED]
+- [[dot-_coerce()]] - `method` [EXTRACTED]
+- [[dot-_dedup_key()]] - `method` [EXTRACTED]
+- [[dot-_handle()_1]] - `method` [EXTRACTED]
+- [[dot-_spawn_send()]] - `method` [EXTRACTED]
+- [[dot-flush()]] - `method` [EXTRACTED]
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - `rationale_for` [EXTRACTED]
 - [[alert_telegram_relay.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
@@ -42,4 +42,4 @@ tags:
 - [[test_warning_alert_relayed_with_orange_marker()]] - `uses` [INFERRED]
 - [[test_warning_flood_cannot_starve_critical()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_46
+#graphify/code #graphify/INFERRED #community/AlertTelegramRelay

@@ -13,7 +13,7 @@ members: 19
 - [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[Human-in-the-Loop Approval Gating (R-08, R-09)]] - concept - docs/papers/agentshroud-ieee-paper.md
 - [[Outbound Information Filter (R-01)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[PREREQUISITES_15]] - document - docs/reference/PREREQUISITES.md
+- [[PREREQUISITES_14]] - document - docs/reference/PREREQUISITES.md
 - [[Per-User Session Isolation (R-04, R-05)]] - concept - docs/papers/agentshroud-ieee-paper.md
 - [[RELEASE-PLAN]] - document - docs/planning/RELEASE-PLAN.md
 - [[STPA-Sec Analysis of AgentShroud]] - rationale - docs/papers/agentshroud-ieee-paper.md
@@ -37,12 +37,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_agentshroud-ieee-paper]]
-- 1 edge to [[_COMMUNITY_AgentShroud Prerequisites]]
 - 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
+- 1 edge to [[_COMMUNITY_AgentShroud Prerequisites]]
 
 ## Top bridge nodes
 - [[STPA-Sec Analysis of AgentShroud]] - degree 9, connects to 1 community
 - [[RELEASE-PLAN]] - degree 7, connects to 1 community
 - [[Credential Isolation Architecture]] - degree 4, connects to 1 community
-- [[PREREQUISITES_15]] - degree 3, connects to 1 community
+- [[PREREQUISITES_14]] - degree 3, connects to 1 community
 - [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - degree 3, connects to 1 community

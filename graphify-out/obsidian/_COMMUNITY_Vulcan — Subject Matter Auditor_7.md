@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Vulcan — Subject Matter Auditor
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Purpose_117]] - document - .agents/skills/vulcan/README.md
-- [[Related Skills_47]] - document - .agents/skills/vulcan/README.md
-- [[Usage_57]] - document - .agents/skills/vulcan/README.md
-- [[Vulcan — Subject Matter Auditor_7]] - document - .agents/skills/vulcan/README.md
-- [[vulcanREADME]] - document - .agents/skills/vulcan/README.md
+- [[dot-opencodeagentsvulcan]] - document - .opencode/agents/vulcan.md
+- [[Input Requirements_23]] - document - .opencode/agents/vulcan.md
+- [[Output Format_31]] - document - .opencode/agents/vulcan.md
+- [[Persona_23]] - document - .opencode/agents/vulcan.md
+- [[Quality Checklist_23]] - document - .opencode/agents/vulcan.md
+- [[Role_68]] - document - .opencode/agents/vulcan.md
+- [[System Prompt_23]] - document - .opencode/agents/vulcan.md
+- [[User Prompt Template_15]] - document - .opencode/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_7]] - document - .opencode/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 

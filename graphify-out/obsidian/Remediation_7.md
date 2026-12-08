@@ -1,20 +1,22 @@
 ---
-source_file: "docs/planning/redteam/00-information-disclosure.md"
+source_file: "docs/planning/redteam/01-enforce-by-default.md"
 type: "document"
-community: "Community 1123"
-location: "L32"
+community: "Flip core security modules from monitor to enforce mode"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1123
+  - community/Flip_core_security_modules_from_monitor_to_enforce_mode
 ---
 
 # Remediation
 
 ## Connections
-- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
-- [[Option A System prompt restriction (fast, partial)]] - `contains` [EXTRACTED]
-- [[Option B Outbound content filter (robust)]] - `contains` [EXTRACTED]
-- [[Option C Both (recommended)]] - `contains` [EXTRACTED]
+- [[Flip core security modules from monitor to enforce mode]] - `contains` [EXTRACTED]
+- [[Step 1 Change default mode in gateway configuration]] - `contains` [EXTRACTED]
+- [[Step 2 Add a permissive mode flag for development]] - `contains` [EXTRACTED]
+- [[Step 3 Add a startup warning for monitor mode]] - `contains` [EXTRACTED]
+- [[Step 4 Document the risk of monitor mode]] - `contains` [EXTRACTED]
+- [[Step 5 Update docker-compose.yml defaults]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1123
+#graphify/document #graphify/EXTRACTED #community/Flip_core_security_modules_from_monitor_to_enforce_mode

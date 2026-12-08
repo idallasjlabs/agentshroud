@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "code"
-community: "Community 27"
+community: "AsyncMock"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/AsyncMock
 ---
 
 # fake_api()
 
 ## Connections
-- [[.test_recovery_exception_is_non_fatal()]] - `contains` [EXTRACTED]
+- [[dot-test_recovery_exception_is_non_fatal()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

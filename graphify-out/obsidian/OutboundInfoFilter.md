@@ -1,32 +1,32 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "Community 7"
+community: "OutboundInfoFilter"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/OutboundInfoFilter
 ---
 
 # OutboundInfoFilter
 
 ## Connections
-- [[.__init__()_22]] - `method` [EXTRACTED]
-- [[._classify_response_risk()]] - `method` [EXTRACTED]
-- [[._compile_patterns()]] - `method` [EXTRACTED]
-- [[._is_allowed_for_trust()]] - `method` [EXTRACTED]
-- [[.filter_response()_2]] - `method` [EXTRACTED]
-- [[.get_stats()_2]] - `method` [EXTRACTED]
-- [[.setup_method()_31]] - `calls` [EXTRACTED]
-- [[.setup_method()_8]] - `calls` [EXTRACTED]
-- [[.test_custom_patterns()]] - `calls` [EXTRACTED]
-- [[.test_initialization_with_config()]] - `calls` [EXTRACTED]
-- [[.test_monitor_mode()]] - `calls` [EXTRACTED]
-- [[.test_outbound_filter_still_escalates_fabricated_notice()]] - `calls` [EXTRACTED]
-- [[.test_real_world_agent_responses()]] - `calls` [EXTRACTED]
-- [[.test_trust_level_overrides()]] - `calls` [EXTRACTED]
-- [[.test_with_pii_sanitizer_compatibility()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_54]] - `method` [EXTRACTED]
+- [[dot-_classify_response_risk()]] - `method` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `method` [EXTRACTED]
+- [[dot-_is_allowed_for_trust()]] - `method` [EXTRACTED]
+- [[dot-filter_response()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_5]] - `method` [EXTRACTED]
+- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_16]] - `calls` [EXTRACTED]
+- [[dot-test_custom_patterns()]] - `calls` [EXTRACTED]
+- [[dot-test_initialization_with_config()]] - `calls` [EXTRACTED]
+- [[dot-test_monitor_mode()]] - `calls` [EXTRACTED]
+- [[dot-test_outbound_filter_still_escalates_fabricated_notice()]] - `calls` [EXTRACTED]
+- [[dot-test_real_world_agent_responses()]] - `calls` [EXTRACTED]
+- [[dot-test_trust_level_overrides()]] - `calls` [EXTRACTED]
+- [[dot-test_with_pii_sanitizer_compatibility()]] - `calls` [EXTRACTED]
 - [[Main outbound information filtering engine. Uses compiled regex patterns to…]] - `rationale_for` [EXTRACTED]
 - [[TestFabricatedSecurityNotice]] - `uses` [INFERRED]
 - [[TestIntegration]] - `uses` [INFERRED]
@@ -38,4 +38,4 @@ tags:
 - [[test_outbound_filter.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter

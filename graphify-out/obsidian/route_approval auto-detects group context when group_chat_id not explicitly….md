@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "Community 75"
+community: "ApprovalRequest"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/ApprovalRequest
 ---
 
 # route_approval auto-detects group context when group_chat_id not explicitly…
 
 ## Connections
-- [[.test_route_approval_auto_detects_group_context()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_route_approval_auto_detects_group_context()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_75
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

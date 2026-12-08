@@ -12,6 +12,6 @@ tags:
 # .agents/skills/graphify/SKILL.md
 
 ## Connections
-- [[graphify]] - `contains` [EXTRACTED]
+- [[graphify_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

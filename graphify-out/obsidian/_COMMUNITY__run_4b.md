@@ -24,14 +24,14 @@ members: 29
 - [[dot-test_one_missing_daemon_is_enough()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[dot-test_required_daemons_match_the_healthcheck()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[dot-test_restart_that_does_not_recover_is_a_failure()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[dot-test_script_is_executable_in_git()_1]] - code - gateway/tests/test_wazuh_watchdog.py
+- [[dot-test_script_is_executable_in_git()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[dot-test_single_miss_within_grace_does_not_restart()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[Path_42]] - code
+- [[Path_46]] - code
 - [[TestHealthCheckWazuhStep]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[TestWatchdogBehaviour]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[TestWatchdogWiring]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[_all()]] - code - gateway/tests/test_wazuh_watchdog.py
-- [[_run()_6]] - code - gateway/tests/test_wazuh_watchdog.py
+- [[_run()_5]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[_run_4b()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[_step_4b()]] - code - gateway/tests/test_wazuh_watchdog.py
 - [[skipif]] - code

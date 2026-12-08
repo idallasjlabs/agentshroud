@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "TrustLevel"
-location: "L117"
+community: "test_security_audit.py"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/test_security_auditpy
 ---
 
 # ._init_db()
 
 ## Connections
-- [[dot-__init__()_220]] - `calls` [EXTRACTED]
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[dot-__init__()_231]] - `calls` [EXTRACTED]
+- [[DriftDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

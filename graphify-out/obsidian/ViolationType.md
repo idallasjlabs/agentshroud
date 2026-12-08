@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "Community 180"
+community: "ToolACLEnforcer"
 location: "L44"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_180
+  - graphify/EXTRACTED
+  - community/ToolACLEnforcer
 ---
 
 # ViolationType
 
 ## Connections
-- [[.record_violation()]] - `references` [EXTRACTED]
+- [[dot-record_violation()]] - `references` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
-- [[Enum_22]] - `inherits` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
 - [[TestTypedViolations]] - `uses` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

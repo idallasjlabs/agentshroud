@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "Community 344"
+community: "test_resource_guard_limits.py"
 location: "L30"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_344
+  - graphify/EXTRACTED
+  - community/test_resource_guard_limitspy
 ---
 
 # guard()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ResourceGuard]] - `uses` [INFERRED]
 - [[ResourceLimits]] - `uses` [INFERRED]
-- [[fixture_108]] - `references` [EXTRACTED]
+- [[fixture_96]] - `references` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

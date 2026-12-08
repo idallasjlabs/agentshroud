@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 89"
+community: "LogSanitizer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/LogSanitizer
 ---
 
 # LogRecord
 
 ## Connections
-- [[.emit()_1]] - `references` [EXTRACTED]
+- [[dot-filter()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/package.json"
 type: "concept"
-community: "Community 837"
+community: "browser-extension/package.json"
 location: "L12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_837
+  - community/browser-extension/packagejson
 ---
 
 # jest
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[browser-extensionpackage.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_837
+#graphify/concept #graphify/EXTRACTED #community/browser-extension/packagejson

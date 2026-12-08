@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 61"
+community: "MetadataGuard"
 location: "L613"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/MetadataGuard
 ---
 
 # High-entropy domains (potential tunneling).
 
 ## Connections
-- [[.test_dns_entropy_calculator()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_dns_entropy_calculator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/MetadataGuard

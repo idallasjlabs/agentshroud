@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-pca.agent.md"
+source_file: ".cursor/agents/i-pca.md"
 type: "document"
-community: "Community 809"
-location: "L51"
+community: "Output Sections (ALL required)"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_809
+  - community/Output_Sections_ALL_required
 ---
 
 # Output Sections (ALL required)
@@ -15,7 +15,7 @@ tags:
 - [[1. Scope of Change_2]] - `contains` [EXTRACTED]
 - [[2. What Changes and Why_2]] - `contains` [EXTRACTED]
 - [[3. Scalability Gate_2]] - `contains` [EXTRACTED]
-- [[4. Blast Radius_2]] - `contains` [EXTRACTED]
+- [[4. Blast Radius_10]] - `contains` [EXTRACTED]
 - [[5. Known Limits and Assumptions_2]] - `contains` [EXTRACTED]
 - [[6. Alternatives Considered_2]] - `contains` [EXTRACTED]
 - [[7. Open Questions_2]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[9. Current Production Status Reviewed_2]] - `contains` [EXTRACTED]
 - [[Skill Pre-Change Analysis (PCA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_809
+#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/Dockerfile.gateway.md"
 type: "document"
-community: "Community 1055"
+community: "Dockerfile — Gateway"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1055
+  - community/Dockerfile__Gateway
 ---
 
 # Dockerfile — Gateway
@@ -18,8 +18,8 @@ tags:
 - [[Environment Variables Set]] - `contains` [EXTRACTED]
 - [[Image Labels (OCI)]] - `contains` [EXTRACTED]
 - [[Pre-installed Tools]] - `contains` [EXTRACTED]
-- [[Related Notes_15]] - `contains` [EXTRACTED]
+- [[Related Notes_7]] - `contains` [EXTRACTED]
 - [[Runtime Command]] - `contains` [EXTRACTED]
-- [[Security Hardening_2]] - `contains` [EXTRACTED]
+- [[Security Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1055
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

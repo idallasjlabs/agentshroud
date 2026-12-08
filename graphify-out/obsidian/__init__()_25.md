@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 15"
-location: "L204"
+community: "test_soc_router_coverage.py"
+location: "L1434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/test_soc_router_coveragepy
 ---
 
 # __init__()
 
 ## Connections
-- [[.test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
+- [[test_group_memory_read()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

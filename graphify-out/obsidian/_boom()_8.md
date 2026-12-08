@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 9"
-location: "L367"
+community: "_sleep"
+location: "L1598"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_9
+  - graphify/INFERRED
+  - community/_sleep
 ---
 
 # _boom()
 
 ## Connections
-- [[test_risk_defaults_low_on_error()]] - `contains` [EXTRACTED]
+- [[dot-test_per_agent_check_error_is_isolated_not_fatal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/INFERRED #community/_sleep

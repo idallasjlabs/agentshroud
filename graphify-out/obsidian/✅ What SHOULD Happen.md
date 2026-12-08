@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Community 421"
+community: "Credential Security Policy"
 location: "L164"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Credential_Security_Policy
 ---
 
 # ✅ What SHOULD Happen
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Behavior Examples]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_421
+#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

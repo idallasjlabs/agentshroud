@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 161"
+community: "test_collaborator_greeter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/test_collaborator_greeterpy
 ---
 
 # AsyncClient
 
 ## Connections
-- [[.__init__()_19]] - `references` [EXTRACTED]
-- [[._get_client()]] - `references` [EXTRACTED]
+- [[dot-__init__()_55]] - `references` [EXTRACTED]
+- [[dot-_get_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

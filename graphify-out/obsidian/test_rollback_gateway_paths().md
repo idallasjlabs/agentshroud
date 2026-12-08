@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 9"
+community: "test_soc_router_coverage.py"
 location: "L2325"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_9
+  - community/test_soc_router_coveragepy
 ---
 
 # test_rollback_gateway_paths()
@@ -16,4 +16,4 @@ tags:
 - [[_fake_ssh()]] - `indirect_call` [INFERRED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

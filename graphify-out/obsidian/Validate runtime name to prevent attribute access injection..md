@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "rationale"
-community: "Community 22"
+community: "TestSecurityFeatures"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/TestSecurityFeatures
 ---
 
 # Validate runtime name to prevent attribute access injection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_validate_runtime()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_22
+#graphify/rationale #graphify/EXTRACTED #community/TestSecurityFeatures

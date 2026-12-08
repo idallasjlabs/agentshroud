@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 1905"
+community: "14. Decision-Making Hierarchy"
 location: "L472"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1905
+  - community/14_Decision-Making_Hierarchy
 ---
 
 # When to Defer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[14. Decision-Making Hierarchy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1905
+#graphify/document #graphify/EXTRACTED #community/14_Decision-Making_Hierarchy

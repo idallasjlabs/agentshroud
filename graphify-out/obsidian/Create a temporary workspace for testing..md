@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 401"
+community: "TestWebhookReceiverIntegration"
 location: "L230"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_401
+  - community/TestWebhookReceiverIntegration
 ---
 
 # Create a temporary workspace for testing.
 
 ## Connections
-- [[.temp_workspace()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-temp_workspace()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_401
+#graphify/rationale #graphify/EXTRACTED #community/TestWebhookReceiverIntegration

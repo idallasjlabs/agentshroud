@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "TokenValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/TokenValidator
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_7]] - `references` [EXTRACTED]
+- [[dot-_decode_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/drift_detector.py"
+source_file: "gateway/runtime/config.py"
 type: "code"
-community: "drift_detector.py"
-location: "L39"
+community: "RuntimeConfig"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/RuntimeConfig
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-get_baseline()]] - `calls` [EXTRACTED]
-- [[ContainerSnapshot]] - `method` [EXTRACTED]
+- [[dot-test_from_dict()]] - `calls` [EXTRACTED]
+- [[Load from a config dictionary (e.g. from YAML).]] - `rationale_for` [EXTRACTED]
+- [[RuntimeConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/code #graphify/EXTRACTED #community/RuntimeConfig

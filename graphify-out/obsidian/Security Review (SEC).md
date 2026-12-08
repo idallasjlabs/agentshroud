@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/skills/i-sec/README.md"
 type: "document"
-community: "Community 1278"
+community: "Security Review (SEC)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1278
+  - community/Security_Review_SEC
 ---
 
 # Security Review (SEC)
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-secREADME]] - `contains` [EXTRACTED]
-- [[Purpose_6]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-secREADME]] - `contains` [EXTRACTED]
+- [[Purpose_16]] - `contains` [EXTRACTED]
 - [[Related Skills]] - `contains` [EXTRACTED]
-- [[Usage]] - `contains` [EXTRACTED]
+- [[Usage_2]] - `contains` [EXTRACTED]
 - [[hermesagentsi-security-reviewer]] - `contains` [EXTRACTED]
 - [[openclawagentsi-security-reviewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1278
+#graphify/document #graphify/EXTRACTED #community/Security_Review_SEC

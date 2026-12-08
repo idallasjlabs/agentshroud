@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_memory_provider_error_case_variant_is_rewritten_generic"
+community: "asyncio"
 location: "L897"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_memory_provider_error_case_variant_is_rewritten_generic
+  - community/asyncio
 ---
 
 # .test_memory_provider_error_case_variant_is_rewritten_generic()
@@ -15,6 +15,6 @@ tags:
 - [[Mixed-case wording variants should still trigger generic runtime guidance.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_provider_error_case_variant_is_rewritten_generic
+#graphify/code #graphify/EXTRACTED #community/asyncio

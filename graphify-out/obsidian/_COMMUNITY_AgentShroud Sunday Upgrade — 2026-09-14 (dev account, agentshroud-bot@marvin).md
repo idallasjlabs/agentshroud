@@ -20,7 +20,7 @@ members: 14
 - [[8. Post-rebuild CVE rescan]] - document - reports/upgrade-2026-09-14.md
 - [[9. Remaining work]] - document - reports/upgrade-2026-09-14.md
 - [[AgentShroud Sunday Upgrade — 2026-09-14 (dev account, agentshroud-bot@marvin)]] - document - reports/upgrade-2026-09-14.md
-- [[Summary line_7]] - document - reports/upgrade-2026-09-14.md
+- [[Summary line_8]] - document - reports/upgrade-2026-09-14.md
 - [[upgrade-2026-09-14]] - document - reports/upgrade-2026-09-14.md
 
 ## Live Query (requires Dataview plugin)

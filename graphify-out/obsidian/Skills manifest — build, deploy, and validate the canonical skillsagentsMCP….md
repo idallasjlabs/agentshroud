@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: "Community 91"
+community: ".from_source"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/from_source
 ---
 
 # Skills manifest — build, deploy, and validate the canonical skills/agents/MCP…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[manifest.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/from_source

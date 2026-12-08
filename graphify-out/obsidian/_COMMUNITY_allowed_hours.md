@@ -8,19 +8,19 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[additionalProperties]] - code - config/inbound-edge/schema.json
+- [[additionalProperties_4]] - code - config/inbound-edge/schema.json
 - [[allowed_hours]] - code - config/inbound-edge/schema.json
 - [[end]] - code - config/inbound-edge/schema.json
-- [[maxLength_1]] - code - config/inbound-edge/schema.json
-- [[pattern_1]] - code - config/inbound-edge/schema.json
-- [[pattern_2]] - code - config/inbound-edge/schema.json
-- [[properties_1]] - code - config/inbound-edge/schema.json
-- [[required]] - code - config/inbound-edge/schema.json
+- [[maxLength_2]] - code - config/inbound-edge/schema.json
+- [[pattern_4]] - code - config/inbound-edge/schema.json
+- [[pattern_5]] - code - config/inbound-edge/schema.json
+- [[properties_3]] - code - config/inbound-edge/schema.json
+- [[required_4]] - code - config/inbound-edge/schema.json
 - [[start]] - code - config/inbound-edge/schema.json
-- [[type_4]] - code - config/inbound-edge/schema.json
-- [[type_5]] - code - config/inbound-edge/schema.json
-- [[type_6]] - code - config/inbound-edge/schema.json
-- [[type_7]] - code - config/inbound-edge/schema.json
+- [[type_27]] - code - config/inbound-edge/schema.json
+- [[type_28]] - code - config/inbound-edge/schema.json
+- [[type_29]] - code - config/inbound-edge/schema.json
+- [[type_30]] - code - config/inbound-edge/schema.json
 - [[tz]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_properties]]
+- 1 edge to [[_COMMUNITY_properties_1]]
 
 ## Top bridge nodes
 - [[allowed_hours]] - degree 5, connects to 1 community

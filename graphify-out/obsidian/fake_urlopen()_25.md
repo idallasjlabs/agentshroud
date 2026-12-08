@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 158"
-location: "L2040"
+community: "_make_update"
+location: "L5253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - `contains` [EXTRACTED]
+- [[dot-test_healthcheck_local_notice_is_deduped_per_update()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/_make_update

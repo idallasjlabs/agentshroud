@@ -24,7 +24,7 @@ members: 21
 - [[TestIsOwner]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestSetConfig]] - code - gateway/tests/test_middleware_coverage.py
 - [[_bot()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[fixture_143]] - code
+- [[fixture_120]] - code
 - [[mm()]] - code - gateway/tests/test_middleware_coverage.py
 - [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
@@ -42,15 +42,15 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_MiddlewareManager]]
 - 4 edges to [[_COMMUNITY__FakeRBAC]]
 - 4 edges to [[_COMMUNITY__tool_req]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 3 edges to [[_COMMUNITY_UserSessionManager]]
-- 3 edges to [[_COMMUNITY_PromptGuard]]
-- 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_TestScanToolResult]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_TestAnalyzeRequestForRBAC]]
 - 1 edge to [[_COMMUNITY_TestIsPathAllowedForUser]]
 - 1 edge to [[_COMMUNITY_TestCrossSessionAccess]]
-- 1 edge to [[_COMMUNITY_TestFilterOutboundResponse]]
 - 1 edge to [[_COMMUNITY_TestExtractUserId]]
+- 1 edge to [[_COMMUNITY_TestFilterOutboundResponse]]
 - 1 edge to [[_COMMUNITY_TestMultiTurnTracker_1]]
 - 1 edge to [[_COMMUNITY_TestMetadataGuard]]
 - 1 edge to [[_COMMUNITY_middleware.py]]

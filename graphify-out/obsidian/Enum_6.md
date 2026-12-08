@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1093"
+community: "outbound_filter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1093
+  - community/outbound_filterpy
 ---
 
 # Enum
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
-- [[url_analyzer.py_2]] - `imports_from` [EXTRACTED]
+- [[InfoCategory]] - `inherits` [EXTRACTED]
+- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1093
+#graphify/code #graphify/EXTRACTED #community/outbound_filterpy

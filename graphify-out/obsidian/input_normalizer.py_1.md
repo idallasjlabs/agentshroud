@@ -1,27 +1,18 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
 type: "document"
-community: "Community 869"
-location: "L10"
+community: "input_normalizer.py"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_869
+  - community/input_normalizerpy
 ---
 
-# input_normalizer.py
+# input_normalizer.py.md
 
 ## Connections
-- [[Environment Variables_7]] - `contains` [EXTRACTED]
-- [[Function Details_23]] - `contains` [EXTRACTED]
-- [[Invisible Characters Stripped]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_25]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor_5]] - `contains` [EXTRACTED]
-- [[Purpose_26]] - `contains` [EXTRACTED]
-- [[Related_25]] - `contains` [EXTRACTED]
-- [[Responsibilities_25]] - `contains` [EXTRACTED]
-- [[Threat Model_11]] - `contains` [EXTRACTED]
-- [[Usage Context]] - `contains` [EXTRACTED]
-- [[input_normalizer.py]] - `contains` [EXTRACTED]
+- [[Data Flow]] - `references` [EXTRACTED]
+- [[input_normalizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_869
+#graphify/document #graphify/EXTRACTED #community/input_normalizerpy

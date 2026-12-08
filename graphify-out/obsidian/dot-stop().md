@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/runtime/engine.py"
 type: "code"
-community: "FalcoAlertWatcher"
-location: "L217"
+community: "ContainerEngine"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/ContainerEngine
 ---
 
 # .stop()
 
 ## Connections
-- [[FalcoAlertWatcher]] - `method` [EXTRACTED]
+- [[ContainerEngine]] - `method` [EXTRACTED]
+- [[Stop a running container.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/ContainerEngine

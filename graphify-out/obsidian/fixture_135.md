@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 23"
+community: "test_agentshroud_manager.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/test_agentshroud_managerpy
 ---
 
 # fixture
 
 ## Connections
-- [[.manager()_2]] - `references` [EXTRACTED]
-- [[.sample_credential()]] - `references` [EXTRACTED]
-- [[.setup_manager_with_credential()]] - `references` [EXTRACTED]
+- [[tmp_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy

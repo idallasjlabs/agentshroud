@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_bots_ssh_exec_wrapper.py"
 type: "rationale"
-community: "Community 138"
+community: "test_bots_ssh_exec_wrapper.py"
 location: "L270"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/test_bots_ssh_exec_wrapperpy
 ---
 
 # Run the real wrapper with a fake `curl` that records its argv. The stub curl…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_run_wrapper_capture_bearer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_138
+#graphify/rationale #graphify/EXTRACTED #community/test_bots_ssh_exec_wrapperpy

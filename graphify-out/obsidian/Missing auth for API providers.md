@@ -1,17 +1,17 @@
 ---
 source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 291"
+community: "OpenClaw Management Scripts"
 location: "L249"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/OpenClaw_Management_Scripts
 ---
 
 # "Missing auth" for API providers
 
 ## Connections
-- [[Troubleshooting_38]] - `contains` [EXTRACTED]
+- [[Troubleshooting_30]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_291
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts

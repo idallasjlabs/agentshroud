@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Community 802"
+community: ".verify_killswitch"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/verify_killswitch
 ---
 
 # Test if the kill switch script has correct permissions.
 
 ## Connections
-- [[._test_script_permissions()]] - `rationale_for` [EXTRACTED]
+- [[dot-_test_script_permissions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_802
+#graphify/rationale #graphify/EXTRACTED #community/verify_killswitch

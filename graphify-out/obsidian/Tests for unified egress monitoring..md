@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "rationale"
-community: "Community 25"
+community: "EgressEvent"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/EgressEvent
 ---
 
 # Tests for unified egress monitoring.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_monitor.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_25
+#graphify/rationale #graphify/EXTRACTED #community/EgressEvent

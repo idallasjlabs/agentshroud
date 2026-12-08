@@ -12,7 +12,7 @@ tags:
 # .filter()
 
 ## Connections
-- [[LogRecord]] - `references` [EXTRACTED]
+- [[LogRecord_1]] - `references` [EXTRACTED]
 - [[_DropInvalidHTTPRequestFilter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_DropInvalidHTTPRequestFilter

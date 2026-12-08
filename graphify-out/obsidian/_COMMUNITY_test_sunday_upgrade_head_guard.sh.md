@@ -9,8 +9,8 @@ members: 5
 
 ## Members
 - [[cleanup()]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[err()_1]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[log()_7]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[err()]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[log()_6]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[test_sunday_upgrade_head_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 - [[test_sunday_upgrade_head_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
 

@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 514"
+community: "MCPInspector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_514
+  - community/MCPInspector
 ---
 
 # Any
 
 ## Connections
-- [[.inspect()_3]] - `references` [EXTRACTED]
+- [[dot-_redact_pii()]] - `references` [EXTRACTED]
+- [[dot-_scan_value()]] - `references` [EXTRACTED]
+- [[dot-inspect_tool_call()]] - `references` [EXTRACTED]
+- [[dot-inspect_tool_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_514
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

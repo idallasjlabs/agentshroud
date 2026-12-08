@@ -10,7 +10,7 @@ members: 31
 ## Members
 - [[dot-ompagentsi-ux]] - document - .omp/agents/i-ux.md
 - [[Alert Prioritization Display_6]] - document - .omp/agents/i-ux.md
-- [[Anti-Patterns to Flag_26]] - document - .omp/agents/i-ux.md
+- [[Anti-Patterns to Flag_13]] - document - .omp/agents/i-ux.md
 - [[CLI  TUI UX_6]] - document - .omp/agents/i-ux.md
 - [[CLI UX Rules_6]] - document - .omp/agents/i-ux.md
 - [[Confirmation Patterns_6]] - document - .omp/agents/i-ux.md
@@ -19,7 +19,7 @@ members: 31
 - [[Core Discipline Discover → Define → Design → Validate_6]] - document - .omp/agents/i-ux.md
 - [[Dashboard UX_6]] - document - .omp/agents/i-ux.md
 - [[Data Density Rules_6]] - document - .omp/agents/i-ux.md
-- [[Dependencies_18]] - document - .omp/agents/i-ux.md
+- [[Dependencies_7]] - document - .omp/agents/i-ux.md
 - [[Drill-Down Pattern_6]] - document - .omp/agents/i-ux.md
 - [[Error Message Patterns_6]] - document - .omp/agents/i-ux.md
 - [[Feedback Loops (response time standards)_6]] - document - .omp/agents/i-ux.md
@@ -32,8 +32,8 @@ members: 31
 - [[Nielsen's 10 Heuristics — GSDE&G Application_6]] - document - .omp/agents/i-ux.md
 - [[Progressive Disclosure_6]] - document - .omp/agents/i-ux.md
 - [[Progressive Form Pattern (for multi-step workflows)_6]] - document - .omp/agents/i-ux.md
-- [[Role_160]] - document - .omp/agents/i-ux.md
-- [[Rules_28]] - document - .omp/agents/i-ux.md
+- [[Role_131]] - document - .omp/agents/i-ux.md
+- [[Rules_14]] - document - .omp/agents/i-ux.md
 - [[Site Alarm Acknowledgment Flow_6]] - document - .omp/agents/i-ux.md
 - [[Skill UX Expert (UX)_6]] - document - .omp/agents/i-ux.md
 - [[Usability Audit Checklist_6]] - document - .omp/agents/i-ux.md

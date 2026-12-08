@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_outbound_pipeline_called_when_available"
+community: "TestOutboundPipelineIntegration"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_outbound_pipeline_called_when_available
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_outbound_pipeline_called_when_available()
@@ -15,7 +15,7 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[When pipeline is set, process_outbound must be called on outbound messages.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[process_outbound()_17]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[process_outbound()_9]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_outbound_pipeline_called_when_available
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

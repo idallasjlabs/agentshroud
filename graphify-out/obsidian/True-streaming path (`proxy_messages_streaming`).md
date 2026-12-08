@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md"
 type: "document"
-community: "Community 510"
+community: "llm_proxy.py"
 location: "L127"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_510
+  - community/llm_proxypy
 ---
 
 # True-streaming path (`proxy_messages_streaming`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Streaming_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_510
+#graphify/document #graphify/EXTRACTED #community/llm_proxypy

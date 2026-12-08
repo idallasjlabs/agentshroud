@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 24"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/A2APolicyConfig
 ---
 
 # Any
 
 ## Connections
-- [[build_manifest()]] - `references` [EXTRACTED]
-- [[canonical_bytes()]] - `references` [EXTRACTED]
-- [[descriptor_hash()]] - `references` [EXTRACTED]
-- [[verify_descriptors()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

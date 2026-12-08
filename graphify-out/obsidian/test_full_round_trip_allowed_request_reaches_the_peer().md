@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "Community 430"
+community: "A2APolicyConfig"
 location: "L101"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_430
+  - graphify/EXTRACTED
+  - community/A2APolicyConfig
 ---
 
 # test_full_round_trip_allowed_request_reaches_the_peer()
 
 ## Connections
-- [[.from_dict()_11]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[HermesA2AForwarder]] - `uses` [INFERRED]
-- [[_jsonrpc()]] - `calls` [EXTRACTED]
-- [[asyncio_87]] - `references` [EXTRACTED]
+- [[_jsonrpc()_1]] - `calls` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

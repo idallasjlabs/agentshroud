@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 830"
-location: "L12"
+community: "agentshroud-blueteam/SKILL.md"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_830
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # Methodology
@@ -17,4 +17,4 @@ tags:
 - [[Loss Categories]] - `contains` [EXTRACTED]
 - [[Unsafe Control Actions (UCAs)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_830
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

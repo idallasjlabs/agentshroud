@@ -13,9 +13,9 @@ members: 36
 - [[Unable to locate credentials_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[AWS Profile Basics_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[AWS SSO Configuration_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Best Practices_9]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Best Practices_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Check Current Profile_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Configuration Files_7]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Configuration Files_11]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Configure New Profile_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Default Profile vs Named Profiles_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Initial SSO Setup_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
@@ -31,13 +31,13 @@ members: 36
 - [[Option 2 Manual Configuration_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Organization_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Quick Reference_9]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Related Skills_91]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Role_139]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Related Skills_89]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Role_114]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Scenario Development → Production_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Security_21]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Security_16]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Switch AWS Profile for MCP_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
-- [[Troubleshooting_25]] - document - .github/agents/i-mcpm-aws-profile.agent.md
+- [[Troubleshooting_16]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Use SSO Profile with MCP_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[Using AssumeRole for Cross-Account Access_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md
 - [[View Configured Profiles_5]] - document - .github/agents/i-mcpm-aws-profile.agent.md

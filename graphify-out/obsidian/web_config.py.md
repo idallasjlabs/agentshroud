@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
 type: "document"
-community: "Community 1090"
+community: "web_config.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1090
+  - community/web_configpy
 ---
 
 # web_config.py.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[web_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1090
+#graphify/document #graphify/EXTRACTED #community/web_configpy

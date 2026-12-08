@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[_sha256()_2]] - code - scripts/validate-skills-manifest.sh
+- [[_sha256()_3]] - code - scripts/validate-skills-manifest.sh
 - [[validate-skills-manifest.sh]] - code - scripts/validate-skills-manifest.sh
 - [[validate-skills-manifest.sh script]] - code - scripts/validate-skills-manifest.sh
 

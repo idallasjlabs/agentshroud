@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/README.md"
 type: "document"
-community: "Community 504"
+community: "Features"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Features
 ---
 
 # Ingest API
 
 ## Connections
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Features

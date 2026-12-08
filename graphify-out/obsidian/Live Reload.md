@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/canvas/SKILL.md"
 type: "document"
-community: "Community 446"
+community: "Canvas Skill"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_446
+  - community/Canvas_Skill
 ---
 
 # Live Reload
 
 ## Connections
-- [[Configuration_13]] - `contains` [EXTRACTED]
+- [[Configuration_21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_446
+#graphify/document #graphify/EXTRACTED #community/Canvas_Skill

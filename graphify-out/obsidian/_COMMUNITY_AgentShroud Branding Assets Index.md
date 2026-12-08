@@ -14,7 +14,7 @@ members: 12
 - [[Documentation Status]] - document - branding/INDEX.md
 - [[Icon Sets]] - document - branding/INDEX.md
 - [[Logo Formats Available]] - document - branding/INDEX.md
-- [[Social Media_1]] - document - branding/INDEX.md
+- [[Social Media]] - document - branding/INDEX.md
 - [[💡 Usage Tips]] - document - branding/INDEX.md
 - [[📁 Directory Overview]] - document - branding/INDEX.md
 - [[📊 Asset Summary]] - document - branding/INDEX.md

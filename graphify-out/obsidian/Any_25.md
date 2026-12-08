@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 21"
+community: "KillSwitchConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/KillSwitchConfig
 ---
 
 # Any
 
 ## Connections
-- [[.from_dict()_6]] - `references` [EXTRACTED]
+- [[dot-to_dict()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

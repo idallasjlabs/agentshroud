@@ -12,7 +12,7 @@ tags:
 # ._html_tags_balanced()
 
 ## Connections
-- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
 - [[Return True only when every Telegram-supported HTML open tag has a matching…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 

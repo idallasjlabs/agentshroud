@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "FakeKeychain"
-location: "L191"
+community: "AlertTelegramRelay"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

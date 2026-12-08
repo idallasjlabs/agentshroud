@@ -26,7 +26,7 @@ members: 22
 - [[_empty_aiter()]] - code - gateway/tests/test_main_endpoints.py
 - [[_one_frame_aiter()]] - code - gateway/tests/test_main_endpoints.py
 - [[_upstream_to_client()]] - code - gateway/ingest_api/main.py
-- [[asyncio_53]] - code
+- [[asyncio_38]] - code
 - [[health_check_detail's per-bot inventory must key the Docker lookup by each…]] - rationale - gateway/tests/test_main_endpoints.py
 - [[hermes_dashboard_ws_proxy()]] - code - gateway/ingest_api/main.py
 - [[hermes_dashboard_ws_proxy WebSocket counterpart of hermes_dashboard_proxy.…]] - rationale - gateway/tests/test_main_endpoints.py
@@ -40,15 +40,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_AsyncMock]]
-- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_TestHermesDashboardPathTraversal]]
-- 2 edges to [[_COMMUNITY__run_asgi]]
-- 1 edge to [[_COMMUNITY_app]]
+- 4 edges to [[_COMMUNITY_app]]
+- 3 edges to [[_COMMUNITY_Request]]
+- 2 edges to [[_COMMUNITY__FakeWSConnect]]
 - 1 edge to [[_COMMUNITY_server.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
+- [[hermes_dashboard_ws_proxy()]] - degree 12, connects to 3 communities
 - [[dot-test_alerts_accepted_from_localhost()]] - degree 5, connects to 3 communities
-- [[hermes_dashboard_ws_proxy()]] - degree 12, connects to 2 communities
 - [[dot-test_bots_inventory_matches_the_real_container_name()]] - degree 4, connects to 2 communities
-- [[asyncio_53]] - degree 9, connects to 1 community
+- [[asyncio_38]] - degree 9, connects to 1 community
 - [[TestHermesDashboardWsProxy]] - degree 8, connects to 1 community

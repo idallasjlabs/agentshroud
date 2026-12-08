@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "Community 115"
+community: "ProxyResult"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/ProxyResult
 ---
 
 # Integration tests for POST /mcp/proxy endpoint (P4: MCP proxy wiring).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_mcp_proxy_endpoint.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_115
+#graphify/rationale #graphify/EXTRACTED #community/ProxyResult

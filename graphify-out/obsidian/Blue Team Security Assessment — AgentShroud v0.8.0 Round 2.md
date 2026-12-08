@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md"
 type: "document"
-community: "Community 699"
+community: "Blue Team Security Assessment — AgentShroud v0.8.0 Round 2"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_699
+  - community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_2
 ---
 
 # Blue Team Security Assessment — AgentShroud v0.8.0 Round 2
@@ -17,8 +17,8 @@ tags:
 - [[HIGH Findings]] - `contains` [EXTRACTED]
 - [[LOW Findings_1]] - `contains` [EXTRACTED]
 - [[MEDIUM Findings_1]] - `contains` [EXTRACTED]
-- [[Recommendations_2]] - `contains` [EXTRACTED]
+- [[Recommendations_1]] - `contains` [EXTRACTED]
 - [[Verification of Round 1 Fixes]] - `contains` [EXTRACTED]
 - [[blue-team-assessment-v0.8.0-r2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_699
+#graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_2

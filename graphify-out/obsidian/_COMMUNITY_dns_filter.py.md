@@ -14,16 +14,16 @@ members: 16
 - [[DNSFilter._detect_tunneling(domain)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
 - [[DNSFilter.check(domain, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
 - [[EntropyCalculator.shannon_entropy(s)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Environment Variables_3]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Function Details_12]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Key Classes  Functions_14]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Mode Enforce vs Monitor_3]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Purpose_15]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Related_14]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Responsibilities_14]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Function Details_31]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Key Classes  Functions_34]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Mode Enforce vs Monitor_8]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Purpose_155]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Related_38]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Responsibilities_38]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Threat Model_18]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[dns_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
 - [[dns_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[dns_filter.py]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[dns_filter.py]] - degree 2, connects to 1 community
+- [[dns_filter.py_1]] - degree 2, connects to 1 community

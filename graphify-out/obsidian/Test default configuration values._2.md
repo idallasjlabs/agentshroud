@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_path_isolation.py"
+source_file: "gateway/tests/test_killswitch_monitor.py"
 type: "rationale"
-community: "Community 34"
-location: "L24"
+community: "KillSwitchConfig"
+location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/KillSwitchConfig
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[.test_default_config()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchConfig

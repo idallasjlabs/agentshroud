@@ -12,7 +12,7 @@ members: 40
 - [[Backup Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Backup and Restore]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Common Workflows]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Configuration_8]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Configuration_6]] - document - docs/architecture/WORKSPACE_DECISION.md
 - [[Create Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Current Setup (Kept)]] - document - docs/architecture/WORKSPACE_DECISION.md
 - [[Decision Summary]] - document - docs/architecture/WORKSPACE_DECISION.md
@@ -26,14 +26,14 @@ members: 40
 - [[Problem Container not running]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Problem File not found]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Problem Permission denied]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Quick Reference_3]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Quick Reference_2]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Recommended Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Restore Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Summary_19]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Troubleshooting_5]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Summary_17]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Troubleshooting_8]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Using the Helper Script]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Via Skills]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Via Telegram]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Via Telegram_1]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[WORKSPACE_DECISION]] - document - docs/architecture/WORKSPACE_DECISION.md
 - [[WORKSPACE_USAGE]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[What is the Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md

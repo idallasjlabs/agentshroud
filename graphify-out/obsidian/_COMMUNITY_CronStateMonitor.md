@@ -1,27 +1,27 @@
 ---
 type: community
-members: 60
+members: 59
 ---
 
 # CronStateMonitor
 
-**Members:** 60 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[dot-__call__()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__call__()_1]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_8]] - code - gateway/security/cron_state_monitor.py
-- [[dot-__init__()_9]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_10]] - code - gateway/tests/test_cron_state_monitor.py
+- [[dot-__call__()_14]] - code - gateway/tests/test_cron_state_monitor.py
+- [[dot-__call__()_15]] - code - gateway/tests/test_cron_state_monitor.py
+- [[dot-__init__()_215]] - code - gateway/security/cron_state_monitor.py
+- [[dot-__init__()_216]] - code - gateway/tests/test_cron_state_monitor.py
+- [[dot-__init__()_217]] - code - gateway/tests/test_cron_state_monitor.py
 - [[dot-_dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
 - [[dot-_episode_id()]] - code - gateway/security/cron_state_monitor.py
 - [[dot-_evaluate()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_run()]] - code - gateway/security/cron_state_monitor.py
+- [[dot-_run()_3]] - code - gateway/security/cron_state_monitor.py
 - [[dot-_safe_dispatch()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-check()]] - code - gateway/security/cron_state_monitor.py
+- [[dot-check()_5]] - code - gateway/security/cron_state_monitor.py
 - [[dot-parse_store()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-start()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-stop()_1]] - code - gateway/security/cron_state_monitor.py
+- [[dot-start()_2]] - code - gateway/security/cron_state_monitor.py
+- [[dot-stop()_12]] - code - gateway/security/cron_state_monitor.py
 - [[dot-test_alert_ids_stable_per_job_episode()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[dot-test_corrupt_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[dot-test_disabled_jobs_ignored()]] - code - gateway/tests/test_cron_state_monitor.py
@@ -52,19 +52,18 @@ members: 60
 - [[Poll bot cron stores; dispatch AlertDispatcher alerts on failures.]] - rationale - gateway/security/cron_state_monitor.py
 - [[Read one bot's cron store; tolerate absencecorruption.]] - rationale - gateway/security/cron_state_monitor.py
 - [[Start the poll loop as an asyncio task (idempotent).]] - rationale - gateway/security/cron_state_monitor.py
-- [[Task]] - code
 - [[TestAdversarial]] - code - gateway/tests/test_cron_state_monitor.py
 - [[TestParsing]] - code - gateway/tests/test_cron_state_monitor.py
 - [[TestTransitions]] - code - gateway/tests/test_cron_state_monitor.py
 - [[Tests for CronStateMonitor (SCRUM-61 part 2) — bot cron failures →…]] - rationale - gateway/tests/test_cron_state_monitor.py
 - [[_DedupDispatchFake]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_DispatchSpy]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_boom()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[_boom()_15]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_hermes_job()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[asyncio_4]] - code
+- [[asyncio_87]] - code
 - [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
 - [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
 - [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
@@ -77,10 +76,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_app_main.c]]
-- 1 edge to [[_COMMUNITY_wakeword.c]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_lvgl_kawaii_face.c]]
 
 ## Top bridge nodes
-- [[Task]] - degree 3, connects to 2 communities
-- [[CronStateMonitor]] - degree 33, connects to 1 community
+- [[CronStateMonitor]] - degree 33, connects to 2 communities
+- [[dot-start()_2]] - degree 4, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-kanban.md
 
 ## Connections
-- [[Skill kanban_5]] - `contains` [EXTRACTED]
+- [[Skill kanban_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-kanbanmd

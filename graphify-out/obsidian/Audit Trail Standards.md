@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Community 353"
+community: "SecureBrowser Security Policies"
 location: "L188"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/SecureBrowser_Security_Policies
 ---
 
 # Audit Trail Standards
@@ -17,4 +17,4 @@ tags:
 - [[SecureBrowser Security Policies]] - `contains` [EXTRACTED]
 - [[What Gets Logged]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "Community 147"
+community: "ResourceGuard"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ResourceGuard
 ---
 
 # ResourceLimits
 
 ## Connections
-- [[.__init__()_147]] - `calls` [EXTRACTED]
-- [[.setup_method()_28]] - `calls` [EXTRACTED]
-- [[.test_cpu_limit_check()]] - `calls` [EXTRACTED]
-- [[.test_disk_write_limit()]] - `calls` [EXTRACTED]
-- [[.test_memory_limit_check()]] - `calls` [EXTRACTED]
-- [[.test_resource_guard_config()]] - `calls` [EXTRACTED]
-- [[.test_resource_guard_init()]] - `calls` [EXTRACTED]
-- [[.test_setup_with_custom_limits_overrides_defaults()]] - `calls` [EXTRACTED]
-- [[.test_stop_cancels_monitor_task()]] - `calls` [EXTRACTED]
-- [[.test_usage_stats()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_186]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
+- [[dot-test_cpu_limit_check()]] - `calls` [EXTRACTED]
+- [[dot-test_disk_write_limit()]] - `calls` [EXTRACTED]
+- [[dot-test_memory_limit_check()]] - `calls` [EXTRACTED]
+- [[dot-test_resource_guard_config()]] - `calls` [EXTRACTED]
+- [[dot-test_resource_guard_init()]] - `calls` [EXTRACTED]
+- [[dot-test_setup_with_custom_limits_overrides_defaults()]] - `calls` [EXTRACTED]
+- [[dot-test_stop_cancels_monitor_task()]] - `calls` [EXTRACTED]
+- [[dot-test_usage_stats()]] - `calls` [EXTRACTED]
 - [[Configuration for resource limits.]] - `rationale_for` [EXTRACTED]
 - [[TestResourceGuard]] - `uses` [INFERRED]
 - [[TestResourceGuardWiring]] - `uses` [INFERRED]
@@ -42,4 +42,4 @@ tags:
 - [[test_resource_guard_wiring.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

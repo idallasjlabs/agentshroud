@@ -1,49 +1,31 @@
 ---
 type: community
-members: 54
+members: 36
 ---
 
 # test_dashboard_endpoints.py
 
-**Members:** 54 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-__init__()_215]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-__init__()_216]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-append()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-emit()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-push()_4]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-__init__()_164]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-__init__()_165]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-append()]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-push()_2]] - code - gateway/web/dashboard_endpoints.py
 - [[dot-recent()]] - code - gateway/web/dashboard_endpoints.py
 - [[dot-tail()]] - code - gateway/web/dashboard_endpoints.py
 - [[Alert]] - code - gateway/web/dashboard_endpoints.py
-- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
-- [[Any_82]] - code
-- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
-- [[Dashboard API endpoints for proxy status, alerts, SSH hosts, and logs. These…]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Any_56]] - code
 - [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
-- [[LogRecord_2]] - code
-- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Recent securityaudit log entries. Optional ``bot=`` query parameter restricts…]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Ring buffer for recent logaudit entries.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Tests for dashboard API endpoints proxystatus, alertssummary, sshhosts,…]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
-- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
-- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
-- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
-- [[asyncio_80]] - code
+- [[asyncio_57]] - code
 - [[auth_headers()_4]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[client()_20]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
-- [[fixture_133]] - code
-- [[get_10]] - code
-- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
-- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[client()_17]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[fixture_107]] - code
 - [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_empty()]] - code - gateway/tests/test_dashboard_endpoints.py
@@ -71,17 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY__engine]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
 
 ## Top bridge nodes
-- [[dashboard_endpoints.py]] - degree 18, connects to 4 communities
 - [[test_dashboard_endpoints.py]] - degree 24, connects to 2 communities
-- [[client()_20]] - degree 4, connects to 2 communities
-- [[AlertStore]] - degree 8, connects to 1 community
-- [[BufferHandler]] - degree 4, connects to 1 community
+- [[AlertStore]] - degree 8, connects to 2 communities
+- [[client()_17]] - degree 4, connects to 2 communities
+- [[LogBuffer]] - degree 8, connects to 1 community
+- [[Any_56]] - degree 3, connects to 1 community

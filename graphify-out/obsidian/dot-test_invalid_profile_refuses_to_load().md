@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestFailClosed]] - `method` [EXTRACTED]
 - [[_variant()]] - `calls` [EXTRACTED]
-- [[_write()_2]] - `calls` [EXTRACTED]
-- [[parametrize_20]] - `references` [EXTRACTED]
+- [[_write()]] - `calls` [EXTRACTED]
+- [[parametrize_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_write

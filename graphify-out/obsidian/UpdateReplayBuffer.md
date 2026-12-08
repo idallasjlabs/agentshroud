@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "Community 121"
+community: "test_telegram_replay.py"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/test_telegram_replaypy
 ---
 
 # UpdateReplayBuffer
 
 ## Connections
-- [[.__init__()_44]] - `method` [EXTRACTED]
-- [[._conn_ok()]] - `method` [EXTRACTED]
-- [[._init_db()]] - `method` [EXTRACTED]
-- [[.cleanup_if_due()]] - `method` [EXTRACTED]
-- [[.close()_1]] - `method` [EXTRACTED]
-- [[.mark_delivered()]] - `method` [EXTRACTED]
-- [[.pull_undelivered()]] - `method` [EXTRACTED]
-- [[.record_inbound()]] - `method` [EXTRACTED]
+- [[dot-__init__()_21]] - `method` [EXTRACTED]
+- [[dot-_conn_ok()]] - `method` [EXTRACTED]
+- [[dot-_init_db()_1]] - `method` [EXTRACTED]
+- [[dot-cleanup_if_due()]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-mark_delivered()]] - `method` [EXTRACTED]
+- [[dot-pull_undelivered()]] - `method` [EXTRACTED]
+- [[dot-record_inbound()]] - `method` [EXTRACTED]
 - [[SQLite-backed Telegram update store, safe for concurrent asyncio callers.]] - `rationale_for` [EXTRACTED]
 - [[buf()]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_sqlite_failure_does_not_raise()]] - `calls` [EXTRACTED]
 - [[test_telegram_replay.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

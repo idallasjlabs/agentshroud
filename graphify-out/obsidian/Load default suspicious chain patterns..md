@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 1022"
+community: "Any"
 location: "L206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1022
+  - community/Any
 ---
 
 # Load default suspicious chain patterns.
 
 ## Connections
-- [[._load_default_patterns()]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_default_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1022
+#graphify/rationale #graphify/EXTRACTED #community/Any

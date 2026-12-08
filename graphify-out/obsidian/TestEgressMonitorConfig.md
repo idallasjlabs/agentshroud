@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 25"
+community: "EgressEvent"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/EgressEvent
 ---
 
 # TestEgressMonitorConfig
 
 ## Connections
-- [[.test_default_mode_is_enforce()_2]] - `method` [EXTRACTED]
-- [[.test_generous_baselines()]] - `method` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_2]] - `method` [EXTRACTED]
+- [[dot-test_generous_baselines()]] - `method` [EXTRACTED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

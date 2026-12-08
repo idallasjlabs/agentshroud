@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "rationale"
-community: "Community 132"
+community: "FakeKeychain"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/FakeKeychain
 ---
 
 # The signing key lives in the OWNER's macOS keychain, read and written through…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestKeychainSigning]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_132
+#graphify/rationale #graphify/EXTRACTED #community/FakeKeychain

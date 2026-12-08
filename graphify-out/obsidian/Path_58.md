@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 877"
+community: "NetworkValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_877
+  - community/NetworkValidator
 ---
 
 # Path
 
 ## Connections
-- [[_run_wrapper()]] - `references` [EXTRACTED]
-- [[_write_exec()]] - `references` [EXTRACTED]
+- [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_877
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

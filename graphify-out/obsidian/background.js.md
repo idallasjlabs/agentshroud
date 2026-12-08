@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/background.js"
 type: "code"
-community: "Community 605"
+community: "background.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_605
+  - community/backgroundjs
 ---
 
 # background.js
@@ -19,9 +19,9 @@ tags:
 - [[forwardUrl()]] - `contains` [EXTRACTED]
 - [[getActiveTab()]] - `contains` [EXTRACTED]
 - [[loadConfig()]] - `contains` [EXTRACTED]
-- [[notify()]] - `contains` [EXTRACTED]
+- [[notify()_2]] - `contains` [EXTRACTED]
 - [[popup.js]] - `references` [EXTRACTED]
 - [[reportResult()]] - `contains` [EXTRACTED]
 - [[send()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_605
+#graphify/code #graphify/EXTRACTED #community/backgroundjs

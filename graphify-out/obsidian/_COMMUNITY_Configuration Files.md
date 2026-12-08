@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Configuration Files_2]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Configuration Files_9]] - document - .github/COPILOT_CLI_SETUP.md
 - [[MCP Servers]] - document - .github/COPILOT_CLI_SETUP.md
 - [[User-Level Config]] - document - .github/COPILOT_CLI_SETUP.md
 
@@ -23,4 +23,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
 
 ## Top bridge nodes
-- [[Configuration Files_2]] - degree 3, connects to 1 community
+- [[Configuration Files_9]] - degree 3, connects to 1 community

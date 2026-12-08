@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-ux/SKILL.md"
+source_file: ".agents/agents/i-ux.md"
 type: "document"
-community: "Community 290"
-location: "L14"
+community: "Skill: UX Expert (UX)"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Skill_UX_Expert_UX
 ---
 
 # Core Discipline: Discover → Define → Design → Validate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_290
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "Community 208"
+community: "KeyVault"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/KeyVault
 ---
 
 # KeyEntry
 
 ## Connections
-- [[.store_key()]] - `calls` [EXTRACTED]
+- [[dot-store_key()]] - `calls` [EXTRACTED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_208
+#graphify/code #graphify/EXTRACTED #community/KeyVault

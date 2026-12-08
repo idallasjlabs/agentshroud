@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 342"
+community: "daily_cve_report.py"
 location: "L816"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/daily_cve_reportpy
 ---
 
 # Run the upstream CVE check for EVERY registered agent, independently. Iterates…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_upstream_cve_check_all_agents()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_342
+#graphify/rationale #graphify/EXTRACTED #community/daily_cve_reportpy

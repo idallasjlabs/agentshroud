@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 12"
-location: "L7667"
+community: ".test_unknown_user_always_gets_pending_or_rate_limit_notice"
+location: "L8000"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/test_unknown_user_always_gets_pending_or_rate_limit_notice
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_local_whoami_owner_uses_owner_fallback_on_send_failure()]] - `contains` [EXTRACTED]
+- [[dot-test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/test_unknown_user_always_gets_pending_or_rate_limit_notice

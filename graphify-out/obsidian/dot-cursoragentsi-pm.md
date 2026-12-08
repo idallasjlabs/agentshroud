@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-pm.md
 
 ## Connections
-- [[Skill Project Management (PM)_3]] - `contains` [EXTRACTED]
+- [[Skill Project Management (PM)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

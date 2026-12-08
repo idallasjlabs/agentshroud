@@ -1,17 +1,17 @@
 ---
 source_file: "docs/ssh-capability.md"
 type: "document"
-community: "Community 858"
+community: "SSH Capability Architecture Document"
 location: "L90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_858
+  - community/SSH_Capability_Architecture_Document
 ---
 
 # `SSHConfig` / `SSHHostConfig` (`gateway/ingest_api/ssh_config.py`)
 
 ## Connections
-- [[Components_1]] - `contains` [EXTRACTED]
+- [[Components_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_858
+#graphify/document #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document

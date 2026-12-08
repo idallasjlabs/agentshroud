@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 84"
+community: "lvgl_kawaii_face.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/lvgl_kawaii_facec
 ---
 
 # Task
 
 ## Connections
-- [[.start()]] - `references` [EXTRACTED]
+- [[dot-start()_2]] - `references` [EXTRACTED]
 - [[app_main.c]] - `imports` [EXTRACTED]
+- [[main.c]] - `imports` [EXTRACTED]
 - [[wakeword.c]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/lvgl_kawaii_facec

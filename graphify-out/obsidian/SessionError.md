@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Community 579"
+community: "SessionManager"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_579
+  - community/SessionManager
 ---
 
 # SessionError
 
 ## Connections
-- [[.register_event_source()]] - `calls` [EXTRACTED]
-- [[.validate_event()]] - `calls` [EXTRACTED]
-- [[.validate_session()]] - `calls` [EXTRACTED]
+- [[dot-register_event_source()]] - `calls` [EXTRACTED]
+- [[dot-validate_event()]] - `calls` [EXTRACTED]
+- [[dot-validate_session()]] - `calls` [EXTRACTED]
 - [[EventInjectionError]] - `inherits` [EXTRACTED]
 - [[Exception_19]] - `inherits` [EXTRACTED]
 - [[RateLimitExceeded]] - `inherits` [EXTRACTED]
@@ -24,6 +24,6 @@ tags:
 - [[TestSessionCleanup]] - `uses` [INFERRED]
 - [[TestSessionRotation]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
-- [[session_security.py_2]] - `contains` [EXTRACTED]
+- [[session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_579
+#graphify/code #graphify/EXTRACTED #community/SessionManager

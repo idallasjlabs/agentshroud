@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/video-frames/SKILL.md"
 type: "document"
-community: "Community 1941"
+community: "Video Frames (ffmpeg)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1941
+  - community/Video_Frames_ffmpeg
 ---
 
 # video-frames/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Video Frames (ffmpeg)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1941
+#graphify/document #graphify/EXTRACTED #community/Video_Frames_ffmpeg

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 52"
+community: "_make_sanitizer"
 location: "L863"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/_make_sanitizer
 ---
 
 # Embedding/provider errors without explicit memory command context should be…
 
 ## Connections
-- [[.test_memory_provider_error_is_rewritten_to_generic_runtime_guidance()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_provider_error_is_rewritten_to_generic_runtime_guidance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_52
+#graphify/rationale #graphify/EXTRACTED #community/_make_sanitizer

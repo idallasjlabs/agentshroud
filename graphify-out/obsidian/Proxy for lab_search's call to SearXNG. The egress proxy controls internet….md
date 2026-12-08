@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "rationale"
-community: "Community 24"
+community: "test_edge_service_routes.py"
 location: "L82"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/test_edge_service_routespy
 ---
 
 # Proxy for lab_search's call to SearXNG. The egress proxy controls internet…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_searxng_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_24
+#graphify/rationale #graphify/EXTRACTED #community/test_edge_service_routespy

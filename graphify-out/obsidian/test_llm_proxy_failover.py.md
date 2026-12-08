@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 82"
+community: "test_llm_proxy_failover.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/test_llm_proxy_failoverpy
 ---
 
 # test_llm_proxy_failover.py
@@ -15,8 +15,8 @@ tags:
 - [[LLMProxy]] - `imports` [EXTRACTED]
 - [[Tests for the cloud→local quota failover orchestrator in LLMProxy.]] - `rationale_for` [EXTRACTED]
 - [[_call_proxy()]] - `contains` [EXTRACTED]
-- [[asyncio_16]] - `imports` [EXTRACTED]
-- [[llm_proxy.py]] - `imports_from` [EXTRACTED]
+- [[asyncio_86]] - `imports` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[make_proxy()_1]] - `contains` [EXTRACTED]
 - [[test_already_local_request_does_not_failover()]] - `contains` [EXTRACTED]
 - [[test_failover_notification_cooldown()]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[test_proxy_normal_200_passthrough_untouched()]] - `contains` [EXTRACTED]
 - [[test_proxy_post_retry_429_now_failovers()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 14"
+community: "AgentTarget"
 location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/AgentTarget
 ---
 
 # SSHWriteFileRequest
 
 ## Connections
-- [[.path_not_empty()]] - `method` [EXTRACTED]
-- [[.validate_base64()]] - `method` [EXTRACTED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[dot-path_not_empty()]] - `method` [EXTRACTED]
+- [[dot-validate_base64()]] - `method` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[Request to write file content to an allowlisted SSH host. Unlike…]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[ssh_write_file()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

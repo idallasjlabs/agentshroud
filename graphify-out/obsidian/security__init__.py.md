@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/__init__.py"
 type: "code"
-community: "Community 2189"
+community: "security/__init__.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2189
+  - community/security/__init__py
 ---
 
 # security/__init__.py
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Security scanning and monitoring integration - Trivy Container vulnerability…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2189
+#graphify/code #graphify/EXTRACTED #community/security/__init__py

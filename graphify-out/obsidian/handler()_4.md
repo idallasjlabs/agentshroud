@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_facades.py"
+source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 322"
-location: "L162"
+community: "test_edge_service_routes.py"
+location: "L151"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_322
+  - graphify/INFERRED
+  - community/test_edge_service_routespy
 ---
 
 # handler()
 
 ## Connections
-- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `contains` [EXTRACTED]
+- [[test_shellish_input_never_executes()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 0"
+community: "RedactionResult"
 location: "L215"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/RedactionResult
 ---
 
 # Test that different tools get different PII configurations
 
 ## Connections
-- [[.test_tool_specific_configuration()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_tool_specific_configuration()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/RedactionResult

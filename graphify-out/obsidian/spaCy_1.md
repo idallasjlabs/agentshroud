@@ -15,9 +15,9 @@ tags:
 - [[Fallback Behavior]] - `contains` [EXTRACTED]
 - [[First-Boot Performance]] - `contains` [EXTRACTED]
 - [[Model]] - `contains` [EXTRACTED]
-- [[Purpose_80]] - `contains` [EXTRACTED]
-- [[Related Notes_48]] - `contains` [EXTRACTED]
-- [[Where Used_2]] - `contains` [EXTRACTED]
+- [[Purpose_27]] - `contains` [EXTRACTED]
+- [[Related Notes_38]] - `contains` [EXTRACTED]
+- [[Where Used_3]] - `contains` [EXTRACTED]
 - [[spacy]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/spaCy

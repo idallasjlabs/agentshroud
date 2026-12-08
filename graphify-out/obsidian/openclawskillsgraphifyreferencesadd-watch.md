@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/references/add-watch.md"
 type: "document"
-community: "Community 339"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_339
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # openclaw/skills/graphify/references/add-watch.md
 
 ## Connections
-- [[graphify reference add a URL and watch a folder_1]] - `contains` [EXTRACTED]
+- [[graphify reference add a URL and watch a folder]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_339
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

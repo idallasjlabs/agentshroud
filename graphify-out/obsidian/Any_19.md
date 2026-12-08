@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 396"
+community: "ContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_396
+  - community/ContextGuard
 ---
 
 # Any
 
 ## Connections
-- [[.get_lifecycle_status()]] - `references` [EXTRACTED]
+- [[dot-__init__()_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_396
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

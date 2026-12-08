@@ -9,13 +9,13 @@ members: 8
 
 ## Members
 - [[dot-cursoragentsmnemosyne]] - document - .cursor/agents/mnemosyne.md
-- [[Input Requirements_36]] - document - .cursor/agents/mnemosyne.md
+- [[Input Requirements_31]] - document - .cursor/agents/mnemosyne.md
 - [[Mnemosyne — Retention Engineer_2]] - document - .cursor/agents/mnemosyne.md
-- [[Output Format_51]] - document - .cursor/agents/mnemosyne.md
-- [[Persona_30]] - document - .cursor/agents/mnemosyne.md
-- [[Quality Checklist_36]] - document - .cursor/agents/mnemosyne.md
-- [[Role_101]] - document - .cursor/agents/mnemosyne.md
-- [[System Prompt_30]] - document - .cursor/agents/mnemosyne.md
+- [[Output Format_39]] - document - .cursor/agents/mnemosyne.md
+- [[Persona_31]] - document - .cursor/agents/mnemosyne.md
+- [[Quality Checklist_31]] - document - .cursor/agents/mnemosyne.md
+- [[Role_76]] - document - .cursor/agents/mnemosyne.md
+- [[System Prompt_31]] - document - .cursor/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

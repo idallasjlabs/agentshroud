@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_forward_stream.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 93"
-location: "L233"
+community: ".test_form_outbound_pipeline_block_non_owner"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/test_form_outbound_pipeline_block_non_owner
 ---
 
 # process_outbound()
 
 ## Connections
-- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - `contains` [EXTRACTED]
+- [[dot-test_form_outbound_pipeline_block_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/test_form_outbound_pipeline_block_non_owner

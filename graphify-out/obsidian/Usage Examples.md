@@ -1,19 +1,17 @@
 ---
-source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
+source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 195"
-location: "L202"
+community: "Credential Management - 1Password Integration"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Credential_Management_-_1Password_Integration
 ---
 
 # Usage Examples
 
 ## Connections
-- [[From Docker Command Line]] - `contains` [EXTRACTED]
-- [[From OpenClaw Bot (Natural Language)]] - `contains` [EXTRACTED]
-- [[OpenClaw Bot SSH Configuration]] - `contains` [EXTRACTED]
+- [[Credential Management - 1Password Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_195
+#graphify/document #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration

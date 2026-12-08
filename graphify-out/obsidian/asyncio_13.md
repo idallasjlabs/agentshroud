@@ -1,21 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 68"
+community: "set_mode"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/set_mode
 ---
 
 # asyncio
 
 ## Connections
-- [[.test_events_api_envelope_dispatches_handle_event()]] - `references` [EXTRACTED]
-- [[.test_get_wss_url_raises_on_api_error()]] - `references` [EXTRACTED]
-- [[.test_get_wss_url_returns_url_on_success()]] - `references` [EXTRACTED]
-- [[.test_hello_message_not_dispatched()]] - `references` [EXTRACTED]
-- [[.test_run_resets_backoff_after_successful_connect()]] - `references` [EXTRACTED]
-- [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
+- [[dot-test_auto_revert_restores_enforce()]] - `references` [EXTRACTED]
+- [[dot-test_auto_revert_timer_logic()]] - `references` [EXTRACTED]
+- [[dot-test_get_observatory_mode_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_observatory_mode_state_initialization()]] - `references` [EXTRACTED]
+- [[dot-test_revert_task_created_on_put()]] - `references` [EXTRACTED]
+- [[dot-test_second_put_cancels_previous_task()]] - `references` [EXTRACTED]
+- [[dot-test_set_observatory_mode_endpoint()]] - `references` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/set_mode

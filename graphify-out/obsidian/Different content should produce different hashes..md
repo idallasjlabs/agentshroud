@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "rationale"
-community: "Community 155"
+community: "asyncio"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/asyncio
 ---
 
 # Different content should produce different hashes.
 
 ## Connections
-- [[.test_content_hashes_are_unique()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_content_hashes_are_unique()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_155
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

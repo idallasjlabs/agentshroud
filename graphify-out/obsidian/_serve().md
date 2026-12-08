@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "Community 24"
+community: "test_edge_service_routes.py"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/test_edge_service_routespy
 ---
 
 # _serve()
 
 ## Connections
-- [[_handle()_3]] - `indirect_call` [INFERRED]
+- [[_handle()_4]] - `indirect_call` [INFERRED]
 - [[start_edge_forwarder()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

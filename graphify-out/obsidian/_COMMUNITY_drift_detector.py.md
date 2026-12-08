@@ -1,21 +1,31 @@
 ---
 type: community
-members: 8
+members: 18
 ---
 
 # drift_detector.py
 
-**Members:** 8 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-check_drift()]] - code - gateway/security/drift_detector.py
-- [[dot-from_dict()_4]] - code - gateway/security/drift_detector.py
-- [[dot-get_baseline()]] - code - gateway/security/drift_detector.py
-- [[Compare current config against baseline, return any drift alerts.]] - rationale - gateway/security/drift_detector.py
-- [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - rationale - gateway/security/drift_detector.py
-- [[DriftAlert]] - code - gateway/security/drift_detector.py
-- [[Retrieve baseline snapshot for a container.]] - rationale - gateway/security/drift_detector.py
-- [[drift_detector.py]] - code - gateway/security/drift_detector.py
+- [[Configuration_25]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[ContainerSnapshot.config_hash()]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Database Schema]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Drift Categories and Severity]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.acknowledge_alert(alert_id)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.check_drift(current)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.get_alerts(container_id, unacknowledged_only, limit)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.set_baseline(snapshot)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Environment Variables_6]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Function Details_12]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Key Classes  Functions_13]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Purpose_133]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Related_17]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Responsibilities_17]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Threat Model_6]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[drift_detector.py_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[drift_detector.py]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 3 edges to [[_COMMUNITY_DriftDetector]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[drift_detector.py]] - degree 7, connects to 5 communities
-- [[dot-check_drift()]] - degree 5, connects to 2 communities
-- [[dot-get_baseline()]] - degree 5, connects to 2 communities
-- [[dot-from_dict()_4]] - degree 2, connects to 1 community
+- [[drift_detector.py]] - degree 2, connects to 1 community

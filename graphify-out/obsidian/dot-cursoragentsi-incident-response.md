@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-incident-response.md
 
 ## Connections
-- [[Skill incident-response_4]] - `contains` [EXTRACTED]
+- [[Skill incident-response_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/cursor/agents/i-incident-responsemd

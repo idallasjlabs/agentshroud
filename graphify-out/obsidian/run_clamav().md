@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-scan.sh"
 type: "code"
-community: "Community 1382"
+community: "docker/scripts/security-scan.sh"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1382
+  - community/docker/scripts/security-scansh
 ---
 
 # run_clamav()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[alert_if_critical()]] - `calls` [EXTRACTED]
 - [[dockerscriptssecurity-scan.sh]] - `defines` [EXTRACTED]
-- [[log()_4]] - `calls` [EXTRACTED]
-- [[security-scan.sh script_1]] - `calls` [EXTRACTED]
+- [[log()_1]] - `calls` [EXTRACTED]
+- [[security-scan.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1382
+#graphify/code #graphify/EXTRACTED #community/docker/scripts/security-scansh

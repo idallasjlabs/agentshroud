@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "Community 6"
+community: "AgentRegistry"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/AgentRegistry
 ---
 
 # test_security_hardening.py
@@ -31,7 +31,7 @@ tags:
 - [[TestEgressFilter]] - `contains` [EXTRACTED]
 - [[TestEgressSSRF]] - `contains` [EXTRACTED]
 - [[TestEncryptedStore]] - `contains` [EXTRACTED]
-- [[TestPromptGuard]] - `contains` [EXTRACTED]
+- [[TestPromptGuard_1]] - `contains` [EXTRACTED]
 - [[TestPromptGuardEvasion]] - `contains` [EXTRACTED]
 - [[TestSecureZero]] - `contains` [EXTRACTED]
 - [[TestTrustManager]] - `contains` [EXTRACTED]
@@ -39,14 +39,14 @@ tags:
 - [[Tests for Phase 7 Security Hardening modules. Tests encrypted_store,…]] - `rationale_for` [EXTRACTED]
 - [[ThreatAction]] - `imports` [EXTRACTED]
 - [[TrustConfig]] - `imports` [EXTRACTED]
-- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustLevel]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[_secure_zero()]] - `imports` [EXTRACTED]
-- [[agent_isolation.py_2]] - `imports_from` [EXTRACTED]
-- [[drift_detector.py]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
+- [[drift_detector.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
 - [[encrypted_store.py]] - `imports_from` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/runtime/compose_generator.py"
-type: "code"
-community: "Community 801"
+source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+type: "document"
+community: "compose_generator.py"
 location: "L1"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_801
+  - community/compose_generatorpy
 ---
 
-# compose_generator.py
+# compose_generator.py.md
 
 ## Connections
-- [[ServiceDef]] - `contains` [EXTRACTED]
-- [[generate_apple_script()]] - `contains` [EXTRACTED]
-- [[generate_compose()]] - `contains` [EXTRACTED]
+- [[compose_generator.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_801
+#graphify/document #graphify/EXTRACTED #community/compose_generatorpy

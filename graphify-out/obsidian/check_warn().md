@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/verify-security.sh"
 type: "code"
-community: "Community 1721"
+community: "verify-security.sh"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1721
+  - community/verify-securitysh
 ---
 
 # check_warn()
@@ -15,4 +15,4 @@ tags:
 - [[verify-security.sh]] - `defines` [EXTRACTED]
 - [[verify-security.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1721
+#graphify/code #graphify/EXTRACTED #community/verify-securitysh

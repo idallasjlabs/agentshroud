@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_models.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "soc/models.py"
-location: "L80"
+community: "MiddlewareManager"
+location: "L1010"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/MiddlewareManager
 ---
 
 # .test_defaults()
 
 ## Connections
-- [[ServiceDescriptor]] - `calls` [EXTRACTED]
-- [[TestServiceDescriptor]] - `method` [EXTRACTED]
+- [[MiddlewareResult]] - `calls` [EXTRACTED]
+- [[TestMiddlewareResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

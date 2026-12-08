@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 6"
+community: "ContextGuard"
 location: "L472"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/ContextGuard
 ---
 
 # Prompt guard should catch tool-call injection attempts.
 
 ## Connections
-- [[.test_prompt_guard_catches_tool_injection()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_prompt_guard_catches_tool_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

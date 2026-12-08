@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_api_contract.py"
 type: "rationale"
-community: "Community 663"
+community: "TestOpenAPIContract"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_663
+  - community/TestOpenAPIContract
 ---
 
 # OpenAPI schema endpoint returns valid JSON schema.
 
 ## Connections
-- [[.test_openapi_schema_is_valid()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_openapi_schema_is_valid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_663
+#graphify/rationale #graphify/EXTRACTED #community/TestOpenAPIContract

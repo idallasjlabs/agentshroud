@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 137"
+community: "EgressFilterConfig"
 location: "L683"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/EgressFilterConfig
 ---
 
 # None of the four domains should match the default denylist.
 
 ## Connections
-- [[.test_domains_not_denylisted()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_domains_not_denylisted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_137
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

@@ -1,109 +1,204 @@
 ---
 type: community
-members: 145
+members: 267
 ---
 
 # AgentTarget
 
-**Members:** 145 nodes
+**Members:** 267 nodes
 
 ## Members
-- [[dot-__init__()_143]] - code - gateway/ingest_api/router.py
+- [[dot-__init__()_73]] - code - gateway/ingest_api/router.py
+- [[dot-__init__()_74]] - code - gateway/tests/test_forward_routing.py
 - [[dot-_build_forward_payload()]] - code - gateway/ingest_api/router.py
+- [[dot-_post()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-_run_forward()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-body_not_empty()]] - code - gateway/ingest_api/models.py
+- [[dot-content_not_empty()]] - code - gateway/ingest_api/models.py
 - [[dot-forward_to_agent()]] - code - gateway/ingest_api/router.py
 - [[dot-forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
-- [[dot-health_check()_4]] - code - gateway/ingest_api/router.py
+- [[dot-get_entry()]] - code - gateway/ingest_api/ledger.py
+- [[dot-health_check()_1]] - code - gateway/ingest_api/router.py
 - [[dot-list_targets()]] - code - gateway/ingest_api/router.py
+- [[dot-path_not_empty()]] - code - gateway/ingest_api/models.py
+- [[dot-process_inbound()_1]] - code - gateway/tests/test_forward_routing.py
+- [[dot-process_inbound()_2]] - code - gateway/tests/test_forward_routing.py
+- [[dot-process_outbound()_1]] - code - gateway/tests/test_forward_routing.py
+- [[dot-process_outbound()_2]] - code - gateway/tests/test_forward_routing.py
+- [[dot-query()]] - code - gateway/ingest_api/ledger.py
 - [[dot-register_bots()]] - code - gateway/ingest_api/router.py
 - [[dot-resolve_target()]] - code - gateway/ingest_api/router.py
-- [[dot-validate_default_url()]] - code - gateway/ingest_api/config.py
-- [[dot-validate_targets()]] - code - gateway/ingest_api/config.py
+- [[dot-subject_not_empty()]] - code - gateway/ingest_api/models.py
+- [[dot-test_agent_id_propagated_for_hermes()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_agent_id_propagated_for_openclaw()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_blocked_outbound_replaced_with_policy_notice()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_body_owner_id_with_matching_trusted_header_is_honored()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_body_owner_id_without_trusted_header_is_stripped()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_default_not_used_in_pipeline()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_forward_passes_user_id_in_metadata_to_process_inbound()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-test_non_owner_body_user_id_passes_through()]] - code - gateway/tests/test_forward_routing.py
+- [[dot-validate_base64()]] - code - gateway/ingest_api/models.py
+- [[dot-validate_source()]] - code - gateway/ingest_api/models.py
+- [[A non-owner user_id is not a spoof risk and must pass through unchanged (it…]] - rationale - gateway/tests/test_forward_routing.py
 - [[AgentTarget]] - code - gateway/ingest_api/models.py
 - [[AgentTarget accepts custom chat_path and health_path.]] - rationale - gateway/tests/test_router.py
 - [[AgentTarget defaults chat_path and health_path correctly.]] - rationale - gateway/tests/test_router.py
-- [[Any_58]] - code
+- [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
+- [[Any_22]] - code
+- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
+- [[AuthRequired_3]] - code
+- [[BaseModel_5]] - code
+- [[BaseModel_6]] - code
 - [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
-- [[Build a fake httpx.Response whose .json() returns body.]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[Build a minimal mock app_state that returns a target with the given bot name.]] - rationale - gateway/tests/test_forward_routing.py
 - [[Build the outbound payload for `target`, shared by the blocking and streaming…]] - rationale - gateway/ingest_api/router.py
+- [[Catch-all error handler Never leaks stack traces or internal details to client.…]] - rationale - gateway/ingest_api/main.py
 - [[Check health of one or all agent targets Args target Specific target to…]] - rationale - gateway/ingest_api/router.py
 - [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
 - [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
 - [[Determine which agent should receive this content Args request Forward…]] - rationale - gateway/ingest_api/router.py
 - [[Downstream agent target]] - rationale - gateway/ingest_api/models.py
-- [[Empty choices list raises ForwardError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Exception_14]] - code
+- [[Email send gateway (P3 channel ownership). The bot submits email send requests…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[EmailSendRequest]] - code - gateway/ingest_api/models.py
+- [[EmailSendResponse]] - code - gateway/ingest_api/models.py
+- [[Every content_type an iOS Shortcut can emit is accepted with source=shortcut. -…]] - rationale - gateway/tests/test_security.py
+- [[Everything the post-routing forwarding steps (blocking or streaming) need, once…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Exception_9]] - code
+- [[Exception_10]] - code
+- [[Fetch a single ledger entry by ID Args entry_id Entry UUID Returns…]] - rationale - gateway/ingest_api/ledger.py
 - [[Forward sanitized content to agent via HTTP POST Args target Agent target to…]] - rationale - gateway/ingest_api/router.py
 - [[ForwardError]] - code - gateway/ingest_api/router.py
+- [[ForwardRequest]] - code - gateway/ingest_api/models.py
+- [[ForwardResponse]] - code - gateway/ingest_api/models.py
+- [[Inbound passes; outbound returns blocked=True with the original text intact.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Individual redaction record]] - rationale - gateway/ingest_api/models.py
 - [[Initialize router Args config Router configuration]] - rationale - gateway/ingest_api/router.py
-- [[Key Features Used]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[LedgerEntry]] - code - gateway/ingest_api/models.py
+- [[LedgerQueryResponse]] - code - gateway/ingest_api/models.py
+- [[Legitimate voice-gateway path owner ID in body + matching trusted header must…]] - rationale - gateway/tests/test_forward_routing.py
 - [[Live regression 2026-08-07 Hermes's own internal LLM failover (Anthropic…]] - rationale - gateway/tests/test_router_streaming.py
-- [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
+- [[Main ingest endpoint Receives data from iOS Shortcuts, browser extension, or…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Message forwarding routes. Core message forwarding endpoints -…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Minimal pipeline mock that records which agent_id it was called with.]] - rationale - gateway/tests/test_forward_routing.py
 - [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
+- [[Owner ID claimed in the body with NO trusted header must not reach the pipeline…]] - rationale - gateway/tests/test_forward_routing.py
+- [[OwnerEmailRequest]] - code - gateway/ingest_api/routes/forward.py
+- [[Paginated ledger query results]] - rationale - gateway/ingest_api/models.py
+- [[Pipeline receives 'hermes' as agent_id when routed to hermes.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Pipeline receives 'openclaw' as agent_id when routed to openclaw.]] - rationale - gateway/tests/test_forward_routing.py
 - [[Populate routing targets from the bots registry. Iterates all BotConfig entries…]] - rationale - gateway/ingest_api/router.py
-- [[Purpose_157]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Query ledger entries with pagination and filters Args page Page number…]] - rationale - gateway/ingest_api/ledger.py
 - [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
 - [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
-- [[Related Notes_68]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[RedactionDetail]] - code - gateway/ingest_api/models.py
+- [[Regression 'default' must never appear in agent_id when a named target is…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Regression forward returned out_result.sanitized_message without checking…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Request_5]] - code
+- [[Request to execute an SSH command]] - rationale - gateway/ingest_api/models.py
+- [[Request to forward content through the gateway Received from iOS Shortcuts,…]] - rationale - gateway/ingest_api/models.py
+- [[Request to send an email through the gateway (P3 channel ownership). The bot…]] - rationale - gateway/ingest_api/models.py
+- [[Request to write file content to an allowlisted SSH host. Unlike…]] - rationale - gateway/ingest_api/models.py
+- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
+- [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
+- [[Response from POST sshwrite_file. success reflects whether the remote write…]] - rationale - gateway/ingest_api/models.py
+- [[Return True if the email address is on the pre-approved recipient list.]] - rationale - gateway/ingest_api/routes/forward.py
 - [[Return all configured agent targets Returns List of AgentTarget objects]] - rationale - gateway/ingest_api/router.py
-- [[RouterConfig]] - code - gateway/ingest_api/config.py
 - [[RouterError]] - code - gateway/ingest_api/router.py
 - [[Routes content to appropriate agent containers Routing priority 1. Explicit…]] - rationale - gateway/ingest_api/router.py
-- [[Security Note_2]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[SSHExecRequest]] - code - gateway/ingest_api/models.py
+- [[SSHWriteFileRequest]] - code - gateway/ingest_api/models.py
+- [[SSHWriteFileResponse]] - code - gateway/ingest_api/models.py
+- [[Security and edge case tests for AgentShroud Gateway]] - rationale - gateway/tests/test_security.py
+- [[Send an email to the owner without exposing the recipient address in the…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Simplified unit tests for main.py to achieve 90% coverage Focuses on easily…]] - rationale - gateway/tests/test_main_simple.py
+- [[Single entry from the data ledger]] - rationale - gateway/ingest_api/models.py
 - [[Stream sanitized content to an OpenAI-compatible agent, yielding text deltas as…]] - rationale - gateway/ingest_api/router.py
+- [[Streaming variant of forward for OpenAI-compat agents (Hermes). Same inbound…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Target resolution + P1 middleware + inbound security pipeline — shared by the…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Telegram inbound webhook (P3 channel ownership). All Telegram messages…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ApprovalRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ForwardRequest rejects empty content]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ForwardRequest rejects invalid source]] - rationale - gateway/tests/test_main_simple.py
+- [[Test ForwardRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test PII detection with special characters nearby]] - rationale - gateway/tests/test_security.py
+- [[Test all valid sources are accepted]] - rationale - gateway/tests/test_security.py
+- [[Test content with Unicode characters]] - rationale - gateway/tests/test_security.py
+- [[Test content with multiple instances of same PII type]] - rationale - gateway/tests/test_security.py
 - [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
 - [[Test forwarding to offline agent raises ForwardError]] - rationale - gateway/tests/test_router.py
+- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
+- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
+- [[Test handling of extremely long content (10MB)]] - rationale - gateway/tests/test_security.py
+- [[Test handling of malformed metadata]] - rationale - gateway/tests/test_security.py
+- [[Test handling of null bytes (potential injection attack)]] - rationale - gateway/tests/test_security.py
+- [[Test handling of very large content (1MB+)]] - rationale - gateway/tests/test_security.py
 - [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
 - [[Test health check for single target]] - rationale - gateway/tests/test_router.py
 - [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
 - [[Test listing all configured targets]] - rationale - gateway/tests/test_router.py
+- [[Test overlapping or nested PII patterns]] - rationale - gateway/tests/test_security.py
 - [[Test routing to default target]] - rationale - gateway/tests/test_router.py
 - [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
 - [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
+- [[Test that SQL injection is prevented]] - rationale - gateway/tests/test_security.py
+- [[Test that XSS payloads are safely stored]] - rationale - gateway/tests/test_security.py
+- [[Test that common false positives are handled]] - rationale - gateway/tests/test_security.py
+- [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
+- [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
+- [[TestAgentIdPropagatedFromTarget]] - code - gateway/tests/test_forward_routing.py
+- [[TestOutboundBlockedNotDelivered]] - code - gateway/tests/test_forward_routing.py
+- [[TestOwnerSpoofingViaForwardBody]] - code - gateway/tests/test_forward_routing.py
 - [[Tests for MultiAgentRouter.forward_to_agent_stream — SSE relay to an OpenAI-…]] - rationale - gateway/tests/test_router_streaming.py
 - [[Tests for multi-agent router]] - rationale - gateway/tests/test_router.py
 - [[Tests for §2.2 OpenAI-compatible target translation in MultiAgentRouter.…]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[The OpenAI payload must include a non-empty model field.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Validate that default_url uses httphttps and targets an internal Docker host.…]] - rationale - gateway/ingest_api/config.py
-- [[Validate that each target URL uses httphttps and targets an internal Docker…]] - rationale - gateway/ingest_api/config.py
-- [[Where Used_5]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Tests proving that agent_id=target.name (not default) flows into the security…]] - rationale - gateway/tests/test_forward_routing.py
+- [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
+- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
+- [[Verify that the resolved target.name is used as agent_id in pipeline calls.]] - rationale - gateway/tests/test_forward_routing.py
+- [[WS-E SCRUM-7374 a body-supplied user_id must NOT grant owner identity to the…]] - rationale - gateway/tests/test_forward_routing.py
+- [[_BlockedOutboundPipeline]] - code - gateway/tests/test_forward_routing.py
+- [[_InboundResult]] - code - gateway/ingest_api/routes/forward.py
+- [[_PipelineCaptor]] - code - gateway/tests/test_forward_routing.py
 - [[_aiter_lines()_2]] - code - gateway/tests/test_router_streaming.py
-- [[_mock_response()]] - code - gateway/tests/test_router_openai_translation.py
+- [[_is_email_recipient_allowed()]] - code - gateway/ingest_api/routes/forward.py
+- [[_make_mock_app_state()]] - code - gateway/tests/test_forward_routing.py
 - [[_mock_stream_response()]] - code - gateway/tests/test_router_streaming.py
+- [[_passthrough_block_credentials()]] - code - gateway/tests/test_forward_routing.py
+- [[_process_inbound()]] - code - gateway/ingest_api/routes/forward.py
 - [[_raise_connect()]] - code - gateway/tests/test_router.py
 - [[_sse_lines()]] - code - gateway/tests/test_router_streaming.py
-- [[asyncio_57]] - code
-- [[asyncio_58]] - code
-- [[asyncio_59]] - code
+- [[asyncio_30]] - code
+- [[asyncio_31]] - code
+- [[asyncio_32]] - code
+- [[asyncio_33]] - code
+- [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
+- [[email_send()]] - code - gateway/ingest_api/routes/forward.py
+- [[email_send_owner()]] - code - gateway/ingest_api/routes/forward.py
+- [[exception_handler]] - code
 - [[field_validator_3]] - code
-- [[fixture_104]] - code
-- [[fixture_105]] - code
-- [[fixture_106]] - code
+- [[fixture_61]] - code
+- [[fixture_62]] - code
+- [[fixture_63]] - code
+- [[forward.py]] - code - gateway/ingest_api/routes/forward.py
+- [[forward_content()]] - code - gateway/ingest_api/routes/forward.py
+- [[forward_content_stream()]] - code - gateway/ingest_api/routes/forward.py
 - [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
-- [[forward_to_agent extracts choices0.message.content and returns a string.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent passes response.json() through unchanged for chat targets.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends the generic {content, ledger_id, ...} body for chat…]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends {model, messages} when chat_path ends…]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[global_exception_handler()]] - code - gateway/ingest_api/main.py
 - [[health_check builds URL from target.health_path.]] - rationale - gateway/tests/test_router.py
-- [[httpx_1]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[httpx]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[ingest_apimodels.py]] - code - gateway/ingest_api/models.py
 - [[ingest_apirouter.py]] - code - gateway/ingest_api/router.py
 - [[json()_1]] - code - gateway/tests/test_router.py
+- [[load_config computes CORS origins from the configured port.]] - rationale - gateway/tests/test_router.py
 - [[mock_get()]] - code - gateway/tests/test_router.py
 - [[mock_get()_1]] - code - gateway/tests/test_router.py
-- [[mock_post()]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_1]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_2]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_3]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_4]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_5]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_6]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_7]] - code - gateway/tests/test_router.py
-- [[mock_post()_8]] - code - gateway/tests/test_router.py
-- [[mock_post()_9]] - code - gateway/tests/test_router.py
-- [[mock_post()_10]] - code - gateway/tests/test_router.py
+- [[mock_post()]] - code - gateway/tests/test_router.py
+- [[mock_post()_1]] - code - gateway/tests/test_router.py
+- [[mock_post()_2]] - code - gateway/tests/test_router.py
+- [[mock_post()_3]] - code - gateway/tests/test_router.py
 - [[mock_stream()_17]] - code - gateway/tests/test_router_streaming.py
 - [[mock_stream()_18]] - code - gateway/tests/test_router_streaming.py
 - [[mock_stream()_19]] - code - gateway/tests/test_router_streaming.py
@@ -111,33 +206,49 @@ members: 145
 - [[mock_stream()_21]] - code - gateway/tests/test_router_streaming.py
 - [[mock_stream()_22]] - code - gateway/tests/test_router_streaming.py
 - [[mock_stream()_23]] - code - gateway/tests/test_router_streaming.py
+- [[parametrize_14]] - code
+- [[post_2]] - code
+- [[process_inbound must receive metadata={'user_id' ...} from forward so that…]] - rationale - gateway/tests/test_forward_routing.py
 - [[raise_for_status()]] - code - gateway/tests/test_router.py
 - [[raise_for_status()_1]] - code - gateway/tests/test_router.py
 - [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
-- [[router()_1]] - code - gateway/tests/test_router_openai_translation.py
-- [[router()_2]] - code - gateway/tests/test_router.py
-- [[router()_3]] - code - gateway/tests/test_router_streaming.py
+- [[router()]] - code - gateway/tests/test_router_openai_translation.py
+- [[router()_1]] - code - gateway/tests/test_router.py
+- [[router()_2]] - code - gateway/tests/test_router_streaming.py
 - [[router_config()]] - code - gateway/tests/test_router.py
+- [[telegram_webhook()]] - code - gateway/ingest_api/routes/forward.py
 - [[test_agent_target_custom_paths()]] - code - gateway/tests/test_router.py
 - [[test_agent_target_default_paths()]] - code - gateway/tests/test_router.py
+- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_approval_request_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
+- [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
+- [[test_extremely_long_content()]] - code - gateway/tests/test_security.py
+- [[test_false_positive_patterns()]] - code - gateway/tests/test_security.py
+- [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
+- [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
+- [[test_forward_routing.py]] - code - gateway/tests/test_forward_routing.py
 - [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
 - [[test_forward_to_agent_unexpected_error()]] - code - gateway/tests/test_router.py
 - [[test_forward_uses_chat_path()]] - code - gateway/tests/test_router.py
-- [[test_generic_target_returns_json_as_is()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_generic_target_sends_content_body()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
+- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
 - [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
 - [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
 - [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
 - [[test_health_check_uses_health_path()]] - code - gateway/tests/test_router.py
 - [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
+- [[test_invalid_source_rejection()]] - code - gateway/tests/test_security.py
+- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
 - [[test_list_targets()]] - code - gateway/tests/test_router.py
-- [[test_openai_empty_choices_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_malformed_response_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_payload_includes_model()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_target_returns_content_string()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_target_sends_messages_body()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
+- [[test_malformed_json_metadata()]] - code - gateway/tests/test_security.py
+- [[test_multiple_same_type_pii()]] - code - gateway/tests/test_security.py
+- [[test_nested_pii_patterns()]] - code - gateway/tests/test_security.py
+- [[test_null_bytes_in_content()]] - code - gateway/tests/test_security.py
 - [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
 - [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
 - [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
@@ -145,6 +256,13 @@ members: 145
 - [[test_router.py]] - code - gateway/tests/test_router.py
 - [[test_router_openai_translation.py]] - code - gateway/tests/test_router_openai_translation.py
 - [[test_router_streaming.py]] - code - gateway/tests/test_router_streaming.py
+- [[test_security.py]] - code - gateway/tests/test_security.py
+- [[test_shortcut_content_types_accepted()]] - code - gateway/tests/test_security.py
+- [[test_shortcut_empty_content_rejected()]] - code - gateway/tests/test_security.py
+- [[test_shortcut_rejects_unknown_content_type()]] - code - gateway/tests/test_security.py
+- [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
+- [[test_special_characters_in_pii()]] - code - gateway/tests/test_security.py
+- [[test_sql_injection_attempt()]] - code - gateway/tests/test_security.py
 - [[test_stream_ignores_lines_without_data_prefix()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_payload_sets_stream_true()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_raises_forward_error_on_connect_failure()]] - code - gateway/tests/test_router_streaming.py
@@ -153,6 +271,10 @@ members: 145
 - [[test_stream_rejects_non_openai_compat_target()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_yields_content_deltas_in_order()]] - code - gateway/tests/test_router_streaming.py
+- [[test_unicode_content()]] - code - gateway/tests/test_security.py
+- [[test_valid_sources()]] - code - gateway/tests/test_security.py
+- [[test_very_large_content()]] - code - gateway/tests/test_security.py
+- [[test_xss_attempt()]] - code - gateway/tests/test_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -162,37 +284,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_ForwardRequest]]
-- 15 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 15 edges to [[_COMMUNITY_SSHProxy]]
-- 11 edges to [[_COMMUNITY_PromptGuard]]
-- 8 edges to [[_COMMUNITY_test_forward_stream.py]]
-- 6 edges to [[_COMMUNITY_ingest_apimodels.py]]
-- 5 edges to [[_COMMUNITY_TestConfigValidation]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_collaborator_greeter.py]]
-- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_EnvelopeSigner]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
+- 51 edges to [[_COMMUNITY_lifespan.py]]
+- 19 edges to [[_COMMUNITY_test_forward_stream.py]]
+- 18 edges to [[_COMMUNITY_Request]]
+- 17 edges to [[_COMMUNITY__mock_response]]
+- 15 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 13 edges to [[_COMMUNITY_test_dashboard.py]]
+- 9 edges to [[_COMMUNITY_RedactionResult]]
+- 9 edges to [[_COMMUNITY_ApprovalRequest]]
+- 9 edges to [[_COMMUNITY_app]]
+- 8 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 5 edges to [[_COMMUNITY_make_event]]
+- 4 edges to [[_COMMUNITY_TestConfigValidation]]
+- 4 edges to [[_COMMUNITY__TrustCaptor]]
+- 3 edges to [[_COMMUNITY__get_gmail_app_password]]
+- 3 edges to [[_COMMUNITY_test_edge_service_routes.py]]
+- 2 edges to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_GatewayEmailService]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_WebhookReceiver]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_StatusResponse]]
 - 1 edge to [[_COMMUNITY_test_config_validation.py]]
-- 1 edge to [[_COMMUNITY__TrustCaptor]]
-- 1 edge to [[_COMMUNITY_server.py]]
-- 1 edge to [[_COMMUNITY_ApprovalMode]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
-- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 1 edge to [[_COMMUNITY_ProxyResult]]
-- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
-- 1 edge to [[_COMMUNITY_canvas_proxy.py]]
-- 1 edge to [[_COMMUNITY_test_dns_canvas_coverage.py]]
-- 1 edge to [[_COMMUNITY_test_edge_fuzz.py]]
-- 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 1 edge to [[_COMMUNITY_test_e2e.py]]
-- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_UserSessionManager]]
+- 1 edge to [[_COMMUNITY_test_mfa_guard.py]]
 
 ## Top bridge nodes
-- [[httpx]] - degree 27, connects to 19 communities
-- [[ingest_apirouter.py]] - degree 17, connects to 6 communities
-- [[RouterConfig]] - degree 40, connects to 5 communities
-- [[AgentTarget]] - degree 53, connects to 4 communities
-- [[MultiAgentRouter]] - degree 33, connects to 4 communities
+- [[forward.py]] - degree 42, connects to 12 communities
+- [[ingest_apimodels.py]] - degree 45, connects to 10 communities
+- [[BaseModel_5]] - degree 17, connects to 5 communities
+- [[AgentTarget]] - degree 53, connects to 3 communities
+- [[ForwardRequest]] - degree 42, connects to 3 communities

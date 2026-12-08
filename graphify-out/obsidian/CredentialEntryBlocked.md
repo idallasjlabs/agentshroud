@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 25"
+community: "BrowserSecurityGuard"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/BrowserSecurityGuard
 ---
 
 # CredentialEntryBlocked
 
 ## Connections
-- [[.can_enter_credentials()]] - `calls` [EXTRACTED]
-- [[Exception_8]] - `inherits` [EXTRACTED]
+- [[dot-can_enter_credentials()]] - `calls` [EXTRACTED]
+- [[Exception_16]] - `inherits` [EXTRACTED]
 - [[TestCredentialProtection]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

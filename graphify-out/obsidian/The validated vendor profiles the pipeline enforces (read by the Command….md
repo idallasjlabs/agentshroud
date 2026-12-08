@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "rationale"
-community: "Community 3"
+community: "test_soc_edge.py"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/test_soc_edgepy
 ---
 
 # The validated vendor profiles the pipeline enforces (read by the Command…
 
 ## Connections
-- [[.profiles()]] - `rationale_for` [EXTRACTED]
+- [[dot-profiles()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_edgepy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "Community 191"
+community: ".test_credential_redaction"
 location: "L157"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_191
+  - community/test_credential_redaction
 ---
 
 # Test redaction of credential patterns.
 
 ## Connections
-- [[.test_credential_redaction()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_credential_redaction()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_191
+#graphify/rationale #graphify/EXTRACTED #community/test_credential_redaction

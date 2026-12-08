@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "Community 358"
+community: "_is_op_reference_allowed"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_358
+  - community/_is_op_reference_allowed
 ---
 
 # test_op_proxy.py
@@ -18,7 +18,7 @@ tags:
 - [[Tests for POST credentialsop-proxy endpoint (P2 credential isolation).]] - `rationale_for` [EXTRACTED]
 - [[_is_op_reference_allowed()]] - `imports` [EXTRACTED]
 - [[auth_dep()_3]] - `imports` [EXTRACTED]
-- [[client()_16]] - `contains` [EXTRACTED]
+- [[client()_15]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_358
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

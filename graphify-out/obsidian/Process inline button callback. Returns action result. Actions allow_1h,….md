@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "rationale"
-community: "Community 513"
+community: "EgressTelegramNotifier"
 location: "L208"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/EgressTelegramNotifier
 ---
 
 # Process inline button callback. Returns action result. Actions: allow_1h,…
 
 ## Connections
-- [[.handle_callback()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-handle_callback()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_513
+#graphify/rationale #graphify/EXTRACTED #community/EgressTelegramNotifier

@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/i-cicd/README.md"
 type: "document"
-community: "Community 1637"
+community: "CI/CD Pipeline Advisor (CICD)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1637
+  - community/CI/CD_Pipeline_Advisor_CICD
 ---
 
 # CI/CD Pipeline Advisor (CICD)
 
 ## Connections
-- [[.agentsskillsi-cicdREADME]] - `contains` [EXTRACTED]
-- [[Purpose_103]] - `contains` [EXTRACTED]
-- [[Related Skills_33]] - `contains` [EXTRACTED]
-- [[Usage_43]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-cicdREADME]] - `contains` [EXTRACTED]
+- [[Purpose_53]] - `contains` [EXTRACTED]
+- [[Related Skills_17]] - `contains` [EXTRACTED]
+- [[Usage_25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1637
+#graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_CICD

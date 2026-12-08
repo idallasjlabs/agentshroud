@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "Community 1094"
+community: "URLAnalyzer"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1094
+  - community/URLAnalyzer
 ---
 
 # Analyze a URL for security issues. Returns URLAnalysisResult with verdict and…
 
 ## Connections
-- [[.analyze()]] - `rationale_for` [EXTRACTED]
+- [[dot-analyze()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1094
+#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

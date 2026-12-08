@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1232"
+community: "iot_button_register_cb"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1232
+  - community/iot_button_register_cb
 ---
 
 # button_handle_t
@@ -14,4 +14,4 @@ tags:
 - [[iot_button_delete()_1]] - `references` [EXTRACTED]
 - [[iot_button_register_cb()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1232
+#graphify/code #graphify/EXTRACTED #community/iot_button_register_cb

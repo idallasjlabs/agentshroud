@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 192"
+community: "TestToolChainAnalyzer"
 location: "L321"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/TestToolChainAnalyzer
 ---
 
 # Test alert callback functionality.
 
 ## Connections
-- [[.test_alert_callbacks()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_alert_callbacks()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_192
+#graphify/rationale #graphify/EXTRACTED #community/TestToolChainAnalyzer

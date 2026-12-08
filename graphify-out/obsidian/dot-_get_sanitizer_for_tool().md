@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "ingest_api/models.py"
+community: "lifespan.py"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/lifespanpy
 ---
 
 # ._get_sanitizer_for_tool()
@@ -17,4 +17,4 @@ tags:
 - [[PIISanitizer]] - `references` [EXTRACTED]
 - [[ToolResultSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

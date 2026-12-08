@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_op_proxy.py"
 type: "rationale"
-community: "Community 358"
+community: "_is_op_reference_allowed"
 location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_358
+  - community/_is_op_reference_allowed
 ---
 
 # Endpoint returns 401 without auth override.
 
 ## Connections
-- [[.test_requires_auth()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-test_requires_auth()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_358
+#graphify/rationale #graphify/EXTRACTED #community/_is_op_reference_allowed

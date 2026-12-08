@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "test_agent_cve_registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/test_agent_cve_registrypy
 ---
 
 # Any
 
 ## Connections
-- [[.enforce()]] - `references` [EXTRACTED]
-- [[.evaluate()]] - `references` [EXTRACTED]
-- [[.from_dict()_8]] - `references` [EXTRACTED]
+- [[get_agent_cve_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy

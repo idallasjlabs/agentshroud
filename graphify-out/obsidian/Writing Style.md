@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1284"
+community: "AgentShroud Brand Guidelines"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1284
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Writing Style
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Brand Personality]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1284
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

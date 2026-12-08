@@ -21,7 +21,7 @@ members: 48
 - [[dot-test_missing_required_fields_returns_422()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[dot-test_owner_body_identity_rejected_without_header()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[dot-test_owner_body_identity_rejected_without_header()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[dot-test_requires_auth()_1]] - code - gateway/tests/test_mcp_proxy_endpoint.py
+- [[dot-test_requires_auth()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[dot-test_response_includes_processing_time()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[dot-test_result_missing_server_name_rejected()]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[dot-test_result_requires_auth()]] - code - gateway/tests/test_mcp_result_endpoint.py
@@ -43,7 +43,7 @@ members: 48
 - [[Response includes processing_time_ms.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 - [[Response should include processing_time_ms.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
 - [[Result of proxying an MCP tool call.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[TestMCPProxyEndpoint_1]] - code - gateway/tests/test_mcp_proxy_endpoint.py
+- [[TestMCPProxyEndpoint]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[TestMCPResultEndpoint]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[Tool call with injection pattern in parameters should return 403.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
 - [[Tool call with no parameters should be accepted.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
@@ -52,8 +52,8 @@ members: 48
 - [[_capture()_4]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[_capture()_5]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[_capture()_6]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[asyncio_26]] - code
-- [[asyncio_27]] - code
+- [[asyncio_9]] - code
+- [[asyncio_10]] - code
 - [[test_mcp_proxy_endpoint.py]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[x-agentshroud-user-id header must override spoofable body agent_id.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
 
@@ -66,12 +66,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_dot-_extract_egress_targets]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
 
 ## Top bridge nodes
 - [[test_mcp_proxy_endpoint.py]] - degree 8, connects to 5 communities

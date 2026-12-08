@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "code"
-community: "_sync"
-location: "L211"
+community: "_t"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sync
+  - community/_t
 ---
 
 # .test_dry_run_writes_nothing()
 
 ## Connections
-- [[TestSerialization_1]] - `method` [EXTRACTED]
-- [[_adv()]] - `calls` [EXTRACTED]
-- [[_sync()]] - `calls` [EXTRACTED]
+- [[TestMain]] - `method` [EXTRACTED]
+- [[_t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sync
+#graphify/code #graphify/EXTRACTED #community/_t

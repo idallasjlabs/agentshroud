@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "rationale"
-community: "Community 84"
+community: "CronStateMonitor"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/CronStateMonitor
 ---
 
 # Cron job failure monitor (SCRUM-61 part 2). Detection half of cron/job failure…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cron_state_monitor.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_84
+#graphify/rationale #graphify/EXTRACTED #community/CronStateMonitor

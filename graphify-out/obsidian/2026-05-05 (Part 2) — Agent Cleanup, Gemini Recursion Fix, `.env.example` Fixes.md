@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Agent Cleanup]] - `contains` [EXTRACTED]
 - [[Gemini Standalone Mode Fix]] - `contains` [EXTRACTED]
-- [[Summary_49]] - `contains` [EXTRACTED]
+- [[Summary]] - `contains` [EXTRACTED]
 - [[Upgrade Log]] - `contains` [EXTRACTED]
 - [[`.env.example` Variable Name Fix]] - `contains` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "Community 620"
+community: "FalcoAlertWatcher"
 location: "L207"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_620
+  - community/FalcoAlertWatcher
 ---
 
 # Poll Falco alert files until stopped.
 
 ## Connections
-- [[.run()]] - `rationale_for` [EXTRACTED]
+- [[dot-run()_11]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_620
+#graphify/rationale #graphify/EXTRACTED #community/FalcoAlertWatcher

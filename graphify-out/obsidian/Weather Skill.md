@@ -1,23 +1,23 @@
 ---
 source_file: "skills/openclaw/weather/SKILL.md"
 type: "document"
-community: "Community 1128"
+community: "Weather Skill"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1128
+  - community/Weather_Skill
 ---
 
 # Weather Skill
 
 ## Connections
 - [[Commands]] - `contains` [EXTRACTED]
-- [[Location_1]] - `contains` [EXTRACTED]
+- [[Location]] - `contains` [EXTRACTED]
 - [[Notes_1]] - `contains` [EXTRACTED]
 - [[Quick Responses]] - `contains` [EXTRACTED]
 - [[When NOT to Use]] - `contains` [EXTRACTED]
 - [[When to Use_1]] - `contains` [EXTRACTED]
 - [[weatherSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1128
+#graphify/document #graphify/EXTRACTED #community/Weather_Skill

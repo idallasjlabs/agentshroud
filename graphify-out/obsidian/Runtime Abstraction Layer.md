@@ -1,18 +1,18 @@
 ---
 source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "Community 253"
+community: "ADR-006: Multi-Runtime Container Support"
 location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # Runtime Abstraction Layer
 
 ## Connections
 - [[ADR-006 Multi-Runtime Container Support]] - `contains` [EXTRACTED]
-- [[Decision_5]] - `references` [EXTRACTED]
+- [[Decision_9]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_253
+#graphify/document #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/runbook.md"
 type: "document"
-community: "Community 240"
+community: "AgentShroud Operations Runbook"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/AgentShroud_Operations_Runbook
 ---
 
 # AgentShroud Operations Runbook
@@ -23,4 +23,4 @@ tags:
 - [[System Architecture Overview]] - `contains` [EXTRACTED]
 - [[runbook]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_240
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Runbook

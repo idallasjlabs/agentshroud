@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[dot-agentsskillsi-mmSKILL]] - document - .agents/skills/i-mm/SKILL.md
-- [[Anti-Patterns to Flag_14]] - document - .agents/skills/i-mm/SKILL.md
-- [[Brainstorming Session Map]] - document - .agents/skills/i-mm/SKILL.md
-- [[Core Discipline Frame → Structure → Generate → Validate]] - document - .agents/skills/i-mm/SKILL.md
-- [[Curriculum Design (with `i-atlas`)]] - document - .agents/skills/i-mm/SKILL.md
-- [[Decision Tree Map]] - document - .agents/skills/i-mm/SKILL.md
-- [[Dependencies_5]] - document - .agents/skills/i-mm/SKILL.md
-- [[Example FODL Pipeline Overview]] - document - .agents/skills/i-mm/SKILL.md
-- [[Export and Sharing Conventions]] - document - .agents/skills/i-mm/SKILL.md
-- [[Hierarchy Design — Outline First]] - document - .agents/skills/i-mm/SKILL.md
-- [[Invocation Pattern]] - document - .agents/skills/i-mm/SKILL.md
-- [[Knowledge Map (PKE  OKE integration)]] - document - .agents/skills/i-mm/SKILL.md
-- [[MCP Tool markmap-mcp-server]] - document - .agents/skills/i-mm/SKILL.md
-- [[MCP Tool xmind-generator-mcp]] - document - .agents/skills/i-mm/SKILL.md
-- [[Markdown-to-Mindmap Conversion]] - document - .agents/skills/i-mm/SKILL.md
-- [[Markmap Generation via MCP]] - document - .agents/skills/i-mm/SKILL.md
-- [[Markmap Invocation Pattern]] - document - .agents/skills/i-mm/SKILL.md
-- [[Markmap Source Format]] - document - .agents/skills/i-mm/SKILL.md
-- [[Outline Template]] - document - .agents/skills/i-mm/SKILL.md
-- [[Project Planning Map]] - document - .agents/skills/i-mm/SKILL.md
-- [[Role_131]] - document - .agents/skills/i-mm/SKILL.md
-- [[Rules_16]] - document - .agents/skills/i-mm/SKILL.md
-- [[Skill Mindmap Architect (MM)]] - document - .agents/skills/i-mm/SKILL.md
-- [[Use Case Patterns]] - document - .agents/skills/i-mm/SKILL.md
-- [[Validation Checklist_1]] - document - .agents/skills/i-mm/SKILL.md
-- [[When to Use Mindmaps vs Other Formats]] - document - .agents/skills/i-mm/SKILL.md
-- [[XMind Generation via MCP]] - document - .agents/skills/i-mm/SKILL.md
+- [[dot-agentsagentsi-mm]] - document - .agents/agents/i-mm.md
+- [[Anti-Patterns to Flag_15]] - document - .agents/agents/i-mm.md
+- [[Brainstorming Session Map]] - document - .agents/agents/i-mm.md
+- [[Core Discipline Frame → Structure → Generate → Validate]] - document - .agents/agents/i-mm.md
+- [[Curriculum Design (with `i-atlas`)]] - document - .agents/agents/i-mm.md
+- [[Decision Tree Map]] - document - .agents/agents/i-mm.md
+- [[Dependencies_10]] - document - .agents/agents/i-mm.md
+- [[Example FODL Pipeline Overview]] - document - .agents/agents/i-mm.md
+- [[Export and Sharing Conventions]] - document - .agents/agents/i-mm.md
+- [[Hierarchy Design — Outline First]] - document - .agents/agents/i-mm.md
+- [[Invocation Pattern]] - document - .agents/agents/i-mm.md
+- [[Knowledge Map (PKE  OKE integration)]] - document - .agents/agents/i-mm.md
+- [[MCP Tool markmap-mcp-server]] - document - .agents/agents/i-mm.md
+- [[MCP Tool xmind-generator-mcp]] - document - .agents/agents/i-mm.md
+- [[Markdown-to-Mindmap Conversion]] - document - .agents/agents/i-mm.md
+- [[Markmap Generation via MCP]] - document - .agents/agents/i-mm.md
+- [[Markmap Invocation Pattern]] - document - .agents/agents/i-mm.md
+- [[Markmap Source Format]] - document - .agents/agents/i-mm.md
+- [[Outline Template]] - document - .agents/agents/i-mm.md
+- [[Project Planning Map]] - document - .agents/agents/i-mm.md
+- [[Role_133]] - document - .agents/agents/i-mm.md
+- [[Rules_16]] - document - .agents/agents/i-mm.md
+- [[Skill Mindmap Architect (MM)]] - document - .agents/agents/i-mm.md
+- [[Use Case Patterns]] - document - .agents/agents/i-mm.md
+- [[Validation Checklist_1]] - document - .agents/agents/i-mm.md
+- [[When to Use Mindmaps vs Other Formats]] - document - .agents/agents/i-mm.md
+- [[XMind Generation via MCP]] - document - .agents/agents/i-mm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +42,3 @@ members: 27
 TABLE source_file, type FROM #community/Skill_Mindmap_Architect_MM
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Skill Mindmap Architect (MM)]] - degree 15, connects to 1 community

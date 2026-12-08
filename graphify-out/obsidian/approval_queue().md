@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_approval_queue.py"
+source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Community 0"
-location: "L30"
+community: "lifespan.py"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/lifespanpy
 ---
 
 # approval_queue()
 
 ## Connections
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[Create approval queue instance for testing]] - `rationale_for` [EXTRACTED]
-- [[fixture_18]] - `references` [EXTRACTED]
-- [[test_approval_queue.py]] - `contains` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `uses` [INFERRED]
+- [[fixture_6]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

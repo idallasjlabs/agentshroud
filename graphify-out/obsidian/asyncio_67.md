@@ -1,30 +1,52 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 589"
+community: "MCPToolCall"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_589
+  - community/MCPToolCall
 ---
 
 # asyncio
 
 ## Connections
-- [[.test_client_disconnect_returns_499()]] - `references` [EXTRACTED]
-- [[.test_cookie_not_secure_on_http()]] - `references` [EXTRACTED]
-- [[.test_dashboard_bad_cookie_returns_403()]] - `references` [EXTRACTED]
-- [[.test_dashboard_bad_token_returns_403()]] - `references` [EXTRACTED]
-- [[.test_dashboard_cookie_auth_serves_html()]] - `references` [EXTRACTED]
-- [[.test_dashboard_no_auth_returns_403()]] - `references` [EXTRACTED]
-- [[.test_dashboard_token_sets_cookie_and_redirects()]] - `references` [EXTRACTED]
-- [[.test_json_api_has_cache_control()]] - `references` [EXTRACTED]
-- [[.test_ssh_approval_sanitizes_command_pii()]] - `references` [EXTRACTED]
-- [[.test_ssh_command_uses_strict_checking()]] - `references` [EXTRACTED]
-- [[.test_status_has_security_headers()]] - `references` [EXTRACTED]
-- [[.test_status_returns_current_version()]] - `references` [EXTRACTED]
-- [[.test_ws_token_with_bad_cookie_returns_403()]] - `references` [EXTRACTED]
-- [[.test_ws_token_with_valid_cookie()]] - `references` [EXTRACTED]
-- [[.test_ws_token_without_cookie_returns_403()]] - `references` [EXTRACTED]
+- [[dot-test_admin_private_data_not_redacted_for_owner()]] - `references` [EXTRACTED]
+- [[dot-test_admin_private_data_redacted_for_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_audit_entry_created()]] - `references` [EXTRACTED]
+- [[dot-test_chain_includes_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_chain_valid_after_calls()]] - `references` [EXTRACTED]
+- [[dot-test_clean_call_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_clean_result_passes()]] - `references` [EXTRACTED]
+- [[dot-test_disabled_server_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_egress_allows_non_url_tool_call()]] - `references` [EXTRACTED]
+- [[dot-test_egress_denied_blocks_url_tool_call()]] - `references` [EXTRACTED]
+- [[dot-test_elevated_agent_can_execute()]] - `references` [EXTRACTED]
+- [[dot-test_error_result_logged()]] - `references` [EXTRACTED]
+- [[dot-test_execute_none_content_result_does_not_unbind()]] - `references` [EXTRACTED]
+- [[dot-test_execute_with_content_still_inspects()]] - `references` [EXTRACTED]
+- [[dot-test_gateway_contributor_paths_redacted_for_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_gateway_data_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_injection_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_memory_markers_redacted_for_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_mixed_allowed_blocked_chain()]] - `references` [EXTRACTED]
+- [[dot-test_passthrough_allows_everything()]] - `references` [EXTRACTED]
+- [[dot-test_passthrough_still_audits()]] - `references` [EXTRACTED]
+- [[dot-test_pii_redacted_in_params()]] - `references` [EXTRACTED]
+- [[dot-test_pii_redacted_in_result()]] - `references` [EXTRACTED]
+- [[dot-test_private_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_private_redaction_emits_privacy_event()]] - `references` [EXTRACTED]
+- [[dot-test_private_tool_violation_emits_event()]] - `references` [EXTRACTED]
+- [[dot-test_processing_time_recorded()]] - `references` [EXTRACTED]
+- [[dot-test_rate_limit_enforced()_1]] - `references` [EXTRACTED]
+- [[dot-test_read_only_agent_can_read()]] - `references` [EXTRACTED]
+- [[dot-test_read_only_agent_denied_execute()]] - `references` [EXTRACTED]
+- [[dot-test_result_audit_logged()]] - `references` [EXTRACTED]
+- [[dot-test_result_processing_time()]] - `references` [EXTRACTED]
+- [[dot-test_session_store_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
+- [[dot-test_stats_blocked_counted()]] - `references` [EXTRACTED]
+- [[dot-test_stats_tracking()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_server_default_allow()_1]] - `references` [EXTRACTED]
+- [[dot-test_workspace_contributor_parameter_violation_blocks_non_owner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_589
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

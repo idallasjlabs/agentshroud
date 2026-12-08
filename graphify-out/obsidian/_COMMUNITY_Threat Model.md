@@ -15,7 +15,7 @@ members: 10
 - [[5. Denial of Service]] - document - docs/ssh-security-review.md
 - [[6. Audit Log Tampering  PII Leakage]] - document - docs/ssh-security-review.md
 - [[D - Denial of Service]] - document - docs/security/threat-model.md
-- [[Threat Model_29]] - document - docs/ssh-security-review.md
+- [[Threat Model]] - document - docs/ssh-security-review.md
 - [[Threat Context Window Stuffing]] - document - docs/security/threat-model.md
 - [[Threat Resource Exhaustion]] - document - docs/security/threat-model.md
 
@@ -31,5 +31,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_STRIDE Threat Analysis]]
 
 ## Top bridge nodes
-- [[Threat Model_29]] - degree 8, connects to 1 community
+- [[Threat Model]] - degree 8, connects to 1 community
 - [[D - Denial of Service]] - degree 4, connects to 1 community

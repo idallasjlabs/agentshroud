@@ -8,10 +8,10 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_4]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-check_permission()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-check_tool_permission()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-get_user_role()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-__init__()_192]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-check_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-check_tool_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-get_user_role()_3]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_non_critical_guard_failure_not_recorded()]] - code - gateway/tests/test_middleware_coverage.py
@@ -28,7 +28,7 @@ members: 21
 - [[Deterministic stand-in for RBACManager.]] - rationale - gateway/tests/test_middleware_coverage.py
 - [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestProcessRequestRBAC]] - code - gateway/tests/test_middleware_coverage.py
-- [[_FakeRBAC]] - code - gateway/tests/test_middleware_coverage.py
+- [[_FakeRBAC_1]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +44,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY__tool_req]]
 
 ## Top bridge nodes
-- [[_FakeRBAC]] - degree 17, connects to 3 communities
+- [[_FakeRBAC_1]] - degree 17, connects to 3 communities
 - [[TestCriticalGuardInitFailClosed]] - degree 9, connects to 2 communities
 - [[TestProcessRequestRBAC]] - degree 7, connects to 1 community
 - [[dot-test_owner_exempt_when_critical_guard_failed()]] - degree 3, connects to 1 community

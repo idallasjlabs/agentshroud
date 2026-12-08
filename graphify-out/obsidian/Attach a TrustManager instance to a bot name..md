@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "rationale"
-community: "Community 10"
+community: "TrustManager"
 location: "L210"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/TrustManager
 ---
 
 # Attach a TrustManager instance to a bot name.
 
 ## Connections
-- [[.register_trust_manager()]] - `rationale_for` [EXTRACTED]
+- [[dot-register_trust_manager()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

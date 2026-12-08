@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "AuditExportConfig"
-location: "L65"
+community: "test_soc_edge.py"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditExportConfig
+  - community/test_soc_edgepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[AuditExportConfig_1]] - `references` [EXTRACTED]
-- [[AuditExporter]] - `method` [EXTRACTED]
-- [[AuditStore]] - `references` [EXTRACTED]
+- [[dot-__init__()_63]] - `calls` [EXTRACTED]
+- [[_Denied]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditExportConfig
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

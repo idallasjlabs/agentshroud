@@ -11,7 +11,7 @@ members: 17
 - [[dot-test_status_response_model()]] - code - gateway/tests/test_enhanced_status.py
 - [[dot-test_status_response_monitor_mode()]] - code - gateway/tests/test_enhanced_status.py
 - [[dot-test_status_response_optional_fields()]] - code - gateway/tests/test_enhanced_status.py
-- [[AuthRequired_1]] - code
+- [[AuthRequired_4]] - code
 - [[Detailed health check endpoint — authentication required. Returns full system…]] - rationale - gateway/ingest_api/routes/health.py
 - [[Health check response with v0.8.0 security dashboard data]] - rationale - gateway/ingest_api/models.py
 - [[Minimal health check endpoint — no authentication required. Returns only basic…]] - rationale - gateway/ingest_api/routes/health.py
@@ -21,8 +21,8 @@ members: 17
 - [[Test that StatusResponse model accepts new fields.]] - rationale - gateway/tests/test_enhanced_status.py
 - [[Test that new fields are optional (backward compat).]] - rationale - gateway/tests/test_enhanced_status.py
 - [[TestEnhancedStatus]] - code - gateway/tests/test_enhanced_status.py
-- [[get_2]] - code
-- [[health_check()]] - code - gateway/ingest_api/routes/health.py
+- [[get_8]] - code
+- [[health_check()_1]] - code - gateway/ingest_api/routes/health.py
 - [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
 - [[test_enhanced_status.py]] - code - gateway/tests/test_enhanced_status.py
 
@@ -34,10 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimodels.py]]
+- 3 edges to [[_COMMUNITY_test_dashboard.py]]
+- 2 edges to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
 - [[StatusResponse]] - degree 10, connects to 2 communities
 - [[health_check_detail()]] - degree 5, connects to 1 community
-- [[health_check()]] - degree 3, connects to 1 community
+- [[health_check()_1]] - degree 3, connects to 1 community

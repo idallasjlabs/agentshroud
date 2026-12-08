@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Athena — Knowledge Distiller
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[description of what this does_7]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Athena — Knowledge Distiller_10]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Input Requirements_66]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Output Format_97]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Persona_50]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Quality Checklist_58]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[Role_239]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[System Prompt_50]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[User Prompt Template_20]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[cheatsheet_8]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[openclawskillsi-athenaSKILL]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
-- [[show_notes_7]] - document - docker/config/openclaw/skills/i-athena/SKILL.md
+- [[Athena — Knowledge Distiller_10]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Purpose_89]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Related Skills_53]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Usage_61]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[openclawskillsi-athenaREADME]] - document - docker/config/openclaw/skills/i-athena/README.md
 
 ## Live Query (requires Dataview plugin)
 

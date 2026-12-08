@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "Community 3"
+community: "EdgeStore"
 location: "L287"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_3
+  - community/EdgeStore
 ---
 
 # hook()
 
 ## Connections
-- [[.denials()]] - `indirect_call` [INFERRED]
+- [[dot-denials()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_3
+#graphify/code #graphify/INFERRED #community/EdgeStore

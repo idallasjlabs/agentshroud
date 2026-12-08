@@ -26,7 +26,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_AuditEvent]]
 - 3 edges to [[_COMMUNITY_AuditStore]]
-- 2 edges to [[_COMMUNITY_asyncio_6]]
+- 2 edges to [[_COMMUNITY_asyncio_8]]
 
 ## Top bridge nodes
 - [[dot-test_concurrent_log_event_two_connections_keeps_linear_chain()]] - degree 6, connects to 2 communities

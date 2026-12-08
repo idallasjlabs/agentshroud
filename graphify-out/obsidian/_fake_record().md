@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L256"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/MCPPolicyEngine
 ---
 
 # _fake_record()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_decision_records_soc_heatmap()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/MCPPolicyEngine

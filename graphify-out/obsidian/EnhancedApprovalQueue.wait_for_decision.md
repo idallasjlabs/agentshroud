@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "Community 2407"
+community: "EnhancedApprovalQueue.wait_for_decision"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2407
+  - community/EnhancedApprovalQueuewait_for_decision
 ---
 
 # EnhancedApprovalQueue.wait_for_decision
 
-#graphify/code #graphify/EXTRACTED #community/Community_2407
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueuewait_for_decision

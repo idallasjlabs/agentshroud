@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[.get_stats()_10]] - `references` [EXTRACTED]
+- [[_methods()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/EdgeStore
