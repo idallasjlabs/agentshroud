@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "Community 107"
+community: "UserSessionManager"
 location: "L139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/UserSessionManager
 ---
 
 # Initialize session manager. Args: base_workspace: Base directory for user…
 
 ## Connections
-- [[.__init__()_87]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_12]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

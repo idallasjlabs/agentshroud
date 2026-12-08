@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Community 353"
+community: "SecureBrowser Security Policies"
 location: "L310"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/SecureBrowser_Security_Policies
 ---
 
 # Incident Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

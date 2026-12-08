@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 1021"
+community: "EgressRule"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1021
+  - community/EgressRule
 ---
 
 # Initialize the approval queue. Args: rules_file: Path to persistent rules…
 
 ## Connections
-- [[.__init__()_17]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_9]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1021
+#graphify/rationale #graphify/EXTRACTED #community/EgressRule

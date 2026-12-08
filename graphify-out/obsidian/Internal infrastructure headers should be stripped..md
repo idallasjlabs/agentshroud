@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 67"
+community: "LogSanitizer"
 location: "L440"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/LogSanitizer
 ---
 
 # Internal infrastructure headers should be stripped.
 
 ## Connections
-- [[.test_metadata_guard_strips_internal_headers()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_metadata_guard_strips_internal_headers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/LogSanitizer

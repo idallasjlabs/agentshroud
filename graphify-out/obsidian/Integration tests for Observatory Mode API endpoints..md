@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "Community 1171"
+community: "set_mode"
 location: "L510"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1171
+  - community/set_mode
 ---
 
 # Integration tests for Observatory Mode API endpoints.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestObservatoryModeAPI]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1171
+#graphify/rationale #graphify/EXTRACTED #community/set_mode

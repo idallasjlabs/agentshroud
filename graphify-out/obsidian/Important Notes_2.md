@@ -1,23 +1,17 @@
 ---
-source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1475"
-location: "L1621"
+community: "1Password Integration"
+location: "L490"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1475
+  - community/1Password_Integration
 ---
 
 # Important Notes
 
 ## Connections
-- [[Add Swap File]] - `contains` [EXTRACTED]
-- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]] - `contains` [EXTRACTED]
-- [[Backup Strategy]] - `contains` [EXTRACTED]
-- [[Cooling Recommendations]] - `contains` [EXTRACTED]
-- [[Optional Automated Security Updates]] - `contains` [EXTRACTED]
-- [[Power Supply]] - `contains` [EXTRACTED]
-- [[Security Hardening Checklist]] - `contains` [EXTRACTED]
+- [[1Password Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1475
+#graphify/document #graphify/EXTRACTED #community/1Password_Integration

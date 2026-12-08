@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sf.md"
+source_file: ".github/agents/i-sf.agent.md"
 type: "document"
-community: "Community 975"
-location: "L10"
+community: "Salesforce CLI (`sf`) Agent"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_975
+  - community/Salesforce_CLI_sf_Agent
 ---
 
 # Identity
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_975
+#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent

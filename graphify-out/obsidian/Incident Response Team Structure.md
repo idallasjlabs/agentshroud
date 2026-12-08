@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/incident-response.md"
 type: "document"
-community: "Community 357"
+community: "AgentShroud Incident Response Plan"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_357
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
 # Incident Response Team Structure
@@ -16,4 +16,4 @@ tags:
 - [[Escalation Chain]] - `contains` [EXTRACTED]
 - [[Primary Roles]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_357
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan
