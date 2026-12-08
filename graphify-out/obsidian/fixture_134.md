@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[.denials()]] - `references` [EXTRACTED]
-- [[svc()_1]] - `references` [EXTRACTED]
+- [[mock_send_message()]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
+- [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

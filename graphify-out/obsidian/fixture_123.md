@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 5"
+community: "MetadataGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/MetadataGuard
 ---
 
 # fixture
 
 ## Connections
-- [[.enforcer()]] - `references` [EXTRACTED]
-- [[enforcer()_3]] - `references` [EXTRACTED]
-- [[rbac()_6]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

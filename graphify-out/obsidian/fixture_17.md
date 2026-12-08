@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_clamav_pipelinepy
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()]] - `references` [EXTRACTED]
-- [[pipeline()]] - `references` [EXTRACTED]
-- [[sanitizer()]] - `references` [EXTRACTED]
-- [[trust_manager()]] - `references` [EXTRACTED]
+- [[clamd_sock_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

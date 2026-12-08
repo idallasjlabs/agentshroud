@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 492"
-location: "L243"
+community: "test_llm_proxy_failover.py"
+location: "L807"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_492
+  - graphify/EXTRACTED
+  - community/test_llm_proxy_failoverpy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_send_telegram_text_falls_back_to_default_token()]] - `indirect_call` [INFERRED]
-- [[.test_send_telegram_text_uses_inbound_token()]] - `indirect_call` [INFERRED]
+- [[_slow_read()]] - `indirect_call` [INFERRED]
+- [[test_forward_request_slow_http_error_read_does_not_block_event_loop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_492
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

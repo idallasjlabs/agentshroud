@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 0"
+community: "KeyVault"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/KeyVault
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()_2]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/KeyVault

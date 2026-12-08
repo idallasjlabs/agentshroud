@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1170"
+community: "test_group_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1170
+  - community/test_group_isolationpy
 ---
 
 # fixture
 
 ## Connections
-- [[.tracker()]] - `references` [EXTRACTED]
-- [[mock_alert_callback()]] - `references` [EXTRACTED]
-- [[multi_turn_tracker()]] - `references` [EXTRACTED]
+- [[rbac()_1]] - `references` [EXTRACTED]
+- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[shared_memory()_1]] - `references` [EXTRACTED]
+- [[teams()]] - `references` [EXTRACTED]
+- [[tmp_workspace()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1170
+#graphify/code #graphify/EXTRACTED #community/test_group_isolationpy

@@ -1,21 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 80"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/ServiceManager
 ---
 
 # fixture
 
 ## Connections
-- [[audit()]] - `references` [EXTRACTED]
-- [[config()_3]] - `references` [EXTRACTED]
-- [[inspector()]] - `references` [EXTRACTED]
-- [[passthrough_proxy()]] - `references` [EXTRACTED]
-- [[proxy()]] - `references` [EXTRACTED]
-- [[strict_inspector()]] - `references` [EXTRACTED]
+- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

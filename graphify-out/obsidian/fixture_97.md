@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 231"
+community: "test_security_regressions_v1_2.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_231
+  - community/test_security_regressions_v1_2py
 ---
 
 # fixture
 
 ## Connections
-- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[session_manager()_3]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
+- [[trust_manager()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_231
+#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

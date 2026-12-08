@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 278"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/GroupRoleResolver
 ---
 
 # fixture
 
 ## Connections
-- [[.contributing()]] - `references` [EXTRACTED]
-- [[.readme()]] - `references` [EXTRACTED]
-- [[.security_md()]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_2]] - `references` [EXTRACTED]
+- [[teams()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

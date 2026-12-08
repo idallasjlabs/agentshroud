@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/TeamsConfig
 ---
 
 # field_validator
 
 ## Connections
-- [[.body_not_empty()]] - `references` [EXTRACTED]
-- [[.content_not_empty()]] - `references` [EXTRACTED]
-- [[.path_not_empty()]] - `references` [EXTRACTED]
-- [[.subject_not_empty()]] - `references` [EXTRACTED]
-- [[.validate_base64()]] - `references` [EXTRACTED]
-- [[.validate_source()]] - `references` [EXTRACTED]
+- [[dot-coerce_members()]] - `references` [EXTRACTED]
+- [[dot-normalise_topics()]] - `references` [EXTRACTED]
+- [[dot-validate_mode()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

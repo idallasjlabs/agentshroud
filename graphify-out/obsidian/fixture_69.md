@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 31"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_4]] - `references` [EXTRACTED]
-- [[session_manager()_3]] - `references` [EXTRACTED]
-- [[shared_memory()_2]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

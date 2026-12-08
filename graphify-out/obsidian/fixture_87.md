@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 197"
+community: "test_voice_gateway.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/test_voice_gatewaypy
 ---
 
 # fixture
 
 ## Connections
-- [[log_file()]] - `references` [EXTRACTED]
-- [[tracker()_1]] - `references` [EXTRACTED]
+- [[_reset_reply_resume()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

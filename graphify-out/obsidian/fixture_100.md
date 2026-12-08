@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 146"
+community: "AuditStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/AuditStore
 ---
 
 # fixture
 
 ## Connections
-- [[now()_7]] - `references` [EXTRACTED]
+- [[dot-audit_store()]] - `references` [EXTRACTED]
+- [[dot-audit_store()_1]] - `references` [EXTRACTED]
+- [[dot-export_config()]] - `references` [EXTRACTED]
+- [[dot-store()_2]] - `references` [EXTRACTED]
+- [[dot-store()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/AuditStore

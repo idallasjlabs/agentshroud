@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 11"
-location: "L4793"
+community: "test_llm_proxy.py"
+location: "L416"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_11
+  - graphify/INFERRED
+  - community/test_llm_proxypy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_healthcheck_with_mention_and_punctuation_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[_make_fake_urlopen()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/INFERRED #community/test_llm_proxypy

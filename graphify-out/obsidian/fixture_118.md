@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 393"
+community: "DifferentialPIIDetector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_393
+  - community/DifferentialPIIDetector
 ---
 
 # fixture
 
 ## Connections
-- [[client()_17]] - `references` [EXTRACTED]
+- [[default_config()_3]] - `references` [EXTRACTED]
+- [[detector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_393
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

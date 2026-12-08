@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1019"
+community: "test_telegram_replay.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1019
+  - community/test_telegram_replaypy
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[detector()]] - `references` [EXTRACTED]
+- [[buf()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1019
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

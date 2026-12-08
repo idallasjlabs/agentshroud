@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 358"
+community: "TestKillSwitchScript"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_358
+  - community/TestKillSwitchScript
 ---
 
 # fixture
 
 ## Connections
-- [[client()_16]] - `references` [EXTRACTED]
+- [[dot-script_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_358
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

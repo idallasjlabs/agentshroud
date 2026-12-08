@@ -1,20 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 392"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/web_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[.audit_store()]] - `references` [EXTRACTED]
-- [[.audit_store()_1]] - `references` [EXTRACTED]
-- [[.export_config()]] - `references` [EXTRACTED]
-- [[.store()_2]] - `references` [EXTRACTED]
-- [[.store()_3]] - `references` [EXTRACTED]
+- [[dot-dns_filter()]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[dns_filter()]] - `references` [EXTRACTED]
+- [[monitor_config()_1]] - `references` [EXTRACTED]
+- [[monitor_filter()]] - `references` [EXTRACTED]
+- [[strict_config()_2]] - `references` [EXTRACTED]
+- [[strict_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_392
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

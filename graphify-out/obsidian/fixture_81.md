@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 221"
+community: "test_soc_egress_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/test_soc_egress_endpointspy
 ---
 
 # fixture
 
 ## Connections
-- [[.client()_6]] - `references` [EXTRACTED]
-- [[guard()_2]] - `references` [EXTRACTED]
+- [[client()_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

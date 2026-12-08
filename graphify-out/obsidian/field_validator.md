@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 13"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/lifespanpy
 ---
 
 # field_validator
 
 ## Connections
-- [[.coerce_members()]] - `references` [EXTRACTED]
-- [[.normalise_topics()]] - `references` [EXTRACTED]
-- [[.validate_mode()]] - `references` [EXTRACTED]
+- [[dot-validate_default_url()]] - `references` [EXTRACTED]
+- [[dot-validate_targets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

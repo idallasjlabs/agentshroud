@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[canary_pipeline()]] - `references` [EXTRACTED]
-- [[healthy_forwarder()]] - `references` [EXTRACTED]
-- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
+- [[Clock_1]] - `references` [EXTRACTED]
+- [[store()_3]] - `references` [EXTRACTED]
+- [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

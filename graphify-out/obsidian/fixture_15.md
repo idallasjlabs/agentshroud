@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 23"
+community: "test_shared_memory_write_acl.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/test_shared_memory_write_aclpy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()]] - `references` [EXTRACTED]
+- [[rbac()]] - `references` [EXTRACTED]
+- [[session_manager()]] - `references` [EXTRACTED]
+- [[shared_memory()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy

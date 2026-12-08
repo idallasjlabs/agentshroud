@@ -1,21 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[_ensure_agentshroud_config_resolvable()]] - `references` [EXTRACTED]
-- [[auth_headers()_3]] - `references` [EXTRACTED]
-- [[sanitizer()_1]] - `references` [EXTRACTED]
-- [[test_client()]] - `references` [EXTRACTED]
-- [[test_config()_1]] - `references` [EXTRACTED]
-- [[test_ledger()]] - `references` [EXTRACTED]
+- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
+- [[enhanced_queue()]] - `references` [EXTRACTED]
+- [[temp_store()]] - `references` [EXTRACTED]
+- [[tool_risk_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

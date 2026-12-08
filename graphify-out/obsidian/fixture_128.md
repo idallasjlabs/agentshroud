@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 520"
+community: "test_shared_memory.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_520
+  - community/test_shared_memorypy
 ---
 
 # fixture
 
 ## Connections
-- [[.script_content()]] - `references` [EXTRACTED]
+- [[rbac()_5]] - `references` [EXTRACTED]
+- [[session_mgr()]] - `references` [EXTRACTED]
+- [[smm()_1]] - `references` [EXTRACTED]
+- [[tmp_workspace()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_520
+#graphify/code #graphify/EXTRACTED #community/test_shared_memorypy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 664"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # fixture
 
 ## Connections
-- [[store()_3]] - `references` [EXTRACTED]
+- [[scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

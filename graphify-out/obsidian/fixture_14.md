@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1248"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1248
+  - community/DelegationPrivilege
 ---
 
 # fixture
 
 ## Connections
-- [[analyzer()]] - `references` [EXTRACTED]
+- [[mgr()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1248
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

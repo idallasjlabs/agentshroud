@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
-location: "L2987"
+community: "_make_update"
+location: "L2461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_collaborator_mixed_file_purpose_plus_show_question_gets_safe_info()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_direct_file_query_returns_protect_file_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/_make_update

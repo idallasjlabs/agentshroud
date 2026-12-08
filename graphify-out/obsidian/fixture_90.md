@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 198"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[.compose()]] - `references` [EXTRACTED]
-- [[.compose()_1]] - `references` [EXTRACTED]
-- [[.compose()_2]] - `references` [EXTRACTED]
+- [[default_config()_1]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

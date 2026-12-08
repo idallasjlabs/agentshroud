@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1414"
+community: "ContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1414
+  - community/ContextGuard
 ---
 
 # fixture
 
 ## Connections
-- [[flags()]] - `references` [EXTRACTED]
-- [[fs()]] - `references` [EXTRACTED]
-- [[tools()]] - `references` [EXTRACTED]
+- [[dot-guard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1414
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

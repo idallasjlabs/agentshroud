@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 45"
+community: "asyncio"
 location: "L9592"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/asyncio
 ---
 
 # full_access collaborator must receive the general-access disclosure message.
 
 ## Connections
-- [[.test_full_access_disclosure_text()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_full_access_disclosure_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_45
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

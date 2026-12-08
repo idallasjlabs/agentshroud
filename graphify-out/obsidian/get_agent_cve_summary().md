@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "Community 37"
+community: "test_agent_cve_registry.py"
 location: "L18900"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/test_agent_cve_registrypy
 ---
 
 # get_agent_cve_summary()
 
 ## Connections
-- [[Any_56]] - `references` [EXTRACTED]
+- [[Any_50]] - `references` [EXTRACTED]
 - [[Return a summary of the advisory registry for the specified agent. Counts are…]] - `rationale_for` [EXTRACTED]
 - [[_resolve_registries()]] - `calls` [EXTRACTED]
 - [[agent_cve_registry.py]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[test_openclaw_summary_keys()]] - `calls` [EXTRACTED]
 - [[test_unknown_bot_id_raises_key_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy

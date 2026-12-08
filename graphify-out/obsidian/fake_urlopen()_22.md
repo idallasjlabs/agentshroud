@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 174"
-location: "L3700"
+community: "_make_update"
+location: "L582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[.test_collaborator_rate_limit_notice_includes_retry_window()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_whoami_uses_local_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_174
+#graphify/code #graphify/EXTRACTED #community/_make_update

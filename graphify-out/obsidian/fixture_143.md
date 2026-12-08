@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 585"
+community: "CredentialInjector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/CredentialInjector
 ---
 
 # fixture
 
 ## Connections
-- [[mm()]] - `references` [EXTRACTED]
-- [[temp_workspace()_1]] - `references` [EXTRACTED]
-- [[usm()]] - `references` [EXTRACTED]
+- [[dot-injector()]] - `references` [EXTRACTED]
+- [[dot-injector()_1]] - `references` [EXTRACTED]
+- [[dot-injector_with_secrets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/CredentialInjector

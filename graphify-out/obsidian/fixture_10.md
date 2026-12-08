@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1100"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1100
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[mgr()]] - `references` [EXTRACTED]
+- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
+- [[dot-default_config()]] - `references` [EXTRACTED]
+- [[dot-mock_config()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
+- [[dot-tool_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1100
+#graphify/code #graphify/EXTRACTED #community/lifespanpy
