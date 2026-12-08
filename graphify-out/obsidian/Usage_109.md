@@ -1,23 +1,23 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Community 306"
-location: "L57"
+community: "Browser — Secure Browser Automation"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_5]] - `contains` [EXTRACTED]
-- [[Click Element_3]] - `contains` [EXTRACTED]
-- [[Extract Data_3]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_2]] - `contains` [EXTRACTED]
-- [[Fill Form_2]] - `contains` [EXTRACTED]
-- [[Navigate to URL_3]] - `contains` [EXTRACTED]
-- [[Take Screenshot_3]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[Click Element_8]] - `contains` [EXTRACTED]
+- [[Extract Data_8]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - `contains` [EXTRACTED]
+- [[Fill Form_7]] - `contains` [EXTRACTED]
+- [[Navigate to URL_8]] - `contains` [EXTRACTED]
+- [[Take Screenshot_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_306
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

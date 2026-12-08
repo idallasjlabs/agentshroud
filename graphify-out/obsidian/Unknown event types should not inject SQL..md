@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "Community 10"
+community: "TrustManager"
 location: "L909"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/TrustManager
 ---
 
 # Unknown event types should not inject SQL.
 
 ## Connections
-- [[.test_event_type_validation()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_event_type_validation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

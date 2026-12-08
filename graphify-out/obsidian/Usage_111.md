@@ -1,23 +1,17 @@
 ---
-source_file: ".cursor/agents/browser.md"
+source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 312"
-location: "L57"
+community: "What You Must Do When Invoked"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_312
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Usage
 
 ## Connections
-- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
-- [[Click Element_5]] - `contains` [EXTRACTED]
-- [[Extract Data_5]] - `contains` [EXTRACTED]
-- [[Fetch JavaScript-Heavy Page (Node.js)_4]] - `contains` [EXTRACTED]
-- [[Fill Form_4]] - `contains` [EXTRACTED]
-- [[Navigate to URL_5]] - `contains` [EXTRACTED]
-- [[Take Screenshot_5]] - `contains` [EXTRACTED]
+- [[graphify]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_312
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

@@ -1,57 +1,28 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "Community 58"
-location: "L29"
+community: "ToolACLEnforcer"
+location: "L34"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_58
+  - graphify/EXTRACTED
+  - community/ToolACLEnforcer
 ---
 
 # TrustLevel
 
 ## Connections
-- [[.__init__()_218]] - `references` [EXTRACTED]
-- [[._force_demotion()]] - `calls` [EXTRACTED]
-- [[._promotion_allowed()]] - `references` [EXTRACTED]
-- [[._score_to_level()]] - `calls` [EXTRACTED]
-- [[._update_score()]] - `calls` [EXTRACTED]
-- [[.get_trust()]] - `calls` [EXTRACTED]
-- [[.record_failure()]] - `references` [EXTRACTED]
-- [[.record_success()]] - `references` [EXTRACTED]
-- [[.record_violation()]] - `references` [EXTRACTED]
-- [[.register_agent()]] - `references` [EXTRACTED]
-- [[IntEnum_5]] - `inherits` [EXTRACTED]
-- [[TestActionGating]] - `uses` [INFERRED]
-- [[TestAgentRegistration]] - `uses` [INFERRED]
-- [[TestBackwardCompat]] - `uses` [INFERRED]
-- [[TestConfig_1]] - `uses` [INFERRED]
-- [[TestCrossBotTrustPivot]] - `uses` [INFERRED]
-- [[TestEnforcementMode]] - `uses` [INFERRED]
+- [[dot-get_next_trust_level()]] - `references` [EXTRACTED]
+- [[dot-get_previous_trust_level()]] - `references` [EXTRACTED]
+- [[dot-get_trust_level_order()]] - `references` [EXTRACTED]
+- [[dot-is_tool_allowed()_1]] - `references` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[TestEnumMapping]] - `uses` [INFERRED]
-- [[TestGatedPromotion]] - `uses` [INFERRED]
-- [[TestHermesTrustSeeding]] - `uses` [INFERRED]
-- [[TestToolACLComposition]] - `uses` [INFERRED]
-- [[TestToolGating]] - `uses` [INFERRED]
-- [[TestTrustLevels_1]] - `uses` [INFERRED]
-- [[TestTrustManager]] - `uses` [INFERRED]
-- [[TestTrustProgression]] - `uses` [INFERRED]
-- [[TestTypedViolations]] - `uses` [INFERRED]
-- [[_make_full_pipeline()]] - `uses` [INFERRED]
-- [[_set_state()]] - `uses` [INFERRED]
-- [[lifespan()]] - `uses` [INFERRED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[strict_config()_3]] - `uses` [INFERRED]
-- [[test_e2e.py]] - `imports` [EXTRACTED]
-- [[test_forward_pii_sanitized_and_ledger_entry()]] - `uses` [INFERRED]
+- [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
+- [[Trust levels from untrusted to verified.]] - `rationale_for` [EXTRACTED]
+- [[_fast_ladder()]] - `uses` [INFERRED]
+- [[progressive_trust_config.py]] - `contains` [EXTRACTED]
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
-- [[test_trust_insufficient_action_blocked()]] - `uses` [INFERRED]
-- [[test_trust_manager.py]] - `imports` [EXTRACTED]
-- [[trust_manager.py]] - `contains` [EXTRACTED]
+- [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
