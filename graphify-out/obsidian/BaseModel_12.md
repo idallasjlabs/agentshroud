@@ -1,24 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 49"
+community: "BotConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/BotConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[AuditLogEntry]] - `inherits` [EXTRACTED]
-- [[ContributorRecord]] - `inherits` [EXTRACTED]
-- [[EgressRequest_1]] - `inherits` [EXTRACTED]
-- [[ResourceUsage_1]] - `inherits` [EXTRACTED]
-- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
-- [[SCLError]] - `inherits` [EXTRACTED]
-- [[SecurityEvent]] - `inherits` [EXTRACTED]
-- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
-- [[WSEvent]] - `inherits` [EXTRACTED]
+- [[BotConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/BotConfig

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "rationale"
-community: "Community 455"
+community: "CollaboratorActivityTracker"
 location: "L246"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_455
+  - community/CollaboratorActivityTracker
 ---
 
 # Best-effort float timestamp coercion for resilient log reads.
 
 ## Connections
-- [[._coerce_timestamp()]] - `rationale_for` [EXTRACTED]
+- [[dot-_coerce_timestamp()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_455
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

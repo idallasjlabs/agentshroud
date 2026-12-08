@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Community 1086"
+community: "Startup Sequence"
 location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1086
+  - community/Startup_Sequence
 ---
 
 # Boot Sequence (Numbered)
@@ -19,4 +19,4 @@ tags:
 - [[Stage 5 Fully Operational]] - `contains` [EXTRACTED]
 - [[Startup Sequence]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1086
+#graphify/document #graphify/EXTRACTED #community/Startup_Sequence

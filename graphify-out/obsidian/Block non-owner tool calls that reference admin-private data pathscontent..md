@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "Community 21"
+community: "PermissionCheck"
 location: "L500"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/PermissionCheck
 ---
 
 # Block non-owner tool calls that reference admin-private data paths/content.
 
 ## Connections
-- [[.check_tool_parameters()]] - `rationale_for` [EXTRACTED]
+- [[dot-check_tool_parameters()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/PermissionCheck

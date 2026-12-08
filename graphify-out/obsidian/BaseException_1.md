@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 20"
+community: "LLMProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/LLMProxy
 ---
 
 # BaseException
 
 ## Connections
-- [[._is_connect_error()]] - `references` [EXTRACTED]
-- [[._local_backend_unavailable_response()]] - `references` [EXTRACTED]
+- [[dot-_is_connect_error()]] - `references` [EXTRACTED]
+- [[dot-_local_backend_unavailable_response()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

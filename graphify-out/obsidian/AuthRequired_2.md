@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1"
+community: "test_dashboard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_dashboardpy
 ---
 
 # AuthRequired
@@ -14,4 +14,4 @@ tags:
 - [[dashboard_stats()]] - `references` [EXTRACTED]
 - [[get_collaborators()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

@@ -1,17 +1,22 @@
 ---
-source_file: "docs/planning/RELEASE-PLAN.md"
+source_file: "browser-extension/README.md"
 type: "document"
-community: "Community 898"
-location: "L396"
+community: "Browser Extension"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_898
+  - community/Browser_Extension
 ---
 
 # Browser Extension
 
 ## Connections
-- [[v1.3.0 — Platform Expansion (53 items)]] - `contains` [EXTRACTED]
+- [[Browser Support]] - `contains` [EXTRACTED]
+- [[Features_4]] - `contains` [EXTRACTED]
+- [[Implementation Status_2]] - `contains` [EXTRACTED]
+- [[Privacy Features]] - `contains` [EXTRACTED]
+- [[Structure_2]] - `contains` [EXTRACTED]
+- [[browser-extensionREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_898
+#graphify/document #graphify/EXTRACTED #community/Browser_Extension

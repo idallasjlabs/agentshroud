@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Community 878"
+community: "multi_host_test.py"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_878
+  - community/multi_host_testpy
 ---
 
 # Build the ssh argv for a host. Non-interactive, fail-fast on connect.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build_ssh_argv()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_878
+#graphify/rationale #graphify/EXTRACTED #community/multi_host_testpy

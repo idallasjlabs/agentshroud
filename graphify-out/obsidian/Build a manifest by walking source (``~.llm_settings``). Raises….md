@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: "Community 91"
+community: ".from_source"
 location: "L91"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/from_source
 ---
 
 # Build a manifest by walking *source* (``~/.llm_settings/``). Raises:…
 
 ## Connections
-- [[.from_source()]] - `rationale_for` [EXTRACTED]
+- [[dot-from_source()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/from_source

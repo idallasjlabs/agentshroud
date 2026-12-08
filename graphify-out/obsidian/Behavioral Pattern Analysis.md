@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 2601"
+community: "Behavioral Pattern Analysis"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2601
+  - community/Behavioral_Pattern_Analysis
 ---
 
 # Behavioral Pattern Analysis
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2601
+#graphify/concept #graphify/EXTRACTED #community/Behavioral_Pattern_Analysis

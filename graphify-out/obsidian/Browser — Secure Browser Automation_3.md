@@ -1,29 +1,29 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".agents/agents/browser.md"
 type: "document"
-community: "Community 314"
-location: "L6"
+community: "Browser — Secure Browser Automation"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Browser — Secure Browser Automation
 
 ## Connections
+- [[dot-agentsagentsbrowser]] - `contains` [EXTRACTED]
 - [[Approval Integration_1]] - `contains` [EXTRACTED]
 - [[Audit Logging_1]] - `contains` [EXTRACTED]
-- [[Best Practices_2]] - `contains` [EXTRACTED]
+- [[Best Practices_9]] - `contains` [EXTRACTED]
 - [[Core Security Principles_1]] - `contains` [EXTRACTED]
 - [[Example Apple ID Creation (Semi-Automated)_1]] - `contains` [EXTRACTED]
 - [[Limitations_2]] - `contains` [EXTRACTED]
 - [[Risk Levels_1]] - `contains` [EXTRACTED]
-- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[Security Architecture_1]] - `contains` [EXTRACTED]
 - [[Security Configuration_1]] - `contains` [EXTRACTED]
 - [[Security Guarantees_2]] - `contains` [EXTRACTED]
-- [[Troubleshooting_13]] - `contains` [EXTRACTED]
-- [[Usage_97]] - `contains` [EXTRACTED]
-- [[hermesskillsi-browserSKILL]] - `contains` [EXTRACTED]
+- [[Troubleshooting_31]] - `contains` [EXTRACTED]
+- [[Usage_102]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_314
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

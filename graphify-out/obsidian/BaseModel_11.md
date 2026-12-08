@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 229"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/chatbot/mainpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[Citation]] - `inherits` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
-- [[CompetitorEntry]] - `inherits` [EXTRACTED]
+- [[ChatRequest]] - `inherits` [EXTRACTED]
+- [[ChatResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_229
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

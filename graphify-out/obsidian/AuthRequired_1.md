@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 752"
+community: "test_dashboard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/test_dashboardpy
 ---
 
 # AuthRequired
 
 ## Connections
-- [[health_check_detail()]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_752
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

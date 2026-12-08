@@ -1,12 +1,12 @@
 ---
-source_file: "skills/custom/securebrowser/SKILL.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 287"
-location: "L328"
+community: "SecureBrowser Skill"
+location: "L305"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/SecureBrowser_Skill
 ---
 
 # "Browser timeout"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Troubleshooting_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_287
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 751"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_751
+  - community/ingest_api/mainpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[BotConfig]] - `inherits` [EXTRACTED]
+- [[MCPProxyRequest]] - `inherits` [EXTRACTED]
+- [[MCPResultRequest]] - `inherits` [EXTRACTED]
+- [[OpProxyRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_751
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
