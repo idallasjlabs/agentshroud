@@ -1,22 +1,23 @@
 ---
-source_file: ".agents/agents/i-pca.md"
+source_file: ".agents/skills/i-pca/SKILL.md"
 type: "document"
-community: "Community 780"
-location: "L8"
+community: "Skill: Pre-Change Analysis (PCA)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_780
+  - community/Skill_Pre-Change_Analysis_PCA
 ---
 
 # Skill: Pre-Change Analysis (PCA)
 
 ## Connections
-- [[.agentsagentsi-pca]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-pcaSKILL]] - `contains` [EXTRACTED]
 - [[Closing Gate]] - `contains` [EXTRACTED]
 - [[Output Format Rules]] - `contains` [EXTRACTED]
 - [[Output Sections (ALL required)]] - `contains` [EXTRACTED]
 - [[Persisted Artifact Mode (opt-in repos only)]] - `contains` [EXTRACTED]
-- [[Role_8]] - `contains` [EXTRACTED]
+- [[Role_106]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_780
+#graphify/document #graphify/EXTRACTED #community/Skill_Pre-Change_Analysis_PCA

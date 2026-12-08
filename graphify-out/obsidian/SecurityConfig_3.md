@@ -1,40 +1,19 @@
 ---
-source_file: "gateway/ingest_api/config.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "Community 203"
-location: "L135"
+community: "SecureBrowser"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_203
+  - community/SecureBrowser
 ---
 
 # SecurityConfig
 
 ## Connections
-- [[.test_get_module_mode_enforce_override()]] - `calls` [EXTRACTED]
-- [[.test_get_module_mode_no_override()]] - `calls` [EXTRACTED]
-- [[.test_get_module_mode_with_override()]] - `calls` [EXTRACTED]
-- [[.test_monitor_mode_warning_message_format()]] - `calls` [EXTRACTED]
-- [[.test_monitor_mode_warnings_all_modules()]] - `calls` [EXTRACTED]
-- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - `calls` [EXTRACTED]
-- [[.test_pii_sanitizer_default_action()]] - `calls` [EXTRACTED]
-- [[.test_security_config_all_defaults_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_dns_filter_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_egress_filter_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_egress_monitor_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_killswitch_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_mcp_proxy_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_pii_sanitizer_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_prompt_guard_enforce()]] - `calls` [EXTRACTED]
-- [[.test_security_config_subagent_monitor_enforce()]] - `calls` [EXTRACTED]
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
-- [[Complete security configuration]] - `rationale_for` [EXTRACTED]
-- [[TestEnforceDefaults]] - `uses` [INFERRED]
-- [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
-- [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
-- [[load_config()]] - `calls` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
+- [[dot-_load_config()_3]] - `calls` [EXTRACTED]
+- [[Security configuration for browser automation_3]] - `rationale_for` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_203
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

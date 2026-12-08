@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: "Community 423"
+community: "Any"
 location: "L607"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/Any
 ---
 
 # Send alert for heartbeat failure.
 
 ## Connections
-- [[._send_heartbeat_alert()]] - `rationale_for` [EXTRACTED]
+- [[dot-_send_heartbeat_alert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/Any

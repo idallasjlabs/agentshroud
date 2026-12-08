@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "Community 1570"
+community: "test_edge_service_routes.py"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1570
+  - community/test_edge_service_routespy
 ---
 
 # Security Note
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[httpx_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1570
+#graphify/document #graphify/EXTRACTED #community/test_edge_service_routespy

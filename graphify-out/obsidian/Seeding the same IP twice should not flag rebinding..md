@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "Community 56"
+community: "web_proxy.py"
 location: "L218"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/web_proxypy
 ---
 
 # Seeding the same IP twice should not flag rebinding.
 
 ## Connections
-- [[.test_stable_resolution_passes()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_stable_resolution_passes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/web_proxypy

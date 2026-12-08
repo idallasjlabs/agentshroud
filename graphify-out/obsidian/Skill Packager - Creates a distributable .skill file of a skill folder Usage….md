@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/package_skill.py"
 type: "rationale"
-community: "Community 632"
+community: "package_skill"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_632
+  - community/package_skill
 ---
 
 # Skill Packager - Creates a distributable .skill file of a skill folder Usage:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[package_skill.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_632
+#graphify/rationale #graphify/EXTRACTED #community/package_skill

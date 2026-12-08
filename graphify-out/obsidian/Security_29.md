@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "iCloud Services"
-location: "L136"
+community: "Fixed"
+location: "L1082"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Fixed
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_8]] - `contains` [EXTRACTED]
+- [[Fixed_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Fixed

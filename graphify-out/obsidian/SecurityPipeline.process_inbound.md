@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Community 2659"
+community: "SecurityPipeline.process_inbound"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2659
+  - community/SecurityPipelineprocess_inbound
 ---
 
 # SecurityPipeline.process_inbound
 
-#graphify/code #graphify/EXTRACTED #community/Community_2659
+#graphify/code #graphify/EXTRACTED #community/SecurityPipelineprocess_inbound

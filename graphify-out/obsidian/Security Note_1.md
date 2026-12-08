@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/python-jose.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Community 1391"
-location: "L40"
+community: "3. AWS MCP Server (awslabs.aws-api-mcp-server)"
+location: "L258"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1391
+  - community/3_AWS_MCP_Server_awslabsaws-api-mcp-server
 ---
 
 # Security Note
 
 ## Connections
-- [[python-jose_1]] - `contains` [EXTRACTED]
+- [[3. AWS MCP Server (awslabs.aws-api-mcp-server)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1391
+#graphify/document #graphify/EXTRACTED #community/3_AWS_MCP_Server_awslabsaws-api-mcp-server

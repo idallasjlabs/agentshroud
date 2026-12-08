@@ -1,19 +1,17 @@
 ---
-source_file: "docs/setup/OPENCLAW_SETUP.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 226"
-location: "L412"
+community: "OpenClaw Management Scripts"
+location: "L306"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/OpenClaw_Management_Scripts
 ---
 
 # Security Notes
 
 ## Connections
-- [[Current Security Posture]] - `contains` [EXTRACTED]
-- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
-- [[Recommendations_1]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_226
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts

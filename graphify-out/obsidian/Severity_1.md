@@ -1,28 +1,41 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 116"
-location: "L76"
+community: "soc/models.py"
+location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_116
+  - community/soc/modelspy
 ---
 
 # Severity
 
 ## Connections
-- [[.severity()]] - `references` [EXTRACTED]
-- [[IntEnum_4]] - `inherits` [EXTRACTED]
-- [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - `rationale_for` [EXTRACTED]
-- [[TestAggregation]] - `uses` [INFERRED]
-- [[TestCleanSkill]] - `uses` [INFERRED]
-- [[TestExecOfDownload]] - `uses` [INFERRED]
-- [[TestExfiltration]] - `uses` [INFERRED]
-- [[TestObfuscation]] - `uses` [INFERRED]
-- [[TestOversizedUnscannable]] - `uses` [INFERRED]
-- [[TestSecretAccess]] - `uses` [INFERRED]
-- [[skill_guard.py]] - `contains` [EXTRACTED]
-- [[test_skill_guard.py]] - `imports` [EXTRACTED]
+- [[Enum_28]] - `inherits` [EXTRACTED]
+- [[TestCoerceToWSEvent]] - `uses` [INFERRED]
+- [[TestCoerceToWSEventExtra]] - `uses` [INFERRED]
+- [[TestCollectRecentEvents]] - `uses` [INFERRED]
+- [[TestEgressLogBotFilter]] - `uses` [INFERRED]
+- [[TestFromAnomalyAlert]] - `uses` [INFERRED]
+- [[TestFromAuditChainEntry]] - `uses` [INFERRED]
+- [[TestFromEgressAttempt]] - `uses` [INFERRED]
+- [[TestFromPipelineResult]] - `uses` [INFERRED]
+- [[TestMapSeverity]] - `uses` [INFERRED]
+- [[TestSecurityEvent]] - `uses` [INFERRED]
+- [[TestSecurityEventsBotFilter]] - `uses` [INFERRED]
+- [[_coerce_to_ws_event()]] - `uses` [INFERRED]
+- [[_map_severity()]] - `uses` [INFERRED]
+- [[collect_recent_events()]] - `uses` [INFERRED]
+- [[event_adapter.py]] - `imports` [EXTRACTED]
+- [[from_egress_attempt()]] - `uses` [INFERRED]
+- [[from_pipeline_result()]] - `uses` [INFERRED]
+- [[socmodels.py]] - `contains` [EXTRACTED]
+- [[str_15]] - `inherits` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
+- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
+- [[websocket.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_116
+#graphify/code #graphify/INFERRED #community/soc/modelspy

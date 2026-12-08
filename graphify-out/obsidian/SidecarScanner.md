@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: "Community 17"
+community: "SidecarScanner"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/SidecarScanner
 ---
 
 # SidecarScanner
 
 ## Connections
-- [[.__init__()_112]] - `method` [EXTRACTED]
-- [[.get_stats()_10]] - `method` [EXTRACTED]
-- [[.scan()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_25]] - `method` [EXTRACTED]
+- [[dot-get_stats()_2]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `method` [EXTRACTED]
 - [[Sidecar security scanner — reduced security, traffic can bypass. This is for…]] - `rationale_for` [EXTRACTED]
 - [[sidecar.py_2]] - `contains` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
 - [[test_sidecar_scanner()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/SidecarScanner

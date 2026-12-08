@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: "docker/config/openclaw/skills/i-icloud/SKILL.md"
 type: "document"
-community: "Community 374"
-location: "L12"
+community: "iCloud Services"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/iCloud_Services
 ---
 
 # Setup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[iCloud Services_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

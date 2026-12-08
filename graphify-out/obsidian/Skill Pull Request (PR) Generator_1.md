@@ -1,21 +1,22 @@
 ---
-source_file: ".cursor/agents/i-pr.md"
+source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 1291"
-location: "L8"
+community: "Skill: Pull Request (PR) Generator"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1291
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Skill: Pull Request (PR) Generator
 
 ## Connections
-- [[.cursoragentsi-pr]] - `contains` [EXTRACTED]
-- [[Constraints_1]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-prSKILL]] - `contains` [EXTRACTED]
+- [[Constraints_2]] - `contains` [EXTRACTED]
 - [[Content Requirements_1]] - `contains` [EXTRACTED]
 - [[Objective_1]] - `contains` [EXTRACTED]
-- [[Role_81]] - `contains` [EXTRACTED]
+- [[Role_49]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1291
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator
