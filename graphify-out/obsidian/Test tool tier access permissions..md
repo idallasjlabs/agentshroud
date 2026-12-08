@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 5"
+community: "RBACConfig"
 location: "L229"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # Test tool tier access permissions.
 
 ## Connections
-- [[.test_tool_tier_permissions()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_tool_tier_permissions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

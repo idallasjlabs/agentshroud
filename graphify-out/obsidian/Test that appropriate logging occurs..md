@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 2023"
+community: ".test_logging"
 location: "L307"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2023
+  - community/test_logging
 ---
 
 # Test that appropriate logging occurs.
 
 ## Connections
-- [[.test_logging()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_logging()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2023
+#graphify/rationale #graphify/EXTRACTED #community/test_logging

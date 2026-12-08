@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 806"
+community: "middleware.py"
 location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_806
+  - community/middlewarepy
 ---
 
 # Test write grace window prevents false alerts.
 
 ## Connections
-- [[.test_expected_write_window()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_expected_write_window()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_806
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

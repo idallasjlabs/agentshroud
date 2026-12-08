@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "Community 39"
+community: "EgressFilter"
 location: "L128"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/EgressFilter
 ---
 
 # Test that monitor mode allows unknown domains but logs them.
 
 ## Connections
-- [[.test_monitor_mode_allows_unknown_domains()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_monitor_mode_allows_unknown_domains()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_39
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilter

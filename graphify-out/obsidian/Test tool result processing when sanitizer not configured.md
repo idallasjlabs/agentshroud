@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 0"
+community: "RedactionResult"
 location: "L386"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/RedactionResult
 ---
 
 # Test tool result processing when sanitizer not configured
 
 ## Connections
-- [[.test_process_tool_result_no_sanitizer()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_process_tool_result_no_sanitizer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/RedactionResult

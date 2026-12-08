@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "Community 619"
+community: "EgressFilterConfig"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_619
+  - community/EgressFilterConfig
 ---
 
 # Test specific egress mode environment variable.
 
 ## Connections
-- [[.test_egress_mode_override()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_egress_mode_override()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_619
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

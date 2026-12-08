@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 112"
+community: "make_proxy"
 location: "L462"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/make_proxy
 ---
 
 # TestApprovalQueue
 
 ## Connections
-- [[.test_approved_decision_allows()]] - `method` [EXTRACTED]
-- [[.test_denied_decision_blocks_with_item_status()]] - `method` [EXTRACTED]
-- [[.test_denied_decision_with_missing_item_defaults_denied()]] - `method` [EXTRACTED]
-- [[.test_no_queue_allows_by_default()]] - `method` [EXTRACTED]
-- [[.test_process_tool_call_blocks_on_denial()]] - `method` [EXTRACTED]
-- [[.test_tool_not_requiring_approval_allowed()]] - `method` [EXTRACTED]
+- [[dot-test_approved_decision_allows()]] - `method` [EXTRACTED]
+- [[dot-test_denied_decision_blocks_with_item_status()]] - `method` [EXTRACTED]
+- [[dot-test_denied_decision_with_missing_item_defaults_denied()]] - `method` [EXTRACTED]
+- [[dot-test_no_queue_allows_by_default()]] - `method` [EXTRACTED]
+- [[dot-test_process_tool_call_blocks_on_denial()]] - `method` [EXTRACTED]
+- [[dot-test_tool_not_requiring_approval_allowed()]] - `method` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/make_proxy

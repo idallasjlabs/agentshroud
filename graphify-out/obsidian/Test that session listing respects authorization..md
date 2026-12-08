@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 624"
+community: "TestUserSessionManager"
 location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_624
+  - community/TestUserSessionManager
 ---
 
 # Test that session listing respects authorization.
 
 ## Connections
-- [[.test_session_listing_authorization()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_session_listing_authorization()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_624
+#graphify/rationale #graphify/EXTRACTED #community/TestUserSessionManager
