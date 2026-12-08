@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".github/agents/i-data.agent.md"
 type: "document"
-community: "Community 987"
-location: "L10"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_987
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_987
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

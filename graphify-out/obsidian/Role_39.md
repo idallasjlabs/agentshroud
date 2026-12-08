@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-tdd.md"
+source_file: ".omp/agents/i-data.md"
 type: "document"
-community: "Community 989"
-location: "L12"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_989
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_989
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

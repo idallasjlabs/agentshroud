@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/vulcan.md"
+source_file: ".opencode/agents/mnemosyne.md"
 type: "document"
-community: "Community 1340"
+community: "Mnemosyne — Retention Engineer"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1340
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1340
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

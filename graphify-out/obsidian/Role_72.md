@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-data.md"
+source_file: ".agents/skills/hermes/SKILL.md"
 type: "document"
-community: "Community 1254"
-location: "L9"
+community: "Hermes — Reference Verifier"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1254
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1254
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

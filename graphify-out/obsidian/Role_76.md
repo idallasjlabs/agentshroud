@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-gg.md"
+source_file: ".cursor/agents/mnemosyne.md"
 type: "document"
-community: "Community 1272"
+community: "Mnemosyne — Retention Engineer"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1272
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1272
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

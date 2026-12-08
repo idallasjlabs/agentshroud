@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: ".github/agents/i-pr.agent.md"
 type: "document"
-community: "Community 1182"
-location: "L9"
+community: "Skill: Pull Request (PR) Generator"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1182
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1182
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

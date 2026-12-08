@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-apollo.agent.md"
+source_file: ".agents/skills/i-data/SKILL.md"
 type: "document"
-community: "Community 954"
-location: "L13"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_954
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer_3]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_954
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-gg.md"
+source_file: ".opencode/agents/oracle.md"
 type: "document"
-community: "Community 1341"
+community: "Oracle — Feedback Analyst"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1341
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1341
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

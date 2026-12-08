@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-data.agent.md"
+source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "Community 1251"
-location: "L13"
+community: "Mnemosyne — Retention Engineer"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1251
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1251
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

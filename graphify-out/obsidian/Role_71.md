@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm.agent.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Community 1252"
-location: "L13"
+community: "Oracle — Feedback Analyst"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1252
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1252
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

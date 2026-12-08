@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-08-30-20260830-2009.md"
+source_file: "reports/upgrade-2026-12-06-dev.md"
 type: "document"
-community: "Community 413"
-location: "L3"
+community: "Sunday Upgrade 2026-12-06 — DEV (agentshroud-bot)"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_413
+  - community/Sunday_Upgrade_2026-12-06__DEV_agentshroud-bot
 ---
 
 # Run history
 
 ## Connections
-- [[AgentShroud Weekly Upgrade Report — 2026-08-30]] - `contains` [EXTRACTED]
+- [[Sunday Upgrade 2026-12-06 — DEV (agentshroud-bot)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_413
+#graphify/document #graphify/EXTRACTED #community/Sunday_Upgrade_2026-12-06__DEV_agentshroud-bot

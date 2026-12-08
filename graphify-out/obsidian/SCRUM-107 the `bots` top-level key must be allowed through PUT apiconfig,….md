@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_web_api_coverage.py"
 type: "rationale"
-community: "Community 1249"
+community: "TestConfig"
 location: "L425"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1249
+  - community/TestConfig
 ---
 
 # SCRUM-107: the `bots` top-level key must be allowed through PUT /api/config,…
 
 ## Connections
-- [[.test_update_config_round_trips_bots_key()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_update_config_round_trips_bots_key()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1249
+#graphify/rationale #graphify/EXTRACTED #community/TestConfig
