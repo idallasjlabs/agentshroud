@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ab.md"
+source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
-community: "Community 840"
-location: "L121"
+community: "Skill: Audit Branch (AB) — Merge Regression Detection"
+location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_840
+  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
 ---
 
 # Check C — Still broken at HEAD (not self-healed)?
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 4 — Triage each finding_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_840
+#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection

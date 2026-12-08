@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "Community 396"
+community: "middleware.py"
 location: "L358"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_396
+  - community/middlewarepy
 ---
 
 # Clean up old retention action records.
 
 ## Connections
-- [[._cleanup_old_actions()]] - `rationale_for` [EXTRACTED]
+- [[dot-_cleanup_old_actions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_396
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

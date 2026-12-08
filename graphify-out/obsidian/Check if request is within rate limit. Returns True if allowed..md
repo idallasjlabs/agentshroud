@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "Community 25"
+community: "WebProxy"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/WebProxy
 ---
 
 # Check if request is within rate limit. Returns True if allowed.
 
 ## Connections
-- [[.check()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-check()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_25
+#graphify/rationale #graphify/EXTRACTED #community/WebProxy

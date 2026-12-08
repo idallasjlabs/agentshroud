@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "Community 7"
+community: "outbound_filter.py"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/outbound_filterpy
 ---
 
 # Categories of information that may need filtering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[InfoCategory]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/outbound_filterpy

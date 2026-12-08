@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "rationale"
-community: "Community 174"
+community: "test_dashboard.py"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/test_dashboardpy
 ---
 
 # Check if client is within rate limit Args: client_id: Usually client IP address…
 
 ## Connections
-- [[.check()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-check()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_174
+#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy

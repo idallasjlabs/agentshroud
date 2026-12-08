@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 712"
+community: "tool_chain_analyzer.py"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_712
+  - community/tool_chain_analyzerpy
 ---
 
 # ChainAction
 
 ## Connections
-- [[._load_custom_patterns()]] - `calls` [EXTRACTED]
+- [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
 - [[Actions to take on suspicious chains.]] - `rationale_for` [EXTRACTED]
-- [[Enum_37]] - `inherits` [EXTRACTED]
-- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
-- [[str_25]] - `inherits` [EXTRACTED]
+- [[Enum_35]] - `inherits` [EXTRACTED]
+- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
+- [[str_21]] - `inherits` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_712
+#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

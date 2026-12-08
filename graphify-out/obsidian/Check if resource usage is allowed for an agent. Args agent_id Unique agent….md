@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "Community 2190"
+community: ".check_resource"
 location: "L199"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2190
+  - community/check_resource
 ---
 
 # Check if resource usage is allowed for an agent. Args: agent_id: Unique agent…
 
 ## Connections
-- [[.check_resource()]] - `rationale_for` [EXTRACTED]
+- [[dot-check_resource()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2190
+#graphify/rationale #graphify/EXTRACTED #community/check_resource

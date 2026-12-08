@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 518"
+community: "TrustManager"
 location: "L406"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/TrustManager
 ---
 
 # Check the progressive ladder's threshold for promotion to target_level.
 
 ## Connections
-- [[._promotion_allowed()]] - `rationale_for` [EXTRACTED]
+- [[dot-_promotion_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

@@ -1,13 +1,13 @@
 ---
 source_file: "chatbot/requirements.txt"
 type: "code"
-community: "Community 2448"
+community: "Chatbot Service Dependencies (requirements.txt)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2448
+  - community/Chatbot_Service_Dependencies_requirementstxt
 ---
 
 # Chatbot Service Dependencies (requirements.txt)
 
-#graphify/code #graphify/EXTRACTED #community/Community_2448
+#graphify/code #graphify/EXTRACTED #community/Chatbot_Service_Dependencies_requirementstxt

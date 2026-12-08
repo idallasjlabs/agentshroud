@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Community 85"
+community: "CanaryConfig"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/CanaryConfig
 ---
 
 # CanaryConfig
 
 ## Connections
-- [[.__init__()_21]] - `calls` [EXTRACTED]
-- [[.setup_method()_7]] - `calls` [EXTRACTED]
-- [[.test_incident_logging()]] - `calls` [EXTRACTED]
-- [[.test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_41]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `calls` [EXTRACTED]
+- [[dot-test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
 - [[Configuration for the Output Canary System.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `uses` [INFERRED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
 - [[test_output_canary.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/CanaryConfig
