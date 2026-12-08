@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-05-r2.md"
 type: "document"
-community: "Community 427"
+community: "AgentShroud Phase Review — 2026-03-05 (Round 2)"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_427
+  - community/AgentShroud_Phase_Review__2026-03-05_Round_2
 ---
 
 # 🔴 ERRORS (must fix)
@@ -15,4 +15,4 @@ tags:
 - [[3. Round 2 Findings]] - `contains` [EXTRACTED]
 - [[E1 Tailscale sidecar on internal-only network cannot reach control plane]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_427
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_Review__2026-03-05_Round_2
