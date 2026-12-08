@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: "Community 1163"
+community: "ManifestEntry"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1163
+  - community/ManifestEntry
 ---
 
 # A single item in the skills manifest.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ManifestEntry]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1163
+#graphify/rationale #graphify/EXTRACTED #community/ManifestEntry

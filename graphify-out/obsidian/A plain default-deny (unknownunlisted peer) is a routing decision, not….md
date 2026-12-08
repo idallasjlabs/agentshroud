@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "rationale"
-community: "Community 180"
+community: "A2APolicyConfig"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/A2APolicyConfig
 ---
 
 # A plain default-deny (unknown/unlisted peer) is a routing decision, not…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_180
+#graphify/rationale #graphify/EXTRACTED #community/A2APolicyConfig

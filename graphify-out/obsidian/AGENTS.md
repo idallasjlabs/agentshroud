@@ -1,12 +1,12 @@
 ---
 source_file: "AGENTS.md"
 type: "document"
-community: "Community 1357"
+community: "AGENTS.md — Codex CLI Guidance"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1357
+  - community/AGENTSmd__Codex_CLI_Guidance
 ---
 
 # AGENTS.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AGENTS.md — Codex CLI Guidance]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1357
+#graphify/document #graphify/EXTRACTED #community/AGENTSmd__Codex_CLI_Guidance

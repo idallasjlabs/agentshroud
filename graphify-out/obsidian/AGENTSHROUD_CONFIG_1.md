@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md"
 type: "document"
-community: "Community 1481"
+community: "AGENTSHROUD_CONFIG"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1481
+  - community/AGENTSHROUD_CONFIG
 ---
 
 # AGENTSHROUD_CONFIG
@@ -15,8 +15,8 @@ tags:
 - [[AGENTSHROUD_CONFIG]] - `contains` [EXTRACTED]
 - [[Default Search Order (when NOT set)]] - `contains` [EXTRACTED]
 - [[Description_8]] - `contains` [EXTRACTED]
-- [[Related Notes_56]] - `contains` [EXTRACTED]
-- [[Usage_29]] - `contains` [EXTRACTED]
+- [[Related Notes_47]] - `contains` [EXTRACTED]
+- [[Usage_8]] - `contains` [EXTRACTED]
 - [[When to Set]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1481
+#graphify/document #graphify/EXTRACTED #community/AGENTSHROUD_CONFIG

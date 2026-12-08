@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 26"
+community: "A2APolicyConfig"
 location: "L175"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/A2APolicyConfig
 ---
 
 # A2APolicyConfig
 
 ## Connections
-- [[.__init__()_225]] - `calls` [EXTRACTED]
-- [[.__post_init__()_9]] - `method` [EXTRACTED]
-- [[.from_dict()_11]] - `method` [EXTRACTED]
-- [[.test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_159]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_2]] - `method` [EXTRACTED]
+- [[dot-from_dict()_8]] - `method` [EXTRACTED]
+- [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
 - [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
-- [[_base_config()_1]] - `uses` [INFERRED]
+- [[_base_config()]] - `uses` [INFERRED]
 - [[_base_policy_engine()]] - `uses` [INFERRED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_a2a_integration.py]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `uses` [INFERRED]
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/A2APolicyConfig

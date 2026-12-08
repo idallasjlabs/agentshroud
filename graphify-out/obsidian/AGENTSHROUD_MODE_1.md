@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md"
 type: "document"
-community: "Community 1312"
+community: "AGENTSHROUD_MODE"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1312
+  - community/AGENTSHROUD_MODE
 ---
 
 # AGENTSHROUD_MODE
@@ -16,9 +16,9 @@ tags:
 - [[Affected Modules]] - `contains` [EXTRACTED]
 - [[Behavior_1]] - `contains` [EXTRACTED]
 - [[Description_4]] - `contains` [EXTRACTED]
-- [[Related Notes_38]] - `contains` [EXTRACTED]
+- [[Related Notes_26]] - `contains` [EXTRACTED]
 - [[Startup Warnings]] - `contains` [EXTRACTED]
-- [[Usage_25]] - `contains` [EXTRACTED]
+- [[Usage_3]] - `contains` [EXTRACTED]
 - [[Values_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1312
+#graphify/document #graphify/EXTRACTED #community/AGENTSHROUD_MODE
