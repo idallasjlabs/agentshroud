@@ -691,7 +691,9 @@ case "${1:-}" in
     _prune_docker
     if [[ "$_pdc_rc" -ne 0 ]]; then
       echo "  [asb] up: post-deploy-check failed (rc=$_pdc_rc)" >&2
-      exit "$_pdc_rc"
+      # `up hermes` stays advisory: sunday-upgrade-apply.sh judges that deploy by
+      # the container's state and its own verify phase.
+      [[ "${2:-}" == "hermes" ]] || exit "$_pdc_rc"
     fi
     ;;
   down)

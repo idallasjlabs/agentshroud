@@ -1663,6 +1663,15 @@ env -i PATH=/usr/bin:/bin "$BASH_BIN" -c "
     . '$TMPROOT/t49/up.sh'" > "$TMPROOT/t49/out" 2>&1 || rc49=$?
 check "T49: asb up propagates a failed post-deploy check, after pruning" \
     "$([ "$rc49" = 7 ] && grep -q PRUNED "$TMPROOT/t49/out" && echo true || echo false)" "rc=$rc49"
+rc49h=0
+env -i PATH=/usr/bin:/bin "$BASH_BIN" -c "
+    set -euo pipefail
+    _deployment_setup() { :; }; setup_ephemeral_secrets() { :; }; _ensure_sandbox_image() { :; }
+    _hermes_up() { :; }; _prune_docker() { :; }
+    COMPOSE=true; _DEPLOY_PROFILE=''; _DEPLOY_UP=''; REPO_DIR='$TMPROOT/t49'
+    . '$TMPROOT/t49/up.sh'" asb up hermes > "$TMPROOT/t49/outh" 2>&1 || rc49h=$?
+check "T49: asb up hermes reports the failure but stays advisory for the Sunday caller" \
+    "$([ "$rc49h" = 0 ] && grep -q 'post-deploy-check failed' "$TMPROOT/t49/outh" && echo true || echo false)" "rc=$rc49h"
 
 # ── T50: the Hermes API probe waits for a slow start ─────────────────────────
 # 2026-12-07: one probe fired before 0.23.6's API was listening.
