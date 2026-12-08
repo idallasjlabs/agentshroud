@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 1502"
-location: "L272"
+community: "ServiceManager"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1502
+  - community/ServiceManager
 ---
 
 # close()
 
 ## Connections
-- [[._fake_aiohttp()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_socket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1502
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

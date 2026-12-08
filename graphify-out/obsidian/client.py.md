@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/client.py"
 type: "code"
-community: "Community 206"
+community: "test_cli_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_206
+  - community/test_cli_coveragepy
 ---
 
 # client.py
@@ -18,4 +18,4 @@ tags:
 - [[client_from_env()]] - `contains` [EXTRACTED]
 - [[test_cli_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_206
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

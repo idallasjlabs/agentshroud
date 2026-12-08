@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 45"
-location: "L5889"
+community: ".test_raw_web_fetch_json_queues_egress_approval_when_available"
+location: "L2629"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/test_raw_web_fetch_json_queues_egress_approval_when_available
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_bare_domain_triggers_egress_preflight_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_queues_egress_approval_when_available()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_queues_egress_approval_when_available

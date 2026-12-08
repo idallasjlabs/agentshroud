@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 9"
-location: "L3011"
+community: "ServiceManager"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/ServiceManager
 ---
 
 # connect()
 
 ## Connections
-- [[_unix_call()]] - `contains` [EXTRACTED]
+- [[dot-_logs_via_socket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 112"
-location: "L534"
+community: "_wrap_response"
+location: "L6636"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_112
+  - graphify/EXTRACTED
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_async_egress_filter_deny_uses_rule_as_reason()]] - `indirect_call` [INFERRED]
+- [[dot-test_non_owner_consecutive_dot_domain_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/codex-review.sh"
 type: "code"
-community: "Community 2327"
+community: "codex-review.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2327
+  - community/codex-reviewsh
 ---
 
 # codex-review.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[codex-review.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2327
+#graphify/code #graphify/EXTRACTED #community/codex-reviewsh

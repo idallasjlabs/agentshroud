@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_op_proxy.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "Community 358"
-location: "L121"
+community: "test_intel_endpoint.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_358
+  - community/test_intel_endpointpy
 ---
 
 # client()
 
 ## Connections
-- [[auth_dep()_3]] - `indirect_call` [INFERRED]
-- [[fixture_112]] - `references` [EXTRACTED]
-- [[test_op_proxy.py]] - `contains` [EXTRACTED]
+- [[fixture_101]] - `references` [EXTRACTED]
+- [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_358
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

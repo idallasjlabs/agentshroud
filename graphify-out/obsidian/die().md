@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/canary-deploy.sh"
+source_file: "scripts/update-conduit-push.sh"
 type: "code"
-community: "Community 1527"
-location: "L48"
+community: "update-conduit-push.sh"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1527
+  - community/update-conduit-pushsh
 ---
 
 # die()
 
 ## Connections
-- [[canary-deploy.sh]] - `defines` [EXTRACTED]
-- [[canary-deploy.sh script]] - `calls` [EXTRACTED]
+- [[update-conduit-push.sh]] - `defines` [EXTRACTED]
+- [[update-conduit-push.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1527
+#graphify/code #graphify/EXTRACTED #community/update-conduit-pushsh

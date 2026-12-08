@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
-location: "L6816"
+community: "_wrap_response"
+location: "L6779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_non_owner_url_with_trailing_backtick_still_queues_egress_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_domain_with_trailing_quote_still_queues_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

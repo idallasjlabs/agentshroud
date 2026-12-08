@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 55"
-location: "L532"
+community: "make_proxy"
+location: "L534"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_55
+  - graphify/INFERRED
+  - community/make_proxy
 ---
 
 # check_async()
 
 ## Connections
-- [[.test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
+- [[dot-test_async_egress_filter_deny_uses_rule_as_reason()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/INFERRED #community/make_proxy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "Community 482"
+community: "AgentShroud v0.8.0 \"Watchtower\" Release Plan"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/AgentShroud_v080_Watchtower_Release_Plan
 ---
 
 # colima-docker-guide.md
@@ -16,4 +16,4 @@ tags:
 - [[Container Runtime]] - `references` [EXTRACTED]
 - [[Marvin (proddev host)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_482
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower_Release_Plan

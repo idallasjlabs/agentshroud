@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 15"
-location: "L170"
+community: "test_llm_proxy_failover.py"
+location: "L760"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/test_llm_proxy_failoverpy
 ---
 
 # close()
 
 ## Connections
-- [[.test_running_via_socket()]] - `contains` [EXTRACTED]
+- [[test_forward_request_slow_read_does_not_block_event_loop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

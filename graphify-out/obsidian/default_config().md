@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 1019"
-location: "L35"
+community: "EgressEvent"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1019
+  - community/EgressEvent
 ---
 
 # default_config()
 
 ## Connections
-- [[DifferentialPIIConfig]] - `uses` [INFERRED]
-- [[fixture_26]] - `references` [EXTRACTED]
-- [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
+- [[EgressMonitorConfig]] - `uses` [INFERRED]
+- [[fixture_80]] - `references` [EXTRACTED]
+- [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1019
+#graphify/code #graphify/EXTRACTED #community/EgressEvent
