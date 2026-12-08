@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_callback_stale.py"
 type: "code"
-community: "Community 1165"
+community: "test_egress_callback_stale.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1165
+  - community/test_egress_callback_stalepy
 ---
 
 # _stale_edit_err()
@@ -16,4 +16,4 @@ tags:
 - [[test_egress_callback_stale.py]] - `contains` [EXTRACTED]
 - [[test_stale_detectors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1165
+#graphify/code #graphify/EXTRACTED #community/test_egress_callback_stalepy

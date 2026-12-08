@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-pm/SKILL.md"
+source_file: ".agents/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 650"
-location: "L28"
+community: "Skill: Project Management (PM)"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_650
+  - community/Skill_Project_Management_PM
 ---
 
 # `session-notes/CONTINUE.md` (always current)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Continuity Files_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_650
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

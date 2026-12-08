@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_security_toolchain.py"
+source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 758"
-location: "L322"
+community: "_t"
+location: "L1942"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_758
+  - graphify/EXTRACTED
+  - community/_t
 ---
 
 # _store_result()
 
 ## Connections
-- [[._make_store_result_fn()]] - `indirect_call` [INFERRED]
+- [[_startup_scanner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_758
+#graphify/code #graphify/EXTRACTED #community/_t

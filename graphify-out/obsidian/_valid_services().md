@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "RuntimeConfig"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/RuntimeConfig
 ---
 
 # _valid_services()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Compute valid service names from config + sidecars at call-time. Uses each…]] - `rationale_for` [EXTRACTED]
 - [[_validate_service_name()]] - `calls` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 - [[get_status()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/RuntimeConfig

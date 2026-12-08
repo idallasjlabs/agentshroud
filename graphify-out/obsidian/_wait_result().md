@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh"
 type: "code"
-community: "Community 776"
-location: "L1198"
+community: "test_colima_and_sdk_patch_fallback_resolution.sh"
+location: "L1202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_776
+  - community/test_colima_and_sdk_patch_fallback_resolutionsh
 ---
 
 # _wait_result()
@@ -15,4 +15,4 @@ tags:
 - [[test_colima_and_sdk_patch_fallback_resolution.sh]] - `defines` [EXTRACTED]
 - [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_776
+#graphify/code #graphify/EXTRACTED #community/test_colima_and_sdk_patch_fallback_resolutionsh

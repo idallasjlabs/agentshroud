@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 14"
+community: ".test_gateway_yaml_ssh_hosts_cover_all_lab_hosts"
 location: "L734"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/test_gateway_yaml_ssh_hosts_cover_all_lab_hosts
 ---
 
 # agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-…
 
 ## Connections
-- [[.test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/test_gateway_yaml_ssh_hosts_cover_all_lab_hosts

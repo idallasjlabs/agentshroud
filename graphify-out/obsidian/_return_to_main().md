@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade.sh"
 type: "code"
-community: "upgrade-2026-09-21.md"
-location: "L170"
+community: "sunday-upgrade.sh"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/sunday-upgradesh
 ---
 
 # _return_to_main()
@@ -15,4 +15,4 @@ tags:
 - [[sunday-upgrade.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/code #graphify/EXTRACTED #community/sunday-upgradesh

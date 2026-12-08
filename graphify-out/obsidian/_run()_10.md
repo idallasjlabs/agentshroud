@@ -1,18 +1,20 @@
 ---
-source_file: "scripts/auto_remediate_cves.py"
+source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "Community 86"
-location: "L230"
+community: "test_container_dns_check.py"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/test_container_dns_checkpy
 ---
 
 # _run()
 
 ## Connections
-- [[apply_remediation()]] - `calls` [EXTRACTED]
-- [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
+- [[Path_70]] - `references` [EXTRACTED]
+- [[_run_hc()]] - `calls` [EXTRACTED]
+- [[_run_pd()]] - `calls` [EXTRACTED]
+- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy

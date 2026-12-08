@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 18"
+community: "lifespan"
 location: "L2234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/lifespan
 ---
 
 # _run_hermes_dashboard_forwarder()
 
 ## Connections
-- [[_handle()_1]] - `indirect_call` [INFERRED]
-- [[_pipe()_1]] - `contains` [EXTRACTED]
+- [[_handle()_3]] - `indirect_call` [INFERRED]
+- [[_pipe()_2]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/lifespan

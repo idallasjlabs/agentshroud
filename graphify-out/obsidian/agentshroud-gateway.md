@@ -1,18 +1,14 @@
 ---
-source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
-type: "document"
-community: "Community 800"
+source_file: "gateway/pyproject.toml"
+type: "code"
+community: "agentshroud-gateway"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_800
+  - community/agentshroud-gateway
 ---
 
-# agentshroud-gateway.md
+# agentshroud-gateway
 
-## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
-- [[agentshroud-gateway_1]] - `contains` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Community_800
+#graphify/code #graphify/EXTRACTED #community/agentshroud-gateway
