@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "PromptGuard"
+community: "lifespan.py"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # .test_pii_sanitizer_mode_param()
@@ -17,4 +17,4 @@ tags:
 - [[Test PIISanitizer accepts and stores mode parameter.]] - `rationale_for` [EXTRACTED]
 - [[TestModuleEnforcement]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

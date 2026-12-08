@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalRequest]] - `calls` [EXTRACTED]
 - [[TestGroupApprovalOwnerDM]] - `method` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_83]] - `references` [EXTRACTED]
 - [[owner_chat_id receives a DM notification for every group-context approval.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "RBACConfig"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/RBACConfig
 ---
 
 # .test_project_allowed_tools_grant_access()
@@ -15,6 +15,6 @@ tags:
 - [[TestGroupToolAllowlist]] - `method` [EXTRACTED]
 - [[ToolACLConfig]] - `calls` [EXTRACTED]
 - [[ToolACLEnforcer]] - `calls` [EXTRACTED]
-- [[_make_rbac()_1]] - `calls` [EXTRACTED]
+- [[_make_rbac()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

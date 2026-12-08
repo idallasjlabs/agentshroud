@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestPassthroughMode]] - `method` [EXTRACTED]
-- [[asyncio_2]] - `references` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

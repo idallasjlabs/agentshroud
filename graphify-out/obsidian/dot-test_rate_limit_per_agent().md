@@ -12,6 +12,6 @@ tags:
 # .test_rate_limit_per_agent()
 
 ## Connections
-- [[TestRateLimiting_1]] - `method` [EXTRACTED]
+- [[TestRateLimiting]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestRateLimiting

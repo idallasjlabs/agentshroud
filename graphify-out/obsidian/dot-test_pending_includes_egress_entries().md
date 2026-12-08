@@ -15,6 +15,6 @@ tags:
 - [[TestPendingNoticeIncludesEgressSection]] - `method` [EXTRACTED]
 - [[_capture()_2]] - `indirect_call` [INFERRED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_activity_command_renders_entries

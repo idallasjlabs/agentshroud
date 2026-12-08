@@ -15,7 +15,7 @@ tags:
 - [[Internal pseudo-TLD hosts should be rejected from approval queue.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[check_async()_53]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[check_async()_12]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_internal_suffix_domain_does_not_queue_approval
