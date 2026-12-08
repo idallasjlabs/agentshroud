@@ -15,7 +15,7 @@ tags:
 - [[Pipeline-sanitized sendPhoto captions must replace the caption itself.…]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundScanUnification]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[process_outbound()_21]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[process_outbound()_20]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundScanUnification

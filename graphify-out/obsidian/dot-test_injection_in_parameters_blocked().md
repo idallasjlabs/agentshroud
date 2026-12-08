@@ -12,8 +12,8 @@ tags:
 # .test_injection_in_parameters_blocked()
 
 ## Connections
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
 - [[Tool call with injection pattern in parameters should return 403.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

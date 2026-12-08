@@ -16,6 +16,6 @@ tags:
 - [[OutputCanary]] - `calls` [EXTRACTED]
 - [[Test that incidents are logged when enabled.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `method` [EXTRACTED]
-- [[patch_3]] - `references` [EXTRACTED]
+- [[patch_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CanaryConfig

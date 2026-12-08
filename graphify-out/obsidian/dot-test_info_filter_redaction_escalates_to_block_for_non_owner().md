@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestOutboundPipelineIntegration"
+community: ".test_info_filter_redaction_escalates_to_block_for_non_owner"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/test_info_filter_redaction_escalates_to_block_for_non_owner
 ---
 
 # .test_info_filter_redaction_escalates_to_block_for_non_owner()
@@ -15,7 +15,7 @@ tags:
 - [[Any outbound info-filter redaction should be blocked for collaborators.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
-- [[process_outbound()_9]] - `contains` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
+- [[process_outbound()_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/code #graphify/EXTRACTED #community/test_info_filter_redaction_escalates_to_block_for_non_owner

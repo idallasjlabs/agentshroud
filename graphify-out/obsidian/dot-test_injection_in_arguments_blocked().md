@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestT1ToolAbuse]] - `method` [EXTRACTED]
 - [[_text()]] - `calls` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token
