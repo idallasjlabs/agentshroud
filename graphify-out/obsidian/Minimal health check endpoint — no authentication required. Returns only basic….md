@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
-community: "Community 752"
+community: "StatusResponse"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/StatusResponse
 ---
 
 # Minimal health check endpoint — no authentication required. Returns only basic…
 
 ## Connections
-- [[health_check()]] - `rationale_for` [EXTRACTED]
+- [[health_check()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_752
+#graphify/rationale #graphify/EXTRACTED #community/StatusResponse

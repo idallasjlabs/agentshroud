@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm/README.md"
+source_file: ".agents/skills/i-mcpm/README.md"
 type: "document"
-community: "Community 151"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # MCP Tools Usage (MCPM)
 
 ## Connections
-- [[Purpose_166]] - `contains` [EXTRACTED]
-- [[Related Skills_109]] - `contains` [EXTRACTED]
-- [[Usage_122]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-mcpmREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-mcpmREADME]] - `contains` [EXTRACTED]
+- [[Purpose_194]] - `contains` [EXTRACTED]
+- [[Related Skills_133]] - `contains` [EXTRACTED]
+- [[Usage_147]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_151
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

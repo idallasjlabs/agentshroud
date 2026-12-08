@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/report_store.py"
 type: "rationale"
-community: "Community 1234"
+community: ".get"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1234
+  - community/get
 ---
 
 # Metadata (no content) for all reports, newest first. O(n) file reads per call;…
 
 ## Connections
-- [[.list()]] - `rationale_for` [EXTRACTED]
+- [[dot-list()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1234
+#graphify/rationale #graphify/EXTRACTED #community/get

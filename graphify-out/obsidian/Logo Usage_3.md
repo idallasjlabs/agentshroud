@@ -1,21 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: "docker/config/openclaw/workspace/BRAND.md"
 type: "document"
-community: "Community 1660"
-location: "L51"
+community: "AgentShroud™ Brand Guidelines"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1660
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Logo Usage
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
-- [[Backgrounds]] - `contains` [EXTRACTED]
-- [[Clear Space]] - `contains` [EXTRACTED]
-- [[Minimum Size]] - `contains` [EXTRACTED]
-- [[Prohibited Uses_1]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1660
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

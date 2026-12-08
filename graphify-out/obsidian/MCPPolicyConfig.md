@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L113"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/MCPPolicyEngine
 ---
 
 # MCPPolicyConfig
 
 ## Connections
-- [[.__init__()_124]] - `calls` [EXTRACTED]
-- [[.__post_init__()_7]] - `method` [EXTRACTED]
-- [[.from_dict()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_120]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
+- [[dot-from_dict()_5]] - `method` [EXTRACTED]
 - [[Declarative MCP security policy. Loaded from the ``mcp_policy`` section of…]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
-- [[_base_config()]] - `uses` [INFERRED]
+- [[_base_config()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_owner_bypass_defaults_to_rbac_owner_identity()]] - `uses` [INFERRED]
 - [[test_owner_bypasses_approval_but_not_hard_deny()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/MCPPolicyEngine

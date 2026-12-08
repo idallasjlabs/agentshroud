@@ -1,12 +1,12 @@
 ---
 source_file: "branding/INDEX.md"
 type: "document"
-community: "Community 1815"
+community: "🎨 Quick Access"
 location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1815
+  - community/_Quick_Access
 ---
 
 # Logo Files
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🎨 Quick Access]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1815
+#graphify/document #graphify/EXTRACTED #community/_Quick_Access

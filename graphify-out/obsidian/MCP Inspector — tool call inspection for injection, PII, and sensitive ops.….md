@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "rationale"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # MCP Inspector — tool call inspection for injection, PII, and sensitive ops.…
 
 ## Connections
-- [[mcp_inspector.py_2]] - `rationale_for` [EXTRACTED]
+- [[mcp_inspector.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy

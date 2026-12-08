@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/i-mcpm.md"
 type: "document"
-community: "Community 1204"
+community: "Available MCP Servers"
 location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1204
+  - community/Available_MCP_Servers
 ---
 
 # MCP Troubleshooting
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Authentication Issues_1]] - `contains` [EXTRACTED]
 - [[Common Errors_1]] - `contains` [EXTRACTED]
-- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1204
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

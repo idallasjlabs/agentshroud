@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "rationale"
-community: "Community 76"
+community: "test_edge_network_isolation.py"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/test_edge_network_isolationpy
 ---
 
 # Minimal compose merge: mappings deep-merge, ``!override`` replaces,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_merge()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_76
+#graphify/rationale #graphify/EXTRACTED #community/test_edge_network_isolationpy

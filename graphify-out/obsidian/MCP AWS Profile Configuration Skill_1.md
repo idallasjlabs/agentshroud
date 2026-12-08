@@ -1,16 +1,19 @@
 ---
-source_file: ".agents/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 1452"
+community: "MCP Auth Reset Skill"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Community_1452
+  - graphify/EXTRACTED
+  - community/MCP_Auth_Reset_Skill
 ---
 
 # MCP AWS Profile Configuration Skill
 
 ## Connections
-- [[MCP AWS Profile Configuration README]] - `references` [INFERRED]
+- [[MCP Auth Reset Skill]] - `references` [EXTRACTED]
+- [[MCP Tools Usage Skill]] - `references` [EXTRACTED]
+- [[i-mcpm-aws-profile README]] - `references` [EXTRACTED]
+- [[mcpm-doctor Skill (referenced, sibling dir)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/Community_1452
+#graphify/document #graphify/EXTRACTED #community/MCP_Auth_Reset_Skill

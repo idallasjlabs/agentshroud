@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 1163"
+community: "ManifestEntry"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1163
+  - community/ManifestEntry
 ---
 
 # ManifestEntry
 
 ## Connections
-- [[.by_name()]] - `references` [EXTRACTED]
-- [[.from_file()]] - `method` [EXTRACTED]
-- [[.to_dict()_4]] - `method` [EXTRACTED]
+- [[dot-by_name()]] - `references` [EXTRACTED]
+- [[dot-from_file()]] - `method` [EXTRACTED]
+- [[dot-to_dict()_2]] - `method` [EXTRACTED]
 - [[A single item in the skills manifest.]] - `rationale_for` [EXTRACTED]
 - [[TestManifestEntry]] - `uses` [INFERRED]
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1163
+#graphify/code #graphify/EXTRACTED #community/ManifestEntry

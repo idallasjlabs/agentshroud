@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2007"
+community: "TestOutboundPipelineIntegration"
 location: "L2970"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2007
+  - community/TestOutboundPipelineIntegration
 ---
 
 # Malformed domain labels should be rejected before approval queueing.
 
 ## Connections
-- [[.test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2007
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

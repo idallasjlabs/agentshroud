@@ -1,31 +1,31 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # MCPTransport
 
 ## Connections
-- [[.from_dict()_6]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
 - [[ConnectionPool]] - `uses` [INFERRED]
-- [[Enum_13]] - `inherits` [EXTRACTED]
+- [[Enum_18]] - `inherits` [EXTRACTED]
 - [[TestConfigParsing]] - `uses` [INFERRED]
 - [[TestConnectionPool]] - `uses` [INFERRED]
 - [[TestHttpSseConnection]] - `uses` [INFERRED]
 - [[TestStdioConnection]] - `uses` [INFERRED]
-- [[config()_3]] - `uses` [INFERRED]
+- [[config()_2]] - `uses` [INFERRED]
 - [[make_config()]] - `uses` [INFERRED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[str_8]] - `inherits` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

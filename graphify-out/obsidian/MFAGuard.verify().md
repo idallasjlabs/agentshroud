@@ -1,14 +1,14 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "Community 2694"
+community: "MFAGuard.verify"
 location: "line:209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2694
+  - community/MFAGuardverify
 ---
 
 # MFAGuard.verify()
 
-#graphify/code #graphify/EXTRACTED #community/Community_2694
+#graphify/code #graphify/EXTRACTED #community/MFAGuardverify
