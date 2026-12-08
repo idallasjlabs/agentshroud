@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "PassthroughPipeline"
+community: ".test_collaborator_command_blocking_question_gets_safe_info_not_denial"
 location: "L3131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/test_collaborator_command_blocking_question_gets_safe_info_not_denial
 ---
 
 # .test_collaborator_command_blocking_question_gets_safe_info_not_denial()
@@ -18,8 +18,8 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_urlopen()_35]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_47]] - `indirect_call` [INFERRED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[fake_urlopen()_53]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_command_blocking_question_gets_safe_info_not_denial

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A clean tool call with no threats should be allowed (200).]] - `rationale_for` [EXTRACTED]
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

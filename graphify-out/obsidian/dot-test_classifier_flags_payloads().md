@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "HeuristicClassifier"
+community: "normalize_input"
 location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/normalize_input
 ---
 
 # .test_classifier_flags_payloads()
 
 ## Connections
 - [[TestHeuristicClassifierDirectly]] - `method` [EXTRACTED]
-- [[parametrize_23]] - `references` [EXTRACTED]
+- [[parametrize_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/normalize_input

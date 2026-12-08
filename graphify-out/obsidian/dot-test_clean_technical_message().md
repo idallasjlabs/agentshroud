@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Technical discussion mentioning 'system' shouldn't trigger.]] - `rationale_for` [EXTRACTED]
-- [[TestPromptGuard_1]] - `method` [EXTRACTED]
+- [[TestPromptGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

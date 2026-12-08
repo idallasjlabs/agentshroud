@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
-location: "L342"
+community: "get_wazuh_summary"
+location: "L354"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/get_wazuh_summary
 ---
 
 # .test_clean_when_installed_not_running()
 
 ## Connections
-- [[TestClamavSummary_1]] - `method` [EXTRACTED]
+- [[TestGetWazuhSummary]] - `method` [EXTRACTED]
+- [[get_wazuh_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

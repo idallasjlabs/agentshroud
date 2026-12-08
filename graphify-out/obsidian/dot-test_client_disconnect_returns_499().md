@@ -15,7 +15,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestTelegramProxyClientDisconnect]] - `method` [EXTRACTED]
 - [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_69]] - `references` [EXTRACTED]
 - [[telegram_api_proxy()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

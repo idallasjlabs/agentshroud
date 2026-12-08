@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "_coerce_to_ws_event"
-location: "L136"
+community: "ContributorManager"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/ContributorManager
 ---
 
 # .test_construction()
 
 ## Connections
-- [[TestWSEvent]] - `method` [EXTRACTED]
-- [[WSEvent]] - `calls` [EXTRACTED]
+- [[ContributorRecord]] - `calls` [EXTRACTED]
+- [[TestContributorRecord]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/ContributorManager

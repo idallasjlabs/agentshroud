@@ -12,7 +12,7 @@ tags:
 # .test_config_from_env()
 
 ## Connections
-- [[dot-from_env()]] - `calls` [EXTRACTED]
+- [[dot-from_env()_2]] - `calls` [EXTRACTED]
 - [[Test configuration from environment variables.]] - `rationale_for` [EXTRACTED]
 - [[TestMemoryIntegrityConfig]] - `method` [EXTRACTED]
 
