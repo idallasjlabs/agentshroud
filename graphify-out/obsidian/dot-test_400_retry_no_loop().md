@@ -17,6 +17,6 @@ tags:
 - [[TestTelegram400Retry]] - `method` [EXTRACTED]
 - [[_fake_urlopen()]] - `contains` [EXTRACTED]
 - [[_fake_urlopen()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTelegram400Retry

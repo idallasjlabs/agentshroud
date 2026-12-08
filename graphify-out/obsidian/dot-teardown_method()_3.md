@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
 community: "middleware.py"
-location: "L77"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .teardown_method()
 
 ## Connections
-- [[Clean up test environment._1]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[Clean up test environment.]] - `rationale_for` [EXTRACTED]
+- [[TestMemoryLifecycleManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/middlewarepy

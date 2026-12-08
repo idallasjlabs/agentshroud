@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[Body agent_id is used only when trusted header is absent.]] - `rationale_for` [EXTRACTED]
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
 - [[_capture()_3]] - `contains` [EXTRACTED]
 - [[_capture()_4]] - `indirect_call` [INFERRED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

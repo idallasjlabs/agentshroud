@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "UserSessionManager"
+community: "TestWebhookReceiverIntegration"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/TestWebhookReceiverIntegration
 ---
 
 # .temp_workspace()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Create a temporary workspace for testing._1]] - `rationale_for` [EXTRACTED]
 - [[TestUserSessionManager]] - `method` [EXTRACTED]
-- [[fixture_67]] - `references` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/TestWebhookReceiverIntegration
