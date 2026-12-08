@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 403"
-location: "L564"
+community: "mock_stream"
+location: "L1125"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_403
+  - graphify/EXTRACTED
+  - community/mock_stream
 ---
 
 # _aiter_lines()
 
 ## Connections
-- [[_mock_llm_stream_resp()]] - `indirect_call` [INFERRED]
-- [[_mock_stream_resp()]] - `indirect_call` [INFERRED]
+- [[_mock_stream_resp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/mock_stream

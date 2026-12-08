@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 461"
+community: "._run_proxy"
 location: "L489"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_461
+  - community/_run_proxy
 ---
 
 # _body()
 
 ## Connections
-- [[._run_proxy()]] - `indirect_call` [INFERRED]
+- [[dot-_run_proxy()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_461
+#graphify/code #graphify/INFERRED #community/_run_proxy

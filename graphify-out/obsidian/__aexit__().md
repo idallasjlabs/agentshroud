@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 68"
-location: "L188"
+community: "mock_stream"
+location: "L1487"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/mock_stream
 ---
 
 # __aexit__()
 
 ## Connections
-- [[.test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
+- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/mock_stream

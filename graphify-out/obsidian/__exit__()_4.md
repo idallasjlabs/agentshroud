@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 461"
-location: "L500"
+community: ".test_stranger_within_limit_triggers_approval_workflow"
+location: "L7842"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_461
+  - community/test_stranger_within_limit_triggers_approval_workflow
 ---
 
 # __exit__()
 
 ## Connections
-- [[.test_truncates_over_length_text()]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_78]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_461
+#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow

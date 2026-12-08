@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 50"
-location: "L617"
+community: "asyncio"
+location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/asyncio
 ---
 
 # _fake_send()
 
 ## Connections
-- [[.test_dedup_is_per_agent()]] - `contains` [EXTRACTED]
+- [[dot-test_no_telegram_send_when_no_token()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/asyncio

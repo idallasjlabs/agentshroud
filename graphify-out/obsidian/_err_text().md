@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "code"
-community: "Community 1317"
+community: "telegram_egress_notify.py"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1317
+  - community/telegram_egress_notifypy
 ---
 
 # _err_text()
@@ -18,4 +18,4 @@ tags:
 - [[telegram_egress_notify.py]] - `contains` [EXTRACTED]
 - [[urllib HTTPError carries the response body on .read(); fall back to str.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1317
+#graphify/code #graphify/EXTRACTED #community/telegram_egress_notifypy

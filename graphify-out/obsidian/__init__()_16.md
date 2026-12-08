@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 398"
-location: "L369"
+community: "_wrap_response"
+location: "L5638"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/_wrap_response
 ---
 
 # __init__()
 
 ## Connections
-- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_activity_is_tracked_with_flag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_398
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

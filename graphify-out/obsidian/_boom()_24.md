@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 15"
-location: "L573"
+community: "test_soc_router_coverage.py"
+location: "L1994"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[.test_internal_probe_failure_keeps_container_descriptors()]] - `contains` [EXTRACTED]
+- [[test_sbom_paths()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 45"
+community: "asyncio"
 location: "L8781"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/asyncio
 ---
 
 # _forward_file_download must raise when streamed bytes exceed limit…
 
 ## Connections
-- [[.test_forward_file_download_aborts_at_size_limit()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_forward_file_download_aborts_at_size_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_45
+#graphify/rationale #graphify/EXTRACTED #community/asyncio
