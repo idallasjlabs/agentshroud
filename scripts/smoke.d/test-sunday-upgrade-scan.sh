@@ -805,6 +805,8 @@ esac
 [ "$1" = timeout ] && shift 2
 case "$1 $2" in
   "hermes doctor")   cat "$T20_DIR/hdoc"; exit "$(cat "$T20_DIR/hrc")" ;;
+  "hermes --version")   echo "Hermes Agent v${T48_HERMES:-0.23.6} (2026.9.24)" ;;
+  "openclaw --version") echo "OpenClaw ${T48_OPENCLAW:-2026.12.3} (abc1234)" ;;
   "openclaw config") exit "$(cat "$T20_DIR/vrc")" ;;
   "openclaw health") cat "$T20_DIR/och" ;;
   "node -e")         node -e "$3" "$T20_DIR/oc.json" ;;
@@ -823,6 +825,8 @@ t20_run() {  # <name> <hermes-doctor-output> <hermes-rc> <validate-rc> <health-j
     printf '%s\n' "$2" > "$d/hdoc"; echo "$3" > "$d/hrc"; echo "$4" > "$d/vrc"
     printf '%s\n' "$5" > "$d/och"; printf '%s\n' "$6" > "$d/oc.json"
     env -i PATH="$B20:$(dirname "$(command -v node)"):/usr/bin:/bin" T20_DIR="$d" \
+        HERMES_VERSION=0.23.6 OPENCLAW_VERSION=2026.12.3 \
+        T48_HERMES="${T48_HERMES:-}" T48_OPENCLAW="${T48_OPENCLAW:-}" \
         SUNDAY_VERIFY_SETTLE_SECONDS=0 SUNDAY_VERIFY_POLL_SECONDS=0 "$BASH_BIN" -c "
         log() { echo \"LOG \$*\"; }; err() { echo \"ERR \$*\"; }; warn() { echo \"WARN \$*\"; }
         _attempt_rollback() { echo ROLLBACK; }
@@ -1629,6 +1633,52 @@ check "T47: 22 sandboxes, cap 20 -> the 2 oldest IDLE ones go, a busy one is spa
     "$([ "$(sort "$RM47" | tr '\n' ' ')" = "sbx02 sbx03 " ] && echo true || echo false)" "removed=$(tr '\n' ' ' < "$RM47")"
 check "T47: no reaper pass selects github-mcp-server by the :latest tag any more" \
     "$(! grep -q 'ancestor=ghcr.io/github/github-mcp-server:latest' "$START47" && echo true || echo false)"
+
+# ── T48: verify asserts the RUNNING agent version equals the pin ─────────────
+# 2026-12-06: the run reported PASS and merged "Hermes 0.23.6" while the healthy
+# container still ran 0.23.5 (the new pin did not even build).
+OC48='{"models":{"providers":{"openai-local":{}}},"agents":{"defaults":{"model":"openai-local/m"}}}'
+T48_HERMES=0.23.5 t20_run stale_h '  ✓ No active security advisories' 0 0 '{"ok":true}' "$OC48" >/dev/null 2>&1
+check "T48: a healthy Hermes running the OLD version fails verify" \
+    "$(grep -q "running version 0.23.5 != pinned 0.23.6" "$T20/stale_h/out" && grep -q ROLLBACK "$T20/stale_h/out" && echo true || echo false)" \
+    "out=$(tail -4 "$T20/stale_h/out")"
+T48_OPENCLAW=2026.11.12 t20_run stale_o '  ✓ No active security advisories' 0 0 '{"ok":true}' "$OC48" >/dev/null 2>&1
+check "T48: a healthy OpenClaw running the OLD version fails verify" \
+    "$(grep -q "running version 2026.11.12 != pinned 2026.12.3" "$T20/stale_o/out" && echo true || echo false)" \
+    "out=$(tail -4 "$T20/stale_o/out")"
+t20_run current '  ✓ No active security advisories' 0 0 '{"ok":true}' "$OC48" >/dev/null 2>&1
+check "T48: matching versions pass verify" \
+    "$(grep -q 'verify: PASS' "$T20/current/out" && echo true || echo false)" "out=$(tail -4 "$T20/current/out")"
+
+# ── T49: `asb up` must not exit 0 on a failed post-deploy check ──────────────
+mkdir -p "$TMPROOT/t49/scripts"
+echo 'exit 7' > "$TMPROOT/t49/scripts/post-deploy-check.sh"
+{ echo 'case up in'; sed -n '/^  up)$/,/^  down)$/p' "$REPO/scripts/asb" | sed '$d'; echo 'esac'; } > "$TMPROOT/t49/up.sh"
+rc49=0
+env -i PATH=/usr/bin:/bin "$BASH_BIN" -c "
+    set -euo pipefail
+    _deployment_setup() { :; }; setup_ephemeral_secrets() { :; }; _ensure_sandbox_image() { :; }
+    _hermes_up() { :; }; _prune_docker() { echo PRUNED; }
+    COMPOSE=true; _DEPLOY_PROFILE=''; _DEPLOY_UP=''; REPO_DIR='$TMPROOT/t49'
+    . '$TMPROOT/t49/up.sh'" > "$TMPROOT/t49/out" 2>&1 || rc49=$?
+check "T49: asb up propagates a failed post-deploy check, after pruning" \
+    "$([ "$rc49" = 7 ] && grep -q PRUNED "$TMPROOT/t49/out" && echo true || echo false)" "rc=$rc49"
+
+# ── T50: the Hermes API probe waits for a slow start ─────────────────────────
+# 2026-12-07: one probe fired before 0.23.6's API was listening.
+B50="$TMPROOT/t50/bin"
+# shellcheck disable=SC2016
+write_fake "$B50" docker '
+n=$(( $(cat "$T50_N" 2>/dev/null || echo 0) + 1 )); echo "$n" > "$T50_N"
+[ "$n" -ge 3 ]
+'
+sed -n '/^    hermes_api_ok=false$/,/Hermes API :8642 reachable/{p;}' "$REPO/scripts/post-deploy-check.sh" > "$TMPROOT/t50/probe.sh"
+echo '        "$hermes_api_ok"' >> "$TMPROOT/t50/probe.sh"
+env -i PATH="$B50:/usr/bin:/bin" T50_N="$TMPROOT/t50/n" "$BASH_BIN" -c "
+    check() { echo \"\$1=\$2\"; }; HERMES_CONTAINER=h; WAIT_SECS=30; HERMES_API_POLL_SECS=0
+    . '$TMPROOT/t50/probe.sh'" > "$TMPROOT/t50/out" 2>&1 || true
+check "T50: the :8642 probe retries until the API answers" \
+    "$(grep -q 'reachable=true' "$TMPROOT/t50/out" && echo true || echo false)" "out=$(cat "$TMPROOT/t50/out")"
 
 set -e
 
