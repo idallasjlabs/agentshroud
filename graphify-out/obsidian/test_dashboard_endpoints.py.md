@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 46"
+community: "test_dashboard_endpoints.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/test_dashboard_endpointspy
 ---
 
 # test_dashboard_endpoints.py
@@ -16,7 +16,7 @@ tags:
 - [[LogBuffer]] - `imports` [EXTRACTED]
 - [[Tests for dashboard API endpoints proxystatus, alertssummary, sshhosts,…]] - `rationale_for` [EXTRACTED]
 - [[auth_headers()_4]] - `contains` [EXTRACTED]
-- [[client()_20]] - `contains` [EXTRACTED]
+- [[client()_17]] - `contains` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[httpx]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[test_ssh_hosts_requires_auth()]] - `contains` [EXTRACTED]
 - [[test_ssh_hosts_returns_hosts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

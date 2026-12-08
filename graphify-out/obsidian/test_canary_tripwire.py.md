@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary_tripwire.py"
 type: "code"
-community: "Community 175"
+community: "CanaryTripwire"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/CanaryTripwire
 ---
 
 # test_canary_tripwire.py
@@ -18,4 +18,4 @@ tags:
 - [[TripwireResponse]] - `imports` [EXTRACTED]
 - [[canary_tripwire.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

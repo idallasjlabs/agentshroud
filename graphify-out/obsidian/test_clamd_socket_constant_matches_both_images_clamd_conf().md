@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 109"
+community: "test_clamav_pipeline.py"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/test_clamav_pipelinepy
 ---
 
 # test_clamd_socket_constant_matches_both_images_clamd_conf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e.py"
+source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "Community 1"
-location: "L155"
+community: "test_dashboard.py"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/test_dashboardpy
 ---
 
 # test_dashboard_requires_auth()
 
 ## Connections
-- [[GET dashboard without auth returns 403.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_70]] - `references` [EXTRACTED]
-- [[test_e2e.py]] - `contains` [EXTRACTED]
+- [[GET dashboard without auth returns 403]] - `rationale_for` [EXTRACTED]
+- [[asyncio_26]] - `references` [EXTRACTED]
+- [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

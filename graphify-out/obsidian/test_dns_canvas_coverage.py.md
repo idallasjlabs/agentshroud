@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 336"
+community: "test_dns_canvas_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/test_dns_canvas_coveragepy
 ---
 
 # test_dns_canvas_coverage.py
@@ -51,4 +51,4 @@ tags:
 - [[parse_query()]] - `imports` [EXTRACTED]
 - [[start_dns_forwarder()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

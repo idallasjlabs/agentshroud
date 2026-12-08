@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 1100"
+community: "DelegationPrivilege"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1100
+  - community/DelegationPrivilege
 ---
 
 # test_delegation.py
@@ -27,4 +27,4 @@ tags:
 - [[delegation.py]] - `imports_from` [EXTRACTED]
 - [[mgr()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1100
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

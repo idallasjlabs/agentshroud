@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "Community 0"
+community: "ApprovalRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/ApprovalRequest
 ---
 
 # test_approval_queue.py
@@ -16,14 +16,14 @@ tags:
 - [[ApprovalQueueConfig]] - `imports` [EXTRACTED]
 - [[ApprovalRequest]] - `imports` [EXTRACTED]
 - [[Tests for approval queue]] - `rationale_for` [EXTRACTED]
-- [[_HangingWebSocket]] - `contains` [EXTRACTED]
-- [[approval_queue()]] - `contains` [EXTRACTED]
-- [[asyncio_7]] - `imports` [EXTRACTED]
+- [[_HangingWebSocket_1]] - `contains` [EXTRACTED]
+- [[approval_queue()_1]] - `contains` [EXTRACTED]
+- [[asyncio_82]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
 - [[queue_config()]] - `contains` [EXTRACTED]
-- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `contains` [EXTRACTED]
+- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `contains` [EXTRACTED]
 - [[test_broadcast_with_failed_client()]] - `contains` [EXTRACTED]
 - [[test_cleanup_decided_keeps_pending_items()]] - `contains` [EXTRACTED]
 - [[test_cleanup_decided_keeps_recent_decided_items()]] - `contains` [EXTRACTED]
@@ -44,8 +44,8 @@ tags:
 - [[test_store_persists_submit_and_decision()]] - `contains` [EXTRACTED]
 - [[test_store_restores_items_on_init()]] - `contains` [EXTRACTED]
 - [[test_submit_approval_request()]] - `contains` [EXTRACTED]
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `contains` [EXTRACTED]
+- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `contains` [EXTRACTED]
 - [[test_websocket_connect()]] - `contains` [EXTRACTED]
 - [[test_websocket_disconnect()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
