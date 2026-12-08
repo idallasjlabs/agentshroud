@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "normalize_input"
 location: "L777"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/normalize_input
 ---
 
 # Parse owner command target as numeric id or known collaborator alias.
 
 ## Connections
-- [[._extract_owner_target()]] - `rationale_for` [EXTRACTED]
+- [[dot-_extract_owner_target()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/normalize_input

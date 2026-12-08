@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-production.md"
+source_file: ".agents/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 764"
-location: "L53"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_764
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Phase 2: COMMUNICATE (Concurrent with assess)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Response Workflow_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_764
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

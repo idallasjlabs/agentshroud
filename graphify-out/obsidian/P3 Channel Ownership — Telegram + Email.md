@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
-community: "Community 196"
+community: "Plan: AgentShroud Security Hardening — Real Agent Containment"
 location: "L145"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment
 ---
 
 # P3: Channel Ownership — Telegram + Email
@@ -17,9 +17,9 @@ tags:
 - [[Plan AgentShroud Security Hardening — Real Agent Containment]] - `contains` [EXTRACTED]
 - [[Tests (TDD)]] - `contains` [EXTRACTED]
 - [[Tests (TDD)_2]] - `contains` [EXTRACTED]
-- [[Verification_5]] - `contains` [EXTRACTED]
-- [[Verification_8]] - `contains` [EXTRACTED]
+- [[Verification_3]] - `contains` [EXTRACTED]
+- [[Verification_6]] - `contains` [EXTRACTED]
 - [[What Exists]] - `contains` [EXTRACTED]
 - [[What Exists_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_196
+#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/EnhancedApprovalQueue
 ---
 
 # Path
 
 ## Connections
-- [[_write()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_88]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1559"
+community: "Performance Considerations"
 location: "L1587"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1559
+  - community/Performance_Considerations
 ---
 
 # Performance Considerations
@@ -16,7 +16,7 @@ tags:
 - [[CPU Throttling]] - `contains` [EXTRACTED]
 - [[Disk IO]] - `contains` [EXTRACTED]
 - [[Memory Management]] - `contains` [EXTRACTED]
-- [[Network_1]] - `contains` [EXTRACTED]
+- [[Network]] - `contains` [EXTRACTED]
 - [[Temperature Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1559
+#graphify/document #graphify/EXTRACTED #community/Performance_Considerations

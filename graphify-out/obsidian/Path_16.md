@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 178"
+community: "test_alert_dispatcher_retry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # Path
 
 ## Connections
-- [[generate_report()]] - `references` [EXTRACTED]
-- [[get_trend()]] - `references` [EXTRACTED]
-- [[init_db()]] - `references` [EXTRACTED]
-- [[save_to_history()]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

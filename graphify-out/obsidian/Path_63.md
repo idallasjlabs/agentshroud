@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "get_trivy_summary"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_trivy_summary
+  - community/sync-cve-registrypy
 ---
 
 # Path
 
 ## Connections
-- [[_is_fresh()]] - `references` [EXTRACTED]
-- [[_load_latest_json()]] - `references` [EXTRACTED]
+- [[run_ghsa_sync()]] - `references` [EXTRACTED]
+- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_trivy_summary
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

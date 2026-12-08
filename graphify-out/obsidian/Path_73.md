@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: ".from_source"
+community: "test_multi_host_test.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/from_source
+  - community/test_multi_host_testpy
 ---
 
 # Path
 
 ## Connections
-- [[dot-from_file()]] - `references` [EXTRACTED]
-- [[dot-from_source()]] - `references` [EXTRACTED]
-- [[deploy_manifest()]] - `references` [EXTRACTED]
-- [[plan_deploy()]] - `references` [EXTRACTED]
-- [[validate_manifest()]] - `references` [EXTRACTED]
+- [[_run_wrapper()]] - `references` [EXTRACTED]
+- [[_write_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/from_source
+#graphify/code #graphify/EXTRACTED #community/test_multi_host_testpy

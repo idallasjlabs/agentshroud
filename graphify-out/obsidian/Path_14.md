@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 489"
+community: "TestMinimalConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/TestMinimalConfig
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_40]] - `references` [EXTRACTED]
-- [[._compute_file_hash()]] - `references` [EXTRACTED]
-- [[._detect_modification_source()]] - `references` [EXTRACTED]
-- [[.scan_file()]] - `references` [EXTRACTED]
+- [[_parse_env_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_489
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig

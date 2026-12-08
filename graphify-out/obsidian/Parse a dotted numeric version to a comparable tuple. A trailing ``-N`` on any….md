@@ -1,17 +1,17 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "rationale"
-community: "Community 86"
+community: "plan_remediation"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/plan_remediation
 ---
 
 # Parse a dotted numeric version to a comparable tuple. A trailing ``-N`` on any…
 
 ## Connections
-- [[parse_version()_1]] - `rationale_for` [EXTRACTED]
+- [[parse_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_86
+#graphify/rationale #graphify/EXTRACTED #community/plan_remediation

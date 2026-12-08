@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 86"
+community: "test_config_hot_reload.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/test_config_hot_reloadpy
 ---
 
 # Path
 
 ## Connections
-- [[read_pin()]] - `references` [EXTRACTED]
-- [[write_pin()]] - `references` [EXTRACTED]
+- [[_load()]] - `references` [EXTRACTED]
+- [[_write()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

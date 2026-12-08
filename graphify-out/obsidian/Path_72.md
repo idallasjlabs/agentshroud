@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "export-bot-conversations.py"
+community: "plan_remediation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/plan_remediation
 ---
 
 # Path
 
 ## Connections
-- [[export()]] - `references` [EXTRACTED]
+- [[read_pin()]] - `references` [EXTRACTED]
+- [[write_pin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

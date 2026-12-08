@@ -1,17 +1,20 @@
 ---
-source_file: "tests/startup_smoke/test_wire_llm_settings.js"
+source_file: ""
 type: "code"
-community: "Community 905"
-location: "L35"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_905
+  - community/lifespanpy
 ---
 
-# path
+# Path
 
 ## Connections
-- [[test_wire_llm_settings.js]] - `contains` [EXTRACTED]
+- [[_default_mtime()]] - `references` [EXTRACTED]
+- [[config_watcher()]] - `references` [EXTRACTED]
+- [[load_config()]] - `references` [EXTRACTED]
+- [[reload_config()]] - `references` [EXTRACTED]
+- [[resolve_config_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_905
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

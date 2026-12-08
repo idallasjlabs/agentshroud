@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "rationale"
-community: "Community 360"
+community: "IntelReportStore"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_360
+  - community/IntelReportStore
 ---
 
 # Persistent store for competitive intelligence reports. Each report is saved as…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[IntelReportStore]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_360
+#graphify/rationale #graphify/EXTRACTED #community/IntelReportStore

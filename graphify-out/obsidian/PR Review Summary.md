@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/github/SKILL.md"
 type: "document"
-community: "Community 955"
+community: "GitHub Skill"
 location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_955
+  - community/GitHub_Skill
 ---
 
 # PR Review Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Templates]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_955
+#graphify/document #graphify/EXTRACTED #community/GitHub_Skill

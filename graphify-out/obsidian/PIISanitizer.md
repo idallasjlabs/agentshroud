@@ -1,43 +1,43 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "Community 0"
+community: "lifespan.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/lifespanpy
 ---
 
 # PIISanitizer
 
 ## Connections
-- [[.__init__()_93]] - `method` [EXTRACTED]
-- [[._apply_enforcement()]] - `method` [EXTRACTED]
-- [[._get_sanitizer_for_tool()]] - `references` [EXTRACTED]
-- [[._init_presidio()]] - `method` [EXTRACTED]
-- [[._pipeline()]] - `calls` [EXTRACTED]
-- [[._resolve_threshold()]] - `method` [EXTRACTED]
-- [[._sanitize_presidio()]] - `method` [EXTRACTED]
-- [[._sanitize_regex()]] - `method` [EXTRACTED]
-- [[.block_credentials()]] - `method` [EXTRACTED]
-- [[.disabled_client()]] - `calls` [EXTRACTED]
-- [[.filter_xml_blocks()]] - `method` [EXTRACTED]
-- [[.get_mode()]] - `method` [EXTRACTED]
-- [[.no_approval_client()]] - `calls` [EXTRACTED]
-- [[.pipeline()]] - `calls` [EXTRACTED]
-- [[.pipeline()_1]] - `calls` [EXTRACTED]
-- [[.sanitize()_1]] - `method` [EXTRACTED]
-- [[.sanitizer()_1]] - `calls` [EXTRACTED]
-- [[.sanitizer()_2]] - `calls` [EXTRACTED]
-- [[.test_many_pii_entities()]] - `calls` [INFERRED]
-- [[.test_pii_sanitizer_default_enforcement()]] - `calls` [EXTRACTED]
-- [[.test_pii_sanitizer_mode_param()]] - `calls` [EXTRACTED]
-- [[.test_pii_scan_time_independent_of_content()]] - `calls` [INFERRED]
-- [[.test_regex_redos_email()]] - `calls` [INFERRED]
-- [[.test_regex_redos_ssn()]] - `calls` [INFERRED]
-- [[.test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
-- [[.test_unicode_normalization_bypass()]] - `calls` [INFERRED]
+- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-_apply_enforcement()]] - `method` [EXTRACTED]
+- [[dot-_get_sanitizer_for_tool()]] - `references` [EXTRACTED]
+- [[dot-_init_presidio()]] - `method` [EXTRACTED]
+- [[dot-_pipeline()]] - `calls` [EXTRACTED]
+- [[dot-_resolve_threshold()]] - `method` [EXTRACTED]
+- [[dot-_sanitize_presidio()]] - `method` [EXTRACTED]
+- [[dot-_sanitize_regex()]] - `method` [EXTRACTED]
+- [[dot-block_credentials()]] - `method` [EXTRACTED]
+- [[dot-disabled_client()]] - `calls` [EXTRACTED]
+- [[dot-filter_xml_blocks()]] - `method` [EXTRACTED]
+- [[dot-get_mode()]] - `method` [EXTRACTED]
+- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[dot-pipeline()]] - `calls` [EXTRACTED]
+- [[dot-pipeline()_1]] - `calls` [EXTRACTED]
+- [[dot-sanitize()_1]] - `method` [EXTRACTED]
+- [[dot-sanitizer()]] - `calls` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
+- [[dot-test_many_pii_entities()]] - `calls` [INFERRED]
+- [[dot-test_pii_sanitizer_default_enforcement()]] - `calls` [EXTRACTED]
+- [[dot-test_pii_sanitizer_mode_param()]] - `calls` [EXTRACTED]
+- [[dot-test_pii_scan_time_independent_of_content()]] - `calls` [INFERRED]
+- [[dot-test_regex_redos_email()]] - `calls` [INFERRED]
+- [[dot-test_regex_redos_ssn()]] - `calls` [INFERRED]
+- [[dot-test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
+- [[dot-test_unicode_normalization_bypass()]] - `calls` [INFERRED]
 - [[AppState]] - `uses` [INFERRED]
 - [[PII detection and redaction engine Attempts to use Microsoft Presidio with…]] - `rationale_for` [EXTRACTED]
 - [[PIIConfig]] - `uses` [INFERRED]
@@ -49,7 +49,7 @@ tags:
 - [[TestHTTPSecurity]] - `uses` [INFERRED]
 - [[TestModuleEnforcement]] - `uses` [INFERRED]
 - [[TestPIIBlockModeInPipeline]] - `uses` [INFERRED]
-- [[TestPIIDetection_2]] - `uses` [INFERRED]
+- [[TestPIIDetection]] - `uses` [INFERRED]
 - [[TestPIISanitizerPerformance]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
@@ -63,23 +63,25 @@ tags:
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `uses` [INFERRED]
-- [[client()_11]] - `uses` [INFERRED]
-- [[client()_12]] - `uses` [INFERRED]
+- [[client()_1]] - `uses` [INFERRED]
+- [[client()_2]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_1]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
+- [[sanitizer()]] - `uses` [INFERRED]
 - [[sanitizer()_1]] - `uses` [INFERRED]
 - [[sanitizer()_4]] - `uses` [INFERRED]
-- [[sanitizer()]] - `uses` [INFERRED]
+- [[sanitizer()_5]] - `uses` [INFERRED]
 - [[sanitizer()_2]] - `uses` [INFERRED]
 - [[sanitizer()_3]] - `uses` [INFERRED]
-- [[sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[sanitizer.py]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
+- [[test_block_credentials.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_disabled_config_not_blocked()]] - `uses` [INFERRED]
 - [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
@@ -102,4 +104,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/lifespanpy
