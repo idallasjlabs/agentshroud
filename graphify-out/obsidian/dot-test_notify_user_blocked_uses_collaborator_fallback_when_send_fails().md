@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Collaborator block notice should retry with deterministic unavailable fallback…]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_send()_11]] - `indirect_call` [INFERRED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[fake_send()_14]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

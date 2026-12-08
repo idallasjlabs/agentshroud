@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestClassify_2]] - `method` [EXTRACTED]
 - [[_job()]] - `calls` [EXTRACTED]
-- [[classify()_2]] - `calls` [INFERRED]
+- [[classify()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/classify

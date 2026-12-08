@@ -18,7 +18,7 @@ tags:
 - [[Trailing quote punctuation after a domain should still queue preflight.]] - `rationale_for` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[check_async()_7]] - `contains` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[check_async()_30]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response
