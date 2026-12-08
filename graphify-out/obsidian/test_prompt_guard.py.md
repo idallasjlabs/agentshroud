@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
-community: "Community 6"
+community: "PromptGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/PromptGuard
 ---
 
 # test_prompt_guard.py
@@ -21,8 +21,8 @@ tags:
 - [[Tests for PromptGuard security component]] - `rationale_for` [EXTRACTED]
 - [[ThreatAction]] - `imports` [EXTRACTED]
 - [[prompt_guard()_2]] - `contains` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_benign_message()]] - `contains` [EXTRACTED]
 - [[test_prompt_guard_init()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

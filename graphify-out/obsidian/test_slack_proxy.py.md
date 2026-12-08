@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "Community 44"
+community: "_make_proxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/_make_proxy
 ---
 
 # test_slack_proxy.py
@@ -21,8 +21,8 @@ tags:
 - [[TestWebhookReceiverSlackExtraction]] - `contains` [EXTRACTED]
 - [[Tests for SlackAPIProxy — outbound Slack API proxying through SecurityPipeline.]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `imports` [EXTRACTED]
-- [[_make_proxy()_1]] - `contains` [EXTRACTED]
+- [[_make_proxy()_3]] - `contains` [EXTRACTED]
 - [[_pass_result()]] - `contains` [EXTRACTED]
 - [[slack_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

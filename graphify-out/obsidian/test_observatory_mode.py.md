@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "Community 89"
+community: "test_observatory_mode.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/test_observatory_modepy
 ---
 
 # test_observatory_mode.py
 
 ## Connections
-- [[FastAPI_1]] - `imports_from` [EXTRACTED]
+- [[FastAPI_5]] - `imports_from` [EXTRACTED]
 - [[KillSwitchConfig]] - `imports` [EXTRACTED]
 - [[KillSwitchMonitor]] - `imports` [EXTRACTED]
 - [[ModeRequest]] - `imports` [EXTRACTED]
@@ -27,9 +27,9 @@ tags:
 - [[TestObservatoryModeAPI]] - `contains` [EXTRACTED]
 - [[TestSetMode]] - `contains` [EXTRACTED]
 - [[_make_app()]] - `contains` [EXTRACTED]
-- [[api.py_2]] - `imports_from` [EXTRACTED]
-- [[asyncio_55]] - `imports` [EXTRACTED]
-- [[client()_3]] - `contains` [EXTRACTED]
+- [[api.py]] - `imports_from` [EXTRACTED]
+- [[asyncio_13]] - `imports` [EXTRACTED]
+- [[client()_20]] - `contains` [EXTRACTED]
 - [[get_module_mode()]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[pipeline.py_1]] - `imports_from` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[reset_env_and_task()]] - `contains` [EXTRACTED]
 - [[set_mode()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

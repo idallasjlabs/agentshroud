@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "Community 93"
+community: "test_forward_stream.py"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/test_forward_streampy
 ---
 
 # test_sentences_from_deltas_single_delta_full_sentence()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_aiter()]] - `calls` [EXTRACTED]
 - [[_sentences_from_deltas()]] - `calls` [EXTRACTED]
-- [[asyncio_23]] - `references` [EXTRACTED]
+- [[asyncio_89]] - `references` [EXTRACTED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

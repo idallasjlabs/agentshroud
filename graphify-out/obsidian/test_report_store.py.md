@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_report_store.py"
 type: "code"
-community: "Community 1491"
+community: "test_report_store.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1491
+  - community/test_report_storepy
 ---
 
 # test_report_store.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ReportStore]] - `imports` [EXTRACTED]
 - [[TestAsyncSave]] - `contains` [EXTRACTED]
-- [[TestPersistence]] - `contains` [EXTRACTED]
+- [[TestPersistence_1]] - `contains` [EXTRACTED]
 - [[TestReportAPI]] - `contains` [EXTRACTED]
 - [[TestReviewHardening]] - `contains` [EXTRACTED]
 - [[TestSaveAndGet]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[report_store.py]] - `imports_from` [EXTRACTED]
 - [[store()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1491
+#graphify/code #graphify/EXTRACTED #community/test_report_storepy

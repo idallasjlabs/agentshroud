@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "Community 14"
+community: "AgentTarget"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/AgentTarget
 ---
 
 # test_shortcut_empty_content_rejected()
@@ -16,4 +16,4 @@ tags:
 - [[ForwardRequest]] - `calls` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

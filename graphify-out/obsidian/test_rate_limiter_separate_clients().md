@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "code"
-community: "Community 174"
+community: "test_dashboard.py"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/test_dashboardpy
 ---
 
 # test_rate_limiter_separate_clients()
@@ -16,4 +16,4 @@ tags:
 - [[Test rate limiter tracks clients separately]] - `rationale_for` [EXTRACTED]
 - [[test_auth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_174
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "Community 69"
+community: "HTTPConnectProxy"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/HTTPConnectProxy
 ---
 
 # test_non_connect_method_returns_405()
@@ -15,7 +15,7 @@ tags:
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[_MockWriter_1]] - `calls` [EXTRACTED]
 - [[_make_stream()_1]] - `calls` [EXTRACTED]
-- [[asyncio_81]] - `references` [EXTRACTED]
+- [[asyncio_76]] - `references` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

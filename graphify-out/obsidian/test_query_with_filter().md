@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "code"
-community: "Community 2"
+community: "test_ledger.py"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/test_ledgerpy
 ---
 
 # test_query_with_filter()
 
 ## Connections
 - [[Test ledger query with source filter]] - `rationale_for` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
+- [[asyncio_88]] - `references` [EXTRACTED]
 - [[test_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/test_ledgerpy
