@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[TestSendTelegramTruncation]] - `method` [EXTRACTED]
-- [[__enter__()_4]] - `contains` [EXTRACTED]
-- [[__exit__()_4]] - `contains` [EXTRACTED]
+- [[__enter__()_3]] - `contains` [EXTRACTED]
+- [[__exit__()_3]] - `contains` [EXTRACTED]
 - [[_fake_urlopen()_4]] - `indirect_call` [INFERRED]
-- [[asyncio_17]] - `references` [EXTRACTED]
-- [[read()_7]] - `contains` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
+- [[read()_8]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run_proxy

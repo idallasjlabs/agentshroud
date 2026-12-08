@@ -18,10 +18,10 @@ tags:
 - [[Unknown users should still receive pending notice on repeated start during…]] - `rationale_for` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_18]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_4]] - `indirect_call` [INFERRED]
-- [[fake_pending_notice()_2]] - `contains` [EXTRACTED]
-- [[fake_pending_notice()_1]] - `indirect_call` [INFERRED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_21]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
+- [[fake_pending_notice()_3]] - `contains` [EXTRACTED]
+- [[fake_pending_notice()_2]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "EdgeCallPipeline"
+community: "EnhancedApprovalQueue"
 location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/EnhancedApprovalQueue
 ---
 
 # .test_unknown_request_and_garbage()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCallback]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
