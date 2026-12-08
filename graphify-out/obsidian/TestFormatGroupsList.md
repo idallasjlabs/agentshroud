@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "Community 13"
+community: "TeamsConfig"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/TeamsConfig
 ---
 
 # TestFormatGroupsList
 
 ## Connections
-- [[.test_member_sees_group()]] - `method` [EXTRACTED]
-- [[.test_no_groups_for_unknown_user()]] - `method` [EXTRACTED]
+- [[dot-test_member_sees_group()]] - `method` [EXTRACTED]
+- [[dot-test_no_groups_for_unknown_user()]] - `method` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

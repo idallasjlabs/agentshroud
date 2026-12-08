@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 1742"
+community: "asyncio"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1742
+  - community/asyncio
 ---
 
 # TestE2E05CanaryTripwire
 
 ## Connections
-- [[.test_canary_token_triggers_block()]] - `method` [EXTRACTED]
-- [[.test_clean_response_not_blocked()]] - `method` [EXTRACTED]
+- [[dot-test_canary_token_triggers_block()]] - `method` [EXTRACTED]
+- [[dot-test_clean_response_not_blocked()]] - `method` [EXTRACTED]
 - [[E2E-05 Canary tokens in responses trigger full block.]] - `rationale_for` [EXTRACTED]
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1742
+#graphify/code #graphify/EXTRACTED #community/asyncio

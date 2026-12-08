@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 47"
+community: "soc/models.py"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/soc/modelspy
 ---
 
 # TestMapSeverity
 
 ## Connections
-- [[.test_severity_enum_passthrough()]] - `method` [EXTRACTED]
-- [[.test_string_mapping()]] - `method` [EXTRACTED]
-- [[Severity]] - `uses` [INFERRED]
+- [[dot-test_severity_enum_passthrough()]] - `method` [EXTRACTED]
+- [[dot-test_string_mapping()]] - `method` [EXTRACTED]
+- [[Severity_1]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

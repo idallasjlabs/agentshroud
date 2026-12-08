@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "Community 131"
+community: "TestInjectionNewline"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/TestInjectionNewline
 ---
 
 # TestInjectionNewline
 
 ## Connections
-- [[.test_validate_auto_approve_exact_only()]] - `method` [EXTRACTED]
-- [[.test_validate_command_backslash_n_injection()]] - `method` [EXTRACTED]
-- [[.test_validate_command_carriage_return_injection()]] - `method` [EXTRACTED]
-- [[.test_validate_command_dollar_brace_injection()]] - `method` [EXTRACTED]
-- [[.test_validate_command_dollar_var_injection()]] - `method` [EXTRACTED]
-- [[.test_validate_command_newline_injection()]] - `method` [EXTRACTED]
+- [[dot-test_validate_auto_approve_exact_only()]] - `method` [EXTRACTED]
+- [[dot-test_validate_command_backslash_n_injection()]] - `method` [EXTRACTED]
+- [[dot-test_validate_command_carriage_return_injection()]] - `method` [EXTRACTED]
+- [[dot-test_validate_command_dollar_brace_injection()]] - `method` [EXTRACTED]
+- [[dot-test_validate_command_dollar_var_injection()]] - `method` [EXTRACTED]
+- [[dot-test_validate_command_newline_injection()]] - `method` [EXTRACTED]
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[Test newline-based injection attempts (Finding 11)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/TestInjectionNewline

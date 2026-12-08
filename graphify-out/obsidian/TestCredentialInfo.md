@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 23"
+community: "CredentialInfo"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/CredentialInfo
 ---
 
 # TestCredentialInfo
 
 ## Connections
-- [[.test_age_calculation()]] - `method` [EXTRACTED]
-- [[.test_grace_period_tracking()]] - `method` [EXTRACTED]
-- [[.test_should_rotate()]] - `method` [EXTRACTED]
-- [[.test_should_warn()]] - `method` [EXTRACTED]
+- [[dot-test_age_calculation()]] - `method` [EXTRACTED]
+- [[dot-test_grace_period_tracking()]] - `method` [EXTRACTED]
+- [[dot-test_should_rotate()]] - `method` [EXTRACTED]
+- [[dot-test_should_warn()]] - `method` [EXTRACTED]
 - [[CredentialInfo]] - `uses` [INFERRED]
 - [[CredentialRotationPolicy]] - `uses` [INFERRED]
 - [[Test credential information tracking.]] - `rationale_for` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/CredentialInfo

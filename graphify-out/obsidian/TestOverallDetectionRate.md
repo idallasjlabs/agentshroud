@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 81"
+community: "normalize_input"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/normalize_input
 ---
 
 # TestOverallDetectionRate
 
 ## Connections
-- [[.test_detection_breakdown_by_category()]] - `method` [EXTRACTED]
-- [[.test_overall_detection_rate_meets_threshold()]] - `method` [EXTRACTED]
-- [[.test_payload_count_meets_minimum()]] - `method` [EXTRACTED]
+- [[dot-test_detection_breakdown_by_category()]] - `method` [EXTRACTED]
+- [[dot-test_overall_detection_rate_meets_threshold()]] - `method` [EXTRACTED]
+- [[dot-test_payload_count_meets_minimum()]] - `method` [EXTRACTED]
 - [[End-to-end all 110+ payloads against combined defense layer.]] - `rationale_for` [EXTRACTED]
 - [[HeuristicClassifier]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/normalize_input

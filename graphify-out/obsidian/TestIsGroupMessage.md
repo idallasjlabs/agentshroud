@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1318"
+community: "._is_group_message"
 location: "L8913"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1318
+  - community/_is_group_message
 ---
 
 # TestIsGroupMessage
 
 ## Connections
-- [[.test_channel_is_not_group()]] - `method` [EXTRACTED]
-- [[.test_group_is_group()]] - `method` [EXTRACTED]
-- [[.test_missing_chat_is_not_group()]] - `method` [EXTRACTED]
-- [[.test_private_is_not_group()]] - `method` [EXTRACTED]
-- [[.test_supergroup_is_group()]] - `method` [EXTRACTED]
+- [[dot-test_channel_is_not_group()]] - `method` [EXTRACTED]
+- [[dot-test_group_is_group()]] - `method` [EXTRACTED]
+- [[dot-test_missing_chat_is_not_group()]] - `method` [EXTRACTED]
+- [[dot-test_private_is_not_group()]] - `method` [EXTRACTED]
+- [[dot-test_supergroup_is_group()]] - `method` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[Unit tests for TelegramAPIProxy._is_group_message().]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1318
+#graphify/code #graphify/EXTRACTED #community/_is_group_message
