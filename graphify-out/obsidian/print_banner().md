@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/chat_console.py"
 type: "code"
-community: "Community 1129"
+community: "chat_console.py"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1129
+  - community/chat_consolepy
 ---
 
 # print_banner()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Display chat console banner]] - `rationale_for` [EXTRACTED]
 - [[chat_console.py]] - `contains` [EXTRACTED]
-- [[main()_4]] - `calls` [EXTRACTED]
+- [[main()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1129
+#graphify/code #graphify/EXTRACTED #community/chat_consolepy

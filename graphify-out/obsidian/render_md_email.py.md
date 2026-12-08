@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/render_md_email.py"
 type: "code"
-community: "Community 1294"
+community: "render_md_email.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1294
+  - community/render_md_emailpy
 ---
 
 # render_md_email.py
@@ -16,7 +16,7 @@ tags:
 - [[_esc()]] - `contains` [EXTRACTED]
 - [[_inline()]] - `contains` [EXTRACTED]
 - [[_render_table()]] - `contains` [EXTRACTED]
-- [[main()_8]] - `contains` [EXTRACTED]
+- [[main()_11]] - `contains` [EXTRACTED]
 - [[render()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1294
+#graphify/code #graphify/EXTRACTED #community/render_md_emailpy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 68"
-location: "L143"
+community: "._fake_aiohttp"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/_fake_aiohttp
 ---
 
 # post()
 
 ## Connections
-- [[.test_get_wss_url_raises_on_api_error()]] - `contains` [EXTRACTED]
+- [[dot-_fake_aiohttp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/_fake_aiohttp

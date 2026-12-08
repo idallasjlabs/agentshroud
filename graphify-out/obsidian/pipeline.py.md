@@ -1,19 +1,19 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/pipeline.py.md"
 type: "document"
-community: "Community 307"
+community: "Architecture Overview.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Architecture_Overviewmd
 ---
 
 # pipeline.py.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[Data Flow]] - `references` [EXTRACTED]
 - [[pipeline.py — Security Pipeline]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

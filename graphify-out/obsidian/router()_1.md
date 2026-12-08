@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_router_openai_translation.py"
+source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 2"
-location: "L25"
+community: "AgentTarget"
+location: "L27"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_2
+  - graphify/EXTRACTED
+  - community/AgentTarget
 ---
 
 # router()
 
 ## Connections
+- [[Create a router instance for testing]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_104]] - `references` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
+- [[fixture_62]] - `references` [EXTRACTED]
+- [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

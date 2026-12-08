@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_group_rbac.py"
+source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "Community 5"
-location: "L79"
+community: "test_shared_memory.py"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/test_shared_memorypy
 ---
 
 # rbac()
 
 ## Connections
 - [[RBACConfig]] - `uses` [INFERRED]
-- [[fixture_86]] - `references` [EXTRACTED]
-- [[test_group_rbac.py]] - `contains` [EXTRACTED]
+- [[TeamsConfig]] - `uses` [INFERRED]
+- [[fixture_128]] - `references` [EXTRACTED]
+- [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/test_shared_memorypy

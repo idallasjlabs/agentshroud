@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/restart.sh"
 type: "code"
-community: "Community 2167"
+community: "restart.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2167
+  - community/restartsh
 ---
 
 # restart.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[restart.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2167
+#graphify/code #graphify/EXTRACTED #community/restartsh

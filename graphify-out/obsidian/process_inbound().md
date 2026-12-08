@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
-location: "L277"
+community: "BlockingPipeline"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/BlockingPipeline
 ---
 
 # process_inbound()
 
 ## Connections
-- [[.test_pipeline_error_fails_closed_for_non_owner()]] - `contains` [EXTRACTED]
+- [[dot-test_pipeline_not_called_without_text()]] - `contains` [EXTRACTED]
+- [[FakePipelineResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/BlockingPipeline

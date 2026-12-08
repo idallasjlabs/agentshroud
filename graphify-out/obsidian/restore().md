@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/options.js"
 type: "code"
-community: "Community 605"
+community: "background.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_605
+  - community/backgroundjs
 ---
 
 # restore()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[options.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_605
+#graphify/code #graphify/INFERRED #community/backgroundjs

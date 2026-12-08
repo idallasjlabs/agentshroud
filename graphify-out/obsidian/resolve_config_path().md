@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "lifespan.py"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/lifespanpy
 ---
 
 # resolve_config_path()
 
 ## Connections
-- [[Path_11]] - `references` [EXTRACTED]
+- [[Path]] - `references` [EXTRACTED]
 - [[Resolve the config file path using the same search order as load_config().…]] - `rationale_for` [EXTRACTED]
 - [[_ensure_agentshroud_config_resolvable()]] - `calls` [EXTRACTED]
 - [[conftest.py]] - `imports` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
 - [[test_resolve_config_path_explicit_and_env()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

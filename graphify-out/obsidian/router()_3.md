@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_router_streaming.py"
+source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "Community 2"
-location: "L23"
+community: "ApprovalRequest"
+location: "L52"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_2
+  - graphify/EXTRACTED
+  - community/ApprovalRequest
 ---
 
 # router()
 
 ## Connections
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_106]] - `references` [EXTRACTED]
-- [[test_router_streaming.py]] - `contains` [EXTRACTED]
+- [[GroupApprovalRouter]] - `uses` [INFERRED]
+- [[GroupApprovalRouter wired with a mock Telegram send function.]] - `rationale_for` [EXTRACTED]
+- [[fixture_134]] - `references` [EXTRACTED]
+- [[test_group_approval_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

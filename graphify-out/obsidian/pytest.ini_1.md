@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/pytest.ini.md"
 type: "document"
-community: "Community 1310"
+community: "pytest.ini"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/pytestini
 ---
 
 # pytest.ini
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[Contents]] - `contains` [EXTRACTED]
 - [[Coverage Requirements]] - `contains` [EXTRACTED]
-- [[Purpose_74]] - `contains` [EXTRACTED]
-- [[Related Notes_36]] - `contains` [EXTRACTED]
+- [[Purpose_20]] - `contains` [EXTRACTED]
+- [[Related Notes_24]] - `contains` [EXTRACTED]
 - [[Test Execution]] - `contains` [EXTRACTED]
 - [[Test Locations]] - `contains` [EXTRACTED]
 - [[Why `tmppytest_cache`]] - `contains` [EXTRACTED]
 - [[pytest.ini]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1310
+#graphify/document #graphify/EXTRACTED #community/pytestini

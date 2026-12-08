@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 159"
+community: "rotate_credential"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/rotate_credential
 ---
 
 # post
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[rotate_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/rotate_credential

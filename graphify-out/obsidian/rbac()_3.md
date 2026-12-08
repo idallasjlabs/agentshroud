@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_shared_memory.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 31"
-location: "L65"
+community: "RBACConfig"
+location: "L41"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_31
+  - graphify/EXTRACTED
+  - community/RBACConfig
 ---
 
 # rbac()
 
 ## Connections
-- [[RBACConfig]] - `uses` [INFERRED]
-- [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_68]] - `references` [EXTRACTED]
-- [[test_shared_memory.py]] - `contains` [EXTRACTED]
+- [[_make_rbac()]] - `calls` [EXTRACTED]
+- [[fixture_111]] - `references` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

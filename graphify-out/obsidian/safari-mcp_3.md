@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/mcp.json"
 type: "code"
-community: "Community 523"
+community: ".omp/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_523
+  - community/omp/mcpjson
 ---
 
 # safari-mcp
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[safari_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_523
+#graphify/code #graphify/EXTRACTED #community/omp/mcpjson

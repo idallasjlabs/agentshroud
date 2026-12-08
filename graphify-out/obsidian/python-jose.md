@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/python-jose.md"
 type: "document"
-community: "Community 1391"
+community: "python-jose"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1391
+  - community/python-jose
 ---
 
 # python-jose.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[python-jose_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1391
+#graphify/document #graphify/EXTRACTED #community/python-jose

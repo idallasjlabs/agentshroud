@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 670"
-location: "L7836"
+community: "test_http_proxy_coverage.py"
+location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_670
+  - community/test_http_proxy_coveragepy
 ---
 
 # read()
 
 ## Connections
-- [[fake_urlopen()_20]] - `contains` [EXTRACTED]
+- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_670
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

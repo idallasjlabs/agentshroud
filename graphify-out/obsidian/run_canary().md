@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "code"
-community: "Community 17"
+community: "lifespan"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/lifespan
 ---
 
 # run_canary()
@@ -15,7 +15,7 @@ tags:
 - [[CanaryCheck]] - `calls` [EXTRACTED]
 - [[CanaryResult_2]] - `calls` [EXTRACTED]
 - [[Run the canary verification system. Args pipeline SecurityPipeline instance…]] - `rationale_for` [EXTRACTED]
-- [[canary.py_2]] - `contains` [EXTRACTED]
+- [[canary.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `indirect_call` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[test_canary_with_unhealthy_forwarder()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/lifespan

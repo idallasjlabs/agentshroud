@@ -1,22 +1,22 @@
 ---
 source_file: "docs/vault/02 - Modules/Other/port_manager.py.md"
 type: "document"
-community: "Community 1386"
+community: "port_manager.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1386
+  - community/port_managerpy
 ---
 
 # port_manager.py
 
 ## Connections
 - [[Default Ports]] - `contains` [EXTRACTED]
-- [[Environment Variables_12]] - `contains` [EXTRACTED]
+- [[Environment Variables_2]] - `contains` [EXTRACTED]
 - [[Key Class `PortManager`]] - `contains` [EXTRACTED]
-- [[Purpose_77]] - `contains` [EXTRACTED]
-- [[Related Notes_42]] - `contains` [EXTRACTED]
+- [[Purpose_24]] - `contains` [EXTRACTED]
+- [[Related Notes_32]] - `contains` [EXTRACTED]
 - [[port_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1386
+#graphify/document #graphify/EXTRACTED #community/port_managerpy
