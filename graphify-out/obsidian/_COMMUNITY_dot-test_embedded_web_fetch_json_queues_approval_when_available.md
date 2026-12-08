@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_embedded_web_fetch_json_queues_approval_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Embedded web_fetch JSON should still queue interactive egress approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_36]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_5]]
+- 1 edge to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
 - [[dot-test_embedded_web_fetch_json_queues_approval_when_available()]] - degree 5, connects to 3 communities

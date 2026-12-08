@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # TestToolChainAnalyzer
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[dot-test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
@@ -14,10 +14,9 @@ members: 42
 - [[dot-test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[dot-test_edge_cases()_4]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[dot-test_initialization()_5]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[dot-test_initialization()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[dot-test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
@@ -37,7 +36,6 @@ members: 42
 - [[Test detection of rapid file enumeration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test detection of read → HTTP exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test detection of read → message exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test edge cases and error conditions._2]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test getting global statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
@@ -47,9 +45,7 @@ members: 42
 - [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[failing_callback()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[working_callback()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestToolChainAnalyzer]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,6 +57,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
 - 3 edges to [[_COMMUNITY_ToolChainAnalyzer]]
+- 1 edge to [[_COMMUNITY_dot-test_edge_cases]]
 
 ## Top bridge nodes
-- [[TestToolChainAnalyzer_1]] - degree 27, connects to 2 communities
+- [[TestToolChainAnalyzer]] - degree 27, connects to 3 communities

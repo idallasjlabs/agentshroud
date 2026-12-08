@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Cooldown dedupe must not suppress approvals when schemeport risk changes.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_39]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_5]]
+- 1 edge to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
 - [[dot-test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped()]] - degree 5, connects to 3 communities

@@ -42,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_GatewayEmailService]]
 - 1 edge to [[_COMMUNITY__run_asgi]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
 - 1 edge to [[_COMMUNITY_test_dns_canvas_coverage.py]]
 
 ## Top bridge nodes

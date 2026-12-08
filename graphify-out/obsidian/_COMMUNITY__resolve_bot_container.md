@@ -24,10 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY__engine]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 2 edges to [[_COMMUNITY_test_web_api_coverage.py]]
+- 2 edges to [[_COMMUNITY_RuntimeConfig]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[_resolve_bot_container()]] - degree 9, connects to 3 communities
+- [[_resolve_bot_container()]] - degree 9, connects to 4 communities
 - [[TestResolveBotContainer]] - degree 5, connects to 1 community

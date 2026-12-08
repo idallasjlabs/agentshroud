@@ -1,11 +1,11 @@
 ---
 type: community
-members: 61
+members: 59
 ---
 
 # ._filter_outbound
 
-**Members:** 61 nodes
+**Members:** 59 nodes
 
 ## Members
 - [[dot-_apply_outbound_model_error_rewrites()]] - code - gateway/proxy/telegram_proxy.py
@@ -13,11 +13,10 @@ members: 61
 - [[dot-_collaborator_safe_notice()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_escape_pii_placeholders()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_extract_embedded_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_filter_outbound()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_filter_outbound()_1]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_filter_outbound_multipart()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_handle_outbound_tool_calls()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_html_tags_balanced()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_is_owner_chat()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_multipart_boundary()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_multipart_get_field()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_multipart_replace_field()]] - code - gateway/proxy/telegram_proxy.py
@@ -39,7 +38,7 @@ members: 61
 - [[dot-test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_resolve_text_field_prefers_first_non_empty_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Activate per-chat cascade window to prevent streaming-fragment leak-through.…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Any_5]] - code
+- [[Any_88]] - code
 - [[Collaborator-safe notices must use the canonical protected header format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Concise collaborator-safe reason text without internal leakage.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Core outbound security scan shared by JSON, form, and multipart branches. Runs…]] - rationale - gateway/proxy/telegram_proxy.py
@@ -60,7 +59,6 @@ members: 61
 - [[Result of the shared outbound text security scan. processed a scan path…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return True only when every Telegram-supported HTML open tag has a matching…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return True when chat_id belongs to the configured owner. Handles both real…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Rewrite raw modelruntime error texts to actionable user-facing messages. Pure…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Strip optional markdown json fences around model output.]] - rationale - gateway/proxy/telegram_proxy.py
@@ -79,19 +77,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 36 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 11 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 7 edges to [[_COMMUNITY_normalize_input]]
 - 7 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 4 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 3 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 - 1 edge to [[_COMMUNITY_dot-_is_valid_domain_name]]
+- 1 edge to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
 
 ## Top bridge nodes
 - [[dot-_trigger_web_fetch_approval()]] - degree 9, connects to 5 communities
-- [[dot-_filter_outbound()]] - degree 19, connects to 4 communities
+- [[dot-_filter_outbound()_1]] - degree 19, connects to 4 communities
 - [[dot-_collaborator_safe_notice()]] - degree 18, connects to 3 communities
 - [[dot-_filter_outbound_multipart()]] - degree 12, connects to 3 communities
 - [[dot-_trigger_web_search_log()]] - degree 6, connects to 3 communities

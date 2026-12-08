@@ -11,7 +11,7 @@ members: 25
 - [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - document - .github/agents/i-eightd.agent.md
 - [[Agent Interaction Protocol_5]] - document - .github/agents/i-eightd.agent.md
 - [[Architecture Context_5]] - document - .github/agents/i-eightd.agent.md
-- [[Critical Rules_16]] - document - .github/agents/i-eightd.agent.md
+- [[Critical Rules_6]] - document - .github/agents/i-eightd.agent.md
 - [[D0 — Planning & Scoping_5]] - document - .github/agents/i-eightd.agent.md
 - [[D1 — Team & Expertise Identification_5]] - document - .github/agents/i-eightd.agent.md
 - [[D2 — Problem Description (Data Collection & Characterization)_5]] - document - .github/agents/i-eightd.agent.md
@@ -23,9 +23,9 @@ members: 25
 - [[D8 — Documentation & Recognition_5]] - document - .github/agents/i-eightd.agent.md
 - [[How to Collaborate with the AWS Agent_5]] - document - .github/agents/i-eightd.agent.md
 - [[How to Interact with the Human Investigator_5]] - document - .github/agents/i-eightd.agent.md
-- [[Input Requirements_59]] - document - .github/agents/i-eightd.agent.md
+- [[Input Requirements_54]] - document - .github/agents/i-eightd.agent.md
 - [[Learning System and XML Configuration Parsing_3]] - document - .github/agents/i-eightd.agent.md
-- [[Overview_24]] - document - .github/agents/i-eightd.agent.md
+- [[Overview_34]] - document - .github/agents/i-eightd.agent.md
 - [[Step 1 Collect the Error Event Data_5]] - document - .github/agents/i-eightd.agent.md
 - [[Step 2 Collect ALL Data in the Time Window_5]] - document - .github/agents/i-eightd.agent.md
 - [[Step 3 Collect Alarms and Events_5]] - document - .github/agents/i-eightd.agent.md

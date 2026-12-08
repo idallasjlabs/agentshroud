@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_raw_web_fetch_json_filename_reference_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Filename-like references must not be interpreted as egress domains.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_43]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_8]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_5]]
+- 1 edge to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
 - [[dot-test_raw_web_fetch_json_filename_reference_does_not_queue_approval()]] - degree 5, connects to 3 communities

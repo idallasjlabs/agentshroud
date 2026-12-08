@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-cd]] - document - .cursor/agents/i-cd.md
-- [[Skill cd_3]] - document - .cursor/agents/i-cd.md
+- [[Skill cd_4]] - document - .cursor/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 

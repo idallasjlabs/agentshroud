@@ -55,7 +55,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 12 edges to [[_COMMUNITY__make_sanitizer]]
-- 12 edges to [[_COMMUNITY_asyncio_5]]
+- 12 edges to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
 - [[dot-test_proxy_request_allows_delayed_starting_then_online_sequence()]] - degree 6, connects to 3 communities

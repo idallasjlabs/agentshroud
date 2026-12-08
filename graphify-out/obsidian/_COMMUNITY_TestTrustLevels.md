@@ -12,7 +12,7 @@ members: 5
 - [[dot-test_clamp_low()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_default_trust_is_1()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_set_and_get()]] - code - gateway/tests/test_mcp_permissions.py
-- [[TestTrustLevels]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestTrustLevels_1]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
-- [[TestTrustLevels]] - degree 5, connects to 1 community
+- [[TestTrustLevels_1]] - degree 5, connects to 1 community

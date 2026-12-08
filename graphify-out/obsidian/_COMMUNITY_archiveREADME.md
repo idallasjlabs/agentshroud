@@ -22,13 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Control UI Connection Guide]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Analysis & Hardening]]
+- 1 edge to [[_COMMUNITY_Session Summary - February 14, 2026]]
 - 1 edge to [[_COMMUNITY_One Shroud Over Every Wire A Story About Trust, Isolation, and AI Assistants]]
+- 1 edge to [[_COMMUNITY_AgentShroud Control UI Connection Guide]]
 - 1 edge to [[_COMMUNITY_Future Features & Roadmap]]
 - 1 edge to [[_COMMUNITY_AgentShroud Documentation_1]]
 - 1 edge to [[_COMMUNITY_docsREADME]]
-- 1 edge to [[_COMMUNITY_Session Summary - February 14, 2026]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Analysis & Hardening]]
 
 ## Top bridge nodes
 - [[archiveREADME]] - degree 7, connects to 3 communities

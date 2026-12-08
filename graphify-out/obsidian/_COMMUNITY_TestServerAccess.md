@@ -14,7 +14,7 @@ members: 8
 - [[dot-test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
-- [[dot-test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_permissions.py
 - [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)

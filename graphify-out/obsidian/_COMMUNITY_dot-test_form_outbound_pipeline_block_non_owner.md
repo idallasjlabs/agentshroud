@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[dot-test_form_outbound_pipeline_block_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Pipeline-blocked form payloads to non-owners must be replaced with a safe…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_13]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_2]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +20,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
+- 1 edge to [[_COMMUNITY_BlockingPipeline]]
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_5]]
+- 1 edge to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
 - [[dot-test_form_outbound_pipeline_block_non_owner()]] - degree 6, connects to 4 communities

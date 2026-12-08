@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-scrum]] - document - .cursor/agents/i-scrum.md
-- [[Skill scrum_3]] - document - .cursor/agents/i-scrum.md
+- [[Skill scrum_2]] - document - .cursor/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

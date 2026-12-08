@@ -1,91 +1,94 @@
 ---
 type: community
-members: 78
+members: 81
 ---
 
 # _make_proxy
 
-**Members:** 78 nodes
+**Members:** 81 nodes
 
 ## Members
-- [[dot-block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[dot-filter_xml_blocks()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[dot-sanitize()_3]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[Anthropic-format tool_use response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Cloud mode Anthropic tool_use responses are unmodified (baseline parity).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Exception during secondary dispatch increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Full round-trip each model ref is normalized and dispatched to the correct…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Hermes sends OpenAI-compat requests; local qwen3 model routes to LM Studio.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Hermes's dashboard chat streams, so the streaming path must apply the shim too.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[If no secondary is configured and primary hits OOM, 503 is returned.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[In cloud mode, Hermes Claude model routes to Anthropic endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[OOM (503 backend_unavailable from primary local) triggers secondary local…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[OpenAI-format tool_calls response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Secondary failover for Anthropic-format (v1messages) path translates and…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Secondary model returning non-200 increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[The shim must not leak onto backends that accept these fields (LM Studio).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Unknown path (not v1messages, not is_openai) returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[When AGENTSHROUD_LOCAL_FAILOVER_ON_OOM=0, OOM passes through without retry.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_FakeSanitizer_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_anthropic_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_anthropic_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_7]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_8]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_9]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_10]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_11]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_12]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_13]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_14]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_15]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_16]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_17]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_18]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_19]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_20]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_21]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_22]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_23]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_24]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_25]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_model strips the provider prefix for a Fieldflare ref, same as it…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_secondary_model reads AGENTSHROUD_LOCAL_SECONDARY_MODEL_REF.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_secondary_model returns None if env var is unset.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_make_proxy()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_openai_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_openai_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[asyncio_83]] - code
-- [[deepseek-r1 is routed to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[failover_local_secondary_succeeded stat increments on successful secondary…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[mlx-communitydeepseek-r1 full ID routes to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[ollama prefix is stripped during proxy_messages dispatch and normalization…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[p99 timeout (TimeoutError on primary local) triggers secondary local model.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[parametrize_28]] - code
-- [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_deepseek_r1_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_model_reads_fieldflare_ref()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_secondary_model_reads_env()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_secondary_model_returns_none_when_unset()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_openai_path_local_model_routed_correctly()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_mode_openai_tool_call_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_failover_disabled_does_not_retry()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_no_secondary_falls_through_to_503()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_p99_timeout_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_anthropic_path()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_exception_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_secondary_non_200_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_unknown_path_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_mlx_community_deepseek_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_model_ref_round_trip()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_non_fieldflare_local_route_keeps_fields()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_stats_local_secondary_failover_succeeded_incremented()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[dot-test_attachments_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_blocks_scanned_even_when_text_present()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_chat_postmessage_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_chat_update_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_connections_open_missing_url_passthrough()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_connections_open_rewrites_url()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_connections_open_skips_content_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_connections_open_slack_error_passthrough()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_consume_relay_token_one_time()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_consume_relay_token_unknown()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_each_reconnect_issues_unique_token()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_event_without_user_ignored()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_file_upload_initial_comment_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_get_stats_returns_counters()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_is_owner_channel_empty_owner_uid_always_false()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_is_owner_channel_matches_owner_uid()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_is_owner_channel_no_match_for_other()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_message_event_records_activity()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_message_preview_truncated_to_80_chars()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_no_bot_token_returns_error()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_no_tracker_does_not_raise()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_message_event_ignored()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_message_method_not_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_owner_clean_message_passes()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_owner_high_risk_leakage_blocked_before_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_owner_info_filter_redaction_blocks()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_owner_pipeline_exception_fail_closed()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_non_owner_tailscale_hostname_blocked()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_outbound_blocked_returns_error()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_owner_channel_uses_full_trust()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_owner_pipeline_exception_fail_open()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_post_ephemeral_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_sanitized_text_replaces_original()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_structured_field_sanitization_blocks_delivery()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_system_notification_skips_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_text_sanitization_still_applied()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_tracker_error_does_not_propagate()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_urlencoded_body_parsed()]] - code - gateway/tests/test_slack_proxy.py
+- [[A secret hidden in blocks must be caught even if `text` is benign.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Create a SlackAPIProxy with test credentials and no real IO.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Each call to apps.connections.open issues a distinct relay token.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[If the pipeline wants to redact inside blocks JSON, delivery is blocked…]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Legacy attachments are scanned for leaked content.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel Tailscale hostname triggers leakage pre-check → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel clean message with no leakage passes through.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel high-risk leakage detected before pipeline → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel pipeline exception → blocked (fail-closed).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel pipeline passes but info_filter_redaction_count  0 →…]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Owner channel pipeline called with user_trust_level=FULL, message forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Owner channel pipeline exception → logged but message still forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[P0 security Slack outbound must differentiate owner vs collaborator channels.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Plain-text sanitization keeps working (redacted text forwarded).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[TestHandleEvent]] - code - gateway/tests/test_slack_proxy.py
+- [[TestMultiFieldOutboundScanning]] - code - gateway/tests/test_slack_proxy.py
+- [[TestOwnerChannelFiltering]] - code - gateway/tests/test_slack_proxy.py
+- [[TestProxyOutbound]] - code - gateway/tests/test_slack_proxy.py
+- [[TestSocketModeRelay]] - code - gateway/tests/test_slack_proxy.py
+- [[Tests for SlackAPIProxy — outbound Slack API proxying through SecurityPipeline.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Tests for SlackAPIProxy.handle_event() — inbound Socket Mode event processing.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[_make_proxy()_3]] - code - gateway/tests/test_slack_proxy.py
+- [[_pass_result()]] - code - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open Slack error response returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open pipeline is NOT invoked (not a message method).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open real WSS URL is stored and relay URL returned.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open response without url field returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[asyncio_56]] - code
+- [[blocksattachments and upload text must be scanned, not just `text`. Regression…]] - rationale - gateway/tests/test_slack_proxy.py
+- [[chat.postEphemeral text goes through the pipeline like postMessage.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[consume_relay_token returns None for unknown tokens.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[consume_relay_token returns the URL once then None.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[files.upload initial_commenttitle text is scanned.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event ignores message events with no user field.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event ignores non-message event types.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event is a no-op and does not raise when tracker is None.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event records inbound activity for message events.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event swallows tracker exceptions (non-fatal).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event truncates message_preview to 80 characters.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[scan()]] - code - gateway/tests/test_slack_proxy.py
+- [[scan()_1]] - code - gateway/tests/test_slack_proxy.py
+- [[scan()_2]] - code - gateway/tests/test_slack_proxy.py
+- [[test_slack_proxy.py]] - code - gateway/tests/test_slack_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,13 +98,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_LLMProxy]]
-- 4 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
-- 1 edge to [[_COMMUNITY__FakeStreamResponse]]
+- 26 edges to [[_COMMUNITY_AsyncMock]]
+- 3 edges to [[_COMMUNITY_SlackAPIProxy]]
+- 2 edges to [[_COMMUNITY_WebhookReceiver]]
+- 1 edge to [[_COMMUNITY_dot-test_events_api_envelope_dispatches_handle_event]]
 
 ## Top bridge nodes
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 6, connects to 3 communities
-- [[test_local_oom_triggers_secondary_failover()]] - degree 8, connects to 2 communities
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - degree 7, connects to 2 communities
-- [[test_non_fieldflare_local_route_keeps_fields()]] - degree 7, connects to 2 communities
-- [[_make_proxy()_4]] - degree 27, connects to 1 community
+- [[test_slack_proxy.py]] - degree 12, connects to 3 communities
+- [[_make_proxy()_3]] - degree 35, connects to 1 community
+- [[TestHandleEvent]] - degree 9, connects to 1 community
+- [[dot-test_attachments_scanned()]] - degree 7, connects to 1 community
+- [[dot-test_structured_field_sanitization_blocks_delivery()]] - degree 7, connects to 1 community

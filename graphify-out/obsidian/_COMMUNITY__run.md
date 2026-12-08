@@ -16,17 +16,17 @@ members: 21
 - [[dot-test_pulse_off_passes()]] - code - gateway/tests/test_update_conduit_push.py
 - [[dot-test_pulse_switched_on_is_a_failure()]] - code - gateway/tests/test_update_conduit_push.py
 - [[dot-test_root_owned_install_is_handed_to_hermes_before_installing()]] - code - gateway/tests/test_update_conduit_push.py
-- [[dot-test_script_is_executable_in_git()]] - code - gateway/tests/test_update_conduit_push.py
+- [[dot-test_script_is_executable_in_git()_1]] - code - gateway/tests/test_update_conduit_push.py
 - [[dot-test_upgrades_to_the_pin_and_reports_from_to()]] - code - gateway/tests/test_update_conduit_push.py
 - [[dot-test_versions_env_pins_conduit_push_to_a_full_sha()]] - code - gateway/tests/test_update_conduit_push.py
-- [[Path_2]] - code
+- [[Path_61]] - code
 - [[TestPinIsValidated]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestProvesTheOutcome]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestRepoPin]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestUpgrade]] - code - gateway/tests/test_update_conduit_push.py
-- [[_run()]] - code - gateway/tests/test_update_conduit_push.py
+- [[_run()_9]] - code - gateway/tests/test_update_conduit_push.py
 - [[_versions_file()]] - code - gateway/tests/test_update_conduit_push.py
-- [[parametrize]] - code
+- [[parametrize_28]] - code
 - [[scriptsupdate-conduit-push.sh — pinned installer for Hermes's conduit_push…]] - rationale - gateway/tests/test_update_conduit_push.py
 - [[test_update_conduit_push.py]] - code - gateway/tests/test_update_conduit_push.py
 

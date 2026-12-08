@@ -9,9 +9,9 @@ members: 9
 
 ## Members
 - [[dot-_scan_for_canary()]] - code - gateway/security/output_canary.py
-- [[dot-check_response()_1]] - code - gateway/security/output_canary.py
+- [[dot-check_response()]] - code - gateway/security/output_canary.py
 - [[dot-get_status()]] - code - gateway/security/output_canary.py
-- [[Any_16]] - code
+- [[Any_13]] - code
 - [[CanaryResult]] - code - gateway/security/output_canary.py
 - [[Check if response contains the session's canary (prompt leakage detected).…]] - rationale - gateway/security/output_canary.py
 - [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
@@ -32,5 +32,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[dot-_scan_for_canary()]] - degree 5, connects to 1 community
 - [[CanaryResult]] - degree 4, connects to 1 community
-- [[dot-check_response()_1]] - degree 4, connects to 1 community
+- [[dot-check_response()]] - degree 4, connects to 1 community
 - [[dot-get_status()]] - degree 3, connects to 1 community

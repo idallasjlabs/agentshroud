@@ -11,7 +11,7 @@ members: 6
 - [[dot-filter()]] - code - gateway/ingest_api/lifespan.py
 - [[dot-test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
 - [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
-- [[LogRecord]] - code
+- [[LogRecord_1]] - code
 - [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
 - [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
 
@@ -23,10 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_test_config_validation.py]]
 - 1 edge to [[_COMMUNITY_TestConfigValidation]]
+- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_test_config_validation.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[_DropInvalidHTTPRequestFilter]] - degree 6, connects to 2 communities
+- [[_DropInvalidHTTPRequestFilter]] - degree 6, connects to 3 communities
 - [[dot-test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - degree 3, connects to 1 community

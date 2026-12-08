@@ -27,8 +27,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 2 edges to [[_COMMUNITY_asyncio_5]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 2 edges to [[_COMMUNITY_asyncio_7]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
 
 ## Top bridge nodes

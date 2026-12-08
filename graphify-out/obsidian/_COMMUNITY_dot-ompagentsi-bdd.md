@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-ompagentsi-bdd]] - document - .omp/agents/i-bdd.md
-- [[Skill bdd_6]] - document - .omp/agents/i-bdd.md
+- [[Skill bdd_5]] - document - .omp/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

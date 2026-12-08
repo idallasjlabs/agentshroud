@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-opencodeagentsi-sre]] - document - .opencode/agents/i-sre.md
-- [[Skill sre_7]] - document - .opencode/agents/i-sre.md
+- [[Skill sre_6]] - document - .opencode/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 
