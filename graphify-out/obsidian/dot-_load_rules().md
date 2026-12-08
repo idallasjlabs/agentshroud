@@ -12,8 +12,8 @@ tags:
 # ._load_rules()
 
 ## Connections
-- [[dot-__init__()_17]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
+- [[dot-__init__()_9]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_1]] - `calls` [EXTRACTED]
 - [[ApprovalMode]] - `calls` [EXTRACTED]
 - [[EgressApprovalQueue]] - `method` [EXTRACTED]
 - [[EgressRule]] - `calls` [EXTRACTED]

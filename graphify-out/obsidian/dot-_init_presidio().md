@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PromptGuard"
+community: "lifespan.py"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # ._init_presidio()
 
 ## Connections
-- [[dot-__init__()_94]] - `calls` [EXTRACTED]
+- [[dot-__init__()_1]] - `calls` [EXTRACTED]
 - [[Initialize Microsoft Presidio engines Falls back to regex if PresidiospaCy…]] - `rationale_for` [EXTRACTED]
 - [[PIISanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "UserSessionManager"
+community: "SharedMemoryManager"
 location: "L372"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/SharedMemoryManager
 ---
 
 # ._strip_private_content()
@@ -19,4 +19,4 @@ tags:
 - [[Remove private-looking content from shared memory before serving to non-owner…]] - `rationale_for` [EXTRACTED]
 - [[SharedMemoryManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

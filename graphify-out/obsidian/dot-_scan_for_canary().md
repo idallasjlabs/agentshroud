@@ -12,8 +12,8 @@ tags:
 # ._scan_for_canary()
 
 ## Connections
-- [[dot-check_response()_1]] - `calls` [EXTRACTED]
-- [[Any_16]] - `references` [EXTRACTED]
+- [[dot-check_response()]] - `calls` [EXTRACTED]
+- [[Any_13]] - `references` [EXTRACTED]
 - [[CanaryResult]] - `calls` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 - [[Scan response text for a specific canary. Args session_id Session identifier…]] - `rationale_for` [EXTRACTED]

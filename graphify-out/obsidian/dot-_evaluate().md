@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_episode_id()]] - `calls` [EXTRACTED]
 - [[dot-_safe_dispatch()]] - `calls` [EXTRACTED]
-- [[dot-check()]] - `calls` [EXTRACTED]
+- [[dot-check()_5]] - `calls` [EXTRACTED]
 - [[CronStateMonitor]] - `method` [EXTRACTED]
 - [[Evaluate one job. Returns 1 if a NEW episode was alerted. Flood guard (review…]] - `rationale_for` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]

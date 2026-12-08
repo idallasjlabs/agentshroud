@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "EdgeOAuthService"
+community: "EdgeStore"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/EdgeStore
 ---
 
 # ._profile()
 
 ## Connections
-- [[dot-authorize()]] - `calls` [EXTRACTED]
+- [[dot-authorize()_1]] - `calls` [EXTRACTED]
 - [[dot-consent_submit()]] - `calls` [EXTRACTED]
-- [[dot-register_client()]] - `calls` [EXTRACTED]
+- [[dot-register_client()_1]] - `calls` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 - [[OAuthFailure]] - `calls` [EXTRACTED]
 - [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

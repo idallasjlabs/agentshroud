@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/dns_filter.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "DNSFilterConfig"
-location: "L195"
+community: "EgressFilter"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/EgressFilter
 ---
 
 # ._is_private_ip()
 
 ## Connections
-- [[DNSFilter]] - `method` [EXTRACTED]
-- [[Return True if the IP address is in a private  loopback range.]] - `rationale_for` [EXTRACTED]
+- [[dot-_check_impl()]] - `calls` [EXTRACTED]
+- [[Check if host is a private, loopback, link-local, or reserved IP. Covers RFC…]] - `rationale_for` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

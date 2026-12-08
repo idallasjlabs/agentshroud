@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "SecurityPipeline"
+community: "asyncio"
 location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/asyncio
 ---
 
 # ._make_vault_pipeline()
 
 ## Connections
 - [[dot-_passthrough_pii()_1]] - `calls` [EXTRACTED]
-- [[dot-test_clean_response_passes_unchanged()_1]] - `calls` [EXTRACTED]
+- [[dot-test_clean_response_passes_unchanged()]] - `calls` [EXTRACTED]
 - [[dot-test_generic_key_pattern_audited_but_not_blocked()]] - `calls` [EXTRACTED]
 - [[dot-test_key_leak_increments_sanitized_stat_and_audits()]] - `calls` [EXTRACTED]
 - [[dot-test_stored_key_value_redacted_from_outbound()]] - `calls` [EXTRACTED]
@@ -21,6 +21,6 @@ tags:
 - [[KeyVault]] - `calls` [EXTRACTED]
 - [[KeyVaultConfig]] - `calls` [EXTRACTED]
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/asyncio

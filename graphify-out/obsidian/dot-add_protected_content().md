@@ -16,6 +16,6 @@ tags:
 - [[Add content to the protected registry. Args name Identifier for this content…]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `method` [EXTRACTED]
 - [[ProtectedContent]] - `calls` [EXTRACTED]
-- [[run()]] - `indirect_call` [INFERRED]
+- [[run()_5]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/run

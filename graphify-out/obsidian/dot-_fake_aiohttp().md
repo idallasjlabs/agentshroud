@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-test_send_request_and_session_reuse()]] - `calls` [EXTRACTED]
 - [[TestHttpSseConnection]] - `method` [EXTRACTED]
-- [[__aenter__()_5]] - `contains` [EXTRACTED]
-- [[__aexit__()_5]] - `contains` [EXTRACTED]
-- [[__init__()_9]] - `contains` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
+- [[__aenter__()_1]] - `contains` [EXTRACTED]
+- [[__aexit__()_1]] - `contains` [EXTRACTED]
+- [[__init__()_6]] - `contains` [EXTRACTED]
+- [[close()_2]] - `contains` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
-- [[post()_2]] - `contains` [EXTRACTED]
+- [[post()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_fake_aiohttp

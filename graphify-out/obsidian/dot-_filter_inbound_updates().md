@@ -96,7 +96,7 @@ tags:
 - [[RBACConfig]] - `calls` [EXTRACTED]
 - [[Scan inbound messages from getUpdates for security threats.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[_app_state()]] - `indirect_call` [INFERRED]
+- [[_app_state()_1]] - `indirect_call` [INFERRED]
 - [[_local_addmember_handler()]] - `indirect_call` [INFERRED]
 - [[_local_help_handler()]] - `indirect_call` [INFERRED]
 - [[_local_linkgroup_handler()]] - `indirect_call` [INFERRED]

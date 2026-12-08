@@ -12,7 +12,7 @@ tags:
 # ._strip_collaborator_html_markup()
 
 ## Connections
-- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
 - [[Remove Telegram HTML formatting tags from collaborator outbound text.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 
