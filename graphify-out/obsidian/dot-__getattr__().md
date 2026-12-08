@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Raises]] - `method` [EXTRACTED]
-- [[method()]] - `indirect_call` [INFERRED]
+- [[method()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

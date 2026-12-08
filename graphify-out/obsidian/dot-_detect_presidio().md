@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "PIIHit"
+community: "DifferentialPIIDetector"
 location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIHit
+  - community/DifferentialPIIDetector
 ---
 
 # ._detect_presidio()
@@ -20,4 +20,4 @@ tags:
 - [[PIIHit]] - `calls` [EXTRACTED]
 - [[Use Presidio (entity-restricted) unioned with the core regex. Two guarantees…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIHit
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

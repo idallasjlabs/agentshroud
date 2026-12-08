@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/security/multi_turn_tracker.py"
+source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "MultiTurnTracker"
-location: "L94"
+community: "A2APolicyConfig"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/A2APolicyConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_compile_detection_patterns()_1]] - `calls` [EXTRACTED]
-- [[Any_66]] - `references` [EXTRACTED]
-- [[Initialize the multi-turn tracker. Args config Configuration dictionary with…]] - `rationale_for` [EXTRACTED]
-- [[MultiTurnTracker]] - `method` [EXTRACTED]
-- [[ThresholdConfig]] - `calls` [EXTRACTED]
+- [[A2APeerTestDouble]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

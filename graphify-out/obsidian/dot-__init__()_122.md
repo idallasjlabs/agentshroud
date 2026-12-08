@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "EdgeCallPipeline"
-location: "L164"
+community: "migrate-cve-registry-ghsa.py"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_121]] - `calls` [EXTRACTED]
-- [[EdgeCallPipeline]] - `method` [EXTRACTED]
-- [[EdgeDeps]] - `references` [EXTRACTED]
-- [[_Window]] - `calls` [EXTRACTED]
+- [[MatchResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

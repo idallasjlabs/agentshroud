@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
-location: "L167"
+community: "RBACConfig"
+location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/RBACConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[PermissionResult]] - `calls` [EXTRACTED]
-- [[_FakeRBAC_2]] - `method` [EXTRACTED]
+- [[ToolACLConfig]] - `calls` [EXTRACTED]
+- [[ToolACLEnforcer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

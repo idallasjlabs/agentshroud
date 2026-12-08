@@ -1,28 +1,17 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "EgressEvent"
-location: "L155"
+community: "test_e2e_proxy.py"
+location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/test_e2e_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `calls` [EXTRACTED]
-- [[DNSFilter]] - `calls` [EXTRACTED]
-- [[DNSFilterConfig]] - `calls` [EXTRACTED]
-- [[EgressMonitor]] - `calls` [EXTRACTED]
-- [[EgressMonitorConfig]] - `calls` [EXTRACTED]
-- [[NetworkValidator]] - `calls` [EXTRACTED]
-- [[OAuthSecurityValidator]] - `calls` [EXTRACTED]
-- [[RateLimiter_1]] - `calls` [EXTRACTED]
-- [[URLAnalyzer]] - `references` [EXTRACTED]
-- [[WebContentScanner]] - `references` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
-- [[WebProxyConfig]] - `references` [EXTRACTED]
+- [[_StubForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

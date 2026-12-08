@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L278"
+community: "EdgeStore"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeApprovalQueue]] - `method` [EXTRACTED]
+- [[dot-__init__()_125]] - `calls` [EXTRACTED]
+- [[OAuthFailure]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

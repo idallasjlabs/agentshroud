@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L45"
+community: "KeyVault"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/KeyVault
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig_1]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[KeyInjector]] - `method` [EXTRACTED]
+- [[KeyVault]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/KeyVault

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: "gateway/soc/services.py"
 type: "code"
-community: "SCLClient"
-location: "L17"
+community: "ServiceManager"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/ServiceManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[SCLClient]] - `method` [EXTRACTED]
+- [[Any_15]] - `references` [EXTRACTED]
+- [[ServiceManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

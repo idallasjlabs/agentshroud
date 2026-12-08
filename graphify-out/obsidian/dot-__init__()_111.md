@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "ProgressiveLockdown"
-location: "L425"
+community: "make_httpx_fetcher"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeClock_1]] - `method` [EXTRACTED]
+- [[CitationVerifier]] - `method` [EXTRACTED]
+- [[Fetcher]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/security/killswitch_monitor.py"
+source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "Any"
-location: "L542"
+community: "._get_disk_io_stats"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/_get_disk_io_stats
 ---
 
 # ._check_system_resources()
 
 ## Connections
-- [[dot-_get_system_stats()]] - `calls` [EXTRACTED]
-- [[dot-anomaly_detection()]] - `calls` [EXTRACTED]
-- [[Any_85]] - `references` [EXTRACTED]
-- [[Check if system resource usage is abnormal.]] - `rationale_for` [EXTRACTED]
-- [[KillSwitchMonitor]] - `method` [EXTRACTED]
+- [[dot-_alert_high_usage()]] - `calls` [EXTRACTED]
+- [[dot-_monitor_resources()]] - `calls` [EXTRACTED]
+- [[Check system-wide resource usage for anomalies (synchronous).]] - `rationale_for` [EXTRACTED]
+- [[ResourceGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats

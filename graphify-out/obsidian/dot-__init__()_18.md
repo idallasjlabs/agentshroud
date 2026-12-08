@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/approval_queue/group_router.py"
+source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L49"
+community: "ReportIntegrityError"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/ReportIntegrityError
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_10]] - `references` [EXTRACTED]
-- [[GroupApprovalRouter]] - `method` [EXTRACTED]
+- [[IntelReportStore]] - `method` [EXTRACTED]
+- [[Path_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError

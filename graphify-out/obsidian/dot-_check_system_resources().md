@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "ResourceGuard"
-location: "L146"
+community: "Any"
+location: "L542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/Any
 ---
 
 # ._check_system_resources()
 
 ## Connections
-- [[dot-_alert_high_usage()]] - `calls` [EXTRACTED]
-- [[dot-_monitor_resources()]] - `calls` [EXTRACTED]
-- [[Check system-wide resource usage for anomalies (synchronous).]] - `rationale_for` [EXTRACTED]
-- [[ResourceGuard]] - `method` [EXTRACTED]
+- [[dot-_get_system_stats()]] - `calls` [EXTRACTED]
+- [[dot-anomaly_detection()]] - `calls` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
+- [[Check if system resource usage is abnormal.]] - `rationale_for` [EXTRACTED]
+- [[KillSwitchMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/Any

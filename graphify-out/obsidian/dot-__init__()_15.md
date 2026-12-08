@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/url_analyzer.py"
+source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "URLAnalyzer"
-location: "L102"
+community: "GitGuard"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/GitGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - `rationale_for` [EXTRACTED]
-- [[URLAnalyzer]] - `method` [EXTRACTED]
+- [[Args mode 'monitor' (log findings) or 'enforce' (quarantine suspicious files)]] - `rationale_for` [EXTRACTED]
+- [[GitGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/GitGuard

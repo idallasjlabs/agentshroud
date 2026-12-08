@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "EdgeCallPipeline"
-location: "L108"
+community: "MCPPolicyEngine"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/MCPPolicyEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_122]] - `calls` [EXTRACTED]
-- [[_Denied]] - `method` [EXTRACTED]
+- [[_FakeApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

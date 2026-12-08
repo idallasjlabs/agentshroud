@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "EdgeStore"
-location: "L115"
+community: "GroupRoleResolver"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/GroupRoleResolver
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
-- [[Path_59]] - `references` [EXTRACTED]
+- [[GroupRoleResolver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

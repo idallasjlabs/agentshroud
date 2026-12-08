@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/soc/websocket.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "_coerce_to_ws_event"
-location: "L38"
+community: "test_edge_service_routes.py"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
-- [[WebSocket_3]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

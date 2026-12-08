@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L169"
+community: "MCPToolCall"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/MCPToolCall
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[MCPPolicyConfig]] - `method` [EXTRACTED]
-- [[RBACConfig]] - `calls` [EXTRACTED]
-- [[_norm()]] - `calls` [EXTRACTED]
+- [[MCPToolCall]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

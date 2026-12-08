@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/security/shared_memory.py"
+source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "UserSessionManager"
-location: "L57"
+community: "EnhancedApprovalQueue"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/EnhancedApprovalQueue
 ---
 
 # .__init__()
 
 ## Connections
-- [[SharedMemoryManager]] - `method` [EXTRACTED]
+- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
+- [[Notifier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "FakeKeychain"
-location: "L198"
+community: "AlertTelegramRelay"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/AlertTelegramRelay
 ---
 
 # .__call__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

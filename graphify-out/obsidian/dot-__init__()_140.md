@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/collaborator_tracker.py"
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "CollaboratorActivityTracker"
-location: "L54"
+community: "PathIsolationManager"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/PathIsolationManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
-- [[Path_56]] - `references` [EXTRACTED]
+- [[dot-_ensure_base_directory()]] - `calls` [EXTRACTED]
+- [[PathIsolationConfig]] - `references` [EXTRACTED]
+- [[PathIsolationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

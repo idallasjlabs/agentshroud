@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_key_rotation.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "TestKeyRotationWorkflow"
-location: "L30"
+community: "EdgeStore"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotationWorkflow
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[MockValidator]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Path_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotationWorkflow
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

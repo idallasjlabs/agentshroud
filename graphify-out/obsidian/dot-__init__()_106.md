@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/approval_queue/store.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L43"
+community: "test_edge_service_routes.py"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ApprovalStore]] - `method` [EXTRACTED]
-- [[Path_43]] - `references` [EXTRACTED]
+- [[Raises]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

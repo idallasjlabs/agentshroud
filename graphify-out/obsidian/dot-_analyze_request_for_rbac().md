@@ -15,7 +15,7 @@ tags:
 - [[dot-_check_rbac_permissions()]] - `calls` [EXTRACTED]
 - [[Action]] - `references` [EXTRACTED]
 - [[Analyze request to determine RBAC action, resource, and tool tier.]] - `rationale_for` [EXTRACTED]
-- [[Any]] - `references` [EXTRACTED]
+- [[Any_78]] - `references` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[Resource]] - `references` [EXTRACTED]
 - [[ToolTier]] - `references` [EXTRACTED]

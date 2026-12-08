@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "._sanitize_user_id"
+community: "PathIsolationManager"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sanitize_user_id
+  - community/PathIsolationManager
 ---
 
 # ._check_cross_user_access()
@@ -17,4 +17,4 @@ tags:
 - [[Check if path is trying to access another user's isolated namespace. Returns…]] - `rationale_for` [EXTRACTED]
 - [[PathIsolationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sanitize_user_id
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
