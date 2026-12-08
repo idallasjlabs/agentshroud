@@ -1,20 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
 type: "document"
-community: "Community 869"
-location: "L38"
+community: "auth.py"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_869
+  - community/authpy
 ---
 
 # Function Details
 
 ## Connections
-- [[detect_base64_payloads(text)]] - `contains` [EXTRACTED]
-- [[input_normalizer.py_1]] - `contains` [EXTRACTED]
-- [[normalize_input(text)]] - `contains` [EXTRACTED]
-- [[strip_markdown_exfil(text)]] - `contains` [EXTRACTED]
+- [[RateLimiter.check(client_id)]] - `contains` [EXTRACTED]
+- [[auth.py_1]] - `contains` [EXTRACTED]
+- [[create_auth_dependency(config)]] - `contains` [EXTRACTED]
+- [[get_auth_dependency(config)]] - `contains` [EXTRACTED]
+- [[verify_token(token, expected_token)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_869
+#graphify/document #graphify/EXTRACTED #community/authpy

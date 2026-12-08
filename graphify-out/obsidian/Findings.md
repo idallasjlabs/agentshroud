@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0.md"
 type: "document"
-community: "Community 570"
+community: "Findings"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_570
+  - community/Findings
 ---
 
 # Findings
@@ -18,4 +18,4 @@ tags:
 - [[LOW — Informational_1]] - `contains` [EXTRACTED]
 - [[MEDIUM — Recommended]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_570
+#graphify/document #graphify/EXTRACTED #community/Findings

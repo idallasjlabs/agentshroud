@@ -1,26 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
 type: "document"
-community: "Community 484"
-location: "L68"
+community: "browser_security.py"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_484
+  - community/browser_securitypy
 ---
 
 # Function Details
 
 ## Connections
-- [[`HTTPConnectProxy._agent_id_for_peer(peer)`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy._clamav_scan_bytes(data bytes, host str)`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy._handle_client(reader, writer)`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy._process_connect(reader, writer)`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy._relay(reader, writer, idle_timeout=120.0)` (static)]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy._relay_and_scan(reader, writer, host, scan_limit=410241024)`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy.get_stats()`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy.start()`]] - `contains` [EXTRACTED]
-- [[`HTTPConnectProxy.stop()`]] - `contains` [EXTRACTED]
-- [[http_proxy.py_2]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.analyze_content(content)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.analyze_screenshot(image_data)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.can_enter_credentials(url)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.check_url_reputation(url)]] - `contains` [EXTRACTED]
+- [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - `contains` [EXTRACTED]
+- [[browser_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_484
+#graphify/document #graphify/EXTRACTED #community/browser_securitypy

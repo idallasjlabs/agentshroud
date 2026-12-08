@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 1993"
+community: "_make_sanitizer"
 location: "L164"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1993
+  - community/_make_sanitizer
 ---
 
 # Form-encoded sendMessage bodies must also be scanned by the pipeline.…
 
 ## Connections
-- [[.test_form_outbound_pipeline_called_when_available()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_form_outbound_pipeline_called_when_available()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1993
+#graphify/rationale #graphify/EXTRACTED #community/_make_sanitizer

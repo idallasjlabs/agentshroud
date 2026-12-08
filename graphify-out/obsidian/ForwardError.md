@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/AgentTarget
 ---
 
 # ForwardError
 
 ## Connections
-- [[.forward_to_agent()]] - `calls` [EXTRACTED]
-- [[.forward_to_agent_stream()]] - `calls` [EXTRACTED]
-- [[Exception_14]] - `inherits` [EXTRACTED]
+- [[dot-forward_to_agent()]] - `calls` [EXTRACTED]
+- [[dot-forward_to_agent_stream()]] - `calls` [EXTRACTED]
+- [[Exception_10]] - `inherits` [EXTRACTED]
 - [[Raised when forwarding to agent fails]] - `rationale_for` [EXTRACTED]
 - [[_raise_forward_error()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[test_stream_raises_forward_error_on_malformed_json()]] - `uses` [INFERRED]
 - [[test_stream_rejects_non_openai_compat_target()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

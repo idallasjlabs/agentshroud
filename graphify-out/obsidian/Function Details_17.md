@@ -1,23 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "Community 863"
-location: "L33"
+community: "clamav_scanner.py"
+location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_863
+  - community/clamav_scannerpy
 ---
 
 # Function Details
 
 ## Connections
-- [[WebContentScanner._scan_encoded_payloads(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_hidden_content(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_pii(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_prompt_injection(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner._scan_zero_width(content, result)]] - `contains` [EXTRACTED]
-- [[WebContentScanner.scan(content, content_type)]] - `contains` [EXTRACTED]
-- [[web_content_scanner.py_1]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[generate_summary(report)]] - `contains` [EXTRACTED]
+- [[parse_clamscan_output(output, returncode)]] - `contains` [EXTRACTED]
+- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - `contains` [EXTRACTED]
+- [[save_report(report, log_dir)]] - `contains` [EXTRACTED]
+- [[update_virus_db(freshclam_bin, timeout)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_863
+#graphify/document #graphify/EXTRACTED #community/clamav_scannerpy

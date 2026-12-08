@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 2"
+community: "lifespan.py"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/lifespanpy
 ---
 
 # GatewayConfig
 
 ## Connections
-- [[.disabled_client()]] - `calls` [EXTRACTED]
-- [[.no_approval_client()]] - `calls` [EXTRACTED]
-- [[.test_all_production_tool_overrides_meet_floor()]] - `calls` [EXTRACTED]
-- [[.test_config_with_tool_result_pii()]] - `calls` [EXTRACTED]
-- [[.test_get_module_mode_no_env_override()]] - `calls` [EXTRACTED]
-- [[.test_global_monitor_override_downgrades_all()]] - `calls` [EXTRACTED]
+- [[dot-disabled_client()]] - `calls` [EXTRACTED]
+- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[dot-test_all_production_tool_overrides_meet_floor()]] - `calls` [EXTRACTED]
+- [[dot-test_config_with_tool_result_pii()]] - `calls` [EXTRACTED]
+- [[dot-test_get_module_mode_no_env_override()]] - `calls` [EXTRACTED]
+- [[dot-test_global_monitor_override_downgrades_all()]] - `calls` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[BotConfig]] - `uses` [INFERRED]
 - [[Complete gateway configuration]] - `rationale_for` [EXTRACTED]
 - [[SSHConfig]] - `uses` [INFERRED]
@@ -29,7 +29,7 @@ tags:
 - [[TestGetModuleModeEnforceDefault]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
-- [[_load()_1]] - `uses` [INFERRED]
+- [[_load()]] - `uses` [INFERRED]
 - [[apply_reloadable_config()]] - `references` [EXTRACTED]
 - [[config_watcher()]] - `references` [EXTRACTED]
 - [[conftest.py]] - `imports` [EXTRACTED]
@@ -40,12 +40,12 @@ tags:
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[reload_config()]] - `references` [EXTRACTED]
-- [[sanitizer()_1]] - `uses` [INFERRED]
+- [[sanitizer()]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_client()]] - `uses` [INFERRED]
-- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
+- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config.py]] - `imports` [EXTRACTED]
 - [[test_config_defaults()]] - `calls` [EXTRACTED]
 - [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

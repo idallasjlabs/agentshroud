@@ -1,19 +1,18 @@
 ---
-source_file: ".agents/skills/i-mc/SKILL.md"
+source_file: ".agents/agents/i-mc.md"
 type: "document"
-community: "Community 98"
-location: "L6"
+community: "GSDE&G Development Master Checklist"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # GSDE&G Development Master Checklist
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-mcSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-mc]] - `contains` [EXTRACTED]
 - [[Emergency Hotfix]] - `contains` [EXTRACTED]
 - [[Phase 1 · Plan & Branch  → `ggSKILL.md`]] - `contains` [EXTRACTED]
 - [[Phase 2 · TDD  → `tddSKILL.md`]] - `contains` [EXTRACTED]
@@ -25,4 +24,4 @@ tags:
 - [[Quick Commands]] - `contains` [EXTRACTED]
 - [[Skill Index]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

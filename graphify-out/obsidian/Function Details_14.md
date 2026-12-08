@@ -1,23 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
 type: "document"
-community: "Community 860"
-location: "L29"
+community: "Function Details"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_860
+  - community/Function_Details
 ---
 
 # Function Details
 
 ## Connections
-- [[MCPAuditTrail.generate_report()]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.start_call(call_id)]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail.verify_chain()]] - `contains` [EXTRACTED]
-- [[Query Methods]] - `contains` [EXTRACTED]
-- [[mcp_audit.py_1]] - `contains` [EXTRACTED]
+- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - `contains` [EXTRACTED]
+- [[KeyLeakDetector.scan_outbound(text)]] - `contains` [EXTRACTED]
+- [[KeyVault.check_value_match(text)]] - `contains` [EXTRACTED]
+- [[KeyVault.get_audit_log()]] - `contains` [EXTRACTED]
+- [[KeyVault.get_key(name, agent_id)]] - `contains` [EXTRACTED]
+- [[KeyVault.redact(text)]] - `contains` [EXTRACTED]
+- [[KeyVault.rotate_key(name, new_value)]] - `contains` [EXTRACTED]
+- [[KeyVault.store_key(name, value, scopes)]] - `contains` [EXTRACTED]
+- [[key_vault.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_860
+#graphify/document #graphify/EXTRACTED #community/Function_Details

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/linux.md"
 type: "document"
-community: "Community 813"
+community: "Deploying AgentShroud on Linux (x86_64 / aarch64)"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_813
+  - community/Deploying_AgentShroud_on_Linux_x86_64_/_aarch64
 ---
 
 # Fresh Install
@@ -17,7 +17,7 @@ tags:
 - [[3. Set Up Secrets_1]] - `contains` [EXTRACTED]
 - [[4. Configure AgentShroud_1]] - `contains` [EXTRACTED]
 - [[5. Build and Start_1]] - `contains` [EXTRACTED]
-- [[6. Verify_2]] - `contains` [EXTRACTED]
+- [[6. Verify_1]] - `contains` [EXTRACTED]
 - [[Deploying AgentShroud on Linux (x86_64  aarch64)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_813
+#graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_Linux_x86_64_/_aarch64

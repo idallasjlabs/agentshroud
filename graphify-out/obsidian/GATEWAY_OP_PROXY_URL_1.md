@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md"
 type: "document"
-community: "Community 1387"
+community: "GATEWAY_OP_PROXY_URL"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1387
+  - community/GATEWAY_OP_PROXY_URL
 ---
 
 # GATEWAY_OP_PROXY_URL
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Description_5]] - `contains` [EXTRACTED]
 - [[GATEWAY_OP_PROXY_URL]] - `contains` [EXTRACTED]
-- [[Related Notes_43]] - `contains` [EXTRACTED]
-- [[Security_8]] - `contains` [EXTRACTED]
-- [[Set In_3]] - `contains` [EXTRACTED]
+- [[Related Notes_33]] - `contains` [EXTRACTED]
+- [[Security_3]] - `contains` [EXTRACTED]
+- [[Set In]] - `contains` [EXTRACTED]
 - [[Usage Flow]] - `contains` [EXTRACTED]
-- [[Value_2]] - `contains` [EXTRACTED]
+- [[Value]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1387
+#graphify/document #graphify/EXTRACTED #community/GATEWAY_OP_PROXY_URL

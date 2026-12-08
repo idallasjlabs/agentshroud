@@ -1,22 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
 type: "document"
-community: "Community 790"
-location: "L38"
+community: "web_config.py"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_790
+  - community/web_configpy
 ---
 
 # Function Details
 
 ## Connections
-- [[_sanitize_presidio(content)]] - `contains` [EXTRACTED]
-- [[_sanitize_regex(content)]] - `contains` [EXTRACTED]
-- [[block_credentials(content, source)]] - `contains` [EXTRACTED]
-- [[filter_xml_blocks(content)]] - `contains` [EXTRACTED]
-- [[sanitize(content)]] - `contains` [EXTRACTED]
-- [[sanitizer.py_1]] - `contains` [EXTRACTED]
+- [[WebProxyConfig.get_domain_settings(domain)]] - `contains` [EXTRACTED]
+- [[WebProxyConfig.is_domain_allowed(domain)]] - `contains` [EXTRACTED]
+- [[WebProxyConfig.is_domain_denied(domain)]] - `contains` [EXTRACTED]
+- [[web_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_790
+#graphify/document #graphify/EXTRACTED #community/web_configpy

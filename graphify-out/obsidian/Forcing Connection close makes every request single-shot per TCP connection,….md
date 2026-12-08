@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_hermes_dashboard_bridge.py"
 type: "rationale"
-community: "Community 757"
+community: "TestRewriteRequestHeaders"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_757
+  - community/TestRewriteRequestHeaders
 ---
 
 # Forcing Connection: close makes every request single-shot per TCP connection,…
 
 ## Connections
-- [[.test_forces_connection_close_on_plain_request()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_forces_connection_close_on_plain_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_757
+#graphify/rationale #graphify/EXTRACTED #community/TestRewriteRequestHeaders

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gemini_via_openai_path.py"
 type: "rationale"
-community: "Community 1166"
+community: "test_proxy_gemini_translation_failure_falls_through_gracefully"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1166
+  - community/test_proxy_gemini_translation_failure_falls_through_gracefully
 ---
 
 # Gemini-model-via-OpenAI-path translation. Mirrors…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_gemini_via_openai_path.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1166
+#graphify/rationale #graphify/EXTRACTED #community/test_proxy_gemini_translation_failure_falls_through_gracefully

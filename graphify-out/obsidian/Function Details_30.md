@@ -1,21 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/trivy_report.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "Community 936"
-location: "L37"
+community: "agent_isolation.py"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_936
+  - community/agent_isolationpy
 ---
 
 # Function Details
 
 ## Connections
-- [[generate_summary(report)_1]] - `contains` [EXTRACTED]
-- [[parse_trivy_output(raw)]] - `contains` [EXTRACTED]
-- [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - `contains` [EXTRACTED]
-- [[save_report(report, log_dir)_1]] - `contains` [EXTRACTED]
-- [[trivy_report.py_1]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.generate_compose()]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.verify_network_isolation()]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.verify_shared_nothing()]] - `contains` [EXTRACTED]
+- [[IsolationVerifier.verify_volume_isolation()]] - `contains` [EXTRACTED]
+- [[agent_isolation.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_936
+#graphify/document #graphify/EXTRACTED #community/agent_isolationpy
