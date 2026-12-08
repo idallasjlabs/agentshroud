@@ -1,18 +1,18 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 167"
+community: "server.py"
 location: "L921"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/serverpy
 ---
 
 # voice_endpoint()
 
 ## Connections
-- [[WebSocket]] - `references` [EXTRACTED]
+- [[WebSocket_2]] - `references` [EXTRACTED]
 - [[_answer_volume_query()]] - `calls` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[_watch_for_stop()]] - `contains` [EXTRACTED]
 - [[server.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/serverpy

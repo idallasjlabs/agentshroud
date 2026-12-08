@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/mcp.json"
 type: "code"
-community: "Community 505"
+community: ".cursor/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_505
+  - community/cursor/mcpjson
 ---
 
 # xmind-generator-mcp
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xmind_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_505
+#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson

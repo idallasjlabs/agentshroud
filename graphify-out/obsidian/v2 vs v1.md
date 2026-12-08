@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "Community 1485"
+community: "ingest_api/main.py"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1485
+  - community/ingest_api/mainpy
 ---
 
 # v2 vs v1
 
 ## Connections
-- [[Pydantic]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1485
+#graphify/document #graphify/EXTRACTED #community/ingest_api/mainpy

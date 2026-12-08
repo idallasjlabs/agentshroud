@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Community 25"
+community: "web_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/web_proxypy
 ---
 
 # web_proxy.py
@@ -19,7 +19,7 @@ tags:
 - [[EgressEvent]] - `imports` [EXTRACTED]
 - [[EgressMonitor]] - `imports` [EXTRACTED]
 - [[EgressMonitorConfig]] - `imports` [EXTRACTED]
-- [[Enum_31]] - `imports_from` [EXTRACTED]
+- [[Enum_30]] - `imports_from` [EXTRACTED]
 - [[NetworkValidator]] - `imports` [EXTRACTED]
 - [[OAuthSecurityValidator]] - `imports` [EXTRACTED]
 - [[ProxyAction]] - `contains` [EXTRACTED]
@@ -30,17 +30,17 @@ tags:
 - [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[WebProxyResult]] - `contains` [EXTRACTED]
 - [[browser_security.py]] - `imports_from` [EXTRACTED]
-- [[dns_filter.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_monitor.py_2]] - `imports_from` [EXTRACTED]
+- [[dns_filter.py]] - `imports_from` [EXTRACTED]
+- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
 - [[http_proxy.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[network_validator.py]] - `imports_from` [EXTRACTED]
-- [[oauth_security.py_2]] - `imports_from` [EXTRACTED]
+- [[oauth_security.py]] - `imports_from` [EXTRACTED]
 - [[test_http_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `imports_from` [EXTRACTED]
 - [[test_web_proxy.py]] - `imports_from` [EXTRACTED]
-- [[url_analyzer.py_2]] - `imports_from` [EXTRACTED]
+- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
 - [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `imports_from` [EXTRACTED]
+- [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

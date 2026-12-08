@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "Community 47"
+community: "test_soc_realtime_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/test_soc_realtime_coveragepy
 ---
 
 # websocket.py
@@ -16,7 +16,7 @@ tags:
 - [[RBACConfig]] - `imports` [EXTRACTED]
 - [[SOC unified WebSocket stream — wssoc. Replaces the 5 separate ws endpoints…]] - `rationale_for` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `contains` [EXTRACTED]
-- [[Severity]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[WSEvent]] - `imports` [EXTRACTED]
 - [[WSEventType]] - `imports` [EXTRACTED]
 - [[_coerce_to_ws_event()]] - `contains` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[test_soc_websocket.py]] - `imports_from` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

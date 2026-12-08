@@ -1,21 +1,21 @@
 ---
-source_file: ".agents/agents/i-tw.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 418"
-location: "L179"
+community: ".agents/skills/i-tw/SKILL.md"
+location: "L177"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_418
+  - community/agents/skills/i-tw/SKILLmd
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
-- [[.agentsagentsi-tw]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-twSKILL]] - `contains` [EXTRACTED]
 - [[Changelog Entry_2]] - `contains` [EXTRACTED]
-- [[Dependencies_34]] - `contains` [EXTRACTED]
-- [[Validation Checklist_13]] - `contains` [EXTRACTED]
+- [[Dependencies_27]] - `contains` [EXTRACTED]
+- [[Validation Checklist_10]] - `contains` [EXTRACTED]
 - [[Writing Style Rules_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_418
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd

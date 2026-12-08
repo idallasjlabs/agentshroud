@@ -1,12 +1,12 @@
 ---
 source_file: "branding/INDEX.md"
 type: "document"
-community: "Community 1815"
+community: "🎨 Quick Access"
 location: "L65"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1815
+  - community/_Quick_Access
 ---
 
 # 🎨 Quick Access
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentShroud Branding Assets Index]] - `contains` [EXTRACTED]
 - [[Brand Color]] - `contains` [EXTRACTED]
-- [[Documentation_4]] - `contains` [EXTRACTED]
+- [[Documentation_9]] - `contains` [EXTRACTED]
 - [[Logo Files_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1815
+#graphify/document #graphify/EXTRACTED #community/_Quick_Access
