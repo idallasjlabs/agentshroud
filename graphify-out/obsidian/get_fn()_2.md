@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_jira_weekly_review.py"
 type: "code"
-community: "Community 219"
+community: "test_jira_weekly_review.py"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/test_jira_weekly_reviewpy
 ---
 
 # get_fn()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resolve_cloud_id_raises_when_field_missing()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/test_jira_weekly_reviewpy

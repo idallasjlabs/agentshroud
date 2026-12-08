@@ -1,18 +1,18 @@
 ---
 source_file: ".pi/mcp.json"
 type: "code"
-community: "Community 524"
+community: ".pi/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_524
+  - community/pi/mcpjson
 ---
 
 # github-agentshroud
 
 ## Connections
-- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_4]] - `references` [EXTRACTED]
-- [[.pimcp.json]] - `contains` [EXTRACTED]
+- [[dot-llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_4]] - `references` [EXTRACTED]
+- [[dot-pimcp.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_524
+#graphify/code #graphify/EXTRACTED #community/pi/mcpjson

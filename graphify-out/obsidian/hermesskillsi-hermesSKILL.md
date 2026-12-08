@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1373"
+community: "Hermes — Reference Verifier"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1373
+  - community/Hermes__Reference_Verifier
 ---
 
 # hermes/skills/i-hermes/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1373
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

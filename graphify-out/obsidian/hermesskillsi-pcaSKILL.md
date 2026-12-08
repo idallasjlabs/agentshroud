@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-pca/SKILL.md"
 type: "document"
-community: "Community 919"
+community: "Output Sections (ALL required)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_919
+  - community/Output_Sections_ALL_required
 ---
 
 # hermes/skills/i-pca/SKILL.md
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_5]] - `contains` [EXTRACTED]
+- [[Skill Pre-Change Analysis (PCA)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_919
+#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

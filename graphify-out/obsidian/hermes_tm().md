@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 10"
+community: "TrustManager"
 location: "L64"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_10
+  - graphify/EXTRACTED
+  - community/TrustManager
 ---
 
 # hermes_tm()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_33]] - `references` [EXTRACTED]
+- [[fixture_12]] - `references` [EXTRACTED]
 - [[test_cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/TrustManager

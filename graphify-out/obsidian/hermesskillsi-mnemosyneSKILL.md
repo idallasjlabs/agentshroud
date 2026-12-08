@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/hermes/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1374"
+community: "Mnemosyne — Retention Engineer"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1374
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # hermes/skills/i-mnemosyne/SKILL.md
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_10]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1374
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

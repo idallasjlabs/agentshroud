@@ -1,11 +1,11 @@
 ---
 source_file: "skills/openclaw/goplaces/SKILL.md"
 type: "concept"
-community: "Community 2036"
+community: "goplaces/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2036
+  - community/goplaces/SKILLmd
 ---
 
 # goplaces CLI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[goplacesSKILL]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2036
+#graphify/concept #graphify/EXTRACTED #community/goplaces/SKILLmd

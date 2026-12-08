@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-ti/README.md"
 type: "document"
-community: "Community 977"
+community: "Technical Illustrator (i-ti)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_977
+  - community/Technical_Illustrator_i-ti
 ---
 
 # hermes/skills/i-ti/README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Illustrator (TI)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_977
+#graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti

@@ -1,19 +1,19 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/references/transcribe.md"
+source_file: "docker/config/openclaw/skills/graphify/references/transcribe.md"
 type: "document"
-community: "Community 449"
+community: "graphify reference: extra exports and benchmark"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_449
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # graphify reference: transcribe video and audio
 
 ## Connections
 - [[Step 2.5 - Transcribe video  audio files (only if video files detected)_1]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencestranscribe]] - `contains` [EXTRACTED]
+- [[openclawskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
+- [[openclawskillsgraphifyreferencestranscribe]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_449
+#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
