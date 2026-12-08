@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-chaos-engineering/SKILL.md"
+source_file: ".cursor/agents/i-chaos-engineering.md"
 type: "document"
-community: "Community 2147"
-location: "L5"
+community: ".cursor/agents/i-chaos-engineering.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2147
+  - community/cursor/agents/i-chaos-engineeringmd
 ---
 
 # Skill: chaos-engineering
 
 ## Connections
-- [[openclawskillsi-chaos-engineeringSKILL]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-chaos-engineering]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2147
+#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-chaos-engineeringmd

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2234"
+community: ".test_memory_provider_error_slash_variant_is_rewritten_for_form_payload"
 location: "L1502"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2234
+  - community/test_memory_provider_error_slash_variant_is_rewritten_for_form_payload
 ---
 
 # Slash-separated embedding/provider wording should rewrite for form payloads.
 
 ## Connections
-- [[.test_memory_provider_error_slash_variant_is_rewritten_for_form_payload()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_provider_error_slash_variant_is_rewritten_for_form_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2234
+#graphify/rationale #graphify/EXTRACTED #community/test_memory_provider_error_slash_variant_is_rewritten_for_form_payload

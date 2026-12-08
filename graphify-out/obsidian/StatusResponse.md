@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 752"
+community: "StatusResponse"
 location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_752
+  - community/StatusResponse
 ---
 
 # StatusResponse
 
 ## Connections
-- [[.test_status_response_model()]] - `calls` [EXTRACTED]
-- [[.test_status_response_monitor_mode()]] - `calls` [EXTRACTED]
-- [[.test_status_response_optional_fields()]] - `calls` [EXTRACTED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[dot-test_status_response_model()]] - `calls` [EXTRACTED]
+- [[dot-test_status_response_monitor_mode()]] - `calls` [EXTRACTED]
+- [[dot-test_status_response_optional_fields()]] - `calls` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[Health check response with v0.8.0 security dashboard data]] - `rationale_for` [EXTRACTED]
 - [[TestEnhancedStatus]] - `uses` [INFERRED]
 - [[health.py]] - `imports` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[test_enhanced_status.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_752
+#graphify/code #graphify/EXTRACTED #community/StatusResponse

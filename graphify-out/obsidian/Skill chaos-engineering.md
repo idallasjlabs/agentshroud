@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-chaos-engineering/SKILL.md"
+source_file: ".agents/agents/i-chaos-engineering.md"
 type: "document"
-community: "Community 2078"
-location: "L6"
+community: ".agents/agents/i-chaos-engineering.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2078
+  - community/agents/agents/i-chaos-engineeringmd
 ---
 
 # Skill: chaos-engineering
 
 ## Connections
-- [[.agentsskillsi-chaos-engineeringSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-chaos-engineering]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2078
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-chaos-engineeringmd

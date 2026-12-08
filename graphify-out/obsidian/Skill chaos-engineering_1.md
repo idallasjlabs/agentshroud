@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-chaos-engineering/SKILL.md"
+source_file: ".agents/skills/i-chaos-engineering/SKILL.md"
 type: "document"
-community: "Community 2125"
-location: "L5"
+community: ".agents/skills/i-chaos-engineering/SKILL.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2125
+  - community/agents/skills/i-chaos-engineering/SKILLmd
 ---
 
 # Skill: chaos-engineering
 
 ## Connections
-- [[hermesskillsi-chaos-engineeringSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-chaos-engineeringSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2125
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-chaos-engineering/SKILLmd

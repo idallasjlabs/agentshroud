@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/redteam/05-credential-isolation.md"
 type: "document"
-community: "Community 818"
+community: "Remediation"
 location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_818
+  - community/Remediation
 ---
 
 # Step 4: Implement transparent credential injection in the gateway
 
 ## Connections
-- [[Remediation_4]] - `contains` [EXTRACTED]
+- [[Remediation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_818
+#graphify/document #graphify/EXTRACTED #community/Remediation

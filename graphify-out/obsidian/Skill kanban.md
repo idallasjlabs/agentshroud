@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/i-kanban/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-kanban/SKILL.md"
 type: "document"
-community: "Community 2082"
-location: "L6"
+community: "openclaw/skills/i-cr/SKILL.md"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2082
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # Skill: kanban
 
 ## Connections
-- [[.agentsskillsi-kanbanSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-kanbanSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2082
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Community 695"
-location: "L20"
+community: "Socrates — Dialogue Architect"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_695
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Speaker Definitions
@@ -16,4 +16,4 @@ tags:
 - [[HOST]] - `contains` [EXTRACTED]
 - [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_695
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

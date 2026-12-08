@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-value-stream-mapping/SKILL.md"
+source_file: ".agents/agents/i-value-stream-mapping.md"
 type: "document"
-community: "Community 2091"
-location: "L6"
+community: ".agents/agents/i-value-stream-mapping.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2091
+  - community/agents/agents/i-value-stream-mappingmd
 ---
 
 # Skill: value-stream-mapping
 
 ## Connections
-- [[.agentsskillsi-value-stream-mappingSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-value-stream-mapping]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2091
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-value-stream-mappingmd

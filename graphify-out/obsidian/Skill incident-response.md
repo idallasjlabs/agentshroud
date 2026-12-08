@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-incident-response/SKILL.md"
+source_file: ".agents/agents/i-incident-response.md"
 type: "document"
-community: "Community 2081"
-location: "L6"
+community: ".agents/agents/i-incident-response.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2081
+  - community/agents/agents/i-incident-responsemd
 ---
 
 # Skill: incident-response
 
 ## Connections
-- [[.agentsskillsi-incident-responseSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-incident-response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2081
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-incident-responsemd

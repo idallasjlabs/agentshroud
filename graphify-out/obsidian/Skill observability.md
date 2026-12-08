@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-observability/SKILL.md"
+source_file: ".agents/agents/i-observability.md"
 type: "document"
-community: "Community 2086"
-location: "L6"
+community: ".agents/agents/i-observability.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2086
+  - community/agents/agents/i-observabilitymd
 ---
 
 # Skill: observability
 
 ## Connections
-- [[.agentsskillsi-observabilitySKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-observability]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2086
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-observabilitymd
