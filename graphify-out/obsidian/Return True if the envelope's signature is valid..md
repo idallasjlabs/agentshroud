@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "rationale"
-community: "Community 122"
+community: "EnvelopeSigner"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/EnvelopeSigner
 ---
 
 # Return True if the envelope's signature is valid.
 
 ## Connections
-- [[.verify()]] - `rationale_for` [EXTRACTED]
+- [[dot-verify()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_122
+#graphify/rationale #graphify/EXTRACTED #community/EnvelopeSigner

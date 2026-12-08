@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 430"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/A2APolicyConfig
 ---
 
 # Response
 
 ## Connections
-- [[._handle()_1]] - `references` [EXTRACTED]
+- [[dot-_handle()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

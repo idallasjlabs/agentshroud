@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/dashboard_bridge.py"
 type: "rationale"
-community: "Community 1142"
+community: "_handle"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1142
+  - community/_handle
 ---
 
 # Relays 0.0.0.0:HERMES_DASHBOARD_BRIDGE_PORT -> 127.0.0.1:HERMES_DASHBOARD_PORT.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dashboard_bridge.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1142
+#graphify/rationale #graphify/EXTRACTED #community/_handle

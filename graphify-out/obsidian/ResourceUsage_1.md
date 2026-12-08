@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/soc/models.py"
+source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "Community 49"
-location: "L141"
+community: "._get_disk_io_stats"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/_get_disk_io_stats
 ---
 
 # ResourceUsage
 
 ## Connections
-- [[.test_with_resource_usage()]] - `calls` [EXTRACTED]
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
-- [[TestServiceDescriptor]] - `uses` [INFERRED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[dot-get_usage_stats()]] - `calls` [EXTRACTED]
+- [[Current resource usage metrics.]] - `rationale_for` [EXTRACTED]
+- [[resource_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats

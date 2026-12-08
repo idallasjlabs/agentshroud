@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "Community 14"
+community: "AgentTarget"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/AgentTarget
 ---
 
 # Request to forward content through the gateway Received from iOS Shortcuts,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ForwardRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

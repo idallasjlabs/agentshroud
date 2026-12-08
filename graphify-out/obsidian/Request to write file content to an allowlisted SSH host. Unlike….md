@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "Community 14"
+community: "AgentTarget"
 location: "L266"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/AgentTarget
 ---
 
 # Request to write file content to an allowlisted SSH host. Unlike…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SSHWriteFileRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

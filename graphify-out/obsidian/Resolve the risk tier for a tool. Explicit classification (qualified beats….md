@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "rationale"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L383"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/MCPPolicyEngine
 ---
 
 # Resolve the risk tier for a tool. Explicit classification (qualified beats…
 
 ## Connections
-- [[._tier_for()]] - `rationale_for` [EXTRACTED]
+- [[dot-_tier_for()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_28
+#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine

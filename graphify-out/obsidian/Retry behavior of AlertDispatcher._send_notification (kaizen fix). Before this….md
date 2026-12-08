@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "rationale"
-community: "Community 135"
+community: "test_alert_dispatcher_retry.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # Retry behavior of AlertDispatcher._send_notification (kaizen fix). Before this…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_alert_dispatcher_retry.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_135
+#graphify/rationale #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

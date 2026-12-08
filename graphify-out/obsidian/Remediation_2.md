@@ -1,24 +1,24 @@
 ---
-source_file: "docs/planning/redteam/02-human-in-the-loop.md"
+source_file: "docs/planning/redteam/06-outbound-info-filter.md"
 type: "document"
-community: "Community 816"
-location: "L23"
+community: "Implement gateway-level outbound information filtering module"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_816
+  - community/Implement_gateway-level_outbound_information_filtering_module
 ---
 
 # Remediation
 
 ## Connections
-- [[Step 1 Define MCP tool risk tiers]] - `contains` [EXTRACTED]
-- [[Step 2 Configure approval requirements per tier]] - `contains` [EXTRACTED]
-- [[Step 3 Wire MCP Proxy to Approval Queue]] - `contains` [EXTRACTED]
-- [[Step 4 Set Approval Queue to enforce mode]] - `contains` [EXTRACTED]
-- [[Step 5 Add approval UI to the control center dashboard]] - `contains` [EXTRACTED]
-- [[Step 6 Add Telegram admin notification for critical-tier tools]] - `contains` [EXTRACTED]
-- [[Step 7 Return clear error messages to the agent]] - `contains` [EXTRACTED]
-- [[Wire the Approval Queue to enforce mode for high-risk tool calls]] - `contains` [EXTRACTED]
+- [[Implement gateway-level outbound information filtering module]] - `contains` [EXTRACTED]
+- [[Step 1 Create the Outbound Information Filter module]] - `contains` [EXTRACTED]
+- [[Step 2 Define deny-list patterns]] - `contains` [EXTRACTED]
+- [[Step 3 Implement the filter engine]] - `contains` [EXTRACTED]
+- [[Step 4 Configure per-trust-level disclosure rules]] - `contains` [EXTRACTED]
+- [[Step 5 Add response classification for high-density matches]] - `contains` [EXTRACTED]
+- [[Step 6 Integrate with the PII Sanitizer pipeline]] - `contains` [EXTRACTED]
+- [[Step 7 Add the module to gateway configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_816
+#graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module

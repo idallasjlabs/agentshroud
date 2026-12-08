@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 545"
-location: "L73"
+community: "soc/models.py"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_545
+  - community/soc/modelspy
 ---
 
 # ResourceUsage
 
 ## Connections
-- [[.get_usage_stats()]] - `calls` [EXTRACTED]
-- [[Current resource usage metrics.]] - `rationale_for` [EXTRACTED]
-- [[resource_guard.py]] - `contains` [EXTRACTED]
+- [[dot-test_with_resource_usage()]] - `calls` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[TestServiceDescriptor]] - `uses` [INFERRED]
+- [[socmodels.py]] - `contains` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_545
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

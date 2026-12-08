@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 576"
+community: "_build_image_targets"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_576
+  - community/_build_image_targets
 ---
 
 # Resolve the image tag a container is ACTUALLY running, via docker CLI. The…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_running_image()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_576
+#graphify/rationale #graphify/EXTRACTED #community/_build_image_targets
