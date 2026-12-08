@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "run"
+community: "TestPromptProtection"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/TestPromptProtection
 ---
 
 # .test_disabled_protection()
@@ -16,4 +16,4 @@ tags:
 - [[Test that disabled protection passes through content unchanged.]] - `rationale_for` [EXTRACTED]
 - [[TestPromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

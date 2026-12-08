@@ -17,7 +17,7 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[answer_callback()_2]] - `contains` [EXTRACTED]
 - [[approve()_2]] - `contains` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 - [[deny()_2]] - `contains` [EXTRACTED]
 - [[handle_callback()_2]] - `contains` [EXTRACTED]
 

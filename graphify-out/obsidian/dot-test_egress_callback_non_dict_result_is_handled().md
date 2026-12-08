@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_wrap_response"
+community: ".test_egress_callback_non_dict_result_is_handled"
 location: "L5711"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/test_egress_callback_non_dict_result_is_handled
 ---
 
 # .test_egress_callback_non_dict_result_is_handled()
@@ -17,8 +17,8 @@ tags:
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[answer_callback()_1]] - `contains` [EXTRACTED]
 - [[approve()_1]] - `contains` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 - [[deny()_1]] - `contains` [EXTRACTED]
 - [[handle_callback()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/test_egress_callback_non_dict_result_is_handled

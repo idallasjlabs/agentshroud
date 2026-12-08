@@ -12,7 +12,7 @@ tags:
 # .test_dry_run_default_command()
 
 ## Connections
-- [[TestMain]] - `method` [EXTRACTED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[TestMain_1]] - `method` [EXTRACTED]
+- [[main()_36]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/main

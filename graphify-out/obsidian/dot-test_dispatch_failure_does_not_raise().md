@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CronStateMonitor]] - `calls` [EXTRACTED]
 - [[TestTransitions]] - `method` [EXTRACTED]
-- [[_boom()]] - `indirect_call` [INFERRED]
+- [[_boom()_15]] - `indirect_call` [INFERRED]
 - [[_oc_job()]] - `calls` [EXTRACTED]
 - [[_openclaw_store()]] - `calls` [EXTRACTED]
 

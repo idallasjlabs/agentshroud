@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "_linked"
+community: "EdgeStore"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_linked
+  - community/EdgeStore
 ---
 
 # .test_disabled_vendor_cannot_register()
@@ -16,4 +16,4 @@ tags:
 - [[_client_info()]] - `calls` [EXTRACTED]
 - [[_profile()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_linked
+#graphify/code #graphify/EXTRACTED #community/EdgeStore
