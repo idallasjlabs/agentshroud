@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 375"
-location: "L478"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L389"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_375
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_375
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

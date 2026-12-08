@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 2037"
+community: "i-hermes README (Podcast Production Orchestrator)"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/Community_2037
+  - graphify/AMBIGUOUS
+  - community/i-hermes_README_Podcast_Production_Orchestrator
 ---
 
 # Hermes — Reference Verifier Skill
@@ -14,4 +14,4 @@ tags:
 - [[Podcast Production Pipeline (multi-agent)]] - `conceptually_related_to` [EXTRACTED]
 - [[i-hermes README (Podcast Production Orchestrator)]] - `references` [AMBIGUOUS]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2037
+#graphify/document #graphify/AMBIGUOUS #community/i-hermes_README_Podcast_Production_Orchestrator

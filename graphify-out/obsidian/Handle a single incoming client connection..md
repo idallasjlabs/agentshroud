@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "Community 939"
+community: "._relay"
 location: "L179"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/_relay
 ---
 
 # Handle a single incoming client connection.
 
 ## Connections
-- [[._handle_client()]] - `rationale_for` [EXTRACTED]
+- [[dot-_handle_client()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_939
+#graphify/rationale #graphify/EXTRACTED #community/_relay
