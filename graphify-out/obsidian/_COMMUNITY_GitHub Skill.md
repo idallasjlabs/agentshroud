@@ -10,18 +10,18 @@ members: 14
 ## Members
 - [[API Queries]] - document - skills/openclaw/github/SKILL.md
 - [[CIWorkflow Runs]] - document - skills/openclaw/github/SKILL.md
-- [[Common Commands_1]] - document - skills/openclaw/github/SKILL.md
+- [[Common Commands_3]] - document - skills/openclaw/github/SKILL.md
 - [[GitHub Skill]] - document - skills/openclaw/github/SKILL.md
 - [[Issue Triage]] - document - skills/openclaw/github/SKILL.md
 - [[Issues]] - document - skills/openclaw/github/SKILL.md
 - [[JSON Output]] - document - skills/openclaw/github/SKILL.md
-- [[Notes_8]] - document - skills/openclaw/github/SKILL.md
+- [[Notes_12]] - document - skills/openclaw/github/SKILL.md
 - [[PR Review Summary]] - document - skills/openclaw/github/SKILL.md
 - [[Pull Requests]] - document - skills/openclaw/github/SKILL.md
 - [[Setup_14]] - document - skills/openclaw/github/SKILL.md
 - [[Templates]] - document - skills/openclaw/github/SKILL.md
-- [[When NOT to Use_2]] - document - skills/openclaw/github/SKILL.md
-- [[When to Use_3]] - document - skills/openclaw/github/SKILL.md
+- [[When NOT to Use_3]] - document - skills/openclaw/github/SKILL.md
+- [[When to Use_4]] - document - skills/openclaw/github/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

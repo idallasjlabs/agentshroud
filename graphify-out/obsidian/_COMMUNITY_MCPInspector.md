@@ -8,7 +8,7 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-__init__()_191]] - code - gateway/proxy/mcp_inspector.py
+- [[dot-__init__()_209]] - code - gateway/proxy/mcp_inspector.py
 - [[dot-_redact_pii()]] - code - gateway/proxy/mcp_inspector.py
 - [[dot-_scan_text()]] - code - gateway/proxy/mcp_inspector.py
 - [[dot-_scan_value()]] - code - gateway/proxy/mcp_inspector.py
@@ -16,7 +16,7 @@ members: 18
 - [[dot-inspect_tool_call()]] - code - gateway/proxy/mcp_inspector.py
 - [[dot-inspect_tool_result()]] - code - gateway/proxy/mcp_inspector.py
 - [[A single finding from inspection.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Any_77]] - code
+- [[Any_79]] - code
 - [[Decide whether to block based on findings and mode.]] - rationale - gateway/proxy/mcp_inspector.py
 - [[Inspect a tool result for PII and encoding issues.]] - rationale - gateway/proxy/mcp_inspector.py
 - [[Inspect an outgoing tool call for security threats.]] - rationale - gateway/proxy/mcp_inspector.py

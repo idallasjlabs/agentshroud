@@ -1,13 +1,14 @@
 ---
 type: community
-members: 28
+members: 25
 ---
 
 # KillSwitchMonitor
 
-**Members:** 28 nodes
+**Members:** 25 nodes
 
 ## Members
+- [[dot-_clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-test_all_pass_when_script_valid()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[dot-test_clean_old_metrics_drops_stale_entries()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[dot-test_docker_unavailable_is_fail()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
@@ -24,18 +25,14 @@ members: 28
 - [[dot-test_slow_when_response_exceeds_timeout()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[dot-test_system_resource_cpu_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[dot-test_system_resource_memory_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[Behavior tests for KillSwitchMonitor verifyheartbeatanomaly paths. The…]] - rationale - gateway/tests/test_killswitch_monitor_behavior.py
 - [[KillSwitchMonitor]] - code - gateway/security/killswitch_monitor.py
 - [[Monitor and verify kill switch functionality. Provides automated verification…]] - rationale - gateway/security/killswitch_monitor.py
-- [[TestAnomalyDetection]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
+- [[TestAnomalyDetection_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[TestHeartbeat]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[TestStatusAndStats]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[TestVerifyKillswitch]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[_fake_stats()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[config()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[dispatcher()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[fixture_21]] - code
-- [[test_killswitch_monitor_behavior.py]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,15 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Any_2]]
-- 15 edges to [[_COMMUNITY_KillSwitchConfig]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
+- 17 edges to [[_COMMUNITY_KillSwitchConfig]]
+- 13 edges to [[_COMMUNITY_Any_2]]
+- 8 edges to [[_COMMUNITY_dot-verify_killswitch]]
 - 2 edges to [[_COMMUNITY_TestKillSwitchVerification]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[KillSwitchMonitor]] - degree 62, connects to 7 communities
-- [[test_killswitch_monitor_behavior.py]] - degree 12, connects to 1 community
-- [[config()]] - degree 3, connects to 1 community
+- [[KillSwitchMonitor]] - degree 62, connects to 9 communities
+- [[_fake_stats()]] - degree 10, connects to 1 community
+- [[TestAnomalyDetection_1]] - degree 8, connects to 1 community
+- [[TestVerifyKillswitch]] - degree 6, connects to 1 community
+- [[TestHeartbeat]] - degree 5, connects to 1 community

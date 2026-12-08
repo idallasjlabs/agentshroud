@@ -9,8 +9,8 @@ members: 12
 
 ## Members
 - [[First Time Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Prerequisites_2]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Related Notes_18]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Prerequisites_1]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Related Notes_10]] - document - docs/vault/08 - Runbooks/First Time Setup.md
 - [[Step 1 Create Secret Files]] - document - docs/vault/08 - Runbooks/First Time Setup.md
 - [[Step 2 Configure agentshroud.yaml]] - document - docs/vault/08 - Runbooks/First Time Setup.md
 - [[Step 3 Configure 1Password Items]] - document - docs/vault/08 - Runbooks/First Time Setup.md
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[First Time Setup]] - degree 12, connects to 1 community

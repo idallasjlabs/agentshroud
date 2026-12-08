@@ -12,8 +12,8 @@ members: 22
 - [[Bash Tool Parameters]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[Batch PR Reviews (parallel army!)]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[BuildingCreating]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Claude Code]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Codex CLI]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Claude Code_3]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[Codex CLI_2]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[Coding Agent (bash-first)]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[Flags]] - document - skills/openclaw/coding-agent/SKILL.md
 - [[Learnings (Jan 2026)]] - document - skills/openclaw/coding-agent/SKILL.md
@@ -44,4 +44,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[coding-agentSKILL]] - degree 8, connects to 1 community
-- [[Codex CLI]] - degree 7, connects to 1 community
+- [[Codex CLI_2]] - degree 7, connects to 1 community

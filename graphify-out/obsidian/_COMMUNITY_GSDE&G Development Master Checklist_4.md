@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-ompagentsi-mc]] - document - .omp/agents/i-mc.md
-- [[Emergency Hotfix_5]] - document - .omp/agents/i-mc.md
-- [[GSDE&G Development Master Checklist_5]] - document - .omp/agents/i-mc.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Phase 3 · QA  → `qaSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_5]] - document - .omp/agents/i-mc.md
-- [[Quick Commands_5]] - document - .omp/agents/i-mc.md
-- [[Skill Index_5]] - document - .omp/agents/i-mc.md
+- [[Emergency Hotfix_4]] - document - .github/agents/i-mc.agent.md
+- [[GSDE&G Development Master Checklist_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 3 · QA  → `qaSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Quick Commands_4]] - document - .github/agents/i-mc.agent.md
+- [[Skill Index_4]] - document - .github/agents/i-mc.agent.md
+- [[i-mc.agent]] - document - .github/agents/i-mc.agent.md
 
 ## Live Query (requires Dataview plugin)
 

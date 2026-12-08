@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Code Review (CR)_1]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Purpose_137]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Related Skills_67]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Usage_77]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Purpose_95]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Related Skills_59]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Usage_67]] - document - docker/config/openclaw/skills/i-cr/README.md
 - [[openclawskillsi-crREADME]] - document - docker/config/openclaw/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)

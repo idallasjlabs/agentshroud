@@ -8,7 +8,7 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[dot-__init__()_56]] - code - gateway/proxy/mcp_audit.py
+- [[dot-__init__()_95]] - code - gateway/proxy/mcp_audit.py
 - [[dot-__len__()]] - code - gateway/proxy/mcp_audit.py
 - [[dot-_compute_chain_hash()]] - code - gateway/proxy/mcp_audit.py
 - [[dot-entries()]] - code - gateway/proxy/mcp_audit.py
@@ -30,7 +30,7 @@ members: 34
 - [[dot-total_appended()]] - code - gateway/proxy/mcp_audit.py
 - [[dot-verify_chain()]] - code - gateway/proxy/mcp_audit.py
 - [[A single MCP tool call audit entry.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Any_26]] - code
+- [[Any_29]] - code
 - [[Audit trail for MCP tool calls, integrated with SHA-256 hash chain.]] - rationale - gateway/proxy/mcp_audit.py
 - [[Compute hash chain values. Returns (content_hash, chain_hash).]] - rationale - gateway/proxy/mcp_audit.py
 - [[Generate an MCP audit report summary.]] - rationale - gateway/proxy/mcp_audit.py

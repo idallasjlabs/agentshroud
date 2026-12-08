@@ -10,11 +10,11 @@ members: 15
 ## Members
 - [[dot-_save_rules()]] - code - gateway/security/egress_approval.py
 - [[dot-add_rule()]] - code - gateway/security/egress_approval.py
-- [[dot-cleanup_expired()_1]] - code - gateway/security/egress_approval.py
+- [[dot-cleanup_expired()_3]] - code - gateway/security/egress_approval.py
 - [[dot-matches()]] - code - gateway/security/egress_approval.py
 - [[dot-remove_rule()]] - code - gateway/security/egress_approval.py
 - [[dot-revoke_decision()]] - code - gateway/security/egress_approval.py
-- [[dot-to_dict()_3]] - code - gateway/security/egress_approval.py
+- [[dot-to_dict()_13]] - code - gateway/security/egress_approval.py
 - [[Add or modify an egress rule. Args domain Target domain action allow or…]] - rationale - gateway/security/egress_approval.py
 - [[Defines who an egress rule applies to. kind values all — applies to every…]] - rationale - gateway/security/egress_approval.py
 - [[EgressScope]] - code - gateway/security/egress_approval.py
@@ -34,12 +34,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EgressApprovalQueue]]
 - 4 edges to [[_COMMUNITY_EgressRule]]
-- 2 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_ApprovalMode]]
+- 2 edges to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
 - [[EgressScope]] - degree 10, connects to 4 communities
 - [[dot-add_rule()]] - degree 6, connects to 3 communities
 - [[dot-_save_rules()]] - degree 9, connects to 2 communities
-- [[dot-cleanup_expired()_1]] - degree 3, connects to 1 community
+- [[dot-cleanup_expired()_3]] - degree 3, connects to 1 community
 - [[dot-remove_rule()]] - degree 3, connects to 1 community

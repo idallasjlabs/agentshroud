@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-opencodeagentsmnemosyne]] - document - .opencode/agents/mnemosyne.md
-- [[Input Requirements_48]] - document - .opencode/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_6]] - document - .opencode/agents/mnemosyne.md
-- [[Output Format_63]] - document - .opencode/agents/mnemosyne.md
-- [[Persona_42]] - document - .opencode/agents/mnemosyne.md
-- [[Quality Checklist_48]] - document - .opencode/agents/mnemosyne.md
-- [[Role_114]] - document - .opencode/agents/mnemosyne.md
-- [[System Prompt_42]] - document - .opencode/agents/mnemosyne.md
+- [[dot-ompagentsmnemosyne]] - document - .omp/agents/mnemosyne.md
+- [[Input Requirements_42]] - document - .omp/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_6]] - document - .omp/agents/mnemosyne.md
+- [[Output Format_50]] - document - .omp/agents/mnemosyne.md
+- [[Persona_42]] - document - .omp/agents/mnemosyne.md
+- [[Quality Checklist_42]] - document - .omp/agents/mnemosyne.md
+- [[Role_87]] - document - .omp/agents/mnemosyne.md
+- [[System Prompt_42]] - document - .omp/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[dot-__init__()_128]] - code - gateway/security/output_schema.py
+- [[dot-__init__()_99]] - code - gateway/security/output_schema.py
 - [[dot-_register_default_schema()]] - code - gateway/security/output_schema.py
 - [[dot-register_schema()]] - code - gateway/security/output_schema.py
 - [[dot-test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
@@ -18,7 +18,7 @@ members: 34
 - [[dot-test_raw_file_path_stripped()]] - code - gateway/tests/test_output_schema.py
 - [[dot-test_raw_tool_payload_stripped()]] - code - gateway/tests/test_output_schema.py
 - [[dot-test_valid_output_passes()]] - code - gateway/tests/test_output_schema.py
-- [[dot-validate()_3]] - code - gateway/security/output_schema.py
+- [[dot-validate()]] - code - gateway/security/output_schema.py
 - [[A custom schema with a stricter max_length is applied correctly.]] - rationale - gateway/tests/test_output_schema.py
 - [[Absolute file paths should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
 - [[Base64 blobs  1 KB encoded (≈ 1370 chars) should be redacted.]] - rationale - gateway/tests/test_output_schema.py
@@ -38,8 +38,8 @@ members: 34
 - [[Unknown schema names fall back to 'default'.]] - rationale - gateway/tests/test_output_schema.py
 - [[Validate output against the named schema. Args output The agent response text…]] - rationale - gateway/security/output_schema.py
 - [[Validates outbound responses against structural schemas. Usage enforcer =…]] - rationale - gateway/security/output_schema.py
-- [[enforcer()_2]] - code - gateway/tests/test_output_schema.py
-- [[fixture_97]] - code
+- [[enforcer()]] - code - gateway/tests/test_output_schema.py
+- [[fixture_76]] - code
 - [[output_schema.py]] - code - gateway/security/output_schema.py
 - [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
 
@@ -51,7 +51,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[OutputSchemaEnforcer]] - degree 10, connects to 1 community
+- [[OutputSchemaEnforcer]] - degree 10, connects to 2 communities

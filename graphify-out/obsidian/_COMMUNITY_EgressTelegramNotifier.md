@@ -8,7 +8,7 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[dot-__init__()_195]] - code - gateway/proxy/telegram_egress_notify.py
+- [[dot-__init__()_180]] - code - gateway/proxy/telegram_egress_notify.py
 - [[dot-_api_url()]] - code - gateway/proxy/telegram_egress_notify.py
 - [[dot-_async_send()]] - code - gateway/proxy/telegram_egress_notify.py
 - [[dot-_send_request()]] - code - gateway/proxy/telegram_egress_notify.py
@@ -43,9 +43,10 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_test_egress_callback_stale.py]]
 - 4 edges to [[_COMMUNITY_telegram_egress_notify.py]]
 - 2 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[EgressTelegramNotifier]] - degree 24, connects to 4 communities
+- [[EgressTelegramNotifier]] - degree 24, connects to 5 communities
 - [[dot-answer_callback()]] - degree 4, connects to 1 community
 - [[dot-edit_decision_message()]] - degree 4, connects to 1 community

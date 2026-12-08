@@ -11,13 +11,13 @@ members: 12
 - [[dot-agentsagentsathena]] - document - .agents/agents/athena.md
 - [[description of what this does]] - document - .agents/agents/athena.md
 - [[Athena — Knowledge Distiller]] - document - .agents/agents/athena.md
-- [[Input Requirements_10]] - document - .agents/agents/athena.md
-- [[Output Format_23]] - document - .agents/agents/athena.md
-- [[Persona_4]] - document - .agents/agents/athena.md
-- [[Quality Checklist_10]] - document - .agents/agents/athena.md
-- [[Role_51]] - document - .agents/agents/athena.md
-- [[System Prompt_4]] - document - .agents/agents/athena.md
-- [[User Prompt Template_3]] - document - .agents/agents/athena.md
+- [[Input Requirements]] - document - .agents/agents/athena.md
+- [[Output Format_6]] - document - .agents/agents/athena.md
+- [[Persona]] - document - .agents/agents/athena.md
+- [[Quality Checklist]] - document - .agents/agents/athena.md
+- [[Role_11]] - document - .agents/agents/athena.md
+- [[System Prompt]] - document - .agents/agents/athena.md
+- [[User Prompt Template]] - document - .agents/agents/athena.md
 - [[cheatsheet]] - document - .agents/agents/athena.md
 - [[show_notes]] - document - .agents/agents/athena.md
 

@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[1. Scope of Change_2]] - document - .github/agents/i-pca.agent.md
-- [[2. What Changes and Why_2]] - document - .github/agents/i-pca.agent.md
-- [[3. Scalability Gate_2]] - document - .github/agents/i-pca.agent.md
-- [[4. Blast Radius_2]] - document - .github/agents/i-pca.agent.md
-- [[5. Known Limits and Assumptions_2]] - document - .github/agents/i-pca.agent.md
-- [[6. Alternatives Considered_2]] - document - .github/agents/i-pca.agent.md
-- [[7. Open Questions_2]] - document - .github/agents/i-pca.agent.md
-- [[8. Verification Plan_2]] - document - .github/agents/i-pca.agent.md
-- [[9. Current Production Status Reviewed_2]] - document - .github/agents/i-pca.agent.md
-- [[Closing Gate_2]] - document - .github/agents/i-pca.agent.md
-- [[Output Format Rules_2]] - document - .github/agents/i-pca.agent.md
-- [[Output Sections (ALL required)_2]] - document - .github/agents/i-pca.agent.md
-- [[Persisted Artifact Mode (opt-in repos only)_2]] - document - .github/agents/i-pca.agent.md
-- [[Role_10]] - document - .github/agents/i-pca.agent.md
-- [[Skill Pre-Change Analysis (PCA)_2]] - document - .github/agents/i-pca.agent.md
-- [[i-pca.agent]] - document - .github/agents/i-pca.agent.md
+- [[dot-cursoragentsi-pca]] - document - .cursor/agents/i-pca.md
+- [[1. Scope of Change_2]] - document - .cursor/agents/i-pca.md
+- [[2. What Changes and Why_2]] - document - .cursor/agents/i-pca.md
+- [[3. Scalability Gate_2]] - document - .cursor/agents/i-pca.md
+- [[4. Blast Radius_10]] - document - .cursor/agents/i-pca.md
+- [[5. Known Limits and Assumptions_2]] - document - .cursor/agents/i-pca.md
+- [[6. Alternatives Considered_2]] - document - .cursor/agents/i-pca.md
+- [[7. Open Questions_2]] - document - .cursor/agents/i-pca.md
+- [[8. Verification Plan_2]] - document - .cursor/agents/i-pca.md
+- [[9. Current Production Status Reviewed_2]] - document - .cursor/agents/i-pca.md
+- [[Closing Gate_2]] - document - .cursor/agents/i-pca.md
+- [[Output Format Rules_2]] - document - .cursor/agents/i-pca.md
+- [[Output Sections (ALL required)_2]] - document - .cursor/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)_2]] - document - .cursor/agents/i-pca.md
+- [[Role_244]] - document - .cursor/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)_2]] - document - .cursor/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 

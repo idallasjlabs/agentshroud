@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Git Workflow Guardian (GIT-GUARD)_1]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Purpose_138]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Related Skills_68]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Usage_78]] - document - docker/config/openclaw/skills/i-gg/README.md
+- [[Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/openclaw/skills/i-gg/README.md
+- [[Purpose_99]] - document - docker/config/openclaw/skills/i-gg/README.md
+- [[Related Skills_63]] - document - docker/config/openclaw/skills/i-gg/README.md
+- [[Usage_71]] - document - docker/config/openclaw/skills/i-gg/README.md
 - [[openclawskillsi-ggREADME]] - document - docker/config/openclaw/skills/i-gg/README.md
 
 ## Live Query (requires Dataview plugin)
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[Git Workflow Guardian (GIT-GUARD)_1]] - degree 5, connects to 1 community
+- [[Git Workflow Guardian (GIT-GUARD)]] - degree 5, connects to 1 community

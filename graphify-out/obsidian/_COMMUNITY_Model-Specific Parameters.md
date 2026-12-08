@@ -11,7 +11,7 @@ members: 8
 - [[Model-Specific Parameters]] - document - skills/openclaw/openai-image-gen/SKILL.md
 - [[OpenAI Image Gen]] - document - skills/openclaw/openai-image-gen/SKILL.md
 - [[Other Notable Differences]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Output_7]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Output_1]] - document - skills/openclaw/openai-image-gen/SKILL.md
 - [[Quality]] - document - skills/openclaw/openai-image-gen/SKILL.md
 - [[Run]] - document - skills/openclaw/openai-image-gen/SKILL.md
 - [[Size]] - document - skills/openclaw/openai-image-gen/SKILL.md

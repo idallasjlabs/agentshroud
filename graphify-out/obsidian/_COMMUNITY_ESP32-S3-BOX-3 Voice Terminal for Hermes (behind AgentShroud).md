@@ -25,7 +25,7 @@ members: 19
 - [[8. Gotchas (incl. AgentShroud-specific)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
 - [[9. hey buddy wake word — honest status]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
 - [[ESP32-S3-BOX-3 Voice Terminal for Hermes (behind AgentShroud)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[Sources]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[Sources_3]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
 - [[esp32-s3-hermes-voice-terminal]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
 
 ## Live Query (requires Dataview plugin)

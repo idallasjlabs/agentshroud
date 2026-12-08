@@ -10,12 +10,12 @@ members: 8
 ## Members
 - [[dot-cursoragentshermes]] - document - .cursor/agents/hermes.md
 - [[Hermes — Reference Verifier_2]] - document - .cursor/agents/hermes.md
-- [[Input Requirements_35]] - document - .cursor/agents/hermes.md
-- [[Output Format_50]] - document - .cursor/agents/hermes.md
-- [[Persona_29]] - document - .cursor/agents/hermes.md
-- [[Quality Checklist_35]] - document - .cursor/agents/hermes.md
-- [[Role_100]] - document - .cursor/agents/hermes.md
-- [[System Prompt_29]] - document - .cursor/agents/hermes.md
+- [[Input Requirements_30]] - document - .cursor/agents/hermes.md
+- [[Output Format_38]] - document - .cursor/agents/hermes.md
+- [[Persona_30]] - document - .cursor/agents/hermes.md
+- [[Quality Checklist_30]] - document - .cursor/agents/hermes.md
+- [[Role_75]] - document - .cursor/agents/hermes.md
+- [[System Prompt_30]] - document - .cursor/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

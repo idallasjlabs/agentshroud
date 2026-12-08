@@ -26,7 +26,7 @@ members: 33
 - [[Kill Switch (freeze  shutdown  disconnect)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Modified]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[NET_RAW Capability Removal]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Next Steps_8]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Next Steps_7]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[No Changes (Already Correct)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[PHASE_3A_3B_IMPLEMENTATION]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 - [[Phase 3A & 3B Implementation Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md

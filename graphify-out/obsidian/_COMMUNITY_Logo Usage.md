@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[Backgrounds]] - document - branding/guidelines/brand-guidelines.md
 - [[Clear Space]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Usage_3]] - document - branding/guidelines/brand-guidelines.md
+- [[Logo Usage]] - document - branding/guidelines/brand-guidelines.md
 - [[Minimum Size]] - document - branding/guidelines/brand-guidelines.md
 - [[Prohibited Uses_1]] - document - branding/guidelines/brand-guidelines.md
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines_1]]
+- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
 
 ## Top bridge nodes
-- [[Logo Usage_3]] - degree 5, connects to 1 community
+- [[Logo Usage]] - degree 5, connects to 1 community

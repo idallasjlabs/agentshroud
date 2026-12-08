@@ -8,8 +8,8 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-__init__()_21]] - code - gateway/security/output_canary.py
-- [[dot-setup_method()_7]] - code - gateway/tests/test_output_canary.py
+- [[dot-__init__()_41]] - code - gateway/security/output_canary.py
+- [[dot-setup_method()_6]] - code - gateway/tests/test_output_canary.py
 - [[dot-test_incident_logging()]] - code - gateway/tests/test_output_canary.py
 - [[dot-test_partial_canary_match_handling()]] - code - gateway/tests/test_output_canary.py
 - [[CanaryConfig]] - code - gateway/security/output_canary.py
@@ -18,7 +18,7 @@ members: 11
 - [[Set up test fixtures._1]] - rationale - gateway/tests/test_output_canary.py
 - [[Test handling of partial canary matches.]] - rationale - gateway/tests/test_output_canary.py
 - [[Test that incidents are logged when enabled.]] - rationale - gateway/tests/test_output_canary.py
-- [[patch_3]] - code
+- [[patch_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,6 +35,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[CanaryConfig]] - degree 8, connects to 2 communities
 - [[dot-test_incident_logging()]] - degree 5, connects to 2 communities
-- [[dot-setup_method()_7]] - degree 4, connects to 2 communities
+- [[dot-setup_method()_6]] - degree 4, connects to 2 communities
 - [[dot-test_partial_canary_match_handling()]] - degree 4, connects to 2 communities
-- [[dot-__init__()_21]] - degree 3, connects to 1 community
+- [[dot-__init__()_41]] - degree 3, connects to 1 community

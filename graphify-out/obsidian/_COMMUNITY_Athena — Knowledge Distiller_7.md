@@ -1,18 +1,25 @@
 ---
 type: community
-members: 5
+members: 12
 ---
 
 # Athena — Knowledge Distiller
 
-**Members:** 5 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_7]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Purpose_119]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Related Skills_49]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Usage_59]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[hermesskillsi-athenaREADME]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[dot-opencodeagentsathena]] - document - .opencode/agents/athena.md
+- [[description of what this does_7]] - document - .opencode/agents/athena.md
+- [[Athena — Knowledge Distiller_7]] - document - .opencode/agents/athena.md
+- [[Input Requirements_7]] - document - .opencode/agents/athena.md
+- [[Output Format_14]] - document - .opencode/agents/athena.md
+- [[Persona_7]] - document - .opencode/agents/athena.md
+- [[Quality Checklist_7]] - document - .opencode/agents/athena.md
+- [[Role_18]] - document - .opencode/agents/athena.md
+- [[System Prompt_7]] - document - .opencode/agents/athena.md
+- [[User Prompt Template_7]] - document - .opencode/agents/athena.md
+- [[cheatsheet_7]] - document - .opencode/agents/athena.md
+- [[show_notes_7]] - document - .opencode/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 

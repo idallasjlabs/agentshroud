@@ -12,7 +12,7 @@ members: 13
 - [[Cleanup Warning]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[Docker Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[Inspecting Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Related Notes_11]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[Related Notes_3]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[Volume Details]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[Volume Inventory]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[agentshroud-browsers]] - document - docs/vault/06 - Containers & Services/volumes.md
@@ -20,7 +20,7 @@ members: 13
 - [[agentshroud-ssh]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[agentshroud-workspace]] - document - docs/vault/06 - Containers & Services/volumes.md
 - [[gateway-data]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[volumes_2]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
 
 ## Live Query (requires Dataview plugin)
 
