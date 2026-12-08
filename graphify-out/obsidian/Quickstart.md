@@ -1,18 +1,24 @@
 ---
-source_file: "docker/QUICKSTART.md"
+source_file: "README.md"
 type: "document"
-community: "Community 923"
-location: "L1"
+community: "Quickstart"
+location: "L285"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_923
+  - community/Quickstart
 ---
 
-# QUICKSTART.md
+# Quickstart
 
 ## Connections
-- [[AgentShroud Phase 3 - Quick Start Guide]] - `contains` [EXTRACTED]
-- [[dockerREADME]] - `references` [EXTRACTED]
+- [[1. Clone]] - `contains` [EXTRACTED]
+- [[2. Store credentials]] - `contains` [EXTRACTED]
+- [[3. Start the stack]] - `contains` [EXTRACTED]
+- [[4. Verify]] - `contains` [EXTRACTED]
+- [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - `contains` [EXTRACTED]
+- [[Prerequisites_5]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
+- [[`asb` reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_923
+#graphify/document #graphify/EXTRACTED #community/Quickstart

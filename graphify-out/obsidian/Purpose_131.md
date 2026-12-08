@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/README.md"
+source_file: "docker/config/hermes/skills/i-cr/README.md"
 type: "document"
-community: "Community 1685"
+community: "Project Management (SKILL)"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1685
+  - community/Project_Management_SKILL
 ---
 
 # Purpose
 
 ## Connections
-- [[Athena — Knowledge Distiller_8]] - `contains` [EXTRACTED]
+- [[Code Review (CR)_2]] - `contains` [EXTRACTED]
+- [[Code Review (i-cr)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1685
+#graphify/document #graphify/EXTRACTED #community/Project_Management_SKILL

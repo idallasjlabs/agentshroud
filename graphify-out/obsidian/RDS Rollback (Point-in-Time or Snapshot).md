@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-production.agent.md"
+source_file: ".agents/agents/i-production.md"
 type: "document"
-community: "Community 762"
-location: "L92"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_762
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # RDS Rollback (Point-in-Time or Snapshot)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 3 MITIGATE (Rollback First!)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_762
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docker/config/openclaw/skills/i-bs/README.md"
 type: "document"
-community: "Community 1735"
-location: "L15"
+community: "Branding Specialist (BS)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1735
+  - community/Branding_Specialist_BS
 ---
 
 # Purpose
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1735
+#graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

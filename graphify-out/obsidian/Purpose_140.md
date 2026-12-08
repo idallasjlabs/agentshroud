@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mnemosyne/README.md"
+source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "Community 1700"
-location: "L6"
+community: "clamav_scanner.py"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1700
+  - community/clamav_scannerpy
 ---
 
 # Purpose
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_9]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1700
+#graphify/document #graphify/EXTRACTED #community/clamav_scannerpy

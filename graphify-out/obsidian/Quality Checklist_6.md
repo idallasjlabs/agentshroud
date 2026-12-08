@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/apollo.md"
+source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Community 917"
-location: "L139"
+community: "Athena — Knowledge Distiller"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_917
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Apollo — Audio Systems Producer_2]] - `contains` [EXTRACTED]
+- [[description of what this does_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_917
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

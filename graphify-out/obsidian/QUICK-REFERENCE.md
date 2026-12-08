@@ -1,12 +1,12 @@
 ---
 source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "Community 1364"
+community: "AgentShroud Primary Logo"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1364
+  - community/AgentShroud_Primary_Logo
 ---
 
 # QUICK-REFERENCE.md
@@ -17,4 +17,4 @@ tags:
 - [[INDEX]] - `references` [EXTRACTED]
 - [[brandingREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1364
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Primary_Logo

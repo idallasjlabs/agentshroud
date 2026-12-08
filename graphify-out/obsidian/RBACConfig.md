@@ -1,39 +1,39 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 5"
+community: "RBACConfig"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # RBACConfig
 
 ## Connections
-- [[.__init__()_39]] - `calls` [EXTRACTED]
-- [[.__init__()_49]] - `calls` [EXTRACTED]
-- [[.__init__()_180]] - `calls` [EXTRACTED]
-- [[.__init__()_108]] - `calls` [EXTRACTED]
-- [[.__init__()_86]] - `calls` [EXTRACTED]
-- [[.__init__()_30]] - `references` [EXTRACTED]
-- [[.__post_init__()_7]] - `calls` [EXTRACTED]
-- [[.__post_init__()_3]] - `method` [EXTRACTED]
-- [[._ensure_rbac()]] - `calls` [EXTRACTED]
-- [[._filter_inbound_updates()]] - `calls` [EXTRACTED]
-- [[._is_owner()]] - `calls` [EXTRACTED]
-- [[._make_rbac()]] - `references` [EXTRACTED]
-- [[.get_user_groups_by_id()]] - `method` [EXTRACTED]
-- [[.get_user_role()_1]] - `method` [EXTRACTED]
-- [[.get_users_by_role()]] - `method` [EXTRACTED]
-- [[.is_admin_or_higher()]] - `method` [EXTRACTED]
-- [[.is_collaborator_or_higher()]] - `method` [EXTRACTED]
-- [[.is_owner()_3]] - `method` [EXTRACTED]
-- [[.process_request()]] - `calls` [EXTRACTED]
-- [[.set_user_role()]] - `method` [EXTRACTED]
-- [[.test_bearer_header_valid()]] - `calls` [EXTRACTED]
-- [[.wire_teams_config()]] - `method` [EXTRACTED]
+- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_81]] - `calls` [EXTRACTED]
+- [[dot-__init__()_118]] - `calls` [EXTRACTED]
+- [[dot-__init__()_176]] - `calls` [EXTRACTED]
+- [[dot-__init__()_163]] - `calls` [EXTRACTED]
+- [[dot-__init__()_177]] - `references` [EXTRACTED]
+- [[dot-__post_init__()_3]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_6]] - `method` [EXTRACTED]
+- [[dot-_ensure_rbac()]] - `calls` [EXTRACTED]
+- [[dot-_filter_inbound_updates()]] - `calls` [EXTRACTED]
+- [[dot-_is_owner()_1]] - `calls` [EXTRACTED]
+- [[dot-_make_rbac()]] - `references` [EXTRACTED]
+- [[dot-get_user_groups_by_id()]] - `method` [EXTRACTED]
+- [[dot-get_user_role()_1]] - `method` [EXTRACTED]
+- [[dot-get_users_by_role()]] - `method` [EXTRACTED]
+- [[dot-is_admin_or_higher()]] - `method` [EXTRACTED]
+- [[dot-is_collaborator_or_higher()]] - `method` [EXTRACTED]
+- [[dot-is_owner()_1]] - `method` [EXTRACTED]
+- [[dot-process_request()]] - `calls` [EXTRACTED]
+- [[dot-set_user_role()]] - `method` [EXTRACTED]
+- [[dot-test_bearer_header_valid()]] - `calls` [EXTRACTED]
+- [[dot-wire_teams_config()]] - `method` [EXTRACTED]
 - [[Configuration for Role-Based Access Control.]] - `rationale_for` [EXTRACTED]
 - [[ContributorManager]] - `uses` [INFERRED]
 - [[MCPPermissionManager]] - `uses` [INFERRED]
@@ -50,8 +50,8 @@ tags:
 - [[WebhookReceiver]] - `uses` [INFERRED]
 - [[_get_rbac_manager()]] - `calls` [EXTRACTED]
 - [[_make_owner_caller()]] - `uses` [INFERRED]
-- [[_make_rbac()]] - `calls` [EXTRACTED]
 - [[_make_rbac()_1]] - `calls` [EXTRACTED]
+- [[_make_rbac()]] - `calls` [EXTRACTED]
 - [[_process_inbound()]] - `calls` [EXTRACTED]
 - [[_resolve_effective_agent_id()]] - `calls` [EXTRACTED]
 - [[auth_login()]] - `uses` [INFERRED]
@@ -62,24 +62,24 @@ tags:
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `imports` [EXTRACTED]
+- [[mcp_permissions.py]] - `imports` [EXTRACTED]
 - [[mcp_policy.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[pipeline.py_1]] - `imports` [EXTRACTED]
 - [[privacy_policy.py]] - `imports` [EXTRACTED]
-- [[rbac()_2]] - `uses` [INFERRED]
-- [[rbac()_5]] - `uses` [INFERRED]
 - [[rbac()_1]] - `uses` [INFERRED]
-- [[rbac()_3]] - `uses` [INFERRED]
+- [[rbac()_2]] - `uses` [INFERRED]
 - [[rbac()_4]] - `uses` [INFERRED]
+- [[rbac()_5]] - `uses` [INFERRED]
+- [[rbac()]] - `uses` [INFERRED]
 - [[rbac.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[run()]] - `uses` [INFERRED]
-- [[set_user_role()]] - `uses` [INFERRED]
+- [[run()_5]] - `uses` [INFERRED]
+- [[set_user_role()_1]] - `uses` [INFERRED]
 - [[shared_memory.py]] - `imports` [EXTRACTED]
 - [[socauth.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_group_isolation.py]] - `imports` [EXTRACTED]
 - [[test_group_rbac.py]] - `imports` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
@@ -98,4 +98,4 @@ tags:
 - [[websocket.py]] - `imports` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

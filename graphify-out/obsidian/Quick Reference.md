@@ -1,24 +1,17 @@
 ---
-source_file: "docs/vault/00 - START HERE/Quick Reference.md"
+source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
 type: "document"
-community: "Community 307"
-location: "L1"
+community: "Browser-Fetch Skill for 1Password Share Links"
+location: "L381"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Browser-Fetch_Skill_for_1Password_Share_Links
 ---
 
-# Quick Reference.md
+# Quick Reference
 
 ## Connections
-- [[Error Index]] - `references` [EXTRACTED]
-- [[First Time Setup_1]] - `references` [EXTRACTED]
-- [[Health Checks]] - `references` [EXTRACTED]
-- [[Home]] - `references` [EXTRACTED]
-- [[Kill Switch Procedure_1]] - `references` [EXTRACTED]
-- [[Quick Reference — AgentShroud]] - `contains` [EXTRACTED]
-- [[Restart Procedure]] - `references` [EXTRACTED]
-- [[Troubleshooting Matrix]] - `references` [EXTRACTED]
+- [[Browser-Fetch Skill for 1Password Share Links]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Browser-Fetch_Skill_for_1Password_Share_Links

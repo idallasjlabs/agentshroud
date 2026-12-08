@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "Community 278"
+community: "test_docs_accuracy.py"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/test_docs_accuracypy
 ---
 
 # README claims Python 3.9+.
 
 ## Connections
-- [[.test_python_version_claim()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_python_version_claim()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/test_docs_accuracypy
