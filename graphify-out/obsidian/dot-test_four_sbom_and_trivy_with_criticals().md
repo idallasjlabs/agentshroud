@@ -12,7 +12,7 @@ tags:
 # .test_four_sbom_and_trivy_with_criticals()
 
 ## Connections
-- [[TestScoreSupplyChain]] - `method` [EXTRACTED]
+- [[TestScoreSupplyChain_1]] - `method` [EXTRACTED]
 - [[_mock_dir_with_files()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_mock_dir_with_files

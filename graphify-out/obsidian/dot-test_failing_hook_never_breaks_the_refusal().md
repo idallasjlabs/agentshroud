@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "_linked"
+community: "EdgeStore"
 location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_linked
+  - community/EdgeStore
 ---
 
 # .test_failing_hook_never_breaks_the_refusal()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestKilledAuthIsAuditedAndRecoverable]] - `method` [EXTRACTED]
 - [[_linked()]] - `calls` [EXTRACTED]
-- [[boom()_15]] - `indirect_call` [INFERRED]
+- [[boom()_13]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_linked
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

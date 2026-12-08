@@ -12,11 +12,11 @@ tags:
 # .test_engine_denies_unknown_server_under_default()
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `method` [EXTRACTED]
 - [[The synthesised default, fed to the engine, DENIES an unknown server.]] - `rationale_for` [EXTRACTED]
-- [[_write()_1]] - `calls` [EXTRACTED]
+- [[_write()_2]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

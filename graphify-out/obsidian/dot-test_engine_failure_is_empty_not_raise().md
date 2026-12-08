@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestLocalAgentHealthHelper]] - `method` [EXTRACTED]
-- [[list_services()_2]] - `contains` [EXTRACTED]
+- [[list_services()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

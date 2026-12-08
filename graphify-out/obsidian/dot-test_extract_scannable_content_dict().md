@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "ingest_api/models.py"
+community: "lifespan.py"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/modelspy
+  - community/lifespanpy
 ---
 
 # .test_extract_scannable_content_dict()
@@ -15,4 +15,4 @@ tags:
 - [[Test content extraction from dictionary results]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/modelspy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy
