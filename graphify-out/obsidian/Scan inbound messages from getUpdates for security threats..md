@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L4220"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/TelegramAPIProxy
 ---
 
 # Scan inbound messages from getUpdates for security threats.
 
 ## Connections
-- [[._filter_inbound_updates()]] - `rationale_for` [EXTRACTED]
+- [[dot-_filter_inbound_updates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

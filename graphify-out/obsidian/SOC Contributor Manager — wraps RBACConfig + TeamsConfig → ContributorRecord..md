@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "rationale"
-community: "Community 49"
+community: "soc/models.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/modelspy
 ---
 
 # SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[contributors.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_49
+#graphify/rationale #graphify/EXTRACTED #community/soc/modelspy

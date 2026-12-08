@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 66"
+community: "scanner_integration.py"
 location: "L1889"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/scanner_integrationpy
 ---
 
 # Score domain 27: Memory Integrity (0-5). OWASP ASI-08, MITRE ATLAS.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_score_memory_integrity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_66
+#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy

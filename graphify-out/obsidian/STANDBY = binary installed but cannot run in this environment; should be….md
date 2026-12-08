@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "rationale"
-community: "Community 49"
+community: "soc/models.py"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/soc/modelspy
 ---
 
 # STANDBY = binary installed but cannot run in this environment; should be…
 
 ## Connections
-- [[.test_standby_service()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_standby_service()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_49
+#graphify/rationale #graphify/EXTRACTED #community/soc/modelspy

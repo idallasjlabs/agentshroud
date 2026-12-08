@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 166"
+community: "TestPIIDetection"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_166
+  - community/TestPIIDetection
 ---
 
 # SSN with spaces: 123 45 6789.
 
 ## Connections
-- [[.test_ssn_space_separated()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_ssn_space_separated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_166
+#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection

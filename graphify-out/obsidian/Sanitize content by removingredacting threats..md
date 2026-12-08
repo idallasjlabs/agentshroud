@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "Community 1161"
+community: "middleware.py"
 location: "L161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1161
+  - community/middlewarepy
 ---
 
 # Sanitize content by removing/redacting threats.
 
 ## Connections
-- [[.sanitize_content()]] - `rationale_for` [EXTRACTED]
+- [[dot-sanitize_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1161
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

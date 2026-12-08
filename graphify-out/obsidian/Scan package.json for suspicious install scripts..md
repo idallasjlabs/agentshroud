@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "Community 111"
+community: "GitGuard"
 location: "L243"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/GitGuard
 ---
 
 # Scan package.json for suspicious install scripts.
 
 ## Connections
-- [[._scan_package_json()]] - `rationale_for` [EXTRACTED]
+- [[dot-_scan_package_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_111
+#graphify/rationale #graphify/EXTRACTED #community/GitGuard

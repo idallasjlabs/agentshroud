@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 0"
+community: "RedactionResult"
 location: "L290"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/RedactionResult
 ---
 
 # Sanitize using Microsoft Presidio Wraps synchronous Presidio calls in…
 
 ## Connections
-- [[._sanitize_presidio()]] - `rationale_for` [EXTRACTED]
+- [[dot-_sanitize_presidio()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/RedactionResult

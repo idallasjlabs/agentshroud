@@ -1,14 +1,14 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 2522"
+community: "SecureBrowser.get_audit_log"
 location: "browse.py:421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2522
+  - community/SecureBrowserget_audit_log
 ---
 
 # SecureBrowser.get_audit_log()
 
-#graphify/code #graphify/EXTRACTED #community/Community_2522
+#graphify/code #graphify/EXTRACTED #community/SecureBrowserget_audit_log

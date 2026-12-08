@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 543"
+community: "SessionContext"
 location: "L281"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_543
+  - community/SessionContext
 ---
 
 # Score agent response for potential leaks.
 
 ## Connections
-- [[._score_response_patterns()]] - `rationale_for` [EXTRACTED]
+- [[dot-_score_response_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_543
+#graphify/rationale #graphify/EXTRACTED #community/SessionContext

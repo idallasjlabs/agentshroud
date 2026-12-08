@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/sad.md"
 type: "document"
-community: "Community 829"
+community: "System Audit & Documentation"
 location: "L137"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_829
+  - community/System_Audit__Documentation
 ---
 
 # SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_829
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

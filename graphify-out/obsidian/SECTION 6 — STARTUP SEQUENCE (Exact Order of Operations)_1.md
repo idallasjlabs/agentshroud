@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/sad/SKILL.md"
 type: "document"
-community: "Community 834"
+community: "System Audit & Documentation"
 location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_834
+  - community/System_Audit__Documentation
 ---
 
 # SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_834
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

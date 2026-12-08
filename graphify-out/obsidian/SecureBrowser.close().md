@@ -1,14 +1,14 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 2520"
+community: "SecureBrowser.close"
 location: "browse.py:401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2520
+  - community/SecureBrowserclose
 ---
 
 # SecureBrowser.close()
 
-#graphify/code #graphify/EXTRACTED #community/Community_2520
+#graphify/code #graphify/EXTRACTED #community/SecureBrowserclose
