@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_local_parity.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "_make_proxy"
-location: "L42"
+community: "test_redteam_probes.py"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/test_redteam_probespy
 ---
 
 # .sanitize()
 
 ## Connections
-- [[_FakeSanitizer_1]] - `method` [EXTRACTED]
+- [[_BrokenSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

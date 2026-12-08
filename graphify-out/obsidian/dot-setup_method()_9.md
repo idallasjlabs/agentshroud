@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_canary_tripwire.py"
 type: "code"
-community: "TestScanParameterAllowlists"
-location: "L663"
+community: "CanaryTripwire"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScanParameterAllowlists
+  - community/CanaryTripwire
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[CanaryTripwire]] - `calls` [EXTRACTED]
+- [[TestCanaryTripwire]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScanParameterAllowlists
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

@@ -1,23 +1,18 @@
 ---
-source_file: "gateway/security/tool_result_injection.py"
+source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L245"
+community: "MiddlewareManager"
+location: "L1263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/MiddlewareManager
 ---
 
 # .scan_tool_result()
 
 ## Connections
-- [[dot-_detect_encoded_injection()]] - `calls` [EXTRACTED]
-- [[dot-_detect_unicode_obfuscation()]] - `calls` [EXTRACTED]
-- [[InjectionResult]] - `calls` [EXTRACTED]
-- [[Scan tool result content for injection attempts. Args tool_name Name of the…]] - `rationale_for` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
-- [[normalize_input()]] - `calls` [EXTRACTED]
-- [[strip_markdown_exfil()]] - `calls` [EXTRACTED]
+- [[MiddlewareManager]] - `method` [EXTRACTED]
+- [[Scan tool result for injection attempts and return sanitized content. Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

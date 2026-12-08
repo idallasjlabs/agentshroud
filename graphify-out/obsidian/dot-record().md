@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/security/egress_monitor.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "EgressEvent"
-location: "L90"
+community: "lifespan.py"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/lifespanpy
 ---
 
 # .record()
 
 ## Connections
-- [[EgressEvent]] - `references` [EXTRACTED]
-- [[EgressMonitor]] - `method` [EXTRACTED]
+- [[dot-_hash_content()]] - `calls` [EXTRACTED]
+- [[Create a new ledger entry Args source Source identifier (shortcut,…]] - `rationale_for` [EXTRACTED]
+- [[DataLedger]] - `method` [EXTRACTED]
+- [[LedgerEntry]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

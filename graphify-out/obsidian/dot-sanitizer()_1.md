@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_performance.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "PromptGuard"
-location: "L52"
+community: "lifespan.py"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # .sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `calls` [EXTRACTED]
+- [[PIIConfig]] - `calls` [INFERRED]
 - [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[TestPIISanitizerPerformance]] - `method` [EXTRACTED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[fixture_91]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

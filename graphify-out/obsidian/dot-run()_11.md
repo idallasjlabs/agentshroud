@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L56"
+community: "FalcoAlertWatcher"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/FalcoAlertWatcher
 ---
 
 # .run()
 
 ## Connections
-- [[Any_81]] - `references` [EXTRACTED]
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[dot-_process_new_alerts()]] - `calls` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `method` [EXTRACTED]
+- [[Poll Falco alert files until stopped.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

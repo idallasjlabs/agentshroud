@@ -12,7 +12,7 @@ tags:
 # .scan_skill_tree()
 
 ## Connections
-- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_file()]] - `calls` [EXTRACTED]
 - [[Scan every file in a skillMCPagent tree and aggregate findings. ``files``…]] - `rationale_for` [EXTRACTED]
 - [[ScanResult]] - `calls` [EXTRACTED]
 - [[SkillGuard]] - `method` [EXTRACTED]

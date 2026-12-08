@@ -12,8 +12,8 @@ tags:
 # .send_request()
 
 ## Connections
-- [[dot-start()_2]] - `calls` [EXTRACTED]
-- [[Any_91]] - `references` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[Any_41]] - `references` [EXTRACTED]
 - [[Send a JSON-RPC request and read the response.]] - `rationale_for` [EXTRACTED]
 - [[StdioConnection]] - `method` [EXTRACTED]
 

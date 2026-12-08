@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "middleware.py"
+community: "KeyRotationManager"
 location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/KeyRotationManager
 ---
 
 # .rotate_credential()
@@ -18,8 +18,8 @@ tags:
 - [[dot-_validate_credential()]] - `calls` [EXTRACTED]
 - [[dot-check_and_rotate_due_credentials()]] - `calls` [EXTRACTED]
 - [[dot-emergency_rotate_credential()]] - `calls` [EXTRACTED]
-- [[Any_17]] - `references` [EXTRACTED]
+- [[Any_58]] - `references` [EXTRACTED]
 - [[KeyRotationManager]] - `method` [EXTRACTED]
 - [[Rotate a single credential with zero downtime. Workflow generate new →…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

@@ -18,10 +18,10 @@ tags:
 - [[dot-_strip_fieldflare_unsupported_fields()]] - `calls` [EXTRACTED]
 - [[dot-_suppress_qwen3_thinking()]] - `calls` [EXTRACTED]
 - [[dot-_widen_optional_tool_param_types()]] - `calls` [EXTRACTED]
-- [[Any_24]] - `references` [EXTRACTED]
+- [[Any_23]] - `references` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
 - [[Proxy a streaming LLM API request, yielding SSE chunks as they arrive. Used…]] - `rationale_for` [EXTRACTED]
 - [[_bytes_only()]] - `contains` [EXTRACTED]
-- [[_stream()_1]] - `contains` [EXTRACTED]
+- [[_stream()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LLMProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "GroupRegistry"
+community: "TelegramAPIProxy"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRegistry
+  - community/TelegramAPIProxy
 ---
 
 # .remove_member()
@@ -16,4 +16,4 @@ tags:
 - [[Remove a user from a group (auto-groups are updated in-memory only).]] - `rationale_for` [EXTRACTED]
 - [[_persist_groups()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRegistry
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

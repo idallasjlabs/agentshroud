@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "MemoryTokenStorage"
+community: "EnhancedApprovalQueue"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryTokenStorage
+  - community/EnhancedApprovalQueue
 ---
 
 # .set_client_info()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MemoryTokenStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryTokenStorage
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
