@@ -1,17 +1,17 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "Community 1440"
+community: "AgentShroud™ Security Policy"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1440
+  - community/AgentShroud_Security_Policy
 ---
 
 # Layer 3 — Output Protection
 
 ## Connections
-- [[Security Architecture]] - `contains` [EXTRACTED]
+- [[Security Architecture_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1440
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Policy

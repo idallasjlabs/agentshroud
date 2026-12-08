@@ -1,32 +1,32 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "Community 209"
+community: "KillSwitchConfig"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/KillSwitchConfig
 ---
 
 # KillSwitchConfig
 
 ## Connections
-- [[.__init__()_221]] - `references` [EXTRACTED]
-- [[._make_monitor()]] - `calls` [EXTRACTED]
-- [[.from_env()_3]] - `method` [EXTRACTED]
-- [[.test_anomaly_detection_excessive_tool_calls()]] - `calls` [EXTRACTED]
-- [[.test_anomaly_detection_normal()]] - `calls` [EXTRACTED]
-- [[.test_default_config()_8]] - `calls` [EXTRACTED]
-- [[.test_get_status()]] - `calls` [EXTRACTED]
-- [[.test_heartbeat_check()]] - `calls` [EXTRACTED]
-- [[.test_init()]] - `calls` [EXTRACTED]
-- [[.test_killswitch_dry_run_disabled()]] - `calls` [EXTRACTED]
-- [[.test_verify_killswitch_script_not_exists()]] - `calls` [EXTRACTED]
-- [[.to_dict()_15]] - `method` [EXTRACTED]
+- [[dot-__init__()_80]] - `references` [EXTRACTED]
+- [[dot-_make_monitor()]] - `calls` [EXTRACTED]
+- [[dot-from_env()]] - `method` [EXTRACTED]
+- [[dot-test_anomaly_detection_excessive_tool_calls()]] - `calls` [EXTRACTED]
+- [[dot-test_anomaly_detection_normal()]] - `calls` [EXTRACTED]
+- [[dot-test_default_config()_4]] - `calls` [EXTRACTED]
+- [[dot-test_get_status()]] - `calls` [EXTRACTED]
+- [[dot-test_heartbeat_check()]] - `calls` [EXTRACTED]
+- [[dot-test_init()]] - `calls` [EXTRACTED]
+- [[dot-test_killswitch_dry_run_disabled()]] - `calls` [EXTRACTED]
+- [[dot-test_verify_killswitch_script_not_exists()]] - `calls` [EXTRACTED]
+- [[dot-to_dict()_6]] - `method` [EXTRACTED]
 - [[Configuration for kill switch monitoring and verification.]] - `rationale_for` [EXTRACTED]
 - [[KillSwitchMonitor]] - `uses` [INFERRED]
-- [[TestKillSwitchConfig_1]] - `uses` [INFERRED]
+- [[TestKillSwitchConfig]] - `uses` [INFERRED]
 - [[TestKillSwitchMonitor]] - `uses` [INFERRED]
 - [[TestKillSwitchVerification]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]
@@ -38,4 +38,4 @@ tags:
 - [[test_killswitch_monitor_behavior.py]] - `imports` [EXTRACTED]
 - [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_209
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

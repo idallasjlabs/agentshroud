@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "Community 21"
+community: "test_mcp_proxy.py"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/test_mcp_proxypy
 ---
 
 # Load optional admin-private tool patterns from policy file.
 
 ## Connections
-- [[._load_privacy_policy()]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_privacy_policy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy

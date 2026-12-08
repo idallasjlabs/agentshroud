@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
 type: "document"
-community: "Community 1005"
-location: "L24"
+community: "mcp_audit.py"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1005
+  - community/mcp_auditpy
 ---
 
 # Key Classes / Functions
 
 ## Connections
-- [[compose_generator.py_2]] - `contains` [EXTRACTED]
+- [[mcp_audit.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1005
+#graphify/document #graphify/EXTRACTED #community/mcp_auditpy

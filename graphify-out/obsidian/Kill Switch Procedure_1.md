@@ -1,19 +1,19 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Kill Switch Procedure.md"
 type: "document"
-community: "Community 307"
+community: "Architecture Overview.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Architecture_Overviewmd
 ---
 
 # Kill Switch Procedure.md
 
 ## Connections
 - [[Kill Switch Procedure]] - `contains` [EXTRACTED]
-- [[Quick Reference]] - `references` [EXTRACTED]
-- [[Shutdown & Recovery_1]] - `references` [EXTRACTED]
+- [[Quick Reference_14]] - `references` [EXTRACTED]
+- [[Shutdown & Recovery]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
