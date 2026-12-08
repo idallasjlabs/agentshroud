@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "rationale"
-community: "Community 229"
+community: "CompetitiveIntelReport"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/CompetitiveIntelReport
 ---
 
 # Derive content_hash from the canonical content fields. Only computed when…
 
 ## Connections
-- [[._compute_content_hash()]] - `rationale_for` [EXTRACTED]
+- [[dot-_compute_content_hash()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_229
+#graphify/rationale #graphify/EXTRACTED #community/CompetitiveIntelReport

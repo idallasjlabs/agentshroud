@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 713"
+community: ".analyze_tool_call"
 location: "L399"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_713
+  - community/analyze_tool_call
 ---
 
 # Detect if current call completes a suspicious pattern.
 
 ## Connections
-- [[._detect_chain_patterns()]] - `rationale_for` [EXTRACTED]
+- [[dot-_detect_chain_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_713
+#graphify/rationale #graphify/EXTRACTED #community/analyze_tool_call

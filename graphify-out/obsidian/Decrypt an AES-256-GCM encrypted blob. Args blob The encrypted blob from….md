@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "rationale"
-community: "Community 100"
+community: "EncryptedStore"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/EncryptedStore
 ---
 
 # Decrypt an AES-256-GCM encrypted blob. Args: blob: The encrypted blob from…
 
 ## Connections
-- [[.decrypt()]] - `rationale_for` [EXTRACTED]
+- [[dot-decrypt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_100
+#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L2703"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/TelegramAPIProxy
 ---
 
 # Detect raw/embedded tool payload text in user input.
 
 ## Connections
-- [[._looks_like_tool_payload_text()]] - `rationale_for` [EXTRACTED]
+- [[dot-_looks_like_tool_payload_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 950"
+community: "TrustManager"
 location: "L562"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_950
+  - community/TrustManager
 ---
 
 # Different sessions should have different identities.
 
 ## Connections
-- [[.test_session_cannot_impersonate()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_session_cannot_impersonate()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_950
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

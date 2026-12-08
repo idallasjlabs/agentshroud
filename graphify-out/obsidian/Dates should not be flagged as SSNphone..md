@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 166"
+community: "TestPIIDetection"
 location: "L141"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_166
+  - community/TestPIIDetection
 ---
 
 # Dates should not be flagged as SSN/phone.
 
 ## Connections
-- [[.test_no_false_positive_on_dates()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_no_false_positive_on_dates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_166
+#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection

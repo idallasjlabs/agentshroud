@@ -1,11 +1,11 @@
 ---
 source_file: "dashboard/README.md"
 type: "concept"
-community: "Community 480"
+community: "dashboard/README.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/dashboard/READMEmd
 ---
 
 # DataLedger Component (Forwarded Content Viewer)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[dashboardREADME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_480
+#graphify/concept #graphify/EXTRACTED #community/dashboard/READMEmd
