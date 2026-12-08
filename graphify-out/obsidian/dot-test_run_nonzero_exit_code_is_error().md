@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestTrivyRun]] - `method` [EXTRACTED]
-- [[patch_1]] - `references` [EXTRACTED]
+- [[patch_6]] - `references` [EXTRACTED]
 - [[returncode 0 = clean, 1 = vulns found (both expected); anything else means…]] - `rationale_for` [EXTRACTED]
-- [[run_trivy_scan()]] - `calls` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run_trivy_scan

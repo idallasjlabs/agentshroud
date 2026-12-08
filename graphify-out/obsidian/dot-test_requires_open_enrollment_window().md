@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "_linked"
+community: "EdgeStore"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_linked
+  - community/EdgeStore
 ---
 
 # .test_requires_open_enrollment_window()
@@ -15,4 +15,4 @@ tags:
 - [[TestRegistration]] - `method` [EXTRACTED]
 - [[_client_info()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_linked
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

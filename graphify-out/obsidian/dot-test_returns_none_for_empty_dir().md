@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestGetSbom]] - `method` [EXTRACTED]
-- [[get_sbom()_1]] - `calls` [EXTRACTED]
+- [[get_sbom()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/get_sbom

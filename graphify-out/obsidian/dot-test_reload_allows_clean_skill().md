@@ -12,7 +12,7 @@ tags:
 # .test_reload_allows_clean_skill()
 
 ## Connections
-- [[Path_40]] - `references` [EXTRACTED]
+- [[Path_35]] - `references` [EXTRACTED]
 - [[TestClient_1]] - `references` [EXTRACTED]
 - [[TestReloadIntegration]] - `method` [EXTRACTED]
 - [[_write_tree()]] - `calls` [EXTRACTED]

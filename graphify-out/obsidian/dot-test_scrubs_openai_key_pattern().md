@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "TestScrubCommandOutput"
+community: "test_env_guard_class.py"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScrubCommandOutput
+  - community/test_env_guard_classpy
 ---
 
 # .test_scrubs_openai_key_pattern()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestScrubCommandOutput]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScrubCommandOutput
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestAuditRecord]] - `method` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

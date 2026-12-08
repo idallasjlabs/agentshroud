@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "ModeRequest"
+community: "set_mode"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ModeRequest
+  - community/set_mode
 ---
 
 # .test_second_put_cancels_previous_task()
@@ -15,7 +15,7 @@ tags:
 - [[ModeRequest]] - `calls` [EXTRACTED]
 - [[Second PUT cancels the first revert task.]] - `rationale_for` [EXTRACTED]
 - [[TestAutoRevert]] - `method` [EXTRACTED]
-- [[asyncio_55]] - `references` [EXTRACTED]
+- [[asyncio_13]] - `references` [EXTRACTED]
 - [[set_mode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ModeRequest
+#graphify/code #graphify/EXTRACTED #community/set_mode
