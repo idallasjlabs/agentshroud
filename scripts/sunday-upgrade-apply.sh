@@ -1307,12 +1307,30 @@ process.exit(bad ? 1 : 0);
 
 _selfcheck_fail() { _AGENT_SELFCHECK_FAILURES="${_AGENT_SELFCHECK_FAILURES}\n  - $1"; }
 
+# A healthy container is not an upgraded one (2026-12-06: PASS on "Hermes 0.23.6"
+# while 0.23.5 was still running). Compare what runs with what is pinned.
+_assert_agent_version() {  # <container> <cli> <pinned-version>
+  local c="$1" cli="$2" want="$3" got
+  if [ -z "$want" ]; then
+    _selfcheck_fail "${c}: no pinned ${cli} version to compare against"; return 0
+  fi
+  got="$(docker exec "$c" timeout "${SUNDAY_SELFCHECK_TIMEOUT:-300}" "$cli" --version 2>&1 \
+         | grep -oE '^(Hermes Agent v|OpenClaw )[0-9]+(\.[0-9]+)+(-[0-9A-Za-z.]+)?' \
+         | head -1 | sed -E 's/^(Hermes Agent v|OpenClaw )//' || true)"
+  if [ "$got" != "$want" ]; then
+    _selfcheck_fail "${c}: running version ${got:-unreadable} != pinned ${want}"
+  else
+    log "selfcheck: $c running version ${got} matches the pin"
+  fi
+}
+
 _agent_selfcheck() {
   _AGENT_SELFCHECK_FAILURES=""
   local c out rc fails tmo="${SUNDAY_SELFCHECK_TIMEOUT:-300}"
 
   if c="$(_hermes_container)" \
      && [ "$(docker inspect --format '{{.State.Status}}' "$c" 2>/dev/null)" = running ]; then
+    _assert_agent_version "$c" hermes "${HERMES_VERSION:-}"
     rc=0; out="$(docker exec "$c" timeout "$tmo" hermes doctor 2>&1)" || rc=$?
     # `hermes doctor` exits 1 on any ✗, and 0.22.5 always reports one false ✗:
     # its config check rejects model.provider "ollama" (what resolve_model.py
@@ -1337,6 +1355,7 @@ _agent_selfcheck() {
 
   if c="$(_openclaw_container)" \
      && [ "$(docker inspect --format '{{.State.Status}}' "$c" 2>/dev/null)" = running ]; then
+    _assert_agent_version "$c" openclaw "${OPENCLAW_VERSION:-}"
     rc=0; out="$(docker exec "$c" timeout "$tmo" openclaw config validate 2>&1)" || rc=$?
     if [ "$rc" -ne 0 ]; then
       _selfcheck_fail "${c}: openclaw config validate rc=${rc}: $(printf '%s\n' "$out" | tail -1 | cut -c1-200)"

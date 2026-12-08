@@ -275,8 +275,9 @@ check "S17: run-standalone.sh (Hermes): caps prod 3g/1.5, dev 2g/1.0, env overri
 
 # S18: `asb rebuild` exits with post-deploy-check's failure code (it used to
 # `|| true` and report success on DEPLOY FAILED, 2026-10-17). Behavioral: run
-# the real block against a stub check that fails with rc=3. `asb up` keeps
-# `|| true` -- sunday-upgrade-apply.sh reads `asb up hermes`'s rc itself.
+# the real block against a stub check that fails with rc=3. `asb up` propagates
+# too (2026-12-07), except `up hermes`, which sunday-upgrade-apply.sh calls and
+# judges by container state (behaviour covered by T49 in test-sunday-upgrade-scan.sh).
 _s18_block="$(sed -n '/^    _pdc_rc=0$/,/^    fi$/p' "$asb_sh")"
 _s18_tmp="$(mktemp -d)"; mkdir -p "$_s18_tmp/scripts"
 printf '#!/bin/bash\nexit 3\n' > "$_s18_tmp/scripts/post-deploy-check.sh"
@@ -285,9 +286,9 @@ printf '#!/bin/bash\nexit 0\n' > "$_s18_tmp/scripts/post-deploy-check.sh"
 _s18_ok_rc=0; REPO_DIR="$_s18_tmp" bash -c "$_s18_block" >/dev/null 2>&1 || _s18_ok_rc=$?
 rm -rf "$_s18_tmp"
 _s18_true="$(grep -c 'post-deploy-check.sh" || true' "$asb_sh" || true)"
-check "S18: asb rebuild propagates a failed post-deploy-check; asb up unchanged" \
-    "$([[ -n "$_s18_block" && "$_s18_rc" -eq 3 && "$_s18_ok_rc" -eq 0 && "$_s18_true" -eq 1 ]] && echo true || echo false)" \
-    "fail-rc=${_s18_rc} (want 3) ok-rc=${_s18_ok_rc} (want 0) '|| true' calls left=${_s18_true} (want 1: up)"
+check "S18: asb rebuild/up propagate a failed post-deploy-check" \
+    "$([[ -n "$_s18_block" && "$_s18_rc" -eq 3 && "$_s18_ok_rc" -eq 0 && "$_s18_true" -eq 0 ]] && echo true || echo false)" \
+    "fail-rc=${_s18_rc} (want 3) ok-rc=${_s18_ok_rc} (want 0) '|| true' calls left=${_s18_true} (want 0)"
 
 # S19: post-deploy-check waits 600s for the bot by default (cold starts took
 # 5 min dev / 7 min prod on 2026-10-17/18; 300s failed both healthy deploys).
