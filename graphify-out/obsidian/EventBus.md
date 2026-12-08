@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "Community 1"
+community: "make_event"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/make_event
 ---
 
 # EventBus
 
 ## Connections
-- [[.__init__()_5]] - `method` [EXTRACTED]
-- [[.emit()]] - `method` [EXTRACTED]
-- [[.get_recent()]] - `method` [EXTRACTED]
-- [[.get_stats()_1]] - `method` [EXTRACTED]
-- [[.subscribe()]] - `method` [EXTRACTED]
-- [[.test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
-- [[.unsubscribe()]] - `method` [EXTRACTED]
+- [[dot-__init__()_107]] - `method` [EXTRACTED]
+- [[dot-emit()_1]] - `method` [EXTRACTED]
+- [[dot-get_recent()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_8]] - `method` [EXTRACTED]
+- [[dot-subscribe()]] - `method` [EXTRACTED]
+- [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
+- [[dot-unsubscribe()]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[Simple in-process event bus with async support]] - `rationale_for` [EXTRACTED]
 - [[TestEdgeEventOverWebSocket]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_subscribed_relay_receives_bus_emissions()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/make_event

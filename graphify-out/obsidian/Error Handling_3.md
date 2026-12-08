@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/apollo.md"
+source_file: ".agents/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 917"
-location: "L123"
+community: "Phase 1 — Raw Collection"
+location: "L341"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_917
+  - community/Phase_1__Raw_Collection
 ---
 
 # Error Handling
 
 ## Connections
-- [[Technical Specification_2]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_917
+#graphify/document #graphify/EXTRACTED #community/Phase_1__Raw_Collection

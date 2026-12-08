@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "Community 71"
+community: "MiddlewareManager"
 location: "L1020"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/MiddlewareManager
 ---
 
 # Extract user ID from request data.
 
 ## Connections
-- [[._extract_user_id()]] - `rationale_for` [EXTRACTED]
+- [[dot-_extract_user_id()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_71
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 25"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/test_soc_edgepy
 ---
 
 # Exception
 
 ## Connections
-- [[CredentialEntryBlocked]] - `inherits` [EXTRACTED]
+- [[_Denied]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

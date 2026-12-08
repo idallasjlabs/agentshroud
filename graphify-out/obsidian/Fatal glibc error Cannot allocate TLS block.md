@@ -1,17 +1,17 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "Community 658"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
 location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_658
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # "Fatal glibc error: Cannot allocate TLS block"
 
 ## Connections
-- [[Troubleshooting_54]] - `contains` [EXTRACTED]
+- [[Troubleshooting_59]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_658
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

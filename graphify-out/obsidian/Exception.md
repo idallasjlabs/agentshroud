@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 71"
+community: "OAuthSecurityValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/OAuthSecurityValidator
 ---
 
 # Exception
 
 ## Connections
-- [[._record_guard_init_failure()]] - `references` [EXTRACTED]
+- [[OAuthError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

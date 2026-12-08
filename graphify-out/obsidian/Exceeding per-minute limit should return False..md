@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "Community 5"
+community: "RBACConfig"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/RBACConfig
 ---
 
 # Exceeding per-minute limit should return False.
 
 ## Connections
-- [[.test_per_minute_limit_exceeded_blocks()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_per_minute_limit_exceeded_blocks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

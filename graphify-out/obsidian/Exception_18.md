@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 575"
+community: "ServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_575
+  - community/ServerConfig
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ConfigValidationError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_575
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

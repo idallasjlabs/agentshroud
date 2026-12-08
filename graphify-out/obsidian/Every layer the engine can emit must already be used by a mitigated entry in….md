@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "rationale"
-community: "Community 1759"
+community: "TestDefenseLayerVocabulary"
 location: "L352"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1759
+  - community/TestDefenseLayerVocabulary
 ---
 
 # Every layer the engine can emit must already be used by a mitigated entry in…
 
 ## Connections
-- [[.test_all_mapped_layers_exist_in_registry()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_all_mapped_layers_exist_in_registry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1759
+#graphify/rationale #graphify/EXTRACTED #community/TestDefenseLayerVocabulary

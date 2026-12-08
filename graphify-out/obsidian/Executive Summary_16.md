@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/threat-model.md"
+source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "AgentShroud Threat Model (STRIDE Analysis)"
-location: "L3"
+community: "AgentShroud Security Assessment — v0.8.0"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Threat_Model_STRIDE_Analysis
+  - community/AgentShroud_Security_Assessment__v080
 ---
 
 # Executive Summary
 
 ## Connections
-- [[AgentShroud Threat Model (STRIDE Analysis)]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Assessment — v0.8.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Threat_Model_STRIDE_Analysis
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Assessment__v080

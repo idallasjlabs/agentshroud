@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "rationale"
-community: "Community 0"
+community: ".sanitize_tool_result"
 location: "L121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/sanitize_tool_result
 ---
 
 # Extract text content from various tool result formats for PII scanning
 
 ## Connections
-- [[._extract_scannable_content()]] - `rationale_for` [EXTRACTED]
+- [[dot-_extract_scannable_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/sanitize_tool_result

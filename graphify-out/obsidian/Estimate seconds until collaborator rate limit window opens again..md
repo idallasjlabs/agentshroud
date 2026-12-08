@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 16"
+community: "TelegramAPIProxy"
 location: "L7076"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/TelegramAPIProxy
 ---
 
 # Estimate seconds until collaborator rate limit window opens again.
 
 ## Connections
-- [[._collaborator_rate_limit_retry_after_seconds()]] - `rationale_for` [EXTRACTED]
+- [[dot-_collaborator_rate_limit_retry_after_seconds()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

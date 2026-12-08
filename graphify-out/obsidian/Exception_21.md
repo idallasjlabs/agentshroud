@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 622"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_622
+  - community/MiddlewareManager
 ---
 
 # Exception
 
 ## Connections
-- [[_patch_urlopen()]] - `references` [EXTRACTED]
+- [[dot-_record_guard_init_failure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_622
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
