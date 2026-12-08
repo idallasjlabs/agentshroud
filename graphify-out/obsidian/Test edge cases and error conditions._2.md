@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_chain_analyzer.py"
+source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "Community 1890"
-location: "L443"
+community: ".test_edge_cases"
+location: "L275"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1890
+  - community/test_edge_cases
 ---
 
 # Test edge cases and error conditions.
 
 ## Connections
-- [[.test_edge_cases()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-test_edge_cases()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1890
+#graphify/rationale #graphify/EXTRACTED #community/test_edge_cases

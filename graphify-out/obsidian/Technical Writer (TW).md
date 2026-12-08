@@ -1,21 +1,20 @@
 ---
-source_file: ".agents/skills/i-tw/README.md"
+source_file: "docker/config/openclaw/skills/i-tw/README.md"
 type: "document"
-community: "Community 98"
+community: "Technical Writer (TW)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Technical_Writer_TW
 ---
 
 # Technical Writer (TW)
 
 ## Connections
-- [[.agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[.agentsskillsi-twREADME]] - `contains` [EXTRACTED]
-- [[Purpose_32]] - `contains` [EXTRACTED]
-- [[Related Skills_6]] - `contains` [EXTRACTED]
-- [[Usage_6]] - `contains` [EXTRACTED]
+- [[Purpose_119]] - `contains` [EXTRACTED]
+- [[Related Skills_83]] - `contains` [EXTRACTED]
+- [[Usage_91]] - `contains` [EXTRACTED]
+- [[openclawskillsi-twREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_98
+#graphify/document #graphify/EXTRACTED #community/Technical_Writer_TW

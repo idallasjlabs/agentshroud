@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/README.md"
+source_file: ".agents/skills/i-tw/README.md"
 type: "document"
-community: "Community 83"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # Technical Writer (TW)
 
 ## Connections
-- [[Purpose_188]] - `contains` [EXTRACTED]
-- [[Related Skills_130]] - `contains` [EXTRACTED]
-- [[Usage_146]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[hermesskillsi-twREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-twREADME]] - `contains` [EXTRACTED]
+- [[Purpose_195]] - `contains` [EXTRACTED]
+- [[Related Skills_134]] - `contains` [EXTRACTED]
+- [[Usage_148]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

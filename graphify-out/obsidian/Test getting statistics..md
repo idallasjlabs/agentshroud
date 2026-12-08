@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "Community 34"
+community: "PathIsolationManager"
 location: "L298"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/PathIsolationManager
 ---
 
 # Test getting statistics.
 
 ## Connections
-- [[.test_get_stats()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_get_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager

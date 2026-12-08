@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "rationale"
-community: "Community 394"
+community: "check_command"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_394
+  - community/check_command
 ---
 
 # Test Environment Leakage Guard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_env_guard.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_394
+#graphify/rationale #graphify/EXTRACTED #community/check_command

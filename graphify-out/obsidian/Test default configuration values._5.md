@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_killswitch_monitor.py"
+source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "Community 209"
-location: "L28"
+community: "ToolResultSanitizerConfig"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_209
+  - community/ToolResultSanitizerConfig
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[.test_default_config()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_209
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizerConfig

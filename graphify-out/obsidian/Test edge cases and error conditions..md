@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_prompt_protection.py"
+source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "Community 191"
-location: "L275"
+community: "TestMultiTurnTracker"
+location: "L431"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_191
+  - community/TestMultiTurnTracker
 ---
 
 # Test edge cases and error conditions.
 
 ## Connections
-- [[.test_edge_cases()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_edge_cases()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_191
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiTurnTracker

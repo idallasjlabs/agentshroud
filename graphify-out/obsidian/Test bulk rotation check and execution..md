@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "Community 23"
+community: "test_key_rotation.py"
 location: "L407"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/test_key_rotationpy
 ---
 
 # Test bulk rotation check and execution.
 
 ## Connections
-- [[.test_check_and_rotate_due_credentials()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_check_and_rotate_due_credentials()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/test_key_rotationpy

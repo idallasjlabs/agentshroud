@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 714"
+community: "middleware.py"
 location: "L315"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/middlewarepy
 ---
 
 # Test MEMORY.md size limit enforcement.
 
 ## Connections
-- [[.test_memory_md_size_limit()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_md_size_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_714
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

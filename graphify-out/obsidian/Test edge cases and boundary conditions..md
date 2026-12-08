@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2214"
+community: "TestOutboundInfoFilter"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2214
+  - community/TestOutboundInfoFilter
 ---
 
 # Test edge cases and boundary conditions.
 
 ## Connections
-- [[.test_edge_cases()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_edge_cases()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2214
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter
