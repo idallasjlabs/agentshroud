@@ -1,22 +1,24 @@
 ---
-source_file: "gateway/proxy/mcp_audit.py"
-type: "code"
-community: "Community 21"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
+type: "document"
+community: "mcp_audit.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/mcp_auditpy
 ---
 
 # mcp_audit.py
 
 ## Connections
-- [[MCPAuditEntry]] - `contains` [EXTRACTED]
-- [[MCPAuditTrail]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports_from` [EXTRACTED]
-- [[proxy__init__.py]] - `re_exports` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_mcp_proxy_coverage.py]] - `imports_from` [EXTRACTED]
+- [[Configuration  Environment Variables_19]] - `contains` [EXTRACTED]
+- [[Function Details_33]] - `contains` [EXTRACTED]
+- [[Hash Chain Structure_2]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_36]] - `contains` [EXTRACTED]
+- [[Purpose_169]] - `contains` [EXTRACTED]
+- [[Related_40]] - `contains` [EXTRACTED]
+- [[Responsibilities_40]] - `contains` [EXTRACTED]
+- [[mcp_audit.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/document #graphify/EXTRACTED #community/mcp_auditpy

@@ -1,25 +1,18 @@
 ---
-source_file: "scripts/generate_branding_assets.py"
+source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "Community 573"
-location: "L536"
+community: "test_dns_canvas_coverage.py"
+location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_573
+  - community/test_dns_canvas_coveragepy
 ---
 
 # main()
 
 ## Connections
-- [[generate_branding_assets.py]] - `contains` [EXTRACTED]
-- [[generate_email()]] - `calls` [EXTRACTED]
-- [[generate_favicons()]] - `calls` [EXTRACTED]
-- [[generate_feature_icons()]] - `calls` [EXTRACTED]
-- [[generate_icon_sizes()]] - `calls` [EXTRACTED]
-- [[generate_presentation()]] - `calls` [EXTRACTED]
-- [[generate_social()]] - `calls` [EXTRACTED]
-- [[generate_svg_logos()]] - `calls` [EXTRACTED]
-- [[generate_variants()]] - `calls` [EXTRACTED]
+- [[dns_forwarder.py]] - `contains` [EXTRACTED]
+- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_573
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

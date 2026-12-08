@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "Community 1"
+community: "Request"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Request
 ---
 
 # limit_request_body returns a clean 400 when the client drops mid-upload.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_limit_request_body_client_disconnect_returns_clean_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/Request

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/impact-map.sh"
 type: "code"
-community: "Community 1936"
+community: "impact-map.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1936
+  - community/impact-mapsh
 ---
 
 # impact-map.sh
@@ -16,4 +16,4 @@ tags:
 - [[jarr()]] - `defines` [EXTRACTED]
 - [[list()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1936
+#graphify/code #graphify/EXTRACTED #community/impact-mapsh

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/mcp-proxy-wrapper.js"
 type: "code"
-community: "Community 924"
+community: "mcp-proxy-wrapper.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_924
+  - community/mcp-proxy-wrapperjs
 ---
 
 # mcp-proxy-wrapper.js
@@ -17,8 +17,8 @@ tags:
 - [[child]] - `contains` [EXTRACTED]
 - [[dashDash]] - `contains` [EXTRACTED]
 - [[gatewayPost()]] - `contains` [EXTRACTED]
-- [[http]] - `contains` [EXTRACTED]
-- [[https]] - `contains` [EXTRACTED]
+- [[http_1]] - `contains` [EXTRACTED]
+- [[https_5]] - `contains` [EXTRACTED]
 - [[inboundRl]] - `contains` [EXTRACTED]
 - [[inspectCall()]] - `contains` [EXTRACTED]
 - [[outboundRl]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[readline]] - `contains` [EXTRACTED]
 - [[{ spawn }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_924
+#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

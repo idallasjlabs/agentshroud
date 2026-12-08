@@ -1,18 +1,19 @@
 ---
-source_file: "docker/bots/hermes/render_md_email.py"
+source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 1294"
-location: "L250"
+community: "SecureBrowser"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1294
+  - community/SecureBrowser
 ---
 
 # main()
 
 ## Connections
-- [[render()]] - `calls` [EXTRACTED]
-- [[render_md_email.py]] - `contains` [EXTRACTED]
+- [[CLI interface for SecureBrowser_1]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser_1]] - `calls` [EXTRACTED]
+- [[hermesskillsi-browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1294
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

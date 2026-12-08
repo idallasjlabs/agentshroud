@@ -1,18 +1,31 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
-type: "document"
-community: "Community 789"
+source_file: "gateway/ingest_api/ledger.py"
+type: "code"
+community: "lifespan.py"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_789
+  - community/lifespanpy
 ---
 
-# ledger.py.md
+# ledger.py
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
-- [[ledger.py_1]] - `contains` [EXTRACTED]
+- [[DataLedger]] - `contains` [EXTRACTED]
+- [[LedgerConfig]] - `imports` [EXTRACTED]
+- [[LedgerEntry]] - `imports` [EXTRACTED]
+- [[LedgerQueryResponse]] - `imports` [EXTRACTED]
+- [[aiosqlite]] - `imports` [EXTRACTED]
+- [[conftest.py]] - `imports_from` [EXTRACTED]
+- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
+- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[state.py]] - `imports_from` [EXTRACTED]
+- [[test_audit_chain.py]] - `imports_from` [EXTRACTED]
+- [[test_performance.py]] - `imports_from` [EXTRACTED]
+- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_789
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

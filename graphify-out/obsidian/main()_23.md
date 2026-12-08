@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/inbound_edge/descriptors.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "Community 24"
-location: "L257"
+community: "migrate-cve-registry-ghsa.py"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # main()
 
 ## Connections
-- [[_keychain_has()]] - `calls` [EXTRACTED]
-- [[_keychain_read()]] - `calls` [EXTRACTED]
-- [[_keychain_store()]] - `calls` [EXTRACTED]
-- [[build_manifest()]] - `calls` [EXTRACTED]
-- [[canonical_bytes()]] - `calls` [EXTRACTED]
-- [[descriptors.py]] - `contains` [EXTRACTED]
-- [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
-- [[verify_descriptors()]] - `calls` [EXTRACTED]
+- [[build_id_plan()]] - `calls` [EXTRACTED]
+- [[compute_stats()]] - `calls` [EXTRACTED]
+- [[gather_advisories()]] - `calls` [EXTRACTED]
+- [[load_registry()]] - `calls` [EXTRACTED]
+- [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
+- [[render_manual_review()]] - `calls` [EXTRACTED]
+- [[rewrite_registry_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

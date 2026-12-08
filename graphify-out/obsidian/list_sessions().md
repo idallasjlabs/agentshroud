@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/tmux/scripts/find-sessions.sh"
 type: "code"
-community: "Community 1940"
+community: "find-sessions.sh"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1940
+  - community/find-sessionssh
 ---
 
 # list_sessions()
@@ -15,4 +15,4 @@ tags:
 - [[find-sessions.sh]] - `defines` [EXTRACTED]
 - [[find-sessions.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1940
+#graphify/code #graphify/EXTRACTED #community/find-sessionssh

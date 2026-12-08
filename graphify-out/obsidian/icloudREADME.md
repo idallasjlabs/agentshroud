@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/skills/icloud/README.md"
 type: "document"
-community: "Community 1645"
+community: "iCloud Data Manager (ICLOUD)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1645
+  - community/iCloud_Data_Manager_ICLOUD
 ---
 
 # icloud/README.md
 
 ## Connections
-- [[iCloud Data Manager (ICLOUD)_2]] - `contains` [EXTRACTED]
+- [[iCloud Data Manager (ICLOUD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1645
+#graphify/document #graphify/EXTRACTED #community/iCloud_Data_Manager_ICLOUD

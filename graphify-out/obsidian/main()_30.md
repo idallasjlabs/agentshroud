@@ -1,18 +1,19 @@
 ---
-source_file: "src/interfaces/text_control_center.py"
+source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 364"
-location: "L408"
+community: "export-bot-conversations.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_364
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[ControlCenter]] - `calls` [EXTRACTED]
-- [[text_control_center.py_1]] - `contains` [EXTRACTED]
+- [[_parse_since()_2]] - `calls` [EXTRACTED]
+- [[export()]] - `calls` [EXTRACTED]
+- [[export-telegram-history.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_364
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
