@@ -1,17 +1,17 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "Community 1380"
+community: "Usage"
 location: "L358"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1380
+  - community/Usage
 ---
 
 # Stop the Stack
 
 ## Connections
-- [[Usage_27]] - `contains` [EXTRACTED]
+- [[Usage_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1380
+#graphify/document #graphify/EXTRACTED #community/Usage

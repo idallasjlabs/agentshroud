@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 212"
+community: "_mock_forward"
 location: "L2188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/_mock_forward
 ---
 
 # System startup notice should be deduplicated in a short cooldown window.
 
 ## Connections
-- [[.test_proxy_request_suppresses_duplicate_system_startup_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_proxy_request_suppresses_duplicate_system_startup_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_212
+#graphify/rationale #graphify/EXTRACTED #community/_mock_forward

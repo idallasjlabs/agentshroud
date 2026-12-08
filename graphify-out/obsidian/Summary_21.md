@@ -1,17 +1,19 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "Community 1063"
-location: "L262"
+community: "Telegram & Gmail Integration Guide"
+location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1063
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Summary
 
 ## Connections
-- [[1.5.0 A2A Governance (2026-08-14)]] - `contains` [EXTRACTED]
+- [[Current Status_10]] - `contains` [EXTRACTED]
+- [[Quick Start Commands]] - `contains` [EXTRACTED]
+- [[Telegram & Gmail Integration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1063
+#graphify/document #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

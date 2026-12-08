@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "rationale"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # Submit a tool call request for approval. Args: tool_name: The (possibly…
 
 ## Connections
-- [[.submit_tool_request()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-submit_tool_request()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

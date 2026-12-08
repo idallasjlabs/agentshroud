@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/WORKSPACE_USAGE.md"
+source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "Community 169"
-location: "L366"
+community: "CVE Registry — Manual Review List"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/CVE_Registry__Manual_Review_List
 ---
 
 # Summary
 
 ## Connections
-- [[OpenClaw Workspace Usage Guide]] - `contains` [EXTRACTED]
+- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/CVE_Registry__Manual_Review_List

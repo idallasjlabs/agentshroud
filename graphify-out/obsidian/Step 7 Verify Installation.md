@@ -1,20 +1,20 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1000"
+community: "Step-by-Step Installation"
 location: "L381"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1000
+  - community/Step-by-Step_Installation
 ---
 
 # Step 7: Verify Installation
 
 ## Connections
 - [[Dashboard Access]] - `contains` [EXTRACTED]
-- [[Health Check_2]] - `contains` [EXTRACTED]
+- [[Health Check]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 - [[Test a Message]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1000
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Installation

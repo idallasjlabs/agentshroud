@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/UPGRADE_LOG.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "2026-03-08 — AI Engineering OS v1.0 Integration"
-location: "L69"
+community: "Summary"
+location: "L1010"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2026-03-08__AI_Engineering_OS_v10_Integration
+  - community/Summary
 ---
 
 # Summary
 
 ## Connections
-- [[2026-05-05 — Skills `i-` Prefix, MCP Expansion, `--mcp` Flag]] - `contains` [EXTRACTED]
+- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2026-03-08__AI_Engineering_OS_v10_Integration
+#graphify/document #graphify/EXTRACTED #community/Summary

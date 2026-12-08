@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 939"
+community: "test_http_proxy_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/test_http_proxy_coveragepy
 ---
 
 # StreamReader
 
 ## Connections
-- [[._handle_client()]] - `references` [EXTRACTED]
-- [[._process_connect()]] - `references` [EXTRACTED]
-- [[._relay()]] - `references` [EXTRACTED]
-- [[._relay_and_scan()]] - `references` [EXTRACTED]
+- [[_make_stream()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

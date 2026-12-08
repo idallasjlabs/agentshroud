@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-14.md"
 type: "document"
-community: "Community 113"
+community: "check-vendor-compat.sh"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/check-vendor-compatsh
 ---
 
 # Sunday Upgrade Report 2026-09-14 (dev account)
@@ -15,4 +15,4 @@ tags:
 - [[check_openclaw()]] - `references` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_113
+#graphify/document #graphify/EXTRACTED #community/check-vendor-compatsh

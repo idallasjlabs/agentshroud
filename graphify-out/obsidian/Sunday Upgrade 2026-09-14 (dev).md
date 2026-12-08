@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-14.md"
 type: "document"
-community: "Community 616"
+community: "Currently Unmitigable Residual Class"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_616
+  - community/Currently_Unmitigable_Residual_Class
 ---
 
 # Sunday Upgrade 2026-09-14 (dev)
@@ -15,4 +15,4 @@ tags:
 - [[Hermes BLOCKED — A2A Config Key Stripped On Boot]] - `references` [EXTRACTED]
 - [[OpenClaw BLOCKED — nodesqlite NUL Truncation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_616
+#graphify/document #graphify/EXTRACTED #community/Currently_Unmitigable_Residual_Class

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/privacy_policy.py"
 type: "rationale"
-community: "Community 70"
+community: "PrivacyPolicyEnforcer"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Strip admin-private content from a response before delivering to user. Args:…
 
 ## Connections
-- [[.filter_response()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-filter_response()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

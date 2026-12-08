@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 5"
+community: "GroupRoleResolver"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/GroupRoleResolver
 ---
 
 # TDD — Workstream A (v1.2.0): Per-member RBAC in group context. Tests that: -…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_group_rbac.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

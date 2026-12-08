@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "Community 31"
+community: "test_shared_memory_write_acl.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/test_shared_memory_write_aclpy
 ---
 
 # TDD — WS-E finding RT-5 (HIGH): shared-memory write access control. Before this…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_shared_memory_write_acl.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/test_shared_memory_write_aclpy
