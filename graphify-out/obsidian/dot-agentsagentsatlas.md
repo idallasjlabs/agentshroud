@@ -12,6 +12,6 @@ tags:
 # .agents/agents/atlas.md
 
 ## Connections
-- [[Atlas — Curriculum Architect_8]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

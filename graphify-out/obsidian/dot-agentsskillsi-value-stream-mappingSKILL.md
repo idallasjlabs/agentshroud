@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-value-stream-mapping/SKILL.md
 
 ## Connections
-- [[Skill value-stream-mapping]] - `contains` [EXTRACTED]
+- [[Skill value-stream-mapping_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-value-stream-mapping/SKILLmd

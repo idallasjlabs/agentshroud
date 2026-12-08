@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-value-stream-mapping.md
 
 ## Connections
-- [[Skill value-stream-mapping_3]] - `contains` [EXTRACTED]
+- [[Skill value-stream-mapping_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/cursor/agents/i-value-stream-mappingmd

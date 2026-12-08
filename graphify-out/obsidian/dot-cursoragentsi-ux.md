@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-ux.md
 
 ## Connections
-- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

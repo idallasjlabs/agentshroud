@@ -12,8 +12,8 @@ tags:
 # .default()
 
 ## Connections
-- [[dot-__init__()_12]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()_207]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
 - [[PrivacyPolicy]] - `method` [EXTRACTED]
 - [[Return a default policy with all known private services locked down.]] - `rationale_for` [EXTRACTED]
 - [[default_policy()]] - `calls` [EXTRACTED]

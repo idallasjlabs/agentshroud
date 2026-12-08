@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "test_http_proxy.py"
-location: "L101"
+community: "MiddlewareManager"
+location: "L1438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/MiddlewareManager
 ---
 
 # .close()
 
 ## Connections
-- [[_MockWriter_1]] - `method` [EXTRACTED]
+- [[MiddlewareManager]] - `method` [EXTRACTED]
+- [[Shutdown middleware background tasks cleanly.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

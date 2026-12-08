@@ -16,7 +16,7 @@ tags:
 - [[dot-_detect_chain_patterns()]] - `calls` [EXTRACTED]
 - [[dot-_trigger_alert()_1]] - `calls` [EXTRACTED]
 - [[Analyze a tool call for suspicious chain patterns. Args session_id Session…]] - `rationale_for` [EXTRACTED]
-- [[Any_21]] - `references` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
 - [[ChainMatch]] - `references` [EXTRACTED]
 - [[SessionChainContext]] - `calls` [EXTRACTED]
 - [[ToolCall]] - `calls` [EXTRACTED]

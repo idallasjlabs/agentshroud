@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/middleware.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "MiddlewareManager"
-location: "L1438"
+community: "lifespan.py"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/lifespanpy
 ---
 
 # .close()
 
 ## Connections
-- [[MiddlewareManager]] - `method` [EXTRACTED]
-- [[Shutdown middleware background tasks cleanly.]] - `rationale_for` [EXTRACTED]
+- [[Close database connection]] - `rationale_for` [EXTRACTED]
+- [[DataLedger]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

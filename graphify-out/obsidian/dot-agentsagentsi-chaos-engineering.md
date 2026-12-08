@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-chaos-engineering.md
 
 ## Connections
-- [[Skill chaos-engineering_3]] - `contains` [EXTRACTED]
+- [[Skill chaos-engineering]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-chaos-engineeringmd

@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-cd/SKILL.md
 
 ## Connections
-- [[Skill cd_2]] - `contains` [EXTRACTED]
+- [[Skill cd_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-cd/SKILLmd

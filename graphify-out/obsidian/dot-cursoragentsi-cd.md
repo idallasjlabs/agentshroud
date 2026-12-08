@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-cd.md
 
 ## Connections
-- [[Skill cd_3]] - `contains` [EXTRACTED]
+- [[Skill cd_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/cursor/agents/i-cdmd
