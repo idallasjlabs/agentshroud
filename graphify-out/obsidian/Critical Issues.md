@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/SYSTEM_STATUS.md"
 type: "document"
-community: "Community 815"
+community: "AgentShroud System Status Report"
 location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_815
+  - community/AgentShroud_System_Status_Report
 ---
 
 # Critical Issues
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[⚠️ What's NOT Working]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_815
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_System_Status_Report

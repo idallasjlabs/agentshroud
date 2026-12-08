@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_api_coverage.py"
 type: "rationale"
-community: "Community 549"
+community: "test_web_api_coverage.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_549
+  - community/test_web_api_coveragepy
 ---
 
 # Coverage tests for gateway/web/api.py (management REST API). Exercises auth,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_web_api_coverage.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_549
+#graphify/rationale #graphify/EXTRACTED #community/test_web_api_coveragepy

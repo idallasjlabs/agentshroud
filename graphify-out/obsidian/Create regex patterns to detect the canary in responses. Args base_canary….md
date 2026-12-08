@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "Community 85"
+community: "OutputCanary"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/OutputCanary
 ---
 
 # Create regex patterns to detect the canary in responses. Args: base_canary:…
 
 ## Connections
-- [[._create_detection_patterns()]] - `rationale_for` [EXTRACTED]
+- [[dot-_create_detection_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_85
+#graphify/rationale #graphify/EXTRACTED #community/OutputCanary

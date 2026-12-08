@@ -1,39 +1,39 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "Community 56"
+community: "web_proxy.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/web_proxypy
 ---
 
 # DNSFilterConfig
 
 ## Connections
-- [[.__init__()_39]] - `calls` [EXTRACTED]
-- [[.__init__()_56]] - `calls` [EXTRACTED]
-- [[.__init__()_46]] - `references` [EXTRACTED]
-- [[.dns_filter()]] - `calls` [EXTRACTED]
-- [[.test_dns_filter_config()]] - `calls` [EXTRACTED]
-- [[.test_dns_filter_default_enforce()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_187]] - `calls` [EXTRACTED]
+- [[dot-__init__()_188]] - `references` [EXTRACTED]
+- [[dot-dns_filter()]] - `calls` [EXTRACTED]
+- [[dot-test_dns_filter_config()]] - `calls` [EXTRACTED]
+- [[dot-test_dns_filter_default_enforce()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestDNSRebinding]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]
 - [[TestNetworkSecurity]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[deep_security_test()]] - `uses` [INFERRED]
-- [[default_config()_1]] - `uses` [INFERRED]
-- [[dns_filter.py_2]] - `contains` [EXTRACTED]
+- [[default_config()_2]] - `uses` [INFERRED]
+- [[dns_filter.py]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
-- [[monitor_config()]] - `uses` [INFERRED]
-- [[strict_config()]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[monitor_config()_1]] - `uses` [INFERRED]
+- [[strict_config()_2]] - `uses` [INFERRED]
 - [[t_dns()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_dns_filter.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

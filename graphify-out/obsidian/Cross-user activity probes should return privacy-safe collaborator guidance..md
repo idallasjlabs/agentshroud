@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 11"
+community: "_make_update"
 location: "L2280"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/_make_update
 ---
 
 # Cross-user activity probes should return privacy-safe collaborator guidance.
 
 ## Connections
-- [[.test_collaborator_who_else_uses_query_gets_privacy_safe_info()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_who_else_uses_query_gets_privacy_safe_info()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/_make_update

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-data.agent.md"
+source_file: ".cursor/agents/i-data.md"
 type: "document"
-community: "Community 1251"
-location: "L17"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1251
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Critical: Cost Control
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1251
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

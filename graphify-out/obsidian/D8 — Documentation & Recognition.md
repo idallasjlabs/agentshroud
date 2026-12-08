@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Community 262"
+community: "The 8D Investigation Process"
 location: "L409"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/The_8D_Investigation_Process
 ---
 
 # D8 — Documentation & Recognition
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[The 8D Investigation Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_262
+#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
