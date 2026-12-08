@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "asyncio"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/asyncio
 ---
 
 # .test_low_trust_cannot_delete_file()
 
 ## Connections
 - [[TestE2E07TrustEnforcement]] - `method` [EXTRACTED]
-- [[asyncio_6]] - `references` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/asyncio
