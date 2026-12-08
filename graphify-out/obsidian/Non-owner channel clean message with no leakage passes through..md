@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "rationale"
-community: "Community 44"
+community: "_make_proxy"
 location: "L359"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/_make_proxy
 ---
 
 # Non-owner channel: clean message with no leakage passes through.
 
 ## Connections
-- [[.test_non_owner_clean_message_passes()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_non_owner_clean_message_passes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_44
+#graphify/rationale #graphify/EXTRACTED #community/_make_proxy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 41"
+community: "test_privilege_separation.py"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/test_privilege_separationpy
 ---
 
 # Normal workspace operations should not be flagged as violations.
 
 ## Connections
-- [[.test_normal_operations_not_violations()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_normal_operations_not_violations()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_41
+#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy

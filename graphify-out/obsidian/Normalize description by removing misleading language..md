@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 453"
+community: "ApprovalHardening"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/ApprovalHardening
 ---
 
 # Normalize description by removing misleading language.
 
 ## Connections
-- [[._normalize_description()]] - `rationale_for` [EXTRACTED]
+- [[dot-_normalize_description()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_453
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardening

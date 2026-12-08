@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/workspace/IDENTITY.md"
+source_file: "docker/config/hermes/agents/openclaw-identity.md"
 type: "document"
-community: "Community 1550"
+community: "IDENTITY.md - Who I Am"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1550
+  - community/IDENTITYmd_-_Who_I_Am
 ---
 
 # My Role
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[IDENTITY.md - Who I Am]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1550
+#graphify/document #graphify/EXTRACTED #community/IDENTITYmd_-_Who_I_Am
