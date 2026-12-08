@@ -17,6 +17,6 @@ tags:
 - [[CONNECTION-GUIDE_1]] - `contains` [EXTRACTED]
 - [[FUTURE-FEATURES_1]] - `contains` [EXTRACTED]
 - [[SECURITY-ANALYSIS_1]] - `contains` [EXTRACTED]
-- [[SESSION-SUMMARY]] - `contains` [EXTRACTED]
+- [[SESSION-SUMMARY_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Community 95"
+community: "test_security_audit.py"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/test_security_auditpy
 ---
 
 # Drift detector catches container config changes during operation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_drift_detection_in_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_95
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

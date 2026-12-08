@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SESSION-SUMMARY.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Session Summary - February 14, 2026"
-location: "L453"
+community: "1. Claude Code (PRIMARY Developer)"
+location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Session_Summary_-_February_14_2026
+  - community/1_Claude_Code_PRIMARY_Developer
 ---
 
 # Documentation
 
 ## Connections
-- [[Key Metrics]] - `contains` [EXTRACTED]
+- [[1. Claude Code (PRIMARY Developer)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026
+#graphify/document #graphify/EXTRACTED #community/1_Claude_Code_PRIMARY_Developer

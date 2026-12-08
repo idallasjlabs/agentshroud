@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_rotation.py"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/triage-cve-mitigationspy
 ---
 
 # Enum
 
 ## Connections
-- [[RotationStatus]] - `inherits` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[Coverage]] - `inherits` [EXTRACTED]
+- [[VulnClass]] - `inherits` [EXTRACTED]
+- [[triage-cve-mitigations.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

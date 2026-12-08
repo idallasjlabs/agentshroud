@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 459"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_459
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Enum
 
 ## Connections
-- [[LockdownLevel]] - `inherits` [EXTRACTED]
-- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
+- [[ServicePrivacy]] - `inherits` [EXTRACTED]
+- [[privacy_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_459
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

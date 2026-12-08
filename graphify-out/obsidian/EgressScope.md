@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 874"
+community: "EgressScope"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_874
+  - community/EgressScope
 ---
 
 # EgressScope
 
 ## Connections
-- [[._rule_to_dict()]] - `calls` [EXTRACTED]
-- [[._save_rules()]] - `calls` [EXTRACTED]
-- [[.add_rule()]] - `calls` [EXTRACTED]
-- [[.from_dict()_3]] - `method` [EXTRACTED]
-- [[.matches()]] - `method` [EXTRACTED]
-- [[.to_dict()_3]] - `method` [EXTRACTED]
+- [[dot-_rule_to_dict()]] - `calls` [EXTRACTED]
+- [[dot-_save_rules()]] - `calls` [EXTRACTED]
+- [[dot-add_rule()]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_1]] - `method` [EXTRACTED]
+- [[dot-matches()]] - `method` [EXTRACTED]
+- [[dot-to_dict()_13]] - `method` [EXTRACTED]
 - [[Defines who an egress rule applies to. kind values all — applies to every…]] - `rationale_for` [EXTRACTED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 - [[override_egress_rule()]] - `uses` [INFERRED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_874
+#graphify/code #graphify/EXTRACTED #community/EgressScope

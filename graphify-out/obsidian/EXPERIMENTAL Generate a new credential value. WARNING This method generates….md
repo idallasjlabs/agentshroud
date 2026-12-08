@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 457"
+community: "KeyRotationManager"
 location: "L267"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/KeyRotationManager
 ---
 
 # [EXPERIMENTAL] Generate a new credential value. WARNING: This method generates…
 
 ## Connections
-- [[._generate_new_credential()]] - `rationale_for` [EXTRACTED]
+- [[dot-_generate_new_credential()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_457
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

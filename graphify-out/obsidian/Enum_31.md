@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 136"
+community: "ToolACLEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/ToolACLEnforcer
 ---
 
 # Enum
 
 ## Connections
-- [[ProxyAction]] - `inherits` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[TrustLevel_1]] - `inherits` [EXTRACTED]
+- [[ViolationType]] - `inherits` [EXTRACTED]
+- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

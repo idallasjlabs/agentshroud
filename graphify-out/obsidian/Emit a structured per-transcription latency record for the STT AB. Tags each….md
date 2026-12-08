@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/stt.py"
 type: "rationale"
-community: "Community 142"
+community: "test_voice_stt_model_ab.py"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/test_voice_stt_model_abpy
 ---
 
 # Emit a structured per-transcription latency record for the STT A/B. Tags each…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[record_transcription_latency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_142
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_stt_model_abpy

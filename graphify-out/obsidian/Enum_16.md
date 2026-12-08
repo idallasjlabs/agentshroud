@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 126"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/test_soc_edgepy
 ---
 
 # Enum
 
 ## Connections
-- [[RiskLevel_1]] - `inherits` [EXTRACTED]
-- [[browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

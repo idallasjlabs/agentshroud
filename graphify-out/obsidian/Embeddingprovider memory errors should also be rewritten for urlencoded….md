@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 35"
+community: "TestOutboundPipelineIntegration"
 location: "L1465"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/TestOutboundPipelineIntegration
 ---
 
 # Embedding/provider memory errors should also be rewritten for urlencoded…
 
 ## Connections
-- [[.test_memory_provider_error_is_rewritten_for_form_payload()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_memory_provider_error_is_rewritten_for_form_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

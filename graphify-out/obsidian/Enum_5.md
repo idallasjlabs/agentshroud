@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 70"
+community: "multi_turn_tracker.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/multi_turn_trackerpy
 ---
 
 # Enum
 
 ## Connections
-- [[ServicePrivacy]] - `inherits` [EXTRACTED]
-- [[privacy_policy.py]] - `imports_from` [EXTRACTED]
+- [[AlertLevel]] - `inherits` [EXTRACTED]
+- [[DisclosureCategory]] - `inherits` [EXTRACTED]
+- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy

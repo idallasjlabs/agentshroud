@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 80"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/A2APolicyEngine
 ---
 
 # Enum
 
 ## Connections
-- [[FindingType]] - `inherits` [EXTRACTED]
-- [[ThreatLevel_1]] - `inherits` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `imports_from` [EXTRACTED]
+- [[A2AMethod]] - `inherits` [EXTRACTED]
+- [[A2APolicyAction]] - `inherits` [EXTRACTED]
+- [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

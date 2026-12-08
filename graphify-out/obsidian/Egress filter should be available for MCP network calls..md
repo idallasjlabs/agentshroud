@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "Community 110"
+community: "EgressPolicy"
 location: "L499"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/EgressPolicy
 ---
 
 # Egress filter should be available for MCP network calls.
 
 ## Connections
-- [[.test_egress_filter_blocks_mcp_exfil()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_egress_filter_blocks_mcp_exfil()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_110
+#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy

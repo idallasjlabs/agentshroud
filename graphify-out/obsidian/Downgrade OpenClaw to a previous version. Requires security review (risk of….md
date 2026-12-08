@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "rationale"
-community: "Community 1583"
+community: "test_agentshroud_manager.py"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1583
+  - community/test_agentshroud_managerpy
 ---
 
 # Downgrade OpenClaw to a previous version. Requires security review (risk of…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[downgrade()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1583
+#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy

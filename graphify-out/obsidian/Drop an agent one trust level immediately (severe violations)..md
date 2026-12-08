@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 518"
+community: "TrustManager"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/TrustManager
 ---
 
 # Drop an agent one trust level immediately (severe violations).
 
 ## Connections
-- [[._force_demotion()]] - `rationale_for` [EXTRACTED]
+- [[dot-_force_demotion()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

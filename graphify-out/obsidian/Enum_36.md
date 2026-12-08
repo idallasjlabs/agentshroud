@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 38"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/SubagentMonitor
 ---
 
 # Enum
 
 ## Connections
-- [[IsolationStatus]] - `inherits` [EXTRACTED]
-- [[agent_isolation.py_2]] - `imports_from` [EXTRACTED]
+- [[SubagentEventType]] - `inherits` [EXTRACTED]
+- [[subagent_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

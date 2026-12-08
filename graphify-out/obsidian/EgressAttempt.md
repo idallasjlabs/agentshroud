@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "Community 39"
+community: "EgressFilter"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/EgressFilter
 ---
 
 # EgressAttempt
 
 ## Connections
-- [[._check_impl()]] - `references` [EXTRACTED]
-- [[._record()_2]] - `calls` [EXTRACTED]
-- [[.check()_6]] - `references` [EXTRACTED]
-- [[.check_async()]] - `references` [EXTRACTED]
-- [[.get_log()]] - `references` [EXTRACTED]
+- [[dot-_check_impl()]] - `references` [EXTRACTED]
+- [[dot-_record()_2]] - `calls` [EXTRACTED]
+- [[dot-check()_3]] - `references` [EXTRACTED]
+- [[dot-check_async()]] - `references` [EXTRACTED]
+- [[dot-get_log()]] - `references` [EXTRACTED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
-- [[egress_filter.py_2]] - `contains` [EXTRACTED]
+- [[egress_filter.py]] - `contains` [EXTRACTED]
 - [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

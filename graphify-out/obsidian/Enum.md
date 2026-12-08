@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: ""
 type: "code"
-community: "Community 784"
-location: "L11"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_784
+  - community/DelegationPrivilege
 ---
 
-# enum
+# Enum
 
 ## Connections
-- [[connection]] - `contains` [EXTRACTED]
+- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
+- [[delegation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_784
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

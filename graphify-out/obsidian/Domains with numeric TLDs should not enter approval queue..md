@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2016"
+community: ".test_raw_web_fetch_json_numeric_tld_does_not_queue_approval"
 location: "L3429"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2016
+  - community/test_raw_web_fetch_json_numeric_tld_does_not_queue_approval
 ---
 
 # Domains with numeric TLDs should not enter approval queue.
 
 ## Connections
-- [[.test_raw_web_fetch_json_numeric_tld_does_not_queue_approval()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_numeric_tld_does_not_queue_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2016
+#graphify/rationale #graphify/EXTRACTED #community/test_raw_web_fetch_json_numeric_tld_does_not_queue_approval
