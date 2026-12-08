@@ -1,18 +1,19 @@
 ---
-source_file: "tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh"
+source_file: "scripts/smoke.d/test-edge-isolation.sh"
 type: "code"
-community: "Community 776"
-location: "L34"
+community: "test-edge-isolation.sh"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_776
+  - community/test-edge-isolationsh
 ---
 
 # check()
 
 ## Connections
-- [[test_colima_and_sdk_patch_fallback_resolution.sh]] - `defines` [EXTRACTED]
-- [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - `calls` [EXTRACTED]
+- [[_assert_blocked()]] - `calls` [EXTRACTED]
+- [[test-edge-isolation.sh]] - `defines` [EXTRACTED]
+- [[test-edge-isolation.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_776
+#graphify/code #graphify/EXTRACTED #community/test-edge-isolationsh

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_mcp_reconciliation.sh"
+source_file: "tests/startup_smoke/test_bot_boot_live.sh"
 type: "code"
-community: "Community 1787"
-location: "L27"
+community: "test_bot_boot_live.sh"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1787
+  - community/test_bot_boot_livesh
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_mcp_reconciliation.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_mcp_reconciliation.sh script]] - `calls` [EXTRACTED]
+- [[test_bot_boot_live.sh]] - `defines` [EXTRACTED]
+- [[test_bot_boot_live.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1787
+#graphify/code #graphify/EXTRACTED #community/test_bot_boot_livesh

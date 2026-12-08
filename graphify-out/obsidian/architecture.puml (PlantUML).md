@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/daedalus.md"
 type: "document"
-community: "Community 1132"
+community: "Daedalus — Concept Illustrator"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1132
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # architecture.puml (PlantUML)
 
 ## Connections
-- [[Output Format_30]] - `contains` [EXTRACTED]
+- [[Output Format_15]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1132
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

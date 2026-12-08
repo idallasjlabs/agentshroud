@@ -1,38 +1,42 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 119"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test_e2e_proxypy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_block_action_blocks_and_withholds_pii()]] - `references` [EXTRACTED]
-- [[test_block_action_clean_content_passes_unchanged()]] - `references` [EXTRACTED]
-- [[test_credit_card_detection()]] - `references` [EXTRACTED]
-- [[test_disabled_config_not_blocked()]] - `references` [EXTRACTED]
-- [[test_email_detection()]] - `references` [EXTRACTED]
-- [[test_empty_content()]] - `references` [EXTRACTED]
-- [[test_min_confidence_above_one_rejected()]] - `references` [EXTRACTED]
-- [[test_min_confidence_at_floor_is_identical_to_default()]] - `references` [EXTRACTED]
-- [[test_min_confidence_can_be_raised()]] - `references` [EXTRACTED]
-- [[test_min_confidence_cannot_be_lowered_below_floor()]] - `references` [EXTRACTED]
-- [[test_mixed_pii()]] - `references` [EXTRACTED]
-- [[test_monitor_mode_reports_but_never_mutates()]] - `references` [EXTRACTED]
-- [[test_no_pii()]] - `references` [EXTRACTED]
-- [[test_per_call_action_override()]] - `references` [EXTRACTED]
-- [[test_per_call_invalid_action_rejected()]] - `references` [EXTRACTED]
-- [[test_phone_detection()]] - `references` [EXTRACTED]
-- [[test_raised_threshold_with_block_only_blocks_above_threshold()]] - `references` [EXTRACTED]
-- [[test_real_phone_still_redacted()]] - `references` [EXTRACTED]
-- [[test_redact_action_unchanged_and_not_blocked()]] - `references` [EXTRACTED]
-- [[test_regex_fallback_requires_separator()]] - `references` [EXTRACTED]
-- [[test_ssn_detection()]] - `references` [EXTRACTED]
-- [[test_telegram_uid_not_redacted_as_phone()]] - `references` [EXTRACTED]
-- [[test_uid_inside_parens_preserved()]] - `references` [EXTRACTED]
+- [[test_approval_queue_enforced()]] - `references` [EXTRACTED]
+- [[test_audit_chain_empty_valid()]] - `references` [EXTRACTED]
+- [[test_audit_chain_integrity()]] - `references` [EXTRACTED]
+- [[test_audit_chain_single_entry()]] - `references` [EXTRACTED]
+- [[test_clean_message_passes()]] - `references` [EXTRACTED]
+- [[test_direct_bypass_blocked()]] - `references` [EXTRACTED]
+- [[test_egress_allowed_domain()]] - `references` [EXTRACTED]
+- [[test_egress_blocked()]] - `references` [EXTRACTED]
+- [[test_forwarder_error_handling()]] - `references` [EXTRACTED]
+- [[test_forwarder_mock()]] - `references` [EXTRACTED]
+- [[test_inbound_outbound_both_audited()]] - `references` [EXTRACTED]
+- [[test_kill_switch_freezes()]] - `references` [EXTRACTED]
+- [[test_mixed_pii_and_injection()]] - `references` [EXTRACTED]
+- [[test_multiple_prompt_patterns()]] - `references` [EXTRACTED]
+- [[test_outbound_pii_stripped()]] - `references` [EXTRACTED]
+- [[test_pii_stripped_inbound()]] - `references` [EXTRACTED]
+- [[test_pipeline_processing_time()]] - `references` [EXTRACTED]
+- [[test_pipeline_stats()]] - `references` [EXTRACTED]
+- [[test_prompt_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_sidecar_scanner()]] - `references` [EXTRACTED]
+- [[test_tampered_audit_detected()]] - `references` [EXTRACTED]
+- [[test_trust_level_enforced()]] - `references` [EXTRACTED]
+- [[test_webhook_blocks_injection()]] - `references` [EXTRACTED]
+- [[test_webhook_outbound_block_withheld()]] - `references` [EXTRACTED]
+- [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `references` [EXTRACTED]
+- [[test_webhook_receiver_processes()]] - `references` [EXTRACTED]
+- [[test_webhook_strips_pii()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

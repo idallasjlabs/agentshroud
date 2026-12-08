@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "code"
-community: "Community 63"
+community: "chatbot/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/chatbot/mainpy
 ---
 
 # chatbot/main.py
@@ -19,10 +19,10 @@ tags:
 - [[_check_rate_limit()]] - `contains` [EXTRACTED]
 - [[_get_auth_token()]] - `contains` [EXTRACTED]
 - [[chat()]] - `contains` [EXTRACTED]
-- [[health_check()_1]] - `contains` [EXTRACTED]
+- [[health_check()]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `contains` [EXTRACTED]
 - [[load_persona_files()]] - `contains` [EXTRACTED]
 - [[pydantic]] - `imports_from` [EXTRACTED]
 - [[require_auth()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

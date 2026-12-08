@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_mcp_result_endpoint.py"
+source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "Community 2"
-location: "L46"
+community: "lifespan.py"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/lifespanpy
 ---
 
 # auth_headers()
 
 ## Connections
-- [[fixture_30]] - `references` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
+- [[Return Authorization headers with test token]] - `rationale_for` [EXTRACTED]
+- [[conftest.py]] - `contains` [EXTRACTED]
+- [[fixture]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

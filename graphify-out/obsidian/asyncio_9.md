@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 161"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[test_bot_isolation()]] - `references` [EXTRACTED]
-- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
-- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
-- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
-- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
-- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
-- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
-- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
-- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
-- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
-- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
+- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_requires_auth()]] - `references` [EXTRACTED]
+- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

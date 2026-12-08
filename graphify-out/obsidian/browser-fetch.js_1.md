@@ -1,21 +1,21 @@
 ---
 source_file: "docs/vault/02 - Modules/JavaScript/browser-fetch.js.md"
 type: "document"
-community: "Community 1566"
+community: "browser-fetch.js"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1566
+  - community/browser-fetchjs
 ---
 
 # browser-fetch.js
 
 ## Connections
 - [[Expected Behavior]] - `contains` [EXTRACTED]
-- [[Purpose_90]] - `contains` [EXTRACTED]
-- [[Related Notes_63]] - `contains` [EXTRACTED]
+- [[Purpose_40]] - `contains` [EXTRACTED]
+- [[Related Notes_53]] - `contains` [EXTRACTED]
 - [[Security Controls_1]] - `contains` [EXTRACTED]
 - [[browser-fetch.js]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1566
+#graphify/document #graphify/EXTRACTED #community/browser-fetchjs

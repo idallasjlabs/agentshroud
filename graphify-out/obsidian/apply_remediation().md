@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "plan_remediation"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/plan_remediation
 ---
 
 # apply_remediation()
@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[Bump the pin, run the gated upgrade, revert the pin if it does not hold.…]] - `rationale_for` [EXTRACTED]
 - [[RemediationPlan]] - `references` [EXTRACTED]
-- [[_run()_10]] - `calls` [EXTRACTED]
+- [[_run()_11]] - `calls` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_25]] - `calls` [EXTRACTED]
+- [[main()_37]] - `calls` [EXTRACTED]
 - [[read_pin()]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `references` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `references` [EXTRACTED]
 - [[write_pin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

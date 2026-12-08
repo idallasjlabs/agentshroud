@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "Community 235"
-location: "L666"
+community: "EdgeStore"
+location: "L347"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_235
+  - graphify/INFERRED
+  - community/EdgeStore
 ---
 
 # boom()
 
 ## Connections
-- [[.test_unpause_returns_false_on_io_error()]] - `contains` [EXTRACTED]
+- [[dot-test_failing_hook_never_breaks_the_refusal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/INFERRED #community/EdgeStore

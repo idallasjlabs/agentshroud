@@ -1,28 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 46"
+community: "test_progressive_lockdown.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/test_progressive_lockdownpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
-- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
-- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
-- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
-- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
+- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

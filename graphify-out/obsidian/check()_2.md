@@ -1,19 +1,18 @@
 ---
-source_file: "scripts/smoke.d/test-edge-isolation.sh"
+source_file: "scripts/smoke.d/test-edge-keygen.sh"
 type: "code"
-community: "Community 1438"
-location: "L53"
+community: "run_sourced"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1438
+  - community/run_sourced
 ---
 
 # check()
 
 ## Connections
-- [[_assert_blocked()]] - `calls` [EXTRACTED]
-- [[test-edge-isolation.sh]] - `defines` [EXTRACTED]
-- [[test-edge-isolation.sh script]] - `calls` [EXTRACTED]
+- [[test-edge-keygen.sh]] - `defines` [EXTRACTED]
+- [[test-edge-keygen.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1438
+#graphify/code #graphify/EXTRACTED #community/run_sourced

@@ -1,22 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 2"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/test_dashboard_endpointspy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_generic_target_returns_json_as_is()]] - `references` [EXTRACTED]
-- [[test_generic_target_sends_content_body()]] - `references` [EXTRACTED]
-- [[test_openai_empty_choices_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_malformed_response_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_payload_includes_model()]] - `references` [EXTRACTED]
-- [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
-- [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
+- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
+- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
+- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
+- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
+- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
+- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
+- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
+- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
+- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
+- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
+- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
+- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
+- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

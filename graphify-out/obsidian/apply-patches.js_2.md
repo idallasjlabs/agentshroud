@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "Community 239"
+community: "apply-patches.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/apply-patchesjs
 ---
 
 # apply-patches.js
@@ -28,21 +28,21 @@ tags:
 - [[allAllowedOrigins]] - `contains` [EXTRACTED]
 - [[allowedOrigins]] - `contains` [EXTRACTED]
 - [[cIdx]] - `contains` [EXTRACTED]
-- [[config]] - `contains` [EXTRACTED]
+- [[config_5]] - `contains` [EXTRACTED]
 - [[desiredAllowFrom]] - `contains` [EXTRACTED]
 - [[desiredProvider]] - `contains` [EXTRACTED]
 - [[extraOrigins]] - `contains` [EXTRACTED]
-- [[fs_6]] - `contains` [EXTRACTED]
+- [[fs_5]] - `contains` [EXTRACTED]
 - [[gpIdx]] - `contains` [EXTRACTED]
 - [[hasChannelWideFallback]] - `contains` [EXTRACTED]
 - [[hasMain]] - `contains` [EXTRACTED]
 - [[hasOwnerBinding]] - `contains` [EXTRACTED]
 - [[missingOrigins]] - `contains` [EXTRACTED]
 - [[missingProxies]] - `contains` [EXTRACTED]
-- [[path_6]] - `contains` [EXTRACTED]
+- [[path_38]] - `contains` [EXTRACTED]
 - [[providerModels]] - `contains` [EXTRACTED]
 - [[staleGroupBindings]] - `contains` [EXTRACTED]
 - [[trustedProxies]] - `contains` [EXTRACTED]
 - [[{ profile _genericProfile, deny _genericCollabDeny }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/apply-patchesjs

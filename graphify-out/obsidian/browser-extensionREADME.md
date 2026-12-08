@@ -1,20 +1,20 @@
 ---
 source_file: "browser-extension/README.md"
 type: "document"
-community: "Community 783"
+community: "Browser Extension"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_783
+  - community/Browser_Extension
 ---
 
 # browser-extension/README.md
 
 ## Connections
-- [[Browser Extension]] - `contains` [EXTRACTED]
+- [[Browser Extension_1]] - `contains` [EXTRACTED]
 - [[ForwardRequest handler (forward endpoint)]] - `references` [EXTRACTED]
 - [[background.js]] - `references` [EXTRACTED]
 - [[browser-extension package.json (Jest test harness)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_783
+#graphify/document #graphify/EXTRACTED #community/Browser_Extension

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_oauth.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 3"
-location: "L347"
+community: "soc/models.py"
+location: "L655"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_3
+  - community/soc/modelspy
 ---
 
 # boom()
 
 ## Connections
-- [[.test_failing_hook_never_breaks_the_refusal()]] - `indirect_call` [INFERRED]
+- [[dot-test_keepalive_breaks_on_construction_error()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_3
+#graphify/code #graphify/INFERRED #community/soc/modelspy
