@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "Community 1735"
-location: "L24"
+community: "test_edge_service_routes.py"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1735
+  - community/test_edge_service_routespy
 ---
 
 # Where Used
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[httpx_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1735
+#graphify/document #graphify/EXTRACTED #community/test_edge_service_routespy

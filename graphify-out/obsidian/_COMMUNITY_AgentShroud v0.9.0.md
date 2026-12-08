@@ -8,7 +8,7 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[1. Executive Summary_1]] - document - docs/testing/test-plan.md
+- [[1. Executive Summary_2]] - document - docs/testing/test-plan.md
 - [[10. Test Reporting]] - document - docs/testing/test-plan.md
 - [[10.1 Test Metrics Dashboard]] - document - docs/testing/test-plan.md
 - [[10.2 Release Readiness Criteria]] - document - docs/testing/test-plan.md

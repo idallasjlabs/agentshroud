@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[0. Pre-existing session context worth recording_1]] - document - reports/upgrade-2026-09-06.md
-- [[1. Environment mapping_1]] - document - reports/upgrade-2026-09-06.md
-- [[2. Upgrade table_1]] - document - reports/upgrade-2026-09-06.md
-- [[3. Security findings_1]] - document - reports/upgrade-2026-09-06.md
-- [[4. Verification evidence_1]] - document - reports/upgrade-2026-09-06.md
-- [[5. Breaking changes  manual follow-ups (human review needed)_1]] - document - reports/upgrade-2026-09-06.md
-- [[6. Rollback instructions_1]] - document - reports/upgrade-2026-09-06.md
-- [[7. Time spent_1]] - document - reports/upgrade-2026-09-06.md
-- [[8. Branch  commits_1]] - document - reports/upgrade-2026-09-06.md
-- [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]] - document - reports/upgrade-2026-09-06.md
-- [[Summary line_8]] - document - reports/upgrade-2026-09-06.md
-- [[upgrade-2026-09-06]] - document - reports/upgrade-2026-09-06.md
+- [[0. Pre-existing session context worth recording_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[2. Upgrade table_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[3. Security findings_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[4. Verification evidence_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[5. Breaking changes  manual follow-ups (human review needed)_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[6. Rollback instructions_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[7. Time spent_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[8. Branch  commits_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]] - document - reports/upgrade-2026-09-06-dev.md
+- [[Summary line_2]] - document - reports/upgrade-2026-09-06-dev.md
+- [[upgrade-2026-09-06-dev]] - document - reports/upgrade-2026-09-06-dev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_AgentShroud Weekly Upgrade Report — 2026-08-30]]
+- 2 edges to [[_COMMUNITY_SecurityFinding]]
 - 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)]]
-- 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade Report — 2026-09-20 (PROD run)]]
 
 ## Top bridge nodes
-- [[upgrade-2026-09-06]] - degree 3, connects to 2 communities
+- [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]] - degree 17, connects to 3 communities

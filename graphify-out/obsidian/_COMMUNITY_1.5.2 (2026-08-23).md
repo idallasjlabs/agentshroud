@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Added_15]] - document - CHANGELOG.md
-- [[Fixed_14]] - document - CHANGELOG.md
+- [[Added_18]] - document - CHANGELOG.md
+- [[Fixed_18]] - document - CHANGELOG.md
 - [[Known gaps (not yet closed)]] - document - CHANGELOG.md
-- [[Summary_31]] - document - CHANGELOG.md
+- [[Summary_54]] - document - CHANGELOG.md
 - [[1.5.2 (2026-08-23)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
@@ -23,9 +23,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Added]]
-- 1 edge to [[_COMMUNITY_Summary]]
 - 1 edge to [[_COMMUNITY_Changelog — AgentShroud™]]
 - 1 edge to [[_COMMUNITY_Fixed]]
+- 1 edge to [[_COMMUNITY_Summary_1]]
 
 ## Top bridge nodes
 - [[1.5.2 (2026-08-23)]] - degree 8, connects to 4 communities

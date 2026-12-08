@@ -32,7 +32,7 @@ members: 27
 - [[K. Misc Quick Wins (11 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
 - [[K. Misc Quick Wins (11) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
 - [[Moved to v0.9.0 Sentinel]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
-- [[Summary_48]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[Summary_26]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
 - [[Updated v0.8.0 Feature List with Wiring Status]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
 - [[v0.8.0-feature-list-final]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
 
@@ -44,8 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Comprehensive Wiring Audit]]
+- 1 edge to [[_COMMUNITY_v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]]
 
 ## Top bridge nodes
 - [[Updated v0.8.0 Feature List with Wiring Status]] - degree 13, connects to 2 communities

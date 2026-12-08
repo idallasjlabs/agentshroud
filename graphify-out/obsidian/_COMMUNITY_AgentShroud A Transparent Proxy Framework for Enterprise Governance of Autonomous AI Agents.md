@@ -1,14 +1,14 @@
 ---
 type: community
-members: 26
+members: 35
 ---
 
 # AgentShroud: A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents
 
-**Members:** 26 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[Abstract]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[Abstract_1]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[I. Introduction]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[II-A. AI Agent Security]] - document - docs/papers/agentshroud-ieee-paper.md
@@ -26,13 +26,22 @@ members: 26
 - [[IX-B. STPA-Sec as Applied to AI Agent Systems]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[IX-C. Industry Implications]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[IX. Discussion]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[References_3]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[References_5]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[TABLE II Unsafe Control Action Distribution]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[TABLE III STPA-Sec Requirement Tiers]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE IV Test Coverage by Defense Layer]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE V Phase 8.5 E2E Verification Scenarios]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE VI Post-Remediation Coverage Summary]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE VII Security Module Comparison]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI-A. Methodology]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI-B. Findings]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI-C. Requirements]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI. STPA-Sec Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-A. Test Coverage]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-B. Enforcement Verification]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-C. Module Coverage Matrix]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-D. Competitive Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII. Evaluation]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[X. Conclusion and Future Work]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
@@ -43,10 +52,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_75 Security Modules]]
-- 1 edge to [[_COMMUNITY_VIII. Evaluation]]
+- 1 edge to [[_COMMUNITY_V. Security Modules]]
 - 1 edge to [[_COMMUNITY_VII. v0.8.0 Remediation]]
 - 1 edge to [[_COMMUNITY_agentshroud-ieee-paper]]
 
 ## Top bridge nodes
-- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - degree 14, connects to 4 communities
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - degree 13, connects to 3 communities

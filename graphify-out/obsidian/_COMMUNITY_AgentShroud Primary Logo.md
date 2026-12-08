@@ -25,10 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
 - 1 edge to [[_COMMUNITY_AgentShroud Branding Assets Index]]
 - 1 edge to [[_COMMUNITY_AgentShroud Typography Guidelines]]
 - 1 edge to [[_COMMUNITY_AgentShroud Brand Quick Reference]]
+- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines_1]]
 
 ## Top bridge nodes
 - [[INDEX]] - degree 4, connects to 2 communities

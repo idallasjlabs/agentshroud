@@ -1,35 +1,26 @@
 ---
 type: community
-members: 44
+members: 26
 ---
 
 # Any
 
-**Members:** 44 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[dot-_check_request_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_system_resources()_1]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_check_system_resources()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_check_token_usage()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_check_tool_call_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_count_recent_events()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_get_system_stats()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_log_heartbeat_result()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_log_verification_result()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_send_anomaly_alert()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-_send_heartbeat_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_verification_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_docker_available()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_killswitch_mode()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_exists()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_permissions()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_syntax()]] - code - gateway/security/killswitch_monitor.py
 - [[dot-anomaly_detection()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-get_status()_3]] - code - gateway/security/killswitch_monitor.py
+- [[dot-get_status()_2]] - code - gateway/security/killswitch_monitor.py
 - [[dot-heartbeat_check()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-verify_killswitch()]] - code - gateway/security/killswitch_monitor.py
-- [[Any_85]] - code
+- [[Any_52]] - code
 - [[Check if request rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
 - [[Check if system resource usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
 - [[Check if the agent is responding within expected parameters. Returns Dict…]] - rationale - gateway/security/killswitch_monitor.py
@@ -40,17 +31,8 @@ members: 44
 - [[Get current kill switch monitor status. Returns Dict containing current status…]] - rationale - gateway/security/killswitch_monitor.py
 - [[Get current system statistics.]] - rationale - gateway/security/killswitch_monitor.py
 - [[Log heartbeat result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Log verification result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
 - [[Send alert for anomaly detection.]] - rationale - gateway/security/killswitch_monitor.py
 - [[Send alert for heartbeat failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for verification failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test a specific kill switch mode. Args mode The kill switch mode to test…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if Docker is available.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script exists.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has correct permissions.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has valid syntax.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Verify that the kill switch mechanism works without actually killing. Args…]] - rationale - gateway/security/killswitch_monitor.py
 - [[deque]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -61,12 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 13 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 8 edges to [[_COMMUNITY_dot-verify_killswitch]]
 - 1 edge to [[_COMMUNITY_KillSwitchConfig]]
 
 ## Top bridge nodes
-- [[Any_85]] - degree 20, connects to 1 community
+- [[Any_52]] - degree 20, connects to 2 communities
 - [[dot-anomaly_detection()]] - degree 11, connects to 1 community
-- [[dot-verify_killswitch()]] - degree 10, connects to 1 community
 - [[dot-_count_recent_events()]] - degree 7, connects to 1 community
 - [[dot-_get_system_stats()]] - degree 7, connects to 1 community
+- [[dot-heartbeat_check()]] - degree 6, connects to 1 community

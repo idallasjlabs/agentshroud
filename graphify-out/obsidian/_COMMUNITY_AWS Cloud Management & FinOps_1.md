@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[AWS Cloud Management & FinOps_1]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Purpose_133]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Related Skills_63]] - document - docker/config/openclaw/skills/i-aws/README.md
-- [[Usage_73]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Purpose_91]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Related Skills_55]] - document - docker/config/openclaw/skills/i-aws/README.md
+- [[Usage_63]] - document - docker/config/openclaw/skills/i-aws/README.md
 - [[openclawskillsi-awsREADME]] - document - docker/config/openclaw/skills/i-aws/README.md
 
 ## Live Query (requires Dataview plugin)

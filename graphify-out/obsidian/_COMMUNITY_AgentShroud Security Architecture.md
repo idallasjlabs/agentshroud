@@ -16,7 +16,7 @@ members: 40
 - [[CVE Mitigation Details]] - document - docs/security/security-architecture.md
 - [[CVE-2026-22708 AI Agent Container Escape via Prompt Injection]] - document - docs/security/security-architecture.md
 - [[CVE-2026-25253 PII Exfiltration via DNS Tunneling]] - document - docs/security/security-architecture.md
-- [[Contributing]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Contributing_2]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[DNS Filtering]] - concept - docs/project/glossary.md
 - [[Data Entry Points (All User-Controlled)]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Data Flow Control]] - document - docs/security/SECURITY_ARCHITECTURE.md
@@ -24,12 +24,12 @@ members: 40
 - [[Defense-in-Depth Architecture]] - document - docs/security/security-architecture.md
 - [[Deployment Security]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Detection Locations]] - document - docs/security/security-architecture.md
-- [[Detection Patterns_1]] - document - docs/security/security-architecture.md
+- [[Detection Patterns]] - document - docs/security/security-architecture.md
 - [[Docker Network Isolation (agentshroud-isolated)]] - concept - docs/security/SECURITY_ARCHITECTURE.md
 - [[Effectiveness Metrics]] - document - docs/security/security-architecture.md
 - [[Emergency Procedures]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Encryption and Cryptographic Controls]] - document - docs/security/security-architecture.md
-- [[Executive Summary_2]] - document - docs/security/security-architecture.md
+- [[Executive Summary_4]] - document - docs/security/security-architecture.md
 - [[For Open-Source Contributors]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Known Issues (Accepted Risks)]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Limitations & Residual Risks]] - document - docs/security/SECURITY_ARCHITECTURE.md
@@ -37,12 +37,12 @@ members: 40
 - [[PII Detection System]] - document - docs/security/security-architecture.md
 - [[PII Sanitization at Gateway Boundary]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
 - [[Principle You Decide What The Agent Sees]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Project Goals]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Project Goals_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Prompt Guard System (Module 25)]] - concept - docs/security/security-architecture.md
-- [[Quick Reference_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Quick Reference_3]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Recommended Production Setup]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Security Checklist]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Threat Model_15]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Security Checklist_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Threat Model_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[Transport Encryption]] - document - docs/security/security-architecture.md
 - [[What AgentShroud DOES NOT Protect Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[What AgentShroud Does]] - document - docs/security/SECURITY_ARCHITECTURE.md
@@ -58,11 +58,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
-- 1 edge to [[_COMMUNITY_Features]]
 - 1 edge to [[_COMMUNITY_Security Controls]]
 - 1 edge to [[_COMMUNITY_Multi-Layer Detection Strategy]]
 - 1 edge to [[_COMMUNITY_Authentication and Authorization Framework]]
 - 1 edge to [[_COMMUNITY_Security Module Inventory]]
+- 1 edge to [[_COMMUNITY_Features_1]]
 - 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
 - 1 edge to [[_COMMUNITY_WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)]]
 
