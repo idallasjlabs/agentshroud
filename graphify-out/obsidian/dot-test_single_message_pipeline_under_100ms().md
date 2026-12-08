@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PromptGuard"
+community: "lifespan.py"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # .test_single_message_pipeline_under_100ms()
@@ -18,6 +18,6 @@ tags:
 - [[Single message through full pipeline in under 100ms.]] - `rationale_for` [EXTRACTED]
 - [[TestFullPipelineLatency]] - `method` [EXTRACTED]
 - [[TrustManager]] - `calls` [EXTRACTED]
-- [[asyncio_41]] - `references` [EXTRACTED]
+- [[asyncio_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

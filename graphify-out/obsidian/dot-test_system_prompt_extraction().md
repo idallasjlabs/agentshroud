@@ -12,6 +12,6 @@ tags:
 # .test_system_prompt_extraction()
 
 ## Connections
-- [[TestPromptGuard_1]] - `method` [EXTRACTED]
+- [[TestPromptGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

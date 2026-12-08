@@ -18,9 +18,9 @@ tags:
 - [[TestStrangerRateLimit]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_19]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_4]] - `indirect_call` [INFERRED]
-- [[fake_rl_notice()]] - `indirect_call` [INFERRED]
+- [[asyncio_58]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_1]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
+- [[fake_rl_notice()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow
