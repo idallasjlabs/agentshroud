@@ -1,20 +1,22 @@
 ---
-source_file: "docs/operations/raspberry-pi.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Community 597"
-location: "L123"
+community: "Browser — Secure Browser Automation"
+location: "L286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_597
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Container Won't Start_2]] - `contains` [EXTRACTED]
-- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - `contains` [EXTRACTED]
-- [[Out-of-Memory (OOM) Kills]] - `contains` [EXTRACTED]
-- [[Slow Builds_1]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_6]] - `contains` [EXTRACTED]
+- [[Browser timeout_7]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_7]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_6]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_7]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_597
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

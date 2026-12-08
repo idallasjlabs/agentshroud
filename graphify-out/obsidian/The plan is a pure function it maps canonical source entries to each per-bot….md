@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "rationale"
-community: "Community 91"
+community: ".from_source"
 location: "L381"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/from_source
 ---
 
 # The plan is a pure function: it maps canonical source entries to each per-bot…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPlanDeploy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/from_source

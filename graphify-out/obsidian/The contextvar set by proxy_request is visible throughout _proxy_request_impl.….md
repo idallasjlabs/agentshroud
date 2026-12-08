@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "rationale"
-community: "Community 492"
+community: "TestMultiBotContextvarRouting"
 location: "L292"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_492
+  - community/TestMultiBotContextvarRouting
 ---
 
 # The contextvar set by proxy_request is visible throughout _proxy_request_impl.…
 
 ## Connections
-- [[.test_proxy_request_contextvar_visible_inside_impl()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_proxy_request_contextvar_visible_inside_impl()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_492
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiBotContextvarRouting

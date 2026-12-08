@@ -1,22 +1,20 @@
 ---
-source_file: "gateway/security/browser_security.py"
+source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Community 25"
-location: "L23"
+community: "GitGuard"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/GitGuard
 ---
 
 # ThreatLevel
 
 ## Connections
-- [[.check_url_reputation()]] - `references` [EXTRACTED]
-- [[IntEnum_3]] - `inherits` [EXTRACTED]
-- [[TestScreenshotAnalysis]] - `uses` [INFERRED]
-- [[TestSocialEngineeringDetection]] - `uses` [INFERRED]
-- [[TestURLReputation]] - `uses` [INFERRED]
-- [[browser_security.py]] - `contains` [EXTRACTED]
+- [[Enum_3]] - `inherits` [EXTRACTED]
+- [[Threat levels for detected issues.]] - `rationale_for` [EXTRACTED]
+- [[git_guard.py]] - `contains` [EXTRACTED]
+- [[str_2]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/GitGuard

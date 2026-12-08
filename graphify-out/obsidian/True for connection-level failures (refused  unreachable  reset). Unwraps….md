@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
+community: "LLMProxy"
 location: "L937"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/LLMProxy
 ---
 
 # True for connection-level failures (refused / unreachable / reset). Unwraps…
 
 ## Connections
-- [[._is_connect_error()]] - `rationale_for` [EXTRACTED]
+- [[dot-_is_connect_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy

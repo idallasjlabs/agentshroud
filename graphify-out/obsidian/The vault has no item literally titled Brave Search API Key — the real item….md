@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_op_proxy.py"
 type: "rationale"
-community: "Community 358"
+community: "_is_op_reference_allowed"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_358
+  - community/_is_op_reference_allowed
 ---
 
 # The vault has no item literally titled "Brave Search API Key" — the real item…
 
 ## Connections
-- [[.test_brave_api_key_reference_allowed()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_brave_api_key_reference_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_358
+#graphify/rationale #graphify/EXTRACTED #community/_is_op_reference_allowed

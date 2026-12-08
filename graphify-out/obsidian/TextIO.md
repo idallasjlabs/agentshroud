@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 433"
+community: "AuditExporter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_433
+  - community/AuditExporter
 ---
 
 # TextIO
 
 ## Connections
-- [[.export_events()]] - `references` [EXTRACTED]
+- [[dot-export_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_433
+#graphify/code #graphify/EXTRACTED #community/AuditExporter

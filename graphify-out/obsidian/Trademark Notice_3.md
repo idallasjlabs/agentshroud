@@ -1,17 +1,21 @@
 ---
-source_file: "docker/config/hermes/SOUL.md"
+source_file: "docs/project/legal/TRADEMARK.md"
 type: "document"
-community: "Community 1518"
-location: "L81"
+community: "AgentShroud™ Brand Guidelines"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1518
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Trademark Notice
 
 ## Connections
-- [[AgentShroud Hermes — System Identity_2]] - `contains` [EXTRACTED]
+- [[Contact_2]] - `contains` [EXTRACTED]
+- [[Standard Footer]] - `contains` [EXTRACTED]
+- [[TRADEMARK_1]] - `contains` [EXTRACTED]
+- [[Trademark Details]] - `contains` [EXTRACTED]
+- [[Usage Guidelines_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1518
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

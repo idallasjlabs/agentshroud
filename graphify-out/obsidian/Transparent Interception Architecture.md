@@ -1,11 +1,11 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "concept"
-community: "Community 1466"
+community: "Enterprise Governance Proxy System (invention)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1466
+  - community/Enterprise_Governance_Proxy_System_invention
 ---
 
 # Transparent Interception Architecture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Enterprise Governance Proxy System (invention)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1466
+#graphify/concept #graphify/EXTRACTED #community/Enterprise_Governance_Proxy_System_invention

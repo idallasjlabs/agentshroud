@@ -1,17 +1,17 @@
 ---
-source_file: "docs/user-guide.md"
+source_file: "skills/openclaw/himalaya/references/message-composition.md"
 type: "document"
-community: "Community 388"
-location: "L48"
+community: "Message Composition with MML (MIME Meta Language)"
+location: "L194"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_388
+  - community/Message_Composition_with_MML_MIME_Meta_Language
 ---
 
 # Tips
 
 ## Connections
-- [[Interacting via Telegram]] - `contains` [EXTRACTED]
+- [[Message Composition with MML (MIME Meta Language)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_388
+#graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language

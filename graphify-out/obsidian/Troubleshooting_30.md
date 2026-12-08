@@ -1,22 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Community 263"
-location: "L160"
+community: "OpenClaw Management Scripts"
+location: "L247"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/OpenClaw_Management_Scripts
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_3]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_3]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_3]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_3]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_3]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - `contains` [EXTRACTED]
+- [[Missing auth for API providers]] - `contains` [EXTRACTED]
+- [[Container unhealthy_1]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
+- [[Telegram bot not responding]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_263
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts
