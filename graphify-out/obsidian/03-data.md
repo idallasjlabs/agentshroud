@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/03-data.md"
 type: "document"
-community: "Community 535"
+community: "03-data.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_535
+  - community/03-datamd
 ---
 
 # 03-data.md
@@ -18,4 +18,4 @@ tags:
 - [[Data Lineage Diagram]] - `conceptually_related_to` [EXTRACTED]
 - [[Entity Relationship Diagram (ledger, approval_items)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_535
+#graphify/document #graphify/EXTRACTED #community/03-datamd
