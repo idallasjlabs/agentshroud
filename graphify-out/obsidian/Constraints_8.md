@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/redteam/03-session-isolation.md"
+source_file: ".opencode/agents/i-pr.md"
 type: "document"
-community: "Community 817"
-location: "L244"
+community: "Skill: Pull Request (PR) Generator"
+location: "L50"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_817
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Constraints
 
 ## Connections
-- [[Implement per-user session isolation using Telegram user ID]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_817
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

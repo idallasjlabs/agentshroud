@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
+source_file: ".agents/agents/icloud.md"
 type: "document"
-community: "Community 298"
-location: "L444"
+community: "iCloud Services"
+location: "L149"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/iCloud_Services
 ---
 
 # "Connection timeout"
 
 ## Connections
-- [[🔍 Troubleshooting]] - `contains` [EXTRACTED]
+- [[Troubleshooting_42]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_298
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

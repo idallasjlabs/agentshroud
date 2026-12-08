@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup-slack.md"
 type: "document"
-community: "Community 1726"
+community: "Collaborators"
 location: "L156"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1726
+  - community/Collaborators
 ---
 
 # Collaborators
@@ -16,4 +16,4 @@ tags:
 - [[Collaborators_1]] - `conceptually_related_to` [EXTRACTED]
 - [[Slack Channel Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1726
+#graphify/document #graphify/EXTRACTED #community/Collaborators

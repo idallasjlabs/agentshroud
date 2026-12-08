@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/health_report.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "Community 747"
-location: "L86"
+community: "mcp_config.py"
+location: "L78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_747
+  - community/mcp_configpy
 ---
 
 # Configuration / Environment Variables
 
 ## Connections
-- [[health_report.py_1]] - `contains` [EXTRACTED]
+- [[mcp_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_747
+#graphify/document #graphify/EXTRACTED #community/mcp_configpy

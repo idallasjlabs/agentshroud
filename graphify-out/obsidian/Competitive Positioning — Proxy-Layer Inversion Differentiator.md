@@ -1,11 +1,11 @@
 ---
 source_file: "docs/agentshroud-knowledge.md"
 type: "rationale"
-community: "Community 1466"
+community: "Enterprise Governance Proxy System (invention)"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_1466
+  - community/Enterprise_Governance_Proxy_System_invention
 ---
 
 # Competitive Positioning — Proxy-Layer Inversion Differentiator
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Enterprise Governance Proxy System (invention)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_1466
+#graphify/rationale #graphify/INFERRED #community/Enterprise_Governance_Proxy_System_invention

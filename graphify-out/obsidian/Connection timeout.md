@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: "docs/archive/CONNECTION-GUIDE.md"
 type: "document"
-community: "Community 376"
-location: "L147"
+community: "AgentShroud Control UI Connection Guide"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_376
+  - community/AgentShroud_Control_UI_Connection_Guide
 ---
 
 # "Connection timeout"
 
 ## Connections
-- [[Troubleshooting_18]] - `contains` [EXTRACTED]
+- [[Troubleshooting_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_376
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

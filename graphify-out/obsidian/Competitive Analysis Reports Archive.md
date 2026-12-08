@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/competitive-analysis-reports-archive.md"
 type: "document"
-community: "Community 1858"
+community: "Competitive Analysis Reports Archive"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1858
+  - community/Competitive_Analysis_Reports_Archive
 ---
 
 # Competitive Analysis Reports Archive
@@ -16,4 +16,4 @@ tags:
 - [[Reports]] - `contains` [EXTRACTED]
 - [[competitive-analysis-reports-archive]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1858
+#graphify/document #graphify/EXTRACTED #community/Competitive_Analysis_Reports_Archive

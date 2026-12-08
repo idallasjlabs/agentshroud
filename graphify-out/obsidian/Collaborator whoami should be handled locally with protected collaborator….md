@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 11"
+community: "_make_update"
 location: "L576"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/_make_update
 ---
 
 # Collaborator /whoami should be handled locally with protected collaborator…
 
 ## Connections
-- [[.test_collaborator_whoami_uses_local_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_collaborator_whoami_uses_local_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/_make_update

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "Community 759"
+community: "TestAtomicRegistryWrites"
 location: "L399"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_759
+  - community/TestAtomicRegistryWrites
 ---
 
 # Concurrent add_conversation_message calls (each of which saves) must not drop…
 
 ## Connections
-- [[.test_concurrent_saves_do_not_lose_entries()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_concurrent_saves_do_not_lose_entries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_759
+#graphify/rationale #graphify/EXTRACTED #community/TestAtomicRegistryWrites

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 88"
+community: "._filter_outbound"
 location: "L2220"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/_filter_outbound
 ---
 
 # Concise collaborator-safe reason text without internal leakage.
 
 ## Connections
-- [[._collaborator_safe_notice()]] - `rationale_for` [EXTRACTED]
+- [[dot-_collaborator_safe_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/_filter_outbound

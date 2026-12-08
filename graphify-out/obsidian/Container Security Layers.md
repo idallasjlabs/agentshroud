@@ -16,6 +16,6 @@ tags:
 - [[Layer 2 Filesystem Isolation]] - `contains` [EXTRACTED]
 - [[Layer 3 Capability Dropping]] - `contains` [EXTRACTED]
 - [[Layer 4 Security Options]] - `contains` [EXTRACTED]
-- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[Security Architecture_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security_Architecture

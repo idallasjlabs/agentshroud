@@ -1,17 +1,22 @@
 ---
-source_file: "skills/openclaw/bear-notes/SKILL.md"
+source_file: "skills/openclaw/apple-reminders/SKILL.md"
 type: "document"
-community: "Community 1136"
-location: "L42"
+community: "Apple Reminders CLI (remindctl)"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1136
+  - community/Apple_Reminders_CLI_remindctl
 ---
 
 # Common Commands
 
 ## Connections
-- [[Bear Notes]] - `contains` [EXTRACTED]
+- [[Apple Reminders CLI (remindctl)]] - `contains` [EXTRACTED]
+- [[CompleteDelete]] - `contains` [EXTRACTED]
+- [[Create Reminders]] - `contains` [EXTRACTED]
+- [[Manage Lists]] - `contains` [EXTRACTED]
+- [[Output Formats_1]] - `contains` [EXTRACTED]
+- [[View Reminders]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1136
+#graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl
