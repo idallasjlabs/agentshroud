@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Pull Request Generator (PR)_1]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[Purpose_128]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[Related Skills_58]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[Usage_68]] - document - docker/config/hermes/skills/i-pr/README.md
-- [[hermesskillsi-prREADME]] - document - docker/config/hermes/skills/i-pr/README.md
+- [[dot-agentsskillsi-prREADME]] - document - .agents/skills/i-pr/README.md
+- [[Pull Request Generator (PR)]] - document - .agents/skills/i-pr/README.md
+- [[Purpose_56]] - document - .agents/skills/i-pr/README.md
+- [[Related Skills_20]] - document - .agents/skills/i-pr/README.md
+- [[Usage_28]] - document - .agents/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Pull_Request_Generator_PR
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[Pull Request Generator (PR)]] - degree 5, connects to 1 community

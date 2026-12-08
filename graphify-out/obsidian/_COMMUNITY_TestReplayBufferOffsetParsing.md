@@ -35,10 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_asyncio_5]]
+- 4 edges to [[_COMMUNITY_asyncio_7]]
 - 3 edges to [[_COMMUNITY__make_sanitizer]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
 - [[TestReplayBufferOffsetParsing]] - degree 7, connects to 2 communities

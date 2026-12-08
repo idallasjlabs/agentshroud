@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-agentsskillsi-secSKILL]] - document - .agents/skills/i-sec/SKILL.md
-- [[Anti-Patterns to Flag_49]] - document - .agents/skills/i-sec/SKILL.md
-- [[Core Principle_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 1 Application Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 2 Container Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 3 Network Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 4 Data Flow Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Output Format_93]] - document - .agents/skills/i-sec/SKILL.md
-- [[Review Layers_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Role_221]] - document - .agents/skills/i-sec/SKILL.md
-- [[SecureClaw-Specific Threat Model_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Skill Security Review (SEC)_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Verification Commands_6]] - document - .agents/skills/i-sec/SKILL.md
+- [[Anti-Patterns to Flag_60]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Core Principle_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 1 Application Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 2 Container Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 3 Network Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Layer 4 Data Flow Security_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Output Format_120]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Review Layers_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Role_284]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[SecureClaw-Specific Threat Model_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Skill Security Review (SEC)_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[Verification Commands_6]] - document - docker/config/hermes/skills/i-sec/SKILL.md
+- [[hermesskillsi-secSKILL]] - document - docker/config/hermes/skills/i-sec/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
 
 ## Top bridge nodes
 - [[Skill Security Review (SEC)_6]] - degree 9, connects to 1 community

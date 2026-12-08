@@ -9,12 +9,12 @@ members: 7
 
 ## Members
 - [[dot-cursoragentsi-cr]] - document - .cursor/agents/i-cr.md
-- [[Feedback Guidelines_3]] - document - .cursor/agents/i-cr.md
-- [[Output Format_66]] - document - .cursor/agents/i-cr.md
-- [[Production-Specific Review Checks_3]] - document - .cursor/agents/i-cr.md
-- [[Review Principles_3]] - document - .cursor/agents/i-cr.md
-- [[Role_120]] - document - .cursor/agents/i-cr.md
-- [[Skill Code Review (CR)_3]] - document - .cursor/agents/i-cr.md
+- [[Feedback Guidelines_2]] - document - .cursor/agents/i-cr.md
+- [[Output Format_56]] - document - .cursor/agents/i-cr.md
+- [[Production-Specific Review Checks_2]] - document - .cursor/agents/i-cr.md
+- [[Review Principles_2]] - document - .cursor/agents/i-cr.md
+- [[Role_96]] - document - .cursor/agents/i-cr.md
+- [[Skill Code Review (CR)_2]] - document - .cursor/agents/i-cr.md
 
 ## Live Query (requires Dataview plugin)
 

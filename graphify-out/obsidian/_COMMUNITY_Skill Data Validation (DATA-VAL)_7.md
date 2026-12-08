@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[1. Schema Validation_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[2. Partition Coverage_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[3. Data Quality Checks_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[4. Cross-Site Comparison_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Critical Cost Control_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Role_265]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Skill Data Validation (DATA-VAL)_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Test Data Validation Pattern_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Validation Layers_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[openclawskillsi-dataSKILL]] - document - docker/config/openclaw/skills/i-data/SKILL.md
+- [[dot-opencodeagentsi-data]] - document - .opencode/agents/i-data.md
+- [[1. Schema Validation_7]] - document - .opencode/agents/i-data.md
+- [[2. Partition Coverage_7]] - document - .opencode/agents/i-data.md
+- [[3. Data Quality Checks_7]] - document - .opencode/agents/i-data.md
+- [[4. Cross-Site Comparison_7]] - document - .opencode/agents/i-data.md
+- [[Critical Cost Control_7]] - document - .opencode/agents/i-data.md
+- [[Role_41]] - document - .opencode/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)_7]] - document - .opencode/agents/i-data.md
+- [[Test Data Validation Pattern_7]] - document - .opencode/agents/i-data.md
+- [[Validation Layers_7]] - document - .opencode/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +25,3 @@ members: 10
 TABLE source_file, type FROM #community/Skill_Data_Validation_DATA-VAL
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Skill Data Validation (DATA-VAL)_7]] - degree 6, connects to 1 community

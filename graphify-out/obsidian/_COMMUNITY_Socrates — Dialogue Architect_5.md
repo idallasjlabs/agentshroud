@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[Dialogue Adaptations_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Dialogue Techniques_2]] - document - .agents/skills/socrates/SKILL.md
-- [[EXPERT_2]] - document - .agents/skills/socrates/SKILL.md
-- [[ElevenLabs v3 Audio Tags_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Episode Closing (Mandatory for OKE)_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Expert Persona_2]] - document - .agents/skills/socrates/SKILL.md
-- [[HOST_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Input Requirements_70]] - document - .agents/skills/socrates/SKILL.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - document - .agents/skills/socrates/SKILL.md
-- [[Output Format_112]] - document - .agents/skills/socrates/SKILL.md
-- [[Persona_54]] - document - .agents/skills/socrates/SKILL.md
-- [[Quality Checklist_62]] - document - .agents/skills/socrates/SKILL.md
-- [[Role_272]] - document - .agents/skills/socrates/SKILL.md
-- [[Socrates — Dialogue Architect_5]] - document - .agents/skills/socrates/SKILL.md
-- [[Speaker Definitions_2]] - document - .agents/skills/socrates/SKILL.md
-- [[System Prompt_54]] - document - .agents/skills/socrates/SKILL.md
-- [[User Prompt Template_22]] - document - .agents/skills/socrates/SKILL.md
-- [[socratesSKILL]] - document - .agents/skills/socrates/SKILL.md
+- [[dot-cursoragentssocrates]] - document - .cursor/agents/socrates.md
+- [[Dialogue Adaptations_2]] - document - .cursor/agents/socrates.md
+- [[Dialogue Techniques_2]] - document - .cursor/agents/socrates.md
+- [[EXPERT_2]] - document - .cursor/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_2]] - document - .cursor/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_2]] - document - .cursor/agents/socrates.md
+- [[Expert Persona_2]] - document - .cursor/agents/socrates.md
+- [[HOST_2]] - document - .cursor/agents/socrates.md
+- [[Input Requirements_59]] - document - .cursor/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - document - .cursor/agents/socrates.md
+- [[Output Format_92]] - document - .cursor/agents/socrates.md
+- [[Persona_51]] - document - .cursor/agents/socrates.md
+- [[Quality Checklist_51]] - document - .cursor/agents/socrates.md
+- [[Role_221]] - document - .cursor/agents/socrates.md
+- [[Socrates — Dialogue Architect_5]] - document - .cursor/agents/socrates.md
+- [[Speaker Definitions_2]] - document - .cursor/agents/socrates.md
+- [[System Prompt_51]] - document - .cursor/agents/socrates.md
+- [[User Prompt Template_19]] - document - .cursor/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 

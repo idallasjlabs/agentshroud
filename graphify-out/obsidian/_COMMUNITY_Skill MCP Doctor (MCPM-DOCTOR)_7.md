@@ -22,11 +22,11 @@ members: 19
 - [[Issue GitHub MCP authentication failed_7]] - document - .opencode/agents/i-mcpm-doctor.md
 - [[Issue npx not found_7]] - document - .opencode/agents/i-mcpm-doctor.md
 - [[Issue uvx not found_7]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Output Format_110]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Related Skills_134]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Role_269]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Output Format_89]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Related Skills_111]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[Role_217]] - document - .opencode/agents/i-mcpm-doctor.md
 - [[Skill MCP Doctor (MCPM-DOCTOR)_7]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[When to Invoke_23]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[When to Invoke_22]] - document - .opencode/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

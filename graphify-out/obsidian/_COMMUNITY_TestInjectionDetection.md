@@ -12,7 +12,7 @@ members: 47
 - [[dot-test_clean_params_no_findings()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_clean_result_passes_through()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_credit_card_detected()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_credit_card_redacted()]] - code - gateway/tests/test_mcp_proxy.py
+- [[dot-test_credit_card_redacted()_1]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_deeply_nested_pii()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_email_detected_but_low_threat()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_empty_params()]] - code - gateway/tests/test_mcp_proxy.py
@@ -41,7 +41,7 @@ members: 47
 - [[dot-test_ssn_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_tool_result_none_content()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_tool_result_string_content()]] - code - gateway/tests/test_mcp_proxy.py
-- [[Enum_25]] - code
+- [[Enum_40]] - code
 - [[FindingType]] - code - gateway/proxy/mcp_inspector.py
 - [[In strict mode, sensitive ops with injection ARE blocked.]] - rationale - gateway/tests/test_mcp_proxy.py
 - [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py
@@ -53,7 +53,7 @@ members: 47
 - [[TestSuspiciousEncoding]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestThreatLevelCalc]] - code - gateway/tests/test_mcp_proxy.py
 - [[Threat level classification.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[ThreatLevel_1]] - code - gateway/proxy/mcp_inspector.py
+- [[ThreatLevel_2]] - code - gateway/proxy/mcp_inspector.py
 - [[Type of security finding.]] - rationale - gateway/proxy/mcp_inspector.py
 
 ## Live Query (requires Dataview plugin)
@@ -70,5 +70,5 @@ SORT file.name ASC
 - [[TestInjectionDetection]] - degree 11, connects to 1 community
 - [[FindingType]] - degree 10, connects to 1 community
 - [[TestPIIDetection_1]] - degree 10, connects to 1 community
-- [[ThreatLevel_1]] - degree 9, connects to 1 community
+- [[ThreatLevel_2]] - degree 9, connects to 1 community
 - [[TestInspectorEdgeCases]] - degree 9, connects to 1 community

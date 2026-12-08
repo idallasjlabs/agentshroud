@@ -35,10 +35,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_SecurityPipeline]]
-- 2 edges to [[_COMMUNITY_ModeRequest]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_set_mode]]
 - 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
 
 ## Top bridge nodes
 - [[TestObservatoryMode]] - degree 12, connects to 3 communities

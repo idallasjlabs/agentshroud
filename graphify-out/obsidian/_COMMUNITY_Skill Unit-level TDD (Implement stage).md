@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[Owned testing types_7]] - document - .agents/skills/i-unit-tdd/SKILL.md
 - [[Skill Unit-level TDD (Implement stage)]] - document - .agents/skills/i-unit-tdd/SKILL.md
-- [[Steps_7]] - document - .agents/skills/i-unit-tdd/SKILL.md
+- [[Steps_8]] - document - .agents/skills/i-unit-tdd/SKILL.md
 - [[i-unit-tddSKILL]] - document - .agents/skills/i-unit-tdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)

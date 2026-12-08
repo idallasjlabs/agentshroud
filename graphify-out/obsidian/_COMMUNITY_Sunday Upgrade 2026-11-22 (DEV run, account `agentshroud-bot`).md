@@ -8,10 +8,10 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[1. Summary line_1]] - document - reports/upgrade-2026-11-22.md
-- [[2. Environment mapping_1]] - document - reports/upgrade-2026-11-22.md
-- [[3b. Not updated this run — plan for the week_1]] - document - reports/upgrade-2026-11-22.md
-- [[7. Rollback]] - document - reports/upgrade-2026-11-22.md
+- [[1. Summary line_14]] - document - reports/upgrade-2026-11-22.md
+- [[2. Environment mapping_15]] - document - reports/upgrade-2026-11-22.md
+- [[3b. Not updated this run — plan for the week_5]] - document - reports/upgrade-2026-11-22.md
+- [[7. Rollback_7]] - document - reports/upgrade-2026-11-22.md
 - [[Attempt 1 of dev apply (0118-0142) — exit 30, rolled back automatically]] - document - reports/upgrade-2026-11-22.md
 - [[Attempt 3 of dev apply (0400-0449) — exit 40, rolled back — ROOT CAUSE self-inflicted state downgrade]] - document - reports/upgrade-2026-11-22.md
 - [[Attempt 4 of dev apply (0504-0600) — exit 0, PASS]] - document - reports/upgrade-2026-11-22.md

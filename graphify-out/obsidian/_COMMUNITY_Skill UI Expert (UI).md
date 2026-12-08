@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[dot-agentsskillsi-uiSKILL]] - document - .agents/skills/i-ui/SKILL.md
-- [[Accessibility Requirements]] - document - .agents/skills/i-ui/SKILL.md
-- [[Anti-Patterns to Flag_15]] - document - .agents/skills/i-ui/SKILL.md
-- [[BEM (Block Element Modifier)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Breakpoints (mobile-first)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Button]] - document - .agents/skills/i-ui/SKILL.md
-- [[CSS Architecture Recommendations]] - document - .agents/skills/i-ui/SKILL.md
-- [[CSS Modules (React  Next.js)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component Patterns]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component contract rules]] - document - .agents/skills/i-ui/SKILL.md
-- [[Component file structure]] - document - .agents/skills/i-ui/SKILL.md
-- [[Container Query Pattern (preferred over breakpoints for components)]] - document - .agents/skills/i-ui/SKILL.md
-- [[Core Discipline Structure → Component → Layout → Validate]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dark  Light Theme Implementation]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dashboard Grid]] - document - .agents/skills/i-ui/SKILL.md
-- [[Data Table]] - document - .agents/skills/i-ui/SKILL.md
-- [[Dependencies_6]] - document - .agents/skills/i-ui/SKILL.md
-- [[Form Field]] - document - .agents/skills/i-ui/SKILL.md
-- [[Modal  Dialog]] - document - .agents/skills/i-ui/SKILL.md
-- [[Navigation]] - document - .agents/skills/i-ui/SKILL.md
-- [[React  Next.js Component Architecture]] - document - .agents/skills/i-ui/SKILL.md
-- [[Responsive Layout System]] - document - .agents/skills/i-ui/SKILL.md
-- [[Role_132]] - document - .agents/skills/i-ui/SKILL.md
-- [[Rules_17]] - document - .agents/skills/i-ui/SKILL.md
-- [[Skill UI Expert (UI)]] - document - .agents/skills/i-ui/SKILL.md
-- [[UI Validation Checklist]] - document - .agents/skills/i-ui/SKILL.md
-- [[Utility-First (Tailwind  custom utilities)]] - document - .agents/skills/i-ui/SKILL.md
+- [[dot-agentsagentsi-ui]] - document - .agents/agents/i-ui.md
+- [[Accessibility Requirements]] - document - .agents/agents/i-ui.md
+- [[Anti-Patterns to Flag_16]] - document - .agents/agents/i-ui.md
+- [[BEM (Block Element Modifier)]] - document - .agents/agents/i-ui.md
+- [[Breakpoints (mobile-first)]] - document - .agents/agents/i-ui.md
+- [[Button]] - document - .agents/agents/i-ui.md
+- [[CSS Architecture Recommendations]] - document - .agents/agents/i-ui.md
+- [[CSS Modules (React  Next.js)]] - document - .agents/agents/i-ui.md
+- [[Component Patterns]] - document - .agents/agents/i-ui.md
+- [[Component contract rules]] - document - .agents/agents/i-ui.md
+- [[Component file structure]] - document - .agents/agents/i-ui.md
+- [[Container Query Pattern (preferred over breakpoints for components)]] - document - .agents/agents/i-ui.md
+- [[Core Discipline Structure → Component → Layout → Validate]] - document - .agents/agents/i-ui.md
+- [[Dark  Light Theme Implementation]] - document - .agents/agents/i-ui.md
+- [[Dashboard Grid]] - document - .agents/agents/i-ui.md
+- [[Data Table]] - document - .agents/agents/i-ui.md
+- [[Dependencies_11]] - document - .agents/agents/i-ui.md
+- [[Form Field]] - document - .agents/agents/i-ui.md
+- [[Modal  Dialog]] - document - .agents/agents/i-ui.md
+- [[Navigation]] - document - .agents/agents/i-ui.md
+- [[React  Next.js Component Architecture]] - document - .agents/agents/i-ui.md
+- [[Responsive Layout System]] - document - .agents/agents/i-ui.md
+- [[Role_134]] - document - .agents/agents/i-ui.md
+- [[Rules_17]] - document - .agents/agents/i-ui.md
+- [[Skill UI Expert (UI)]] - document - .agents/agents/i-ui.md
+- [[UI Validation Checklist]] - document - .agents/agents/i-ui.md
+- [[Utility-First (Tailwind  custom utilities)]] - document - .agents/agents/i-ui.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +42,3 @@ members: 27
 TABLE source_file, type FROM #community/Skill_UI_Expert_UI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Skill UI Expert (UI)]] - degree 14, connects to 1 community

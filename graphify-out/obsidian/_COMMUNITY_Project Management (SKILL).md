@@ -18,13 +18,13 @@ members: 18
 - [[Project Management (SKILL)]] - document - .agents/skills/i-pm/SKILL.md
 - [[Pull Request Generator (README)]] - document - .agents/skills/i-pr/README.md
 - [[Pull Request Generator (SKILL)]] - document - .agents/skills/i-pr/SKILL.md
-- [[Purpose_160]] - document - .agents/skills/i-pm/README.md
-- [[Purpose_161]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[Related Skills_104]] - document - .agents/skills/i-pm/README.md
-- [[Related Skills_105]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Purpose_130]] - document - .agents/skills/i-pm/README.md
+- [[Purpose_131]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Related Skills_112]] - document - .agents/skills/i-pm/README.md
+- [[Related Skills_113]] - document - docker/config/hermes/skills/i-cr/README.md
 - [[Security Audit (i-sec)]] - document - .agents/skills/i-sec/SKILL.md
-- [[Usage_117]] - document - .agents/skills/i-pm/README.md
-- [[Usage_118]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Usage_125]] - document - .agents/skills/i-pm/README.md
+- [[Usage_126]] - document - docker/config/hermes/skills/i-cr/README.md
 - [[hermesskillsi-crREADME]] - document - docker/config/hermes/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)
@@ -35,10 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
 - 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
-- 1 edge to [[_COMMUNITY_Quality Assurance (SKILL)]]
+- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
 - 1 edge to [[_COMMUNITY_Test-Driven Development README]]
+- 1 edge to [[_COMMUNITY_Quality Assurance (SKILL)]]
 
 ## Top bridge nodes
 - [[Project Management (SKILL)]] - degree 7, connects to 2 communities

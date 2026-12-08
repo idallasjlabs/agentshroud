@@ -52,8 +52,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_AgentTarget]]
-- 4 edges to [[_COMMUNITY_ForwardRequest]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_test_config_validation.py]]
 - 1 edge to [[_COMMUNITY_dot-test_openclaw_patch_script_removes_legacy_gateway_model_key]]
 - 1 edge to [[_COMMUNITY_dot-test_openclaw_version_pin_is_consistent_across_bot_images]]

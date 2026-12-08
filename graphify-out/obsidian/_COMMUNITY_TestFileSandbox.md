@@ -13,13 +13,13 @@ members: 32
 - [[dot-test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_monitor_mode_allows_everything()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_staging_detection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_tmp_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
@@ -50,7 +50,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 
 ## Top bridge nodes
 - [[TestFileSandbox]] - degree 24, connects to 2 communities

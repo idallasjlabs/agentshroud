@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_154]] - document - docker/config/openclaw/skills/i-ti/README.md
-- [[Related Skills_84]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Purpose_118]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Related Skills_82]] - document - docker/config/openclaw/skills/i-ti/README.md
 - [[Technical Illustrator (TI)]] - document - docker/config/openclaw/skills/i-ti/README.md
-- [[Usage_94]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[Usage_90]] - document - docker/config/openclaw/skills/i-ti/README.md
 - [[openclawskillsi-tiREADME]] - document - docker/config/openclaw/skills/i-ti/README.md
 
 ## Live Query (requires Dataview plugin)

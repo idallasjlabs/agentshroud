@@ -13,7 +13,7 @@ members: 8
 - [[dot-test_no_session_manager_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_other_user_under_users_base_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_own_workspace_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-test_owner_bypass()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_owner_bypass()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_users_heuristic_denied()]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestIsPathAllowedForUser]] - code - gateway/tests/test_middleware_coverage.py
 

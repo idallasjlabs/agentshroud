@@ -9,12 +9,12 @@ members: 16
 
 ## Members
 - [[05-credential-isolation]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Constraints_9]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Evidence_3]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Problem_6]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Remediation_4]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Constraints_12]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Evidence_4]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Problem_7]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Remediation_5]] - document - docs/planning/redteam/05-credential-isolation.md
 - [[Remove secret mounts from agent container and implement transparent credential injection]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Severity_5]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Severity_6]] - document - docs/planning/redteam/05-credential-isolation.md
 - [[Step 1 Audit current secret mounts]] - document - docs/planning/redteam/05-credential-isolation.md
 - [[Step 2 Move all secrets to gateway-only Docker Secrets]] - document - docs/planning/redteam/05-credential-isolation.md
 - [[Step 3 Remove credential environment variables from agent container]] - document - docs/planning/redteam/05-credential-isolation.md
@@ -23,7 +23,7 @@ members: 16
 - [[Step 6 Handle 1Password specifically]] - document - docs/planning/redteam/05-credential-isolation.md
 - [[Step 7 Add credential leak detection to egress filtering]] - document - docs/planning/redteam/05-credential-isolation.md
 - [[Step 8 Verify no credentials remain in agent container]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Verification_15]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Verification_17]] - document - docs/planning/redteam/05-credential-isolation.md
 
 ## Live Query (requires Dataview plugin)
 

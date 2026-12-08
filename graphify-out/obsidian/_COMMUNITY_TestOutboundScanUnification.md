@@ -24,10 +24,10 @@ members: 20
 - [[Regression tests for the JSONformmultipart scan unification. Each test pins a…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestOutboundScanUnification]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Unknown raw tool-call JSON in form bodies is quarantined for audit. Tightening…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_17]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[process_outbound()_18]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[process_outbound()_19]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[process_outbound()_20]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_21]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +38,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY__make_sanitizer]]
-- 7 edges to [[_COMMUNITY_asyncio_5]]
+- 7 edges to [[_COMMUNITY_asyncio_7]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_BlockingPipeline]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY__make_multipart_body]]
 
 ## Top bridge nodes

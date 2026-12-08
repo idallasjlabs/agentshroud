@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[dot-cursoragentsi-mcpm-doctor]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[1. Check MCP Configuration_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue Docker not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue npx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue uvx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Output Format_106]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Related Skills_116]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Role_254]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[When to Invoke_19]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[1. Check MCP Configuration_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[2. Test GitHub MCP Server_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[3. Test Atlassian MCP Server_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[4. Test AWS API MCP Server_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Common Issues & Fixes_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Capabilities_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Workflow_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue AWS credentials not found_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Atlassian OAuth token expired_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Docker not found_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue GitHub MCP authentication failed_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue npx not found_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue uvx not found_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Output Format_85]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_107]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Role_205]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[When to Invoke_18]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[hermesskillsi-mcpm-doctorSKILL]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

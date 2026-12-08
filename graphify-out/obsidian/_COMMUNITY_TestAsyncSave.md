@@ -13,9 +13,9 @@ members: 8
 - [[dot-test_save_async_with_sync_sanitizer()]] - code - gateway/tests/test_report_store.py
 - [[dot-test_title_and_tags_sanitized_async()]] - code - gateway/tests/test_report_store.py
 - [[TestAsyncSave]] - code - gateway/tests/test_report_store.py
-- [[_san()]] - code - gateway/tests/test_report_store.py
 - [[_san()_1]] - code - gateway/tests/test_report_store.py
-- [[asyncio_28]] - code
+- [[_san()_2]] - code - gateway/tests/test_report_store.py
+- [[asyncio_16]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,4 +34,4 @@ SORT file.name ASC
 - [[dot-test_title_and_tags_sanitized_async()]] - degree 5, connects to 2 communities
 - [[dot-test_save_async_with_async_sanitizer()]] - degree 4, connects to 1 community
 - [[dot-test_save_async_size_cap()]] - degree 3, connects to 1 community
-- [[_san()]] - degree 3, connects to 1 community
+- [[_san()_1]] - degree 3, connects to 1 community

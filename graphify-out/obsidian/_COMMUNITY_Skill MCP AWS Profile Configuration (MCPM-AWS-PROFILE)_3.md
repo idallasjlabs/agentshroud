@@ -14,9 +14,9 @@ members: 36
 - [[dot-cursoragentsi-mcpm-aws-profile]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[AWS Profile Basics_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[AWS SSO Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Best Practices_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Best Practices_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Check Current Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_5]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Configuration Files_8]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Configure New Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Default Profile vs Named Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Initial SSO Setup_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
@@ -32,13 +32,13 @@ members: 36
 - [[Option 2 Manual Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Organization_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Quick Reference_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Related Skills_89]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Role_137]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Related Skills_87]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Role_112]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Scenario Development → Production_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Security_19]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Security_14]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Switch AWS Profile for MCP_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_23]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Troubleshooting_14]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Use SSO Profile with MCP_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Using AssumeRole for Cross-Account Access_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[View Configured Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md

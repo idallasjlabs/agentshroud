@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[dot-agentsskillsi-mcpm-doctorSKILL]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[1. Check MCP Configuration]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[2. Test GitHub MCP Server]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[3. Test Atlassian MCP Server]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[4. Test AWS API MCP Server]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Common Issues & Fixes]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Capabilities]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Workflow]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Issue AWS credentials not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Atlassian OAuth token expired]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Docker not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Issue GitHub MCP authentication failed]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Issue npx not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Issue uvx not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Output Format_82]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_100]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Role_166]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
-- [[When to Invoke_14]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[dot-agentsagentsi-mcpm-doctor]] - document - .agents/agents/i-mcpm-doctor.md
+- [[1. Check MCP Configuration]] - document - .agents/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue Docker not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue npx not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue uvx not found]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Output Format_82]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Related Skills_99]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Role_196]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/agents/i-mcpm-doctor.md
+- [[When to Invoke_15]] - document - .agents/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

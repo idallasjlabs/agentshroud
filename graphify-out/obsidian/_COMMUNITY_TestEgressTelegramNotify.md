@@ -11,7 +11,7 @@ members: 40
 - [[dot-notifier()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[dot-test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[dot-test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[dot-test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[dot-test_get_pending_count()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[dot-test_handle_callback_allow_always_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[dot-test_handle_callback_approve_1h()]] - code - gateway/tests/test_egress_telegram_notify.py
@@ -45,8 +45,8 @@ members: 40
 - [[Test risk level emoji display.]] - rationale - gateway/tests/test_egress_telegram_notify.py
 - [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
 - [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[asyncio_45]] - code
-- [[fixture_79]] - code
+- [[asyncio_28]] - code
+- [[fixture_55]] - code
 - [[handle_callback must include agent_id so the proxy can notify the originating…]] - rationale - gateway/tests/test_egress_telegram_notify.py
 
 ## Live Query (requires Dataview plugin)

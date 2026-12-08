@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_150]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[Purpose_114]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
 - [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Related Skills_80]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Usage_90]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[Related Skills_78]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[Usage_86]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
 - [[openclawskillsi-sec-offenseREADME]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
 
 ## Live Query (requires Dataview plugin)
