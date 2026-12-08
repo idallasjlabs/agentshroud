@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_performance.py"
+source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
 community: "PromptGuard"
-location: "L96"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuardPerformance]] - `method` [EXTRACTED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[TestReanchorDelimiters]] - `method` [EXTRACTED]
+- [[fixture_121]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PromptGuard

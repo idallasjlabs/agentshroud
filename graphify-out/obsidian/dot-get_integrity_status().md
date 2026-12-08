@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-get_recent_alerts()]] - `calls` [EXTRACTED]
-- [[Any_18]] - `references` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
 - [[Get current integrity monitoring status.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
 

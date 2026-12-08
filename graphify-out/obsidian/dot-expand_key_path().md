@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "code"
-community: "SSHProxy"
+community: "lifespan.py"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/lifespanpy
 ---
 
 # .expand_key_path()
@@ -15,4 +15,4 @@ tags:
 - [[SSHHostConfig]] - `method` [EXTRACTED]
 - [[field_validator_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

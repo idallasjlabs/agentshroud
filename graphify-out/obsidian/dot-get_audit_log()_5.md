@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "SecureBrowser"
-location: "L399"
+community: "TokenValidator"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/TokenValidator
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[Return complete audit log]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser]] - `method` [EXTRACTED]
+- [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

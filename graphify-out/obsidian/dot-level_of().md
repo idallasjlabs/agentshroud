@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "LockdownLevel"
+community: ".level_of"
 location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/level_of
 ---
 
 # .level_of()
@@ -18,4 +18,4 @@ tags:
 - [[ProgressiveLockdown]] - `method` [EXTRACTED]
 - [[Return the principal's current level (decay applied); NORMAL if unknown.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/level_of

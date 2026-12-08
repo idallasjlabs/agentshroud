@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/slack_proxy.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "SlackAPIProxy"
-location: "L435"
+community: "PipelineResult"
+location: "L1689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlackAPIProxy
+  - community/PipelineResult
 ---
 
 # .get_stats()
 
 ## Connections
-- [[SlackAPIProxy]] - `method` [EXTRACTED]
+- [[Any_66]] - `references` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlackAPIProxy
+#graphify/code #graphify/EXTRACTED #community/PipelineResult

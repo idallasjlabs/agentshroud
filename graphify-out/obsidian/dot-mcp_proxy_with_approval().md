@@ -15,6 +15,6 @@ tags:
 - [[Create an MCP proxy with approval queue.]] - `rationale_for` [EXTRACTED]
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[TestMCPProxyIntegration]] - `method` [EXTRACTED]
-- [[fixture_85]] - `references` [EXTRACTED]
+- [[fixture_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestMCPProxyIntegration

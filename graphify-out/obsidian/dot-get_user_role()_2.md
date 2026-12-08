@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-can_user_manage_user()]] - `calls` [EXTRACTED]
-- [[dot-check_permission()_1]] - `calls` [EXTRACTED]
-- [[dot-check_tool_permission()_1]] - `calls` [EXTRACTED]
+- [[dot-check_permission()]] - `calls` [EXTRACTED]
+- [[dot-check_tool_permission()]] - `calls` [EXTRACTED]
 - [[dot-get_user_permissions_summary()]] - `calls` [EXTRACTED]
 - [[Get the role for a user.]] - `rationale_for` [EXTRACTED]
 - [[RBACManager]] - `method` [EXTRACTED]

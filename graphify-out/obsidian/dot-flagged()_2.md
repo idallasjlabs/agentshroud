@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "WebContentScanner"
+community: "ScanResult"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/ScanResult
 ---
 
 # .flagged()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ScanResult_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/ScanResult

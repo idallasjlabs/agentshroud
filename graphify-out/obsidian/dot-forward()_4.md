@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_a2a_trust_scoring.py"
+source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "A2AProxy"
-location: "L27"
+community: "HTTPForwarder"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/HTTPForwarder
 ---
 
 # .forward()
 
 ## Connections
-- [[_StubForwarder_2]] - `method` [EXTRACTED]
+- [[dot-health_check()_5]] - `calls` [EXTRACTED]
+- [[Forward a request to the OpenClaw backend.]] - `rationale_for` [EXTRACTED]
+- [[ForwardResult]] - `calls` [EXTRACTED]
+- [[HTTPForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/HTTPForwarder

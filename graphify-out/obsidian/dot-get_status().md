@@ -12,7 +12,7 @@ tags:
 # .get_status()
 
 ## Connections
-- [[Any_16]] - `references` [EXTRACTED]
+- [[Any_13]] - `references` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 - [[Return canary status for dashboard. Args session_id Session identifier…]] - `rationale_for` [EXTRACTED]
 

@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/ingest_api/router.py"
+source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "AgentTarget"
-location: "L389"
+community: "AppleContainerEngine"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/AppleContainerEngine
 ---
 
 # .health_check()
 
 ## Connections
-- [[AgentTarget]] - `references` [EXTRACTED]
-- [[Any_58]] - `references` [EXTRACTED]
-- [[Check health of one or all agent targets Args target Specific target to…]] - `rationale_for` [EXTRACTED]
-- [[MultiAgentRouter]] - `method` [EXTRACTED]
+- [[dot-_cmd()_2]] - `calls` [EXTRACTED]
+- [[AppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

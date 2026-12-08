@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-is_member_or_higher()]] - `calls` [EXTRACTED]
-- [[dot-is_owner()_4]] - `calls` [EXTRACTED]
+- [[dot-is_owner()_2]] - `calls` [EXTRACTED]
 - [[GroupRole]] - `calls` [EXTRACTED]
 - [[GroupRoleResolver]] - `method` [EXTRACTED]
 - [[Return the GroupRole for user_id in group_chat_id. Returns GroupRole.READ_ONLY…]] - `rationale_for` [EXTRACTED]

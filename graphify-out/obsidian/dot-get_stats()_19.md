@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "._extract_egress_targets"
-location: "L840"
+community: "test_security_audit.py"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/test_security_auditpy
 ---
 
 # .get_stats()
 
 ## Connections
+- [[AlertDispatcher]] - `method` [EXTRACTED]
 - [[Any_91]] - `references` [EXTRACTED]
-- [[Get proxy statistics._1]] - `rationale_for` [EXTRACTED]
-- [[MCPProxy]] - `method` [EXTRACTED]
+- [[Get dispatcher statistics.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

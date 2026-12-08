@@ -15,6 +15,6 @@ tags:
 - [[CredentialInjector]] - `calls` [EXTRACTED]
 - [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
 - [[TestCredentialLeakDetection]] - `method` [EXTRACTED]
-- [[fixture_132]] - `references` [EXTRACTED]
+- [[fixture_143]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CredentialInjector

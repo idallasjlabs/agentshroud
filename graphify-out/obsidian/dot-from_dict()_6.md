@@ -1,27 +1,21 @@
 ---
-source_file: "gateway/proxy/mcp_config.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L98"
+community: "middleware.py"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/middlewarepy
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_from_dict_basic()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_defaults()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_http_transport()]] - `calls` [EXTRACTED]
-- [[Any_25]] - `references` [EXTRACTED]
-- [[MCPProxyConfig]] - `method` [EXTRACTED]
-- [[MCPServerConfig]] - `calls` [EXTRACTED]
-- [[MCPToolConfig]] - `calls` [EXTRACTED]
-- [[MCPTransport]] - `calls` [EXTRACTED]
-- [[Parse config from a dictionary (e.g. loaded from YAML).]] - `rationale_for` [EXTRACTED]
-- [[PermissionLevel]] - `calls` [EXTRACTED]
-- [[lifespan()]] - `calls` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
+- [[Create from dictionary for JSON deserialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
+- [[ModificationSource]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

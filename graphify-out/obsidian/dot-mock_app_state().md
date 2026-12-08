@@ -15,6 +15,6 @@ tags:
 - [[EgressApprovalQueue]] - `calls` [EXTRACTED]
 - [[Mock app_state with egress approval queue.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `method` [EXTRACTED]
-- [[fixture_50]] - `references` [EXTRACTED]
+- [[fixture_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fixture

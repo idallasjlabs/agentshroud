@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "PromptGuard"
+community: "lifespan.py"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # .initialize()
@@ -16,4 +16,4 @@ tags:
 - [[Create database, tables, and run initial cleanup Must be called before using…]] - `rationale_for` [EXTRACTED]
 - [[DataLedger]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy
