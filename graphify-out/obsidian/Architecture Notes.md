@@ -1,17 +1,17 @@
 ---
-source_file: "docs/operations/linux.md"
+source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "Community 813"
-location: "L142"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
+location: "L157"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_813
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # Architecture Notes
 
 ## Connections
-- [[Deploying AgentShroud on Linux (x86_64  aarch64)]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_813
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

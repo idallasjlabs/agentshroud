@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 487"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/test_edge_service_routespy
 ---
 
 # Any
 
 ## Connections
-- [[.inspect()]] - `references` [EXTRACTED]
+- [[dot-__init__()_103]] - `references` [EXTRACTED]
+- [[dot-_token()]] - `references` [EXTRACTED]
+- [[dot-call()]] - `references` [EXTRACTED]
+- [[dot-exchange_identity_assertion()]] - `references` [EXTRACTED]
+- [[dot-revoke_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_487
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

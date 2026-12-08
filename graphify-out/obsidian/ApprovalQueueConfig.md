@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "EnhancedApprovalQueue"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/EnhancedApprovalQueue
 ---
 
 # ApprovalQueueConfig
 
 ## Connections
-- [[.__init__()_104]] - `references` [EXTRACTED]
-- [[.__init__()_219]] - `references` [EXTRACTED]
-- [[.disabled_client()]] - `calls` [EXTRACTED]
-- [[.no_approval_client()]] - `calls` [EXTRACTED]
-- [[.test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
-- [[.test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
-- [[.test_restore_pending_items()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_87]] - `references` [EXTRACTED]
+- [[dot-__init__()_194]] - `references` [EXTRACTED]
+- [[dot-disabled_client()]] - `calls` [EXTRACTED]
+- [[dot-no_approval_client()]] - `calls` [EXTRACTED]
+- [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
+- [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
+- [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
 - [[Approval queue configuration]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestPersistence_2]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
@@ -29,9 +29,9 @@ tags:
 - [[TestToolRiskClassification]] - `uses` [INFERRED]
 - [[_queue()]] - `calls` [EXTRACTED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
-- [[approval_queue()_1]] - `uses` [INFERRED]
+- [[approval_queue()]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_1]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `imports` [EXTRACTED]
@@ -45,9 +45,9 @@ tags:
 - [[stack()]] - `uses` [INFERRED]
 - [[test_approval_queue.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
-- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `uses` [INFERRED]
-- [[test_config()_1]] - `uses` [INFERRED]
+- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
+- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config_with_ssh()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()_1]] - `uses` [INFERRED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `uses` [INFERRED]
+- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

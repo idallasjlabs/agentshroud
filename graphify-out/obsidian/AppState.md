@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/state.py"
 type: "code"
-community: "Community 2"
+community: "lifespan.py"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2
+  - community/lifespanpy
 ---
 
 # AppState
@@ -29,4 +29,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[state.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/INFERRED #community/lifespanpy

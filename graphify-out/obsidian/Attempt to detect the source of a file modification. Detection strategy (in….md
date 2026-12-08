@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "Community 489"
+community: "middleware.py"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/middlewarepy
 ---
 
 # Attempt to detect the source of a file modification. Detection strategy (in…
 
 ## Connections
-- [[._detect_modification_source()]] - `rationale_for` [EXTRACTED]
+- [[dot-_detect_modification_source()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_489
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

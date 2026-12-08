@@ -1,18 +1,17 @@
 ---
-source_file: "docs/ssh-capability.md"
+source_file: "docs/planning/v0.8/container-security-audit-v0.8.0.md"
 type: "document"
-community: "Community 858"
-location: "L14"
+community: "Findings & Mitigations"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_858
+  - community/Findings__Mitigations
 ---
 
 # Architecture
 
 ## Connections
-- [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
-- [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
+- [[Container Security Audit — AgentShroud v0.8.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_858
+#graphify/document #graphify/EXTRACTED #community/Findings__Mitigations

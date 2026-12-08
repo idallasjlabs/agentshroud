@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 277"
+community: "._scan_for_canary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/_scan_for_canary
 ---
 
 # Any
 
 ## Connections
-- [[generate_summary()_1]] - `references` [EXTRACTED]
-- [[parse_trivy_output()]] - `references` [EXTRACTED]
-- [[run_trivy_scan()]] - `references` [EXTRACTED]
-- [[save_report()]] - `references` [EXTRACTED]
+- [[dot-_scan_for_canary()]] - `references` [EXTRACTED]
+- [[dot-get_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/_scan_for_canary

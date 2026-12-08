@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "TestAggregateResults"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/TestAggregateResults
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_22]] - `references` [EXTRACTED]
-- [[._compile_patterns()]] - `references` [EXTRACTED]
-- [[.get_stats()_2]] - `references` [EXTRACTED]
+- [[_stub_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults

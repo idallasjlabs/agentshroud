@@ -1,24 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 76"
+community: ".get"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/get
 ---
 
 # Any
 
 ## Connections
-- [[_Override]] - `references` [EXTRACTED]
-- [[_compose()]] - `references` [EXTRACTED]
-- [[_environment()]] - `references` [EXTRACTED]
-- [[_load()]] - `references` [EXTRACTED]
-- [[_merge()]] - `references` [EXTRACTED]
-- [[_networks()]] - `references` [EXTRACTED]
-- [[_published()]] - `references` [EXTRACTED]
-- [[_strip()]] - `references` [EXTRACTED]
-- [[_subnets()]] - `references` [EXTRACTED]
+- [[dot-get()]] - `references` [EXTRACTED]
+- [[dot-list()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/get

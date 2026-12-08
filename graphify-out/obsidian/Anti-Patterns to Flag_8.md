@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tdd.md"
+source_file: ".agents/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 1043"
-location: "L38"
+community: "Skill: UX Expert (UX)"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1043
+  - community/Skill_UX_Expert_UX
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_3]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1043
+#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

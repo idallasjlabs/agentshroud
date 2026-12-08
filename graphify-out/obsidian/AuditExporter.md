@@ -1,30 +1,30 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "Community 433"
+community: "AuditExporter"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_433
+  - community/AuditExporter
 ---
 
 # AuditExporter
 
 ## Connections
-- [[.__init__()_61]] - `method` [EXTRACTED]
-- [[._export_cef()]] - `method` [EXTRACTED]
-- [[._export_json()]] - `method` [EXTRACTED]
-- [[._export_jsonld()]] - `method` [EXTRACTED]
-- [[._parse_cef_for_verification()]] - `method` [EXTRACTED]
-- [[.export_events()]] - `method` [EXTRACTED]
-- [[.test_export_cef()]] - `calls` [EXTRACTED]
-- [[.test_export_filtering()]] - `calls` [EXTRACTED]
-- [[.test_export_json()]] - `calls` [EXTRACTED]
-- [[.test_export_json_ld()]] - `calls` [EXTRACTED]
-- [[.test_tamper_detection()]] - `calls` [EXTRACTED]
-- [[.test_verify_export_integrity()]] - `calls` [EXTRACTED]
-- [[.verify_export_integrity()]] - `method` [EXTRACTED]
+- [[dot-__init__()_43]] - `method` [EXTRACTED]
+- [[dot-_export_cef()]] - `method` [EXTRACTED]
+- [[dot-_export_json()]] - `method` [EXTRACTED]
+- [[dot-_export_jsonld()]] - `method` [EXTRACTED]
+- [[dot-_parse_cef_for_verification()]] - `method` [EXTRACTED]
+- [[dot-export_events()]] - `method` [EXTRACTED]
+- [[dot-test_export_cef()]] - `calls` [EXTRACTED]
+- [[dot-test_export_filtering()]] - `calls` [EXTRACTED]
+- [[dot-test_export_json()]] - `calls` [EXTRACTED]
+- [[dot-test_export_json_ld()]] - `calls` [EXTRACTED]
+- [[dot-test_tamper_detection()]] - `calls` [EXTRACTED]
+- [[dot-test_verify_export_integrity()]] - `calls` [EXTRACTED]
+- [[dot-verify_export_integrity()]] - `method` [EXTRACTED]
 - [[AuditEvent]] - `uses` [INFERRED]
 - [[AuditStore]] - `uses` [INFERRED]
 - [[Exports audit events in various compliance formats.]] - `rationale_for` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[soc_export()]] - `uses` [INFERRED]
 - [[test_audit_export.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_433
+#graphify/code #graphify/EXTRACTED #community/AuditExporter

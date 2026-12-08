@@ -1,20 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 270"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/AgentTarget
 ---
 
 # Any
 
 ## Connections
-- [[._request()]] - `references` [EXTRACTED]
-- [[.delete()_1]] - `references` [EXTRACTED]
-- [[.get()]] - `references` [EXTRACTED]
-- [[.post()]] - `references` [EXTRACTED]
-- [[.put()]] - `references` [EXTRACTED]
+- [[dot-_build_forward_payload()]] - `references` [EXTRACTED]
+- [[dot-forward_to_agent()]] - `references` [EXTRACTED]
+- [[dot-forward_to_agent_stream()]] - `references` [EXTRACTED]
+- [[dot-health_check()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

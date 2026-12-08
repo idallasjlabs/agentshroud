@@ -1,21 +1,21 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 1118"
-location: "L7"
+community: "Athena — Knowledge Distiller"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1118
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[.ompagentsathena]] - `contains` [EXTRACTED]
-- [[Input Requirements_14]] - `contains` [EXTRACTED]
-- [[Output Format_28]] - `contains` [EXTRACTED]
-- [[Persona_8]] - `contains` [EXTRACTED]
-- [[Role_55]] - `contains` [EXTRACTED]
+- [[Input Requirements_4]] - `contains` [EXTRACTED]
+- [[Output Format_11]] - `contains` [EXTRACTED]
+- [[Persona_4]] - `contains` [EXTRACTED]
+- [[Role_15]] - `contains` [EXTRACTED]
+- [[openclawskillsi-athenaSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1118
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

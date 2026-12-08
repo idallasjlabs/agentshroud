@@ -1,21 +1,21 @@
 ---
 source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Community 1065"
+community: "Athena — Knowledge Distiller"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1065
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[.cursoragentsathena]] - `contains` [EXTRACTED]
-- [[Input Requirements_12]] - `contains` [EXTRACTED]
-- [[Output Format_26]] - `contains` [EXTRACTED]
-- [[Persona_6]] - `contains` [EXTRACTED]
-- [[Role_53]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsathena]] - `contains` [EXTRACTED]
+- [[Input Requirements_2]] - `contains` [EXTRACTED]
+- [[Output Format_9]] - `contains` [EXTRACTED]
+- [[Persona_2]] - `contains` [EXTRACTED]
+- [[Role_13]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1065
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

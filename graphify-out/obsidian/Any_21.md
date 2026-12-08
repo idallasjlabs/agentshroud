@@ -1,21 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1022"
+community: "test_security_toolchain.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1022
+  - community/test_security_toolchainpy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_59]] - `references` [EXTRACTED]
-- [[.analyze_tool_call()]] - `references` [EXTRACTED]
-- [[.get_global_stats()]] - `references` [EXTRACTED]
-- [[.get_session_stats()]] - `references` [EXTRACTED]
-- [[.sanitize_tool_params()]] - `references` [EXTRACTED]
-- [[.score_reversibility()]] - `references` [EXTRACTED]
+- [[calculate_overall_score()]] - `references` [EXTRACTED]
+- [[calculate_tool_score()]] - `references` [EXTRACTED]
+- [[format_report()]] - `references` [EXTRACTED]
+- [[generate_report()]] - `references` [EXTRACTED]
+- [[get_trend()]] - `references` [EXTRACTED]
+- [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1022
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

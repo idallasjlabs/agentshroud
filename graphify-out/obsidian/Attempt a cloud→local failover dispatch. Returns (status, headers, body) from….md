@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "Community 20"
+community: "LLMProxy"
 location: "L814"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/LLMProxy
 ---
 
 # Attempt a cloud→local failover dispatch. Returns (status, headers, body) from…
 
 ## Connections
-- [[._failover_request()]] - `rationale_for` [EXTRACTED]
+- [[dot-_failover_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_20
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy

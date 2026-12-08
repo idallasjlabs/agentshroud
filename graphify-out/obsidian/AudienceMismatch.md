@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-validate()_1]] - `calls` [EXTRACTED]
 - [[TestAudienceValidation]] - `uses` [INFERRED]
-- [[TestAuditLogging_1]] - `uses` [INFERRED]
+- [[TestAuditLogging]] - `uses` [INFERRED]
 - [[TokenError]] - `inherits` [EXTRACTED]
 - [[token_validation.py]] - `contains` [EXTRACTED]
 

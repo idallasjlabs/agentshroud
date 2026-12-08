@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 20"
+community: "lifespan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/lifespan
 ---
 
 # Any
 
 ## Connections
-- [[._filter_streaming_event()]] - `references` [EXTRACTED]
-- [[.proxy_messages_streaming()]] - `references` [EXTRACTED]
+- [[dot-to_dict()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/lifespan
