@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "Community 2224"
+community: "Output Canary System Tests"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_2224
+  - community/Output_Canary_System_Tests
 ---
 
 # Output Canary System Tests
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[System Prompt Protection Tests]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_2224
+#graphify/code #graphify/INFERRED #community/Output_Canary_System_Tests

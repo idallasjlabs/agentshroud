@@ -16,10 +16,10 @@ tags:
 - [[Integration Point]] - `contains` [EXTRACTED]
 - [[Integration Testing]] - `contains` [EXTRACTED]
 - [[Key Commands]] - `contains` [EXTRACTED]
-- [[Purpose_170]] - `contains` [EXTRACTED]
-- [[Related Notes_70]] - `contains` [EXTRACTED]
+- [[Purpose_23]] - `contains` [EXTRACTED]
+- [[Related Notes_30]] - `contains` [EXTRACTED]
 - [[Relationship to Other Security Tools]] - `contains` [EXTRACTED]
-- [[What It Checks_1]] - `contains` [EXTRACTED]
+- [[What It Checks]] - `contains` [EXTRACTED]
 - [[openscap]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/OpenSCAP

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sav.agent.md"
+source_file: ".opencode/agents/sf.md"
 type: "document"
-community: "Community 326"
-location: "L401"
+community: "Salesforce CLI (`sf`) Agent"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Salesforce_CLI_sf_Agent
 ---
 
-# OUTPUT FORMAT
+# Output Format
 
 ## Connections
-- [[System Audit Vault (Obsidian)_5]] - `contains` [EXTRACTED]
+- [[Salesforce CLI (`sf`) Agent_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_326
+#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent

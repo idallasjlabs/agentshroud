@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "rationale"
-community: "Community 176"
+community: "DataExfilVolumeGuard"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/DataExfilVolumeGuard
 ---
 
 # Observe one outbound response and decide allow/block. A blocked response is NOT…
 
 ## Connections
-- [[.observe()]] - `rationale_for` [EXTRACTED]
+- [[dot-observe()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_176
+#graphify/rationale #graphify/EXTRACTED #community/DataExfilVolumeGuard

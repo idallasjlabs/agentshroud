@@ -1,12 +1,12 @@
 ---
 source_file: "skills/openclaw/obsidian/SKILL.md"
 type: "document"
-community: "Community 1939"
+community: "Obsidian"
 location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1939
+  - community/Obsidian
 ---
 
 # Obsidian
@@ -16,4 +16,4 @@ tags:
 - [[obsidian-cli quick start]] - `contains` [EXTRACTED]
 - [[obsidianSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1939
+#graphify/document #graphify/EXTRACTED #community/Obsidian

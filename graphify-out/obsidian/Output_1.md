@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: "skills/openclaw/openai-image-gen/SKILL.md"
 type: "document"
-community: "Community 907"
-location: "L132"
+community: "Model-Specific Parameters"
+location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_907
+  - community/Model-Specific_Parameters
 ---
 
 # Output
 
 ## Connections
-- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
+- [[OpenAI Image Gen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_907
+#graphify/document #graphify/EXTRACTED #community/Model-Specific_Parameters

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-pca.md"
+source_file: ".agents/skills/i-pca/SKILL.md"
 type: "document"
-community: "Community 780"
-location: "L48"
+community: "Output Sections (ALL required)"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_780
+  - community/Output_Sections_ALL_required
 ---
 
 # Output Sections (ALL required)
@@ -22,5 +22,6 @@ tags:
 - [[8. Verification Plan]] - `contains` [EXTRACTED]
 - [[9. Current Production Status Reviewed]] - `contains` [EXTRACTED]
 - [[Skill Pre-Change Analysis (PCA)]] - `contains` [EXTRACTED]
+- [[Verification Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_780
+#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

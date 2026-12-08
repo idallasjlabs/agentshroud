@@ -1,13 +1,13 @@
 ---
 source_file: "skills/openclaw/skill-creator/scripts/quick_validate.py"
 type: "concept"
-community: "Community 2798"
+community: "OpenClaw Skill Metadata Schema (frontmatter convention)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2798
+  - community/OpenClaw_Skill_Metadata_Schema_frontmatter_convention
 ---
 
 # OpenClaw Skill Metadata Schema (frontmatter convention)
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2798
+#graphify/concept #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_convention

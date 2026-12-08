@@ -1,17 +1,17 @@
 ---
-source_file: "docs/requirements/use-cases.md"
+source_file: "docs/archive/SESSION-SUMMARY.md"
 type: "document"
-community: "Community 926"
-location: "L4"
+community: "Session Summary - February 14, 2026"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_926
+  - community/Session_Summary_-_February_14_2026
 ---
 
 # Overview
 
 ## Connections
-- [[AgentShroud Security Proxy]] - `contains` [EXTRACTED]
+- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_926
+#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026

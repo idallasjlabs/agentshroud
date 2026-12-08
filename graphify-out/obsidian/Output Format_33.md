@@ -1,20 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "Community 1180"
-location: "L30"
+community: "Mnemosyne — Retention Engineer"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1180
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_3]] - `contains` [EXTRACTED]
-- [[diagramsREADME_3]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_3]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1180
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

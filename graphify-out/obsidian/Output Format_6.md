@@ -1,17 +1,18 @@
 ---
-source_file: ".omp/agents/sav.md"
+source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Community 328"
-location: "L397"
+community: "Athena — Knowledge Distiller"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_328
+  - community/Athena__Knowledge_Distiller
 ---
 
-# OUTPUT FORMAT
+# Output Format
 
 ## Connections
-- [[System Audit Vault (Obsidian)_6]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
+- [[show_notes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_328
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
