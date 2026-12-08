@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/soc_correlation.py"
+source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "soc_correlation.py"
-location: "L44"
+community: "make_event"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/make_event
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_28]] - `references` [EXTRACTED]
-- [[CorrelationSummary]] - `method` [EXTRACTED]
+- [[Any_35]] - `references` [EXTRACTED]
+- [[GatewayEvent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/make_event

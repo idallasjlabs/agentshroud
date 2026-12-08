@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1232"
+community: "ota.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1232
+  - community/otac
 ---
 
 # esp_err_t
 
 ## Connections
-- [[bsp_iot_button_create()_1]] - `references` [EXTRACTED]
+- [[_http_event_handler()]] - `references` [EXTRACTED]
+- [[ota_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1232
+#graphify/code #graphify/EXTRACTED #community/otac

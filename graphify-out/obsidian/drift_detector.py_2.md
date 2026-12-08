@@ -1,28 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
-type: "document"
-community: "Community 704"
-location: "L10"
+source_file: "gateway/security/drift_detector.py"
+type: "code"
+community: "test_security_audit.py"
+location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_704
+  - community/test_security_auditpy
 ---
 
 # drift_detector.py
 
 ## Connections
-- [[Configuration_26]] - `contains` [EXTRACTED]
-- [[Database Schema_1]] - `contains` [EXTRACTED]
-- [[Drift Categories and Severity]] - `contains` [EXTRACTED]
-- [[Environment Variables_15]] - `contains` [EXTRACTED]
-- [[Function Details_47]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_50]] - `contains` [EXTRACTED]
-- [[Mode Enforce vs Monitor_9]] - `contains` [EXTRACTED]
-- [[Purpose_191]] - `contains` [EXTRACTED]
-- [[Related_54]] - `contains` [EXTRACTED]
-- [[Responsibilities_54]] - `contains` [EXTRACTED]
-- [[Threat Model_23]] - `contains` [EXTRACTED]
-- [[drift_detector.py_1]] - `contains` [EXTRACTED]
+- [[ContainerSnapshot]] - `contains` [EXTRACTED]
+- [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - `rationale_for` [EXTRACTED]
+- [[DriftAlert]] - `contains` [EXTRACTED]
+- [[DriftDetector]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
+- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_704
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

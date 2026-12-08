@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "Community 398"
-location: "L354"
+community: "MCPToolCall"
+location: "L792"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/MCPToolCall
 ---
 
 # emit()
 
 ## Connections
-- [[.test_emits_egress_event_to_event_bus()]] - `contains` [EXTRACTED]
+- [[dot-test_private_redaction_emits_privacy_event()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_398
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

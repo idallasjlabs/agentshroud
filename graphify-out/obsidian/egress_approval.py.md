@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 1020"
+community: "ApprovalMode"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1020
+  - community/ApprovalMode
 ---
 
 # egress_approval.py
@@ -18,10 +18,10 @@ tags:
 - [[EgressRequest]] - `contains` [EXTRACTED]
 - [[EgressRule]] - `contains` [EXTRACTED]
 - [[EgressScope]] - `contains` [EXTRACTED]
-- [[Enum_7]] - `imports_from` [EXTRACTED]
+- [[Enum_1]] - `imports_from` [EXTRACTED]
 - [[RiskLevel]] - `contains` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_config.py]] - `imports_from` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
 - [[test_egress_approval.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1020
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

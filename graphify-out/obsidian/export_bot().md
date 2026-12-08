@@ -1,23 +1,23 @@
 ---
 source_file: "scripts/export-email-reports.py"
 type: "code"
-community: "Community 1186"
+community: "export-email-reports.py"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1186
+  - community/export-email-reportspy
 ---
 
 # export_bot()
 
 ## Connections
-- [[Path_13]] - `references` [EXTRACTED]
+- [[Path_10]] - `references` [EXTRACTED]
 - [[Why report .md source files stand in for a missing sent-mail ledger]] - `rationale_for` [EXTRACTED]
 - [[_list_report_files()]] - `calls` [EXTRACTED]
 - [[_report_date()]] - `calls` [EXTRACTED]
-- [[datetime_1]] - `references` [EXTRACTED]
+- [[datetime]] - `references` [EXTRACTED]
 - [[export-email-reports.py]] - `contains` [EXTRACTED]
-- [[main()_5]] - `calls` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1186
+#graphify/code #graphify/EXTRACTED #community/export-email-reportspy

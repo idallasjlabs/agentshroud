@@ -1,23 +1,24 @@
 ---
-source_file: "gateway/runtime/engine.py"
-type: "code"
-community: "Community 106"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
+type: "document"
+community: "engine.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/enginepy
 ---
 
 # engine.py
 
 ## Connections
-- [[ABC]] - `imports_from` [EXTRACTED]
-- [[ContainerEngine]] - `contains` [EXTRACTED]
-- [[ContainerInfo]] - `contains` [EXTRACTED]
-- [[apple_engine.py_2]] - `imports_from` [EXTRACTED]
-- [[docker_engine.py_2]] - `imports_from` [EXTRACTED]
-- [[podman_engine.py_2]] - `imports_from` [EXTRACTED]
-- [[runtime__init__.py]] - `re_exports` [EXTRACTED]
+- [[Abstract Method Reference]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_7]] - `contains` [EXTRACTED]
+- [[Function Details_8]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_9]] - `contains` [EXTRACTED]
+- [[Purpose_14]] - `contains` [EXTRACTED]
+- [[Related_10]] - `contains` [EXTRACTED]
+- [[Responsibilities_10]] - `contains` [EXTRACTED]
+- [[engine.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/document #graphify/EXTRACTED #community/enginepy

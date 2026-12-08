@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 87"
-location: "L1210"
+community: ".test_unknown_user_always_gets_pending_or_rate_limit_notice"
+location: "L8004"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/test_unknown_user_always_gets_pending_or_rate_limit_notice
 ---
 
 # fake_owner_notice()
 
 ## Connections
-- [[.test_owner_addcollab_accepts_known_name_alias()]] - `contains` [EXTRACTED]
+- [[dot-test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/test_unknown_user_always_gets_pending_or_rate_limit_notice

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 55"
-location: "L879"
+community: "test_edge_service_routes.py"
+location: "L68"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_55
+  - graphify/INFERRED
+  - community/test_edge_service_routespy
 ---
 
 # emit()
 
 ## Connections
-- [[.test_private_tool_violation_emits_event()]] - `contains` [EXTRACTED]
+- [[_app_state()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

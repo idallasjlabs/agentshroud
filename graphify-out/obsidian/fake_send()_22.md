@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1111"
-location: "L7978"
+community: "._make_proxy"
+location: "L8375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1111
+  - community/_make_proxy
 ---
 
 # fake_send()
 
 ## Connections
-- [[.test_collaborator_blocked_command_always_gets_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_suspended_drop_notice_respects_cooldown()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1111
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

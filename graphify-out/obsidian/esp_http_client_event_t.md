@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1316"
+community: "ota.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1316
+  - community/otac
 ---
 
 # esp_http_client_event_t
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_http_event_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1316
+#graphify/code #graphify/EXTRACTED #community/otac

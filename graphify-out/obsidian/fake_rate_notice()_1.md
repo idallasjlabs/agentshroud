@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 174"
+community: ".test_collaborator_rate_limit_notice_is_sent_for_each_limited_message"
 location: "L3850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/test_collaborator_rate_limit_notice_is_sent_for_each_limited_message
 ---
 
 # fake_rate_notice()
 
 ## Connections
-- [[.test_collaborator_rate_limit_notice_retries_next_message_when_send_fails()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_rate_limit_notice_retries_next_message_when_send_fails()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_174
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_rate_limit_notice_is_sent_for_each_limited_message

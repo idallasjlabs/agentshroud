@@ -1,17 +1,28 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/egress_monitor.py.md"
-type: "document"
-community: "Community 867"
+source_file: "gateway/security/egress_monitor.py"
+type: "code"
+community: "EgressEvent"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_867
+  - community/EgressEvent
 ---
 
-# egress_monitor.py.md
+# egress_monitor.py
 
 ## Connections
-- [[egress_monitor.py_1]] - `contains` [EXTRACTED]
+- [[AlertSeverity]] - `contains` [EXTRACTED]
+- [[AnomalyAlert]] - `contains` [EXTRACTED]
+- [[EgressChannel]] - `contains` [EXTRACTED]
+- [[EgressEvent]] - `contains` [EXTRACTED]
+- [[EgressMonitor]] - `contains` [EXTRACTED]
+- [[EgressMonitorConfig]] - `contains` [EXTRACTED]
+- [[EgressSummary]] - `contains` [EXTRACTED]
+- [[Enum_20]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
+- [[test_egress_monitor.py]] - `imports_from` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_867
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

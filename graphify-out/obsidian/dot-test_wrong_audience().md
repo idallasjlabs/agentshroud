@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestRejected]] - `method` [EXTRACTED]
 - [[TokenService]] - `calls` [EXTRACTED]
-- [[_token()_1]] - `calls` [EXTRACTED]
+- [[_token()]] - `calls` [EXTRACTED]
 - [[generate_signing_key_pem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore
