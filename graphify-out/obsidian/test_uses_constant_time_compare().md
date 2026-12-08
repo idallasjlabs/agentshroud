@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "Community 60"
+community: "test_mfa_guard.py"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/test_mfa_guardpy
 ---
 
 # test_uses_constant_time_compare()
@@ -17,4 +17,4 @@ tags:
 - [[spy()]] - `indirect_call` [INFERRED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

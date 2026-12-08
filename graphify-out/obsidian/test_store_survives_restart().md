@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "Community 664"
+community: "EnhancedApprovalQueue"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/EnhancedApprovalQueue
 ---
 
 # test_store_survives_restart()
 
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_48]] - `references` [EXTRACTED]
+- [[Path_34]] - `references` [EXTRACTED]
 - [[Simulates a full restart cycle save, close, reopen, verify.]] - `rationale_for` [EXTRACTED]
 - [[_make_item()]] - `calls` [EXTRACTED]
-- [[asyncio_72]] - `references` [EXTRACTED]
+- [[asyncio_35]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

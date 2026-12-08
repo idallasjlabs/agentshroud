@@ -1,18 +1,18 @@
 ---
-source_file: "docker/scripts/workspace.sh"
+source_file: "scripts/switch_model.sh"
 type: "code"
-community: "Community 1078"
-location: "L13"
+community: "switch_model.sh"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1078
+  - community/switch_modelsh
 ---
 
 # usage()
 
 ## Connections
-- [[workspace.sh]] - `defines` [EXTRACTED]
-- [[workspace.sh script]] - `calls` [EXTRACTED]
+- [[switch_model.sh]] - `defines` [EXTRACTED]
+- [[switch_model.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1078
+#graphify/code #graphify/EXTRACTED #community/switch_modelsh

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_hot_reload.py"
 type: "code"
-community: "Community 227"
+community: "test_config_hot_reload.py"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/test_config_hot_reloadpy
 ---
 
 # test_watcher_ignores_missing_file()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - `rationale_for` [EXTRACTED]
 - [[_drive()]] - `contains` [EXTRACTED]
-- [[_load()_1]] - `calls` [EXTRACTED]
-- [[_write()]] - `calls` [EXTRACTED]
+- [[_load()]] - `calls` [EXTRACTED]
+- [[_write()_1]] - `calls` [EXTRACTED]
 - [[config_watcher()]] - `calls` [EXTRACTED]
 - [[test_config_hot_reload.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_227
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

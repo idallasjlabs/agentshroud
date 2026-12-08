@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 29"
+community: "test_voice_gateway.py"
 location: "L1843"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_29
+  - community/test_voice_gatewaypy
 ---
 
 # test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()
@@ -18,4 +18,4 @@ tags:
 - [[_receive_side_effect()]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_29
+#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Community 10"
+community: "ToolACLEnforcer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ToolACLEnforcer
 ---
 
 # trust_manager.py
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[ProgressiveTrustConfig]] - `imports` [EXTRACTED]
 - [[TrustConfig]] - `contains` [EXTRACTED]
-- [[TrustLevel]] - `imports` [EXTRACTED]
-- [[TrustLevel_1]] - `contains` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustLevel]] - `contains` [EXTRACTED]
 - [[TrustManager]] - `contains` [EXTRACTED]
 - [[ViolationType]] - `imports` [EXTRACTED]
 - [[cross_bot_trust_ledger.py]] - `imports_from` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[test_security_regressions_v1_2.py]] - `imports_from` [EXTRACTED]
 - [[test_trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

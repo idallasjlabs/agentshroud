@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_jira_dev_ticket.py"
 type: "code"
-community: "Community 123"
+community: "test_jira_dev_ticket.py"
 location: "L134"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_123
+  - community/test_jira_dev_ticketpy
 ---
 
 # transport()
@@ -19,4 +19,4 @@ tags:
 - [[test_run_transition_applies_matching_transition()]] - `indirect_call` [INFERRED]
 - [[test_run_transition_fails_when_no_matching_transition()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_123
+#graphify/code #graphify/INFERRED #community/test_jira_dev_ticketpy

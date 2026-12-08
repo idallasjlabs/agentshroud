@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "code"
-community: "Community 274"
+community: "WebContentScanner"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/WebContentScanner
 ---
 
 # test_xml_dtd_control.py
@@ -18,6 +18,6 @@ tags:
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `contains` [EXTRACTED]
 - [[TestTriageClassLevelCoverage]] - `contains` [EXTRACTED]
 - [[WebContentScanner]] - `imports` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `imports_from` [EXTRACTED]
+- [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_274
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

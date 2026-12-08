@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 29"
+community: "app"
 location: "L990"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/app
 ---
 
 # test_ws_connect_sends_idle_first()
@@ -16,4 +16,4 @@ tags:
 - [[app()]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/app

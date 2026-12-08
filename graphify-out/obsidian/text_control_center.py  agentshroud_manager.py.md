@@ -1,21 +1,21 @@
 ---
 source_file: "docs/vault/02 - Modules/Other/text_control_center.py.md"
 type: "document"
-community: "Community 1567"
+community: "text_control_center.py / agentshroud_manager.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1567
+  - community/text_control_centerpy_/_agentshroud_managerpy
 ---
 
 # text_control_center.py / agentshroud_manager.py
 
 ## Connections
 - [[Key Operations (Inferred)]] - `contains` [EXTRACTED]
-- [[Purpose_91]] - `contains` [EXTRACTED]
-- [[Related Notes_64]] - `contains` [EXTRACTED]
+- [[Purpose_41]] - `contains` [EXTRACTED]
+- [[Related Notes_54]] - `contains` [EXTRACTED]
 - [[Relationship to Web API]] - `contains` [EXTRACTED]
 - [[text_control_center.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1567
+#graphify/document #graphify/EXTRACTED #community/text_control_centerpy_/_agentshroud_managerpy
