@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Community 2"
+community: "AgentTarget"
 location: "L352"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_2
+  - graphify/EXTRACTED
+  - community/AgentTarget
 ---
 
 # test_hermes_and_openclaw_coexist()
@@ -16,7 +16,7 @@ tags:
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_31]] - `references` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

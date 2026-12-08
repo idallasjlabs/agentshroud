@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "Community 393"
+community: "test_intel_endpoint.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_393
+  - community/test_intel_endpointpy
 ---
 
 # test_intel_endpoint.py
@@ -18,15 +18,15 @@ tags:
 - [[TestSubmitAuth]] - `contains` [EXTRACTED]
 - [[TestSubmitEndpoint]] - `contains` [EXTRACTED]
 - [[Tests for POST apiintelreports — verified competitive-intel submission…]] - `rationale_for` [EXTRACTED]
-- [[_FakeFetcher]] - `contains` [EXTRACTED]
+- [[_FakeFetcher_1]] - `contains` [EXTRACTED]
 - [[_StreamResp]] - `contains` [EXTRACTED]
 - [[_draft()]] - `contains` [EXTRACTED]
 - [[_inject_fetcher()]] - `contains` [EXTRACTED]
-- [[api.py_2]] - `imports_from` [EXTRACTED]
+- [[api.py]] - `imports_from` [EXTRACTED]
 - [[citation_verifier.py]] - `imports_from` [EXTRACTED]
-- [[client()_17]] - `contains` [EXTRACTED]
+- [[client()_16]] - `contains` [EXTRACTED]
 - [[fastapi]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `imports` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_393
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

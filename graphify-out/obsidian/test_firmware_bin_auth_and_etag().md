@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 29"
+community: "test_voice_gateway.py"
 location: "L3579"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/test_voice_gatewaypy
 ---
 
 # test_firmware_bin_auth_and_etag()
@@ -16,4 +16,4 @@ tags:
 - [[_fw_client()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

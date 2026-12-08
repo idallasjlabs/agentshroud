@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "MCPPolicyEngine"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/MCPPolicyEngine
 ---
 
 # test_high_risk_tool_requires_approval()
@@ -16,4 +16,4 @@ tags:
 - [[MCPPolicyEngine]] - `uses` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/MCPPolicyEngine

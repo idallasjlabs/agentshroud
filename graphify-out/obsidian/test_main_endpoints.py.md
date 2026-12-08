@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 1"
+community: "app"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/app
 ---
 
 # test_main_endpoints.py
@@ -24,7 +24,7 @@ tags:
 - [[TestHermesDashboardPathTraversal]] - `contains` [EXTRACTED]
 - [[TestHermesDashboardProxyHeaders]] - `contains` [EXTRACTED]
 - [[TestHermesDashboardWsProxy]] - `contains` [EXTRACTED]
-- [[TestMCPProxyEndpoint]] - `contains` [EXTRACTED]
+- [[TestMCPProxyEndpoint_1]] - `contains` [EXTRACTED]
 - [[TestQuarantineEndpoints]] - `contains` [EXTRACTED]
 - [[TestScanParameterAllowlists]] - `contains` [EXTRACTED]
 - [[TestStatusEndpoint]] - `contains` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[hermes_dashboard_proxy()]] - `imports` [EXTRACTED]
 - [[hermes_dashboard_ws_proxy()]] - `imports` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[receive_security_alert()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/app

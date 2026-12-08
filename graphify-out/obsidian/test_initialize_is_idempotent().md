@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/tests/test_ledger.py"
+source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "Community 2"
-location: "L216"
+community: "EnhancedApprovalQueue"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/EnhancedApprovalQueue
 ---
 
 # test_initialize_is_idempotent()
 
 ## Connections
-- [[DataLedger]] - `uses` [INFERRED]
-- [[LedgerConfig]] - `uses` [INFERRED]
+- [[ApprovalStore]] - `uses` [INFERRED]
+- [[Path_34]] - `references` [EXTRACTED]
 - [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
-- [[test_ledger.py]] - `contains` [EXTRACTED]
+- [[asyncio_35]] - `references` [EXTRACTED]
+- [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

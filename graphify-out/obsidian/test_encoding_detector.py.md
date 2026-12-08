@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_encoding_detector.py"
 type: "code"
-community: "Community 7"
+community: "test_redteam_probes.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/test_redteam_probespy
 ---
 
 # test_encoding_detector.py
@@ -17,4 +17,4 @@ tags:
 - [[TestEncodingDetector]] - `contains` [EXTRACTED]
 - [[encoding_detector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
