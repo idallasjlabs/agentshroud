@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 1611"
+community: "asyncio"
 location: "L2203"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1611
+  - community/asyncio
 ---
 
 # pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pcm_buffer_bounded()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1611
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

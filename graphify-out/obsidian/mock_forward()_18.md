@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rate_limit_failover.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 245"
-location: "L79"
+community: "test_llm_proxy_failover.py"
+location: "L214"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_245
+  - graphify/EXTRACTED
+  - community/test_llm_proxy_failoverpy
 ---
 
 # mock_forward()
 
 ## Connections
-- [[test_proxy_failover_on_post_retry_429()]] - `indirect_call` [INFERRED]
+- [[test_proxy_failover_ollama_unreachable_returns_original_429()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

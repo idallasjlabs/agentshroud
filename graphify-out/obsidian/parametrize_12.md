@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 109"
+community: "_write"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/_write
 ---
 
 # parametrize
 
 ## Connections
-- [[test_apt_repo_signatures_are_verified()]] - `references` [EXTRACTED]
-- [[test_clamav_comes_from_proposed_updates_and_nothing_else_does()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_profile_refuses_to_load()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/_write

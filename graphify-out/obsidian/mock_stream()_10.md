@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 403"
-location: "L667"
+community: "mock_stream"
+location: "L1428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/mock_stream
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_llm_stream_resp()]] - `calls` [EXTRACTED]
-- [[_openai_delta_lines()]] - `calls` [EXTRACTED]
-- [[test_call_llm_stream_sends_full_history()]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
+- [[_sse_body()]] - `calls` [EXTRACTED]
+- [[test_ws_one_sentence_reply_unchanged()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/mock_stream

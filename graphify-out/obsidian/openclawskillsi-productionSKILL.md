@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 742"
+community: "Phase 3: MITIGATE (Rollback First!)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_742
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # openclaw/skills/i-production/SKILL.md
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_3]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_742
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

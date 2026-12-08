@@ -12,14 +12,14 @@ tags:
 
 ## Connections
 - [[cli()]] - `references` [EXTRACTED]
-- [[edge_enroll()_1]] - `references` [EXTRACTED]
-- [[edge_kill()_1]] - `references` [EXTRACTED]
-- [[edge_unkill()_1]] - `references` [EXTRACTED]
+- [[edge_enroll()]] - `references` [EXTRACTED]
+- [[edge_kill()]] - `references` [EXTRACTED]
+- [[edge_unkill()]] - `references` [EXTRACTED]
 - [[freeze()]] - `references` [EXTRACTED]
 - [[get_events()]] - `references` [EXTRACTED]
-- [[get_logs()_2]] - `references` [EXTRACTED]
-- [[restart_service()_3]] - `references` [EXTRACTED]
-- [[stop_service()_3]] - `references` [EXTRACTED]
+- [[get_logs()_1]] - `references` [EXTRACTED]
+- [[restart_service()_1]] - `references` [EXTRACTED]
+- [[stop_service()_1]] - `references` [EXTRACTED]
 - [[tail()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/cli/mainpy

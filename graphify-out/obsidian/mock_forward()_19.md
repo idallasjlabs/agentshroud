@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "Community 36"
-location: "L638"
+community: "test_llm_proxy_failover.py"
+location: "L183"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_36
+  - graphify/EXTRACTED
+  - community/test_llm_proxy_failoverpy
 ---
 
 # mock_forward()
 
 ## Connections
-- [[_proxy_with_connect_refused()]] - `indirect_call` [INFERRED]
-- [[test_backend_unavailable_warning_rate_limited()]] - `indirect_call` [INFERRED]
-- [[test_cloud_backend_connect_failure_still_returns_502()]] - `indirect_call` [INFERRED]
+- [[test_proxy_failover_openai_quota_dropin()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

@@ -1,12 +1,12 @@
 ---
 source_file: ".github/mcp.json"
 type: "code"
-community: "Community 521"
+community: ".github/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_521
+  - community/github/mcpjson
 ---
 
 # /opt/homebrew/bin/npx
@@ -15,4 +15,4 @@ tags:
 - [[safari_2]] - `references` [EXTRACTED]
 - [[xmind_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_521
+#graphify/code #graphify/EXTRACTED #community/github/mcpjson

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ota.c"
 type: "code"
-community: "Community 1316"
+community: "ota.c"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1316
+  - community/otac
 ---
 
 # ota_check()
@@ -16,7 +16,7 @@ tags:
 - [[_nvs_set_etag()]] - `calls` [EXTRACTED]
 - [[_ws_to_https_base()]] - `calls` [EXTRACTED]
 - [[app_main()]] - `calls` [INFERRED]
-- [[esp_err_t]] - `references` [EXTRACTED]
+- [[esp_err_t_2]] - `references` [EXTRACTED]
 - [[ota.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1316
+#graphify/code #graphify/EXTRACTED #community/otac

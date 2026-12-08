@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 103"
+community: "TestComplianceMaths"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/TestComplianceMaths
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_kill_each_scope()]] - `references` [EXTRACTED]
-- [[.test_simple_get_subcommands()]] - `references` [EXTRACTED]
-- [[test_convenience_methods_hit_expected_endpoints()]] - `references` [EXTRACTED]
+- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths

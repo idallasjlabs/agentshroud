@@ -1,25 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 875"
+community: "CanaryConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_875
+  - community/CanaryConfig
 ---
 
 # patch
 
 ## Connections
-- [[.test_run_binary_not_found()]] - `references` [EXTRACTED]
-- [[.test_run_empty_stdout_is_error_not_clean()]] - `references` [EXTRACTED]
-- [[.test_run_image_scan_type()]] - `references` [EXTRACTED]
-- [[.test_run_nonzero_exit_code_is_error()]] - `references` [EXTRACTED]
-- [[.test_run_not_found()]] - `references` [EXTRACTED]
-- [[.test_run_parse_error()]] - `references` [EXTRACTED]
-- [[.test_run_success()]] - `references` [EXTRACTED]
-- [[.test_run_timeout()]] - `references` [EXTRACTED]
-- [[.test_run_whitespace_only_stdout_is_error()]] - `references` [EXTRACTED]
-- [[.test_update_db_not_found()]] - `references` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_875
+#graphify/code #graphify/EXTRACTED #community/CanaryConfig

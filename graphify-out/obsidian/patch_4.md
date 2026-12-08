@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1492"
+community: "PathIsolationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1492
+  - community/PathIsolationManager
 ---
 
 # patch
 
 ## Connections
-- [[.test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
-- [[.test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
-- [[.test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_abandoned_directories()]] - `references` [EXTRACTED]
+- [[dot-test_dont_cleanup_active_user_directories()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1492
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

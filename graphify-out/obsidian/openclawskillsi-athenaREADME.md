@@ -1,17 +1,17 @@
 ---
 source_file: "docker/config/openclaw/skills/i-athena/README.md"
 type: "document"
-community: "Community 1685"
+community: "Athena — Knowledge Distiller"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1685
+  - community/Athena__Knowledge_Distiller
 ---
 
 # openclaw/skills/i-athena/README.md
 
 ## Connections
-- [[Athena — Knowledge Distiller_8]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1685
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

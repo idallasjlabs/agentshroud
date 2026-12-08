@@ -1,23 +1,23 @@
 ---
 source_file: "docker/config/openclaw/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "Community 129"
+community: "SecureBrowser"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/SecureBrowser
 ---
 
 # openclaw/skills/i-browser/scripts/browse.py
 
 ## Connections
-- [[Enum_18]] - `imports_from` [EXTRACTED]
+- [[Enum_9]] - `imports_from` [EXTRACTED]
 - [[RiskLevel_3]] - `contains` [EXTRACTED]
 - [[SecureBrowser_2]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_2]] - `rationale_for` [EXTRACTED]
 - [[SecurityConfig_2]] - `contains` [EXTRACTED]
 - [[SecurityError_2]] - `contains` [EXTRACTED]
-- [[main()_12]] - `contains` [EXTRACTED]
+- [[main()_10]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

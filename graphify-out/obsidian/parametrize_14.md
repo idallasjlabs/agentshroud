@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 186"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/AgentTarget
 ---
 
 # parametrize
 
 ## Connections
-- [[.test_representative_titles()]] - `references` [EXTRACTED]
+- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/AgentTarget
