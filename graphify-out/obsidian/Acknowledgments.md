@@ -1,20 +1,17 @@
 ---
-source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
+source_file: "README.md"
 type: "document"
-community: "Community 184"
-location: "L443"
+community: "README.md"
+location: "L516"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/READMEmd
 ---
 
 # Acknowledgments
 
 ## Connections
-- [[Release Notes - AgentShroud v0.9.0]] - `contains` [EXTRACTED]
-- [[🏢 Enterprise Partners]] - `contains` [EXTRACTED]
-- [[👥 Contributors]] - `contains` [EXTRACTED]
-- [[🔒 Security Research]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_184
+#graphify/document #graphify/EXTRACTED #community/READMEmd

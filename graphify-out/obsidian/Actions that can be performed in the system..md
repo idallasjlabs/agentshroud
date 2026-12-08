@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "Community 8"
+community: "soc/router.py"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/soc/routerpy
 ---
 
 # Actions that can be performed in the system.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Action]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_8
+#graphify/rationale #graphify/EXTRACTED #community/soc/routerpy

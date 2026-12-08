@@ -1,18 +1,18 @@
 ---
 source_file: "docs/api/integration-guide.md"
 type: "document"
-community: "Community 1134"
+community: "Integration Guide"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1134
+  - community/Integration_Guide
 ---
 
 # AgentShroud v0.9.0
 
 ## Connections
 - [[Integration Guide]] - `contains` [EXTRACTED]
-- [[Overview_19]] - `contains` [EXTRACTED]
+- [[Overview_28]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1134
+#graphify/document #graphify/EXTRACTED #community/Integration_Guide

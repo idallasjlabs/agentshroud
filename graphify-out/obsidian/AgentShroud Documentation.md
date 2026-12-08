@@ -1,12 +1,12 @@
 ---
 source_file: "docs/README.md"
 type: "document"
-community: "Community 268"
+community: "AgentShroud Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/AgentShroud_Documentation
 ---
 
 # AgentShroud Documentation
@@ -22,4 +22,4 @@ tags:
 - [[🗂️ Archive]] - `contains` [EXTRACTED]
 - [[🚀 Quick Start]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_268
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation

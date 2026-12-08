@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "concept"
-community: "Community 2413"
+community: "AWS Athena (data lakehouse)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2413
+  - community/AWS_Athena_data_lakehouse
 ---
 
 # AWS Athena (data lakehouse)
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2413
+#graphify/concept #graphify/EXTRACTED #community/AWS_Athena_data_lakehouse

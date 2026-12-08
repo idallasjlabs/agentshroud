@@ -1,13 +1,13 @@
 ---
 source_file: "branding/social/open-graph-1200x630.png"
 type: "image"
-community: "Community 2442"
+community: "AgentShroud Open Graph Preview Image"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_2442
+  - community/AgentShroud_Open_Graph_Preview_Image
 ---
 
 # AgentShroud Open Graph Preview Image
 
-#graphify/image #graphify/EXTRACTED #community/Community_2442
+#graphify/image #graphify/EXTRACTED #community/AgentShroud_Open_Graph_Preview_Image

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 515"
+community: "Any"
 location: "L881"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_515
+  - community/Any
 ---
 
 # Aggregate results from all security scanners into a unified dict. Returns: Dict…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[aggregate_results()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_515
+#graphify/rationale #graphify/EXTRACTED #community/Any
