@@ -459,7 +459,7 @@ services:
     # Digest-pinned (was floating :latest — flagged by the 2026-08-30 Sunday
     # upgrade run; content-identical to the v0.5.0 that was already running).
     # Validated on dev per the Sunday handoff contract (dev-result PASS 9/9).
-    image: tecnativa/docker-socket-proxy@sha256:1f5038b54f06c3e18422902cf00ba21803d1c97805aae032e5e6673d532d3459
+    image: tecnativa/docker-socket-proxy@sha256:2f1c79c16e1fb537eefaa200fb0a849a2c0356b73222f94cde252fa9de8dcfc4
     container_name: agentshroud-docker-socket-proxy
     hostname: docker-socket-proxy
     restart: unless-stopped
@@ -1091,7 +1091,7 @@ services:
   # IEC 62443: FR5 (Restricted Data Flow) SL2, FR1 (separate identity).
   agentshroud-edge-funnel:
     profiles: [edge-funnel]
-    image: tailscale/tailscale:v1.104.7@sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4
+    image: tailscale/tailscale:v1.106.4@sha256:f35eb2bb8142b452a8f3bd04b163406200c3a28cb11437b539efdec9bad23a9c
     container_name: agentshroud-edge-funnel
     restart: unless-stopped
     depends_on:
