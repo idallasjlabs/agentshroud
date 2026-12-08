@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_43]] - document - docker/config/hermes/skills/i-icloud/README.md
-- [[Related Skills_9]] - document - docker/config/hermes/skills/i-icloud/README.md
-- [[Usage_10]] - document - docker/config/hermes/skills/i-icloud/README.md
-- [[hermesskillsi-icloudREADME]] - document - docker/config/hermes/skills/i-icloud/README.md
-- [[iCloud Data Manager (ICLOUD)]] - document - docker/config/hermes/skills/i-icloud/README.md
+- [[Purpose_59]] - document - .agents/skills/icloud/README.md
+- [[Related Skills_23]] - document - .agents/skills/icloud/README.md
+- [[Usage_31]] - document - .agents/skills/icloud/README.md
+- [[iCloud Data Manager (ICLOUD)]] - document - .agents/skills/icloud/README.md
+- [[icloudREADME]] - document - .agents/skills/icloud/README.md
 
 ## Live Query (requires Dataview plugin)
 

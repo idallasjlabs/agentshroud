@@ -25,8 +25,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_CanaryConfig]]
 - 1 edge to [[_COMMUNITY_dot-_scan_for_canary]]
 - 1 edge to [[_COMMUNITY_TestOutputCanary]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
 - [[output_canary.py]] - degree 7, connects to 5 communities

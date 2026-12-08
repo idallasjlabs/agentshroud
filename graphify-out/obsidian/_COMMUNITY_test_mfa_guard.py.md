@@ -1,65 +1,36 @@
 ---
 type: community
-members: 109
+members: 77
 ---
 
 # test_mfa_guard.py
 
-**Members:** 109 nodes
+**Members:** 77 nodes
 
 ## Members
-- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
-- [[dot-__init__()_221]] - code - gateway/approval_queue/queue.py
-- [[dot-__init__()_222]] - code - gateway/security/mfa_guard.py
-- [[dot-_append_audit_event()]] - code - gateway/approval_queue/queue.py
+- [[dot-__init__()_194]] - code - gateway/approval_queue/queue.py
+- [[dot-__init__()_195]] - code - gateway/security/mfa_guard.py
 - [[dot-_decode_secret()]] - code - gateway/security/mfa_guard.py
-- [[dot-_expire_stale()]] - code - gateway/approval_queue/queue.py
 - [[dot-_load_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[dot-_persist_pending_store()]] - code - gateway/approval_queue/queue.py
 - [[dot-_prune_used()]] - code - gateway/security/mfa_guard.py
 - [[dot-_totp_for_counter()]] - code - gateway/security/mfa_guard.py
-- [[dot-broadcast()_1]] - code - gateway/approval_queue/queue.py
-- [[dot-cleanup_decided()]] - code - gateway/approval_queue/queue.py
-- [[dot-connect()_2]] - code - gateway/approval_queue/queue.py
-- [[dot-decide()_1]] - code - gateway/approval_queue/queue.py
-- [[dot-disconnect()_1]] - code - gateway/approval_queue/queue.py
-- [[dot-from_env()_2]] - code - gateway/security/mfa_guard.py
-- [[dot-get_item()_2]] - code - gateway/approval_queue/queue.py
-- [[dot-get_pending()_2]] - code - gateway/approval_queue/queue.py
+- [[dot-from_env()_3]] - code - gateway/security/mfa_guard.py
 - [[dot-is_required()]] - code - gateway/security/mfa_guard.py
-- [[dot-submit()_1]] - code - gateway/approval_queue/queue.py
 - [[dot-verify()_1]] - code - gateway/security/mfa_guard.py
-- [[Accept a WebSocket connection and add to connected set Args websocket…]] - rationale - gateway/approval_queue/queue.py
-- [[Add an action to the approval queue Args request Approval request from agent…]] - rationale - gateway/approval_queue/queue.py
-- [[Any_86]] - code
-- [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
-- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
 - [[Build an MFAGuard from environment variables  Docker secret file. Recognized…]] - rationale - gateway/security/mfa_guard.py
-- [[Check all pending items and expire those past timeout Returns List of expired…]] - rationale - gateway/approval_queue/queue.py
 - [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
 - [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
 - [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
-- [[Fetch a single queue item by ID Args request_id Request UUID Returns…]] - rationale - gateway/approval_queue/queue.py
-- [[Get all pending (not expired, not decided) items First expires any stale items.…]] - rationale - gateway/approval_queue/queue.py
-- [[In-memory approval queue with WebSocket notifications Actions requiring…]] - rationale - gateway/approval_queue/queue.py
 - [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - rationale - gateway/approval_queue/queue.py
 - [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
 - [[MFAGuard]] - code - gateway/security/mfa_guard.py
-- [[MFAGuard — second factor for high-risk owner operations. SCRUM-93 · IEC 62443…]] - rationale - gateway/security/mfa_guard.py
 - [[MFAResult]] - code - gateway/security/mfa_guard.py
 - [[Outcome of an MFA verification. Attributes allowed True if the action may…]] - rationale - gateway/security/mfa_guard.py
-- [[Persist queue items to disk for restart durability (best effort). Uses atomic…]] - rationale - gateway/approval_queue/queue.py
-- [[Process an approval decision Args request_id Request UUID approved Whether…]] - rationale - gateway/approval_queue/queue.py
-- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
-- [[Remove a WebSocket connection from connected set Args websocket WebSocket…]] - rationale - gateway/approval_queue/queue.py
-- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.…]] - rationale - gateway/approval_queue/queue.py
 - [[Return True if ``action_type`` requires a second factor right now. Two classes…]] - rationale - gateway/security/mfa_guard.py
-- [[Send a JSON message to all connected WebSocket clients Silently removes clients…]] - rationale - gateway/approval_queue/queue.py
 - [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
 - [[Tests for MFAGuard — second factor for high-risk owner operations. SCRUM-93 —…]] - rationale - gateway/tests/test_mfa_guard.py
 - [[Verify a TOTP second factor for high-risk operations (fail-closed). Args…]] - rationale - gateway/security/mfa_guard.py
 - [[Verify the second factor for a high-risk action. Args action_type The action…]] - rationale - gateway/security/mfa_guard.py
-- [[WebSocket_8]] - code
 - [[_none()]] - code - gateway/tests/test_mfa_guard.py
 - [[_queue()]] - code - gateway/tests/test_mfa_guard.py
 - [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
@@ -67,12 +38,10 @@ members: 109
 - [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
 - [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[asyncio_86]] - code
-- [[fixture_140]] - code
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
+- [[asyncio_70]] - code
+- [[fixture_122]] - code
 - [[now()_11]] - code - gateway/tests/test_mfa_guard.py
-- [[parametrize_31]] - code
-- [[queue.py]] - code - gateway/approval_queue/queue.py
+- [[parametrize_29]] - code
 - [[spy()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
@@ -112,7 +81,6 @@ members: 109
 - [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
 - [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
@@ -126,19 +94,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 14 edges to [[_COMMUNITY_ApprovalRequest]]
-- 8 edges to [[_COMMUNITY_SSHProxy]]
-- 6 edges to [[_COMMUNITY_EdgeStore]]
-- 5 edges to [[_COMMUNITY_PromptGuard]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimodels.py]]
-- 1 edge to [[_COMMUNITY_run]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 27 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 9 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
-- [[queue.py]] - degree 16, connects to 7 communities
-- [[ApprovalQueue]] - degree 41, connects to 5 communities
 - [[test_mfa_guard.py]] - degree 63, connects to 4 communities
 - [[MFAGuard]] - degree 50, connects to 2 communities
-- [[mfa_guard.py]] - degree 10, connects to 2 communities
+- [[_queue()]] - degree 10, connects to 2 communities
+- [[_submit_high_risk()]] - degree 9, connects to 2 communities
+- [[dot-__init__()_194]] - degree 6, connects to 2 communities

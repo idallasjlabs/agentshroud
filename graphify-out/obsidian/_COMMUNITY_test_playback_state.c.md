@@ -1,19 +1,18 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # test_playback_state.c
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[_on_vg_state()]] - code - firmware/voice-terminal/main/app_main.c
 - [[delivery_resume_offset()]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[delivery_track_sent_ok()]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[face_set_state()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
 - [[face_state_t]] - code
-- [[main()_29]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[main()_25]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
 - [[playback_gate_should_open()]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[playback_logic.h]] - code - firmware/voice-terminal/main/playback_logic.h
 - [[playback_step()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
@@ -36,8 +35,6 @@ members: 30
 - [[wakeword_set_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wakeword_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wakeword_tts_stop_clear()]] - code - firmware/voice-terminal/main/wakeword.c
-- [[wakeword_tts_stop_requested()]] - code - firmware/voice-terminal/main/wakeword.c
-- [[ws_vg_state_t_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,14 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_wakeword.c]]
-- 8 edges to [[_COMMUNITY_app_main.c]]
+- 11 edges to [[_COMMUNITY_wakeword.c]]
+- 6 edges to [[_COMMUNITY_app_main.c]]
 - 3 edges to [[_COMMUNITY_ws_client.c]]
 - 1 edge to [[_COMMUNITY_main.rs]]
 
 ## Top bridge nodes
+- [[wakeword_tts_playing()]] - degree 8, connects to 3 communities
 - [[tts_task()]] - degree 9, connects to 2 communities
-- [[wakeword_tts_playing()]] - degree 8, connects to 2 communities
-- [[_on_vg_state()]] - degree 6, connects to 2 communities
-- [[wakeword_tts_stop_requested()]] - degree 6, connects to 2 communities
 - [[test_playback_state.c]] - degree 19, connects to 1 community
+- [[playback_step()]] - degree 10, connects to 1 community
+- [[reset_all()]] - degree 8, connects to 1 community

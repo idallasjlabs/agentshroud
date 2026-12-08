@@ -17,10 +17,10 @@ members: 20
 - [[GET dashboardstats returns JSON stats.]] - rationale - gateway/tests/test_e2e.py
 - [[GET status returns service info.]] - rationale - gateway/tests/test_e2e.py
 - [[Submit SSH command → approval queued.]] - rationale - gateway/tests/test_e2e.py
-- [[asyncio_70]] - code
-- [[client()_18]] - code - gateway/tests/test_e2e.py
-- [[fixture_121]] - code
-- [[test_dashboard_requires_auth()_1]] - code - gateway/tests/test_e2e.py
+- [[asyncio_8]] - code
+- [[client()_4]] - code - gateway/tests/test_e2e.py
+- [[fixture_19]] - code
+- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_e2e.py
 - [[test_dashboard_returns_html()]] - code - gateway/tests/test_e2e.py
 - [[test_dashboard_stats_returns_json()]] - code - gateway/tests/test_e2e.py
 - [[test_e2e.py]] - code - gateway/tests/test_e2e.py
@@ -37,15 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_make_event]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_make_event]]
 - 2 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_TrustLevel]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
 
 ## Top bridge nodes
-- [[test_e2e.py]] - degree 15, connects to 5 communities
+- [[test_e2e.py]] - degree 15, connects to 6 communities
 - [[test_forward_pii_sanitized_and_ledger_entry()]] - degree 6, connects to 3 communities
-- [[client()_18]] - degree 5, connects to 2 communities
+- [[client()_4]] - degree 5, connects to 2 communities

@@ -8,17 +8,17 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Config Keys Read_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Environment Variables Used_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Config Keys Read_8]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Environment Variables Used_10]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Event Types Emitted by main.py]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[EventBus.emit(event)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Function Details_24]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Imports From  Exports To_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Key Classes  Functions_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Known Issues  Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Purpose_33]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Related_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Responsibilities_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Function Details_45]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Imports From  Exports To_8]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Key Classes  Functions_48]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Known Issues  Notes_9]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Purpose_181]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Related_52]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Responsibilities_52]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[make_event(event_type, summary, details, severity)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[event_bus.py_1]] - degree 2, connects to 1 community

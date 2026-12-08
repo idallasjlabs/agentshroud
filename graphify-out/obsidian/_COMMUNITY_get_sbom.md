@@ -17,9 +17,9 @@ members: 12
 - [[Return the latest SBOM (Software Bill of Materials) as parsed JSON.]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 3 Supply Chain (0-5). 0=no SBOM, 2=SBOM exists, 3=SBOM has…]] - rationale - gateway/security/scanner_integration.py
 - [[TestGetSbom]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSupplyChain_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSupplyChain]] - code - gateway/tests/test_scanner_integration.py
 - [[_score_supply_chain()]] - code - gateway/security/scanner_integration.py
-- [[get_sbom()_1]] - code - gateway/security/scanner_integration.py
+- [[get_sbom()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +31,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_test_scanner_integration.py]]
 - 3 edges to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_Any]]
+- 2 edges to [[_COMMUNITY_Any]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_get_trivy_summary]]
 
 ## Top bridge nodes
-- [[get_sbom()_1]] - degree 9, connects to 4 communities
+- [[get_sbom()]] - degree 9, connects to 4 communities
 - [[_score_supply_chain()]] - degree 9, connects to 3 communities
 - [[TestGetSbom]] - degree 4, connects to 1 community
-- [[TestScoreSupplyChain_1]] - degree 4, connects to 1 community
+- [[TestScoreSupplyChain]] - degree 4, connects to 1 community

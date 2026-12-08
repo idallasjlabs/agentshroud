@@ -9,7 +9,7 @@ members: 6
 
 ## Members
 - [[Fallback minimal dashboard when template file is missing.]] - rationale - gateway/soc/router.py
-- [[Request_5]] - code
+- [[Request]] - code
 - [[Serve the unified SOC web dashboard.]] - rationale - gateway/soc/router.py
 - [[_minimal_dashboard_html()]] - code - gateway/soc/router.py
 - [[soc_dashboard()]] - code - gateway/soc/router.py

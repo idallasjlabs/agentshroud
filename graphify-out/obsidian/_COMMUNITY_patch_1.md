@@ -22,7 +22,7 @@ members: 15
 - [[dot-test_start_request_tracking_survives_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestCpuMemoryDiskLimits]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestUsageStatsAndTracking]] - code - gateway/tests/test_resource_guard_limits.py
-- [[patch_2]] - code
+- [[patch_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ResourceGuard]]
+- 2 edges to [[_COMMUNITY_test_resource_guard_limits.py]]
 
 ## Top bridge nodes
 - [[TestCpuMemoryDiskLimits]] - degree 9, connects to 1 community

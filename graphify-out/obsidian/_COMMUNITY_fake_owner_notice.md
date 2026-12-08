@@ -46,9 +46,6 @@ members: 60
 - [[Revoked users should be routed into owner re-approval workflow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Unknown non-owner user should trigger pending approval workflow and not forward.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Unknown users should still receive pending notice on repeated start during…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_owner_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_owner_notice()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_owner_notice()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -65,9 +62,12 @@ members: 60
 - [[fake_owner_notice()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_owner_notice()_17]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_owner_notice()_18]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_pending_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_pending_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_pending_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,10 +78,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 76 edges to [[_COMMUNITY__wrap_response]]
-- 19 edges to [[_COMMUNITY_PassthroughPipeline]]
-- 19 edges to [[_COMMUNITY_asyncio]]
+- 19 edges to [[_COMMUNITY__make_update]]
+- 19 edges to [[_COMMUNITY_asyncio_4]]
 - 3 edges to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
+- 1 edge to [[_COMMUNITY_dot-test_unknown_user_always_gets_pending_or_rate_limit_notice]]
 
 ## Top bridge nodes
 - [[dot-test_revoked_user_messages_require_owner_reapproval()]] - degree 11, connects to 3 communities

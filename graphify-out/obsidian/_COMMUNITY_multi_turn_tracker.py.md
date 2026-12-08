@@ -12,11 +12,11 @@ members: 10
 - [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
 - [[Categories of information that contribute to disclosure scoring.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[DisclosureCategory]] - code - gateway/security/multi_turn_tracker.py
-- [[Enum_11]] - code
+- [[Enum_5]] - code
 - [[Multi-Turn Context Tracker for AgentShroud Gateway Tracks cumulative…]] - rationale - gateway/security/multi_turn_tracker.py
 - [[Tests for Multi-Turn Context Tracker module.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[multi_turn_tracker.py]] - code - gateway/security/multi_turn_tracker.py
-- [[str_6]] - code
+- [[str_3]] - code
 - [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)

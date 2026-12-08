@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sdlc_4]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
+- [[Skill sdlc_3]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
 - [[openclawskillsi-sdlcSKILL]] - document - docker/config/openclaw/skills/i-sdlc/SKILL.md
 
 ## Live Query (requires Dataview plugin)

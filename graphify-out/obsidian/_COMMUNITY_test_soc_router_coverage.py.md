@@ -1,56 +1,54 @@
 ---
 type: community
-members: 201
+members: 193
 ---
 
 # test_soc_router_coverage.py
 
-**Members:** 201 nodes
+**Members:** 193 nodes
 
 ## Members
-- [[dot-__init__()_32]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-__init__()_33]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-__init__()_34]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-__init__()_35]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-__init__()_36]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-get_recent_entries()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-is_group_admin()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-is_owner()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-__init__()_218]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-__init__()_219]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-__init__()_220]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-__init__()_221]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-__init__()_222]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-get_pending()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-get_recent_entries()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-is_group_admin()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-is_owner()_6]] - code - gateway/tests/test_soc_router_coverage.py
 - [[dot-model_dump()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[dot-model_dump()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[dot-require()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[dot-require()_2]] - code - gateway/tests/test_soc_router_coverage.py
 - [[Bug 1 fix 'ok' must reflect whether the removal actually took effect, not be…]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[Coverage tests for gatewaysocrouter.py — SCL REST endpoints. Strategy a…]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[FakeAuditStore]] - code - gateway/tests/test_soc_router_coverage.py
-- [[FakeCaller]] - code - gateway/tests/test_soc_router_coverage.py
+- [[FakeAuditStore_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[FakeCaller_1]] - code - gateway/tests/test_soc_router_coverage.py
 - [[FakeGroup]] - code - gateway/tests/test_soc_router_coverage.py
 - [[Launch security-scan.sh for the given scanner and discard the handle (fire-and-…]] - rationale - gateway/soc/router.py
 - [[Mirrors EnhancedApprovalQueue's public surface…]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[Mock container engine + two configured bots for the shared kill switch.]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or…]] - rationale - gateway/soc/router.py
 - [[Run a command inside the agentshroud-openclaw container via the Docker socket.…]] - rationale - gateway/soc/router.py
-- [[Run a shell command on the Docker Compose host via SSH. Requires…]] - rationale - gateway/soc/router.py
 - [[SOC agent-cves surfaces auto-registered under_review advisories honestly.]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[Stands in for SCLCaller RBAC require() is a no-op, owner is switchable.]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[_FakeDecideQueue]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_Svc]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_4]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_6]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_3]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_4]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_6]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_7]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_8]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_9]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_10]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_11]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_12]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_13]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_14]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_24]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_25]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_16]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_17]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_18]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_19]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_20]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_21]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_22]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_23]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_24]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_25]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_26]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_27]] - code - gateway/tests/test_soc_router_coverage.py
+- [[_boom()_28]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_docker_exec_bot()]] - code - gateway/soc/router.py
 - [[_fake_ssh()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_fetch_latest_release()]] - code - gateway/soc/router.py
@@ -59,23 +57,22 @@ members: 201
 - [[_make_service_manager()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_no_engine()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_pending_item()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_ssh_compose()]] - code - gateway/soc/router.py
 - [[_unix_call()]] - code - gateway/soc/router.py
-- [[client()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[connect()]] - code - gateway/soc/router.py
+- [[client()_21]] - code - gateway/tests/test_soc_router_coverage.py
+- [[connect()_6]] - code - gateway/soc/router.py
 - [[fake_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[fixture_28]] - code
+- [[fixture_139]] - code
 - [[get_group_memory()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[get_logs()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[get_logs()_2]] - code - gateway/tests/test_soc_router_coverage.py
 - [[get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[holder()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[holder()_1]] - code - gateway/tests/test_soc_router_coverage.py
 - [[ks_engine()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[list_services()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[parametrize_5]] - code
-- [[restart_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[start_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[state()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[stop_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[list_services()_3]] - code - gateway/tests/test_soc_router_coverage.py
+- [[parametrize_34]] - code
+- [[restart_service()_3]] - code - gateway/tests/test_soc_router_coverage.py
+- [[start_service()_2]] - code - gateway/tests/test_soc_router_coverage.py
+- [[state()_1]] - code - gateway/tests/test_soc_router_coverage.py
+- [[stop_service()_3]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_add_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_add_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_agent_cves_known_and_unknown()]] - code - gateway/tests/test_soc_router_coverage.py
@@ -197,18 +194,13 @@ members: 201
 - [[test_set_user_role_owner_success()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_soc_router_coverage.py]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_ssh_compose_no_host()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_timeout_and_exception()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_tool_acl()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_trivy_summary()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_unpause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_update_display_name()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_upgrade_hermes_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_hermes_restarts_the_real_container_name()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_websocket_route_dispatch()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[update_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
 - [[update_service()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[update_service() must be called with the real container name (agentshroud-…]] - rationale - gateway/tests/test_soc_router_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -219,7 +211,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_AsyncMock]]
-- 16 edges to [[_COMMUNITY_socrouter.py]]
+- 14 edges to [[_COMMUNITY_socrouter.py]]
 - 3 edges to [[_COMMUNITY_RBACConfig]]
 - 3 edges to [[_COMMUNITY_test_benchmark_regression.py]]
 - 2 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
@@ -227,12 +219,13 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ApprovalMode]]
 - 1 edge to [[_COMMUNITY_soc_dashboard]]
 - 1 edge to [[_COMMUNITY_test_dashboard_fallback_when_template_missing]]
+- 1 edge to [[_COMMUNITY_test_upgrade_hermes_restarts_the_real_container_name]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
 
 ## Top bridge nodes
-- [[test_soc_router_coverage.py]] - degree 175, connects to 11 communities
-- [[FakeCaller]] - degree 11, connects to 1 community
+- [[test_soc_router_coverage.py]] - degree 175, connects to 12 communities
+- [[FakeCaller_1]] - degree 11, connects to 1 community
 - [[_docker_exec_bot()]] - degree 7, connects to 1 community
-- [[_ssh_compose()]] - degree 7, connects to 1 community
 - [[_fetch_latest_release()]] - degree 5, connects to 1 community
+- [[_launch_scan_background()]] - degree 5, connects to 1 community

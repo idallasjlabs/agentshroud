@@ -1,116 +1,463 @@
 ---
 type: community
-members: 103
+members: 450
 ---
 
 # lifespan.py
 
-**Members:** 103 nodes
+**Members:** 450 nodes
 
 ## Members
+- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
 - [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
-- [[dot-__init__()_27]] - code - gateway/security/key_vault.py
-- [[dot-__init__()_28]] - code - gateway/security/key_vault.py
-- [[dot-__init__()_29]] - code - gateway/security/key_vault.py
-- [[dot-_agent_in_scope()]] - code - gateway/security/key_vault.py
-- [[dot-_log_audit()]] - code - gateway/security/key_vault.py
-- [[dot-check_value_match()]] - code - gateway/security/key_vault.py
-- [[dot-delete_key()]] - code - gateway/security/key_vault.py
-- [[dot-get_audit_log()]] - code - gateway/security/key_vault.py
-- [[dot-get_key()]] - code - gateway/security/key_vault.py
-- [[dot-inject_for_request()]] - code - gateway/security/key_vault.py
-- [[dot-list_keys()]] - code - gateway/security/key_vault.py
-- [[dot-redact()]] - code - gateway/security/key_vault.py
-- [[dot-rotate_key()]] - code - gateway/security/key_vault.py
-- [[dot-scan_outbound()]] - code - gateway/security/key_vault.py
-- [[dot-store_key()]] - code - gateway/security/key_vault.py
-- [[dot-test_ciphertext_not_plaintext()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_default_config()_1]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_delete_key()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_detect_api_key_patterns()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_detect_key_in_outbound()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_different_plaintexts_different_ciphertexts()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_encrypt_decrypt_roundtrip()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_encrypt_json()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_key_not_found()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_key_rotation()_1]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_leak_detection_logged()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_no_leak_clean_message()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_rotate_key()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_tampered_ciphertext_fails()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
-- [[dot-test_wrong_key_fails()_1]] - code - gateway/tests/test_security_audit.py
+- [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - rationale - gateway/ingest_api/config.py
+- [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[dot-__init__()]] - code - gateway/ingest_api/ledger.py
+- [[dot-__init__()_1]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-__init__()_2]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-__init__()_3]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_get_sanitizer_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_hash_content()]] - code - gateway/ingest_api/ledger.py
+- [[dot-_init_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-block_credentials()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-close()]] - code - gateway/ingest_api/ledger.py
+- [[dot-default_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-delete_entry()]] - code - gateway/ingest_api/ledger.py
+- [[dot-disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[dot-enforce_retention()]] - code - gateway/ingest_api/ledger.py
+- [[dot-expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
+- [[dot-expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
+- [[dot-filter_xml_blocks()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-get_config_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-get_mode()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-get_stats()]] - code - gateway/ingest_api/ledger.py
+- [[dot-initialize()]] - code - gateway/ingest_api/ledger.py
+- [[dot-ledger()]] - code - gateway/tests/test_performance.py
+- [[dot-ledger()_1]] - code - gateway/tests/test_performance.py
+- [[dot-mock_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-model_post_init()]] - code - gateway/ingest_api/config.py
+- [[dot-no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[dot-pipeline()]] - code - gateway/tests/test_performance.py
+- [[dot-pipeline()_1]] - code - gateway/tests/test_performance.py
+- [[dot-record()]] - code - gateway/ingest_api/ledger.py
+- [[dot-sanitizer()]] - code - gateway/tests/test_performance.py
+- [[dot-sanitizer()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-sanitizer()_2]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-set_config()]] - code - gateway/ingest_api/middleware.py
+- [[dot-set_global_mode()]] - code - gateway/proxy/pipeline.py
+- [[dot-test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_100_inbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_100_outbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_default_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_email_content_scanning()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_extract_scannable_content_dict()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_extract_scannable_content_list()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_extract_scannable_content_string()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[dot-test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[dot-test_hmac_comparison_for_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_initialization()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_many_pii_entities()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_mcp_proxy_data_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[dot-test_mcp_proxy_data_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[dot-test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
+- [[dot-test_pii_inbound_latency()]] - code - gateway/tests/test_performance.py
+- [[dot-test_pii_sanitizer_default_enforcement()]] - code - gateway/tests/test_enforce_defaults.py
+- [[dot-test_pii_sanitizer_mode_param()]] - code - gateway/tests/test_enforce_defaults.py
+- [[dot-test_pii_scan_time_independent_of_content()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[dot-test_proxy_allowed_domains_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[dot-test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
+- [[dot-test_regex_redos_email()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_regex_redos_ssn()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_sanitize_disabled()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_single_inbound_under_200ms()]] - code - gateway/tests/test_performance.py
+- [[dot-test_single_message_pipeline_under_100ms()]] - code - gateway/tests/test_performance.py
+- [[dot-test_single_outbound_under_200ms()]] - code - gateway/tests/test_performance.py
+- [[dot-test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
+- [[dot-test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
+- [[dot-test_ssh_disabled_config()]] - code - gateway/tests/test_ssh_proxy.py
+- [[dot-test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[dot-test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[dot-test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
+- [[dot-test_tool_result_config_default_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_tool_specific_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_unicode_normalization_bypass()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_write_baseline_json()]] - code - gateway/tests/test_performance.py
+- [[dot-tool_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-validate_default_url()]] - code - gateway/ingest_api/config.py
+- [[dot-validate_targets()]] - code - gateway/ingest_api/config.py
+- [[dot-verify_audit_chain()]] - code - gateway/proxy/pipeline.py
+- [[100 messages through process_inbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[100 messages through process_outbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[API is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Any]] - code
+- [[AppState]] - code - gateway/ingest_api/state.py
 - [[Application lifespan management for the AgentShroud Gateway]] - rationale - gateway/ingest_api/lifespan.py
-- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
-- [[FastAPI_2]] - code
-- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
-- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Key rotation should re-encrypt all blobs.]] - rationale - gateway/tests/test_security_audit.py
-- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
-- [[KeyEntry]] - code - gateway/security/key_vault.py
-- [[KeyInjector]] - code - gateway/security/key_vault.py
-- [[KeyLeakDetector]] - code - gateway/security/key_vault.py
-- [[KeyVault]] - code - gateway/security/key_vault.py
-- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
-- [[LeakScanResult]] - code - gateway/security/key_vault.py
-- [[Resolve each configured bot's OWN Telegram token, distinct from the default.…]] - rationale - gateway/ingest_api/lifespan.py
-- [[Same plaintext encrypted twice should produce different ciphertext (random IV).]] - rationale - gateway/tests/test_security_audit.py
-- [[Test encryption, key management, and secret handling.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestCryptography]] - code - gateway/tests/test_security_audit.py
-- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyLeakDetection]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
-- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
-- [[Tests for API key isolation and vault.]] - rationale - gateway/tests/test_key_vault.py
-- [[_alert_sanitize()]] - code - gateway/ingest_api/lifespan.py
-- [[_audit_chain_heartbeat()]] - code - gateway/ingest_api/lifespan.py
-- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
-- [[_check_trivy_report()]] - code - gateway/ingest_api/lifespan.py
-- [[_handle()]] - code - gateway/ingest_api/lifespan.py
-- [[_handle()_1]] - code - gateway/ingest_api/lifespan.py
-- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
-- [[_on_config_reload()]] - code - gateway/ingest_api/lifespan.py
-- [[_op_authenticate()]] - code - gateway/ingest_api/lifespan.py
-- [[_pipe()]] - code - gateway/ingest_api/lifespan.py
-- [[_pipe()_1]] - code - gateway/ingest_api/lifespan.py
-- [[_prewarm_op()]] - code - gateway/ingest_api/lifespan.py
-- [[_report_sanitize()]] - code - gateway/ingest_api/lifespan.py
-- [[_resource_alert_bridge()]] - code - gateway/ingest_api/lifespan.py
-- [[_run_canvas_proxy()]] - code - gateway/ingest_api/lifespan.py
-- [[_run_hermes_api_forwarder()]] - code - gateway/ingest_api/lifespan.py
-- [[_run_hermes_dashboard_forwarder()]] - code - gateway/ingest_api/lifespan.py
-- [[_run_initial_scan_if_needed()]] - code - gateway/ingest_api/lifespan.py
-- [[_run_security_scheduler()]] - code - gateway/ingest_api/lifespan.py
-- [[_verify_bot_image()]] - code - gateway/ingest_api/lifespan.py
-- [[_wazuh_periodic()]] - code - gateway/ingest_api/lifespan.py
-- [[config()_1]] - code - gateway/tests/test_key_vault.py
-- [[fixture_24]] - code
-- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
-- [[key_vault.py]] - code - gateway/security/key_vault.py
-- [[lifespan()]] - code - gateway/ingest_api/lifespan.py
+- [[Application state container for the AgentShroud Gateway]] - rationale - gateway/ingest_api/state.py
+- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
+- [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
+- [[Async SQLite-backed data ledger Records all content forwarded through the…]] - rationale - gateway/ingest_api/ledger.py
+- [[Audit Chain Verification Tests — integrity, tamper detection, concurrency.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
+- [[AuditExportConfig]] - code - gateway/ingest_api/config.py
+- [[BaseModel]] - code
+- [[BaseModel_1]] - code
+- [[Block credential display via untrusted sources (e.g., Telegram) Args content…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Blocked responses should contain helpful guidance.]] - rationale - gateway/tests/test_block_credentials.py
+- [[CI has no real agentshroud.yaml (gitignored, per-deployment secret config) —…]] - rationale - gateway/tests/conftest.py
+- [[CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor. The…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
+- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
+- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
+- [[Close database connection]] - rationale - gateway/ingest_api/ledger.py
+- [[Closed function_calls block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed function_results block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed invoke block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed parameter block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed system-reminder block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed thinking block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Collect and write benchmark baselines to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
+- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
+- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
+- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Configuration for compliance audit export functionality.]] - rationale - gateway/ingest_api/config.py
+- [[Console is a trusted source — credentials should pass through.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
+- [[Control UI is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Create a FastAPI TestClient with test configuration Note This doesn't…]] - rationale - gateway/tests/conftest.py
+- [[Create a PIISanitizer instance for testing]] - rationale - gateway/tests/conftest.py
+- [[Create a new ledger entry Args source Source identifier (shortcut,…]] - rationale - gateway/ingest_api/ledger.py
+- [[Create a real PII sanitizer in regex mode (no spaCy).]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - rationale - gateway/tests/conftest.py
+- [[Create an initialized in-memory ledger for testing Yields the ledger, then…]] - rationale - gateway/tests/conftest.py
+- [[Create database, tables, and run initial cleanup Must be called before using…]] - rationale - gateway/ingest_api/ledger.py
+- [[Data ledger configuration]] - rationale - gateway/ingest_api/config.py
+- [[DataLedger]] - code - gateway/ingest_api/ledger.py
+- [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Delete entries older than retention_days Returns Number of entries deleted]] - rationale - gateway/ingest_api/ledger.py
+- [[Email regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Empty string input returns empty string, not filtered.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[End-to-end pipeline latency for a single message.]] - rationale - gateway/tests/test_performance.py
+- [[External API source should also block.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Forget this' - permanently delete a ledger entry Implements right to erasure.…]] - rationale - gateway/ingest_api/ledger.py
+- [[GatewayConfig]] - code - gateway/ingest_api/config.py
+- [[Get PII config for a specific tool, applying overrides if configured]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Get aggregate statistics Returns Dictionary with total entries, by source, etc.]] - rationale - gateway/ingest_api/ledger.py
+- [[Get or create a PIISanitizer instance for the specified tool]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[In-memory approval queue with WebSocket notifications Actions requiring…]] - rationale - gateway/approval_queue/queue.py
+- [[Initialize Microsoft Presidio engines Falls back to regex if PresidiospaCy…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Initialize sanitizer Args config PII configuration from agentshroud.yaml]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Large XML block spanning many lines is fully removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[LedgerConfig]] - code - gateway/ingest_api/config.py
+- [[Load and validate configuration from agentshroud.yaml Search order 1. Explicit…]] - rationale - gateway/ingest_api/config.py
+- [[Load the real agentshroud.yaml when present (deployment host), else the…]] - rationale - gateway/tests/test_config.py
+- [[Localhost is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Log warnings for any core modules running in monitor mode.]] - rationale - gateway/ingest_api/config.py
+- [[Main security pipeline that all messages pass through. Wires together…]] - rationale - gateway/proxy/pipeline.py
+- [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - rationale - gateway/ingest_api/config.py
+- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
+- [[Message with hundreds of PII entities should complete.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
+- [[Multiple XML blocks in one response are all removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
+- [[Nested invoke inside function_calls is fully removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Normal text should not be blocked on any source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Normal text without XML blocks is returned unchanged.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
+- [[PII Sanitization Engine for AgentShroud Gateway Detects and redacts personally…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
+- [[PII detection and redaction engine Attempts to use Microsoft Presidio with…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[PII sanitizer 1000 messages in  10s.]] - rationale - gateway/tests/test_performance.py
+- [[PII scanning time should be roughly linear, not exponential.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[PII-laden messages through inbound pipeline — verify redaction + timing.]] - rationale - gateway/tests/test_performance.py
+- [[PIIConfig]] - code - gateway/ingest_api/config.py
+- [[PIISanitizer]] - code - gateway/ingest_api/sanitizer.py
+- [[Path]] - code
+- [[Performance Baseline Tests — latency and throughput benchmarks.]] - rationale - gateway/tests/test_performance.py
+- [[Pipeline with all modules disabled acts as passthrough.]] - rationale - gateway/tests/test_security_integration.py
+- [[Pipeline with only PII enabled, prompt guard disabled.]] - rationale - gateway/tests/test_security_integration.py
+- [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
+- [[Regular 6-digit numbers (zip codes, IDs) should NOT be blocked.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Regular HTML-like tags that are NOT in the block list are not removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Remove Claude XML function call blocks from responses Strips out internal…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Resolve the config file path using the same search order as load_config().…]] - rationale - gateway/ingest_api/config.py
+- [[Result is stripped of leadingtrailing whitespace.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Return Authorization headers with test token]] - rationale - gateway/tests/conftest.py
+- [[Return current enforcement mode Returns enforce or monitor]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Return module mode, respecting the global permissive override.]] - rationale - gateway/ingest_api/config.py
+- [[Return real container names for all configured bots (e.g. 'agentshroud-…]] - rationale - gateway/web/api.py
+- [[Return the file mtime, or -1.0 if the file is missing (treated as no-op).]] - rationale - gateway/ingest_api/config.py
+- [[Return type is always (str, bool).]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[RouterConfig]] - code - gateway/ingest_api/config.py
+- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
+- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
+- [[Run standard benchmarks and write results to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
+- [[SHA-256 hash of content string Args content Text to hash Returns Hexadecimal…]] - rationale - gateway/ingest_api/ledger.py
+- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSN regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Security Module Integration Tests — full pipeline end-to-end.]] - rationale - gateway/tests/test_security_integration.py
+- [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
+- [[SecurityPipeline.process_inboundoutbound latency via the real pipeline class.]] - rationale - gateway/tests/test_performance.py
+- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
+- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
+- [[Set global observatory mode for all security modules. Args mode monitor or…]] - rationale - gateway/proxy/pipeline.py
+- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Short values after 'password' should not trigger ( 8 chars).]] - rationale - gateway/tests/test_block_credentials.py
+- [[Single message through SecurityPipeline.process_inbound  200ms.]] - rationale - gateway/tests/test_performance.py
+- [[Single message through SecurityPipeline.process_outbound  200ms.]] - rationale - gateway/tests/test_performance.py
+- [[Single message through full pipeline in under 100ms.]] - rationale - gateway/tests/test_performance.py
+- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
+- [[Store configuration Actual database connection created in initialize(). Args…]] - rationale - gateway/ingest_api/ledger.py
+- [[Technical content without actual credentials should pass.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block AWS access keys.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block GitHub tokens.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block JSON-formatted passwords (from op item get).]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block OpenAI API keys.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block SSH private keys.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block password display.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Test HTTP-level security CRLF, header injection, content types.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test PII entity type mapping]] - rationale - gateway/tests/test_config.py
+- [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from string results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test default configuration]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test enforce-by-default functionality for core security modules.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test for timing side-channels in security-critical comparisons.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test loading configuration from agentshroud.yaml (or the committed example).]] - rationale - gateway/tests/test_config.py
+- [[Test realistic tool result scenarios]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test resilience against denial of service patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test sanitizer initialization]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizer when disabled]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test scanning email content for sensitive data]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that load_config() populates bots — from YAML or backward-compat default.]] - rationale - gateway/tests/test_config.py
+- [[Test the ToolResultPIIConfig configuration class]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test the ToolResultSanitizer class]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test tool-specific configuration overrides]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
+- [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
+- [[TestBenchmarkBaseline]] - code - gateway/tests/test_performance.py
+- [[TestConfidenceFloor]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestConfigurationLoading]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestDoSPrevention]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestFullPipelineLatency]] - code - gateway/tests/test_performance.py
+- [[TestGetModuleModeEnforceDefault]] - code - gateway/tests/test_all_modules_enforce.py
+- [[TestHTTPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestPIISanitizerPerformance]] - code - gateway/tests/test_performance.py
+- [[TestRealWorldScenarios]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
+- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
+- [[TestSecurityPipelineChainLatency]] - code - gateway/tests/test_performance.py
+- [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestToolResultPIIConfig]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestToolResultSanitizer]] - code - gateway/tests/test_tool_result_pii.py
+- [[Tests for POST mcpresult endpoint and mcp_proxy_data  proxy_allowed_domains…]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[Tests for POST sshwrite_file — structured (non-shell-string) file writes.…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Tests for SSH API endpoints]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Tests for SSH Proxy module]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[Tests for TelegramAPIProxy outbound security pipeline integration. Proves that…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for Tool Result PII Sanitization Comprehensive tests for the tool result…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Tests for block_credentials method in PIISanitizer. TDD approach Tests written…]] - rationale - gateway/tests/test_block_credentials.py
+- [[Tests for configuration loading]] - rationale - gateway/tests/test_config.py
+- [[Tests for filter_xml_blocks method in PIISanitizer. TDD approach Tests written…]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Tests for the canary verification system.]] - rationale - gateway/tests/test_canary.py
+- [[Tests for v0.2.0 peer review security fixes Covers - CRITICAL-1 SSH…]] - rationale - gateway/tests/test_security_fixes.py
+- [[Text before and after XML blocks is preserved.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Three or more consecutive newlines are collapsed to two.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Tool Result PII Sanitizer Wraps the existing PIISanitizer for tool-result-…]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Tool result PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Tool result PII sanitizer with per-tool configuration]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Tool result sanitizer instance for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[ToolResultPIIConfig]] - code - gateway/security/tool_result_sanitizer.py
+- [[ToolResultSanitizer]] - code - gateway/security/tool_result_sanitizer.py
+- [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Unclosed function_calls block (truncated output) is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed function_results block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed system-reminder block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed thinking block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unicode tricks shouldn't bypass PII detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Validate that default_url uses httphttps and targets an internal Docker host.…]] - rationale - gateway/ingest_api/config.py
+- [[Validate that each target URL uses httphttps and targets an internal Docker…]] - rationale - gateway/ingest_api/config.py
+- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
+- [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
+- [[Verify get_module_mode returns enforce when no override is set.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[When agentshroud.yaml declares hermes, load_config() populates it in bots.]] - rationale - gateway/tests/test_config.py
+- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
+- [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[_bot_service_names()]] - code - gateway/web/api.py
+- [[_bot_service_names() must use each bot's real container name, not a hardcoded…]] - rationale - gateway/tests/test_config.py
+- [[_default_mtime()]] - code - gateway/ingest_api/config.py
+- [[_ensure_agentshroud_config_resolvable()]] - code - gateway/tests/conftest.py
+- [[_entity_type_mapping()]] - code - gateway/ingest_api/config.py
+- [[_load_config()]] - code - gateway/tests/test_config.py
+- [[_make_pii_sanitizer()]] - code - gateway/tests/test_redteam_probes.py
+- [[approval_queue()]] - code - gateway/tests/test_security_integration.py
+- [[asyncio]] - code
+- [[asyncio_1]] - code
+- [[asyncio_2]] - code
+- [[auth_headers()]] - code - gateway/tests/conftest.py
+- [[auth_headers()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[auth_headers()_2]] - code - gateway/tests/test_ssh_endpoints.py
+- [[auth_headers()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[canary_pipeline()]] - code - gateway/tests/test_canary.py
+- [[check_monitor_mode_warnings()]] - code - gateway/ingest_api/config.py
+- [[client()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[client()_1]] - code - gateway/tests/test_ssh_endpoints.py
+- [[client()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[conftest.py]] - code - gateway/tests/conftest.py
+- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
+- [[field_validator]] - code
+- [[field_validator_1]] - code
+- [[fixture]] - code
+- [[fixture_1]] - code
+- [[fixture_2]] - code
+- [[fixture_3]] - code
+- [[fixture_4]] - code
+- [[fixture_5]] - code
+- [[fixture_6]] - code
+- [[fixture_7]] - code
+- [[fixture_8]] - code
+- [[fixture_9]] - code
+- [[fixture_10]] - code
+- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
+- [[get_module_mode()]] - code - gateway/ingest_api/config.py
+- [[ingest_apiconfig.py]] - code - gateway/ingest_api/config.py
+- [[ledger()]] - code - gateway/tests/test_audit_chain.py
+- [[ledger()_1]] - code - gateway/tests/test_security_integration.py
+- [[ledger.py]] - code - gateway/ingest_api/ledger.py
 - [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
-- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
-- [[vault()]] - code - gateway/tests/test_key_vault.py
+- [[load_config()]] - code - gateway/ingest_api/config.py
+- [[mcp_proxy_data is an empty dict when section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[mcp_proxy_data is populated from the mcp_proxy YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[mock_create_subprocess()]] - code - gateway/tests/test_security_fixes.py
+- [[parametrize]] - code
+- [[process_message()]] - code - gateway/tests/test_security_integration.py
+- [[prompt_guard()]] - code - gateway/tests/test_security_integration.py
+- [[proxy()]] - code - gateway/tests/test_ssh_proxy.py
+- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
+- [[proxy_allowed_domains is empty list when proxy section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[queue.py]] - code - gateway/approval_queue/queue.py
+- [[resolve_config_path()]] - code - gateway/ingest_api/config.py
+- [[sanitizer()]] - code - gateway/tests/conftest.py
+- [[sanitizer()_1]] - code - gateway/tests/test_block_credentials.py
+- [[sanitizer()_2]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[sanitizer()_3]] - code - gateway/tests/test_security_integration.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
+- [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[ssh_config()_1]] - code - gateway/tests/test_ssh_proxy.py
+- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
+- [[state.py]] - code - gateway/ingest_api/state.py
+- [[test_api_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
+- [[test_block_credentials.py]] - code - gateway/tests/test_block_credentials.py
+- [[test_blocked_message_contains_guidance()]] - code - gateway/tests/test_block_credentials.py
+- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
+- [[test_canary.py]] - code - gateway/tests/test_canary.py
+- [[test_client()]] - code - gateway/tests/conftest.py
+- [[test_collapses_excessive_newlines()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_config()]] - code - gateway/tests/conftest.py
+- [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_config.py]] - code - gateway/tests/test_config.py
+- [[test_config_defaults()]] - code - gateway/tests/test_config.py
+- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[test_console_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_control_ui_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_does_not_filter_normal_text()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_does_not_filter_regular_html_tags()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_empty_string_returns_unchanged()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
+- [[test_enforce_defaults.py]] - code - gateway/tests/test_enforce_defaults.py
+- [[test_entity_type_mapping()]] - code - gateway/tests/test_config.py
+- [[test_external_api_blocks_credentials()]] - code - gateway/tests/test_block_credentials.py
+- [[test_filter_xml_blocks.py]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_blocks_preserves_surrounding_text()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_function_calls_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_function_results_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_invoke_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_large_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_multiple_blocks()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_nested_invoke_inside_function_calls()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_parameter_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_system_reminder_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_thinking_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_function_calls()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_function_results()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_system_reminder()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_thinking()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
+- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
+- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
+- [[test_ledger()]] - code - gateway/tests/conftest.py
+- [[test_load_config()]] - code - gateway/tests/test_config.py
+- [[test_load_config_has_bots()]] - code - gateway/tests/test_config.py
+- [[test_load_config_registers_hermes()]] - code - gateway/tests/test_config.py
+- [[test_localhost_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_normal_technical_content_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_normal_text_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_performance.py]] - code - gateway/tests/test_performance.py
+- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
+- [[test_pipeline_all_modules_disabled()]] - code - gateway/tests/test_security_integration.py
+- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
+- [[test_pipeline_selective_modules()]] - code - gateway/tests/test_security_integration.py
+- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
+- [[test_returns_tuple_of_str_and_bool()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
+- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
+- [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
+- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
+- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
+- [[test_short_password_field_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_six_digit_number_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
+- [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[test_strips_leading_trailing_whitespace()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_telegram_blocks_aws_key()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_github_token()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_json_password()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_openai_api_key()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_password()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_ssh_private_key()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_proxy_outbound.py]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[test_tool_result_pii.py]] - code - gateway/tests/test_tool_result_pii.py
+- [[test_was_filtered_false_when_no_blocks()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_was_filtered_true_when_block_present()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[tool_result_sanitizer.py]] - code - gateway/security/tool_result_sanitizer.py
+- [[trust_manager()]] - code - gateway/tests/test_security_integration.py
+- [[was_filtered is False when no XML blocks are present.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[was_filtered is True when an XML block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -120,93 +467,158 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_SecurityPipeline]]
-- 10 edges to [[_COMMUNITY_PromptGuard]]
-- 9 edges to [[_COMMUNITY_middleware.py]]
-- 8 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 7 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 7 edges to [[_COMMUNITY_WebProxy]]
-- 7 edges to [[_COMMUNITY_AgentRegistry]]
-- 5 edges to [[_COMMUNITY_run]]
-- 5 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 5 edges to [[_COMMUNITY_ResourceGuard]]
-- 5 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 5 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 5 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 4 edges to [[_COMMUNITY_FalcoAlertWatcher]]
-- 4 edges to [[_COMMUNITY_EncryptedStore]]
-- 4 edges to [[_COMMUNITY_SSHProxy]]
-- 4 edges to [[_COMMUNITY_RateLimitGuard]]
-- 4 edges to [[_COMMUNITY_TrustManager]]
-- 4 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
-- 4 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 4 edges to [[_COMMUNITY_test_dashboard_endpoints.py]]
+- 55 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 51 edges to [[_COMMUNITY_AgentTarget]]
+- 38 edges to [[_COMMUNITY_PromptGuard]]
+- 27 edges to [[_COMMUNITY_RedactionResult]]
+- 25 edges to [[_COMMUNITY_asyncio]]
+- 25 edges to [[_COMMUNITY_lifespan]]
+- 22 edges to [[_COMMUNITY_SSHProxy]]
+- 22 edges to [[_COMMUNITY_TrustManager]]
+- 21 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 21 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 20 edges to [[_COMMUNITY_test_config_hot_reload.py]]
+- 18 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 14 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 12 edges to [[_COMMUNITY_test_dashboard.py]]
+- 11 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 11 edges to [[_COMMUNITY_MCPPolicyEngine]]
+- 10 edges to [[_COMMUNITY_ApprovalRequest]]
+- 10 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 10 edges to [[_COMMUNITY_middleware.py]]
+- 9 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 9 edges to [[_COMMUNITY_MiddlewareManager]]
+- 8 edges to [[_COMMUNITY_dot-submit]]
+- 8 edges to [[_COMMUNITY_run]]
+- 8 edges to [[_COMMUNITY_BotConfig]]
+- 8 edges to [[_COMMUNITY_test_edge_service_routes.py]]
+- 8 edges to [[_COMMUNITY_test_sanitizer.py]]
+- 8 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 8 edges to [[_COMMUNITY_test_security_audit.py]]
+- 8 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 8 edges to [[_COMMUNITY_ContextGuard]]
+- 8 edges to [[_COMMUNITY_SSHResult]]
+- 8 edges to [[_COMMUNITY_asyncio_9]]
+- 7 edges to [[_COMMUNITY_dot-sanitize_tool_result]]
+- 6 edges to [[_COMMUNITY_PipelineResult]]
+- 6 edges to [[_COMMUNITY_EncryptedStore]]
+- 6 edges to [[_COMMUNITY_asyncio_1]]
+- 6 edges to [[_COMMUNITY_HTTPForwarder]]
+- 6 edges to [[_COMMUNITY_app]]
+- 5 edges to [[_COMMUNITY_TeamsConfig]]
+- 5 edges to [[_COMMUNITY_TestConfigValidation]]
+- 5 edges to [[_COMMUNITY_UserSessionManager]]
+- 5 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
+- 5 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
+- 5 edges to [[_COMMUNITY_RateLimitGuard]]
+- 4 edges to [[_COMMUNITY_test_ledger.py]]
 - 4 edges to [[_COMMUNITY_EgressFilter]]
-- 4 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
-- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 4 edges to [[_COMMUNITY_TestObservatoryMode]]
+- 4 edges to [[_COMMUNITY_EgressPolicy]]
+- 4 edges to [[_COMMUNITY_AgentRegistry]]
+- 4 edges to [[_COMMUNITY_socrouter.py]]
+- 4 edges to [[_COMMUNITY_RuntimeConfig]]
+- 4 edges to [[_COMMUNITY_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY__write]]
+- 3 edges to [[_COMMUNITY_test_middleware_coverage.py]]
+- 3 edges to [[_COMMUNITY__make_sanitizer]]
 - 3 edges to [[_COMMUNITY_make_event]]
-- 3 edges to [[_COMMUNITY_TestOutboundInfoFilter]]
-- 3 edges to [[_COMMUNITY_UserSessionManager]]
-- 3 edges to [[_COMMUNITY_AgentTarget]]
+- 3 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 3 edges to [[_COMMUNITY_TestInboundPIIOwnerExemption]]
+- 3 edges to [[_COMMUNITY_test_observatory_mode.py]]
+- 3 edges to [[_COMMUNITY_SSHWriteResult]]
+- 3 edges to [[_COMMUNITY_ProxyResult]]
+- 3 edges to [[_COMMUNITY__b64]]
+- 3 edges to [[_COMMUNITY_KeyVault]]
+- 3 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 3 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
 - 3 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_PipelineAction]]
-- 3 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 2 edges to [[_COMMUNITY_MiddlewareManager]]
-- 2 edges to [[_COMMUNITY_DelegationPrivilege]]
-- 2 edges to [[_COMMUNITY_ReportStore]]
-- 2 edges to [[_COMMUNITY_CronStateMonitor]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 2 edges to [[_COMMUNITY_dot-connect]]
+- 2 edges to [[_COMMUNITY_test_soc_edge.py]]
+- 2 edges to [[_COMMUNITY_TestPIIDetection]]
+- 2 edges to [[_COMMUNITY_test_docs_accuracy.py]]
 - 2 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_LLMProxy]]
-- 2 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
-- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 2 edges to [[_COMMUNITY_CanaryTripwire]]
-- 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 2 edges to [[_COMMUNITY_OutputSchemaEnforcer]]
-- 2 edges to [[_COMMUNITY_GroupRegistry]]
-- 2 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 2 edges to [[_COMMUNITY_AlertTelegramRelay]]
-- 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
-- 2 edges to [[_COMMUNITY_AlertDispatcher]]
-- 2 edges to [[_COMMUNITY_AuditStore]]
-- 2 edges to [[_COMMUNITY_DriftDetector]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 2 edges to [[_COMMUNITY_DNSBlocklist]]
-- 2 edges to [[_COMMUNITY_NetworkValidator]]
-- 2 edges to [[_COMMUNITY_EgressTelegramNotifier]]
-- 2 edges to [[_COMMUNITY_HeuristicClassifier]]
-- 2 edges to [[_COMMUNITY_DifferentialPIIDetector]]
-- 2 edges to [[_COMMUNITY_EnvelopeSigner]]
-- 2 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 2 edges to [[_COMMUNITY_TrustLevel]]
-- 2 edges to [[_COMMUNITY_app]]
-- 2 edges to [[_COMMUNITY_read_secret]]
-- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_run_canary]]
+- 2 edges to [[_COMMUNITY_LogSanitizer]]
+- 2 edges to [[_COMMUNITY_TokenValidator]]
+- 2 edges to [[_COMMUNITY_dot-test_activity_command_renders_entries]]
+- 2 edges to [[_COMMUNITY_TestExecute]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY__make_multipart_body]]
+- 2 edges to [[_COMMUNITY_asyncio_7]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 2 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
+- 2 edges to [[_COMMUNITY_TestReplayBufferOffsetParsing]]
+- 2 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 2 edges to [[_COMMUNITY_load_all_secret_file_values]]
 - 2 edges to [[_COMMUNITY_get_wazuh_summary]]
+- 2 edges to [[_COMMUNITY_test_security_toolchain.py]]
+- 1 edge to [[_COMMUNITY_test_config_validation.py]]
+- 1 edge to [[_COMMUNITY_AuditChain]]
+- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
+- 1 edge to [[_COMMUNITY_TestParseModeStrippedAfterPIIRedaction]]
+- 1 edge to [[_COMMUNITY_TestWebSecurity]]
+- 1 edge to [[_COMMUNITY_EnvelopeSigner]]
+- 1 edge to [[_COMMUNITY_TestDependencySecurity]]
+- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
+- 1 edge to [[_COMMUNITY_TestTelegram400Retry]]
+- 1 edge to [[_COMMUNITY_TestInjectionNewline]]
+- 1 edge to [[_COMMUNITY_dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint]]
+- 1 edge to [[_COMMUNITY_ReportStore]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_TestOwnerMirrorCoalescing]]
+- 1 edge to [[_COMMUNITY_CanaryTripwire]]
+- 1 edge to [[_COMMUNITY_TestDefaultBotId]]
+- 1 edge to [[_COMMUNITY_HeuristicClassifier]]
+- 1 edge to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
+- 1 edge to [[_COMMUNITY_ConfigIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_LLMProxy]]
+- 1 edge to [[_COMMUNITY_OutboundInfoFilter]]
+- 1 edge to [[_COMMUNITY_OutputSchemaEnforcer]]
+- 1 edge to [[_COMMUNITY_GroupRegistry]]
+- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 1 edge to [[_COMMUNITY_dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes]]
+- 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
+- 1 edge to [[_COMMUNITY_AuditStore]]
+- 1 edge to [[_COMMUNITY_dot-_extract_first_egress_target]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
+- 1 edge to [[_COMMUNITY_EgressTelegramNotifier]]
+- 1 edge to [[_COMMUNITY_NetworkValidator]]
+- 1 edge to [[_COMMUNITY_dot-_is_valid_domain_name]]
+- 1 edge to [[_COMMUNITY_DifferentialPIIDetector]]
+- 1 edge to [[_COMMUNITY_FalcoAlertWatcher]]
+- 1 edge to [[_COMMUNITY_TestOutboundScanUnification]]
+- 1 edge to [[_COMMUNITY_DNSBlocklist]]
+- 1 edge to [[_COMMUNITY_TestWebSocketHandshakeAuth]]
+- 1 edge to [[_COMMUNITY_CronStateMonitor]]
+- 1 edge to [[_COMMUNITY_dot-_filter_outbound]]
+- 1 edge to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
+- 1 edge to [[_COMMUNITY_TestWebSearchLog]]
+- 1 edge to [[_COMMUNITY__build_image_targets]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY__resolve_bot_container]]
+- 1 edge to [[_COMMUNITY_socmodels.py]]
 - 1 edge to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_test_cross_bot_trust_ledger.py]]
-- 1 edge to [[_COMMUNITY__t]]
-- 1 edge to [[_COMMUNITY_test_e2e.py]]
-- 1 edge to [[_COMMUNITY_test_main_simple.py]]
-- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
-- 1 edge to [[_COMMUNITY_get_trivy_summary]]
+- 1 edge to [[_COMMUNITY_setup_resource_guard]]
+- 1 edge to [[_COMMUNITY_Any]]
 - 1 edge to [[_COMMUNITY_canvas_proxy.py]]
 - 1 edge to [[_COMMUNITY_test_image_verifier.py]]
+- 1 edge to [[_COMMUNITY_read_secret]]
 - 1 edge to [[_COMMUNITY_test_lifespan_prune.py]]
-- 1 edge to [[_COMMUNITY_parse_trivy_output]]
+- 1 edge to [[_COMMUNITY_Request]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 - 1 edge to [[_COMMUNITY_KillSwitchConfig]]
-- 1 edge to [[_COMMUNITY_prompt_guard.py]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
+- 1 edge to [[_COMMUNITY_outbound_filter.py]]
+- 1 edge to [[_COMMUNITY_parse_trivy_output]]
 - 1 edge to [[_COMMUNITY_test_hermes_forwarder_drops_non_http]]
+- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
 
 ## Top bridge nodes
-- [[lifespan.py]] - degree 137, connects to 76 communities
-- [[lifespan()]] - degree 119, connects to 67 communities
-- [[TestCryptography]] - degree 14, connects to 3 communities
-- [[KeyVault]] - degree 26, connects to 2 communities
-- [[KeyVaultConfig]] - degree 14, connects to 2 communities
+- [[lifespan.py]] - degree 137, connects to 75 communities
+- [[test_telegram_proxy_outbound.py]] - degree 34, connects to 22 communities
+- [[SecurityPipeline]] - degree 83, connects to 21 communities
+- [[ingest_apiconfig.py]] - degree 73, connects to 17 communities
+- [[state.py]] - degree 40, connects to 16 communities

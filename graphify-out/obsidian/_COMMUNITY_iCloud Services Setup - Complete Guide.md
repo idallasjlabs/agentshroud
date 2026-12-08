@@ -8,9 +8,9 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[401 Unauthorized_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[401 Unauthorized]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[403 Forbidden]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Connection timeout_3]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Connection timeout_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Notes folder not found]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Access Notes via IMAP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Challenge]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
@@ -29,7 +29,7 @@ members: 31
 - [[Test CardDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[Test IMAP Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[iCloud Services Setup - Complete Guide]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[✅ Setup Checklist_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[✅ Setup Checklist]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[🎯 Next Steps After Setup]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[📅 iCloud Calendar (CalDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 - [[📝 iCloud Notes]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md

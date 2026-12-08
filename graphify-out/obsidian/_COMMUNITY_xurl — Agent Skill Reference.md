@@ -13,15 +13,15 @@ members: 33
 - [[Common Workflows_2]] - document - skills/openclaw/xurl/SKILL.md
 - [[Direct Messages]] - document - skills/openclaw/xurl/SKILL.md
 - [[Engagement]] - document - skills/openclaw/xurl/SKILL.md
-- [[Error Handling_9]] - document - skills/openclaw/xurl/SKILL.md
+- [[Error Handling_2]] - document - skills/openclaw/xurl/SKILL.md
 - [[Global Flags]] - document - skills/openclaw/xurl/SKILL.md
 - [[Go]] - document - skills/openclaw/xurl/SKILL.md
 - [[Homebrew (macOS)]] - document - skills/openclaw/xurl/SKILL.md
 - [[Installation_2]] - document - skills/openclaw/xurl/SKILL.md
 - [[Media Upload]] - document - skills/openclaw/xurl/SKILL.md
-- [[Notes_7]] - document - skills/openclaw/xurl/SKILL.md
+- [[Notes_8]] - document - skills/openclaw/xurl/SKILL.md
 - [[Other auth methods]] - document - skills/openclaw/xurl/SKILL.md
-- [[Output Format_72]] - document - skills/openclaw/xurl/SKILL.md
+- [[Output Format_62]] - document - skills/openclaw/xurl/SKILL.md
 - [[Post with an image]] - document - skills/openclaw/xurl/SKILL.md
 - [[Posting]] - document - skills/openclaw/xurl/SKILL.md
 - [[Prerequisites_8]] - document - skills/openclaw/xurl/SKILL.md

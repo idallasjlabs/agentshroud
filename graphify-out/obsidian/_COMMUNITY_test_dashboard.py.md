@@ -1,24 +1,35 @@
 ---
 type: community
-members: 91
+members: 160
 ---
 
 # test_dashboard.py
 
-**Members:** 91 nodes
+**Members:** 160 nodes
 
 ## Members
+- [[dot-__init__()_59]] - code - gateway/ingest_api/auth.py
+- [[dot-check()_1]] - code - gateway/ingest_api/auth.py
 - [[dot-test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
 - [[dot-test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
 - [[dot-test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
 - [[dot-test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[Approval system routes. Human approval system endpoints - approve - Submit…]] - rationale - gateway/ingest_api/routes/approval.py
+- [[Approve or reject a pending action Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
+- [[Args max_requests Maximum requests allowed in the time window window_seconds…]] - rationale - gateway/ingest_api/auth.py
+- [[Auth dependency that uses the app state config.]] - rationale - gateway/ingest_api/routes/approval.py
 - [[Auth dependency that uses the app state config._1]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Auth dependency that uses the app state config._2]] - rationale - gateway/ingest_api/routes/health.py
+- [[AuthRequired_1]] - code
 - [[AuthRequired_2]] - code
 - [[Build compact egress dashboard snapshot for websocketAPI clients.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Check if client is within rate limit Args client_id Usually client IP address…]] - rationale - gateway/ingest_api/auth.py
 - [[Consolidated SOC report for dashboardSIEM pull workflows.]] - rationale - gateway/ingest_api/main.py
 - [[Create a short-lived WebSocket-only token.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Create authentication dependency callable This is a synchronous wrapper that…]] - rationale - gateway/ingest_api/auth.py
 - [[Dashboard HTML uses data attributes instead of onclick for approvals]] - rationale - gateway/tests/test_dashboard.py
 - [[Dashboard and collaborator routes. Dashboard and activity monitoring endpoints…]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Factory that returns authentication dependency for FastAPI This allows us to…]] - rationale - gateway/ingest_api/auth.py
 - [[Fallback activity entries when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Fallback activity summary when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[GET dashboard includes Content-Security-Policy header]] - rationale - gateway/tests/test_dashboard.py
@@ -26,19 +37,42 @@ members: 91
 - [[GET dashboard without auth returns 403]] - rationale - gateway/tests/test_dashboard.py
 - [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
 - [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
+- [[Health check endpoint for the AgentShroud Gateway]] - rationale - gateway/ingest_api/routes/health.py
 - [[JSON stats for dashboard]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[List all pending approval requests Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
 - [[Load contributor logs from multiple directories with de-dup by filename.]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Path_17]] - code
+- [[Path_27]] - code
+- [[RateLimiter]] - code - gateway/ingest_api/auth.py
 - [[Request_2]] - code
+- [[Request_3]] - code
+- [[Request_4]] - code
 - [[Resolve contributor log directories (ordered, de-duplicated).]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Return a short-lived WS-only auth token for cookie-authenticated sessions.…]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Return collaborator data from the shared bot workspace volume. Reads…]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
 - [[Serve the dashboard HTML (requires auth via query param or cookie) On first…]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Simple token-bucket rate limiter Limits requests per client IP to prevent…]] - rationale - gateway/ingest_api/auth.py
+- [[Submit an action for human approval Called by agents when attempting sensitive…]] - rationale - gateway/ingest_api/routes/approval.py
+- [[Test auth dependency with invalid auth scheme]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with invalid token]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with missing Authorization header]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with valid token]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter allows requests under limit]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter blocks requests over limit]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter cleans up old requests]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter tracks clients separately]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiting behavior]] - rationale - gateway/tests/test_security.py
+- [[Test that token verification uses constant-time comparison]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with invalid token]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with valid token]] - rationale - gateway/tests/test_auth.py
 - [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
 - [[Tests for Dashboard endpoints and WebSocket activity feed]] - rationale - gateway/tests/test_dashboard.py
+- [[Tests for authentication and rate limiting]] - rationale - gateway/tests/test_auth.py
 - [[Validate a WebSocket token (single-use, time-limited).]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
+- [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
+- [[Verify token using constant-time comparison Uses hmac.compare_digest to prevent…]] - rationale - gateway/ingest_api/auth.py
 - [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
@@ -49,6 +83,7 @@ members: 91
 - [[WebSocket wsegress should forward auth_ events for SOC visibility.]] - rationale - gateway/tests/test_dashboard.py
 - [[WebSocket wsegress should forward privacy_ events.]] - rationale - gateway/tests/test_dashboard.py
 - [[WebSocket wsegress should forward scanner_result events.]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket endpoint for real-time approval notifications Protocol 1. Client…]] - rationale - gateway/ingest_api/routes/approval.py
 - [[WebSocket for real-time activity feed]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[WebSocket stream specialized for egresssecurity dashboard updates.]] - rationale - gateway/ingest_api/routes/dashboard.py
 - [[_build_activity_entries_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
@@ -60,37 +95,69 @@ members: 91
 - [[_parse_collaborator_log_dirs()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[_validate_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[activity_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[asyncio_18]] - code
+- [[approval.py]] - code - gateway/ingest_api/routes/approval.py
+- [[approval_websocket()]] - code - gateway/ingest_api/routes/approval.py
+- [[asyncio_25]] - code
+- [[asyncio_26]] - code
+- [[auth_check()]] - code - gateway/ingest_api/auth.py
+- [[auth_dep()]] - code - gateway/ingest_api/routes/approval.py
 - [[auth_dep()_1]] - code - gateway/ingest_api/routes/dashboard.py
+- [[auth_dep()_2]] - code - gateway/ingest_api/routes/health.py
+- [[create_auth_dependency()]] - code - gateway/ingest_api/auth.py
 - [[dashboard.py]] - code - gateway/ingest_api/routes/dashboard.py
 - [[dashboard_stats()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[dashboard_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[decide_approval()]] - code - gateway/ingest_api/routes/approval.py
+- [[dependency()]] - code - gateway/ingest_api/auth.py
 - [[egress_websocket()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[event_bus.py]] - code - gateway/ingest_api/event_bus.py
 - [[get_3]] - code
+- [[get_4]] - code
+- [[get_auth_dependency()]] - code - gateway/ingest_api/auth.py
 - [[get_collaborators()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[get_emergency_status()]] - code - gateway/tests/test_dashboard.py
 - [[get_log()]] - code - gateway/tests/test_dashboard.py
 - [[get_pending_requests()]] - code - gateway/tests/test_dashboard.py
 - [[get_stats()]] - code - gateway/tests/test_dashboard.py
+- [[health.py]] - code - gateway/ingest_api/routes/health.py
+- [[ingest_apiauth.py]] - code - gateway/ingest_api/auth.py
+- [[list_pending_approvals()]] - code - gateway/ingest_api/routes/approval.py
 - [[on_event()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[on_event()_1]] - code - gateway/ingest_api/routes/dashboard.py
+- [[post_1]] - code
 - [[serve_dashboard()]] - code - gateway/ingest_api/routes/dashboard.py
 - [[soc_report()]] - code - gateway/ingest_api/main.py
+- [[submit_approval_request()]] - code - gateway/ingest_api/routes/approval.py
+- [[test_auth.py]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_invalid_scheme()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_invalid_token()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_missing_header()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_valid_token()]] - code - gateway/tests/test_auth.py
 - [[test_build_activity_entries_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
 - [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - code - gateway/tests/test_dashboard.py
 - [[test_build_activity_summary_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
 - [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - code - gateway/tests/test_dashboard.py
 - [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - code - gateway/tests/test_dashboard.py
 - [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - code - gateway/tests/test_dashboard.py
+- [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
 - [[test_dashboard.py]] - code - gateway/tests/test_dashboard.py
 - [[test_dashboard_has_csp_header()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_requires_auth()_1]] - code - gateway/tests/test_dashboard.py
 - [[test_dashboard_serves_html()]] - code - gateway/tests/test_dashboard.py
 - [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
 - [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
 - [[test_dashboard_xss_prevention()]] - code - gateway/tests/test_dashboard.py
 - [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - code - gateway/tests/test_dashboard.py
 - [[test_parse_collaborator_log_dirs_dedupes_and_preserves_order()]] - code - gateway/tests/test_dashboard.py
+- [[test_rate_limiter()]] - code - gateway/tests/test_security.py
+- [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_separate_clients()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_window_cleanup()]] - code - gateway/tests/test_auth.py
+- [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
+- [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
 - [[test_ws_activity_connects()]] - code - gateway/tests/test_dashboard.py
 - [[test_ws_activity_receives_events()]] - code - gateway/tests/test_dashboard.py
 - [[test_ws_activity_requires_auth()]] - code - gateway/tests/test_dashboard.py
@@ -98,7 +165,9 @@ members: 91
 - [[test_ws_egress_receives_auth_event()]] - code - gateway/tests/test_dashboard.py
 - [[test_ws_egress_receives_privacy_event()]] - code - gateway/tests/test_dashboard.py
 - [[test_ws_egress_receives_scanner_event()]] - code - gateway/tests/test_dashboard.py
-- [[websocket_2]] - code
+- [[verify_token()]] - code - gateway/ingest_api/auth.py
+- [[websocket_3]] - code
+- [[websocket_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -108,19 +177,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 12 edges to [[_COMMUNITY_make_event]]
+- 23 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 16 edges to [[_COMMUNITY_make_event]]
+- 13 edges to [[_COMMUNITY_AgentTarget]]
+- 12 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_app]]
 - 4 edges to [[_COMMUNITY_socrouter.py]]
-- 3 edges to [[_COMMUNITY_SSHProxy]]
-- 2 edges to [[_COMMUNITY_app]]
+- 3 edges to [[_COMMUNITY__wrap_response]]
+- 3 edges to [[_COMMUNITY_dot-test_collaborator_rate_limit_notice_is_sent_for_each_limited_message]]
+- 3 edges to [[_COMMUNITY_StatusResponse]]
+- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 2 edges to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
+- 2 edges to [[_COMMUNITY_ApprovalRequest]]
 - 2 edges to [[_COMMUNITY_TestWebSocketHandshakeAuth]]
+- 2 edges to [[_COMMUNITY_test_soc_edge.py]]
+- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
+- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 1 edge to [[_COMMUNITY_get_engine]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
+- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
-- [[dashboard.py]] - degree 26, connects to 6 communities
-- [[test_dashboard.py]] - degree 36, connects to 4 communities
-- [[_create_ws_token()]] - degree 15, connects to 2 communities
-- [[_build_egress_live_snapshot()]] - degree 11, connects to 2 communities
-- [[soc_report()]] - degree 10, connects to 2 communities
+- [[event_bus.py]] - degree 18, connects to 10 communities
+- [[RateLimiter]] - degree 25, connects to 9 communities
+- [[approval.py]] - degree 18, connects to 6 communities
+- [[health.py]] - degree 13, connects to 6 communities
+- [[dashboard.py]] - degree 26, connects to 5 communities

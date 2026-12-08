@@ -8,13 +8,14 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
+- [[dot-_load_custom_patterns()]] - code - gateway/security/tool_chain_analyzer.py
 - [[A detected suspicious chain.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
 - [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
-- [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Enum_41]] - code
+- [[Enum_35]] - code
 - [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Load custom patterns from configuration.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
 - [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
@@ -22,8 +23,7 @@ members: 18
 - [[RiskLevel_6]] - code - gateway/security/tool_chain_analyzer.py
 - [[Tests for Tool Chain Analyzer module.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Tool Chain Analysis for AgentShroud Gateway Analyzes sequences of tool calls to…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[str_25]] - code
+- [[str_21]] - code
 - [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[tool_chain_analyzer.py]] - code - gateway/security/tool_chain_analyzer.py
 
@@ -35,19 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 5 edges to [[_COMMUNITY_dot-analyze_tool_call]]
+- 7 edges to [[_COMMUNITY_dot-analyze_tool_call]]
+- 6 edges to [[_COMMUNITY_ToolChainAnalyzer]]
 - 4 edges to [[_COMMUNITY_TestToolChainAnalyzer]]
-- 3 edges to [[_COMMUNITY_ChainPattern]]
+- 3 edges to [[_COMMUNITY_Any_1]]
 - 2 edges to [[_COMMUNITY_TestParamSanitization]]
 - 2 edges to [[_COMMUNITY_TestReversibilityScoring]]
-- 2 edges to [[_COMMUNITY_Any_1]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
-- [[tool_chain_analyzer.py]] - degree 14, connects to 5 communities
+- [[tool_chain_analyzer.py]] - degree 14, connects to 4 communities
 - [[test_tool_chain_analyzer.py]] - degree 14, connects to 4 communities
-- [[ChainAction]] - degree 7, connects to 2 communities
+- [[dot-_load_custom_patterns()]] - degree 6, connects to 3 communities
 - [[ChainMatch]] - degree 7, connects to 2 communities
-- [[RiskLevel_6]] - degree 7, connects to 2 communities
+- [[ParamScanResult]] - degree 5, connects to 2 communities

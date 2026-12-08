@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[log()_6]] - code - docker/wazuh/services.d/wazuh-watchdog/run
+- [[log()_4]] - code - docker/wazuh/services.d/wazuh-watchdog/run
 - [[missing()]] - code - docker/wazuh/services.d/wazuh-watchdog/run
 - [[restart()_1]] - code - docker/wazuh/services.d/wazuh-watchdog/run
 - [[run_1]] - code - docker/wazuh/services.d/wazuh-watchdog/run

@@ -8,12 +8,12 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Path_49]] - code
+- [[Path_12]] - code
 - [[Return (default_size, default_quality) for the given model.]] - rationale - skills/openclaw/openai-image-gen/scripts/gen.py
 - [[default_out_dir()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
 - [[gen.py]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
 - [[get_model_defaults()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[main()_21]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
+- [[main()_7]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
 - [[pick_prompts()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
 - [[request_images()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
 - [[slugify()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py

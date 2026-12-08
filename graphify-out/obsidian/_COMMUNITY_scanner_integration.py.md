@@ -1,11 +1,11 @@
 ---
 type: community
-members: 95
+members: 97
 ---
 
 # scanner_integration.py
 
-**Members:** 95 nodes
+**Members:** 97 nodes
 
 ## Members
 - [[dot-_all_not_run_patches()]] - code - gateway/tests/test_scanner_integration.py
@@ -59,6 +59,7 @@ members: 95
 - [[Score domain 26 Agent Identity & NHI (0-5). OWASP ASI-09, NIST AI Agent…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 27 Memory Integrity (0-5). OWASP ASI-08, MITRE ATLAS.…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 28 Inter-Agent Trust & Orchestration Security (0-5). OWASP…]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 29 AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 30 AI Observability & Audit Trail (0-5). NIST AI RMF MEASURE, IEC…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 31 Human-in-the-Loop Controls (0-5). NIST AI RMF MANAGE, ISO…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 32 Rogue Agent Containment & Killswitch (0-5). OWASP ASI-03, CSA…]] - rationale - gateway/security/scanner_integration.py
@@ -80,6 +81,7 @@ members: 95
 - [[_score_access_control_authorization()]] - code - gateway/security/scanner_integration.py
 - [[_score_agent_behavior_integrity()]] - code - gateway/security/scanner_integration.py
 - [[_score_agent_identity_nhi()]] - code - gateway/security/scanner_integration.py
+- [[_score_ai_model_supply_chain()]] - code - gateway/security/scanner_integration.py
 - [[_score_ai_observability()]] - code - gateway/security/scanner_integration.py
 - [[_score_container_runtime_isolation()]] - code - gateway/security/scanner_integration.py
 - [[_score_data_confidentiality_encryption()]] - code - gateway/security/scanner_integration.py
@@ -101,7 +103,7 @@ members: 95
 - [[_score_tool_use_safety()]] - code - gateway/security/scanner_integration.py
 - [[_security_scan_sh_text()]] - code - gateway/security/scanner_integration.py
 - [[compute_scorecard()]] - code - gateway/security/scanner_integration.py
-- [[connect()_3]] - code - gateway/security/scanner_integration.py
+- [[connect()_5]] - code - gateway/security/scanner_integration.py
 - [[scanner_integration.py]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
@@ -112,25 +114,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_test_scanner_integration.py]]
-- 11 edges to [[_COMMUNITY_Any]]
+- 30 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 15 edges to [[_COMMUNITY_Any]]
 - 8 edges to [[_COMMUNITY_get_wazuh_summary]]
-- 6 edges to [[_COMMUNITY_get_trivy_summary]]
-- 5 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 7 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
 - 3 edges to [[_COMMUNITY_get_sbom]]
-- 2 edges to [[_COMMUNITY_socrouter.py]]
-- 2 edges to [[_COMMUNITY_FalcoAlertWatcher]]
+- 2 edges to [[_COMMUNITY_test_security_toolchain.py]]
 - 2 edges to [[_COMMUNITY__score_secure_development]]
 - 2 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 2 edges to [[_COMMUNITY_socrouter.py]]
+- 1 edge to [[_COMMUNITY_test_clamav_pipeline.py]]
 - 1 edge to [[_COMMUNITY_parse_trivy_output]]
-- 1 edge to [[_COMMUNITY_PipelineAction]]
-- 1 edge to [[_COMMUNITY_get_trivy_image_summaries]]
 - 1 edge to [[_COMMUNITY_test_scorecard_scoring.py]]
 - 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 71, connects to 14 communities
-- [[compute_scorecard()]] - degree 61, connects to 8 communities
+- [[scanner_integration.py]] - degree 71, connects to 12 communities
+- [[compute_scorecard()]] - degree 61, connects to 7 communities
+- [[_score_ai_model_supply_chain()]] - degree 5, connects to 2 communities
 - [[_app_state_has()]] - degree 23, connects to 1 community
 - [[TestComputeScorecard_1]] - degree 21, connects to 1 community
-- [[dot-_all_not_run_patches()]] - degree 18, connects to 1 community

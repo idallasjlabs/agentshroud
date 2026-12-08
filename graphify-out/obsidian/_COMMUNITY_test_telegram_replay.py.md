@@ -8,15 +8,15 @@ members: 46
 **Members:** 46 nodes
 
 ## Members
-- [[dot-__init__()_44]] - code - gateway/proxy/telegram_replay.py
+- [[dot-__init__()_21]] - code - gateway/proxy/telegram_replay.py
 - [[dot-_conn_ok()]] - code - gateway/proxy/telegram_replay.py
-- [[dot-_init_db()]] - code - gateway/proxy/telegram_replay.py
+- [[dot-_init_db()_1]] - code - gateway/proxy/telegram_replay.py
 - [[dot-cleanup_if_due()]] - code - gateway/proxy/telegram_replay.py
-- [[dot-close()_1]] - code - gateway/proxy/telegram_replay.py
+- [[dot-close()_2]] - code - gateway/proxy/telegram_replay.py
 - [[dot-mark_delivered()]] - code - gateway/proxy/telegram_replay.py
 - [[dot-pull_undelivered()]] - code - gateway/proxy/telegram_replay.py
 - [[dot-record_inbound()]] - code - gateway/proxy/telegram_replay.py
-- [[Any_20]] - code
+- [[Any_7]] - code
 - [[Close the SQLite connection (idempotent).]] - rationale - gateway/proxy/telegram_replay.py
 - [[Exception during cleanup execute must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
 - [[Exception during execute in mark_delivered must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
@@ -33,7 +33,7 @@ members: 46
 - [[_cleanup_call_count_for_next_cleanup()]] - code - gateway/tests/test_telegram_replay.py
 - [[_update()]] - code - gateway/tests/test_telegram_replay.py
 - [[buf()]] - code - gateway/tests/test_telegram_replay.py
-- [[fixture_34]] - code
+- [[fixture_26]] - code
 - [[telegram_replay.py]] - code - gateway/proxy/telegram_replay.py
 - [[test_cleanup_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
 - [[test_cleanup_drops_old_rows()]] - code - gateway/tests/test_telegram_replay.py
