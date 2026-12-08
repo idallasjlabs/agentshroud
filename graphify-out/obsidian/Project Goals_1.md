@@ -1,17 +1,17 @@
 ---
-source_file: "docker/bots/openclaw/config/workspace/PUBLIC-INFO.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 1371"
-location: "L42"
+community: "AgentShroud Security Architecture"
+location: "L508"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1371
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Project Goals
 
 ## Connections
-- [[AgentShroud — Collaborator Knowledge Base]] - `contains` [EXTRACTED]
+- [[For Open-Source Contributors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1371
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 207"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/test_soc_edgepy
 ---
 
 # Protocol
 
 ## Connections
-- [[SmtpLike]] - `inherits` [EXTRACTED]
+- [[Facade]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

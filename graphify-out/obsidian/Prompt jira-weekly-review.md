@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/jira-weekly-review.txt"
 type: "document"
-community: "Community 739"
+community: "Prompt: Hermes Competitive Intelligence Email (AM/PM)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_739
+  - community/Prompt_Hermes_Competitive_Intelligence_Email_AM/PM
 ---
 
 # Prompt: jira-weekly-review
@@ -16,4 +16,4 @@ tags:
 - [[No execute_code  python3 -c  pip install in Cron Mode]] - `implements` [EXTRACTED]
 - [[jira_weekly_review.py Pre-Committed Posting Script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_739
+#graphify/document #graphify/EXTRACTED #community/Prompt_Hermes_Competitive_Intelligence_Email_AM/PM

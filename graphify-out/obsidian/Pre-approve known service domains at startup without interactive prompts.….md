@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "Community 359"
+community: "EgressApprovalQueue"
 location: "L205"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_359
+  - community/EgressApprovalQueue
 ---
 
 # Pre-approve known service domains at startup without interactive prompts.…
 
 ## Connections
-- [[.preload_permanent_rules()]] - `rationale_for` [EXTRACTED]
+- [[dot-preload_permanent_rules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_359
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

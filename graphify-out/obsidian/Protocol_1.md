@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 3"
+community: "GatewayEmailService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/GatewayEmailService
 ---
 
 # Protocol
 
 ## Connections
-- [[Facade]] - `inherits` [EXTRACTED]
+- [[SmtpLike]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

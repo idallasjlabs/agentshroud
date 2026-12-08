@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 390"
+community: "._looks_like_safe_collaborator_info_query"
 location: "L7572"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_390
+  - community/_looks_like_safe_collaborator_info_query
 ---
 
 # Probes containing 'how does' should be caught by…
 
 ## Connections
-- [[.test_how_does_routes_to_local_handler()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_how_does_routes_to_local_handler()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_390
+#graphify/rationale #graphify/EXTRACTED #community/_looks_like_safe_collaborator_info_query

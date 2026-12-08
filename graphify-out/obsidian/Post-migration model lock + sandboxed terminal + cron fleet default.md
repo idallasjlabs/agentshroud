@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/start.sh"
 type: "rationale"
-community: "Community 257"
+community: "start.sh"
 location: "L365-L445"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_257
+  - community/startsh
 ---
 
 # Post-migration model lock + sandboxed terminal + cron fleet default
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[start.sh]] - `implements` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_257
+#graphify/rationale #graphify/EXTRACTED #community/startsh

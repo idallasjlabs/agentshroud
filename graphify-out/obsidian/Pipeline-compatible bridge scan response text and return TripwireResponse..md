@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "rationale"
-community: "Community 175"
+community: "CanaryTripwire"
 location: "L128"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/CanaryTripwire
 ---
 
 # Pipeline-compatible bridge: scan response text and return TripwireResponse.
 
 ## Connections
-- [[.scan_response()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-scan_response()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_175
+#graphify/rationale #graphify/EXTRACTED #community/CanaryTripwire

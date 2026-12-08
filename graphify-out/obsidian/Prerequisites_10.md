@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/HERMES_SETUP.md"
+source_file: ".llm_settings/docs/AWS_AGENT_README.md"
 type: "document"
-community: "Community 555"
-location: "L46"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_555
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Prerequisites
 
 ## Connections
-- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
+- [[Installation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_555
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Community 13"
+community: "TeamsConfig"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/TeamsConfig
 ---
 
 # ProjectConfig
 
 ## Connections
-- [[.get_user_projects()]] - `references` [EXTRACTED]
-- [[.matches_topic()]] - `method` [EXTRACTED]
-- [[.normalise_topics()]] - `method` [EXTRACTED]
+- [[dot-get_user_projects()]] - `references` [EXTRACTED]
+- [[dot-matches_topic()]] - `method` [EXTRACTED]
+- [[dot-normalise_topics()]] - `method` [EXTRACTED]
 - [[A project defines a scoped focus area for a team.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_1]] - `inherits` [EXTRACTED]
+- [[BaseModel_4]] - `inherits` [EXTRACTED]
 - [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[project()]] - `uses` [INFERRED]
-- [[teams()_2]] - `uses` [INFERRED]
+- [[teams()_1]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

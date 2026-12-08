@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 400"
+community: "TestFabricatedSecurityNotice"
 location: "L555"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_400
+  - community/TestFabricatedSecurityNotice
 ---
 
 # Possessive form: AGENTSHROUD's behavioral analysis flagging.
 
 ## Connections
-- [[.test_possessive_flagging()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_possessive_flagging()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_400
+#graphify/rationale #graphify/EXTRACTED #community/TestFabricatedSecurityNotice

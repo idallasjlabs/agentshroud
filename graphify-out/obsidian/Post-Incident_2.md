@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-production.md"
+source_file: ".cursor/agents/i-production.md"
 type: "document"
-community: "Community 766"
-location: "L132"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_766
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Post-Incident
@@ -17,4 +17,4 @@ tags:
 - [[Post-Mortem Template_2]] - `contains` [EXTRACTED]
 - [[Skill Incident Response (INCIDENT)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_766
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

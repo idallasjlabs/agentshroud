@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "Community 2739"
+community: "Privacy Policy Enforcement Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2739
+  - community/Privacy_Policy_Enforcement_Tests
 ---
 
 # Privacy Policy Enforcement Tests
 
-#graphify/code #graphify/EXTRACTED #community/Community_2739
+#graphify/code #graphify/EXTRACTED #community/Privacy_Policy_Enforcement_Tests
