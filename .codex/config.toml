@@ -3,16 +3,6 @@
 # NOTE: single-table [mcp_servers.X] form — codex >= 0.154 rejects the
 # array-of-tables [[mcp_servers.X]] form ("invalid type: map, expected a string").
 
-[mcp_servers.github]
-command = ".llm_settings/mcp-servers/github/default/github-mcp-wrapper.sh"
-args = []
-
-[mcp_servers.github-idallasj]
-command = ".llm_settings/mcp-servers/github/idallasj/github-mcp-wrapper.sh"
-args = []
-timeout = 60000
-trust = false
-
 [mcp_servers.github-agentshroud]
 command = ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh"
 args = []
@@ -21,12 +11,6 @@ trust = false
 
 [mcp_servers.atlassian-agentshroud]
 command = ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh"
-args = []
-timeout = 1800000
-trust = false
-
-[mcp_servers.atlassian-idallasj]
-command = ".llm_settings/mcp-servers/atlassian/idallasj/mcp-atlassian.sh"
 args = []
 timeout = 1800000
 trust = false
