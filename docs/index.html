@@ -594,8 +594,8 @@ idf.py -p /dev/cu.usbmodem* flash
   <div class="container">
     <div class="section-label">CVE Registry</div>
     <!-- CVE_HEADING_START -->
-    <h2>891 OpenClaw CVEs — all mitigated</h2>
-    <p class="section-sub">All CVEs disclosed in OpenClaw (January–September 2026) are documented and tracked by AgentShroud’s defense-in-depth architecture.</p>
+    <h2>892 OpenClaw CVEs — all mitigated</h2>
+    <p class="section-sub">All CVEs disclosed in OpenClaw (January–November 2026) are documented and tracked by AgentShroud’s defense-in-depth architecture.</p>
     <!-- CVE_HEADING_END -->
     <!-- CVE_TABLE_START -->
     <style>
@@ -892,6 +892,12 @@ idf.py -p /dev/cu.usbmodem* flash
           <td class="cve-id"><a href="https://github.com/advisories/GHSA-wwx7-573h-pqwc" target="_blank" rel="noopener">ASH-OCLAW-887</a></td>
           <td class="badge-high">8.8 HIGH</td>
           <td>MCP configuration changes could omit owner authorization</td>
+          <td class="badge-ok">✓ Mitigated</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-pw3x-g8v8-fvj2" target="_blank" rel="noopener">ASH-OCLAW-892</a></td>
+          <td class="badge-high">8.8 HIGH</td>
+          <td>OpenClaw delegation could skip approval for restricted agents</td>
           <td class="badge-ok">✓ Mitigated</td>
         </tr>
         <tr>
@@ -6021,8 +6027,8 @@ idf.py -p /dev/cu.usbmodem* flash
   <div class="container">
     <div class="section-label">CVE Registry — Hermes Agent</div>
     <!-- HERMES_CVE_HEADING_START -->
-    <h2>14 Hermes Agent CVEs — 13 mitigated, 1 partial</h2>
-    <p class="section-sub">All CVEs disclosed in Hermes Agent (March–July 2026) are documented and tracked by AgentShroud’s defense-in-depth architecture.</p>
+    <h2>17 Hermes Agent CVEs — 16 mitigated, 1 partial</h2>
+    <p class="section-sub">All CVEs disclosed in Hermes Agent (March–December 2026) are documented and tracked by AgentShroud’s defense-in-depth architecture.</p>
     <!-- HERMES_CVE_HEADING_END -->
     <!-- HERMES_CVE_TABLE_START -->
     <style>
@@ -6073,6 +6079,24 @@ idf.py -p /dev/cu.usbmodem* flash
           <td class="cve-id"><a href="https://github.com/advisories/GHSA-4x4j-2g7c-83w6" target="_blank" rel="noopener">ASH-HERMES-013</a></td>
           <td class="badge-high">7.8 HIGH</td>
           <td>Dependency CVE: Pillow OS command injection via Image.show() on Windows</td>
+          <td class="badge-ok">✓ Mitigated</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-p22p-9ph6-gmrh" target="_blank" rel="noopener">ASH-HERMES-015</a></td>
+          <td class="badge-high">7.8 HIGH</td>
+          <td>Bot Desktop screen env file from the terminal backend sets arbitrary environment variables</td>
+          <td class="badge-ok">✓ Mitigated</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-8hwc-9vw4-p6q9" target="_blank" rel="noopener">ASH-HERMES-016</a></td>
+          <td class="badge-high">7.2 HIGH</td>
+          <td>Messaging gateway: any allowed chat user could run host shell commands through /goal gate </td>
+          <td class="badge-ok">✓ Mitigated</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-rfch-f32v-386j" target="_blank" rel="noopener">ASH-HERMES-017</a></td>
+          <td class="badge-med">6.7 MEDIUM</td>
+          <td>Plugin enable-gate bypass: a plugin installed with `--no-enable` executes by self-declarin</td>
           <td class="badge-ok">✓ Mitigated</td>
         </tr>
         <tr>
