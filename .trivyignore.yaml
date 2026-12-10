@@ -30,9 +30,11 @@ vulnerabilities:
       true; #479, gateway/tests/test_xml_dtd_control.py 15 passed 2026-11-10), so
       the trigger never reaches any proxied agent's parser whatever its libxml2.
       Residual: the control covers XML fetched through the web proxy, not XML
-      arriving by other channels (attachments, tool results). Short-dated so the
-      Debian fix is re-checked monthly; drop the entry once trixie ships one.
-    expiredAt: 2026-12-10
+      arriving by other channels (attachments, tool results). Owner extended
+      2026-12-10 -> 2026-12-24: tracker re-checked 2026-12-10, trixie still
+      vulnerable (no-dsa, minor), fixed only in forky/sid. Short-dated so the
+      Debian fix is re-checked; drop the entry once trixie ships one.
+    expiredAt: 2026-12-24
 
   - id: CVE-2026-60002
     statement: >-
