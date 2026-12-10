@@ -9017,6 +9017,122 @@ class TestGroupMentionFilter:
         assert ("openclaw", -888) not in proxy._group_response_eligible
 
 
+class TestGroupCollaboratorCommandBlock:
+    """Collaborator commands are blocked in groups, not only in DMs.
+
+    Groups forward every message for context. That path used to skip the
+    owner-only command check, and OpenClaw accepts commands from any sender
+    the gateway lets through, so the gateway check is the only barrier.
+    """
+
+    OWNER = "8096968754"
+    COLLAB = "8506022825"
+    GROUP = -1001234567890
+
+    def _make_proxy(self, monkeypatch) -> tuple[TelegramAPIProxy, list, list]:
+        from gateway.ingest_api import state as state_module
+
+        quarantine: list = []
+        notices: list = []
+        monkeypatch.setattr(
+            state_module, "app_state", SimpleNamespace(blocked_message_quarantine=quarantine)
+        )
+        proxy = TelegramAPIProxy()
+        proxy._rbac = FakeRBAC(owner_id=self.OWNER, collaborators=[self.COLLAB])
+        proxy._bot_token = ""
+        proxy._bot_username = "testbot"
+        proxy._bot_usernames = {"openclaw": "testbot", "hermes": "otherbot"}
+        proxy._group_mention_only = True
+
+        async def fake_notify(chat_id, command):
+            notices.append(command)
+
+        monkeypatch.setattr(proxy, "_notify_collaborator_command_blocked", fake_notify)
+        return proxy, quarantine, notices
+
+    async def _send(self, proxy, text, user_id=None, entities=None, message_id=1):
+        update = _make_group_update(
+            text, user_id=user_id or self.COLLAB, chat_id=self.GROUP, entities=entities
+        )
+        update["message"]["message_id"] = message_id
+        return (await proxy._filter_inbound_updates(_wrap_response(update)))["result"]
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize(
+        "text",
+        [
+            "/exec id",
+            "/exec@testbot id",
+            "/goal gate add id",
+            "/unknown",
+            "@testbot /exec id",
+            "@testbot @otherbot /goal gate add id",
+            "please summarise this /elevated full",
+            "please summarise this /exec:host=gateway",
+            "first line\n/exec id",
+        ],
+    )
+    async def test_command_is_dropped_and_quarantined(self, monkeypatch, text):
+        proxy, quarantine, _ = self._make_proxy(monkeypatch)
+        assert await self._send(proxy, text) == []
+        assert len(quarantine) == 1
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize(
+        "text",
+        [
+            "hello everyone",
+            "@testbot can you help?",
+            "the socket is under /run/secrets on that host",
+            "use and/or here, 1/2 done",
+        ],
+    )
+    async def test_ordinary_message_is_still_forwarded(self, monkeypatch, text):
+        proxy, quarantine, _ = self._make_proxy(monkeypatch)
+        assert len(await self._send(proxy, text)) == 1
+        assert quarantine == []
+
+    @pytest.mark.asyncio
+    async def test_owner_command_is_still_forwarded(self, monkeypatch):
+        proxy, quarantine, _ = self._make_proxy(monkeypatch)
+        assert len(await self._send(proxy, "/exec id", user_id=self.OWNER)) == 1
+        assert quarantine == []
+
+    @pytest.mark.asyncio
+    async def test_command_for_the_other_bot_is_dropped_without_a_strike(self, monkeypatch):
+        """The addressed bot's own poll records it; counting twice would speed up lockdown."""
+        proxy, quarantine, notices = self._make_proxy(monkeypatch)
+        assert await self._send(proxy, "/exec@otherbot id") == []
+        assert quarantine == []
+        assert notices == []
+
+    @pytest.mark.asyncio
+    async def test_same_message_polled_by_both_bots_counts_once(self, monkeypatch):
+        from gateway.proxy.telegram_proxy import _inbound_bot_id
+
+        proxy, quarantine, _ = self._make_proxy(monkeypatch)
+        for bot_id in ("openclaw", "hermes"):
+            token = _inbound_bot_id.set(bot_id)
+            try:
+                assert await self._send(proxy, "/exec id", message_id=77) == []
+            finally:
+                _inbound_bot_id.reset(token)
+        assert len(quarantine) == 1
+
+    @pytest.mark.asyncio
+    async def test_group_notice_only_when_the_bot_is_addressed(self, monkeypatch):
+        proxy, _, notices = self._make_proxy(monkeypatch)
+        await self._send(proxy, "/exec id", message_id=1)
+        assert notices == []
+        await self._send(
+            proxy,
+            "/exec@testbot id",
+            entities=[{"type": "bot_command", "offset": 0, "length": 13}],
+            message_id=2,
+        )
+        assert len(notices) == 1
+
+
 class TestPerBotGroupMentionFilter:
     """Per-bot eligibility — each bot in a shared group tracks mention state independently.
 

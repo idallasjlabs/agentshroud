@@ -275,6 +275,27 @@ _COLLABORATOR_ALLOWED_SLASH_COMMANDS = {
     "/setname",
 }
 
+# Privileged commands OpenClaw also honours in the middle of a message. They are
+# blocked anywhere in a collaborator's group message, not only as the first word.
+_COLLABORATOR_BLOCKED_INLINE_COMMANDS = _COLLABORATOR_BLOCKED_COMMANDS | {
+    "/acp",
+    "/allowlist",
+    "/approve",
+    "/bash",
+    "/debug",
+    "/elev",
+    "/elevated",
+    "/goal",
+    "/mcp",
+    "/plugin",
+    "/plugins",
+}
+# "/cmd", "/cmd@bot" or "/cmd:arg" as its own word; "/run/secrets" is a path, not a command.
+_INLINE_COMMAND_RE = re.compile(
+    r"(?<!\S)(/[a-z][a-z0-9_-]*)(?:@([a-z0-9_]+))?(?=[\s:=,.;!?]|$)", re.I
+)
+_LEADING_MENTIONS_RE = re.compile(r"^(?:\s*@[a-z0-9_]+[,:]?)+\s*", re.I)
+
 # Presence probe: short trigger phrases that make both bots send a liveness ack
 # in group chats without an @mention.  Exact-match only (not prefix) so genuine
 # requests that *start* with these words still reach the LLM on the normal path.
@@ -649,6 +670,24 @@ class TelegramAPIProxy:
         Returns an empty string only when neither is configured.
         """
         return self._bot_usernames.get(bot_id) or self._bot_username
+
+    @classmethod
+    def _find_blocked_group_command(cls, text: str) -> tuple[str, str]:
+        """Return (command, target bot username) a collaborator may not send, else ("", "").
+
+        The leading command is deny-by-default, as in DMs. Elsewhere in the text
+        only the known privileged commands count, so ordinary prose still passes.
+        """
+        body = _LEADING_MENTIONS_RE.sub("", text)
+        leading = cls._normalize_command_token(body)
+        if leading.startswith("/") and "/" not in leading[1:]:
+            if leading not in _COLLABORATOR_ALLOWED_SLASH_COMMANDS:
+                match = _INLINE_COMMAND_RE.match(body.strip())
+                return leading, ((match.group(2) or "") if match else "").lower()
+        for match in _INLINE_COMMAND_RE.finditer(body):
+            if match.group(1).lower() in _COLLABORATOR_BLOCKED_INLINE_COMMANDS:
+                return match.group(1).lower(), (match.group(2) or "").lower()
+        return "", ""
 
     def _matches_presence_probe(self, text: str) -> bool:
         """Return True when ``text`` is a bare liveness-check phrase.
@@ -6120,16 +6159,47 @@ class TelegramAPIProxy:
             # Block owner-only slash commands before they reach the bot.
             if is_collaborator and chat_id:
                 # ── Group chat context pass-through ──────────────────────────
-                # In group chats, ALL messages are forwarded to the bot so it
-                # can maintain conversational context.  The DM-focused content
-                # guards below (blocked commands, file queries, local_only) are
-                # not applied to group messages; response suppression is handled
-                # on the outbound side via _group_response_eligible.
-                if (
-                    self._group_mention_only
-                    and self._username_for_bot(self._active_bot_id())
-                    and self._is_group_message(message)
-                ):
+                # In group chats, messages are forwarded to the bot so it can
+                # maintain conversational context.  Commands are the exception:
+                # suppressing the reply does not stop the bot running them, so
+                # they are dropped here.  The other DM-focused content guards
+                # below (file queries, local_only) are not applied to groups;
+                # response suppression is handled on the outbound side via
+                # _group_response_eligible.
+                _group_uname = self._username_for_bot(self._active_bot_id())
+                if self._group_mention_only and _group_uname and self._is_group_message(message):
+                    blocked_cmd, target_bot = self._find_blocked_group_command(text)
+                    if blocked_cmd:
+                        self._stats["messages_blocked"] += 1
+                        # Both bots poll the same group message. Record it once, and
+                        # leave a command addressed to another bot to that bot's poll.
+                        now = time.time()
+                        dedupe_key = f"{chat_id}:{message.get('message_id')}:group-command-block"
+                        for_this_bot = not target_bot or target_bot == _group_uname
+                        if (
+                            for_this_bot
+                            and self._handled_local_command_update_ids.get(dedupe_key, 0.0) <= now
+                        ):
+                            self._handled_local_command_update_ids[dedupe_key] = (
+                                now + self._local_command_dedupe_ttl_seconds
+                            )
+                            self._quarantine_blocked_message(
+                                user_id=user_id,
+                                chat_id=chat_id,
+                                text=text,
+                                reason=f"Blocked group command: {blocked_cmd}",
+                                source="telegram_group_command_block",
+                            )
+                            if self._bot_is_mentioned(message, _group_uname):
+                                await self._notify_collaborator_command_blocked(
+                                    chat_id, "restricted-command"
+                                )
+                        logger.info(
+                            "Collaborator %s sent blocked group command %r — dropping",
+                            user_id,
+                            blocked_cmd,
+                        )
+                        continue
                     filtered_updates.append(update)
                     continue
 
