@@ -1234,3 +1234,47 @@ sunday_prod_outcome() {
   if [ "$before" = "$after" ]; then echo ALREADY_LIVE; return 0; fi
   echo PROMOTED
 }
+
+# ── Docker connection leaks ───────────────────────────────────────────────────
+# A long-running lazydocker leaks Docker connections. On 2026-12-11 one held
+# about 3,200: the gateway image took 1h52m to build instead of 21 minutes and
+# the run timed out. lazydocker is only a viewer, so closing it loses nothing.
+
+# True while <pid> runs; a killed process its parent has not collected is gone.
+_sunday_pid_running() {
+  case "$(ps -o stat= -p "$1" 2>/dev/null)" in '' | *Z*) return 1 ;; esac
+}
+
+# sunday_close_leaking_lazydocker [max_sockets] [report]
+#   Closes every lazydocker of THIS account holding more than <max_sockets>
+#   Unix sockets (a healthy one holds a handful). Never touches the other
+#   account's. Prints "CLOSED|FAILED <pid> <sockets>" per leaker, nothing when
+#   there is none. With "report" it prints "LEAKING ..." and closes nothing.
+sunday_close_leaking_lazydocker() {
+  local max="${1:-50}" mode="${2:-close}" pid n waited
+  for pid in $(pgrep -u "$(id -u)" -x lazydocker 2>/dev/null || true); do
+    n="$(lsof -nP -a -U -p "$pid" 2>/dev/null | tail -n +2 | wc -l | tr -d ' ' || true)"
+    [ "${n:-0}" -gt "$max" ] || continue
+    if [ "$mode" = report ]; then echo "LEAKING $pid $n"; continue; fi
+    kill "$pid" 2>/dev/null || true
+    waited=0
+    while _sunday_pid_running "$pid" && [ "$waited" -lt "${SUNDAY_LEAK_TERM_WAIT:-10}" ]; do
+      sleep 1
+      waited=$((waited + 1))
+    done
+    if _sunday_pid_running "$pid"; then
+      kill -9 "$pid" 2>/dev/null || true
+      sleep 1
+    fi
+    if _sunday_pid_running "$pid"; then echo "FAILED $pid $n"; else echo "CLOSED $pid $n"; fi
+  done
+}
+
+# sunday_docker_conns
+#   Prints how many connections dockerd holds, counted inside the Colima VM so
+#   it works while the Docker socket itself is jammed. Prints nothing when it
+#   cannot be counted.
+sunday_docker_conns() {
+  command -v colima >/dev/null 2>&1 || return 0
+  timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
+}
