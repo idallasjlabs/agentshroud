@@ -9,8 +9,8 @@
 # 8+ HIGH Go-stdlib CVEs with no dependency involved at all. Same fix already
 # applied in gateway/Dockerfile: rebuild the same tagged source against the
 # current patched Go base instead of using the release .deb.
-FROM golang:1.26-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS docker-cli-builder
-ARG DOCKER_CLI_VERSION=29.10.1
+FROM golang:1.26-trixie@sha256:6528405cc3bc8f204383389e66fe5f3c4e436d1a1a02f154a8ea2d133fe34163 AS docker-cli-builder
+ARG DOCKER_CLI_VERSION=29.10.2
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring. Must clone into $GOPATH/src/... and build with
 # GO111MODULE=auto (falls back to GOPATH mode with no go.mod present).
@@ -47,7 +47,7 @@ RUN set -eux; \
 # Re-pinned 2026-10-24 to Node v24.22.1: OpenClaw 2026.10.6 refuses to run on
 # the old pin's Node 24.21.0 ("openclaw requires Node >=24.22.1 <25, or
 # >=26.12.1"), which failed its compat check before Sunday's upgrade.
-FROM node:24-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143
+FROM node:24-trixie-slim@sha256:dba4ec110a0d6a2f5c030319586a231e634325e344b80577e25f9cbf303aa6f7
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Install system dependencies
