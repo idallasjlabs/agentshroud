@@ -34,7 +34,7 @@
 #     source (unreleased). The flaw is a DoS in the TSA *server* request parser
 #     (api.ParseJSONRequest / api.getContentType); slsa-verifier is a client.
 # Reproducible: pinned Go base digest + pinned module version + go.sum re-verified.
-FROM golang:1.26-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS slsa-builder
+FROM golang:1.26-trixie@sha256:6528405cc3bc8f204383389e66fe5f3c4e436d1a1a02f154a8ea2d133fe34163 AS slsa-builder
 ARG SLSA_VERSION=2.7.1
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -79,7 +79,7 @@ RUN set -eux; \
 # — see slsa-builder above), so the base image is bumped instead of relaxing
 # that. Bumped this stage only: slsa/cosign/docker-cli builders above/below
 # still build clean on 1.26 with their own dep sets.
-FROM golang:1.27-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28 AS falcoctl-builder
+FROM golang:1.27-trixie@sha256:ca6998586c00a2d9337f4ba25f3548ca39a5973b3f15e3d8353ed46fbb330fa2 AS falcoctl-builder
 ARG FALCOCTL_VERSION=0.14.3
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -110,7 +110,7 @@ RUN set -eux; \
 # falcoctl-builder above: rebuild from the same source tag with the deps
 # forced current, then overlay the result onto the release-binary install
 # below instead of using the download as-is.
-FROM golang:1.27-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28 AS cosign-builder
+FROM golang:1.27-trixie@sha256:ca6998586c00a2d9337f4ba25f3548ca39a5973b3f15e3d8353ed46fbb330fa2 AS cosign-builder
 ARG COSIGN_VERSION=3.1.6
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -137,8 +137,8 @@ RUN set -eux; \
 # (vs. upstream's CGO_ENABLED=1 + external static link) trades PIE hardening
 # for build simplicity, consistent with every other builder stage in this
 # file — same static, self-contained binary either way.
-FROM golang:1.26-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS docker-cli-builder
-ARG DOCKER_CLI_VERSION=29.10.1
+FROM golang:1.26-trixie@sha256:6528405cc3bc8f204383389e66fe5f3c4e436d1a1a02f154a8ea2d133fe34163 AS docker-cli-builder
+ARG DOCKER_CLI_VERSION=29.10.2
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring, not the standard module layout every other
 # builder stage in this file uses. Must clone into $GOPATH/src/... and build
@@ -254,7 +254,7 @@ RUN mkdir -p /apt-dl/partial \
 # cosign bootstrap — supply-chain verification tool used to verify Trivy below.
 # Installed early so it is available during Trivy download/verification.
 # Pinned to SHA256 digest via published cosign_checksums.txt.
-ARG COSIGN_BOOTSTRAP_VERSION=2.6.5  # SCRUM-100: patched Go (stayed on 2.x to keep verify-blob flags); SCRUM-174 bump
+ARG COSIGN_BOOTSTRAP_VERSION=2.6.6  # SCRUM-100: patched Go (stayed on 2.x to keep verify-blob flags); SCRUM-174 bump
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
       arm64) COSIGN_ARCH="arm64" ;; \
