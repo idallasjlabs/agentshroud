@@ -471,6 +471,40 @@ GATE_PASSED_FILE="$ARTIFACT_DIR/gate-passed-images.txt"
 # ═════════════════════════════════════════════════════════════════════════════
 # PHASE: preflight
 # ═════════════════════════════════════════════════════════════════════════════
+# BEGIN docker-connection-guard
+# _guard_docker_connections <when>
+#   Closes this account's leaking lazydocker and alerts the owner, once per run,
+#   when Docker still holds too many connections. Never fails the run: a slow
+#   build can still finish, and the launcher's time budget bounds it.
+_DOCKER_CONN_ALERTED=0
+_guard_docker_connections() {
+  local when="$1" mode=close line conns max="${SUNDAY_DOCKER_CONN_MAX:-200}"
+  _mutating || mode=report
+  while read -r line; do
+    [ -n "$line" ] && warn "docker connections ($when): lazydocker $line (status, pid, open sockets)"
+  done <<< "$(sunday_close_leaking_lazydocker "${SUNDAY_LAZYDOCKER_MAX_SOCKETS:-50}" "$mode")"
+
+  conns="$(sunday_docker_conns)"
+  # Closed connections take a few seconds to drain, so recount before alerting.
+  if [ "${conns:-0}" -gt "$max" ]; then sleep 15; conns="$(sunday_docker_conns)"; fi
+  if [ -z "$conns" ]; then
+    log "docker connections ($when): could not count them"
+  elif [ "$conns" -le "$max" ]; then
+    log "docker connections ($when): $conns"
+  else
+    warn "docker connections ($when): $conns, above $max — builds will be slow and the run may time out"
+    if _mutating && [ "$_DOCKER_CONN_ALERTED" = 0 ]; then
+      _DOCKER_CONN_ALERTED=1
+      log "docker connections: owner notice $(sunday_notify_direct \
+        "${SUNDAY_NOTIFY_TOKEN_FILE:-$REPO/docker/secrets/telegram_bot_token_production.txt}" \
+        "${SUNDAY_NOTIFY_CHAT_ID:-8096968754}" \
+        "AgentShroud upgrade on $(whoami)@$(hostname -s): Docker has $conns open connections (normal is under $max). The run continues but may time out. Close any program using Docker." || true)"
+    fi
+  fi
+  return 0
+}
+# END docker-connection-guard
+
 phase_preflight() {
   log "preflight: environment=$ENVIRONMENT dry_run=$DRY_RUN repo=$REPO"
 
@@ -480,6 +514,8 @@ phase_preflight() {
   done
   [ -z "$missing" ] || die 127 "required binaries not on PATH:${missing} (PATH=$PATH)"
 
+  # First: a leak is one reason Docker stops answering the check below.
+  _guard_docker_connections preflight
   _wait_for_docker || die 10 "docker daemon unreachable after ${SUNDAY_DOCKER_WAIT}s (DOCKER_HOST=${DOCKER_HOST:-<unset>}) — is Colima running?"
   log "preflight: docker daemon reachable"
 
@@ -1142,6 +1178,7 @@ phase_apply() {
       _attempt_rollback
       exit 10
     fi
+    _guard_docker_connections "$svc"
     if ! _ensure_build_space "$svc"; then
       _attempt_rollback
       exit 30
