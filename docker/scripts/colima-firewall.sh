@@ -17,18 +17,61 @@ set -euo pipefail
 
 echo "[firewall] Applying AgentShroud network security rules..."
 
-# ── Fix Colima VM internet routing (known vz driver issue) ───────────────────
-# The eth0 default route (192.168.5.2) sometimes loses NAT.
-# col0 (192.168.64.x) is the native macOS Virtualization.Framework path.
+# ── Fix Colima VM internet routing ───────────────────────────────────────────
+# The VM has two ways out: eth0 (192.168.5.2) and col0 (192.168.64.1, vmnet).
+# Either can die while the other works: eth0 has lost NAT, and on 2026-12-10 col0
+# was dead on both marvin VMs. So a route is only ever switched to an interface
+# that has just been shown to reach the internet. This used to delete the eth0
+# route and add a col0 one after a single failed request, without checking col0,
+# which can cut a working VM off.
+#
+# Requests go to IP addresses so that a DNS fault is never treated as a routing
+# fault. The existing DHCP routes are kept as a fallback.
 colima ssh -- bash -c '
-  if ! curl -sf --connect-timeout 3 -o /dev/null https://google.com 2>/dev/null; then
-    echo "[firewall] Internet broken — fixing route..."
-    sudo ip route del default via 192.168.5.2 dev eth0 2>/dev/null || true
-    sudo ip route add default via 192.168.64.1 dev col0 2>/dev/null || true
-    echo "[firewall] Route fixed"
-  else
-    echo "[firewall] Internet OK"
-  fi
+  online() {
+    # $@ = extra curl arguments, e.g. --interface col0
+    local ip
+    for ip in 1.1.1.1 140.82.112.3; do
+      curl -sk "$@" --connect-timeout 3 -m 6 -o /dev/null "https://$ip" 2>/dev/null && return 0
+    done
+    return 1
+  }
+
+  iface_works() {
+    # $1 = interface, $2 = its gateway. Binding to an interface needs a default
+    # route on it, so lend it a last-resort one (metric 4000) if it has none.
+    local lent="" rc=0
+    if [ -z "$(ip route show default dev "$1" 2>/dev/null)" ]; then
+      sudo ip route add default via "$2" dev "$1" metric 4000 2>/dev/null || return 1
+      lent=1
+    fi
+    online --interface "$1" || rc=1
+    [ -n "$lent" ] && sudo ip route del default via "$2" dev "$1" metric 4000 2>/dev/null
+    return "$rc"
+  }
+
+  for attempt in 1 2 3; do
+    if online; then
+      echo "[firewall] Internet OK"
+      exit 0
+    fi
+    sleep 2
+  done
+
+  echo "[firewall] Internet unreachable after 3 attempts — looking for a working route..."
+  for candidate in "eth0 192.168.5.2" "col0 192.168.64.1"; do
+    read -r dev gw <<< "$candidate"
+    iface_works "$dev" "$gw" || continue
+    # No metric, so it wins over the DHCP routes and replaces any earlier override.
+    sudo ip route replace default via "$gw" dev "$dev"
+    if online; then
+      echo "[firewall] Route fixed: default is now $dev via $gw"
+    else
+      echo "[firewall] WARNING: $dev reaches the internet, but the VM still does not after switching to it"
+    fi
+    exit 0
+  done
+  echo "[firewall] WARNING: no working route on eth0 or col0 — routes left unchanged"
 '
 
 # ── Apply iptables rules (idempotent) ────────────────────────────────────────
