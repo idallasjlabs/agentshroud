@@ -19052,6 +19052,35 @@ _WAZUH_CVE_REGISTRY: list[dict[str, Any]] = (
             "mitigation": "",
             "defense_layers": [],
         },
+        # ── GHSA sync 2026-12-12: 2 new wazuh advisory(ies) auto-registered as under_review ──
+        {
+            "id": "ASH-WAZUH-112",
+            "ghsa_id": "GHSA-v4hr-x98m-576v",
+            "cve_id": None,
+            "title": "Unescaped Windows Event XML Data names can exhaust memory and crash Wazuh Engine",
+            "cvss": 6.5,
+            "severity": "MEDIUM",
+            "disclosed": "2026-12-11",
+            "fixed_in": "5.0.0-beta5",
+            "description": "## Summary\r \r Wazuh Engine treats the untrusted `Name` attribute of a Windows Event XML\r `<Data>` element as part of a RapidJSON Pointer instead of as one literal JSON\r member name. An all-decimal path token is interpreted as an array index. A\r single crafted telemetry event can therefore request an array with\r `UINT_MAX` elements, causing an invalid memory access after allocation failure\r or seve",
+            "status": "under_review",
+            "mitigation": "",
+            "defense_layers": [],
+        },
+        {
+            "id": "ASH-WAZUH-113",
+            "ghsa_id": "GHSA-r3pp-6jmj-frmq",
+            "cve_id": None,
+            "title": "Duplicate JSON identity members in the stateless event endpoint let an enrolled agent subm",
+            "cvss": 7.7,
+            "severity": "HIGH",
+            "disclosed": "2026-12-11",
+            "fixed_in": None,
+            "description": "### Summary\r `validatePayloadIdentity()` in the stateless event endpoint resolves `/wazuh/agent/id` with a RapidJSON pointer, which returns the first member of that name. The payload is then forwarded unchanged, and the engine's `json::Json::merge()` iterates every member including duplicates, so a later duplicate overwrites the value that was validated.\r \r ### Details\r `src/remoted/remoted_module",
+            "status": "under_review",
+            "mitigation": "",
+            "defense_layers": [],
+        },
     ]
 )
 
