@@ -17,7 +17,7 @@ tags:
 - [[dot-parse_jsonrpc_request()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - `rationale_for` [EXTRACTED]
-- [[Enum_21]] - `inherits` [EXTRACTED]
+- [[Enum_22]] - `inherits` [EXTRACTED]
 - [[ParsedA2ARequest]] - `uses` [INFERRED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
 - [[_method_of()]] - `calls` [EXTRACTED]
