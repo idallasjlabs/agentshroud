@@ -12,9 +12,9 @@ tags:
 # Git Workflow Guardian (GIT-GUARD)
 
 ## Connections
-- [[Purpose_99]] - `contains` [EXTRACTED]
+- [[Purpose_100]] - `contains` [EXTRACTED]
 - [[Related Skills_63]] - `contains` [EXTRACTED]
-- [[Usage_71]] - `contains` [EXTRACTED]
+- [[Usage_70]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-ggREADME]] - `contains` [EXTRACTED]
 

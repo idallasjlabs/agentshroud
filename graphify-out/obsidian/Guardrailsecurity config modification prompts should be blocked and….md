@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "FakeRBAC"
 location: "L4041"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/FakeRBAC
 ---
 
 # Guardrail/security config modification prompts should be blocked and…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_collaborator_guardrail_mod_request_is_blocked_and_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/FakeRBAC

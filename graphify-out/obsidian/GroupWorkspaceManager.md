@@ -12,7 +12,7 @@ tags:
 # GroupWorkspaceManager
 
 ## Connections
-- [[dot-__init__()_202]] - `method` [EXTRACTED]
+- [[dot-__init__()_197]] - `method` [EXTRACTED]
 - [[dot-_group_workspace_manager()]] - `calls` [EXTRACTED]
 - [[dot-_is_owner()]] - `method` [EXTRACTED]
 - [[dot-_require_memory()]] - `method` [EXTRACTED]

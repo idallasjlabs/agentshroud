@@ -20,7 +20,7 @@ tags:
 - [[dot-test_group_config_safe_response_prefix_set()]] - `calls` [EXTRACTED]
 - [[dot-validate_mode()]] - `method` [EXTRACTED]
 - [[A team group with members, admin, projects, and collab mode.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_4]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[TestGroupSafeResponsePrefix]] - `uses` [INFERRED]
 - [[_apply_persisted_overrides()]] - `calls` [EXTRACTED]
 - [[collaborator_responses.py]] - `imports` [EXTRACTED]
