@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EnhancedApprovalQueue
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_103]] - `references` [EXTRACTED]
-- [[dot-_token()]] - `references` [EXTRACTED]
-- [[dot-call()]] - `references` [EXTRACTED]
-- [[dot-exchange_identity_assertion()]] - `references` [EXTRACTED]
-- [[dot-revoke_token()]] - `references` [EXTRACTED]
+- [[dot-broadcast()_1]] - `references` [EXTRACTED]
+- [[dot-submit_tool_request()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

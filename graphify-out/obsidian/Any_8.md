@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: ".get"
+community: "ApprovalQueueConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get
+  - community/ApprovalQueueConfig
 ---
 
 # Any
 
 ## Connections
-- [[dot-get()]] - `references` [EXTRACTED]
-- [[dot-list()]] - `references` [EXTRACTED]
+- [[dot-_append_audit_event()]] - `references` [EXTRACTED]
+- [[dot-broadcast()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

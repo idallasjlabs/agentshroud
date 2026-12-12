@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "rationale"
-community: "test_dashboard.py"
+community: "RateLimiter"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/RateLimiter
 ---
 
 # Args: max_requests: Maximum requests allowed in the time window window_seconds:…
 
 ## Connections
-- [[dot-__init__()_59]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_48]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/rationale #graphify/EXTRACTED #community/RateLimiter

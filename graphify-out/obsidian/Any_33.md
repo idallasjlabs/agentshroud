@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "MCPAuditTrail"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/MCPAuditTrail
 ---
 
 # Any
 
 ## Connections
-- [[dot-_parse()]] - `references` [EXTRACTED]
-- [[dot-run()_3]] - `references` [EXTRACTED]
-- [[dot-run()_4]] - `references` [EXTRACTED]
-- [[dot-run()_5]] - `references` [EXTRACTED]
+- [[dot-generate_report()]] - `references` [EXTRACTED]
+- [[dot-log_tool_call()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

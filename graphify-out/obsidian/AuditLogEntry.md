@@ -12,7 +12,7 @@ tags:
 # AuditLogEntry
 
 ## Connections
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]

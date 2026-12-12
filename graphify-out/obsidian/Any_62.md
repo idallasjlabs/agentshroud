@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "AppleContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/AppleContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-validate_event()]] - `references` [EXTRACTED]
+- [[dot-inspect()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

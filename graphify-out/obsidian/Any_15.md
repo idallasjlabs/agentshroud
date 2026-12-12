@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "MultiTurnTracker"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/MultiTurnTracker
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_45]] - `references` [EXTRACTED]
-- [[dot-_describe_service()]] - `references` [EXTRACTED]
-- [[dot-_get_engine()]] - `references` [EXTRACTED]
-- [[_inspect_via_socket()]] - `references` [EXTRACTED]
+- [[dot-__init__()_46]] - `references` [EXTRACTED]
+- [[dot-get_global_stats()_1]] - `references` [EXTRACTED]
+- [[dot-get_session_stats()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

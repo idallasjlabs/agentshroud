@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-__call__()_9]] - `method` [EXTRACTED]
-- [[dot-__init__()_114]] - `method` [EXTRACTED]
-- [[dot-__init__()_86]] - `calls` [INFERRED]
-- [[dot-__init__()_220]] - `calls` [INFERRED]
+- [[dot-__init__()_116]] - `method` [EXTRACTED]
+- [[dot-__init__()_89]] - `calls` [INFERRED]
+- [[dot-__init__()_221]] - `calls` [INFERRED]
 - [[dot-_handler()]] - `calls` [INFERRED]
 - [[dot-_mock_request()]] - `calls` [INFERRED]
 - [[dot-_mock_websocket()]] - `calls` [INFERRED]
@@ -192,8 +192,8 @@ tags:
 - [[_make_ws()]] - `calls` [INFERRED]
 - [[_mock_ws()]] - `calls` [INFERRED]
 - [[_run_disconnect_test()]] - `calls` [INFERRED]
-- [[client()_8]] - `calls` [INFERRED]
-- [[client()_12]] - `calls` [INFERRED]
+- [[client()_2]] - `calls` [INFERRED]
+- [[client()_3]] - `calls` [INFERRED]
 - [[mock_create_subprocess()]] - `calls` [INFERRED]
 - [[run()_4]] - `calls` [INFERRED]
 - [[test_audit_export_cef()]] - `calls` [INFERRED]

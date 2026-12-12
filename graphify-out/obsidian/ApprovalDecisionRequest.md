@@ -12,7 +12,7 @@ tags:
 # ApprovalDecisionRequest
 
 ## Connections
-- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[_decide_approval()]] - `calls` [EXTRACTED]
 - [[approve_request()]] - `references` [EXTRACTED]
 - [[deny_request()]] - `references` [EXTRACTED]

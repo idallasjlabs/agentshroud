@@ -12,8 +12,8 @@ tags:
 # ApprovalHardening
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_7]] - `method` [EXTRACTED]
+- [[dot-__init__()_206]] - `calls` [EXTRACTED]
+- [[dot-__init__()_5]] - `method` [EXTRACTED]
 - [[dot-_check_description_parameter_mismatch()]] - `method` [EXTRACTED]
 - [[dot-_check_misleading_language()]] - `method` [EXTRACTED]
 - [[dot-_check_parameter_obfuscation()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-_normalize_description()]] - `method` [EXTRACTED]
 - [[dot-analyze_request()]] - `method` [EXTRACTED]
 - [[dot-format_hardened_message()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_15]] - `method` [EXTRACTED]
+- [[dot-get_stats()_14]] - `method` [EXTRACTED]
 - [[dot-hardening()]] - `calls` [EXTRACTED]
 - [[dot-is_request_in_cooldown()]] - `method` [EXTRACTED]
 - [[dot-record_denied_request()]] - `method` [EXTRACTED]

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "ContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/ContextGuard
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_5]] - `references` [EXTRACTED]
+- [[dot-__init__()_74]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/ContextGuard
