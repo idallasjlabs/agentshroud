@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "_b64"
+community: "SSHProxy"
 location: "L320"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_b64
+  - community/SSHProxy
 ---
 
 # Denied write attempts are logged to the ledger for audit (no raw content stored…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_write_file_denial_is_audited()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_b64
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

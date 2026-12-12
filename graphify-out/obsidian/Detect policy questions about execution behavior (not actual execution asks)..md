@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
 community: "normalize_input"
-location: "L1440"
+location: "L1479"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

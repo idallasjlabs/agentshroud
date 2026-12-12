@@ -12,7 +12,7 @@ tags:
 # DifferentialPIIDetector
 
 ## Connections
-- [[dot-__init__()_190]] - `method` [EXTRACTED]
+- [[dot-__init__()_184]] - `method` [EXTRACTED]
 - [[dot-_deduplicate()]] - `method` [EXTRACTED]
 - [[dot-_detect_pii()]] - `method` [EXTRACTED]
 - [[dot-_detect_presidio()]] - `method` [EXTRACTED]

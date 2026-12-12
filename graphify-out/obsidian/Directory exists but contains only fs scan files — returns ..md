@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "test_scanner_integration.py"
+community: "Any"
 location: "L1159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/Any
 ---
 
 # Directory exists but contains only fs scan files — returns [].
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_returns_empty_when_no_image_reports()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Any
