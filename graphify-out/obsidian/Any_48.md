@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "PodmanEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PodmanEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_6]] - `references` [EXTRACTED]
-- [[dot-get_integrity_status()]] - `references` [EXTRACTED]
-- [[dot-get_recent_alerts()]] - `references` [EXTRACTED]
-- [[dot-to_dict()_8]] - `references` [EXTRACTED]
+- [[dot-inspect()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/PodmanEngine

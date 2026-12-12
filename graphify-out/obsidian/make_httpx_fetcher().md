@@ -27,7 +27,7 @@ tags:
 - [[Production fetcher stream the URL and hash the body as proof-of-source.…]] - `rationale_for` [EXTRACTED]
 - [[_fetch()]] - `indirect_call` [INFERRED]
 - [[_intel_verifier()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
+- [[api.py_2]] - `imports` [EXTRACTED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `imports` [EXTRACTED]

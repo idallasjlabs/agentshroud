@@ -18,7 +18,7 @@ tags:
 - [[_make_stream()_1]] - `calls` [EXTRACTED]
 - [[_open_conn()_5]] - `contains` [EXTRACTED]
 - [[_open_conn()_3]] - `indirect_call` [INFERRED]
-- [[asyncio_76]] - `references` [EXTRACTED]
+- [[asyncio_77]] - `references` [EXTRACTED]
 - [[log_external_decision()_1]] - `contains` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 

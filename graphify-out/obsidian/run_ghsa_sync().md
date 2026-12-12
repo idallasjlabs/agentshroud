@@ -12,7 +12,7 @@ tags:
 # run_ghsa_sync()
 
 ## Connections
-- [[Path_63]] - `references` [EXTRACTED]
+- [[Path_59]] - `references` [EXTRACTED]
 - [[Run the GHSA pipeline for EVERY registered agent, each on its OWN path. Returns…]] - `rationale_for` [EXTRACTED]
 - [[list_cve_agents()]] - `calls` [EXTRACTED]
 - [[main()_35]] - `calls` [EXTRACTED]

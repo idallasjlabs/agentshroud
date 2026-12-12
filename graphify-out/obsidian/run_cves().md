@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "main.rs"
+community: ".new"
 location: "L604"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/new
 ---
 
 # run_cves()
@@ -27,4 +27,4 @@ tags:
 - [[format_cves()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/new

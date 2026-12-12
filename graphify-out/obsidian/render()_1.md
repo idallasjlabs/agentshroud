@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "test_edge_service_routes.py"
+community: "test_edge_e2e_sdk.py"
 location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_edge_e2e_sdkpy
 ---
 
 # render()
@@ -15,4 +15,4 @@ tags:
 - [[_consent_routes()]] - `contains` [EXTRACTED]
 - [[consent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

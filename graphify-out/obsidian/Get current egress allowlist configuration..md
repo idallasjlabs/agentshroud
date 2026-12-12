@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "management.py"
 location: "L943"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/managementpy
 ---
 
 # Get current egress allowlist configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_egress_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

@@ -12,7 +12,7 @@ tags:
 # EmergencyBlockRequest
 
 ## Connections
-- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[emergency_block_egress()]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 

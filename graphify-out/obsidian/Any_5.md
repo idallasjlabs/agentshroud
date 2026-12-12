@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: ".submit"
+community: "DockerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/submit
+  - community/DockerEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-_append_audit_event()]] - `references` [EXTRACTED]
-- [[dot-broadcast()]] - `references` [EXTRACTED]
+- [[dot-inspect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/submit
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

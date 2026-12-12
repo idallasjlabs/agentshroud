@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "canvas_proxy.py"
+community: "wazuh_client.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/canvas_proxypy
+  - community/wazuh_clientpy
 ---
 
 # Any
 
 ## Connections
-- [[_handle_http()]] - `references` [EXTRACTED]
-- [[_handle_websocket()]] - `references` [EXTRACTED]
-- [[canvas_proxy_app()]] - `references` [EXTRACTED]
+- [[generate_summary()_3]] - `references` [EXTRACTED]
+- [[get_fim_events()]] - `references` [EXTRACTED]
+- [[get_rootkit_events()]] - `references` [EXTRACTED]
+- [[parse_alert()_1]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/canvas_proxypy
+#graphify/code #graphify/EXTRACTED #community/wazuh_clientpy

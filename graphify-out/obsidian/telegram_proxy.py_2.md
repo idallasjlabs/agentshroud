@@ -17,7 +17,7 @@ tags:
 - [[Key Classes  Functions_38]] - `contains` [EXTRACTED]
 - [[Methods Filtered (Inbound)]] - `contains` [EXTRACTED]
 - [[Methods Filtered (Outbound)]] - `contains` [EXTRACTED]
-- [[Purpose_171]] - `contains` [EXTRACTED]
+- [[Purpose_170]] - `contains` [EXTRACTED]
 - [[Related_42]] - `contains` [EXTRACTED]
 - [[Responsibilities_42]] - `contains` [EXTRACTED]
 - [[telegram_proxy.py_1]] - `contains` [EXTRACTED]

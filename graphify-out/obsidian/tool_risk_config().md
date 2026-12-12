@@ -15,7 +15,7 @@ tags:
 - [[Create a test tool risk configuration.]] - `rationale_for` [EXTRACTED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
-- [[fixture_72]] - `references` [EXTRACTED]
+- [[fixture_69]] - `references` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

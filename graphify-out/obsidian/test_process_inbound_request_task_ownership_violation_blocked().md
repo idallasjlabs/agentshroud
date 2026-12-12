@@ -12,13 +12,13 @@ tags:
 # test_process_inbound_request_task_ownership_violation_blocked()
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_6]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[A2AProxy]] - `uses` [INFERRED]
-- [[_StubForwarder_1]] - `references` [EXTRACTED]
-- [[_jsonrpc()]] - `calls` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[_StubForwarder_2]] - `references` [EXTRACTED]
+- [[_jsonrpc()_2]] - `calls` [EXTRACTED]
+- [[asyncio_56]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

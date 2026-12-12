@@ -1,32 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "api.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/apipy
 ---
 
 # BaseModel
 
 ## Connections
-- [[AgentTarget]] - `inherits` [EXTRACTED]
-- [[ApprovalDecision]] - `inherits` [EXTRACTED]
-- [[ApprovalQueueItem]] - `inherits` [EXTRACTED]
-- [[ApprovalRequest]] - `inherits` [EXTRACTED]
-- [[EmailSendRequest]] - `inherits` [EXTRACTED]
-- [[EmailSendResponse]] - `inherits` [EXTRACTED]
-- [[ForwardRequest]] - `inherits` [EXTRACTED]
-- [[ForwardResponse]] - `inherits` [EXTRACTED]
-- [[LedgerEntry]] - `inherits` [EXTRACTED]
-- [[LedgerQueryResponse]] - `inherits` [EXTRACTED]
-- [[RedactionDetail]] - `inherits` [EXTRACTED]
-- [[RedactionResult_1]] - `inherits` [EXTRACTED]
-- [[SSHExecRequest]] - `inherits` [EXTRACTED]
-- [[SSHExecResponse]] - `inherits` [EXTRACTED]
-- [[SSHWriteFileRequest]] - `inherits` [EXTRACTED]
-- [[SSHWriteFileResponse]] - `inherits` [EXTRACTED]
-- [[StatusResponse]] - `inherits` [EXTRACTED]
+- [[ConfigUpdate]] - `inherits` [EXTRACTED]
+- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
+- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
+- [[KillSwitchAction]] - `inherits` [EXTRACTED]
+- [[ModeRequest]] - `inherits` [EXTRACTED]
+- [[UpdateRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/apipy

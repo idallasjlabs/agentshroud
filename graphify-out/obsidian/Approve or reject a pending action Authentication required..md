@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "test_dashboard.py"
+community: "create_auth_dependency"
 location: "L70"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/create_auth_dependency
 ---
 
 # Approve or reject a pending action Authentication required.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[decide_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/rationale #graphify/EXTRACTED #community/create_auth_dependency

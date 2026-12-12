@@ -12,9 +12,9 @@ tags:
 # FakeConn
 
 ## Connections
-- [[dot-__init__()_17]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `method` [EXTRACTED]
 - [[dot-send_request()]] - `method` [EXTRACTED]
-- [[dot-stop()_1]] - `method` [EXTRACTED]
+- [[dot-stop()_2]] - `method` [EXTRACTED]
 - [[dot-test_execution_redacts_admin_private_content()]] - `calls` [EXTRACTED]
 - [[dot-test_execution_with_none_content_skips_result_inspection()]] - `calls` [EXTRACTED]
 - [[dot-test_generic_exception()]] - `calls` [EXTRACTED]

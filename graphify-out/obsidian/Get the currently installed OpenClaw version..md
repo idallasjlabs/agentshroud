@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "rationale"
-community: "test_agentshroud_manager.py"
+community: "version_routes.py"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_agentshroud_managerpy
+  - community/version_routespy
 ---
 
 # Get the currently installed OpenClaw version.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_current_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy
+#graphify/rationale #graphify/EXTRACTED #community/version_routespy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "ApprovalQueueConfig"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/ApprovalQueueConfig
 ---
 
 # ApprovalQueueConfig
 
 ## Connections
-- [[dot-__init__()_87]] - `references` [EXTRACTED]
-- [[dot-__init__()_194]] - `references` [EXTRACTED]
+- [[dot-__init__()_188]] - `references` [EXTRACTED]
+- [[dot-__init__()_17]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
 - [[Approval queue configuration]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BaseModel_4]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestPersistence_2]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
@@ -31,7 +31,7 @@ tags:
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[approval_queue()]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()_1]] - `uses` [INFERRED]
+- [[edge()]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `imports` [EXTRACTED]
@@ -46,8 +46,8 @@ tags:
 - [[test_approval_queue.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `uses` [INFERRED]
-- [[test_config()]] - `uses` [INFERRED]
 - [[test_config()_1]] - `uses` [INFERRED]
+- [[test_config()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()_1]] - `uses` [INFERRED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

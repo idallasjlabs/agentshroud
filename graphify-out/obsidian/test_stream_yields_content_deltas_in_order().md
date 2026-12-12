@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[_sse_lines()]] - `calls` [EXTRACTED]
-- [[asyncio_32]] - `references` [EXTRACTED]
+- [[asyncio_31]] - `references` [EXTRACTED]
 - [[mock_stream()_23]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 

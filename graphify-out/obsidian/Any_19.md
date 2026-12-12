@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: ".__init__"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/__init__
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_67]] - `references` [EXTRACTED]
+- [[dot-__init__()_59]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/__init__

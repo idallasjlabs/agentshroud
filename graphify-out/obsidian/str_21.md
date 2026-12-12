@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "tool_chain_analyzer.py"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_chain_analyzerpy
+  - community/middlewarepy
 ---
 
 # str
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel_6]] - `inherits` [EXTRACTED]
+- [[SubagentEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

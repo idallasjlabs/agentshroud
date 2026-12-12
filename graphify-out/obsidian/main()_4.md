@@ -1,19 +1,21 @@
 ---
-source_file: "scripts/export-email-reports.py"
+source_file: "gateway/skills/scan.py"
 type: "code"
-community: "export-email-reports.py"
-location: "L136"
+community: "SkillGuard"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/SkillGuard
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()]] - `calls` [EXTRACTED]
-- [[export-email-reports.py]] - `contains` [EXTRACTED]
-- [[export_bot()]] - `calls` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[SkillGuard]] - `calls` [EXTRACTED]
+- [[_build_tree()]] - `calls` [EXTRACTED]
+- [[_print_findings()]] - `calls` [EXTRACTED]
+- [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

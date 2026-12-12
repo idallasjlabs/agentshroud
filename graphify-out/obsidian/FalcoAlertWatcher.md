@@ -12,7 +12,7 @@ tags:
 # FalcoAlertWatcher
 
 ## Connections
-- [[dot-__init__()_199]] - `method` [EXTRACTED]
+- [[dot-__init__()_193]] - `method` [EXTRACTED]
 - [[dot-_handle_critical()]] - `method` [EXTRACTED]
 - [[dot-_process_new_alerts()]] - `method` [EXTRACTED]
 - [[dot-run()_11]] - `method` [EXTRACTED]

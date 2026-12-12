@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "lifespan.py"
+community: "ApprovalQueueConfig"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalQueueConfig
 ---
 
 # ApprovalQueue
 
 ## Connections
-- [[dot-__init__()_194]] - `method` [EXTRACTED]
+- [[dot-__init__()_17]] - `method` [EXTRACTED]
 - [[dot-_append_audit_event()]] - `method` [EXTRACTED]
 - [[dot-_expire_stale()]] - `method` [EXTRACTED]
 - [[dot-_load_pending_store()]] - `method` [EXTRACTED]
 - [[dot-_persist_pending_store()]] - `method` [EXTRACTED]
 - [[dot-broadcast()]] - `method` [EXTRACTED]
 - [[dot-cleanup_decided()]] - `method` [EXTRACTED]
-- [[dot-connect()_1]] - `method` [EXTRACTED]
+- [[dot-connect()]] - `method` [EXTRACTED]
 - [[dot-decide()]] - `method` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-disconnect()]] - `method` [EXTRACTED]
@@ -38,8 +38,8 @@ tags:
 - [[_submit_high_risk()]] - `uses` [INFERRED]
 - [[approval_queue()_1]] - `uses` [INFERRED]
 - [[approval_queue()]] - `uses` [INFERRED]
-- [[client()_1]] - `uses` [INFERRED]
-- [[client()_2]] - `uses` [INFERRED]
+- [[client()_10]] - `uses` [INFERRED]
+- [[client()_12]] - `uses` [INFERRED]
 - [[queue()]] - `uses` [INFERRED]
 - [[queue.py]] - `contains` [EXTRACTED]
 - [[run()_5]] - `calls` [INFERRED]
@@ -54,4 +54,4 @@ tags:
 - [[test_store_persists_submit_and_decision()]] - `uses` [INFERRED]
 - [[test_store_restores_items_on_init()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

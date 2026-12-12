@@ -1,23 +1,18 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "cli/main.py"
-location: "L346"
+community: "_make_proxy"
+location: "L663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/_make_proxy
 ---
 
 # scan()
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[Trigger a security scan.]] - `rationale_for` [EXTRACTED]
-- [[_output()]] - `calls` [EXTRACTED]
-- [[argument]] - `references` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_9]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[dot-test_structured_field_sanitization_blocks_delivery()]] - `contains` [EXTRACTED]
+- [[_pass_result()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

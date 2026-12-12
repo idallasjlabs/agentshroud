@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L361"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # Get summary of all detected leakages.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_leakage_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/EnvironmentGuard

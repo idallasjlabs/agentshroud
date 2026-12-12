@@ -17,7 +17,7 @@ tags:
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_fake_forward()_1]] - `contains` [EXTRACTED]
 - [[_fake_forward()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_49]] - `references` [EXTRACTED]
 - [[fake_open()_1]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 

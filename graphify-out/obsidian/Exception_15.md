@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/BrowserSecurityGuard
 ---
 
 # Exception
 
 ## Connections
-- [[OAuthFailure]] - `inherits` [EXTRACTED]
+- [[CredentialEntryBlocked]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

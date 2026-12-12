@@ -12,7 +12,7 @@ tags:
 # EgressApproveRequest
 
 ## Connections
-- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[approve_egress()]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 

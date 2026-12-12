@@ -2,7 +2,7 @@
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
 community: "sunday-upgrade-apply.sh"
-location: "L1075"
+location: "L1111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -25,6 +25,7 @@ tags:
 - [[_container_is_up()]] - `calls` [EXTRACTED]
 - [[_dirty_build_files()]] - `calls` [EXTRACTED]
 - [[_ensure_build_space()]] - `calls` [EXTRACTED]
+- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
 - [[_hermes_container()]] - `calls` [EXTRACTED]
 - [[_mark_phase()]] - `calls` [EXTRACTED]
 - [[_mutating()]] - `calls` [EXTRACTED]

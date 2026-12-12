@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "lifespan.py"
+community: "SSHProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/SSHProxy
 ---
 
 # proxy.py
@@ -18,11 +18,11 @@ tags:
 - [[SSHWriteResult]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[ssh_config.py]] - `imports_from` [EXTRACTED]
+- [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 - [[ssh_proxy__init__.py]] - `re_exports` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

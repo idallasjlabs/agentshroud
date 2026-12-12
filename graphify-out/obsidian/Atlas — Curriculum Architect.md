@@ -12,9 +12,9 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Purpose_46]] - `contains` [EXTRACTED]
+- [[Purpose_47]] - `contains` [EXTRACTED]
 - [[Related Skills_10]] - `contains` [EXTRACTED]
-- [[Usage_18]] - `contains` [EXTRACTED]
+- [[Usage_17]] - `contains` [EXTRACTED]
 - [[atlasREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

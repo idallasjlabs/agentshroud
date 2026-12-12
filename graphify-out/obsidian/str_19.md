@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/PrivacyPolicyEnforcer
 ---
 
 # str
 
 ## Connections
-- [[InjectionAction]] - `inherits` [EXTRACTED]
-- [[InjectionSeverity]] - `inherits` [EXTRACTED]
+- [[ServicePrivacy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

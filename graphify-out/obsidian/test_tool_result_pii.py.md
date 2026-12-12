@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # test_tool_result_pii.py
@@ -16,7 +16,7 @@ tags:
 - [[MiddlewareManager]] - `imports` [EXTRACTED]
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[RedactionDetail]] - `imports` [EXTRACTED]
-- [[RedactionResult_1]] - `imports` [EXTRACTED]
+- [[RedactionResult]] - `imports` [EXTRACTED]
 - [[TestConfidenceFloor]] - `contains` [EXTRACTED]
 - [[TestConfigurationLoading]] - `contains` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `contains` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

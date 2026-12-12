@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "lifespan.py"
+community: "ApprovalQueueConfig"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalQueueConfig
 ---
 
 # prompt_guard()
 
 ## Connections
 - [[PromptGuard]] - `uses` [INFERRED]
-- [[fixture_6]] - `references` [EXTRACTED]
+- [[fixture_10]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

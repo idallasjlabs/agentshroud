@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "SecurityPipeline"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/SecurityPipeline
 ---
 
 # DecodedLayer
@@ -19,4 +19,4 @@ tags:
 - [[replacer()_1]] - `calls` [EXTRACTED]
 - [[replacer()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

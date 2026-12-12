@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "test_main_simple.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/test_main_simplepy
 ---
 
 # Exception
 
 ## Connections
-- [[SessionError]] - `inherits` [EXTRACTED]
+- [[global_exception_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

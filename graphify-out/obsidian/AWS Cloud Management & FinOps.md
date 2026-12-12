@@ -12,9 +12,9 @@ tags:
 # AWS Cloud Management & FinOps
 
 ## Connections
-- [[Purpose_47]] - `contains` [EXTRACTED]
+- [[Purpose_48]] - `contains` [EXTRACTED]
 - [[Related Skills_11]] - `contains` [EXTRACTED]
-- [[Usage_19]] - `contains` [EXTRACTED]
+- [[Usage_18]] - `contains` [EXTRACTED]
 - [[awsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps

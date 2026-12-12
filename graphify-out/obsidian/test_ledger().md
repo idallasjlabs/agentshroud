@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # test_ledger()
@@ -17,6 +17,6 @@ tags:
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture]] - `references` [EXTRACTED]
+- [[fixture_133]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

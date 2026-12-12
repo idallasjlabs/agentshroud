@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Findings]] - `contains` [EXTRACTED]
 - [[Remediation Plan]] - `contains` [EXTRACTED]
-- [[Summary_32]] - `contains` [EXTRACTED]
+- [[Summary_34]] - `contains` [EXTRACTED]
 - [[blue-team-assessment-v0.8.0]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Findings

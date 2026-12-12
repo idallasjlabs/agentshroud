@@ -12,6 +12,6 @@ tags:
 # Isolated temporary workspace for session manager.
 
 ## Connections
-- [[tmp_workspace()_1]] - `rationale_for` [EXTRACTED]
+- [[tmp_workspace()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_security_regressions_v1_2py

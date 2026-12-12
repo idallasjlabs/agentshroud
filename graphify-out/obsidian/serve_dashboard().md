@@ -12,9 +12,9 @@ tags:
 # serve_dashboard()
 
 ## Connections
-- [[Request_3]] - `references` [EXTRACTED]
+- [[Request_4]] - `references` [EXTRACTED]
 - [[Serve the dashboard HTML (requires auth via query param or cookie) On first…]] - `rationale_for` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
-- [[get_4]] - `references` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboardpy

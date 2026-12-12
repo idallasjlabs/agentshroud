@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_router.py"
+source_file: "gateway/tests/test_router_openai_translation.py"
 type: "code"
 community: "AgentTarget"
-location: "L191"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # mock_post()
 
 ## Connections
-- [[test_forward_to_agent_unexpected_error()]] - `contains` [EXTRACTED]
+- [[_mock_response()]] - `calls` [EXTRACTED]
+- [[test_openai_empty_choices_raises_forward_error()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

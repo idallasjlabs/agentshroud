@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[The dedicated Funnel node is public exposure, so it never starts by mode alone…]] - `rationale_for` [EXTRACTED]
-- [[_bash()]] - `calls` [EXTRACTED]
+- [[_bash()_1]] - `calls` [EXTRACTED]
 - [[parametrize_25]] - `references` [EXTRACTED]
 - [[test_deployment_mode.py]] - `contains` [EXTRACTED]
 

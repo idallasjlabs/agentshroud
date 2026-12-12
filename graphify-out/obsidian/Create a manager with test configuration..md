@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "TestKeyRotationManager"
+community: "CredentialInfo"
 location: "L163"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestKeyRotationManager
+  - community/CredentialInfo
 ---
 
 # Create a manager with test configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-manager()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestKeyRotationManager
+#graphify/rationale #graphify/EXTRACTED #community/CredentialInfo

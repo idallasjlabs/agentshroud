@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResourceGuard"
+community: "OutputCanary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/OutputCanary
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_brief_spike_below_debounce_does_not_alert()]] - `references` [EXTRACTED]
-- [[dot-test_system_resource_monitoring_alerts_after_debounce()]] - `references` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/code #graphify/EXTRACTED #community/OutputCanary

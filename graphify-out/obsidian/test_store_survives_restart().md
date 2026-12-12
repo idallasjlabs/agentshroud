@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_34]] - `references` [EXTRACTED]
+- [[Path_31]] - `references` [EXTRACTED]
 - [[Simulates a full restart cycle save, close, reopen, verify.]] - `rationale_for` [EXTRACTED]
 - [[_make_item()]] - `calls` [EXTRACTED]
 - [[asyncio_35]] - `references` [EXTRACTED]

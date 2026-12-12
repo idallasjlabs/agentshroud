@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "test_group_isolation.py"
+community: "TeamsConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_group_isolationpy
+  - community/TeamsConfig
 ---
 
 # test_group_isolation.py
@@ -26,11 +26,11 @@ tags:
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[rbac()_1]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[session_manager()_1]] - `contains` [EXTRACTED]
+- [[session_manager()]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[shared_memory()_1]] - `contains` [EXTRACTED]
+- [[shared_memory()]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[teams()]] - `contains` [EXTRACTED]
+- [[teams()_3]] - `contains` [EXTRACTED]
 - [[tmp_workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_group_isolationpy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

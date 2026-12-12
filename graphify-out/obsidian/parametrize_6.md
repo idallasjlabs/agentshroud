@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "FakeKeychain"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/EnvelopeSigner
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_unsafe_service_names_are_refused()]] - `references` [EXTRACTED]
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

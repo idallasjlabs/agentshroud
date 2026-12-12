@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Action]] - `contains` [EXTRACTED]
-- [[Enum_39]] - `imports_from` [EXTRACTED]
+- [[Enum_38]] - `imports_from` [EXTRACTED]
 - [[PermissionResult]] - `contains` [EXTRACTED]
 - [[RBAC Manager - Role-Based Access Control Core Implements role-based access…]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `imports` [EXTRACTED]

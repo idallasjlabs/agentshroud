@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[asyncio_30]] - `references` [EXTRACTED]
 - [[forward_to_agent builds URL from target.chat_path.]] - `rationale_for` [EXTRACTED]
 - [[json()_1]] - `contains` [EXTRACTED]
-- [[mock_post()_3]] - `contains` [EXTRACTED]
-- [[mock_post()_1]] - `indirect_call` [INFERRED]
+- [[mock_post()_10]] - `contains` [EXTRACTED]
+- [[mock_post()_8]] - `indirect_call` [INFERRED]
 - [[raise_for_status()_1]] - `contains` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 

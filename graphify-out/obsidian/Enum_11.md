@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[MockEgressChannel]] - `inherits` [EXTRACTED]
-- [[MockThreatLevel]] - `inherits` [EXTRACTED]
-- [[test_web_proxy_security.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `inherits` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

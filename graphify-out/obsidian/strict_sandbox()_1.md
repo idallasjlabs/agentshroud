@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FileSandbox]] - `uses` [INFERRED]
 - [[Sandbox with separation of privilege enforcement.]] - `rationale_for` [EXTRACTED]
-- [[fixture_104]] - `references` [EXTRACTED]
+- [[fixture_98]] - `references` [EXTRACTED]
 - [[test_privilege_separation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

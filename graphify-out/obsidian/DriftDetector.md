@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "test_security_audit.py"
+community: "ContainerSnapshot"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/ContainerSnapshot
 ---
 
 # DriftDetector
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_206]] - `calls` [EXTRACTED]
 - [[dot-__init__()_231]] - `method` [EXTRACTED]
 - [[dot-_init_db()_2]] - `method` [EXTRACTED]
 - [[dot-acknowledge_alert()]] - `method` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[Detect configuration drift from known-good baselines.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestAuditTrail_2]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
+- [[TestConcurrency]] - `uses` [INFERRED]
 - [[TestDriftDetector]] - `uses` [INFERRED]
 - [[TestDriftDetectorHardened]] - `uses` [INFERRED]
 - [[drift_detector.py_2]] - `contains` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

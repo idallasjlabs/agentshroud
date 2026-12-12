@@ -12,7 +12,7 @@ tags:
 # CitationVerifier
 
 ## Connections
-- [[dot-__init__()_111]] - `method` [EXTRACTED]
+- [[dot-__init__()_113]] - `method` [EXTRACTED]
 - [[dot-_verifier()]] - `calls` [EXTRACTED]
 - [[dot-_verifier()_1]] - `calls` [EXTRACTED]
 - [[dot-_verify_url()]] - `method` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[Verifies competitor claims against re-fetched, allowlisted sources.]] - `rationale_for` [EXTRACTED]
 - [[_inject_fetcher()]] - `calls` [EXTRACTED]
 - [[_intel_verifier()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
+- [[api.py_2]] - `imports` [EXTRACTED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - `calls` [EXTRACTED]

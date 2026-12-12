@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "api.py"
 location: "L939"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/apipy
 ---
 
 # ws_updates()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[WebSocket for real-time update progress. Requires scoped WS token.]] - `rationale_for` [EXTRACTED]
 - [[_validate_mgmt_ws_token()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
-- [[websocket]] - `references` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
+- [[websocket_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/apipy

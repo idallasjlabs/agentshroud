@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "URLAnalyzer"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/PipelineAction
 ---
 
 # str
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

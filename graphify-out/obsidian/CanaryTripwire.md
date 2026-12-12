@@ -12,7 +12,7 @@ tags:
 # CanaryTripwire
 
 ## Connections
-- [[dot-__init__()_61]] - `method` [EXTRACTED]
+- [[dot-__init__()_66]] - `method` [EXTRACTED]
 - [[dot-_check_encoded()]] - `method` [EXTRACTED]
 - [[dot-_check_plain()]] - `method` [EXTRACTED]
 - [[dot-_normalize()]] - `method` [EXTRACTED]
@@ -20,15 +20,15 @@ tags:
 - [[dot-detection_count()]] - `method` [EXTRACTED]
 - [[dot-register_canary()]] - `method` [EXTRACTED]
 - [[dot-scan()_1]] - `method` [EXTRACTED]
-- [[dot-scan_response()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_9]] - `calls` [EXTRACTED]
-- [[dot-test_custom_config()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_response()_1]] - `method` [EXTRACTED]
+- [[dot-setup_method()_11]] - `calls` [EXTRACTED]
+- [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
 - [[dot-test_no_canaries()]] - `calls` [EXTRACTED]
 - [[dot-test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
-- [[edge()_1]] - `uses` [INFERRED]
+- [[edge()]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]

@@ -12,8 +12,8 @@ tags:
 # EventBus
 
 ## Connections
-- [[dot-__init__()_107]] - `method` [EXTRACTED]
-- [[dot-emit()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_105]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-get_recent()]] - `method` [EXTRACTED]
 - [[dot-get_stats()_8]] - `method` [EXTRACTED]
 - [[dot-subscribe()]] - `method` [EXTRACTED]

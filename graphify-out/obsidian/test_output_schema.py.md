@@ -16,7 +16,7 @@ tags:
 - [[SchemaRule]] - `imports` [EXTRACTED]
 - [[TestOutputSchemaEnforcer]] - `contains` [EXTRACTED]
 - [[Tests for OutputSchemaEnforcer (C25).]] - `rationale_for` [EXTRACTED]
-- [[enforcer()]] - `contains` [EXTRACTED]
+- [[enforcer()_1]] - `contains` [EXTRACTED]
 - [[output_schema.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

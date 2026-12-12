@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_build_egress_live_snapshot()]] - `calls` [EXTRACTED]
 - [[_get_recent()]] - `indirect_call` [INFERRED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 - [[get_emergency_status()]] - `contains` [EXTRACTED]
 - [[get_log()]] - `contains` [EXTRACTED]
 - [[get_pending_requests()]] - `contains` [EXTRACTED]

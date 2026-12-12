@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[MCPInspector]] - `uses` [INFERRED]
-- [[fixture_67]] - `references` [EXTRACTED]
+- [[fixture_62]] - `references` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

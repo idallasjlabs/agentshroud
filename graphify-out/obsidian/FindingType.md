@@ -12,7 +12,7 @@ tags:
 # FindingType
 
 ## Connections
-- [[Enum_40]] - `inherits` [EXTRACTED]
+- [[Enum_39]] - `inherits` [EXTRACTED]
 - [[TestInjectionDetection]] - `uses` [INFERRED]
 - [[TestInspectorEdgeCases]] - `uses` [INFERRED]
 - [[TestPIIDetection_1]] - `uses` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "lifespan.py"
+community: "ApprovalQueueConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalQueueConfig
 ---
 
 # test_security_integration.py
@@ -32,7 +32,7 @@ tags:
 - [[TrustLevel]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[approval_queue()]] - `contains` [EXTRACTED]
-- [[asyncio_2]] - `imports` [EXTRACTED]
+- [[asyncio_10]] - `imports` [EXTRACTED]
 - [[drift_detector.py_2]] - `imports_from` [EXTRACTED]
 - [[egress_config.py]] - `imports_from` [EXTRACTED]
 - [[egress_filter()_1]] - `contains` [EXTRACTED]
@@ -42,11 +42,11 @@ tags:
 - [[full_pipeline_config()]] - `contains` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ledger()_1]] - `contains` [EXTRACTED]
-- [[ledger.py]] - `imports_from` [EXTRACTED]
+- [[ledger.py_2]] - `imports_from` [EXTRACTED]
 - [[prompt_guard()]] - `contains` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_3]] - `contains` [EXTRACTED]
+- [[sanitizer()_2]] - `contains` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `contains` [EXTRACTED]
 - [[test_egress_blocks_unauthorized_after_trust_check()]] - `contains` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[trust_manager()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

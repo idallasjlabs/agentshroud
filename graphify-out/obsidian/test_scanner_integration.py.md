@@ -31,7 +31,7 @@ tags:
 - [[TestScoreNetworkSegmentation_1]] - `contains` [EXTRACTED]
 - [[TestScoreRuntimeProtection_1]] - `contains` [EXTRACTED]
 - [[TestScoreSecretsManagement_1]] - `contains` [EXTRACTED]
-- [[TestScoreSecureDevelopment]] - `contains` [EXTRACTED]
+- [[TestScoreSecureDevelopment_1]] - `contains` [EXTRACTED]
 - [[TestScoreSupplyChain]] - `contains` [EXTRACTED]
 - [[TestScoreVulnerabilityManagement]] - `contains` [EXTRACTED]
 - [[Tests for gatewaysecurityscanner_integration.py — V9-T3 Scanner Aggregation.…]] - `rationale_for` [EXTRACTED]

@@ -12,9 +12,9 @@ tags:
 # 8D Root Cause Analysis
 
 ## Connections
-- [[Purpose_50]] - `contains` [EXTRACTED]
+- [[Purpose_51]] - `contains` [EXTRACTED]
 - [[Related Skills_14]] - `contains` [EXTRACTED]
-- [[Usage_22]] - `contains` [EXTRACTED]
+- [[Usage_21]] - `contains` [EXTRACTED]
 - [[eightd-root-cause-analysisREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/8D_Root_Cause_Analysis

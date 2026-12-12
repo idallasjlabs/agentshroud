@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "test_edge_service_routes.py"
+community: "test_edge_e2e_sdk.py"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_edge_e2e_sdkpy
 ---
 
 # GatewayClient
 
 ## Connections
-- [[dot-__init__()_101]] - `references` [EXTRACTED]
-- [[dot-__init__()_102]] - `method` [EXTRACTED]
+- [[dot-__init__()_99]] - `references` [EXTRACTED]
+- [[dot-__init__()_100]] - `method` [EXTRACTED]
 - [[dot-aclose()]] - `method` [EXTRACTED]
 - [[dot-call()]] - `method` [EXTRACTED]
 - [[The edge's only client the gateway's edgev1rpc door.]] - `rationale_for` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[edge_app.py]] - `contains` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

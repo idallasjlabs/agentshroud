@@ -15,8 +15,8 @@ tags:
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[ForwardError]] - `uses` [INFERRED]
 - [[Test forwarding handles timeout exception]] - `rationale_for` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
-- [[mock_post()_1]] - `indirect_call` [INFERRED]
+- [[asyncio_30]] - `references` [EXTRACTED]
+- [[mock_post()_8]] - `indirect_call` [INFERRED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

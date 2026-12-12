@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
 type: "code"
-community: "app"
+community: "test_main_endpoints.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_main_endpointspy
 ---
 
 # test_email_owner_bypasses_pii.py
@@ -17,8 +17,8 @@ tags:
 - [[auth_dep()_3]] - `imports` [EXTRACTED]
 - [[auth_dep()_4]] - `imports` [EXTRACTED]
 - [[bypass_auth()_1]] - `contains` [EXTRACTED]
-- [[client()_10]] - `contains` [EXTRACTED]
+- [[client()_5]] - `contains` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

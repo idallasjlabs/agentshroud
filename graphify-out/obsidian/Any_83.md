@@ -1,21 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "test_agentshroud_manager.py"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_agentshroud_managerpy
+  - community/soc/routerpy
 ---
 
 # Any
 
 ## Connections
-- [[check_current_version()]] - `references` [EXTRACTED]
-- [[downgrade()]] - `references` [EXTRACTED]
-- [[list_versions()]] - `references` [EXTRACTED]
-- [[rollback()]] - `references` [EXTRACTED]
-- [[security_review()]] - `references` [EXTRACTED]
-- [[upgrade()]] - `references` [EXTRACTED]
+- [[_deployment_state()]] - `references` [EXTRACTED]
+- [[_edge_snapshot()]] - `references` [EXTRACTED]
+- [[_hosted_edge_rows()]] - `references` [EXTRACTED]
+- [[_hosted_status()]] - `references` [EXTRACTED]
+- [[_log_audit()]] - `references` [EXTRACTED]
+- [[_profile_catalog()]] - `references` [EXTRACTED]
+- [[_run_killswitch()]] - `references` [EXTRACTED]
+- [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
+- [[auth_ws_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

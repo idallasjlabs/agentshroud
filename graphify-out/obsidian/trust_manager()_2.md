@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_97]] - `references` [EXTRACTED]
+- [[fixture_91]] - `references` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

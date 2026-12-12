@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[_call_agent_stream must POST to forwardstream with streamtrue, not the old…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
-- [[mock_stream()_5]] - `contains` [EXTRACTED]
-- [[mock_stream()_8]] - `indirect_call` [INFERRED]
+- [[asyncio_48]] - `references` [EXTRACTED]
+- [[mock_stream()_6]] - `contains` [EXTRACTED]
+- [[mock_stream()_9]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

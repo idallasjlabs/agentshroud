@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "code"
-community: "test_ledger.py"
+community: "DataLedger"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ledgerpy
+  - community/DataLedger
 ---
 
 # test_initialize_is_idempotent()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_88]] - `references` [EXTRACTED]
 - [[test_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ledgerpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

@@ -12,10 +12,10 @@ tags:
 # soc_dashboard()
 
 ## Connections
-- [[Request]] - `references` [EXTRACTED]
+- [[Request_2]] - `references` [EXTRACTED]
 - [[Serve the unified SOC web dashboard.]] - `rationale_for` [EXTRACTED]
 - [[_minimal_dashboard_html()]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
+- [[get_9]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc_dashboard

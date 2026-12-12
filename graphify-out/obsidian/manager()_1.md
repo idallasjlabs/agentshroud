@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[KeyRotationConfig]] - `uses` [INFERRED]
 - [[KeyRotationManager]] - `uses` [INFERRED]
-- [[fixture_74]] - `references` [EXTRACTED]
+- [[fixture_72]] - `references` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

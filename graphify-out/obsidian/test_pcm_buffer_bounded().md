@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[_capture_transcribe()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 

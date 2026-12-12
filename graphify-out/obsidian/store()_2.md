@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[fixture_69]] - `references` [EXTRACTED]
+- [[fixture_67]] - `references` [EXTRACTED]
 - [[test_approval_stress.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

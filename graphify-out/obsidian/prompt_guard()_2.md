@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Create a PromptGuard instance for testing]] - `rationale_for` [EXTRACTED]
 - [[PromptGuard]] - `uses` [INFERRED]
-- [[fixture_121]] - `references` [EXTRACTED]
+- [[fixture_117]] - `references` [EXTRACTED]
 - [[test_prompt_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PromptGuard

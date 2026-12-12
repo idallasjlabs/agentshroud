@@ -12,9 +12,9 @@ tags:
 # Branding Specialist (BS)
 
 ## Connections
-- [[Purpose_158]] - `contains` [EXTRACTED]
+- [[Purpose_157]] - `contains` [EXTRACTED]
 - [[Related Skills_117]] - `contains` [EXTRACTED]
-- [[Usage_130]] - `contains` [EXTRACTED]
+- [[Usage_129]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

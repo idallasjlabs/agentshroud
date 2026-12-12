@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[Purpose_52]] - `contains` [EXTRACTED]
+- [[Purpose_53]] - `contains` [EXTRACTED]
 - [[Related Skills_16]] - `contains` [EXTRACTED]
-- [[Usage_24]] - `contains` [EXTRACTED]
+- [[Usage_23]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

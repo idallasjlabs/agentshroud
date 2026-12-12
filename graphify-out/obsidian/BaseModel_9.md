@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "detect_runtime"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detect_runtime
+  - community/chatbot/mainpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[InstallConfig]] - `inherits` [EXTRACTED]
-- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
+- [[ChatRequest]] - `inherits` [EXTRACTED]
+- [[ChatResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detect_runtime
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

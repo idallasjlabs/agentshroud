@@ -17,7 +17,7 @@ tags:
 - [[Resume a paused contributor's bot access.]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
+- [[post_7]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[unpause_collaborator()]] - `calls` [EXTRACTED]
 

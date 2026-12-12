@@ -12,7 +12,7 @@ tags:
 # prompt_guard.py
 
 ## Connections
-- [[Enum_32]] - `imports_from` [EXTRACTED]
+- [[Enum_31]] - `imports_from` [EXTRACTED]
 - [[PatternRule]] - `contains` [EXTRACTED]
 - [[Prompt Injection Defense — detect and block prompt injection attempts. Scoring…]] - `rationale_for` [EXTRACTED]
 - [[PromptGuard]] - `contains` [EXTRACTED]

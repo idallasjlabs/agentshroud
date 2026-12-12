@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-test_read_alerts_missing_dir()]] - `calls` [EXTRACTED]
-- [[Any_20]] - `references` [EXTRACTED]
-- [[Path_62]] - `references` [EXTRACTED]
+- [[Any_39]] - `references` [EXTRACTED]
+- [[Path_58]] - `references` [EXTRACTED]
 - [[Read Falco alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
-- [[datetime_2]] - `references` [EXTRACTED]
+- [[datetime_3]] - `references` [EXTRACTED]
 - [[falco_alerts()]] - `calls` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 - [[is_agentshroud_rule()]] - `calls` [EXTRACTED]

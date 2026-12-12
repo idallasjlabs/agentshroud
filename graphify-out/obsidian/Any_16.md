@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: ".__init__"
+community: "TestAggregateResults"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/TestAggregateResults
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_54]] - `references` [EXTRACTED]
-- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_5]] - `references` [EXTRACTED]
+- [[_stub_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults

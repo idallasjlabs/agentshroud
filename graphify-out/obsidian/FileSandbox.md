@@ -12,8 +12,8 @@ tags:
 # FileSandbox
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_129]] - `method` [EXTRACTED]
+- [[dot-__init__()_206]] - `calls` [EXTRACTED]
+- [[dot-__init__()_127]] - `method` [EXTRACTED]
 - [[dot-_check()]] - `method` [EXTRACTED]
 - [[dot-_detect_raw_traversal()]] - `method` [EXTRACTED]
 - [[dot-_is_immutable_file()]] - `method` [EXTRACTED]

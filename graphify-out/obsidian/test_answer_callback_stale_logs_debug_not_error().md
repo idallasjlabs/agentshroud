@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EgressTelegramNotifier]] - `uses` [INFERRED]
 - [[_stale_callback_err()]] - `calls` [EXTRACTED]
-- [[asyncio_11]] - `references` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 - [[test_egress_callback_stale.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_egress_callback_stalepy

@@ -12,6 +12,6 @@ tags:
 # Initialize router Args: config: Router configuration
 
 ## Connections
-- [[dot-__init__()_73]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_77]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/AgentTarget

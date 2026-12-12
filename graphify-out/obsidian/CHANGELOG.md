@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Changelog — AgentShroud™"
+community: "README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog__AgentShroud
+  - community/READMEmd
 ---
 
 # CHANGELOG.md
@@ -15,4 +15,4 @@ tags:
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud
+#graphify/document #graphify/EXTRACTED #community/READMEmd

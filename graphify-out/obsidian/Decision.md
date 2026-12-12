@@ -12,8 +12,8 @@ tags:
 # Decision
 
 ## Connections
-- [[dot-record()_1]] - `calls` [EXTRACTED]
-- [[Enum_17]] - `inherits` [EXTRACTED]
+- [[dot-record()]] - `calls` [EXTRACTED]
+- [[Enum_18]] - `inherits` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
 - [[str_7]] - `inherits` [EXTRACTED]
 - [[test_block_rate_computed()]] - `uses` [INFERRED]

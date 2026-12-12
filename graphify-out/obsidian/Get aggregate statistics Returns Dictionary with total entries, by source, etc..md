@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L348"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # Get aggregate statistics Returns: Dictionary with total entries, by source, etc.
 
 ## Connections
-- [[dot-get_stats()]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_17]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/DataLedger

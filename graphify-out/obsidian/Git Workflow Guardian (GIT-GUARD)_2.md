@@ -16,6 +16,6 @@ tags:
 - [[dot-agentsskillsi-ggREADME]] - `contains` [EXTRACTED]
 - [[Purpose_192]] - `contains` [EXTRACTED]
 - [[Related Skills_131]] - `contains` [EXTRACTED]
-- [[Usage_145]] - `contains` [EXTRACTED]
+- [[Usage_144]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

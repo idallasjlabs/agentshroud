@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[GET dashboard with valid cookie serves HTML]] - `rationale_for` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboardpy

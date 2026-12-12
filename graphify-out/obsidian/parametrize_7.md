@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_config_validation.py"
+community: "FakeKeychain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_validationpy
+  - community/FakeKeychain
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_file_exists()]] - `references` [EXTRACTED]
+- [[dot-test_unsafe_service_names_are_refused()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_validationpy
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

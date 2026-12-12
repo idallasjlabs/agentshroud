@@ -18,7 +18,7 @@ tags:
 - [[Environment Variables Set]] - `contains` [EXTRACTED]
 - [[Image Labels (OCI)]] - `contains` [EXTRACTED]
 - [[Pre-installed Tools]] - `contains` [EXTRACTED]
-- [[Related Notes_7]] - `contains` [EXTRACTED]
+- [[Related Notes_5]] - `contains` [EXTRACTED]
 - [[Runtime Command]] - `contains` [EXTRACTED]
 - [[Security Hardening]] - `contains` [EXTRACTED]
 

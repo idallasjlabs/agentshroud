@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestInjectionDetection"
+community: "GroupRole"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInjectionDetection
+  - community/GroupRole
 ---
 
 # Enum
 
 ## Connections
-- [[FindingType]] - `inherits` [EXTRACTED]
-- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
-- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[group_rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection
+#graphify/code #graphify/EXTRACTED #community/GroupRole

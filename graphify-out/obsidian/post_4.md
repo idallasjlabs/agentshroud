@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "rotate_credential"
+community: "EdgeOAuthService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rotate_credential
+  - community/EdgeOAuthService
 ---
 
 # post
 
 ## Connections
-- [[rotate_credential()]] - `references` [EXTRACTED]
+- [[edge_rpc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rotate_credential
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

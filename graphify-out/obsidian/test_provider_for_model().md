@@ -12,7 +12,7 @@ tags:
 # test_provider_for_model()
 
 ## Connections
-- [[parametrize_2]] - `references` [EXTRACTED]
+- [[parametrize_1]] - `references` [EXTRACTED]
 - [[provider_for_model()]] - `calls` [INFERRED]
 - [[test_hermes_model_resolver.py]] - `contains` [EXTRACTED]
 

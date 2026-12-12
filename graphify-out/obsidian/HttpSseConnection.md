@@ -12,10 +12,10 @@ tags:
 # HttpSseConnection
 
 ## Connections
-- [[dot-__init__()_83]] - `method` [EXTRACTED]
+- [[dot-__init__()_86]] - `method` [EXTRACTED]
 - [[dot-get_or_create()]] - `calls` [EXTRACTED]
 - [[dot-send_request()_1]] - `method` [EXTRACTED]
-- [[dot-stop()_3]] - `method` [EXTRACTED]
+- [[dot-stop()_4]] - `method` [EXTRACTED]
 - [[dot-test_missing_aiohttp_raises_runtime_error()]] - `calls` [EXTRACTED]
 - [[dot-test_send_request_and_session_reuse()]] - `calls` [EXTRACTED]
 - [[MCPServerConfig]] - `uses` [INFERRED]

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "RuntimeConfig"
+community: "api.py"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/apipy
 ---
 
 # ConfigUpdate
 
 ## Connections
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[import_config()]] - `references` [EXTRACTED]
 - [[update_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/code #graphify/EXTRACTED #community/apipy

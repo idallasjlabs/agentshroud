@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard.py"
+community: "create_auth_dependency"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/create_auth_dependency
 ---
 
 # AuthRequired
@@ -15,4 +15,4 @@ tags:
 - [[list_pending_approvals()]] - `references` [EXTRACTED]
 - [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/create_auth_dependency

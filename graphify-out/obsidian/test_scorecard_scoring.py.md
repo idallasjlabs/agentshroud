@@ -23,7 +23,7 @@ tags:
 - [[TestScoreNetworkSegmentation]] - `contains` [EXTRACTED]
 - [[TestScoreRuntimeProtection]] - `contains` [EXTRACTED]
 - [[TestScoreSecretsManagement]] - `contains` [EXTRACTED]
-- [[TestScoreSecureDevelopment_1]] - `contains` [EXTRACTED]
+- [[TestScoreSecureDevelopment]] - `contains` [EXTRACTED]
 - [[TestScoreSupplyChain_1]] - `contains` [EXTRACTED]
 - [[TestScoreVulnerabilityManagement_1]] - `contains` [EXTRACTED]
 - [[Tests verifying each scorecard domain scorer can reach its maximum score (55).…]] - `rationale_for` [EXTRACTED]

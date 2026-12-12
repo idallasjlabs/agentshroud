@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "TestWebhookReceiverIntegration"
+community: "TestMiddlewareSessionEnforcement"
 location: "L242"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestWebhookReceiverIntegration
+  - community/TestMiddlewareSessionEnforcement
 ---
 
 # Create a mock security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-mock_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestWebhookReceiverIntegration
+#graphify/rationale #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement

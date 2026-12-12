@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-__call__()_1]] - `method` [EXTRACTED]
-- [[dot-__init__()_33]] - `method` [EXTRACTED]
+- [[dot-__init__()_34]] - `method` [EXTRACTED]
 - [[dot-test_keygen_fails_when_the_item_is_not_there_afterwards()]] - `calls` [EXTRACTED]
 - [[dot-test_keygen_refuses_to_replace_an_existing_key()]] - `calls` [EXTRACTED]
 - [[dot-test_keygen_stores_key_in_keychain_and_prints_nothing()]] - `calls` [EXTRACTED]

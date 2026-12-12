@@ -12,8 +12,8 @@ tags:
 # FakeProcess
 
 ## Connections
-- [[dot-__init__()_86]] - `method` [EXTRACTED]
-- [[dot-kill()]] - `method` [EXTRACTED]
+- [[dot-__init__()_89]] - `method` [EXTRACTED]
+- [[dot-kill()_1]] - `method` [EXTRACTED]
 - [[dot-terminate()]] - `method` [EXTRACTED]
 - [[dot-test_start_send_and_stop()]] - `calls` [EXTRACTED]
 - [[dot-test_start_without_env_passes_none()]] - `calls` [EXTRACTED]

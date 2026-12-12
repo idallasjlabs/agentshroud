@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/AgentTarget
 ---
 
 # BaseModel
 
 ## Connections
-- [[MCPProxyRequest]] - `inherits` [EXTRACTED]
-- [[MCPResultRequest]] - `inherits` [EXTRACTED]
-- [[OpProxyRequest]] - `inherits` [EXTRACTED]
+- [[SSHConfig]] - `inherits` [EXTRACTED]
+- [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

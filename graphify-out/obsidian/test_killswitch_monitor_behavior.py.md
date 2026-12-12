@@ -21,7 +21,7 @@ tags:
 - [[TestVerifyKillswitch]] - `contains` [EXTRACTED]
 - [[_fake_stats()]] - `contains` [EXTRACTED]
 - [[config()]] - `contains` [EXTRACTED]
-- [[dispatcher()_1]] - `contains` [EXTRACTED]
+- [[dispatcher()]] - `contains` [EXTRACTED]
 - [[killswitch_config.py]] - `imports_from` [EXTRACTED]
 - [[killswitch_monitor.py]] - `imports_from` [EXTRACTED]
 

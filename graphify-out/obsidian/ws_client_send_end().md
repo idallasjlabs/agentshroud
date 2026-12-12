@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_deliver_utterance()]] - `calls` [INFERRED]
-- [[esp_err_t_6]] - `references` [EXTRACTED]
+- [[esp_err_t_5]] - `references` [EXTRACTED]
 - [[ws_client.c]] - `contains` [EXTRACTED]
 - [[ws_client_handle_t_1]] - `references` [EXTRACTED]
 

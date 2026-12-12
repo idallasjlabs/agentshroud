@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "RuntimeConfig"
+community: "api.py"
 location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/apipy
 ---
 
 # upgrade_agentshroud()
@@ -17,8 +17,8 @@ tags:
 - [[RuntimeConfig]] - `uses` [INFERRED]
 - [[UpdateRequest]] - `references` [EXTRACTED]
 - [[_get_engine()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[post_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/code #graphify/EXTRACTED #community/apipy

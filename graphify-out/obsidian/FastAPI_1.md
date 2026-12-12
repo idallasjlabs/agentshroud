@@ -1,21 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
-type: "document"
-community: "ingest_api/main.py"
-location: "L9"
+source_file: ""
+type: "code"
+community: "server.py"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/serverpy
 ---
 
 # FastAPI
 
 ## Connections
-- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
-- [[Purpose]] - `contains` [EXTRACTED]
-- [[Related Notes]] - `contains` [EXTRACTED]
-- [[Where Used]] - `contains` [EXTRACTED]
-- [[fastapi]] - `contains` [EXTRACTED]
+- [[_lifespan()]] - `references` [EXTRACTED]
+- [[server.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/serverpy

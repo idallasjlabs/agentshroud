@@ -12,6 +12,6 @@ tags:
 # Initialize session manager. Args: base_workspace: Base directory for user…
 
 ## Connections
-- [[dot-__init__()_12]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_10]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

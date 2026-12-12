@@ -15,9 +15,9 @@ tags:
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[ForwardError]] - `uses` [INFERRED]
 - [[Test forwarding handles HTTP error responses]] - `rationale_for` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
-- [[mock_post()]] - `contains` [EXTRACTED]
-- [[mock_post()_1]] - `indirect_call` [INFERRED]
+- [[asyncio_30]] - `references` [EXTRACTED]
+- [[mock_post()_7]] - `contains` [EXTRACTED]
+- [[mock_post()_8]] - `indirect_call` [INFERRED]
 - [[raise_for_status()]] - `contains` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 

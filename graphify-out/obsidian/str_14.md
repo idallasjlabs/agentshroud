@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/LockdownLevel
 ---
 
 # str
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

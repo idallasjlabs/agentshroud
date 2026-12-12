@@ -12,7 +12,7 @@ tags:
 # EncryptedStore
 
 ## Connections
-- [[dot-__init__()_6]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
 - [[dot-_derive_key()]] - `method` [EXTRACTED]
 - [[dot-_resolve_secret()]] - `method` [EXTRACTED]
 - [[dot-decrypt()]] - `method` [EXTRACTED]
@@ -34,8 +34,8 @@ tags:
 - [[dot-test_key_rotation_auto_increment()]] - `calls` [EXTRACTED]
 - [[dot-test_key_rotation_with_zeroing()]] - `calls` [EXTRACTED]
 - [[dot-test_no_secret_raises()]] - `calls` [EXTRACTED]
-- [[dot-test_wrong_key_fails()]] - `calls` [EXTRACTED]
 - [[dot-test_wrong_key_fails()_1]] - `calls` [EXTRACTED]
+- [[dot-test_wrong_key_fails()]] - `calls` [EXTRACTED]
 - [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - `rationale_for` [EXTRACTED]
 - [[TestCryptography]] - `uses` [INFERRED]
 - [[TestEncryptedStore]] - `uses` [INFERRED]

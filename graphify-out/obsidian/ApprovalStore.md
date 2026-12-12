@@ -12,10 +12,10 @@ tags:
 # ApprovalStore
 
 ## Connections
-- [[dot-__init__()_87]] - `references` [EXTRACTED]
-- [[dot-__init__()_88]] - `method` [EXTRACTED]
+- [[dot-__init__()_188]] - `references` [EXTRACTED]
+- [[dot-__init__()_91]] - `method` [EXTRACTED]
 - [[dot-close()_9]] - `method` [EXTRACTED]
-- [[dot-initialize()_2]] - `method` [EXTRACTED]
+- [[dot-initialize()_1]] - `method` [EXTRACTED]
 - [[dot-load_all()]] - `method` [EXTRACTED]
 - [[dot-load_pending()]] - `method` [EXTRACTED]
 - [[dot-save()_2]] - `method` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[TestPersistence_2]] - `uses` [INFERRED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[approval_queuestore.py]] - `contains` [EXTRACTED]
-- [[edge()_1]] - `uses` [INFERRED]
+- [[edge()]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `imports` [EXTRACTED]
 - [[env()]] - `uses` [INFERRED]

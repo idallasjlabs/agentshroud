@@ -12,9 +12,9 @@ tags:
 # Data Validation (DATA-VAL)
 
 ## Connections
-- [[Purpose_159]] - `contains` [EXTRACTED]
+- [[Purpose_158]] - `contains` [EXTRACTED]
 - [[Related Skills_118]] - `contains` [EXTRACTED]
-- [[Usage_131]] - `contains` [EXTRACTED]
+- [[Usage_130]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 - [[hermesskillsi-dataREADME]] - `contains` [EXTRACTED]
 

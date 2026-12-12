@@ -13,8 +13,10 @@ tags:
 
 ## Connections
 - [[_agent_selfcheck()]] - `calls` [EXTRACTED]
+- [[_assert_agent_version()]] - `calls` [EXTRACTED]
 - [[_attempt_rollback()]] - `calls` [EXTRACTED]
 - [[_build_one_service()]] - `calls` [EXTRACTED]
+- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
 - [[_prune_build_cache()]] - `calls` [EXTRACTED]
 - [[_record_head()]] - `calls` [EXTRACTED]
 - [[_wait_for_docker()]] - `calls` [EXTRACTED]

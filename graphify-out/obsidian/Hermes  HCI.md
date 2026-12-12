@@ -12,6 +12,6 @@ tags:
 # Hermes / HCI
 
 ## Connections
-- [[Usage_5]] - `contains` [EXTRACTED]
+- [[Usage_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Usage

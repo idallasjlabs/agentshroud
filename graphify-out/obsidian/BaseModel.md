@@ -1,26 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/TeamsConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[ApprovalQueueConfig]] - `inherits` [EXTRACTED]
-- [[AuditExportConfig]] - `inherits` [EXTRACTED]
-- [[ChannelsConfig]] - `inherits` [EXTRACTED]
-- [[GatewayConfig]] - `inherits` [EXTRACTED]
-- [[LedgerConfig]] - `inherits` [EXTRACTED]
-- [[PIIConfig]] - `inherits` [EXTRACTED]
-- [[RouterConfig]] - `inherits` [EXTRACTED]
-- [[SecurityConfig_4]] - `inherits` [EXTRACTED]
-- [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
-- [[ToolRiskConfig]] - `inherits` [EXTRACTED]
-- [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
+- [[GroupConfig]] - `inherits` [EXTRACTED]
+- [[ProjectConfig]] - `inherits` [EXTRACTED]
+- [[TeamsConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

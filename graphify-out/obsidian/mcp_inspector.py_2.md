@@ -16,7 +16,7 @@ tags:
 - [[Detection Patterns_1]] - `contains` [EXTRACTED]
 - [[Function Details_34]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_37]] - `contains` [EXTRACTED]
-- [[Purpose_170]] - `contains` [EXTRACTED]
+- [[Purpose_169]] - `contains` [EXTRACTED]
 - [[Related_41]] - `contains` [EXTRACTED]
 - [[Responsibilities_41]] - `contains` [EXTRACTED]
 - [[mcp_inspector.py_1]] - `contains` [EXTRACTED]

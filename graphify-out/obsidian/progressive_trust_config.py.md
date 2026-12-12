@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "ProgressiveTrustConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/ProgressiveTrustConfig
 ---
 
 # progressive_trust_config.py
 
 ## Connections
-- [[Enum_31]] - `imports_from` [EXTRACTED]
+- [[Enum_30]] - `imports_from` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `contains` [EXTRACTED]
 - [[PromotionThreshold]] - `contains` [EXTRACTED]
 - [[TrustLevel_1]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[test_progressive_trust_integration.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

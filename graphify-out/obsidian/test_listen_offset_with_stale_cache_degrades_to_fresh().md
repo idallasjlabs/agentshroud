@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[LISTEN offset with an expired cache must behave like a fresh LISTEN (the…]] - `rationale_for` [EXTRACTED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

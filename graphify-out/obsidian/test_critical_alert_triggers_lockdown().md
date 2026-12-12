@@ -15,7 +15,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[FalcoAlertWatcher]] - `uses` [INFERRED]
 - [[_make_alert()]] - `calls` [EXTRACTED]
-- [[asyncio_73]] - `references` [EXTRACTED]
+- [[asyncio_74]] - `references` [EXTRACTED]
 - [[test_falco_watcher.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

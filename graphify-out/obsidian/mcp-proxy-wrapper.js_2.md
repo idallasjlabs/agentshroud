@@ -20,7 +20,7 @@ tags:
 - [[Process Architecture]] - `contains` [EXTRACTED]
 - [[Purpose_182]] - `contains` [EXTRACTED]
 - [[Related Notes_73]] - `contains` [EXTRACTED]
-- [[Usage_141]] - `contains` [EXTRACTED]
+- [[Usage_140]] - `contains` [EXTRACTED]
 - [[mcp-proxy-wrapper.js_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

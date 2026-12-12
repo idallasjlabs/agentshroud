@@ -16,7 +16,7 @@ tags:
 - [[2. Security Value Audit_3]] - `contains` [EXTRACTED]
 - [[3. Remaining Work — Prioritized by Value_3]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps_3]] - `contains` [EXTRACTED]
-- [[Summary_35]] - `contains` [EXTRACTED]
+- [[Summary_37]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-23]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

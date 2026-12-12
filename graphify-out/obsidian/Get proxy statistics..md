@@ -12,6 +12,6 @@ tags:
 # Get proxy statistics.
 
 ## Connections
-- [[dot-get_stats()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/WebProxyResult

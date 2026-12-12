@@ -12,6 +12,6 @@ tags:
 # Initialize the multi-turn tracker. Args: config: Configuration dictionary with…
 
 ## Connections
-- [[dot-__init__()_185]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_46]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/MultiTurnTracker

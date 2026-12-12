@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ContentFinding]] - `contains` [EXTRACTED]
-- [[Enum_22]] - `imports_from` [EXTRACTED]
+- [[Enum_23]] - `imports_from` [EXTRACTED]
 - [[FindingSeverity]] - `contains` [EXTRACTED]
 - [[ScanResult_2]] - `contains` [EXTRACTED]
 - [[WebContentScanner]] - `contains` [EXTRACTED]

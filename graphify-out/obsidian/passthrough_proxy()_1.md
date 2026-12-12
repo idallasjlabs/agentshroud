@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[WebProxy]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
-- [[fixture_141]] - `references` [EXTRACTED]
+- [[fixture_140]] - `references` [EXTRACTED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebProxy

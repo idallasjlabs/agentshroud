@@ -21,7 +21,7 @@ tags:
 - [[_make_segment()]] - `contains` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
 - [[context_integrity.py]] - `imports_from` [EXTRACTED]
-- [[guard()]] - `contains` [EXTRACTED]
+- [[guard()_1]] - `contains` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[scorer()]] - `contains` [EXTRACTED]
 

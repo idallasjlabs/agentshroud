@@ -23,7 +23,7 @@ tags:
 - [[Home_1]] - `references` [EXTRACTED]
 - [[Prompt Injection Blocks_1]] - `references` [EXTRACTED]
 - [[agent_isolation.py_1]] - `references` [EXTRACTED]
-- [[alert_dispatcher.py_1]] - `references` [EXTRACTED]
+- [[alert_dispatcher.py]] - `references` [EXTRACTED]
 - [[canary.py_1]] - `references` [EXTRACTED]
 - [[clamav_scanner.py_1]] - `references` [EXTRACTED]
 - [[dns_filter.py_1]] - `references` [EXTRACTED]

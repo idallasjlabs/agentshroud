@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "test_e2e_watchtower.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/test_e2e_watchtowerpy
 ---
 
 # test_e2e_watchtower.py
@@ -44,12 +44,12 @@ tags:
 - [[pipeline()_1]] - `contains` [EXTRACTED]
 - [[pipeline.py_1]] - `imports_from` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_5]] - `contains` [EXTRACTED]
+- [[sanitizer()_4]] - `contains` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `contains` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `contains` [EXTRACTED]
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `contains` [EXTRACTED]
-- [[trust_manager()_5]] - `contains` [EXTRACTED]
+- [[trust_manager()_4]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

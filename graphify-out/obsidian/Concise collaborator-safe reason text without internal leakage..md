@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
 community: "._filter_outbound"
-location: "L2220"
+location: "L2259"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

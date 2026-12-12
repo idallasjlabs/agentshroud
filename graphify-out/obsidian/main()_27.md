@@ -1,18 +1,18 @@
 ---
-source_file: "src/interfaces/text_control_center.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "ControlCenter"
-location: "L408"
+community: "discover_upstream_versions.py"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/discover_upstream_versionspy
 ---
 
 # main()
 
 ## Connections
-- [[ControlCenter]] - `calls` [EXTRACTED]
-- [[text_control_center.py_1]] - `contains` [EXTRACTED]
+- [[discover()]] - `calls` [EXTRACTED]
+- [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ControlCenter
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
