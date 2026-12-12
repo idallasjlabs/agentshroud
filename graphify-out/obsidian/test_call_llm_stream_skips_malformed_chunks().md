@@ -15,9 +15,9 @@ tags:
 - [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good sentence…]] - `rationale_for` [EXTRACTED]
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
 - [[_openai_delta_lines()]] - `calls` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[mock_stream()_27]] - `contains` [EXTRACTED]
-- [[mock_stream()_8]] - `indirect_call` [INFERRED]
+- [[mock_stream()_9]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_call_llm_stream

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
-- [[asyncio_32]] - `references` [EXTRACTED]
+- [[asyncio_31]] - `references` [EXTRACTED]
 - [[mock_stream()_17]] - `contains` [EXTRACTED]
 - [[mock_stream()_23]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]

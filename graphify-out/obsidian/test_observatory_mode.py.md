@@ -12,7 +12,7 @@ tags:
 # test_observatory_mode.py
 
 ## Connections
-- [[FastAPI_5]] - `imports_from` [EXTRACTED]
+- [[FastAPI]] - `imports_from` [EXTRACTED]
 - [[KillSwitchConfig]] - `imports` [EXTRACTED]
 - [[KillSwitchMonitor]] - `imports` [EXTRACTED]
 - [[ModeRequest]] - `imports` [EXTRACTED]
@@ -27,9 +27,9 @@ tags:
 - [[TestObservatoryModeAPI]] - `contains` [EXTRACTED]
 - [[TestSetMode]] - `contains` [EXTRACTED]
 - [[_make_app()]] - `contains` [EXTRACTED]
-- [[api.py]] - `imports_from` [EXTRACTED]
-- [[asyncio_13]] - `imports` [EXTRACTED]
-- [[client()_20]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `imports_from` [EXTRACTED]
+- [[asyncio_11]] - `imports` [EXTRACTED]
+- [[client()_1]] - `contains` [EXTRACTED]
 - [[get_module_mode()]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[pipeline.py_1]] - `imports_from` [EXTRACTED]

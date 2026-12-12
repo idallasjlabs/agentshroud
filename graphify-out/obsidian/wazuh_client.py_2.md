@@ -16,7 +16,7 @@ tags:
 - [[Function Details_32]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_35]] - `contains` [EXTRACTED]
 - [[Key Rule ID Sets]] - `contains` [EXTRACTED]
-- [[Purpose_156]] - `contains` [EXTRACTED]
+- [[Purpose_155]] - `contains` [EXTRACTED]
 - [[Related_39]] - `contains` [EXTRACTED]
 - [[Responsibilities_39]] - `contains` [EXTRACTED]
 - [[Threat Model_19]] - `contains` [EXTRACTED]

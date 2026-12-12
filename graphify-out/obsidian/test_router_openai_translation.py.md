@@ -18,7 +18,7 @@ tags:
 - [[RouterConfig]] - `imports` [EXTRACTED]
 - [[Tests for §2.2 OpenAI-compatible target translation in MultiAgentRouter.…]] - `rationale_for` [EXTRACTED]
 - [[_mock_response()]] - `contains` [EXTRACTED]
-- [[httpx]] - `imports` [EXTRACTED]
+- [[httpx_1]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apirouter.py]] - `imports_from` [EXTRACTED]

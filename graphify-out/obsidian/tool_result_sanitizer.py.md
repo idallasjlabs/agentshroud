@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # tool_result_sanitizer.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `imports` [EXTRACTED]
-- [[RedactionResult_1]] - `imports` [EXTRACTED]
+- [[RedactionResult]] - `imports` [EXTRACTED]
 - [[Tool Result PII Sanitizer Wraps the existing PIISanitizer for tool-result-…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `contains` [EXTRACTED]
 - [[ToolResultSanitizer]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

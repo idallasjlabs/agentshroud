@@ -15,7 +15,7 @@ tags:
 - [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body…]] - `rationale_for` [EXTRACTED]
 - [[_drain()]] - `contains` [EXTRACTED]
 - [[mock_stream()_28]] - `contains` [EXTRACTED]
-- [[mock_stream()_8]] - `indirect_call` [INFERRED]
+- [[mock_stream()_9]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_call_llm_stream

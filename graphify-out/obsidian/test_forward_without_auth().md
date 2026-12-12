@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test forward endpoint rejects requests without auth]] - `rationale_for` [EXTRACTED]
-- [[asyncio_3]] - `references` [EXTRACTED]
+- [[asyncio_2]] - `references` [EXTRACTED]
 - [[test_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_integrationpy

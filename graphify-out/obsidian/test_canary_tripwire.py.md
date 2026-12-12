@@ -12,7 +12,7 @@ tags:
 # test_canary_tripwire.py
 
 ## Connections
-- [[CanaryConfig_1]] - `imports` [EXTRACTED]
+- [[CanaryConfig]] - `imports` [EXTRACTED]
 - [[CanaryTripwire]] - `imports` [EXTRACTED]
 - [[TestCanaryTripwire]] - `contains` [EXTRACTED]
 - [[TripwireResponse]] - `imports` [EXTRACTED]

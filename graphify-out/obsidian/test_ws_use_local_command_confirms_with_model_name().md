@@ -20,7 +20,7 @@ tags:
 - [[_llm_must_not_be_called()_4]] - `indirect_call` [INFERRED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
 - [[_pcm_bytes()]] - `calls` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 - [[use qwen' sets agent='direct', model='qwen3-14b', and confirms with the actual…]] - `rationale_for` [EXTRACTED]
 

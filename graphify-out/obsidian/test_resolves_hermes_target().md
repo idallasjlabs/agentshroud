@@ -15,7 +15,7 @@ tags:
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[asyncio_30]] - `references` [EXTRACTED]
 - [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - `rationale_for` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 

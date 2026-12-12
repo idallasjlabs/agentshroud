@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test health check with healthy agent]] - `rationale_for` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
+- [[asyncio_30]] - `references` [EXTRACTED]
 - [[mock_get()]] - `indirect_call` [INFERRED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 

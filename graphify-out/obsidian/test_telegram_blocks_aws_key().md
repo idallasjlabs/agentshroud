@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # test_telegram_blocks_aws_key()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio]] - `references` [EXTRACTED]
 - [[test_block_credentials.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

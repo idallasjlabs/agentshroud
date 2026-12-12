@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "lifespan.py"
+community: "SSHProxy"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/SSHProxy
 ---
 
 # test_config_with_ssh()
@@ -17,7 +17,7 @@ tags:
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[fixture_64]] - `references` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/SSHProxy

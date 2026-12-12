@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "version_routes.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/version_routespy
 ---
 
 # version_routes.py
@@ -18,7 +18,7 @@ tags:
 - [[check_current_version()]] - `imports` [EXTRACTED]
 - [[downgrade()]] - `imports` [EXTRACTED]
 - [[downgrade_version()]] - `contains` [EXTRACTED]
-- [[fastapi]] - `imports_from` [EXTRACTED]
+- [[fastapi_4]] - `imports_from` [EXTRACTED]
 - [[get_available_versions()]] - `contains` [EXTRACTED]
 - [[get_current_version()]] - `contains` [EXTRACTED]
 - [[get_version_history()]] - `contains` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[list_available_versions()]] - `imports` [EXTRACTED]
 - [[list_versions()]] - `imports` [EXTRACTED]
 - [[mask_credentials()]] - `imports` [EXTRACTED]
-- [[pydantic]] - `imports_from` [EXTRACTED]
+- [[pydantic_1]] - `imports_from` [EXTRACTED]
 - [[review_version()]] - `contains` [EXTRACTED]
 - [[rollback()]] - `imports` [EXTRACTED]
 - [[rollback_version()]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[upgrade()]] - `imports` [EXTRACTED]
 - [[upgrade_version()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/version_routespy

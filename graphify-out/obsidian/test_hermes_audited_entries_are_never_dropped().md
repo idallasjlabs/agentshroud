@@ -9,11 +9,10 @@ tags:
   - community/test_agent_cve_registrypy
 ---
 
-# test_hermes_summary_count_is_fourteen()
+# test_hermes_audited_entries_are_never_dropped()
 
 ## Connections
-- [[7 app-level entries + 7 dependency-chain entries added 2026-07-31 after a real…]] - `rationale_for` [EXTRACTED]
-- [[get_agent_cve_summary()]] - `calls` [EXTRACTED]
+- [[ASH-HERMES-001 through 014 came from a hand audit (7 app-level, 7 found in the…]] - `rationale_for` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy

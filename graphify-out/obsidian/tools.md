@@ -15,6 +15,6 @@ tags:
 - [[additionalProperties_2]] - `contains` [EXTRACTED]
 - [[maxProperties]] - `contains` [EXTRACTED]
 - [[properties_2]] - `contains` [EXTRACTED]
-- [[type_15]] - `contains` [EXTRACTED]
+- [[type_12]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tools

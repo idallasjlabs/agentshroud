@@ -16,7 +16,7 @@ tags:
 - [[Function Details_36]] - `contains` [EXTRACTED]
 - [[Injection Pattern Weights]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_39]] - `contains` [EXTRACTED]
-- [[Purpose_172]] - `contains` [EXTRACTED]
+- [[Purpose_171]] - `contains` [EXTRACTED]
 - [[Related_43]] - `contains` [EXTRACTED]
 - [[Responsibilities_43]] - `contains` [EXTRACTED]
 - [[web_content_scanner.py_1]] - `contains` [EXTRACTED]

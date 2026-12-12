@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "SidecarScanner"
+community: "test_e2e_proxy.py"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SidecarScanner
+  - community/test_e2e_proxypy
 ---
 
 # test_sidecar_scanner()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_24]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SidecarScanner
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

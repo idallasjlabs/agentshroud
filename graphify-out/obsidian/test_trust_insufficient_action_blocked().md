@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "TrustManager"
+community: "ApprovalQueueConfig"
 location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/ApprovalQueueConfig
 ---
 
 # test_trust_insufficient_action_blocked()
@@ -16,4 +16,4 @@ tags:
 - [[TrustLevel]] - `uses` [INFERRED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

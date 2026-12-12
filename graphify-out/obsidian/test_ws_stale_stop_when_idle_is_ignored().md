@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A STOP arriving outside SPEAKING (e.g. the tap landed just as TTS ended) must…]] - `rationale_for` [EXTRACTED]
 - [[_mock_ws()]] - `calls` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

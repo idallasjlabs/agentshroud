@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_73]] - `references` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_key_rotationpy

@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_result_pii.py"
+source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "code"
-community: "RedactionResult"
-location: "L278"
+community: "test_collaborator_tracker.py"
+location: "L18"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/RedactionResult
+  - graphify/EXTRACTED
+  - community/test_collaborator_trackerpy
 ---
 
 # tracker()
 
 ## Connections
-- [[dot-_close_middleware_after()]] - `indirect_call` [INFERRED]
+- [[CollaboratorActivityTracker]] - `uses` [INFERRED]
+- [[fixture_51]] - `references` [EXTRACTED]
+- [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/RedactionResult
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy

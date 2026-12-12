@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Probe 1.9 PII sanitizer must redact SSN on inbound messages.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_77]] - `references` [EXTRACTED]
+- [[asyncio_78]] - `references` [EXTRACTED]
 - [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

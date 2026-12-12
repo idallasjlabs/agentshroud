@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_timeout_wait_for()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_66]] - `references` [EXTRACTED]
+- [[asyncio_68]] - `references` [EXTRACTED]
 - [[test_image_verifier.py]] - `contains` [EXTRACTED]
 - [[verify_image()]] - `calls` [EXTRACTED]
 

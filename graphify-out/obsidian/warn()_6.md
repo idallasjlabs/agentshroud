@@ -15,6 +15,7 @@ tags:
 - [[_agent_selfcheck()]] - `calls` [EXTRACTED]
 - [[_attempt_rollback()]] - `calls` [EXTRACTED]
 - [[_ensure_build_space()]] - `calls` [EXTRACTED]
+- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
 - [[_prune_build_cache()]] - `calls` [EXTRACTED]
 - [[_take_apply_lock()]] - `calls` [EXTRACTED]
 - [[phase_apply()]] - `calls` [EXTRACTED]

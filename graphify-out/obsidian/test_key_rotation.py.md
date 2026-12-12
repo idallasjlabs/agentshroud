@@ -25,7 +25,7 @@ tags:
 - [[TestKeyRotationManager]] - `contains` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `contains` [EXTRACTED]
 - [[Tests for automated key rotation (R-22)]] - `rationale_for` [EXTRACTED]
-- [[asyncio_71]] - `imports` [EXTRACTED]
+- [[asyncio_73]] - `imports` [EXTRACTED]
 - [[key_rotation.py]] - `imports_from` [EXTRACTED]
 - [[key_rotation_config.py]] - `imports_from` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]

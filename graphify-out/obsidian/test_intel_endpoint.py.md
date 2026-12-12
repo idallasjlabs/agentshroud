@@ -22,10 +22,10 @@ tags:
 - [[_StreamResp]] - `contains` [EXTRACTED]
 - [[_draft()]] - `contains` [EXTRACTED]
 - [[_inject_fetcher()]] - `contains` [EXTRACTED]
-- [[api.py]] - `imports_from` [EXTRACTED]
+- [[api.py_2]] - `imports_from` [EXTRACTED]
 - [[citation_verifier.py]] - `imports_from` [EXTRACTED]
 - [[client()_16]] - `contains` [EXTRACTED]
-- [[fastapi]] - `imports_from` [EXTRACTED]
+- [[fastapi_4]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `imports` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 

@@ -17,6 +17,6 @@ tags:
 - [[tts_task()]] - `calls` [INFERRED]
 - [[ui_face.c]] - `contains` [EXTRACTED]
 - [[voice_task()]] - `calls` [INFERRED]
-- [[ws_vg_state_t_1]] - `references` [EXTRACTED]
+- [[ws_vg_state_t]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/app_mainc

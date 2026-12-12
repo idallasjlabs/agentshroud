@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/conftest.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
 community: "lifespan.py"
-location: "L91"
+location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -13,12 +13,11 @@ tags:
 
 ## Connections
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - `rationale_for` [EXTRACTED]
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture]] - `references` [EXTRACTED]
+- [[fixture_59]] - `references` [EXTRACTED]
+- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/lifespanpy

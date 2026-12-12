@@ -16,7 +16,7 @@ tags:
 - [[EventBus]] - `uses` [INFERRED]
 - [[_SendSpy]] - `calls` [EXTRACTED]
 - [[_alert_event()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

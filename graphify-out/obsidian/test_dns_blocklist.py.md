@@ -19,7 +19,7 @@ tags:
 - [[TestParseHostsLine]] - `contains` [EXTRACTED]
 - [[TestStats]] - `contains` [EXTRACTED]
 - [[Tests for the in-process DNS blocklist (replaced Pi-hole integration).]] - `rationale_for` [EXTRACTED]
-- [[asyncio_81]] - `imports` [EXTRACTED]
+- [[asyncio_82]] - `imports` [EXTRACTED]
 - [[dns_blocklist.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSBlocklist

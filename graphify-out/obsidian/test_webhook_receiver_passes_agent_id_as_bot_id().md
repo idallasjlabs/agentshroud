@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[WebhookReceiver]] - `uses` [INFERRED]
-- [[asyncio_29]] - `references` [EXTRACTED]
+- [[asyncio_28]] - `references` [EXTRACTED]
 - [[process_webhook passes agent_id as bot_id to record_activity.]] - `rationale_for` [EXTRACTED]
 - [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 

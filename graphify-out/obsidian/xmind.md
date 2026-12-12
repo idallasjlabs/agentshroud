@@ -2,7 +2,7 @@
 source_file: "opencode.json"
 type: "code"
 community: "mcp"
-location: "L39"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,10 @@ tags:
 # xmind
 
 ## Connections
-- [[command_8]] - `contains` [EXTRACTED]
-- [[enabled_8]] - `contains` [EXTRACTED]
+- [[command_5]] - `contains` [EXTRACTED]
+- [[enabled_5]] - `contains` [EXTRACTED]
 - [[environment_1]] - `contains` [EXTRACTED]
 - [[mcp]] - `contains` [EXTRACTED]
-- [[type_13]] - `contains` [EXTRACTED]
+- [[type_10]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

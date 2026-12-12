@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[LLMProxy]] - `uses` [INFERRED]
 - [[Same regression as…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_49]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

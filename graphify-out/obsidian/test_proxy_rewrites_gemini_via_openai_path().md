@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[LLMProxy]] - `uses` [INFERRED]
 - [[The combined path v1chatcompletions with model=gemini- must end up POSTing…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_12]] - `references` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 - [[fake_open()]] - `indirect_call` [INFERRED]
 - [[mock_forward()_1]] - `indirect_call` [INFERRED]
 - [[test_gemini_via_openai_path.py]] - `contains` [EXTRACTED]
