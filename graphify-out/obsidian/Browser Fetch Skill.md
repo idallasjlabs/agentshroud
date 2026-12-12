@@ -12,9 +12,9 @@ tags:
 # Browser Fetch Skill
 
 ## Connections
-- [[Features]] - `contains` [EXTRACTED]
+- [[Features_1]] - `contains` [EXTRACTED]
 - [[Security_8]] - `contains` [EXTRACTED]
-- [[Usage_15]] - `contains` [EXTRACTED]
+- [[Usage_14]] - `contains` [EXTRACTED]
 - [[Use Cases_2]] - `contains` [EXTRACTED]
 - [[browser-fetchSKILL]] - `contains` [EXTRACTED]
 

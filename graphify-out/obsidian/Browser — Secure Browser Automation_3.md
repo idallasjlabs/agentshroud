@@ -24,6 +24,6 @@ tags:
 - [[Security Configuration_1]] - `contains` [EXTRACTED]
 - [[Security Guarantees_2]] - `contains` [EXTRACTED]
 - [[Troubleshooting_31]] - `contains` [EXTRACTED]
-- [[Usage_102]] - `contains` [EXTRACTED]
+- [[Usage_101]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

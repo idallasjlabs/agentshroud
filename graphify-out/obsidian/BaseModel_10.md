@@ -1,24 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/models.py"
+community: "version_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/version_routespy
 ---
 
 # BaseModel
 
 ## Connections
-- [[AuditLogEntry]] - `inherits` [EXTRACTED]
-- [[ContributorRecord]] - `inherits` [EXTRACTED]
-- [[EgressRequest_1]] - `inherits` [EXTRACTED]
-- [[ResourceUsage]] - `inherits` [EXTRACTED]
-- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
-- [[SCLError]] - `inherits` [EXTRACTED]
-- [[SecurityEvent]] - `inherits` [EXTRACTED]
-- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
-- [[WSEvent]] - `inherits` [EXTRACTED]
+- [[RollbackRequest]] - `inherits` [EXTRACTED]
+- [[VersionRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/version_routespy

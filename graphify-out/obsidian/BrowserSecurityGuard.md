@@ -12,9 +12,9 @@ tags:
 # BrowserSecurityGuard
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_187]] - `calls` [EXTRACTED]
-- [[dot-__init__()_138]] - `method` [EXTRACTED]
+- [[dot-__init__()_206]] - `calls` [EXTRACTED]
+- [[dot-__init__()_108]] - `calls` [EXTRACTED]
+- [[dot-__init__()_133]] - `method` [EXTRACTED]
 - [[dot-analyze_content()]] - `method` [EXTRACTED]
 - [[dot-analyze_screenshot()]] - `method` [EXTRACTED]
 - [[dot-can_enter_credentials()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
-- [[guard()_3]] - `uses` [INFERRED]
+- [[guard()_4]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]

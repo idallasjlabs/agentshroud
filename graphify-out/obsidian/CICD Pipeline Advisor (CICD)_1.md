@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-cicdREADME]] - `contains` [EXTRACTED]
-- [[Purpose_53]] - `contains` [EXTRACTED]
+- [[Purpose_54]] - `contains` [EXTRACTED]
 - [[Related Skills_17]] - `contains` [EXTRACTED]
-- [[Usage_25]] - `contains` [EXTRACTED]
+- [[Usage_24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_CICD
