@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "BlockingPipeline"
+community: "test_telegram_proxy_inbound.py"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/test_telegram_proxy_inboundpy
 ---
 
 # EncodingDetectingPipeline
 
 ## Connections
-- [[dot-process_inbound()_4]] - `method` [EXTRACTED]
+- [[dot-process_inbound()_2]] - `method` [EXTRACTED]
 - [[dot-test_encoding_detected_on_getUpdates()]] - `calls` [EXTRACTED]
 - [[Pipeline that detects base64-encoded injections.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy

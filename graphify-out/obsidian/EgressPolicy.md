@@ -12,14 +12,14 @@ tags:
 # EgressPolicy
 
 ## Connections
-- [[dot-__init__()_40]] - `calls` [EXTRACTED]
+- [[dot-__init__()_43]] - `calls` [EXTRACTED]
 - [[dot-get_policy()_1]] - `references` [EXTRACTED]
 - [[dot-matches_domain()]] - `method` [EXTRACTED]
 - [[dot-matches_ip()]] - `method` [EXTRACTED]
 - [[dot-matches_port()]] - `method` [EXTRACTED]
 - [[dot-set_agent_policy()]] - `references` [EXTRACTED]
-- [[dot-setup_method()_22]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_5]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_21]] - `calls` [EXTRACTED]
 - [[dot-test_agent_specific_policy()]] - `calls` [EXTRACTED]
 - [[dot-test_allowed_cidr()]] - `calls` [EXTRACTED]
 - [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - `calls` [EXTRACTED]

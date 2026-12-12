@@ -33,7 +33,7 @@ tags:
 - [[An unverified competitor claim submitted for citation checking.]] - `rationale_for` [EXTRACTED]
 - [[TestVerifyEntry]] - `uses` [INFERRED]
 - [[TestVerifyReport]] - `uses` [INFERRED]
-- [[api.py]] - `imports` [EXTRACTED]
+- [[api.py_2]] - `imports` [EXTRACTED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
 - [[submit_competitive_intel()]] - `uses` [INFERRED]
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]

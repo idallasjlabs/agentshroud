@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolACLEnforcer"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/PromptGuard
 ---
 
 # Enum
 
 ## Connections
-- [[TrustLevel_1]] - `inherits` [EXTRACTED]
-- [[ViolationType]] - `inherits` [EXTRACTED]
-- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/PromptGuard
