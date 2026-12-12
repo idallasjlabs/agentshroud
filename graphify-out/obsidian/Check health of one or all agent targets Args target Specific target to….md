@@ -12,6 +12,6 @@ tags:
 # Check health of one or all agent targets Args: target: Specific target to…
 
 ## Connections
-- [[dot-health_check()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-health_check()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/AgentTarget

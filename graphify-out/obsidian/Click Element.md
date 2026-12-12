@@ -12,6 +12,6 @@ tags:
 # Click Element
 
 ## Connections
-- [[Usage_101]] - `contains` [EXTRACTED]
+- [[Usage_100]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation
