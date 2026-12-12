@@ -869,25 +869,29 @@ check "T20: openclaw health reporting plugin errors fails verify" \
 # dev-merge-commit-<date>.txt, which dev writes only after its PR merges. A
 # one-shot check at 06:00 loses the week whenever dev is still working.
 T21="$TMPROOT/t21"; mkdir -p "$T21"
+# 2026-12-12: the wait now runs only while dev's run for today is live
+# (sunday_wait_for_dev_signal); a day with no dev run must not wait at all.
 # shellcheck disable=SC2016  # expands in the child shell, by design
-waitf() {
+waitd() {
     env -i PATH="/usr/bin:/bin" SUNDAY_WAIT_POLL=1 "$BASH_BIN" -c \
-        '. "$1"; shift; sunday_wait_for_file "$@"' _ "$LIB" "$@" 2>/dev/null
+        '. "$1"; shift; sunday_wait_for_dev_signal "$@"' _ "$LIB" "$@" 2>/dev/null
 }
 now21="$(date +%s)"
-touch "$T21/present"
+mkdir -p "$T21/present" "$T21/none" "$T21/late"
+touch "$T21/present/dev-merge-commit-2026-12-13.txt"
+printf '{\n  "pid": %s,\n  "final": false,\n}\n' "$$" > "$T21/late/launcher-agentshroud-bot-2026-12-13.json"
 check "T21: signal already there -> found, no wait" \
-    "$([ "$(waitf "$T21/present" "$((now21 + 30))")" = found ] && echo true || echo false)"
-check "T21: deadline already past -> timeout, no wait" \
-    "$([ "$(waitf "$T21/absent" "$((now21 - 1))")" = timeout ] && echo true || echo false)"
+    "$([ "$(waitd "$T21/present" 2026-12-13 "$((now21 + 30))")" = found ] && echo true || echo false)"
+check "T21: no dev run today -> dev-not-running, no wait" \
+    "$([ "$(waitd "$T21/none" 2026-12-13 "$((now21 + 30))")" = dev-not-running ] && echo true || echo false)"
 check "T21: no deadline armed (launch after it) -> one look, no wait" \
-    "$([ "$(waitf "$T21/absent" '')" = no-deadline ] && echo true || echo false)"
-( sleep 2; touch "$T21/late" ) &
-got21="$(waitf "$T21/late" "$((now21 + 30))")"
+    "$([ "$(waitd "$T21/none" 2026-12-13 '')" = no-deadline ] && echo true || echo false)"
+( sleep 2; touch "$T21/late/dev-merge-commit-2026-12-13.txt" ) &
+got21="$(waitd "$T21/late" 2026-12-13 "$((now21 + 30))")"
 wait
-check "T21: signal that lands while waiting -> found" \
+check "T21: signal that lands while dev runs -> found" \
     "$([ "$got21" = found ] && echo true || echo false)" "got=$got21"
-pre21="$(awk '/_session_guard "\$SESSION"/{g=NR} /sunday_wait_for_file/{w=NR} /git fetch origin main/{if(!f)f=NR} END{print g, w, f}' "$WRAP_SH")"
+pre21="$(awk '/_session_guard "\$SESSION"/{g=NR} /sunday_wait_for_dev_signal "\$HANDOFF_DIR"/{w=NR} /git fetch origin main/{if(!f)f=NR} END{print g, w, f}' "$WRAP_SH")"
 check "T21: wrapper waits after the session guard and before fetching main" \
     "$(set -- $pre21; [ -n "${3:-}" ] && [ "$1" -lt "$2" ] && [ "$2" -lt "$3" ] && echo true || echo false)" "lines=$pre21"
 check "T21: the wait is armed only by SUNDAY_WAIT_FOR_DEV_UNTIL (prod's plist)" \

@@ -312,10 +312,12 @@ esac
 # fetch below picks up dev's merge. Armed only by SUNDAY_WAIT_FOR_DEV_UNTIL
 # (prod's plist; dev never sets it) and never on --force. On timeout the
 # session still launches: its own gate reports BLOCKED and writes the report.
+# It waits only while dev's run for today is live (2026-12-12: a catch-up day
+# with no dev run lost 40 minutes here, then the promotion to the cutoff).
 if [ -n "${SUNDAY_WAIT_FOR_DEV_UNTIL:-}" ] && [ "$FORCE" -eq 0 ]; then
-  _dev_signal="${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}/dev-merge-commit-${TODAY}.txt"
-  echo "[sunday-upgrade] $(date '+%H:%M:%S') waiting for dev's merge signal ${_dev_signal} until ${SUNDAY_WAIT_FOR_DEV_UNTIL}"
-  _dev_wait="$(sunday_wait_for_file "$_dev_signal" "$(sunday_deadline_epoch "$SUNDAY_WAIT_FOR_DEV_UNTIL")")"
+  _dev_signal="${HANDOFF_DIR}/dev-merge-commit-${TODAY}.txt"
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') waiting for dev's merge signal ${_dev_signal} until ${SUNDAY_WAIT_FOR_DEV_UNTIL} (only while dev's run today is live)"
+  _dev_wait="$(sunday_wait_for_dev_signal "$HANDOFF_DIR" "$TODAY" "$(sunday_deadline_epoch "$SUNDAY_WAIT_FOR_DEV_UNTIL")")"
   echo "[sunday-upgrade] $(date '+%H:%M:%S') dev merge signal: ${_dev_wait}"
 fi
 

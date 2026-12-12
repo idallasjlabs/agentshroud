@@ -297,3 +297,130 @@ def test_lock_without_an_owner_falls_back_to_its_age(tmp_path, bindir, lock, age
 def test_exit_never_removes_another_runs_lock(tmp_path, bindir, lock):
     _run_lock(tmp_path, bindir, lock, after='echo 999999 > "$LOCK_DIR/pid"')
     assert (lock / "pid").read_text().strip() == "999999"
+
+
+# ── Prod launcher: don't wait for a dev run that isn't happening ─────────────
+# 2026-12-12: the 06:00 prod catch-up waited 40 minutes for today's dev merge
+# signal although dev had not run at all that day. It started at 06:40, was
+# still building at the 07:20 cutoff, and the promotion was lost.
+
+DEV = "agentshroud-bot"
+TODAY = "2026-12-13"
+
+
+def _dev_launcher(handoff: Path, final: bool, pid: int) -> None:
+    (handoff / f"launcher-{DEV}-{TODAY}.json").write_text(
+        "{\n"
+        f'  "account": "{DEV}",\n'
+        f'  "date": "{TODAY}",\n'
+        '  "updated": "2026-12-13T01:00:00-0500",\n'
+        '  "stage": "session",\n'
+        '  "exit_code": 0,\n'
+        f'  "pid": {pid},\n'
+        f'  "final": {"true" if final else "false"},\n'
+        '  "note": ""\n'
+        "}\n"
+    )
+
+
+def _wait_dev(handoff: Path, deadline_in: int, after: str = "") -> tuple[str, float]:
+    script = (
+        f'. "{SCAN_LIB}"\n'
+        f"{after}\n"
+        f'sunday_wait_for_dev_signal "{handoff}" {TODAY} $(( $(date +%s) + {deadline_in} )) {DEV}\n'
+    )
+    start = time.monotonic()
+    out = subprocess.run(
+        ["bash", "-c", script],
+        env={**os.environ, "SUNDAY_WAIT_POLL": "1"},
+        capture_output=True,
+        text=True,
+        timeout=40,
+    )
+    return out.stdout.strip(), time.monotonic() - start
+
+
+@pytest.fixture
+def handoff(tmp_path):
+    path = tmp_path / "handoff"
+    path.mkdir()
+    return path
+
+
+def test_no_wait_when_dev_has_not_run_today(handoff):
+    result, took = _wait_dev(handoff, deadline_in=30)
+    assert result == "dev-not-running"
+    assert took < 5
+
+
+def test_no_wait_when_dev_finished_without_merging(handoff):
+    _dev_launcher(handoff, final=True, pid=1)
+    result, took = _wait_dev(handoff, deadline_in=30)
+    assert result == "dev-finished"
+    assert took < 5
+
+
+def test_no_wait_when_dev_launcher_died(handoff):
+    dead = subprocess.Popen(["true"])
+    dead.wait()
+    _dev_launcher(handoff, final=False, pid=dead.pid)
+    result, took = _wait_dev(handoff, deadline_in=30)
+    assert result == "dev-finished"
+    assert took < 5
+
+
+def test_signal_already_there_is_found_at_once(handoff):
+    (handoff / f"dev-merge-commit-{TODAY}.txt").write_text("abc\n")
+    result, took = _wait_dev(handoff, deadline_in=30)
+    assert result == "found"
+    assert took < 5
+
+
+def test_waits_while_dev_runs_and_finds_its_signal(handoff):
+    live = subprocess.Popen(["sleep", "30"])
+    try:
+        _dev_launcher(handoff, final=False, pid=live.pid)
+        signal = handoff / f"dev-merge-commit-{TODAY}.txt"
+        result, took = _wait_dev(
+            handoff, deadline_in=30, after=f'( sleep 3; echo abc > "{signal}" ) &'
+        )
+        assert result == "found"
+        assert 2 < took < 15
+    finally:
+        live.kill()
+        live.wait()
+
+
+def test_stops_waiting_when_dev_finishes_mid_wait(handoff):
+    live = subprocess.Popen(["sleep", "30"])
+    try:
+        _dev_launcher(handoff, final=False, pid=live.pid)
+        record = handoff / f"launcher-{DEV}-{TODAY}.json"
+        result, took = _wait_dev(
+            handoff,
+            deadline_in=30,
+            after=f'( sleep 3; sed -i.bak "s/\\"final\\": false/\\"final\\": true/" "{record}" ) &',
+        )
+        assert result == "dev-finished"
+        assert 2 < took < 15
+    finally:
+        live.kill()
+        live.wait()
+
+
+def test_times_out_while_dev_still_runs(handoff):
+    live = subprocess.Popen(["sleep", "30"])
+    try:
+        _dev_launcher(handoff, final=False, pid=live.pid)
+        result, took = _wait_dev(handoff, deadline_in=3)
+        assert result == "timeout"
+        assert took < 10
+    finally:
+        live.kill()
+        live.wait()
+
+
+def test_launcher_uses_the_dev_aware_wait():
+    launcher = (REPO / "scripts" / "sunday-upgrade.sh").read_text()
+    assert 'sunday_wait_for_dev_signal "$HANDOFF_DIR" "$TODAY"' in launcher
+    assert "sunday_wait_for_file" not in launcher
