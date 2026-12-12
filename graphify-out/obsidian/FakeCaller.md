@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "FakeCaller"
+community: "test_soc_edge.py"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeCaller
+  - community/test_soc_edgepy
 ---
 
 # FakeCaller
 
 ## Connections
-- [[dot-__init__()_44]] - `method` [EXTRACTED]
-- [[dot-is_owner()]] - `method` [EXTRACTED]
+- [[dot-__init__()_181]] - `method` [EXTRACTED]
+- [[dot-is_owner()_3]] - `method` [EXTRACTED]
 - [[dot-require()]] - `method` [EXTRACTED]
 - [[dot-test_owner_only()]] - `calls` [EXTRACTED]
 - [[dot-test_rbac_denial_is_403()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[holder()]] - `calls` [EXTRACTED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeCaller
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

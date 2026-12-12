@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServerConfig"
+community: "_patch_urlopen"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/_patch_urlopen
 ---
 
 # Exception
 
 ## Connections
-- [[ConfigValidationError]] - `inherits` [EXTRACTED]
+- [[_patch_urlopen()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/_patch_urlopen

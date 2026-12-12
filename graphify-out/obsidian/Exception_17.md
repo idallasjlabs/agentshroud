@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_resource_guard_limits.py"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_resource_guard_limitspy
+  - community/SessionManager
 ---
 
 # Exception
 
 ## Connections
-- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
+- [[SessionError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy
+#graphify/code #graphify/EXTRACTED #community/SessionManager

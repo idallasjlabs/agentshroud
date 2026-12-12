@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "_skills_reload_impl"
+community: "SkillGuardBlocked"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_skills_reload_impl
+  - community/SkillGuardBlocked
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl
+#graphify/code #graphify/EXTRACTED #community/SkillGuardBlocked
