@@ -12,9 +12,9 @@ tags:
 # macOS System Administrator (MAC)
 
 ## Connections
-- [[Purpose_60]] - `contains` [EXTRACTED]
+- [[Purpose_61]] - `contains` [EXTRACTED]
 - [[Related Skills_24]] - `contains` [EXTRACTED]
-- [[Usage_32]] - `contains` [EXTRACTED]
+- [[Usage_31]] - `contains` [EXTRACTED]
 - [[mac-app-discoveryREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/macOS_System_Administrator_MAC

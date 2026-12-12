@@ -1,17 +1,23 @@
 ---
-source_file: "gateway/tests/test_security_audit_advanced.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "test_security_audit.py"
-location: "L239"
+community: "cli/main.py"
+location: "L346"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_security_auditpy
+  - graphify/EXTRACTED
+  - community/cli/mainpy
 ---
 
 # scan()
 
 ## Connections
-- [[dot-test_prompt_guard_concurrent_scans()]] - `indirect_call` [INFERRED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[Trigger a security scan.]] - `rationale_for` [EXTRACTED]
+- [[_output()]] - `calls` [EXTRACTED]
+- [[argument]] - `references` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[command_6]] - `references` [EXTRACTED]
+- [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

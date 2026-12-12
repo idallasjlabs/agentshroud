@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "middleware.py"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/middlewarepy
 ---
 
 # Initialize all security modules.
 
 ## Connections
-- [[dot-__init__()_208]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_206]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

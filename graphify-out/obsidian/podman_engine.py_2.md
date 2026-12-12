@@ -16,7 +16,7 @@ tags:
 - [[Function Details_29]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_32]] - `contains` [EXTRACTED]
 - [[Key Differences from DockerEngine]] - `contains` [EXTRACTED]
-- [[Purpose_153]] - `contains` [EXTRACTED]
+- [[Purpose_152]] - `contains` [EXTRACTED]
 - [[Related_36]] - `contains` [EXTRACTED]
 - [[Responsibilities_36]] - `contains` [EXTRACTED]
 - [[podman_engine.py_1]] - `contains` [EXTRACTED]

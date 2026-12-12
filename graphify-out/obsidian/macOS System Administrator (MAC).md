@@ -12,9 +12,9 @@ tags:
 # macOS System Administrator (MAC)
 
 ## Connections
-- [[Purpose_36]] - `contains` [EXTRACTED]
+- [[Purpose_34]] - `contains` [EXTRACTED]
 - [[Related Skills_2]] - `contains` [EXTRACTED]
-- [[Usage_9]] - `contains` [EXTRACTED]
+- [[Usage_8]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-macREADME]] - `contains` [EXTRACTED]
 

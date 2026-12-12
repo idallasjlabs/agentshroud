@@ -1,24 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/descriptors.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L257"
+community: "test_cli_coverage.py"
+location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_cli_coveragepy
 ---
 
 # main()
 
 ## Connections
-- [[_keychain_has()]] - `calls` [EXTRACTED]
-- [[_keychain_read()]] - `calls` [EXTRACTED]
-- [[_keychain_store()]] - `calls` [EXTRACTED]
-- [[build_manifest()]] - `calls` [EXTRACTED]
-- [[canonical_bytes()]] - `calls` [EXTRACTED]
-- [[descriptors.py]] - `contains` [EXTRACTED]
-- [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
-- [[verify_descriptors()]] - `calls` [EXTRACTED]
+- [[cli()]] - `calls` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[test_main_entrypoint_runs_cli_group()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "asyncio"
-location: "L450"
+community: "TestInteractiveApproval"
+location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestInteractiveApproval
 ---
 
 # notify_pending()
 
 ## Connections
-- [[test_egress_filter_notifies_on_deny()]] - `contains` [EXTRACTED]
+- [[test_egress_filter_no_notification_on_allow()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestInteractiveApproval

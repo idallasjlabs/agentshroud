@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "RuntimeConfig"
+community: "Request"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/Request
 ---
 
 # put
 
 ## Connections
-- [[set_mode()]] - `references` [EXTRACTED]
-- [[update_config()]] - `references` [EXTRACTED]
+- [[set_user_role()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/code #graphify/EXTRACTED #community/Request

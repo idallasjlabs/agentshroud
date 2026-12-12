@@ -12,7 +12,7 @@ tags:
 # match_entry()
 
 ## Connections
-- [[Any_40]] - `references` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
 - [[Counter]] - `references` [EXTRACTED]
 - [[Match a single registry entry to at most one advisory, honestly. Returns a…]] - `rationale_for` [EXTRACTED]
 - [[MatchResult]] - `calls` [EXTRACTED]

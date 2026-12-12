@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "CanaryConfig"
+community: "OutputCanary"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/OutputCanary
 ---
 
 # Initialize the Output Canary System. Args: config: Optional configuration. Uses…
 
 ## Connections
-- [[dot-__init__()_41]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_214]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig
+#graphify/rationale #graphify/EXTRACTED #community/OutputCanary

@@ -12,7 +12,7 @@ tags:
 # now()
 
 ## Connections
-- [[fixture_122]] - `references` [EXTRACTED]
+- [[fixture_118]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

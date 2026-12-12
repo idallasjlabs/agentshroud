@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "set_mode"
+community: "test_observatory_mode.py"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/set_mode
+  - community/test_observatory_modepy
 ---
 
 # set_mode()
@@ -18,8 +18,8 @@ tags:
 - [[ModeRequest]] - `references` [EXTRACTED]
 - [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - `rationale_for` [EXTRACTED]
 - [[_auto_revert()]] - `contains` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
-- [[put_2]] - `references` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
+- [[put]] - `references` [EXTRACTED]
 - [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/set_mode
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

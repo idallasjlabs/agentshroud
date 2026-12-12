@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Key Output]] - `contains` [EXTRACTED]
-- [[Purpose_42]] - `contains` [EXTRACTED]
-- [[Related Notes_55]] - `contains` [EXTRACTED]
+- [[Purpose_40]] - `contains` [EXTRACTED]
+- [[Related Notes_53]] - `contains` [EXTRACTED]
 - [[Responsibilities_13]] - `contains` [EXTRACTED]
 - [[proxy_status.py_1]] - `contains` [EXTRACTED]
 

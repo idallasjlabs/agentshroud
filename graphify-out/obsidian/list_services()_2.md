@@ -19,7 +19,7 @@ tags:
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[_app_state()_1]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
+- [[get_9]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 

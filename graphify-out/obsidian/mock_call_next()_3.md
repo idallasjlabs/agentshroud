@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "Request"
+community: "test_main_simple.py"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Request
+  - community/test_main_simplepy
 ---
 
 # mock_call_next()
@@ -18,4 +18,4 @@ tags:
 - [[test_log_requests_middleware()]] - `indirect_call` [INFERRED]
 - [[test_security_headers_middleware_normal_response()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Request
+#graphify/code #graphify/INFERRED #community/test_main_simplepy

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MultiAgentRouter]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_63]] - `references` [EXTRACTED]
+- [[fixture_56]] - `references` [EXTRACTED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

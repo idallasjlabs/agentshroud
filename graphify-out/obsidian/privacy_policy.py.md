@@ -12,7 +12,7 @@ tags:
 # privacy_policy.py
 
 ## Connections
-- [[Enum_34]] - `imports_from` [EXTRACTED]
+- [[Enum_33]] - `imports_from` [EXTRACTED]
 - [[Privacy Policy Enforcer (v0.9.0 Tranche 2) Admin-defined configuration…]] - `rationale_for` [EXTRACTED]
 - [[PrivacyPolicy]] - `contains` [EXTRACTED]
 - [[PrivacyPolicyEnforcer]] - `contains` [EXTRACTED]

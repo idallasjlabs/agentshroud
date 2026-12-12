@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/web_proxypy
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EgressChannel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

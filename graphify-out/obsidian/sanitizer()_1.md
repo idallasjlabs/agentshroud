@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_block_credentials.py"
+source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # sanitizer()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_2]] - `references` [EXTRACTED]
-- [[test_block_credentials.py]] - `contains` [EXTRACTED]
+- [[fixture_1]] - `references` [EXTRACTED]
+- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

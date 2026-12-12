@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "SkillGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/SkillGuard
 ---
 
 # IntEnum
 
 ## Connections
-- [[TrustLevel]] - `inherits` [EXTRACTED]
+- [[Recommendation]] - `inherits` [EXTRACTED]
+- [[Severity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

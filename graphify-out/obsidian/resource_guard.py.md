@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "test_resource_guard_limits.py"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_resource_guard_limitspy
+  - community/ResourceGuard
 ---
 
 # resource_guard.py
@@ -15,7 +15,7 @@ tags:
 - [[Resource Exhaustion Guard - Security Hardening Module Monitor and limit…]] - `rationale_for` [EXTRACTED]
 - [[ResourceGuard]] - `contains` [EXTRACTED]
 - [[ResourceLimits]] - `contains` [EXTRACTED]
-- [[ResourceUsage_1]] - `contains` [EXTRACTED]
+- [[ResourceUsage]] - `contains` [EXTRACTED]
 - [[VRAMHeadroomError]] - `contains` [EXTRACTED]
 - [[get_resource_guard()]] - `contains` [EXTRACTED]
 - [[middleware.py]] - `imports_from` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[test_resource_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

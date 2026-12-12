@@ -12,7 +12,7 @@ tags:
 # IntelReportStore
 
 ## Connections
-- [[dot-__init__()_18]] - `method` [EXTRACTED]
+- [[dot-__init__()_14]] - `method` [EXTRACTED]
 - [[dot-_load_latest_file()]] - `method` [EXTRACTED]
 - [[dot-load_all()_1]] - `method` [EXTRACTED]
 - [[dot-load_latest()]] - `method` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[TestIntelReportStore]] - `uses` [INFERRED]
 - [[TestVerifyReport]] - `uses` [INFERRED]
 - [[_intel_store()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
+- [[api.py_2]] - `imports` [EXTRACTED]
 - [[intel_report.py]] - `contains` [EXTRACTED]
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_intel_pipeline.py]] - `imports` [EXTRACTED]

@@ -15,7 +15,7 @@ tags:
 - [[_inline()]] - `calls` [EXTRACTED]
 - [[_render_table()]] - `calls` [EXTRACTED]
 - [[_save_fence()]] - `indirect_call` [INFERRED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_12]] - `calls` [EXTRACTED]
 - [[render_md_email.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/render_md_emailpy

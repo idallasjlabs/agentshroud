@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-cursormcp.json]] - `contains` [EXTRACTED]
 - [[opthomebrewbinnpx]] - `references` [EXTRACTED]
-- [[PATH_53]] - `requires_env` [EXTRACTED]
+- [[PATH_48]] - `requires_env` [EXTRACTED]
 - [[safari-mcp]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/cursor/mcpjson

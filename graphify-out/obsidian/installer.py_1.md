@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Endpoints (Inferred)]] - `contains` [EXTRACTED]
 - [[Key Features_1]] - `contains` [EXTRACTED]
-- [[Purpose_29]] - `contains` [EXTRACTED]
-- [[Related Notes_43]] - `contains` [EXTRACTED]
+- [[Purpose_27]] - `contains` [EXTRACTED]
+- [[Related Notes_41]] - `contains` [EXTRACTED]
 - [[When Used]] - `contains` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 

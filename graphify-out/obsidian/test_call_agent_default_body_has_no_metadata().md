@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DEFAULT OFF forwardstream body carries NO metadata key — byte-for-byte…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[asyncio_13]] - `references` [EXTRACTED]
 - [[mock_stream()_13]] - `indirect_call` [INFERRED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 

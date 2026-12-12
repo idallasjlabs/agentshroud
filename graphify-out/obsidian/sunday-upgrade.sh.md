@@ -12,7 +12,7 @@ tags:
 # sunday-upgrade.sh
 
 ## Connections
-- [[PATH_25]] - `defines` [EXTRACTED]
+- [[PATH_20]] - `defines` [EXTRACTED]
 - [[_check_dialog()]] - `defines` [EXTRACTED]
 - [[_notify_on_exit()]] - `defines` [EXTRACTED]
 - [[_other_run_live()]] - `defines` [EXTRACTED]

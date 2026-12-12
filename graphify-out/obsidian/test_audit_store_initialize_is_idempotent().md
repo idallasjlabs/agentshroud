@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AuditStore]] - `uses` [INFERRED]
 - [[AuditStore same idempotency contract as ApprovalStore.]] - `rationale_for` [EXTRACTED]
-- [[Path_34]] - `references` [EXTRACTED]
+- [[Path_31]] - `references` [EXTRACTED]
 - [[asyncio_35]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 

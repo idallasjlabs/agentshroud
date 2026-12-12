@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "test_edge_e2e_sdk.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_edge_e2e_sdkpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
+- [[test_rpc_error_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

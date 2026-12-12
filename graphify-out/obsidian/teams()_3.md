@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_rbac.py"
+source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L74"
+community: "TeamsConfig"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/TeamsConfig
 ---
 
 # teams()
 
 ## Connections
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_102]] - `references` [EXTRACTED]
-- [[test_group_rbac.py]] - `contains` [EXTRACTED]
+- [[fixture_20]] - `references` [EXTRACTED]
+- [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

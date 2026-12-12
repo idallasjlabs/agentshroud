@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "mock_stream"
-location: "L1289"
+location: "L1267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[_mock_stream_resp()]] - `calls` [EXTRACTED]
-- [[test_call_agent_stream_non_400_http_error_falls_back()]] - `contains` [EXTRACTED]
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

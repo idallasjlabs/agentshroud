@@ -12,6 +12,6 @@ tags:
 # Imports From / Exports To
 
 ## Connections
-- [[ssh_config.py_2]] - `contains` [EXTRACTED]
+- [[ssh_config.py_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ssh_configpy

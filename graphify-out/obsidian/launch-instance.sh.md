@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[DOCKER_HOST]] - `defines` [EXTRACTED]
-- [[PATH_29]] - `defines` [EXTRACTED]
+- [[PATH_23]] - `defines` [EXTRACTED]
 - [[find_port()]] - `defines` [EXTRACTED]
 - [[launch-instance.sh script]] - `contains` [EXTRACTED]
 

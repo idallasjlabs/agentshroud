@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Create a router configuration for testing]] - `rationale_for` [EXTRACTED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_62]] - `references` [EXTRACTED]
+- [[fixture_55]] - `references` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

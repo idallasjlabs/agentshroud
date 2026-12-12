@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "TrustLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/TrustLevel
 ---
 
 # IntEnum
 
 ## Connections
-- [[AlertSeverity]] - `inherits` [EXTRACTED]
+- [[TrustLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

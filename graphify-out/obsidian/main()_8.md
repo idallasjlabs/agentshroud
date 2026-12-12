@@ -1,19 +1,23 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
+source_file: "skills/openclaw/openai-image-gen/scripts/gen.py"
 type: "code"
-community: "SecureBrowser"
-location: "L409"
+community: "gen.py"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/genpy
 ---
 
 # main()
 
 ## Connections
-- [[CLI interface for SecureBrowser_1]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser_1]] - `calls` [EXTRACTED]
-- [[hermesskillsi-browserscriptsbrowse.py]] - `contains` [EXTRACTED]
+- [[default_out_dir()]] - `calls` [EXTRACTED]
+- [[gen.py]] - `contains` [EXTRACTED]
+- [[get_model_defaults()]] - `calls` [EXTRACTED]
+- [[pick_prompts()]] - `calls` [EXTRACTED]
+- [[request_images()]] - `calls` [EXTRACTED]
+- [[slugify()]] - `calls` [EXTRACTED]
+- [[write_gallery()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/genpy

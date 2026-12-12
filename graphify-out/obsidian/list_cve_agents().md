@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "list_cve_agents"
-location: "L18891"
+community: "test_agent_cve_registry.py"
+location: "L19252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/list_cve_agents
+  - community/test_agent_cve_registrypy
 ---
 
 # list_cve_agents()
@@ -27,4 +27,4 @@ tags:
 - [[test_list_cve_agents_is_list_of_str()]] - `calls` [EXTRACTED]
 - [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/list_cve_agents
+#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy

@@ -18,7 +18,7 @@ tags:
 - [[MCPProxyConfig Fields]] - `contains` [EXTRACTED]
 - [[MCPServerConfig Fields]] - `contains` [EXTRACTED]
 - [[PermissionLevel Ordering]] - `contains` [EXTRACTED]
-- [[Purpose_3]] - `contains` [EXTRACTED]
+- [[Purpose_1]] - `contains` [EXTRACTED]
 - [[Related_1]] - `contains` [EXTRACTED]
 - [[Responsibilities_1]] - `contains` [EXTRACTED]
 - [[mcp_config.py]] - `contains` [EXTRACTED]

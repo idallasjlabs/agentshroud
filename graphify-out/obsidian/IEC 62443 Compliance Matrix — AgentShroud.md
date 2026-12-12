@@ -22,7 +22,7 @@ tags:
 - [[FR 7 Resource Availability (RA)]] - `contains` [EXTRACTED]
 - [[FR4 Data Confidentiality]] - `contains` [EXTRACTED]
 - [[Overview_22]] - `contains` [EXTRACTED]
-- [[Summary_23]] - `contains` [EXTRACTED]
+- [[Summary_25]] - `contains` [EXTRACTED]
 - [[iec-62443-matrix]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud

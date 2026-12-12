@@ -18,7 +18,7 @@ tags:
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
+- [[post_7]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/soc/routerpy

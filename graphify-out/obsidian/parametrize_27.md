@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_check_benchmark_regression.py"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_check_benchmark_regressionpy
+  - community/test_soc_edgepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_missing_expected_metric_exits_nonzero()]] - `references` [EXTRACTED]
+- [[dot-test_declared_mode_and_drift()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

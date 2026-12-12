@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FileSandbox]] - `uses` [INFERRED]
-- [[fixture_90]] - `references` [EXTRACTED]
+- [[fixture_84]] - `references` [EXTRACTED]
 - [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FileSandbox

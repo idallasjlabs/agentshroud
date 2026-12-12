@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Image]] - `references` [EXTRACTED]
-- [[Path_59]] - `references` [EXTRACTED]
+- [[Path_55]] - `references` [EXTRACTED]
 - [[ensure()]] - `calls` [EXTRACTED]
 - [[generate_branding_assets.py]] - `contains` [EXTRACTED]
 - [[generate_email()]] - `calls` [EXTRACTED]

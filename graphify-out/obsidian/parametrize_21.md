@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "asyncio"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/asyncio
 ---
 
 # parametrize
 
 ## Connections
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
+- [[dot-test_command_is_dropped_and_quarantined()]] - `references` [EXTRACTED]
+- [[dot-test_ordinary_message_is_still_forwarded()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/asyncio

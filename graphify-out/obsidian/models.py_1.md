@@ -18,7 +18,7 @@ tags:
 - [[Key Classes  Functions_19]] - `contains` [EXTRACTED]
 - [[Known Issues  Notes_4]] - `contains` [EXTRACTED]
 - [[Model Details]] - `contains` [EXTRACTED]
-- [[Purpose_139]] - `contains` [EXTRACTED]
+- [[Purpose_138]] - `contains` [EXTRACTED]
 - [[Related_23]] - `contains` [EXTRACTED]
 - [[Responsibilities_23]] - `contains` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]

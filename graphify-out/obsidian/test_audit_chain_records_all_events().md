@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Every pipeline operation must produce an audit chain entry.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_77]] - `references` [EXTRACTED]
+- [[asyncio_78]] - `references` [EXTRACTED]
 - [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

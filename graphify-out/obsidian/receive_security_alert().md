@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_alerts_accepted_from_localhost()]] - `calls` [EXTRACTED]
 - [[Receive structured security alerts from gateway-internal scripts. Called by…]] - `rationale_for` [EXTRACTED]
-- [[Request_10]] - `references` [EXTRACTED]
+- [[Request_7]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[post]] - `references` [EXTRACTED]

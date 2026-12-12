@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_workspace_manager.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "GroupWorkspaceManager"
-location: "L79"
+community: "ToolACLEnforcer"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/ToolACLEnforcer
 ---
 
 # rbac()
 
 ## Connections
-- [[RBACConfig]] - `uses` [INFERRED]
-- [[fixture_126]] - `references` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
+- [[_make_rbac()]] - `calls` [EXTRACTED]
+- [[fixture_92]] - `references` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

@@ -12,9 +12,9 @@ tags:
 # Incident Response (INCIDENT)
 
 ## Connections
-- [[Purpose_84]] - `contains` [EXTRACTED]
+- [[Purpose_85]] - `contains` [EXTRACTED]
 - [[Related Skills_48]] - `contains` [EXTRACTED]
-- [[Usage_56]] - `contains` [EXTRACTED]
+- [[Usage_55]] - `contains` [EXTRACTED]
 - [[hermesskillsi-productionREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Incident_Response_INCIDENT

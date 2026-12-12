@@ -2,17 +2,26 @@
 source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
 type: "document"
 community: "ledger.py"
-location: "L1"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
   - community/ledgerpy
 ---
 
-# ledger.py.md
+# ledger.py
 
 ## Connections
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
-- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[Config Keys Read_5]] - `contains` [EXTRACTED]
+- [[Database Schema_2]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_7]] - `contains` [EXTRACTED]
+- [[Function Details_24]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_5]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_27]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_6]] - `contains` [EXTRACTED]
+- [[Purpose_147]] - `contains` [EXTRACTED]
+- [[Related_31]] - `contains` [EXTRACTED]
+- [[Responsibilities_31]] - `contains` [EXTRACTED]
+- [[ledger.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ledgerpy

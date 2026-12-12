@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_hermes_model_resolver.py"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_model_resolverpy
+  - community/PipelineAction
 ---
 
 # parametrize
 
 ## Connections
-- [[test_provider_for_model()]] - `references` [EXTRACTED]
-- [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
+- [[test_apt_repo_signatures_are_verified()]] - `references` [EXTRACTED]
+- [[test_clamav_comes_from_forky_and_nothing_else_does()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

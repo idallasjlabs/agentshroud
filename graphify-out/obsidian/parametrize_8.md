@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestComplianceMaths"
+community: "test_v1_models_synthetic.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestComplianceMaths
+  - community/test_v1_models_syntheticpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
+- [[test_v1_models_get_returns_synthetic_200()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths
+#graphify/code #graphify/EXTRACTED #community/test_v1_models_syntheticpy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ReportStore]] - `uses` [INFERRED]
-- [[fixture_28]] - `references` [EXTRACTED]
+- [[fixture_16]] - `references` [EXTRACTED]
 - [[test_report_store.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestReportAPI

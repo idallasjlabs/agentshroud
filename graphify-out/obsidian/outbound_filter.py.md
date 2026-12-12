@@ -12,9 +12,9 @@ tags:
 # outbound_filter.py
 
 ## Connections
-- [[Enum_6]] - `imports_from` [EXTRACTED]
+- [[Enum_7]] - `imports_from` [EXTRACTED]
 - [[FilterMatch]] - `contains` [EXTRACTED]
-- [[FilterResult_1]] - `contains` [EXTRACTED]
+- [[FilterResult]] - `contains` [EXTRACTED]
 - [[InfoCategory]] - `contains` [EXTRACTED]
 - [[Outbound Information Filter for AgentShroud Gateway Prevents disclosure of…]] - `rationale_for` [EXTRACTED]
 - [[OutboundInfoFilter]] - `contains` [EXTRACTED]

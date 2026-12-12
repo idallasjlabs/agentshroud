@@ -12,6 +12,6 @@ tags:
 # Initialize the outbound information filter. Args: config: Configuration…
 
 ## Connections
-- [[dot-__init__()_54]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_59]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/__init__

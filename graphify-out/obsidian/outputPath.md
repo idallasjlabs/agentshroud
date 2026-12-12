@@ -2,7 +2,7 @@
 source_file: "opencode.json"
 type: "code"
 community: "mcp"
-location: "L49"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED

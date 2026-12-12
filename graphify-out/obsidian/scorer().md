@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ContextIntegrityScorer]] - `uses` [INFERRED]
-- [[fixture_48]] - `references` [EXTRACTED]
+- [[fixture_40]] - `references` [EXTRACTED]
 - [[test_context_integrity.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContextGuard
