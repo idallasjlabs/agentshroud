@@ -17,7 +17,7 @@ tags:
 - [[Colors]] - `contains` [EXTRACTED]
 - [[Communication Templates]] - `contains` [EXTRACTED]
 - [[Key Messaging]] - `contains` [EXTRACTED]
-- [[License_8]] - `contains` [EXTRACTED]
+- [[License_7]] - `contains` [EXTRACTED]
 - [[Logo Usage_1]] - `contains` [EXTRACTED]
 - [[Social Handles]] - `contains` [EXTRACTED]
 - [[Trademark]] - `contains` [EXTRACTED]

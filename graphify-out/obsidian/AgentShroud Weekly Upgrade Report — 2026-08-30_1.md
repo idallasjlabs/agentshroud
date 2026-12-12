@@ -13,15 +13,15 @@ tags:
 
 ## Connections
 - [[1. Summary_2]] - `contains` [EXTRACTED]
-- [[2. Environment mapping_9]] - `contains` [EXTRACTED]
-- [[3. Upgrade table_4]] - `contains` [EXTRACTED]
-- [[4. Security findings_9]] - `contains` [EXTRACTED]
-- [[5. Verification evidence_8]] - `contains` [EXTRACTED]
+- [[2. Environment mapping_6]] - `contains` [EXTRACTED]
+- [[3. Upgrade table_1]] - `contains` [EXTRACTED]
+- [[4. Security findings_6]] - `contains` [EXTRACTED]
+- [[5. Verification evidence_5]] - `contains` [EXTRACTED]
 - [[6. Breaking changes  manual follow-ups_4]] - `contains` [EXTRACTED]
-- [[7. Rollback instructions_3]] - `contains` [EXTRACTED]
-- [[8. Time spent_3]] - `contains` [EXTRACTED]
+- [[7. Rollback instructions_2]] - `contains` [EXTRACTED]
+- [[8. Time spent_2]] - `contains` [EXTRACTED]
 - [[Appendix first-pass abort evidence (0734–0826 ET, superseded)_1]] - `contains` [EXTRACTED]
-- [[Run history_2]] - `contains` [EXTRACTED]
+- [[Run history_1]] - `contains` [EXTRACTED]
 - [[upgrade-2026-08-30-20260830-2010]] - `contains` [EXTRACTED]
 - [[upgrade-2026-08-30]] - `contains` [EXTRACTED]
 

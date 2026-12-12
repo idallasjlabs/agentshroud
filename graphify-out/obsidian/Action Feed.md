@@ -1,17 +1,17 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
+community: "dashboard/README.md"
 location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/dashboard/READMEmd
 ---
 
 # Action Feed
 
 ## Connections
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

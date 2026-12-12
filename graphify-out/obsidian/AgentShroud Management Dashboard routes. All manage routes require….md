@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "management.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/managementpy
 ---
 
 # AgentShroud Management Dashboard routes. All /manage/ routes require…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[management.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

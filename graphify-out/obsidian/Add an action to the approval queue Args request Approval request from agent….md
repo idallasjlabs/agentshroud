@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: ".submit"
+community: "ApprovalQueueConfig"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/submit
+  - community/ApprovalQueueConfig
 ---
 
 # Add an action to the approval queue Args: request: Approval request from agent…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-submit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/submit
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalQueueConfig

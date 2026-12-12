@@ -12,7 +12,7 @@ tags:
 # AgentShroud Sunday Upgrade Report — 2026-09-20 (PROD run)
 
 ## Connections
-- [[1. Summary line_8]] - `contains` [EXTRACTED]
+- [[1. Summary line_5]] - `contains` [EXTRACTED]
 - [[10. Jira tracking]] - `contains` [EXTRACTED]
 - [[11. Verification evidence_1]] - `contains` [EXTRACTED]
 - [[12. Breaking changes  manual follow-ups_1]] - `contains` [EXTRACTED]
