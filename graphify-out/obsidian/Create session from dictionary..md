@@ -12,6 +12,6 @@ tags:
 # Create session from dictionary.
 
 ## Connections
-- [[dot-from_dict()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-from_dict()_3]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_session_managerpy

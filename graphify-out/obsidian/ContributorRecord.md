@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "ContributorManager"
+community: "soc/models.py"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/soc/modelspy
 ---
 
 # ContributorRecord
@@ -16,11 +16,11 @@ tags:
 - [[dot-get_contributor()]] - `references` [EXTRACTED]
 - [[dot-list_contributors()]] - `references` [EXTRACTED]
 - [[dot-test_construction()]] - `calls` [EXTRACTED]
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[BaseModel_8]] - `inherits` [EXTRACTED]
 - [[ContributorManager]] - `uses` [INFERRED]
 - [[TestContributorRecord]] - `uses` [INFERRED]
 - [[contributors.py]] - `imports` [EXTRACTED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

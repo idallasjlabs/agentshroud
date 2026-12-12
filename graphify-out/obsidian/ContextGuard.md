@@ -12,8 +12,8 @@ tags:
 # ContextGuard
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_66]] - `method` [EXTRACTED]
+- [[dot-__init__()_206]] - `calls` [EXTRACTED]
+- [[dot-__init__()_73]] - `method` [EXTRACTED]
 - [[dot-_detect_hidden_instructions()]] - `method` [EXTRACTED]
 - [[dot-_detect_instruction_injection()]] - `method` [EXTRACTED]
 - [[dot-_detect_rapid_context_growth()]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[dot-test_oversized_json_payload()]] - `calls` [INFERRED]
 - [[Guard against context window poisoning attacks.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
+- [[TestConcurrency]] - `uses` [INFERRED]
 - [[TestContextGuard_1]] - `uses` [INFERRED]
 - [[TestDoSPrevention]] - `uses` [INFERRED]
 - [[TestHTTPSecurity]] - `uses` [INFERRED]

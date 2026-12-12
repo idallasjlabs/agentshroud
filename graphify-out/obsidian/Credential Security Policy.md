@@ -24,6 +24,6 @@ tags:
 - [[Implementation Strategy]] - `contains` [EXTRACTED]
 - [[Recommended Configuration (All 4 Options Combined)]] - `contains` [EXTRACTED]
 - [[Security Requirement]] - `contains` [EXTRACTED]
-- [[Summary_27]] - `contains` [EXTRACTED]
+- [[Summary_29]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

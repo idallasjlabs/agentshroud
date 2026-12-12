@@ -12,6 +12,6 @@ tags:
 # Current Status
 
 ## Connections
-- [[Summary_21]] - `contains` [EXTRACTED]
+- [[Summary_23]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "TestWebhookReceiverIntegration"
+community: "TestUserSessionManager"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestWebhookReceiverIntegration
+  - community/TestUserSessionManager
 ---
 
 # Create a session manager with temporary workspace.
 
 ## Connections
-- [[dot-session_manager()]] - `rationale_for` [EXTRACTED]
+- [[dot-session_manager()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestWebhookReceiverIntegration
+#graphify/rationale #graphify/EXTRACTED #community/TestUserSessionManager

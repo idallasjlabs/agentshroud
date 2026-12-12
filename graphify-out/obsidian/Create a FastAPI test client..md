@@ -12,6 +12,6 @@ tags:
 # Create a FastAPI test client.
 
 ## Connections
-- [[dot-client()_7]] - `rationale_for` [EXTRACTED]
+- [[dot-client()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestOpenAPIContract
