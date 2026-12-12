@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-forward_to_agent()]] - `calls` [EXTRACTED]
 - [[dot-forward_to_agent_stream()]] - `calls` [EXTRACTED]
-- [[Exception_10]] - `inherits` [EXTRACTED]
+- [[Exception_11]] - `inherits` [EXTRACTED]
 - [[Raised when forwarding to agent fails]] - `rationale_for` [EXTRACTED]
 - [[_raise_forward_error()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]

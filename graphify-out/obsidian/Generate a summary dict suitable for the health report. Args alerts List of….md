@@ -12,6 +12,6 @@ tags:
 # Generate a summary dict suitable for the health report. Args: alerts: List of…
 
 ## Connections
-- [[generate_summary()_1]] - `rationale_for` [EXTRACTED]
+- [[generate_summary()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_security_toolchainpy

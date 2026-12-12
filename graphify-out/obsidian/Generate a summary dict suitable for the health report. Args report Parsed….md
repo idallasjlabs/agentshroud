@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/clamav_scanner.py"
+source_file: "gateway/security/trivy_report.py"
 type: "rationale"
-community: "test_clamav_pipeline.py"
-location: "L260"
+community: "test_security_toolchain.py"
+location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_clamav_pipelinepy
+  - community/test_security_toolchainpy
 ---
 
 # Generate a summary dict suitable for the health report. Args: report: Parsed…
 
 ## Connections
-- [[generate_summary()]] - `rationale_for` [EXTRACTED]
+- [[generate_summary()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_clamav_pipelinepy
+#graphify/rationale #graphify/EXTRACTED #community/test_security_toolchainpy

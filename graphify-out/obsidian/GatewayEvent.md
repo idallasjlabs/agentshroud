@@ -12,7 +12,7 @@ tags:
 # GatewayEvent
 
 ## Connections
-- [[dot-emit()_1]] - `references` [EXTRACTED]
+- [[dot-emit()]] - `references` [EXTRACTED]
 - [[dot-to_dict()_7]] - `method` [EXTRACTED]
 - [[A single gateway event]] - `rationale_for` [EXTRACTED]
 - [[_coerce_to_ws_event()]] - `uses` [INFERRED]
