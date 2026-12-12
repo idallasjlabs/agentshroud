@@ -895,27 +895,38 @@ sunday_deadline_epoch() {
   printf '%s\n' $((now + target - wall))
 }
 
-# sunday_wait_for_file <file> <deadline_epoch|''>
-#   Prints found | timeout | no-deadline. Prod's start signal is dev's
-#   dev-merge-commit-<date>.txt, written only once dev's PR has merged; prod
-#   fires once at 06:00, so a single look then lost the week whenever dev was
-#   still working (2026-11-01). Polls every SUNDAY_WAIT_POLL seconds (default
-#   60) until the file exists or the deadline passes. An empty deadline (the
-#   launch came after it) takes one look and never waits.
-sunday_wait_for_file() {
-  local f="$1" deadline="${2:-}" poll="${SUNDAY_WAIT_POLL:-60}"
-  if [ -z "$deadline" ]; then
-    if [ -f "$f" ]; then echo found; else echo no-deadline; fi
-    return 0
-  fi
-  while [ ! -f "$f" ]; do
-    if [ "$(date +%s)" -ge "$deadline" ]; then
-      echo timeout
+# sunday_wait_for_dev_signal <handoff_dir> <today> <deadline_epoch|''> [dev_account]
+#   Prod's wait for dev-merge-commit-<today>.txt, but only while dev's run for
+#   today is actually going. Prints one of:
+#     found            the signal exists (or appeared while waiting)
+#     dev-not-running  dev has no launcher record today: no run to wait for
+#     dev-finished     dev's record is final, or its launcher is gone: it ended
+#                      without merging, so the signal is not coming
+#     timeout          dev was still running at the deadline
+#     no-deadline      no deadline given and no signal (one look, no wait)
+#   2026-12-12: the 06:00 catch-up waited 40 minutes for a dev run that never
+#   happened that day and lost the promotion to the 07:20 cutoff.
+#   Liveness uses `ps -p`, not `kill -0`: prod runs as another account, and
+#   kill -0 on dev's pid fails with EPERM, which would read as "dead".
+sunday_wait_for_dev_signal() {
+  local dir="$1" today="$2" deadline="${3:-}" dev="${4:-agentshroud-bot}"
+  local poll="${SUNDAY_WAIT_POLL:-60}" sig rec final pid
+  sig="${dir}/dev-merge-commit-${today}.txt"
+  rec="${dir}/launcher-${dev}-${today}.json"
+  while :; do
+    if [ -f "$sig" ]; then echo found; return 0; fi
+    if [ -z "$deadline" ]; then echo no-deadline; return 0; fi
+    if [ ! -f "$rec" ]; then echo dev-not-running; return 0; fi
+    final="$(sed -En 's/^  "final": (true|false),$/\1/p' "$rec" 2>/dev/null | head -1 || true)"
+    pid="$(sed -En 's/^  "pid": ([0-9]+),$/\1/p' "$rec" 2>/dev/null | head -1 || true)"
+    if [ "$final" = true ] || { [ -n "$pid" ] && ! ps -p "$pid" >/dev/null 2>&1; }; then
+      # Dev publishes its merge signal before its record goes final: look again.
+      if [ -f "$sig" ]; then echo found; else echo dev-finished; fi
       return 0
     fi
+    if [ "$(date +%s)" -ge "$deadline" ]; then echo timeout; return 0; fi
     sleep "$poll"
   done
-  echo found
 }
 
 # sunday_stop_apply <lock_dir>
