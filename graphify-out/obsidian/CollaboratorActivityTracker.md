@@ -12,7 +12,7 @@ tags:
 # CollaboratorActivityTracker
 
 ## Connections
-- [[dot-__init__()_166]] - `method` [EXTRACTED]
+- [[dot-__init__()_161]] - `method` [EXTRACTED]
 - [[dot-_append_contributor_log()]] - `method` [EXTRACTED]
 - [[dot-_coerce_timestamp()]] - `method` [EXTRACTED]
 - [[dot-_normalize_preview()]] - `method` [EXTRACTED]
@@ -39,6 +39,6 @@ tags:
 - [[test_telegram_proxy_outbound.py]] - `imports` [EXTRACTED]
 - [[test_test_user_prefix_blocked()]] - `calls` [EXTRACTED]
 - [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - `calls` [EXTRACTED]
-- [[tracker()]] - `uses` [INFERRED]
+- [[tracker()_1]] - `uses` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

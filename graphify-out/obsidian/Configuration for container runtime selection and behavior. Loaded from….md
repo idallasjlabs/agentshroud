@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "rationale"
-community: "RuntimeConfig"
+community: "api.py"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/apipy
 ---
 
 # Configuration for container runtime selection and behavior. Loaded from…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RuntimeConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/rationale #graphify/EXTRACTED #community/apipy
