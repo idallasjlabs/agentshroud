@@ -15,7 +15,7 @@ tags:
 - [[Purpose_128]] - `contains` [EXTRACTED]
 - [[Quality Assurance (SKILL)]] - `semantically_similar_to` [INFERRED]
 - [[Related Skills_104]] - `contains` [EXTRACTED]
-- [[Usage_123]] - `contains` [EXTRACTED]
+- [[Usage_121]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL

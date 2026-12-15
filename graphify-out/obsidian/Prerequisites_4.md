@@ -1,17 +1,21 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "0. AWS API MCP Server (Official)"
-location: "L53"
+community: "Step-by-Step Deployment"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/0_AWS_API_MCP_Server_Official
+  - community/Step-by-Step_Deployment
 ---
 
 # Prerequisites
 
 ## Connections
-- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
+- [[1Password Integration (Optional)]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment Procedure]] - `contains` [EXTRACTED]
+- [[Network Requirements]] - `contains` [EXTRACTED]
+- [[Software Dependencies]] - `contains` [EXTRACTED]
+- [[System Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

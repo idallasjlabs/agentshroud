@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "MCPPermissionManager"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPPermissionManager
 ---
 
 # MCPPermissionManager
 
 ## Connections
-- [[dot-__init__()_84]] - `references` [EXTRACTED]
-- [[dot-__init__()_81]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `references` [EXTRACTED]
+- [[dot-__init__()_84]] - `method` [EXTRACTED]
 - [[dot-_load_privacy_policy()]] - `method` [EXTRACTED]
 - [[dot-_recompile_private_data_patterns()]] - `method` [EXTRACTED]
 - [[dot-_record_private_access_attempt()]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-check_all()]] - `method` [EXTRACTED]
 - [[dot-check_rate_limit()]] - `method` [EXTRACTED]
 - [[dot-check_tool_parameters()]] - `method` [EXTRACTED]
-- [[dot-check_tool_permission()_2]] - `method` [EXTRACTED]
+- [[dot-check_tool_permission()]] - `method` [EXTRACTED]
 - [[dot-get_privacy_policy_status()]] - `method` [EXTRACTED]
 - [[dot-get_private_access_events()]] - `method` [EXTRACTED]
 - [[dot-get_private_access_summary()]] - `method` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

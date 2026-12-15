@@ -12,8 +12,8 @@ tags:
 # PathIsolationManager
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_140]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_145]] - `method` [EXTRACTED]
 - [[dot-_apply_path_rewriting()]] - `method` [EXTRACTED]
 - [[dot-_check_cross_user_access()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_user_directory()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-cleanup_abandoned_directories()]] - `method` [EXTRACTED]
 - [[dot-end_user_session()]] - `method` [EXTRACTED]
 - [[dot-get_active_users()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_10]] - `method` [EXTRACTED]
+- [[dot-get_stats()_15]] - `method` [EXTRACTED]
 - [[dot-get_user_temp_path()]] - `method` [EXTRACTED]
 - [[dot-manager()_1]] - `calls` [EXTRACTED]
 - [[dot-register_user_session()]] - `method` [EXTRACTED]

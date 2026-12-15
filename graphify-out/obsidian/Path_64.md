@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_lifespan_prune.py"
+community: "DNSBlocklist"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_lifespan_prunepy
+  - community/DNSBlocklist
 ---
 
 # Path
 
 ## Connections
-- [[_make_md()]] - `references` [EXTRACTED]
+- [[dot-__init__()_211]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

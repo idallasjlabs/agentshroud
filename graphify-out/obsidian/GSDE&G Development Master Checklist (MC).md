@@ -12,9 +12,9 @@ tags:
 # GSDE&G Development Master Checklist (MC)
 
 ## Connections
-- [[Purpose_35]] - `contains` [EXTRACTED]
+- [[Purpose_37]] - `contains` [EXTRACTED]
 - [[Related Skills_3]] - `contains` [EXTRACTED]
-- [[Usage_9]] - `contains` [EXTRACTED]
+- [[Usage_8]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcREADME]] - `contains` [EXTRACTED]
 

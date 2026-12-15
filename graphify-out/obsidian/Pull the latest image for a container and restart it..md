@@ -12,6 +12,6 @@ tags:
 # Pull the latest image for a container and restart it.
 
 ## Connections
-- [[update_service()_1]] - `rationale_for` [EXTRACTED]
+- [[update_service()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/soc/routerpy

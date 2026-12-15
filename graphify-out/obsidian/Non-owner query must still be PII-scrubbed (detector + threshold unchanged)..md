@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "TestInboundPIIOwnerExemption"
+community: "lifespan.py"
 location: "L770"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestInboundPIIOwnerExemption
+  - community/lifespanpy
 ---
 
 # Non-owner query must still be PII-scrubbed (detector + threshold unchanged).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_non_owner_inbound_query_still_redacted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestInboundPIIOwnerExemption
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

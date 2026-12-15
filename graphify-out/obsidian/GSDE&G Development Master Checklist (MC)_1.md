@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-mcREADME]] - `contains` [EXTRACTED]
-- [[Purpose_56]] - `contains` [EXTRACTED]
+- [[Purpose_57]] - `contains` [EXTRACTED]
 - [[Related Skills_19]] - `contains` [EXTRACTED]
-- [[Usage_26]] - `contains` [EXTRACTED]
+- [[Usage_25]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MultiTurnTracker"
+community: "EgressAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/EgressAction
 ---
 
 # Enum
 
 ## Connections
-- [[AlertLevel]] - `inherits` [EXTRACTED]
-- [[DisclosureCategory]] - `inherits` [EXTRACTED]
-- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/EgressAction

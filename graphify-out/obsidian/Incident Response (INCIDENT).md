@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-productionREADME]] - `contains` [EXTRACTED]
-- [[Purpose_58]] - `contains` [EXTRACTED]
+- [[Purpose_59]] - `contains` [EXTRACTED]
 - [[Related Skills_21]] - `contains` [EXTRACTED]
-- [[Usage_28]] - `contains` [EXTRACTED]
+- [[Usage_27]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Incident_Response_INCIDENT

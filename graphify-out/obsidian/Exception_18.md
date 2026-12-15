@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_patch_urlopen"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/SessionManager
 ---
 
 # Exception
 
 ## Connections
-- [[_patch_urlopen()]] - `references` [EXTRACTED]
+- [[SessionError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/code #graphify/EXTRACTED #community/SessionManager

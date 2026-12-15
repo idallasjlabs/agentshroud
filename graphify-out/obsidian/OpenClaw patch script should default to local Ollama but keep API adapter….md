@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: ".test_openclaw_patch_defaults_to_qwen_local_model"
+community: "TestConfigValidation"
 location: "L593"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_openclaw_patch_defaults_to_qwen_local_model
+  - community/TestConfigValidation
 ---
 
 # OpenClaw patch script should default to local Ollama but keep API adapter…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_openclaw_patch_defaults_to_qwen_local_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_openclaw_patch_defaults_to_qwen_local_model
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

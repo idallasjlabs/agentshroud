@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DNSBlocklist"
+community: "get_trivy_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/get_trivy_summary
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_211]] - `references` [EXTRACTED]
+- [[_is_fresh()]] - `references` [EXTRACTED]
+- [[_load_latest_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/get_trivy_summary

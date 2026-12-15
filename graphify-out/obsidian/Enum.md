@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DelegationPrivilege"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/lifespanpy
 ---
 
 # Enum
 
 ## Connections
-- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
-- [[delegation.py]] - `imports_from` [EXTRACTED]
+- [[InfoCategory]] - `inherits` [EXTRACTED]
+- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

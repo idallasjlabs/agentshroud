@@ -12,7 +12,7 @@ tags:
 # Phase 6: Tailscale & Documentation
 
 ## Connections
-- [[Added_6]] - `contains` [EXTRACTED]
-- [[Added_7]] - `contains` [EXTRACTED]
+- [[Added_2]] - `contains` [EXTRACTED]
+- [[Added_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

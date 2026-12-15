@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "MCPPermissionManager"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPPermissionManager
 ---
 
 # MCPServerConfig
 
 ## Connections
-- [[dot-__init__()_83]] - `references` [EXTRACTED]
-- [[dot-__init__()_85]] - `references` [EXTRACTED]
-- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
+- [[dot-__init__()_86]] - `references` [EXTRACTED]
+- [[dot-__init__()_88]] - `references` [EXTRACTED]
+- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
 - [[dot-get_or_create()]] - `references` [EXTRACTED]
 - [[dot-infer_permission_level()]] - `references` [EXTRACTED]
 - [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
@@ -33,8 +33,8 @@ tags:
 - [[TestConnectionPool]] - `uses` [INFERRED]
 - [[TestHttpSseConnection]] - `uses` [INFERRED]
 - [[TestStdioConnection]] - `uses` [INFERRED]
+- [[config()]] - `uses` [INFERRED]
 - [[config()_1]] - `uses` [INFERRED]
-- [[config()_2]] - `uses` [INFERRED]
 - [[make_config()]] - `calls` [EXTRACTED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
 - [[mcp_permissions.py]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

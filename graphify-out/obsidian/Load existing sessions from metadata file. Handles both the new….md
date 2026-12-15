@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "middleware.py"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/middlewarepy
 ---
 
 # Load existing sessions from metadata file. Handles both the new…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_load_sessions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

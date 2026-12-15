@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "GatewayEmailService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/GatewayEmailService
 ---
 
 # Protocol
 
 ## Connections
-- [[Facade]] - `inherits` [EXTRACTED]
+- [[SmtpLike]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

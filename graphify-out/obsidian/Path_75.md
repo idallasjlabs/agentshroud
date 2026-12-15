@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: ".from_source"
+community: "test_config_hot_reload.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/from_source
+  - community/test_config_hot_reloadpy
 ---
 
 # Path
 
 ## Connections
-- [[dot-from_file()]] - `references` [EXTRACTED]
-- [[dot-from_source()]] - `references` [EXTRACTED]
-- [[deploy_manifest()]] - `references` [EXTRACTED]
-- [[plan_deploy()]] - `references` [EXTRACTED]
-- [[validate_manifest()]] - `references` [EXTRACTED]
+- [[_load()_1]] - `references` [EXTRACTED]
+- [[_write()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/from_source
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

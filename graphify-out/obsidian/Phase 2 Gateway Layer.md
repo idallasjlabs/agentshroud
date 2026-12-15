@@ -12,7 +12,7 @@ tags:
 # Phase 2: Gateway Layer
 
 ## Connections
-- [[Added_6]] - `contains` [EXTRACTED]
-- [[Added_9]] - `contains` [EXTRACTED]
+- [[Added_2]] - `contains` [EXTRACTED]
+- [[Added_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

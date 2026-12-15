@@ -12,11 +12,11 @@ tags:
 # FileSandboxConfig
 
 ## Connections
-- [[dot-__init__()_206]] - `calls` [EXTRACTED]
-- [[dot-__init__()_127]] - `references` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_135]] - `references` [EXTRACTED]
 - [[dot-monitor_sandbox()]] - `calls` [EXTRACTED]
 - [[dot-sandbox()]] - `calls` [EXTRACTED]
-- [[dot-test_default_mode_is_enforce()_4]] - `calls` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_3]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_instantiates()]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_mcp_write()]] - `calls` [INFERRED]
 - [[dot-test_file_sandbox_staging_detection()]] - `calls` [INFERRED]

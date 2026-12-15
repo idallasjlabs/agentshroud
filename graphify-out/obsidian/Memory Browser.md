@@ -12,6 +12,6 @@ tags:
 # Memory Browser
 
 ## Connections
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Features

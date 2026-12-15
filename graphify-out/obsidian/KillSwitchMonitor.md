@@ -12,10 +12,10 @@ tags:
 # KillSwitchMonitor
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_80]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_83]] - `method` [EXTRACTED]
 - [[dot-_check_request_rate()]] - `method` [EXTRACTED]
-- [[dot-_check_system_resources()]] - `method` [EXTRACTED]
+- [[dot-_check_system_resources()_1]] - `method` [EXTRACTED]
 - [[dot-_check_token_usage()]] - `method` [EXTRACTED]
 - [[dot-_check_tool_call_rate()]] - `method` [EXTRACTED]
 - [[dot-_clean_old_metrics()]] - `method` [EXTRACTED]

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
 - [[container-policy]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Features

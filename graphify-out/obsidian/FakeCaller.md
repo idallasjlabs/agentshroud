@@ -12,8 +12,8 @@ tags:
 # FakeCaller
 
 ## Connections
-- [[dot-__init__()_181]] - `method` [EXTRACTED]
-- [[dot-is_owner()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_188]] - `method` [EXTRACTED]
+- [[dot-is_owner()_4]] - `method` [EXTRACTED]
 - [[dot-require()]] - `method` [EXTRACTED]
 - [[dot-test_owner_only()]] - `calls` [EXTRACTED]
 - [[dot-test_rbac_denial_is_403()]] - `calls` [EXTRACTED]

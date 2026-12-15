@@ -12,6 +12,6 @@ tags:
 # Get proxy statistics.
 
 ## Connections
-- [[dot-get_stats()_9]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_13]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/_extract_egress_targets

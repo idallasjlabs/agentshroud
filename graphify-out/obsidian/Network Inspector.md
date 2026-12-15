@@ -12,6 +12,6 @@ tags:
 # Network Inspector
 
 ## Connections
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Features

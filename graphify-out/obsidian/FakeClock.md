@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "FakeClock"
+community: "ProgressiveLockdown"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeClock
+  - community/ProgressiveLockdown
 ---
 
 # FakeClock
 
 ## Connections
-- [[dot-__call__()_2]] - `method` [EXTRACTED]
+- [[dot-__call__()_1]] - `method` [EXTRACTED]
 - [[dot-__init__()_36]] - `method` [EXTRACTED]
 - [[dot-advance()]] - `method` [EXTRACTED]
 - [[dot-test_blocks_inside_window_still_escalate()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[dot-test_suspension_is_sticky_under_decay()]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeClock
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

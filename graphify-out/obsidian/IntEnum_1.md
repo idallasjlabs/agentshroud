@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SkillGuard"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/web_proxypy
 ---
 
 # IntEnum
 
 ## Connections
-- [[Recommendation]] - `inherits` [EXTRACTED]
-- [[Severity]] - `inherits` [EXTRACTED]
+- [[AlertSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

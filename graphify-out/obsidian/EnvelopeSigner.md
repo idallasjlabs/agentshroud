@@ -12,8 +12,8 @@ tags:
 # EnvelopeSigner
 
 ## Connections
-- [[dot-__init__()_22]] - `references` [EXTRACTED]
-- [[dot-__init__()_25]] - `method` [EXTRACTED]
+- [[dot-__init__()_26]] - `references` [EXTRACTED]
+- [[dot-__init__()_28]] - `method` [EXTRACTED]
 - [[dot-_compute_signature()]] - `method` [EXTRACTED]
 - [[dot-sign()]] - `method` [EXTRACTED]
 - [[dot-test_different_keys_fail_verification()]] - `calls` [EXTRACTED]

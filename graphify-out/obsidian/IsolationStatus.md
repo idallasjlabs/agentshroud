@@ -12,14 +12,14 @@ tags:
 # IsolationStatus
 
 ## Connections
-- [[Enum_26]] - `inherits` [EXTRACTED]
+- [[Enum_27]] - `inherits` [EXTRACTED]
 - [[TestAgentIsolation]] - `uses` [INFERRED]
 - [[TestContainerSecurity]] - `uses` [INFERRED]
 - [[TestNetworkIsolation]] - `uses` [INFERRED]
 - [[TestSharedNothing]] - `uses` [INFERRED]
 - [[TestVolumeIsolation]] - `uses` [INFERRED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
-- [[str_13]] - `inherits` [EXTRACTED]
+- [[str_14]] - `inherits` [EXTRACTED]
 - [[test_agent_isolation.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]

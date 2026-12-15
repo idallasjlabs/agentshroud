@@ -25,7 +25,7 @@ tags:
 - [[Environment File Layout]] - `contains` [EXTRACTED]
 - [[MCP_README]] - `contains` [EXTRACTED]
 - [[Overview_6]] - `contains` [EXTRACTED]
-- [[Prerequisites_2]] - `contains` [EXTRACTED]
-- [[Summary_8]] - `contains` [EXTRACTED]
+- [[Prerequisites_3]] - `contains` [EXTRACTED]
+- [[Summary_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

@@ -20,8 +20,8 @@ tags:
 - [[Quality Assurance (README)]] - `conceptually_related_to` [INFERRED]
 - [[Related Skills_103]] - `contains` [EXTRACTED]
 - [[Related Skills_105]] - `contains` [EXTRACTED]
+- [[Usage_120]] - `contains` [EXTRACTED]
 - [[Usage_122]] - `contains` [EXTRACTED]
-- [[Usage_124]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL

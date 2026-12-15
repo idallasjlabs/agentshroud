@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "test_privilege_separation.py"
+community: "TestEdgeCases"
 location: "L317"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestEdgeCases
 ---
 
 # Path traversal attempts should be blocked.
 
 ## Connections
-- [[dot-test_path_traversal_blocked()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_path_traversal_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestEdgeCases

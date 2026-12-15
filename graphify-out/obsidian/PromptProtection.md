@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "run"
+community: "MiddlewareManager"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/MiddlewareManager
 ---
 
 # PromptProtection
 
 ## Connections
-- [[dot-__init__()_182]] - `method` [EXTRACTED]
+- [[dot-__init__()_209]] - `method` [EXTRACTED]
 - [[dot-_calculate_similarity()]] - `method` [EXTRACTED]
-- [[dot-_compile_detection_patterns()]] - `method` [EXTRACTED]
+- [[dot-_compile_detection_patterns()_1]] - `method` [EXTRACTED]
 - [[dot-_load_protected_content()]] - `method` [EXTRACTED]
 - [[dot-_redact_fuzzy_match()]] - `method` [EXTRACTED]
 - [[dot-add_protected_content()]] - `method` [EXTRACTED]
 - [[dot-get_protection_stats()]] - `method` [EXTRACTED]
 - [[dot-register_bot_hostnames()]] - `method` [EXTRACTED]
-- [[dot-scan_response()_1]] - `method` [EXTRACTED]
+- [[dot-scan_response()]] - `method` [EXTRACTED]
 - [[dot-test_disabled_protection()]] - `calls` [EXTRACTED]
 - [[dot-test_protected_content_loading()]] - `calls` [EXTRACTED]
 - [[Main system prompt protection engine. Maintains fingerprints of sensitive…]] - `rationale_for` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[run()_5]] - `calls` [EXTRACTED]
 - [[test_prompt_protection.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
