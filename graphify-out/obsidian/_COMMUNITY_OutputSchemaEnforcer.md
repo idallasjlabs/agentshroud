@@ -8,7 +8,7 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[dot-__init__()_99]] - code - gateway/security/output_schema.py
+- [[dot-__init__()_114]] - code - gateway/security/output_schema.py
 - [[dot-_register_default_schema()]] - code - gateway/security/output_schema.py
 - [[dot-register_schema()]] - code - gateway/security/output_schema.py
 - [[dot-test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
@@ -39,7 +39,7 @@ members: 34
 - [[Validate output against the named schema. Args output The agent response text…]] - rationale - gateway/security/output_schema.py
 - [[Validates outbound responses against structural schemas. Usage enforcer =…]] - rationale - gateway/security/output_schema.py
 - [[enforcer()]] - code - gateway/tests/test_output_schema.py
-- [[fixture_76]] - code
+- [[fixture_73]] - code
 - [[output_schema.py]] - code - gateway/security/output_schema.py
 - [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
 

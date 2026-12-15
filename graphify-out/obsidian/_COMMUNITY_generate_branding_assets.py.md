@@ -13,7 +13,7 @@ members: 21
 - [[FreeTypeFont]] - code
 - [[Image]] - code
 - [[Paste transparent logo centred on a solid-colour canvas.]] - rationale - scripts/generate_branding_assets.py
-- [[Path_59]] - code
+- [[Path_54]] - code
 - [[branded_banner()]] - code - scripts/generate_branding_assets.py
 - [[ensure()]] - code - scripts/generate_branding_assets.py
 - [[generate_branding_assets.py]] - code - scripts/generate_branding_assets.py

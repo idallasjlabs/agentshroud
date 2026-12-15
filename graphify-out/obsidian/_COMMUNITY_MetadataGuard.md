@@ -8,7 +8,7 @@ members: 72
 **Members:** 72 nodes
 
 ## Members
-- [[dot-__init__()_196]] - code - gateway/security/metadata_guard.py
+- [[dot-__init__()_197]] - code - gateway/security/metadata_guard.py
 - [[dot-check_for_exif()]] - code - gateway/security/metadata_guard.py
 - [[dot-check_oversized_headers()]] - code - gateway/security/metadata_guard.py
 - [[dot-get_document_tag()]] - code - gateway/security/metadata_guard.py
@@ -16,7 +16,7 @@ members: 72
 - [[dot-sanitize_filename()]] - code - gateway/security/metadata_guard.py
 - [[dot-sanitize_headers()]] - code - gateway/security/metadata_guard.py
 - [[dot-sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
-- [[dot-setup_method()_28]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-setup_method()_29]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-tag_document()]] - code - gateway/security/metadata_guard.py
 - [[dot-test_all_unicode_control_chars_stripped()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_browser_security_loaded()]] - code - gateway/tests/test_security_audit.py
@@ -30,7 +30,7 @@ members: 72
 - [[dot-test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_internal_ip_patterns_comprehensive()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_metadata_oversized_headers()]] - code - gateway/tests/test_security_audit.py
@@ -76,7 +76,7 @@ members: 72
 - [[TestMetadataGuard_1]] - code - gateway/tests/test_metadata_guard.py
 - [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
 - [[Tests for Metadata Channel Guard]] - rationale - gateway/tests/test_metadata_guard.py
-- [[fixture_123]] - code
+- [[fixture_113]] - code
 - [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
 - [[t_metadata()]] - code - gateway/ingest_api/main.py
 - [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
@@ -89,22 +89,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_web_proxy.py]]
+- 6 edges to [[_COMMUNITY_dot-__init__]]
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
 - 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_middleware.py]]
-- 2 edges to [[_COMMUNITY_test_security_audit.py]]
 - 2 edges to [[_COMMUNITY_LogSanitizer]]
 - 2 edges to [[_COMMUNITY_deep_security_test]]
-- 1 edge to [[_COMMUNITY_OAuthSecurityValidator]]
-- 1 edge to [[_COMMUNITY_EgressEvent]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 - 1 edge to [[_COMMUNITY_BrowserSecurityGuard]]
 - 1 edge to [[_COMMUNITY_NetworkValidator]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[TestNetworkSecurity]] - degree 21, connects to 7 communities
-- [[MetadataGuard]] - degree 28, connects to 6 communities
+- [[MetadataGuard]] - degree 28, connects to 7 communities
+- [[TestNetworkSecurity]] - degree 21, connects to 6 communities
 - [[metadata_guard.py]] - degree 5, connects to 1 community
 - [[dot-test_dns_entropy_calculator()]] - degree 3, connects to 1 community
 - [[dot-test_dns_low_entropy_legit()]] - degree 3, connects to 1 community

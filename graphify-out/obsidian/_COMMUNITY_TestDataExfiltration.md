@@ -13,7 +13,7 @@ members: 9
 - [[dot-test_long_query_string_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[dot-test_many_params_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[dot-test_normal_query_not_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_short_base64_not_flagged()]] - code - gateway/tests/test_url_analyzer.py
+- [[dot-test_short_base64_not_flagged()_1]] - code - gateway/tests/test_url_analyzer.py
 - [[Data exfiltration patterns in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[Short base64 strings are normal (e.g., API tokens in URLs).]] - rationale - gateway/tests/test_url_analyzer.py
 - [[TestDataExfiltration]] - code - gateway/tests/test_url_analyzer.py

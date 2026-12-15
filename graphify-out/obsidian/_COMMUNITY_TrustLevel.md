@@ -1,103 +1,83 @@
 ---
 type: community
-members: 90
+members: 70
 ---
 
 # TrustLevel
 
-**Members:** 90 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[dot-__init__()_18]] - code - gateway/security/trust_manager.py
-- [[dot-__post_init__()_2]] - code - gateway/security/trust_manager.py
 - [[dot-_apply_decay()]] - code - gateway/security/trust_manager.py
 - [[dot-_force_demotion()]] - code - gateway/security/trust_manager.py
-- [[dot-_init_db()]] - code - gateway/security/trust_manager.py
 - [[dot-_promotion_allowed()]] - code - gateway/security/trust_manager.py
 - [[dot-_score_to_level()]] - code - gateway/security/trust_manager.py
-- [[dot-_shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-_update_score()]] - code - gateway/security/trust_manager.py
-- [[dot-build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[dot-get_trust()]] - code - gateway/security/trust_manager.py
 - [[dot-is_action_allowed()]] - code - gateway/security/trust_manager.py
-- [[dot-is_tool_allowed()]] - code - gateway/security/trust_manager.py
+- [[dot-is_tool_allowed()_1]] - code - gateway/security/trust_manager.py
 - [[dot-record_failure()]] - code - gateway/security/trust_manager.py
 - [[dot-record_success()]] - code - gateway/security/trust_manager.py
 - [[dot-record_violation()]] - code - gateway/security/trust_manager.py
 - [[dot-register_agent()]] - code - gateway/security/trust_manager.py
-- [[dot-test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_custom_points()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_default_config()_2]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
-- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
+- [[dot-test_default_mode_is_enforce()_6]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_is_tool_allowed_returns_none_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_mapping_is_bijective_and_total()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_renamed_rungs_map_correctly()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_typed_penalty_from_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_unknown_tool_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_unregistered_agent_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_untyped_violation_uses_legacy_points()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[dot-test_vouching_required_for_top_rung()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
 - [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
-- [[Build a ledger where every bot in bot_ids is a mutual peer of every other…]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
 - [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
-- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
 - [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
-- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
 - [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
-- [[End-to-end a real incident on bot A decays trust on bots B and C in a 3-bot…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
 - [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
-- [[IntEnum_2]] - code
+- [[High score with too few interactions must NOT climb the ladder.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[IntEnum_4]] - code
+- [[MALICIOUS_INTENT drops a level even when the score would not.]] - rationale - gateway/tests/test_progressive_trust_integration.py
 - [[Per-level tool gate from the progressive trust ladder. Tri-state TrueFalse…]] - rationale - gateway/security/trust_manager.py
+- [[ProgressiveTrustConfig → TrustManager integration tests. The trust ladder…]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[PromotionThreshold]] - code - gateway/security/progressive_trust_config.py
 - [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
 - [[Record a security violation, significantly decreasing trust. With a progressive…]] - rationale - gateway/security/trust_manager.py
 - [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
 - [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
-- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
-- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
-- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestConfig]] - code - gateway/tests/test_trust_manager.py
-- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
-- [[TestTrustLevels]] - code - gateway/tests/test_trust_manager.py
-- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
-- [[Tests for Progressive Trust System.]] - rationale - gateway/tests/test_trust_manager.py
-- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TrustConfig]] - code - gateway/security/trust_manager.py
-- [[TrustLevel]] - code - gateway/security/trust_manager.py
-- [[build_full_mesh N-agent-scalable topology construction. Adding a 3rd4thNth…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[fixture_13]] - code
-- [[manager()]] - code - gateway/tests/test_trust_manager.py
-- [[strict_config()]] - code - gateway/tests/test_trust_manager.py
-- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
-- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
-- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
+- [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestEnumMapping]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestGatedPromotion]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[Threshold for promoting to a trust level.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
+- [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[_fast_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[_make_tm()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[_set_state()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[test_progressive_trust_integration.py]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -107,22 +87,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_TrustManager]]
-- 16 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 4 edges to [[_COMMUNITY_asyncio]]
-- 4 edges to [[_COMMUNITY_test_redteam_probes.py]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 2 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_test_e2e.py]]
-- 2 edges to [[_COMMUNITY_ApprovalQueueConfig]]
-- 2 edges to [[_COMMUNITY_test_security_regressions_v1_2.py]]
+- 23 edges to [[_COMMUNITY_TrustManager]]
+- 15 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
+- 11 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_EdgeStore]]
+- 2 edges to [[_COMMUNITY_test_security_integration.py]]
+- 1 edge to [[_COMMUNITY_TestTrustProgression]]
 - 1 edge to [[_COMMUNITY_TestCrossBotTrustPivot]]
+- 1 edge to [[_COMMUNITY_TestAgentRegistration]]
+- 1 edge to [[_COMMUNITY_TestActionGating]]
+- 1 edge to [[_COMMUNITY_TestHermesTrustSeeding]]
+- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[TrustLevel]] - degree 41, connects to 9 communities
-- [[TrustConfig]] - degree 38, connects to 7 communities
-- [[dot-build_full_mesh()]] - degree 12, connects to 3 communities
-- [[test_trust_manager.py]] - degree 16, connects to 2 communities
-- [[dot-record_violation()]] - degree 6, connects to 2 communities
+- [[TrustLevel_1]] - degree 41, connects to 13 communities
+- [[test_progressive_trust_integration.py]] - degree 24, connects to 4 communities
+- [[_make_tm()]] - degree 24, connects to 2 communities
+- [[_set_state()]] - degree 18, connects to 2 communities
+- [[TestEnforcementMode]] - degree 9, connects to 2 communities

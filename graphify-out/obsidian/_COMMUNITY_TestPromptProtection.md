@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_run]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_test_prompt_protection.py]]
 - 1 edge to [[_COMMUNITY_dot-test_infrastructure_redaction]]
 - 1 edge to [[_COMMUNITY_dot-test_dynamic_bot_hostname_redaction]]
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-test_multiple_redactions]]
 - 1 edge to [[_COMMUNITY_dot-test_protected_content_loading]]
 - 1 edge to [[_COMMUNITY_dot-test_hash_fingerprinting]]
-- 1 edge to [[_COMMUNITY_dot-test_edge_cases_1]]
+- 1 edge to [[_COMMUNITY_dot-test_edge_cases_2]]
 - 1 edge to [[_COMMUNITY_dot-test_initialization]]
 - 1 edge to [[_COMMUNITY_dot-test_structural_pattern_redaction]]
 - 1 edge to [[_COMMUNITY_dot-test_tool_inventory_redaction]]

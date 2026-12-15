@@ -17,7 +17,7 @@ tags:
 - [[RBACConfig]] - `calls` [EXTRACTED]
 - [[Role]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[rbac()_3]] - `calls` [EXTRACTED]
+- [[rbac()_4]] - `calls` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

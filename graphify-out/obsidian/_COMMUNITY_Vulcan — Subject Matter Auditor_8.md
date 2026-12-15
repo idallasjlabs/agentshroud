@@ -8,9 +8,9 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_68]] - document - .agents/skills/vulcan/README.md
+- [[Purpose_70]] - document - .agents/skills/vulcan/README.md
 - [[Related Skills_32]] - document - .agents/skills/vulcan/README.md
-- [[Usage_40]] - document - .agents/skills/vulcan/README.md
+- [[Usage_38]] - document - .agents/skills/vulcan/README.md
 - [[Vulcan — Subject Matter Auditor_8]] - document - .agents/skills/vulcan/README.md
 - [[vulcanREADME]] - document - .agents/skills/vulcan/README.md
 

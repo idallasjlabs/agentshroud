@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L148"
+community: ".test_hello_message_not_dispatched"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_hello_message_not_dispatched
 ---
 
 # __init__()
 
 ## Connections
-- [[test_telegram_send_posts_card()]] - `contains` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_hello_message_not_dispatched

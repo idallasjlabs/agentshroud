@@ -31,8 +31,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_test_scanner_integration.py]]
 - 3 edges to [[_COMMUNITY_scanner_integration.py]]
-- 2 edges to [[_COMMUNITY_Any]]
+- 1 edge to [[_COMMUNITY_Any]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
+- 1 edge to [[_COMMUNITY_get_trivy_summary]]
 
 ## Top bridge nodes
 - [[get_sbom()]] - degree 9, connects to 4 communities

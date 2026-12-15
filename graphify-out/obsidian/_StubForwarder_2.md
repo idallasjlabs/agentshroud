@@ -12,7 +12,7 @@ tags:
 # _StubForwarder
 
 ## Connections
-- [[dot-forward()_3]] - `method` [EXTRACTED]
+- [[dot-forward()_4]] - `method` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 - [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `calls` [EXTRACTED]
 - [[test_proxy_without_trust_manager_does_not_raise()]] - `calls` [EXTRACTED]

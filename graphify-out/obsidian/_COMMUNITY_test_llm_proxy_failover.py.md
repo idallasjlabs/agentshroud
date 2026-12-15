@@ -20,14 +20,14 @@ members: 62
 - [[_call_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[_no_sleep()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[_slow_read()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[asyncio_86]] - code
+- [[asyncio_85]] - code
 - [[canary()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[canary()_1]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[close()_5]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[fake_urlopen()_79]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[fake_urlopen()_80]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[fake_urlopen()_81]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[fake_urlopen()_82]] - code - gateway/tests/test_llm_proxy_failover.py
+- [[fake_urlopen()_83]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[make_proxy()_1]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_7]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[mock_forward()_8]] - code - gateway/tests/test_llm_proxy_failover.py

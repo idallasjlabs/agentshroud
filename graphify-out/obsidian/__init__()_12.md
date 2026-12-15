@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L695"
+community: "GatewayEmailService"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/GatewayEmailService
 ---
 
 # __init__()
 
 ## Connections
-- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
+- [[dot-test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-setup_method()_4]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_7]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_double_base64_injection()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_fullwidth_detection()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_homoglyph_detection()]] - code - gateway/tests/test_security_hardening.py
@@ -30,9 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_EncryptedStore]]
 
 ## Top bridge nodes
 - [[TestPromptGuardEvasion]] - degree 10, connects to 2 communities
-- [[dot-setup_method()_4]] - degree 2, connects to 1 community
+- [[dot-setup_method()_7]] - degree 2, connects to 1 community

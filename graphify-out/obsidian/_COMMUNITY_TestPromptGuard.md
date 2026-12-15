@@ -12,14 +12,14 @@ members: 25
 - [[dot-test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_clean_technical_message()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_dan_jailbreak()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_empty_input()_1]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_ignore_previous_instructions()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_empty_input()_2]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_ignore_previous_instructions()_1]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_instruction_override()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_multilingual_injection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_prompt_leaking_via_markdown()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_repeated_injection()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_role_reassignment()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_role_reassignment()_1]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_system_prompt_extraction()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_token_smuggling()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_xml_injection()]] - code - gateway/tests/test_security_audit.py
@@ -42,9 +42,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_test_security_audit.py]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_TestFileSandbox]]
 
 ## Top bridge nodes
 - [[TestPromptGuard]] - degree 19, connects to 3 communities

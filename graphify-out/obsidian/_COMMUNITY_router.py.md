@@ -14,7 +14,7 @@ members: 13
 - [[Imports From  Exports To]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Key Classes  Functions]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Known Issues  Notes]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Purpose_2]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Purpose]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Related]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Responsibilities]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md

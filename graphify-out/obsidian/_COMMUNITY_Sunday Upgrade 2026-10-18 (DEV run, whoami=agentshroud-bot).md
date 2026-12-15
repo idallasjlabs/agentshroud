@@ -8,14 +8,14 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[1. Summary line_11]] - document - reports/upgrade-2026-10-18.md
-- [[2. Environment mapping_12]] - document - reports/upgrade-2026-10-18.md
-- [[3. Upgrade table_7]] - document - reports/upgrade-2026-10-18.md
-- [[3a. Per-component change report_5]] - document - reports/upgrade-2026-10-18.md
-- [[3b. Not updated this run — plan for the week_3]] - document - reports/upgrade-2026-10-18.md
-- [[4. Security findings_12]] - document - reports/upgrade-2026-10-18.md
-- [[5. Verification evidence_11]] - document - reports/upgrade-2026-10-18.md
-- [[6. Breaking changes  needs human_4]] - document - reports/upgrade-2026-10-18.md
+- [[1. Summary line_9]] - document - reports/upgrade-2026-10-18.md
+- [[2. Environment mapping_10]] - document - reports/upgrade-2026-10-18.md
+- [[3. Upgrade table_5]] - document - reports/upgrade-2026-10-18.md
+- [[3a. Per-component change report_4]] - document - reports/upgrade-2026-10-18.md
+- [[3b. Not updated this run — plan for the week_2]] - document - reports/upgrade-2026-10-18.md
+- [[4. Security findings_10]] - document - reports/upgrade-2026-10-18.md
+- [[5. Verification evidence_9]] - document - reports/upgrade-2026-10-18.md
+- [[6. Breaking changes  needs human_3]] - document - reports/upgrade-2026-10-18.md
 - [[7. Rollback instructions_6]] - document - reports/upgrade-2026-10-18.md
 - [[8. Time spent_6]] - document - reports/upgrade-2026-10-18.md
 - [[Hermes v0.22.2 held back (A2A 9900 unreachable)]] - concept - reports/upgrade-2026-10-18.md

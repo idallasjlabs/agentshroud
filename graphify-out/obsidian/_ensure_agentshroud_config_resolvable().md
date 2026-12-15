@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "lifespan.py"
+community: "load_config"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # _ensure_agentshroud_config_resolvable()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CI has no real agentshroud.yaml (gitignored, per-deployment secret config) —…]] - `rationale_for` [EXTRACTED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture]] - `references` [EXTRACTED]
+- [[fixture_132]] - `references` [EXTRACTED]
 - [[resolve_config_path()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/load_config

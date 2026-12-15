@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
-- [[emit()_2]] - `indirect_call` [INFERRED]
+- [[emit()_3]] - `indirect_call` [INFERRED]
 - [[test_builds_with_everything_enabled()]] - `calls` [EXTRACTED]
 - [[test_disabled_by_default()]] - `calls` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]

@@ -19,7 +19,7 @@ members: 14
 - [[Process Architecture]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 - [[Purpose_182]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 - [[Related Notes_73]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
-- [[Usage_141]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Usage_140]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 - [[mcp-proxy-wrapper.js_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 - [[mcp-proxy-wrapper.js_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 

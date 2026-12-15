@@ -9,10 +9,10 @@ members: 5
 
 ## Members
 - [[additionalProperties_2]] - code - config/inbound-edge/schema.json
-- [[enum_13]] - code - config/inbound-edge/schema.json
+- [[enum_15]] - code - config/inbound-edge/schema.json
 - [[maxProperties]] - code - config/inbound-edge/schema.json
 - [[tools]] - code - config/inbound-edge/schema.json
-- [[type_15]] - code - config/inbound-edge/schema.json
+- [[type_12]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

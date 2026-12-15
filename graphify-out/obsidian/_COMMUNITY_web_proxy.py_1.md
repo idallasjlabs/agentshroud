@@ -11,7 +11,7 @@ members: 13
 - [[Configuration  Environment Variables_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
 - [[Function Details_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
 - [[Key Classes  Functions_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
-- [[Purpose_4]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
+- [[Purpose_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
 - [[RateLimiter.check(domain, rpm_limit)]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
 - [[Related_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md
 - [[Responsibilities_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md

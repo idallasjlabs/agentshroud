@@ -1,11 +1,11 @@
 ---
 type: community
-members: 92
+members: 107
 ---
 
 # test_voice_gateway.py
 
-**Members:** 92 nodes
+**Members:** 107 nodes
 
 ## Members
 - [[usetellasktalk toswitch to... modelagent - ('model', gateway model…]] - rationale - gateway/tests/test_voice_gateway.py
@@ -13,6 +13,7 @@ members: 92
 - [[A modelpipeline warm-up failure at startup must NOT down the gateway.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[A stalemismatched If-None-Match must serve the full new binary (200).]] - rationale - gateway/tests/test_voice_gateway.py
 - [[After a set, the read query reports the tracked level in percent.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Any_45]] - code
 - [[Authenticated request but no firmware on disk → 404 (not a 500empty 200).]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Before any set, the read query reports an unknown-state calibration hint.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[ConnectionClosedError (WS code 1006 — ungraceful ESP disconnect, e.g. device…]] - rationale - gateway/tests/test_voice_gateway.py
@@ -21,18 +22,24 @@ members: 92
 - [[Digit, percent, word-number and compound forms; clamping; non-commands.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Directly invoke ``voice_endpoint`` with a mocked WebSocket whose second…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Each synthesized sentence must ramp inout over ~5 ms so per-sentence Kokoro…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Empty STT result no LLM call, state goes directly to idle.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Empty allowlist = OTA un-gated any non-empty token is accepted (200).]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Frequencies well below the Nyquist (≤3 kHz) must pass through with minimal…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[GET firmwarebin token gate, 200 + quoted SHA-256 ETag, HEAD ETag parity.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[If the Kokoro pipeline can't be constructed, synthesize() raises RuntimeError.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[If the pipeline raises mid-synthesis, synthesize() raises RuntimeError.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[If-None-Match equal to the current ETag → 304 with no body. This is the whole…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Kaiser-windowed sinc anti-aliasing filter suppresses content above the output…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[No fabricated version when the env var is genuinely unset — say 'unknown'…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Read phrasings match; set commands and unrelated speech do not.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Regression 2026-08-08 the voice assistant answered what version is…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Resample raw S16LE mono PCM from src_rate Hz to dst_rate Hz. For…]] - rationale - voice_gateway/tts.py
+- [[Return text suitable for TTS synthesis on the ESP32 voice interface. Two…]] - rationale - voice_gateway/tts.py
+- [[Split an agent reply into ordered sentence-sized TTS chunks. Applies…]] - rationale - voice_gateway/tts.py
 - [[Stand-in for kokoro.KPipeline a callable yielding (graphemes, phonemes, audio)…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Synthesize text to raw S16LE PCM mono audio bytes at TARGET_SAMPLE_RATE.…]] - rationale - voice_gateway/tts.py
 - [[Tests for the Voice Gateway FastAPI app (server.py, stt.py, tts.py). All…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Text that normalises to emptywhitespace returns b'' without invoking Kokoro.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Text-to-Speech using Kokoro (local neural TTS, outputs S16LE PCM).]] - rationale - voice_gateway/tts.py
 - [[WHISPER_MODEL_DIR (baked path) beats WHISPER_MODEL_SIZE — preserves offline…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[WHISPER_MODEL_DIR env var is honoured _MODEL_PATH resolves to the directory…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[WHISPER_MODEL_SIZE overrides the default when WHISPER_MODEL_DIR is unset.]] - rationale - gateway/tests/test_voice_gateway.py
@@ -45,21 +52,26 @@ members: 92
 - [[Wire the firmwarebin route to a fake binary + a fixed OTA token allowlist.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_GATEWAY_TOKEN is read from the secret file when it exists.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[__call__()]] - code - gateway/tests/test_voice_gateway.py
-- [[_boom()_11]] - code - gateway/tests/test_voice_gateway.py
 - [[_boom()_12]] - code - gateway/tests/test_voice_gateway.py
+- [[_boom()_13]] - code - gateway/tests/test_voice_gateway.py
 - [[_fail_llm()]] - code - gateway/tests/test_voice_gateway.py
 - [[_failing_transcribe()]] - code - gateway/tests/test_voice_gateway.py
 - [[_fake_kokoro_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[_fw_client()]] - code - gateway/tests/test_voice_gateway.py
+- [[_get_pipeline()]] - code - voice_gateway/tts.py
 - [[_load_ota_tokens merges env + secret file and falls back to the WS token.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[_pipeline()_1]] - code - gateway/tests/test_voice_gateway.py
 - [[_receive_side_effect()]] - code - gateway/tests/test_voice_gateway.py
+- [[_resample_s16le_mono()]] - code - voice_gateway/tts.py
 - [[_reset_reply_resume()]] - code - gateway/tests/test_voice_gateway.py
 - [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
 - [[_spy_get_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[fake_get_model()]] - code - gateway/tests/test_voice_gateway.py
-- [[fixture_87]] - code
+- [[fixture_82]] - code
+- [[normalize_for_speech()]] - code - voice_gateway/tts.py
+- [[split_for_speech()]] - code - voice_gateway/tts.py
+- [[synthesize()]] - code - voice_gateway/tts.py
 - [[synthesize() feeds the normalised (no-markdown, no-token) text to Kokoro.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[synthesize() runs the Kokoro pipeline; when rates match no resampling occurs.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
@@ -74,6 +86,8 @@ members: 92
 - [[test_load_ota_tokens_sources()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_parse_model_switch_command_forms()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_parse_volume_command_forms()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_resample_antialias_attenuates_above_nyquist()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_resample_passband_preserved()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_stt_default_model_size_is_small_en()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_stt_model_dir_wins_over_model_size()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_stt_model_size_env_override()]] - code - gateway/tests/test_voice_gateway.py
@@ -81,6 +95,7 @@ members: 92
 - [[test_stt_uses_local_model_dir_when_env_set()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_token_falls_back_to_env_when_no_file()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_token_loaded_from_secret_file()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_empty_text_returns_empty()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_kokoro_pipeline_load_failure_raises()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_kokoro_synthesis_failure_raises()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_tts_resamples_24000_to_16000()]] - code - gateway/tests/test_voice_gateway.py
@@ -96,10 +111,10 @@ members: 92
 - [[test_ws_default_agent_is_direct()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_dirty_close_before_initial_state_is_handled_cleanly()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_empty_transcript_goes_idle()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_token_check_uses_constant_time_comparison()]] - code - gateway/tests/test_voice_gateway.py
 - [[transcribe() calls the model and returns joined segment text.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[tts.py]] - code - voice_gateway/tts.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -109,21 +124,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_asyncio_10]]
-- 14 edges to [[_COMMUNITY_mock_stream]]
+- 30 edges to [[_COMMUNITY_asyncio_8]]
+- 23 edges to [[_COMMUNITY_mock_stream]]
 - 10 edges to [[_COMMUNITY_app]]
-- 9 edges to [[_COMMUNITY__call_llm_stream]]
-- 7 edges to [[_COMMUNITY_tts.py]]
-- 5 edges to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 2 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
 - 2 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
-- 1 edge to [[_COMMUNITY_dot-_s]]
-- 1 edge to [[_COMMUNITY_TestNormalizeForSpeech]]
-- 1 edge to [[_COMMUNITY_server.py]]
+- 2 edges to [[_COMMUNITY_server.py]]
 
 ## Top bridge nodes
-- [[test_voice_gateway.py]] - degree 116, connects to 10 communities
-- [[test_ws_empty_transcript_goes_idle()]] - degree 5, connects to 3 communities
+- [[test_voice_gateway.py]] - degree 116, connects to 8 communities
 - [[_fw_client()]] - degree 8, connects to 1 community
+- [[tts.py]] - degree 8, connects to 1 community
+- [[normalize_for_speech()]] - degree 6, connects to 1 community
 - [[_run_disconnect_test()]] - degree 5, connects to 1 community
-- [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - degree 5, connects to 1 community

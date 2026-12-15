@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_test_discover_upstream_versions.py]]
 
 ## Top bridge nodes
 - [[TestFetchDockerhubTagsUsesCurl]] - degree 6, connects to 1 community

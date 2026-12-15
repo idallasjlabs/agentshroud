@@ -11,7 +11,7 @@ members: 4
 - [[Key Changes (2026-03-04 1216 UTC)]] - document - docs/planning/RELEASE-PLAN.md
 - [[Key Changes (2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
 - [[Key Changes (2026-04-08)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Summary_20]] - document - docs/planning/RELEASE-PLAN.md
+- [[Summary_12]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,4 +24,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
 
 ## Top bridge nodes
-- [[Summary_20]] - degree 4, connects to 1 community
+- [[Summary_12]] - degree 4, connects to 1 community

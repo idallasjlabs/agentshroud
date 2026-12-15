@@ -23,8 +23,8 @@ members: 18
 - [[Related Skills_112]] - document - .agents/skills/i-pm/README.md
 - [[Related Skills_113]] - document - docker/config/hermes/skills/i-cr/README.md
 - [[Security Audit (i-sec)]] - document - .agents/skills/i-sec/SKILL.md
-- [[Usage_125]] - document - .agents/skills/i-pm/README.md
-- [[Usage_126]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[Usage_124]] - document - .agents/skills/i-pm/README.md
+- [[Usage_125]] - document - docker/config/hermes/skills/i-cr/README.md
 - [[hermesskillsi-crREADME]] - document - docker/config/hermes/skills/i-cr/README.md
 
 ## Live Query (requires Dataview plugin)

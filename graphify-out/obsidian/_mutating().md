@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[_attempt_rollback()]] - `calls` [EXTRACTED]
+- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
 - [[_prune_build_cache()]] - `calls` [EXTRACTED]
 - [[phase_apply()]] - `calls` [EXTRACTED]
 - [[phase_baseline()]] - `calls` [EXTRACTED]

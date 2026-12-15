@@ -59,9 +59,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_ScanResult]]
 - 13 edges to [[_COMMUNITY_test_skill_guard.py]]
-- 1 edge to [[_COMMUNITY_socmodels.py]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 - 1 edge to [[_COMMUNITY__skills_reload_impl]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes
 - [[SkillGuard]] - degree 51, connects to 4 communities

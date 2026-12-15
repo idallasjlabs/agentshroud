@@ -11,22 +11,22 @@ members: 19
 - [[dot-test_clean_fresh_and_stale_reports()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_clean_no_report_three()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_critical_high_medium_branches()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_empty_dir_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_failures_score_two()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_fresh_clean_is_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_fresh_file_returns_true()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-test_malware_30h_old_scan_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-test_malware_fresh_scan_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-test_malware_running_but_nothing_scanned()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_not_run_no_binary()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_old_file_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_oscap_binary_present_not_run()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-test_runtime_noncritical_findings_scores_four()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_stale_report_caps_at_one()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_stat_error_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_two_day_old_clean_is_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Path_65]] - code
+- [[Path_61]] - code
 - [[Set a file's mtime to `hours` hours in the past.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
 - [[TestComplianceAuditing]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIsFresh_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestRuntimeProtectionAndMalware]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestVulnerabilityManagement]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[_age()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[_age()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,13 +36,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY__w]]
+- 8 edges to [[_COMMUNITY__w]]
 - 4 edges to [[_COMMUNITY_test_scanner_integration_coverage.py]]
-- 1 edge to [[_COMMUNITY_TestRuntimeProtectionAndMalware]]
+- 1 edge to [[_COMMUNITY_TestIsFresh_1]]
 
 ## Top bridge nodes
-- [[_age()]] - degree 7, connects to 2 communities
+- [[_age()_1]] - degree 7, connects to 2 communities
 - [[TestComplianceAuditing]] - degree 6, connects to 1 community
-- [[TestIsFresh_1]] - degree 5, connects to 1 community
+- [[TestRuntimeProtectionAndMalware]] - degree 5, connects to 1 community
 - [[TestVulnerabilityManagement]] - degree 5, connects to 1 community
 - [[dot-test_clean_fresh_and_stale_reports()]] - degree 3, connects to 1 community

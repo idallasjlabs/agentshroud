@@ -12,6 +12,7 @@ tags:
 # _make_group_update()
 
 ## Connections
+- [[dot-_send()]] - `calls` [EXTRACTED]
 - [[dot-test_cooldown_suppresses_second_ack()]] - `calls` [EXTRACTED]
 - [[dot-test_filter_disabled_does_not_set_eligibility()]] - `calls` [EXTRACTED]
 - [[dot-test_group_command_with_bot_suffix_eligible()]] - `calls` [EXTRACTED]

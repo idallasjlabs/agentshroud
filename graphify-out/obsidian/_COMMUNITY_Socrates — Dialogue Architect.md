@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_67]] - document - .agents/skills/socrates/README.md
+- [[Purpose_69]] - document - .agents/skills/socrates/README.md
 - [[Related Skills_31]] - document - .agents/skills/socrates/README.md
 - [[Socrates — Dialogue Architect]] - document - .agents/skills/socrates/README.md
-- [[Usage_39]] - document - .agents/skills/socrates/README.md
+- [[Usage_37]] - document - .agents/skills/socrates/README.md
 - [[socratesREADME]] - document - .agents/skills/socrates/README.md
 
 ## Live Query (requires Dataview plugin)

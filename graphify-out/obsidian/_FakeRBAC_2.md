@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "soc/router.py"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/soc/routerpy
 ---
 
 # _FakeRBAC
 
 ## Connections
-- [[dot-__init__()_224]] - `method` [EXTRACTED]
+- [[dot-__init__()_217]] - `method` [EXTRACTED]
 - [[dot-check_permission()_2]] - `method` [EXTRACTED]
 - [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
 - [[dot-test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[PermissionResult]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "TestFailsLoudly"
-location: "L473"
+community: "TestPresidioPathContract"
+location: "L277"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestFailsLoudly
+  - graphify/INFERRED
+  - community/TestPresidioPathContract
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_main_exits_nonzero_when_an_agent_fails()]] - `contains` [EXTRACTED]
+- [[dot-test_presidio_exception_falls_back_to_regex()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFailsLoudly
+#graphify/code #graphify/INFERRED #community/TestPresidioPathContract

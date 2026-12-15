@@ -12,7 +12,7 @@ members: 13
 - [[Environment Variables]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Function Details_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Key Classes  Functions_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Purpose_6]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Purpose_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Related_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Responsibilities_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md

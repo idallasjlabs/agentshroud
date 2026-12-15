@@ -9,7 +9,7 @@ members: 7
 
 ## Members
 - [[dot-_proxy()]] - code - gateway/tests/test_edge_approvals.py
-- [[dot-_run()_2]] - code - gateway/tests/test_edge_approvals.py
+- [[dot-_run()_3]] - code - gateway/tests/test_edge_approvals.py
 - [[dot-_update()]] - code - gateway/tests/test_edge_approvals.py
 - [[dot-test_non_owner_tap_is_flagged_not_owner()]] - code - gateway/tests/test_edge_approvals.py
 - [[dot-test_owner_tap_reaches_edge_and_is_not_forwarded()]] - code - gateway/tests/test_edge_approvals.py
@@ -26,9 +26,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
 - [[TestTelegramDispatch]] - degree 8, connects to 2 communities
 - [[dot-_proxy()]] - degree 4, connects to 2 communities
-- [[dot-_run()_2]] - degree 6, connects to 1 community
+- [[dot-_run()_3]] - degree 6, connects to 1 community

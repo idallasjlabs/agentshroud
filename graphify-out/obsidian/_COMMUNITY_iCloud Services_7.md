@@ -28,7 +28,7 @@ members: 27
 - [[Search Contacts_7]] - document - .opencode/agents/icloud.md
 - [[Search Mail_7]] - document - .opencode/agents/icloud.md
 - [[Search Notes_7]] - document - .opencode/agents/icloud.md
-- [[Security_26]] - document - .opencode/agents/icloud.md
+- [[Security_20]] - document - .opencode/agents/icloud.md
 - [[Send Email_7]] - document - .opencode/agents/icloud.md
 - [[Setup_9]] - document - .opencode/agents/icloud.md
 - [[Troubleshooting_50]] - document - .opencode/agents/icloud.md

@@ -14,7 +14,7 @@ members: 7
 - [[required_1]] - code - config/inbound-edge/schema.json
 - [[schema.json]] - code - config/inbound-edge/schema.json
 - [[title]] - code - config/inbound-edge/schema.json
-- [[type_14]] - code - config/inbound-edge/schema.json
+- [[type_11]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Build a mock httpx.Response usable as the yield value of a mocked…]] - `rationale_for` [EXTRACTED]
 - [[__aenter__()]] - `calls` [EXTRACTED]
-- [[_aiter_lines()]] - `contains` [EXTRACTED]
-- [[_aiter_lines()_3]] - `indirect_call` [INFERRED]
+- [[_aiter_lines()_1]] - `contains` [EXTRACTED]
+- [[_aiter_lines()]] - `indirect_call` [INFERRED]
 - [[mock_stream()_1]] - `calls` [EXTRACTED]
 - [[mock_stream()_2]] - `calls` [EXTRACTED]
 - [[mock_stream()_3]] - `calls` [EXTRACTED]
@@ -23,9 +23,9 @@ tags:
 - [[mock_stream()_5]] - `calls` [EXTRACTED]
 - [[mock_stream()_6]] - `calls` [EXTRACTED]
 - [[mock_stream()_7]] - `calls` [EXTRACTED]
-- [[mock_stream()_9]] - `calls` [EXTRACTED]
-- [[mock_stream()_10]] - `calls` [EXTRACTED]
-- [[mock_stream()_11]] - `calls` [EXTRACTED]
+- [[mock_stream()_14]] - `calls` [EXTRACTED]
+- [[mock_stream()_15]] - `calls` [EXTRACTED]
+- [[mock_stream()_16]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

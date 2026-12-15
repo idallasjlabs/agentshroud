@@ -11,7 +11,7 @@ members: 4
 - [[maximum_3]] - code - config/inbound-edge/schema.json
 - [[minimum_2]] - code - config/inbound-edge/schema.json
 - [[per_vendor_per_minute]] - code - config/inbound-edge/schema.json
-- [[type_18]] - code - config/inbound-edge/schema.json
+- [[type_15]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

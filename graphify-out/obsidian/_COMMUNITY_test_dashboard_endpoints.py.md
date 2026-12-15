@@ -1,39 +1,24 @@
 ---
 type: community
-members: 36
+members: 21
 ---
 
 # test_dashboard_endpoints.py
 
-**Members:** 36 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_164]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-__init__()_165]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-append()]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-push()_2]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-tail()]] - code - gateway/web/dashboard_endpoints.py
-- [[Alert]] - code - gateway/web/dashboard_endpoints.py
-- [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
-- [[Any_56]] - code
-- [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
-- [[Ring buffer for recent logaudit entries.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Tests for dashboard API endpoints proxystatus, alertssummary, sshhosts,…]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
-- [[asyncio_57]] - code
-- [[auth_headers()_4]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[client()_17]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[fixture_107]] - code
+- [[asyncio_58]] - code
+- [[auth_headers()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[client()_13]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[fixture_96]] - code
 - [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
-- [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_empty()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_with_alerts()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_dashboard_endpoints.py]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[test_log_buffer_ring()]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[test_log_buffer_tail()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_returns_entries()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_tail_clamped()]] - code - gateway/tests/test_dashboard_endpoints.py
@@ -53,15 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
+- 3 edges to [[_COMMUNITY_LogBuffer]]
+- 3 edges to [[_COMMUNITY_dashboard_endpoints.py]]
 - 1 edge to [[_COMMUNITY_app]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
-- [[test_dashboard_endpoints.py]] - degree 24, connects to 2 communities
-- [[AlertStore]] - degree 8, connects to 2 communities
-- [[client()_17]] - degree 4, connects to 2 communities
-- [[LogBuffer]] - degree 8, connects to 1 community
-- [[Any_56]] - degree 3, connects to 1 community
+- [[test_dashboard_endpoints.py]] - degree 24, connects to 4 communities
+- [[client()_13]] - degree 4, connects to 2 communities

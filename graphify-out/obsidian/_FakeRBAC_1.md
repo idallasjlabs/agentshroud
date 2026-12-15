@@ -12,9 +12,9 @@ tags:
 # _FakeRBAC
 
 ## Connections
-- [[dot-__init__()_192]] - `method` [EXTRACTED]
+- [[dot-__init__()_193]] - `method` [EXTRACTED]
 - [[dot-check_permission()_1]] - `method` [EXTRACTED]
-- [[dot-check_tool_permission()_1]] - `method` [EXTRACTED]
+- [[dot-check_tool_permission()_2]] - `method` [EXTRACTED]
 - [[dot-get_user_role()_3]] - `method` [EXTRACTED]
 - [[dot-test_owner_bypass()_2]] - `calls` [EXTRACTED]
 - [[dot-test_owner_bypass()_3]] - `calls` [EXTRACTED]

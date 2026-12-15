@@ -8,7 +8,7 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[dot-__init__()_180]] - code - gateway/security/memory_lifecycle.py
+- [[dot-__init__()_187]] - code - gateway/security/memory_lifecycle.py
 - [[dot-__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
 - [[dot-_cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
 - [[dot-_cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
@@ -20,7 +20,7 @@ members: 27
 - [[dot-get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
 - [[dot-run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
 - [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Any_66]] - code
+- [[Any_69]] - code
 - [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
@@ -47,15 +47,17 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_ContentThreat]]
 - 5 edges to [[_COMMUNITY_MemoryLifecycleConfig]]
 - 3 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_dot-__init__]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestMemoryLifecycleManager]]
 
 ## Top bridge nodes
-- [[MemoryLifecycleManager]] - degree 28, connects to 8 communities
+- [[MemoryLifecycleManager]] - degree 28, connects to 10 communities
 - [[RetentionAction]] - degree 6, connects to 1 community
 - [[dot-get_recent_threats()]] - degree 4, connects to 1 community
-- [[dot-__init__()_180]] - degree 3, connects to 1 community
+- [[dot-__init__()_187]] - degree 3, connects to 1 community
 - [[Path_53]] - degree 3, connects to 1 community

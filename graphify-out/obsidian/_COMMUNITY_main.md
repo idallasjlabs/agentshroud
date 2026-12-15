@@ -24,7 +24,7 @@ members: 19
 - [[_explode()]] - code - gateway/tests/test_multi_host_test.py
 - [[_progress()]] - code - gateway/tools/multi_host_test.py
 - [[_runner()]] - code - gateway/tests/test_multi_host_test.py
-- [[fake_run()_5]] - code - gateway/tests/test_multi_host_test.py
+- [[fake_run()_7]] - code - gateway/tests/test_multi_host_test.py
 - [[main()_36]] - code - gateway/tools/multi_host_test.py
 - [[ssh_runner()]] - code - gateway/tools/multi_host_test.py
 

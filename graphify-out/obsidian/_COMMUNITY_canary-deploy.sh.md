@@ -13,7 +13,7 @@ members: 7
 - [[deploy_ref()]] - code - scripts/canary-deploy.sh
 - [[die()_1]] - code - scripts/canary-deploy.sh
 - [[log()_2]] - code - scripts/canary-deploy.sh
-- [[run()_7]] - code - scripts/canary-deploy.sh
+- [[run()_8]] - code - scripts/canary-deploy.sh
 - [[run_in_repo()]] - code - scripts/canary-deploy.sh
 
 ## Live Query (requires Dataview plugin)

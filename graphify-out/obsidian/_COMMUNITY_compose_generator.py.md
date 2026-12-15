@@ -12,7 +12,7 @@ members: 13
 - [[Default Service Configuration]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Function Details_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Key Classes  Functions_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Purpose_5]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Purpose_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Related_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Responsibilities_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "_sleep"
-location: "L1598"
+community: "ServiceManager"
+location: "L573"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/_sleep
+  - graphify/EXTRACTED
+  - community/ServiceManager
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_per_agent_check_error_is_isolated_not_fatal()]] - `indirect_call` [INFERRED]
+- [[dot-test_internal_probe_failure_keeps_container_descriptors()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/_sleep
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

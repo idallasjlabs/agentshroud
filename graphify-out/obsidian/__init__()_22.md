@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_progressive_lockdown.py"
-location: "L615"
+community: "test_soc_router_coverage.py"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/test_soc_router_coveragepy
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

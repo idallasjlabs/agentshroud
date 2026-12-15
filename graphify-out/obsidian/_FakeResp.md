@@ -1,23 +1,20 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "._run_proxy"
-location: "L144"
+community: "_run_forward"
+location: "L5408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_proxy
+  - community/_run_forward
 ---
 
 # _FakeResp
 
 ## Connections
-- [[dot-__init__()_171]] - `method` [EXTRACTED]
-- [[dot-_patch_http()]] - `calls` [EXTRACTED]
-- [[dot-read()_1]] - `method` [EXTRACTED]
-- [[_fake_urlopen()_3]] - `calls` [INFERRED]
-- [[_fake_urlopen()_4]] - `calls` [INFERRED]
-- [[request()_1]] - `calls` [INFERRED]
-- [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
+- [[dot-__init__()_8]] - `method` [EXTRACTED]
+- [[dot-read()]] - `method` [EXTRACTED]
+- [[fake_urlopen()]] - `calls` [EXTRACTED]
+- [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_proxy
+#graphify/code #graphify/EXTRACTED #community/_run_forward

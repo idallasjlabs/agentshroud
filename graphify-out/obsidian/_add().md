@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[dot-_extract_egress_targets()]] - `contains` [EXTRACTED]
-- [[_walk()]] - `calls` [EXTRACTED]
+- [[_walk()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_extract_egress_targets

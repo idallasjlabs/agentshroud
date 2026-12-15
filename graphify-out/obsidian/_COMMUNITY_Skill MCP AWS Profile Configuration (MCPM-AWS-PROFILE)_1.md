@@ -35,7 +35,7 @@ members: 36
 - [[Related Skills_85]] - document - .agents/agents/i-mcpm-aws-profile.md
 - [[Role_110]] - document - .agents/agents/i-mcpm-aws-profile.md
 - [[Scenario Development → Production_1]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Security_12]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Security_6]] - document - .agents/agents/i-mcpm-aws-profile.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - .agents/agents/i-mcpm-aws-profile.md
 - [[Switch AWS Profile for MCP_1]] - document - .agents/agents/i-mcpm-aws-profile.md
 - [[Troubleshooting_12]] - document - .agents/agents/i-mcpm-aws-profile.md

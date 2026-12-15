@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[dot-setup_method()_17]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Set up test fixtures._3]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-setup_method()_20]] - code - gateway/tests/test_outbound_filter.py
+- [[Set up test fixtures._2]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TestToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizerConfig]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_TestOutboundInfoFilter]]
 
 ## Top bridge nodes
-- [[dot-setup_method()_17]] - degree 4, connects to 3 communities
+- [[dot-setup_method()_20]] - degree 3, connects to 2 communities

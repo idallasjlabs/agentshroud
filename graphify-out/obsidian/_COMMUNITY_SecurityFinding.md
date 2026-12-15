@@ -26,7 +26,7 @@ members: 23
 - [[Rollback Instructions]] - document - reports/upgrade-2026-09-06-20260906-0808.md
 - [[Security Findings_1]] - document - reports/upgrade-2026-09-06-20260906-0808.md
 - [[SecurityFinding_1]] - document - docs/data/data-dictionary.md
-- [[Summary_28]] - document - reports/upgrade-2026-09-06-20260906-0808.md
+- [[Summary_20]] - document - reports/upgrade-2026-09-06-20260906-0808.md
 - [[Time spent_3]] - document - reports/upgrade-2026-09-06-20260906-0808.md
 - [[Upgrade Table_1]] - document - reports/upgrade-2026-09-06-20260906-0808.md
 - [[Wazuh  SOC]] - document - reports/upgrade-2026-09-06-20260906-0808.md

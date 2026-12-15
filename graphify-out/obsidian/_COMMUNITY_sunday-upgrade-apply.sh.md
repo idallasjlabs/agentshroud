@@ -1,11 +1,11 @@
 ---
 type: community
-members: 65
+members: 67
 ---
 
 # sunday-upgrade-apply.sh
 
-**Members:** 65 nodes
+**Members:** 67 nodes
 
 ## Members
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - code - scripts/sunday-upgrade-apply.sh
@@ -24,6 +24,7 @@ members: 65
 - [[UPGRADE_LOCK]] - code - scripts/sunday-upgrade-apply.sh
 - [[_PROFILE_FLAG]] - code - scripts/asb
 - [[_agent_selfcheck()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_assert_agent_version()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_assert_head_unchanged()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_attempt_rollback()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_build_context_paths()]] - code - scripts/sunday-upgrade-apply.sh
@@ -35,6 +36,7 @@ members: 65
 - [[_dirty_build_files()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_docker_free_gb()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_ensure_build_space()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_guard_docker_connections()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_hermes_container()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_mark_phase()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_mutating()]] - code - scripts/sunday-upgrade-apply.sh
@@ -82,16 +84,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_sunday-scan.sh]]
+- 16 edges to [[_COMMUNITY_sunday-scan.sh]]
 - 13 edges to [[_COMMUNITY_upgrade-2026-09-21]]
-- 4 edges to [[_COMMUNITY_check-vendor-compat.sh]]
 - 2 edges to [[_COMMUNITY_plan_remediation]]
+- 2 edges to [[_COMMUNITY_check-vendor-compat.sh]]
 - 2 edges to [[_COMMUNITY_container-runtime.sh]]
+- 2 edges to [[_COMMUNITY_Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]]
 - 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]]
 
 ## Top bridge nodes
-- [[sunday-upgrade-apply.sh]] - degree 56, connects to 6 communities
+- [[sunday-upgrade-apply.sh]] - degree 58, connects to 7 communities
 - [[sunday-upgrade-apply.sh script]] - degree 30, connects to 2 communities
 - [[phase_baseline()]] - degree 15, connects to 2 communities
-- [[phase_preflight()]] - degree 13, connects to 2 communities
-- [[phase_apply()]] - degree 27, connects to 1 community
+- [[phase_preflight()]] - degree 14, connects to 2 communities
+- [[phase_apply()]] - degree 28, connects to 1 community

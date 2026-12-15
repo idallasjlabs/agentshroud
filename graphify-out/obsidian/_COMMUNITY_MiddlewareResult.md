@@ -48,17 +48,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_FakeRBAC]]
+- 11 edges to [[_COMMUNITY__wrap_response]]
 - 8 edges to [[_COMMUNITY_asyncio_3]]
 - 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 3 edges to [[_COMMUNITY__wrap_response]]
+- 3 edges to [[_COMMUNITY__make_update]]
+- 3 edges to [[_COMMUNITY_dot-_extract_first_egress_target]]
 - 2 edges to [[_COMMUNITY_app]]
 - 2 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
 - 2 edges to [[_COMMUNITY_test_middleware_coverage.py]]
-- 2 edges to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
+- 2 edges to [[_COMMUNITY_dot-_make_proxy]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_test_main_endpoints.py]]
+- 1 edge to [[_COMMUNITY_fastapi]]
 - 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
 

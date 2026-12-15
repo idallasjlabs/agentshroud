@@ -13,9 +13,9 @@ members: 66
 - [[dot-_user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
 - [[dot-contains_private_data()]] - code - gateway/security/privacy_policy.py
 - [[dot-default()]] - code - gateway/security/privacy_policy.py
-- [[dot-filter_response()_2]] - code - gateway/security/privacy_policy.py
+- [[dot-filter_response()_1]] - code - gateway/security/privacy_policy.py
+- [[dot-from_dict()_8]] - code - gateway/security/privacy_policy.py
 - [[dot-from_dict()_9]] - code - gateway/security/privacy_policy.py
-- [[dot-from_dict()_10]] - code - gateway/security/privacy_policy.py
 - [[dot-is_service_allowed()]] - code - gateway/security/privacy_policy.py
 - [[dot-should_alert()]] - code - gateway/security/privacy_policy.py
 - [[dot-should_audit()]] - code - gateway/security/privacy_policy.py
@@ -44,7 +44,7 @@ members: 66
 - [[dot-test_should_not_alert_owner()]] - code - gateway/tests/test_privacy_policy.py
 - [[dot-test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
 - [[dot-test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
-- [[Enum_34]] - code
+- [[Enum_33]] - code
 - [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
 - [[Parse from a YAMLdict representation. Example YAML privacy services gmail…]] - rationale - gateway/security/privacy_policy.py
 - [[Privacy Policy Enforcer (v0.9.0 Tranche 2) Admin-defined configuration…]] - rationale - gateway/security/privacy_policy.py
@@ -69,10 +69,10 @@ members: 66
 - [[_make_rbac()_1]] - code - gateway/tests/test_privacy_policy.py
 - [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
 - [[enforcer()_3]] - code - gateway/tests/test_privacy_policy.py
-- [[fixture_131]] - code
+- [[fixture_117]] - code
 - [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
 - [[rbac()_6]] - code - gateway/tests/test_privacy_policy.py
-- [[str_20]] - code
+- [[str_19]] - code
 - [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
 
 ## Live Query (requires Dataview plugin)

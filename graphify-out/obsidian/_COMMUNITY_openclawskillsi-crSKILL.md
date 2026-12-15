@@ -35,9 +35,9 @@ members: 42
 - [[Skill kaizen]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
 - [[Skill kanban]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
 - [[System Prompt_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Usage_9]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Usage_10]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Usage_11]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Usage_7]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Usage_8]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Usage_9]] - document - docker/config/openclaw/skills/i-mcpm/README.md
 - [[macOS System Administrator (MAC)]] - document - docker/config/openclaw/skills/i-mac/README.md
 - [[openclawskillsi-cdSKILL]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
 - [[openclawskillsi-ciSKILL]] - document - docker/config/openclaw/skills/i-ci/SKILL.md

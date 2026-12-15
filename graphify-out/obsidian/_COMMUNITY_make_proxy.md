@@ -8,8 +8,8 @@ members: 49
 **Members:** 49 nodes
 
 ## Members
-- [[dot-__init__()_16]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-__init__()_17]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-__init__()_18]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-__init__()_19]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-get_item()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-send_request()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-stop()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -66,16 +66,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 4 edges to [[_COMMUNITY_MCPToolCall]]
-- 3 edges to [[_COMMUNITY_asyncio_3]]
+- 14 edges to [[_COMMUNITY_MCPPermissionManager]]
+- 5 edges to [[_COMMUNITY_MCPToolCall]]
+- 3 edges to [[_COMMUNITY_EgressAction]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 - 1 edge to [[_COMMUNITY_MCPAuditTrail]]
-- 1 edge to [[_COMMUNITY_MCPInspector]]
 
 ## Top bridge nodes
 - [[make_proxy()]] - degree 34, connects to 3 communities
 - [[make_call()]] - degree 22, connects to 2 communities
 - [[FakeApprovalQueue]] - degree 13, connects to 2 communities
 - [[TestResultProcessingAndLifecycle]] - degree 7, connects to 2 communities
-- [[FakeConn]] - degree 16, connects to 1 community
+- [[dot-test_passthrough_with_execute()]] - degree 4, connects to 2 communities
