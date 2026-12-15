@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestContextGuard"
+community: "TestFileSandbox"
 location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestContextGuard
+  - community/TestFileSandbox
 ---
 
 # .test_fake_system_message()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestContextGuard_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestContextGuard
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

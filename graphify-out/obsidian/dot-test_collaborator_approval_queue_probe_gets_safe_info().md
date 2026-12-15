@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[Collaborator approval-queue metadata probes should return safe guidance only.]] - `rationale_for` [EXTRACTED]
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
-- [[fake_urlopen()_2]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_urlopen()_3]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_update

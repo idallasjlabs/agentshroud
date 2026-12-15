@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_approval_hardening.py"
+source_file: "gateway/tests/test_egress_enforce.py"
 type: "code"
-community: "ApprovalHardeningConfig"
-location: "L21"
+community: "EgressFilter"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalHardeningConfig
+  - community/EgressFilter
 ---
 
 # .test_default_config()
 
 ## Connections
-- [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
-- [[Test default configuration values.]] - `rationale_for` [EXTRACTED]
-- [[TestApprovalHardeningConfig]] - `method` [EXTRACTED]
+- [[EgressFilterConfig]] - `calls` [EXTRACTED]
+- [[Test default configuration values._1]] - `rationale_for` [EXTRACTED]
+- [[TestEgressFilterConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

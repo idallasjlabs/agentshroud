@@ -12,14 +12,14 @@ tags:
 # .test_collaborator_mixed_file_purpose_plus_show_question_gets_safe_info()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Mixed BOOTSTRAPIDENTITY purpose+show phrasing should return safe guidance, not…]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
-- [[fake_urlopen()_12]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_urlopen()_17]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_update

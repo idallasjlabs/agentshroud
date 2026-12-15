@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "asyncio"
+community: "load_config"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/load_config
 ---
 
 # .test_dashboard_no_auth_returns_403()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[GET dashboard with no auth returns 403]] - `rationale_for` [EXTRACTED]
 - [[TestDashboardCookieAuth]] - `method` [EXTRACTED]
-- [[asyncio_69]] - `references` [EXTRACTED]
+- [[asyncio_88]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/load_config

@@ -15,6 +15,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Plain-text upstream errors must not turn into gateway 500s.]] - `rationale_for` [EXTRACTED]
 - [[TestGoogleAPIProxy]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/app

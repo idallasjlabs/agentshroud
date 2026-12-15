@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "normalize_input"
+community: "TestClassicOverride"
 location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/normalize_input
+  - community/TestClassicOverride
 ---
 
 # .test_classifier_flags_payloads()
 
 ## Connections
 - [[TestHeuristicClassifierDirectly]] - `method` [EXTRACTED]
-- [[parametrize_32]] - `references` [EXTRACTED]
+- [[parametrize_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/normalize_input
+#graphify/code #graphify/EXTRACTED #community/TestClassicOverride

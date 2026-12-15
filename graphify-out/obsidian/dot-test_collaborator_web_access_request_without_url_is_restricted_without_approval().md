@@ -12,7 +12,7 @@ tags:
 # .test_collaborator_web_access_request_without_url_is_restricted_without_approval()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[Web access intent without explicit URL should remain restricted and not queue…]] - `rationale_for` [EXTRACTED]
@@ -22,6 +22,6 @@ tags:
 - [[_fake_notify()_1]] - `indirect_call` [INFERRED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

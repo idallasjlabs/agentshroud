@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "EdgeStore"
+community: "TestRejected"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/TestRejected
 ---
 
 # .test_issued_in_the_future()
@@ -15,4 +15,4 @@ tags:
 - [[TestRejected]] - `method` [EXTRACTED]
 - [[_forge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/TestRejected

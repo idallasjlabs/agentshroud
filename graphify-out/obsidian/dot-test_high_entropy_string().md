@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "web_proxy.py"
+community: ".__init__"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/__init__
 ---
 
 # .test_high_entropy_string()
@@ -15,4 +15,4 @@ tags:
 - [[dot-shannon_entropy()]] - `calls` [EXTRACTED]
 - [[TestEntropyCalculator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/__init__

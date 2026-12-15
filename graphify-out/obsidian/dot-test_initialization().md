@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_tool_result_pii.py"
+source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "lifespan.py"
-location: "L92"
+community: "TestMultiTurnTracker"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/TestMultiTurnTracker
 ---
 
 # .test_initialization()
 
 ## Connections
-- [[Test sanitizer initialization]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultSanitizer]] - `method` [EXTRACTED]
-- [[ToolResultSanitizer]] - `calls` [EXTRACTED]
+- [[Test proper initialization of MultiTurnTracker.]] - `rationale_for` [EXTRACTED]
+- [[TestMultiTurnTracker]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/TestMultiTurnTracker

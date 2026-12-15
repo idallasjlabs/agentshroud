@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "EdgeStore"
+community: "_linked"
 location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_linked
 ---
 
 # .test_failing_hook_never_breaks_the_refusal()
@@ -16,4 +16,4 @@ tags:
 - [[_linked()]] - `calls` [EXTRACTED]
 - [[boom()_13]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_linked

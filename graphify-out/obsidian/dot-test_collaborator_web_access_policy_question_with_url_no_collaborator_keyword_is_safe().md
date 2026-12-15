@@ -12,7 +12,7 @@ tags:
 # .test_collaborator_web_access_policy_question_with_url_no_collaborator_keyword_is_safe()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[URL policy questions without collaborator keyword should still remain…]] - `rationale_for` [EXTRACTED]
@@ -20,8 +20,8 @@ tags:
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
-- [[fake_urlopen()_51]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_urlopen()_71]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

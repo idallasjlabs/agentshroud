@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "_b64"
+community: "SSHProxy"
 location: "L400"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_b64
+  - community/SSHProxy
 ---
 
 # .test_content_at_exact_cap_accepted()
@@ -16,4 +16,4 @@ tags:
 - [[TestSSHProxyValidateWriteFile]] - `method` [EXTRACTED]
 - [[_b64()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_b64
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

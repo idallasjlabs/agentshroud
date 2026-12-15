@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Deleting nonexistent entry returns False.]] - `rationale_for` [EXTRACTED]
 - [[TestTamperDetection]] - `method` [EXTRACTED]
-- [[asyncio_20]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

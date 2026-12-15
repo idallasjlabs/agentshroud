@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "_make_proxy"
+community: "AsyncMock"
 location: "L388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/AsyncMock
 ---
 
 # .test_connections_open_rewrites_url()
@@ -16,6 +16,6 @@ tags:
 - [[TestSocketModeRelay]] - `method` [EXTRACTED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
 - [[apps.connections.open real WSS URL is stored and relay URL returned.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_56]] - `references` [EXTRACTED]
+- [[asyncio_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

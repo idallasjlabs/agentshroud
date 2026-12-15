@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "_age"
+community: "TestIsFresh"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_age
+  - community/TestIsFresh
 ---
 
 # .test_empty_dir_returns_false()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIsFresh_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_age
+#graphify/code #graphify/EXTRACTED #community/TestIsFresh

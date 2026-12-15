@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "TestEdgeEnroll"
-location: "L615"
+community: "test_soc_edge.py"
+location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEdgeEnroll
+  - community/test_soc_edgepy
 ---
 
 # .test_confirm_required()
 
 ## Connections
-- [[TestEdgeEnroll]] - `method` [EXTRACTED]
+- [[TestEdgeKill]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEdgeEnroll
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

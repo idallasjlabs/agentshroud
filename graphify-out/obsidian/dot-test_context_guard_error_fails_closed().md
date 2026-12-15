@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestContextGuardInPipeline]] - `method` [EXTRACTED]
-- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[_make_pipeline()_2]] - `calls` [EXTRACTED]
+- [[asyncio_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

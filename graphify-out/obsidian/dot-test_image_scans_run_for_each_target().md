@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestRunAndSendCveReportImageScans]] - `method` [EXTRACTED]
-- [[_fake_send()_15]] - `contains` [EXTRACTED]
+- [[_fake_send()_13]] - `contains` [EXTRACTED]
 - [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[_fake_trivy_scan()_4]] - `contains` [EXTRACTED]
 - [[_fake_trivy_scan()_5]] - `indirect_call` [INFERRED]

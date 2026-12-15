@@ -15,6 +15,6 @@ tags:
 - [[KeyLeakDetector]] - `calls` [EXTRACTED]
 - [[KeyVault]] - `calls` [EXTRACTED]
 - [[KeyVaultConfig]] - `calls` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KeyVault

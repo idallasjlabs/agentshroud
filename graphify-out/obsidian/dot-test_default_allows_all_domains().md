@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "TestDNSFilterConfig"
+community: ".__init__"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestDNSFilterConfig
+  - community/__init__
 ---
 
 # .test_default_allows_all_domains()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDNSFilterConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestDNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/__init__

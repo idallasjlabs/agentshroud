@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestKnownServices]] - `method` [EXTRACTED]
-- [[_boom()_6]] - `contains` [EXTRACTED]
-- [[_boom()_5]] - `indirect_call` [INFERRED]
+- [[_boom()_7]] - `contains` [EXTRACTED]
+- [[_boom()_6]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager
