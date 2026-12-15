@@ -4,7 +4,7 @@ updates:
     directory: /gateway
     schedule:
       interval: weekly
-      day: monday
+      day: saturday
     open-pull-requests-limit: 5
     labels:
       - dependencies
@@ -24,6 +24,6 @@ updates:
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: saturday
     labels:
       - dependencies

@@ -556,6 +556,21 @@ if [ "${SUNDAY_UPGRADE_AUTON:-0}" = "1" ]; then
   EXTRA="$EXTRA --allowedTools Bash,Read,Edit,Write,Glob,Grep"
 fi
 
+# A VM that lost its outbound network fails every build (2026-12-13 attempt 1).
+# Dev restarts its own VM; prod only reports it — that restart is the owner's.
+LAUNCHER_STAGE=vm-network
+_vm_restart=0
+[ "$(whoami)" = "agentshroud-bot" ] && _vm_restart=1
+echo "[sunday-upgrade] $(date '+%H:%M:%S') VM outbound network: $(sunday_ensure_vm_network "$_vm_restart")"
+
+# Dev: every mechanical bump is committed on chore/upgrade-<today> BEFORE the
+# session starts, so none of it depends on the session's time budget
+# (owner escalation 2026-12-15). The table is reports/sunday/<today>/inventory.md.
+if [ "$(whoami)" = "agentshroud-bot" ]; then
+  LAUNCHER_STAGE=prepare
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') upgrade branch: $(sunday_prepare_dev_branch "$REPO" "$TODAY") (inventory: reports/sunday/${TODAY}/inventory.md)"
+fi
+
 LAUNCHER_STAGE=session
 echo "[sunday-upgrade] $(date '+%H:%M:%S') launching remote-control session '$SESSION'"
 # NO pipe on claude's stdout: piping (e.g. `| tee`) makes stdout a non-TTY,

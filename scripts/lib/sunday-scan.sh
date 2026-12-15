@@ -1289,3 +1289,63 @@ sunday_docker_conns() {
   command -v colima >/dev/null 2>&1 || return 0
   timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
 }
+
+# sunday_prepare_dev_branch <repo> <today> [python] — dev only, before the
+# session starts. Owner escalation 2026-12-15: "the unattended upgrade has not
+# completed once". Every dev report since 2026-11-22 was PARTIAL with the same
+# tail (Fluent Bit, Wazuh, ClamAV, Conduit, base digests "NOT INVENTORIED this
+# run") because discovery for everything but the two agents was left to the
+# session, which spent its budget on builds first. Here the launcher puts the
+# checkout on chore/upgrade-<today> with every bump that needs no judgement
+# already committed, one commit per component (so a bump that breaks the build
+# is reverted alone), plus every green Dependabot PR merged; the full table
+# lands in reports/sunday/<today>/inventory.{json,md}. Prints one word:
+#   prepared          new branch, inventory ran
+#   reused            a retry fire the same day: branch exists, nothing re-run
+#   inventory-failed  branch created, discovery failed (the session reports it)
+#   failed            no branch could be made; the checkout is left as it was
+sunday_prepare_dev_branch() {
+  local repo="$1" today="$2" py="${3:-python3}"
+  local branch="chore/upgrade-${today}"
+  local out="${repo}/reports/sunday/${today}/inventory.json"
+  if git -C "$repo" rev-parse -q --verify "refs/heads/${branch}" >/dev/null 2>&1; then
+    if git -C "$repo" checkout -q "$branch" >/dev/null 2>&1; then echo reused; else echo failed; fi
+    return 0
+  fi
+  if ! git -C "$repo" checkout -q -b "$branch" origin/main >/dev/null 2>&1; then
+    echo failed
+    return 0
+  fi
+  mkdir -p "$(dirname "$out")"
+  if timeout 1200 "$py" "${repo}/scripts/discover_upstream_versions.py" \
+       --inventory --commit --root "$repo" --out "$out" \
+       >"${out%.json}.log" 2>&1; then
+    echo prepared
+  else
+    echo inventory-failed
+  fi
+}
+
+# sunday_ensure_vm_network <restart-allowed 0|1> — can the Colima VM reach the
+# outside world? 2026-12-13 01:12 dev attempt 1 died on exactly this: curl from
+# inside the VM returned 000 (TCP timeouts; names still resolved — not DNS) and
+# only `colima stop` + `colima start --network-address` brought it back, found
+# by hand 30 minutes into the budget. Docker Hub's registry answers 401 to an
+# anonymous /v2/ — any HTTP code proves the path works. Prints one word:
+#   ok | restarted | down | down-not-restarted
+# Prod passes 0: a VM restart there is the owner's call, so it is only reported.
+sunday_vm_http_code() {
+  timeout 45 colima ssh -- sh -c \
+    'curl -s -o /dev/null -w "%{http_code}" --max-time 20 https://registry-1.docker.io/v2/' \
+    2>/dev/null | tr -dc '0-9' || true
+}
+sunday_ensure_vm_network() {
+  local restart="${1:-0}" code
+  code="$(sunday_vm_http_code)"
+  case "$code" in ''|000) ;; *) echo ok; return 0 ;; esac
+  if [ "$restart" != 1 ]; then echo down-not-restarted; return 0; fi
+  timeout 180 colima stop >/dev/null 2>&1 || true
+  timeout 300 colima start --network-address >/dev/null 2>&1 || true
+  code="$(sunday_vm_http_code)"
+  case "$code" in ''|000) echo down ;; *) echo restarted ;; esac
+}
