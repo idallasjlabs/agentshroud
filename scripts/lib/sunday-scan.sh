@@ -144,7 +144,7 @@ sunday_refresh_trivy_db() {
   mkdir -p "$cache" || return 1
   errf="$(mktemp)"
   for flag in --download-db-only --download-java-db-only; do
-    if ! timeout -k 30 600 docker run --rm -v "${cache}:/root/.cache/trivy" "$img" image --quiet "$flag" >/dev/null 2>"$errf"; then
+    if ! sunday_timeout -k 30 600 docker run --rm -v "${cache}:/root/.cache/trivy" "$img" image --quiet "$flag" >/dev/null 2>"$errf"; then
       sed -n '1,4p' "$errf" | sed 's/^/      /' >&2
       rm -f "$errf"
       return 1
@@ -433,7 +433,7 @@ _sunday_trivy_json() {
     trc=0
     # -k: a hung trivy ignores SIGTERM ("attempting graceful shutdown", prod
     # 2026-10-23) and only dies to SIGKILL; TERM alone held a scan forever.
-    out="$(timeout -k "${SUNDAY_TRIVY_KILL_AFTER:-30}" "${SUNDAY_TRIVY_TIMEOUT:-300}" "${TRIVY_CMD[@]}" image --quiet --scanners vuln --severity CRITICAL,HIGH \
+    out="$(sunday_timeout -k "${SUNDAY_TRIVY_KILL_AFTER:-30}" "${SUNDAY_TRIVY_TIMEOUT:-300}" "${TRIVY_CMD[@]}" image --quiet --scanners vuln --severity CRITICAL,HIGH \
             "${TRIVY_DB_ARGS[@]}" "${_SUNDAY_IGNORE_ARGS[@]}" --format json "$resolved" 2>"$errf")" || trc=$?
     if [ "$trc" -eq 0 ] && [ -n "$out" ]; then
       break
@@ -653,7 +653,7 @@ sunday_build_space_needed_gb() {
 sunday_wait_docker() {
   local budget="${1:-${SUNDAY_ROLLBACK_DOCKER_WAIT:-300}}" delay="${SUNDAY_DOCKER_BACKOFF:-5}" waited=0
   while :; do
-    timeout 20 docker version >/dev/null 2>&1 && return 0
+    sunday_timeout 20 docker version >/dev/null 2>&1 && return 0
     [ "$waited" -ge "$budget" ] && return 1
     warn "restore: docker not answering — retrying in ${delay}s (${waited}s/${budget}s)"
     ${SUNDAY_SLEEP_CMD:-sleep} "$delay"
@@ -1357,7 +1357,7 @@ sunday_close_leaking_lazydocker() {
 #   cannot be counted.
 sunday_docker_conns() {
   command -v colima >/dev/null 2>&1 || return 0
-  timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
+  sunday_timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
 }
 
 # sunday_timeout <seconds> <cmd...> — `timeout` where coreutils has it, else
@@ -1369,6 +1369,8 @@ sunday_timeout() {
   elif command -v gtimeout >/dev/null 2>&1; then
     gtimeout "$@"
   else
+    # perl has no kill-after grace; SIGALRM already ends the process.
+    if [ "${1:-}" = "-k" ]; then shift 2; fi
     perl -e 'alarm shift @ARGV; exec @ARGV or exit 127' "$@"
   fi
 }

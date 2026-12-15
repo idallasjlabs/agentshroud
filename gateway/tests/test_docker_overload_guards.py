@@ -572,10 +572,17 @@ def test_launcher_restarts_only_dev_vm():
 # VM-network helpers failed there for exactly that reason.
 
 
+_NO_COREUTILS = 'command(){ if [ "$2" = timeout ] || [ "$2" = gtimeout ]; then return 1; fi; builtin command "$@"; }; '
+
+
 def test_time_limit_works_without_coreutils_timeout(tmp_path):
     lean = "/usr/bin:/bin"  # no Homebrew coreutils on macOS
     res = subprocess.run(
-        ["/bin/bash", "-c", f'. "{SCAN_LIB}"; sunday_timeout 1 sleep 5; echo "rc=$?"'],
+        [
+            "/bin/bash",
+            "-c",
+            _NO_COREUTILS + f'. "{SCAN_LIB}"; sunday_timeout 1 sleep 5; echo "rc=$?"',
+        ],
         env={"PATH": lean, "HOME": str(tmp_path)},
         capture_output=True,
         text=True,
@@ -583,7 +590,7 @@ def test_time_limit_works_without_coreutils_timeout(tmp_path):
     )
     assert res.stdout.strip() != "rc=0", res.stderr
     ok = subprocess.run(
-        ["/bin/bash", "-c", f'. "{SCAN_LIB}"; sunday_timeout 5 echo hi'],
+        ["/bin/bash", "-c", _NO_COREUTILS + f'. "{SCAN_LIB}"; sunday_timeout 5 echo hi'],
         env={"PATH": lean, "HOME": str(tmp_path)},
         capture_output=True,
         text=True,
@@ -800,3 +807,42 @@ def test_prepare_reuse_merges_main_into_the_branch(checkout, bindir):
     assert res.stdout.strip() == "reused"
     assert (checkout / "fix.txt").exists()
     assert _g(checkout, "rev-parse", "--abbrev-ref", "HEAD").strip() == "chore/upgrade-2026-12-20"
+
+
+def test_lib_has_no_direct_coreutils_timeout_calls():
+    """GitHub's macOS runners have no `timeout`: the 2026-12-15 CI run of the
+    new gate tests failed on the trivy helpers' direct calls (exit 127)."""
+    body = SCAN_LIB.read_text()
+    helper = body[body.index("sunday_timeout() {") :]
+    helper = helper[: helper.index("\n}\n")]
+    rest = body.replace(helper, "")
+    direct = [
+        ln
+        for ln in rest.splitlines()
+        if re.search(r"(^|[^_a-z])timeout (-k |[0-9\"$])", ln) and not ln.lstrip().startswith("#")
+    ]
+    assert direct == []
+
+
+def test_time_limit_accepts_a_kill_grace(tmp_path):
+    lean = "/usr/bin:/bin"
+    ok = subprocess.run(
+        ["/bin/bash", "-c", _NO_COREUTILS + f'. "{SCAN_LIB}"; sunday_timeout -k 5 10 echo hi'],
+        env={"PATH": lean, "HOME": str(tmp_path)},
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert ok.stdout.strip() == "hi", ok.stderr
+    slow = subprocess.run(
+        [
+            "/bin/bash",
+            "-c",
+            _NO_COREUTILS + f'. "{SCAN_LIB}"; sunday_timeout -k 1 1 sleep 5; echo "rc=$?"',
+        ],
+        env={"PATH": lean, "HOME": str(tmp_path)},
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert slow.stdout.strip() != "rc=0"
