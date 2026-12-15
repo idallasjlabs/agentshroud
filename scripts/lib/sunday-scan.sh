@@ -1290,6 +1290,19 @@ sunday_docker_conns() {
   timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
 }
 
+# sunday_timeout <seconds> <cmd...> — `timeout` where coreutils has it, else
+# gtimeout, else perl's alarm (stock macOS: GitHub's macOS runners have no
+# `timeout`, and the first CI run of the helpers below failed on that).
+sunday_timeout() {
+  if command -v timeout >/dev/null 2>&1; then
+    timeout "$@"
+  elif command -v gtimeout >/dev/null 2>&1; then
+    gtimeout "$@"
+  else
+    perl -e 'alarm shift @ARGV; exec @ARGV or exit 127' "$@"
+  fi
+}
+
 # sunday_prepare_dev_branch <repo> <today> [python] — dev only, before the
 # session starts. Owner escalation 2026-12-15: "the unattended upgrade has not
 # completed once". Every dev report since 2026-11-22 was PARTIAL with the same
@@ -1317,7 +1330,7 @@ sunday_prepare_dev_branch() {
     return 0
   fi
   mkdir -p "$(dirname "$out")"
-  if timeout 1200 "$py" "${repo}/scripts/discover_upstream_versions.py" \
+  if sunday_timeout 1200 "$py" "${repo}/scripts/discover_upstream_versions.py" \
        --inventory --commit --root "$repo" --out "$out" \
        >"${out%.json}.log" 2>&1; then
     echo prepared
@@ -1335,7 +1348,7 @@ sunday_prepare_dev_branch() {
 #   ok | restarted | down | down-not-restarted
 # Prod passes 0: a VM restart there is the owner's call, so it is only reported.
 sunday_vm_http_code() {
-  timeout 45 colima ssh -- sh -c \
+  sunday_timeout 45 colima ssh -- sh -c \
     'curl -s -o /dev/null -w "%{http_code}" --max-time 20 https://registry-1.docker.io/v2/' \
     2>/dev/null | tr -dc '0-9' || true
 }
@@ -1344,8 +1357,8 @@ sunday_ensure_vm_network() {
   code="$(sunday_vm_http_code)"
   case "$code" in ''|000) ;; *) echo ok; return 0 ;; esac
   if [ "$restart" != 1 ]; then echo down-not-restarted; return 0; fi
-  timeout 180 colima stop >/dev/null 2>&1 || true
-  timeout 300 colima start --network-address >/dev/null 2>&1 || true
+  sunday_timeout 180 colima stop >/dev/null 2>&1 || true
+  sunday_timeout 300 colima start --network-address >/dev/null 2>&1 || true
   code="$(sunday_vm_http_code)"
   case "$code" in ''|000) echo down ;; *) echo restarted ;; esac
 }

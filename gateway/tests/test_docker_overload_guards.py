@@ -564,3 +564,36 @@ def test_launcher_restarts_only_dev_vm():
     assert (
         "_vm_restart=1" in text and '[ "$(whoami)" = "agentshroud-bot" ] && _vm_restart=1' in text
     )
+
+
+# ── A time limit without coreutils ───────────────────────────────────────────
+# GitHub's macOS runners have no `timeout`; the first CI run of the prepare /
+# VM-network helpers failed there for exactly that reason.
+
+
+def test_time_limit_works_without_coreutils_timeout(tmp_path):
+    lean = "/usr/bin:/bin"  # no Homebrew coreutils on macOS
+    res = subprocess.run(
+        ["/bin/bash", "-c", f'. "{SCAN_LIB}"; sunday_timeout 1 sleep 5; echo "rc=$?"'],
+        env={"PATH": lean, "HOME": str(tmp_path)},
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert res.stdout.strip() != "rc=0", res.stderr
+    ok = subprocess.run(
+        ["/bin/bash", "-c", f'. "{SCAN_LIB}"; sunday_timeout 5 echo hi'],
+        env={"PATH": lean, "HOME": str(tmp_path)},
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert ok.stdout.strip() == "hi"
+
+
+def test_new_helpers_use_the_portable_time_limit():
+    text = SCAN_LIB.read_text()
+    for fn in ("sunday_prepare_dev_branch", "sunday_vm_http_code", "sunday_ensure_vm_network"):
+        body = text[text.index(f"{fn}() {{") :]
+        body = body[: body.index("\n}\n")]
+        assert "timeout " not in body.replace("sunday_timeout ", ""), fn
