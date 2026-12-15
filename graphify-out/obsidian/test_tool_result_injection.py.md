@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "tool_result_injection.py"
+community: "test_tool_result_injection.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_result_injectionpy
+  - community/test_tool_result_injectionpy
 ---
 
 # test_tool_result_injection.py
@@ -25,4 +25,4 @@ tags:
 - [[scanner()]] - `contains` [EXTRACTED]
 - [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/test_tool_result_injectionpy

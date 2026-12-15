@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "TrustManager"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/TrustManager
 ---
 
 # trust_db()
 
 ## Connections
 - [[Create a temporary trust database.]] - `rationale_for` [EXTRACTED]
-- [[fixture_13]] - `references` [EXTRACTED]
+- [[fixture_9]] - `references` [EXTRACTED]
 - [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/TrustManager

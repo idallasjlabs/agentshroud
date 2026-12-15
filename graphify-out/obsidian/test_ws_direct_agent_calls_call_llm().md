@@ -16,7 +16,7 @@ tags:
 - [[_mock_agent()_2]] - `indirect_call` [INFERRED]
 - [[_mock_llm()_1]] - `indirect_call` [INFERRED]
 - [[_pcm_bytes()]] - `calls` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 - [[asyncio_48]] - `references` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 

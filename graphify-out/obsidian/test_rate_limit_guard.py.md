@@ -17,7 +17,7 @@ tags:
 - [[RateLimitGuard]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[Tests for RateLimitGuard — SCRUM-68 WS-B.1 deep-hardening module. Adaptive per-…]] - `rationale_for` [EXTRACTED]
-- [[_make_pipeline()_2]] - `contains` [EXTRACTED]
+- [[_make_pipeline()_3]] - `contains` [EXTRACTED]
 - [[clock()]] - `contains` [EXTRACTED]
 - [[rate_limit_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_burst_clears_after_burst_window()]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "AgentTarget"
+community: "load_config"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/load_config
 ---
 
 # test_ssh_endpoints.py
@@ -32,8 +32,8 @@ tags:
 - [[TestSSHRequireApprovalFalse]] - `contains` [EXTRACTED]
 - [[TestSSHValidateCwd]] - `contains` [EXTRACTED]
 - [[Tests for SSH API endpoints]] - `rationale_for` [EXTRACTED]
-- [[auth_headers()]] - `contains` [EXTRACTED]
-- [[client()_10]] - `contains` [EXTRACTED]
+- [[auth_headers()_3]] - `contains` [EXTRACTED]
+- [[client()_18]] - `contains` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apirouter.py]] - `imports_from` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 - [[test_config_with_ssh()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/load_config

@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[If the Kokoro pipeline can't be constructed, synthesize() raises RuntimeError.]] - `rationale_for` [EXTRACTED]
-- [[_boom()_12]] - `contains` [EXTRACTED]
-- [[_boom()_11]] - `indirect_call` [INFERRED]
+- [[_boom()_13]] - `contains` [EXTRACTED]
+- [[_boom()_12]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
