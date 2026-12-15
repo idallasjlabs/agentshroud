@@ -1017,3 +1017,20 @@ class TestMergeGreenDependabot:
         )
         assert res[648].startswith("conflict")
         assert _git(root, "status", "--porcelain") == ""
+
+
+class TestRepeatedRefs:
+    def test_same_ref_twice_in_one_file_is_one_edit(self, tmp_path):
+        """gateway/Dockerfile has two `FROM golang:1.26-trixie@...` stages; the
+        2026-12-15 live run marked them UNKNOWN because the second identical
+        edit found nothing left to replace."""
+        import discover_upstream_versions as d
+
+        root = _repo(tmp_path)
+        p = root / "gateway" / "Dockerfile"
+        p.write_text(p.read_text() + f"FROM golang:1.26-trixie@sha256:{D1} AS other\n")
+        rows = d.build_inventory(root, _sources(), _AGENTS_CURRENT)
+        d.apply_inventory(root, rows)
+        row = next(r for r in rows if r["component"] == "image:golang:1.26-trixie")
+        assert row["status"] == "UPDATED", row["error"]
+        assert p.read_text().count(f"golang:1.27-trixie@sha256:{'9' * 64}") == 2

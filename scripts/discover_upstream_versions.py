@@ -614,6 +614,14 @@ def _row(component: str, kind: str, **kw: Any) -> dict[str, Any]:
         "edits": [],
     }
     row.update(kw)
+    # One edit per (file, old): the same pin can appear twice in one file (two
+    # golang build stages), and one regex substitution already covers both.
+    seen: set[tuple[str, str]] = set()
+    row["edits"] = [
+        e
+        for e in row["edits"]
+        if (e["file"], e["old"]) not in seen and not seen.add((e["file"], e["old"]))
+    ]
     return row
 
 
