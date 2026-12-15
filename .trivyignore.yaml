@@ -104,3 +104,23 @@ vulnerabilities:
       (DB 2026-12-12) still finds libmbedcrypto16 3.6.6-0.1~deb13u1 in
       voice-gateway.
     expiredAt: 2027-01-07
+
+  - id: CVE-2026-145924
+    statement: >-
+      Linux kernel xen/pciback config-space access validation (XSA-545, local
+      scope; CVSS not yet scored). Found 2026-12-15 by the post-build scan in
+      agentshroud/hermes (linux-libc-dev 6.12.121-1, Debian 13.8, no
+      FixedVersion). The package is the vendor image's own dependency of
+      libc6-dev (apt-cache rdepends, nousresearch/hermes-agent@sha256:d4d5a7cc)
+      and ships only uapi header files: dpkg -L lists no executable, .ko or
+      vmlinuz (checked 2026-12-15). The vulnerable code is the xen_pciback
+      driver in the host kernel, which containers do not ship or load; the
+      Colima VM kernel 6.8.0-117-generic has no xen module loaded
+      (grep -c xen /proc/modules = 0). Debian tracker 2026-12-15: trixie and
+      trixie-security (6.12.121-1) open, bookworm open, fixed only in sid
+      7.3.9-1. Removing the package would also remove libc6-dev from the
+      vendor image. arm 2: NONE — a kernel-driver flaw is outside what the
+      gateway can mediate, and no gateway control is claimed. Short-dated to
+      one week so the Debian fix is re-checked; drop the entry once trixie
+      ships it.
+    expiredAt: 2026-12-22
