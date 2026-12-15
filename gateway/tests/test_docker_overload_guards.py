@@ -65,7 +65,8 @@ def viewer(bindir):
     def _start(sockets: int, ignore_term: bool = False) -> subprocess.Popen:
         trap = "trap '' TERM; " if ignore_term else ""
         proc = subprocess.Popen(
-            ["bash", "-c", f"{trap}echo up; while :; do sleep 0.2; done"], stdout=subprocess.PIPE
+            ["bash", "-c", f"{trap}echo up; while :; do sleep 0.2; done"],
+            stdout=subprocess.PIPE,
         )
         proc.stdout.readline()
         procs.append(proc)
@@ -74,7 +75,11 @@ def viewer(bindir):
             "pgrep",
             f'echo "$*" >> {bindir}/pgrep.args\nkill -0 {proc.pid} 2>/dev/null && echo {proc.pid}\n',
         )
-        _tool(bindir, "lsof", f"echo HEADER\nfor i in $(seq 1 {sockets}); do echo sock; done\n")
+        _tool(
+            bindir,
+            "lsof",
+            f"echo HEADER\nfor i in $(seq 1 {sockets}); do echo sock; done\n",
+        )
         return proc
 
     yield _start
@@ -109,7 +114,9 @@ def test_healthy_lazydocker_is_left_open(bindir, viewer):
 def test_lazydocker_that_ignores_term_is_killed(bindir, viewer):
     proc = viewer(sockets=900, ignore_term=True)
     out = _bash(
-        f'. "{SCAN_LIB}"; sunday_close_leaking_lazydocker 50', bindir, SUNDAY_LEAK_TERM_WAIT="1"
+        f'. "{SCAN_LIB}"; sunday_close_leaking_lazydocker 50',
+        bindir,
+        SUNDAY_LEAK_TERM_WAIT="1",
     ).stdout
     assert out.startswith("CLOSED")
     assert _exited(proc)
@@ -424,3 +431,169 @@ def test_launcher_uses_the_dev_aware_wait():
     launcher = (REPO / "scripts" / "sunday-upgrade.sh").read_text()
     assert 'sunday_wait_for_dev_signal "$HANDOFF_DIR" "$TODAY"' in launcher
     assert "sunday_wait_for_file" not in launcher
+
+
+# ── Upgrade run: the branch is prepared before the session ───────────────────
+# Owner escalation 2026-12-15: no Sunday run had completed. Every bump that
+# needs no judgement is made by the launcher, not left to the session's budget.
+
+WRAPPER = REPO / "scripts" / "sunday-upgrade.sh"
+
+
+def _g(cwd, *args):
+    return subprocess.run(
+        ["git", "-c", "user.email=t@t", "-c", "user.name=t", *args],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+
+
+@pytest.fixture
+def checkout(tmp_path):
+    origin = tmp_path / "origin.git"
+    work = tmp_path / "work"
+    _g(tmp_path, "init", "-q", "--bare", "-b", "main", str(origin))
+    _g(tmp_path, "clone", "-q", str(origin), str(work))
+    (work / "f").write_text("x\n")
+    _g(work, "add", "f")
+    _g(work, "commit", "-qm", "base")
+    _g(work, "push", "-q", "origin", "main")
+    (work / "scripts").mkdir()
+    return work
+
+
+def _prepare(work, bindir, py_body):
+    _tool(bindir, "fakepy", py_body)
+    return _bash(
+        f'. "{SCAN_LIB}"; sunday_prepare_dev_branch "{work}" 2026-12-20 fakepy',
+        bindir,
+    )
+
+
+def test_prepare_puts_the_run_on_its_branch_with_the_inventory(checkout, bindir):
+    body = 'out="${@: -1}"; mkdir -p "$(dirname "$out")"; echo "{}" > "$out"; echo "$@" > "$out.args"\n'
+    res = _prepare(checkout, bindir, body)
+    assert res.stdout.strip() == "prepared", res.stderr
+    assert _g(checkout, "rev-parse", "--abbrev-ref", "HEAD").strip() == "chore/upgrade-2026-12-20"
+    args = (checkout / "reports/sunday/2026-12-20/inventory.json.args").read_text()
+    assert "--inventory" in args and "--commit" in args
+
+
+def test_prepare_on_a_retry_reuses_the_branch(checkout, bindir):
+    body = 'out="${@: -1}"; mkdir -p "$(dirname "$out")"; echo "{}" > "$out"\n'
+    _prepare(checkout, bindir, body)
+    _g(checkout, "checkout", "-q", "main")
+    res = _prepare(checkout, bindir, "echo SHOULD-NOT-RUN >&2; exit 9\n")
+    assert res.stdout.strip() == "reused"
+    assert _g(checkout, "rev-parse", "--abbrev-ref", "HEAD").strip() == "chore/upgrade-2026-12-20"
+
+
+def test_prepare_with_failed_discovery_still_gives_the_session_its_branch(checkout, bindir):
+    res = _prepare(checkout, bindir, "exit 1\n")
+    assert res.stdout.strip() == "inventory-failed"
+    assert _g(checkout, "rev-parse", "--abbrev-ref", "HEAD").strip() == "chore/upgrade-2026-12-20"
+
+
+def test_prepare_without_origin_main_leaves_the_checkout_alone(checkout, bindir):
+    _g(checkout, "remote", "remove", "origin")
+    res = _prepare(checkout, bindir, "exit 0\n")
+    assert res.stdout.strip() == "failed"
+    assert _g(checkout, "rev-parse", "--abbrev-ref", "HEAD").strip() == "main"
+
+
+def test_launcher_prepares_the_branch_on_dev_before_the_session():
+    text = WRAPPER.read_text()
+    prep = text.index('sunday_prepare_dev_branch "$REPO" "$TODAY"')
+    assert prep < text.index("LAUNCHER_STAGE=session\n")
+    guard = text.rindex('if [ "$(whoami)" = "agentshroud-bot" ]', 0, prep)
+    assert "fi" not in text[guard:prep].split()
+
+
+# ── Upgrade run: a VM that lost its network is restarted (dev) ───────────────
+# 2026-12-13 01:12: attempt 1 died because the dev VM had no outbound network
+# (curl from inside the VM = 000) — not DNS. A restart fixed it; the session
+# found that by hand and lost 30 minutes. This makes it mechanical.
+
+
+def _colima(bindir, codes):
+    # Each `colima ssh` prints the next code from the list; stop/start are logged.
+    (bindir / "codes").write_text("\n".join(codes) + "\n")
+    _tool(
+        bindir,
+        "colima",
+        f"""d="{bindir}"
+if [ "$1" = ssh ]; then head -1 "$d/codes"; sed -i.bak 1d "$d/codes"; exit 0; fi
+echo "$*" >> "$d/colima.log"
+""",
+    )
+
+
+def _vmnet(bindir, restart):
+    return _bash(f'. "{SCAN_LIB}"; sunday_ensure_vm_network {restart}', bindir)
+
+
+def test_reachable_vm_is_left_alone(bindir):
+    _colima(bindir, ["401"])
+    assert _vmnet(bindir, 1).stdout.strip() == "ok"
+    assert not (bindir / "colima.log").exists()
+
+
+def test_vm_without_network_is_restarted_and_rechecked(bindir):
+    _colima(bindir, ["000", "401"])
+    assert _vmnet(bindir, 1).stdout.strip() == "restarted"
+    log = (bindir / "colima.log").read_text()
+    assert "stop" in log and "start --network-address" in log
+
+
+def test_vm_still_down_after_restart_is_reported(bindir):
+    _colima(bindir, ["000", "000"])
+    assert _vmnet(bindir, 1).stdout.strip() == "down"
+
+
+def test_vm_restart_not_allowed_only_reports(bindir):
+    _colima(bindir, ["000"])
+    assert _vmnet(bindir, 0).stdout.strip() == "down-not-restarted"
+    assert not (bindir / "colima.log").exists()
+
+
+def test_launcher_restarts_only_dev_vm():
+    text = WRAPPER.read_text()
+    assert 'sunday_ensure_vm_network "$_vm_restart"' in text
+    assert (
+        "_vm_restart=1" in text and '[ "$(whoami)" = "agentshroud-bot" ] && _vm_restart=1' in text
+    )
+
+
+# ── A time limit without coreutils ───────────────────────────────────────────
+# GitHub's macOS runners have no `timeout`; the first CI run of the prepare /
+# VM-network helpers failed there for exactly that reason.
+
+
+def test_time_limit_works_without_coreutils_timeout(tmp_path):
+    lean = "/usr/bin:/bin"  # no Homebrew coreutils on macOS
+    res = subprocess.run(
+        ["/bin/bash", "-c", f'. "{SCAN_LIB}"; sunday_timeout 1 sleep 5; echo "rc=$?"'],
+        env={"PATH": lean, "HOME": str(tmp_path)},
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert res.stdout.strip() != "rc=0", res.stderr
+    ok = subprocess.run(
+        ["/bin/bash", "-c", f'. "{SCAN_LIB}"; sunday_timeout 5 echo hi'],
+        env={"PATH": lean, "HOME": str(tmp_path)},
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert ok.stdout.strip() == "hi"
+
+
+def test_new_helpers_use_the_portable_time_limit():
+    text = SCAN_LIB.read_text()
+    for fn in ("sunday_prepare_dev_branch", "sunday_vm_http_code", "sunday_ensure_vm_network"):
+        body = text[text.index(f"{fn}() {{") :]
+        body = body[: body.index("\n}\n")]
+        assert "timeout " not in body.replace("sunday_timeout ", ""), fn

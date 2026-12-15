@@ -49,7 +49,7 @@ Therefore:
 - **Do not modify security policy.** Do not loosen gateway rules, allowlists, network policies, secrets handling, or sandbox restrictions to make an upgrade pass. If an upgrade requires a policy change, do not apply it: leave that component on its current version, flag it as BLOCKED in the report, and explain exactly what change the upstream release demands.
 - **No-exceptions remediation (owner directive 2026-09-01, verbatim): "This is a security tool. All CVE must be resolved and all versions must be updated to latest release on Sunday no exceptions. If code changes are required, we need to make them."** Concretely: needing a CODE change (Dockerfile ARG bumps, dependency/lockfile updates, build tweaks) is NOT grounds for BLOCKED — make the change, commit it on the run's branch, test it, ship it through the dev→prod flow. The ONLY legitimate residuals are (a) CVEs with no fix released anywhere upstream — each individually documented in docs/security/cve-mitigation-matrix.md with evidence, and (b) upgrades that would require LOOSENING a security control (previous bullet — that stays BLOCKED). "The fix requires work" is never a reason to skip.
 - Never print, log, or commit secrets. Never edit `.env` values other than version pins.
-- Work on a branch named `chore/upgrade-YYYY-MM-DD` (today's date). Commit with clear messages. Do not rewrite history. Push the branch and open a PR once dev verification passes (§3) — this is now the standard flow, see §3 step 5 and §4 step 0b for the merge/promote gate. Never merge or deploy without that gate's explicit human signal, no matter how routine the diff looks.
+- Work on a branch named `chore/upgrade-YYYY-MM-DD` (today's date). **On dev the launcher has already created it and checked it out** (`sunday_prepare_dev_branch`, owner escalation 2026-12-15): every mechanical bump is committed on it, one commit per component, and every green Dependabot PR is merged into it. Do not recreate it or re-derive those bumps. Commit with clear messages. Do not rewrite history. Push the branch and open a PR once dev verification passes (§3) — this is now the standard flow, see §3 step 5 and §4 step 0b for the merge/promote gate. Never merge or deploy without that gate's explicit human signal, no matter how routine the diff looks.
 - Keep a running log at `~/Development/<project>/reports/upgrade-YYYY-MM-DD-<env>.md` (`<env>` is `dev` or `prod`; the mission's `Report file for this run` line gives the exact path — dev and prod used to share one name and overwrote each other's report) from the very start so a partial run still leaves a record. This IS the report file from step 7, not a separate scratch log — write each of its 8 sections to disk (Edit/Write, append or fill in) the moment that section's work is done, never held in memory to be composed in one final write. A session that gets stuck or is killed at any point must leave everything completed up to that point already on disk (2026-09-27: a run got stuck trying to save the final report and lost everything, including sections that had actually finished minutes earlier — this line exists to make that unrecoverable).
 - Time budget: if you are past 90 minutes and not finished, stop, ensure both stacks are healthy (roll back anything half-applied), and report what remains.
 - **Hard window: everything is up and usable by 08:00 ET** (owner directive 2026-10-18 — the system must be serving by 08:00 every day, Sundays included). Check `date` before every phase. After **07:00 ET** do not START the prod cutover (§4) — a prod rebuild takes about 40 minutes; mark it `BLOCKED (08:00 window)` and leave prod on its baseline. After **07:30 ET** start no new change on either host: revert any half-applied component, make sure the gateway, Hermes and OpenClaw are healthy and answering a real request, and finish the report. Everything not done moves to section 3b of the report with a weekday this week. Finishing on time with a PARTIAL result is a success; running past 08:00 is a failure even if every upgrade lands.
@@ -163,6 +163,29 @@ surfaces, and write the report. The script decides whether a change ships.
 4. Confirm the rollback path actually works before touching anything: identify the exact commands to restore the baseline (previous tags, previous commit) and write them into the report.
 
 ### 1. Inventory
+
+**Start from the launcher's inventory, not from a blank page** (owner escalation
+2026-12-15: "the unattended upgrade has not completed once" — every run since
+11-22 ran out of budget before the long tail). On dev, before this session
+started, `scripts/discover_upstream_versions.py --inventory --commit` wrote
+`reports/sunday/YYYY-MM-DD/inventory.json` and `inventory.md`: one row for every
+pin in the repo (agents, every Dockerfile `ARG *_VERSION`, Wazuh, every
+digest-pinned image, Conduit, ClamAV, Dependabot), each with current, latest,
+source and status. Rows already `UPDATED` are committed on this branch — your job
+for them is build, verify, and revert the one commit (`row.commit`) if it breaks.
+Paste `inventory.md` into the report as the upgrade table. Spend your judgement
+only on the rows that need it:
+- `UNKNOWN` — lookup failed or no source configured: resolve it (re-run the
+  script, or add the source to `GITHUB_ARG_PINS`), never report it as current.
+- `HELD` — Conduit's new hooks/tools: list them under *needs human*; do not move
+  the pin (policy 2026-10-22).
+- `UPSTREAM_UNPUBLISHED` — released but the artifact is not out yet: report it.
+- `REPORT_ONLY` notes (runtime base image lines such as python/node, ClamAV via
+  Debian, Dependabot PRs left open) — report them, with a plan.
+If the file is missing (`inventory-failed` in the launcher log, or prod), run
+`python3 scripts/discover_upstream_versions.py --inventory --commit --out
+reports/sunday/YYYY-MM-DD/inventory.json` yourself first. The rules below still
+define the scope; the script is how most of it gets done.
 
 **EVERYTHING MEANS EVERYTHING** (owner directive 2026-09-15). The scope is every
 versioned thing in this repo — every wrapped agent (OpenClaw, Hermes, and any
@@ -302,7 +325,7 @@ Honesty rules, unchanged and non-negotiable:
    loosening) and from `FAILED` (broke and couldn't be fixed): a held-back major
    bump is a deliberate, reasoned deferral, not a failure.
 
-1. Apply all version bumps from the inventory to the **dev** configuration only. One commit per logical component so a bad bump can be reverted alone.
+1. Apply all version bumps from the inventory to the **dev** configuration only. One commit per logical component so a bad bump can be reverted alone. On dev the mechanical bumps are already committed (§1); add only what needed judgement. If the combined build fails, revert the commit of the component the build log names (`git revert --no-edit <row.commit>`) and re-run apply — do not revert everything. If the log names none, revert the `UPDATED` image and build-arg commits first (keep the agent bumps) and re-run once.
 2. Regenerate lockfiles; rebuild any local images; `docker compose pull` and bring dev up.
 3. Verify — all of the following must pass, with output captured in the report:
    - Every container reaches `healthy`/`running` and stays there for at least 2 minutes with no restart loop (`docker compose ps`, `docker compose logs --since 5m` grep for `error|panic|fatal|traceback`).
