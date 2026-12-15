@@ -5394,3 +5394,102 @@ class TestDefaultBotId:
             assert proxy._active_bot_id() == "openclaw"
         finally:
             _inbound_bot_id.reset(token)
+
+
+# ── Retry a send that never reached Telegram ─────────────────────────────────
+# Prod, 12-13 → 12-15: ~10/hour "Telegram API proxy error for getUpdates:
+# <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING]>" returned to the agent as
+# 502, and one cron delivery (sendMessage, 12-14 09:05) was lost the same way.
+# urllib wraps an OSError in URLError only when it happens inside
+# h.request() — connect, TLS handshake, send — so Telegram never got the
+# request and one retry cannot duplicate a message.
+
+
+class _FakeResp:
+    def __init__(self, payload):
+        self._payload = payload
+
+    def read(self):
+        return json.dumps(self._payload).encode()
+
+
+def _proxy_for_forward():
+    from gateway.proxy.telegram_proxy import TelegramAPIProxy
+
+    proxy = TelegramAPIProxy.__new__(TelegramAPIProxy)
+    proxy._ssl_context = None
+    proxy._send_retry_delay_s = 0
+    return proxy
+
+
+def _run_forward(monkeypatch, outcomes, method="sendMessage"):
+    import ssl
+    import urllib.request
+
+    calls = []
+
+    def fake_urlopen(req, timeout=None, context=None):
+        calls.append(req.full_url)
+        out = outcomes[min(len(calls) - 1, len(outcomes) - 1)]
+        if isinstance(out, BaseException):
+            raise out
+        return _FakeResp(out)
+
+    monkeypatch.setattr(urllib.request, "urlopen", fake_urlopen)
+    proxy = _proxy_for_forward()
+    url = f"https://api.telegram.org/botX/{method}"
+    result = asyncio.run(
+        proxy._forward_to_telegram(url, b'{"chat_id":1,"text":"hi"}', "application/json")
+    )
+    return result, calls, ssl
+
+
+def _eof():
+    import ssl
+    import urllib.error
+
+    return urllib.error.URLError(ssl.SSLEOFError(8, "[SSL: UNEXPECTED_EOF_WHILE_READING]"))
+
+
+class TestForwardRetriesUndeliveredRequest:
+    def test_ssl_eof_before_send_is_retried_once(self, monkeypatch):
+        result, calls, _ = _run_forward(
+            monkeypatch, [_eof(), {"ok": True, "result": {"message_id": 7}}]
+        )
+        assert result == {"ok": True, "result": {"message_id": 7}}
+        assert len(calls) == 2
+
+    def test_connection_reset_before_send_is_retried(self, monkeypatch):
+        import urllib.error
+
+        err = urllib.error.URLError(ConnectionResetError(54, "reset"))
+        result, calls, _ = _run_forward(
+            monkeypatch, [err, {"ok": True, "result": []}], "getUpdates"
+        )
+        assert result["ok"] is True and len(calls) == 2
+
+    def test_second_failure_is_raised_not_retried_again(self, monkeypatch):
+        with pytest.raises(Exception, match="UNEXPECTED_EOF"):
+            _run_forward(monkeypatch, [_eof(), _eof(), {"ok": True}])
+
+    def test_http_error_from_telegram_is_not_retried(self, monkeypatch):
+        import io
+        import urllib.error
+
+        err = urllib.error.HTTPError(
+            "u",
+            400,
+            "Bad Request",
+            {},
+            io.BytesIO(b'{"ok":false,"error_code":400,"description":"bad"}'),
+        )
+        result, calls, _ = _run_forward(monkeypatch, [err, {"ok": True}])
+        assert result["error_code"] == 400 and len(calls) == 1
+
+    def test_non_network_reason_is_not_retried(self, monkeypatch):
+        import urllib.error
+
+        with pytest.raises(urllib.error.URLError):
+            _run_forward(
+                monkeypatch, [urllib.error.URLError("network disabled in tests"), {"ok": True}]
+            )

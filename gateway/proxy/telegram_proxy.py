@@ -8279,14 +8279,38 @@ class TelegramAPIProxy:
         wait_for_timeout = urlopen_timeout + 5  # queue + execution budget
 
         loop = asyncio.get_event_loop()
+        retry_delay = getattr(self, "_send_retry_delay_s", 1.0)
+
+        def _open_once_retried():
+            # One retry when the request never reached Telegram. urllib wraps an
+            # OSError in URLError only inside h.request() (connect, TLS
+            # handshake, send); response-read errors surface unwrapped. So a
+            # URLError around an OSError (SSL EOF, reset) means nothing was
+            # delivered and a retry cannot duplicate a message. Prod 12-13 to
+            # 12-15: ~10/hour SSL EOFs became 502s to the agent and one cron
+            # delivery was lost. HTTPError (a URLError subclass) is Telegram's
+            # own answer and is never retried.
+            try:
+                return urllib.request.urlopen(
+                    req, timeout=urlopen_timeout, context=self._ssl_context
+                )
+            except urllib.error.HTTPError:
+                raise
+            except urllib.error.URLError as exc:
+                if not isinstance(exc.reason, OSError):
+                    raise
+                logger.warning(
+                    "_forward_to_telegram: %s before the request was sent; retrying once",
+                    exc.reason,
+                )
+                time.sleep(retry_delay)
+                return urllib.request.urlopen(
+                    req, timeout=urlopen_timeout, context=self._ssl_context
+                )
+
         try:
             response = await asyncio.wait_for(
-                loop.run_in_executor(
-                    None,
-                    lambda: urllib.request.urlopen(
-                        req, timeout=urlopen_timeout, context=self._ssl_context
-                    ),
-                ),
+                loop.run_in_executor(None, _open_once_retried),
                 timeout=wait_for_timeout,
             )
             response_body = response.read()

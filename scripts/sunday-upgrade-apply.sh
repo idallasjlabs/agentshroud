@@ -1223,7 +1223,10 @@ phase_apply() {
   fi
   log "apply: post-build scan of what will be deployed:${built_images}"
   # shellcheck disable=SC2086  # one word per image
-  if ! sunday_run_built_image_gate "$SCAN_JSON" "$MAX_CRITICAL" $built_images; then
+  # The baseline lets the gate tell a CRITICAL this build adds from one the
+  # running image already has (owner decision 2026-12-15).
+  # shellcheck disable=SC2086  # one word per image
+  if ! SUNDAY_SCAN_BASELINE="$SCAN_BEFORE_JSON" sunday_run_built_image_gate "$SCAN_JSON" "$MAX_CRITICAL" $built_images; then
     err "apply: post-build scan gate FAILED — NOT deploying the new images (see $SCAN_JSON)"
     _attempt_rollback
     exit 35
