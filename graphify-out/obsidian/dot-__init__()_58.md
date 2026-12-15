@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_a2a_policy.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "_LegacyStubApprovalQueue"
-location: "L388"
+community: "Delegation"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_LegacyStubApprovalQueue
+  - community/Delegation
 ---
 
 # .__init__()
 
 ## Connections
-- [[_LegacyStubApprovalQueue]] - `method` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[DelegationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_LegacyStubApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Delegation

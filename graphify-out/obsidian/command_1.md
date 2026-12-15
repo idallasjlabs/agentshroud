@@ -2,7 +2,7 @@
 source_file: "opencode.json"
 type: "code"
 community: "mcp"
-location: "L34"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # command
 
 ## Connections
-- [[atlassian-idallasj]] - `contains` [EXTRACTED]
+- [[devonthink]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/progressive_lockdown.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "ProgressiveLockdown"
-location: "L122"
+community: "_skills_reload_impl"
+location: "L964"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/_skills_reload_impl
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args decay_window_seconds When set, only blocks recorded within this many…]] - `rationale_for` [EXTRACTED]
-- [[ProgressiveLockdown]] - `method` [EXTRACTED]
+- [[dot-__init__()_30]] - `calls` [EXTRACTED]
+- [[dot-__init__()_31]] - `calls` [EXTRACTED]
+- [[SkillGuardBlocked]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl

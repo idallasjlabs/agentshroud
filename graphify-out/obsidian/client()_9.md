@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_dashboard.py"
+source_file: "gateway/tests/test_web_api_coverage.py"
 type: "code"
-community: "app"
-location: "L32"
+community: "_engine"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/_engine
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_51]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_dashboard.py]] - `contains` [EXTRACTED]
+- [[fixture_63]] - `references` [EXTRACTED]
+- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/_engine

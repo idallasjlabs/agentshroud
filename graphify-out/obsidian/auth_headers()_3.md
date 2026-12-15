@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
+source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "lifespan.py"
-location: "L87"
+community: "load_config"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # auth_headers()
 
 ## Connections
-- [[fixture_9]] - `references` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_136]] - `references` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/load_config

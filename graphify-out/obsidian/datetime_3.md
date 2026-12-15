@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "jira_weekly_review.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/jira_weekly_reviewpy
 ---
 
 # datetime
 
 ## Connections
-- [[dot-__init__()_105]] - `references` [EXTRACTED]
-- [[facades.py]] - `imports_from` [EXTRACTED]
+- [[build_weekly_summary()]] - `references` [EXTRACTED]
+- [[jira_weekly_review.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

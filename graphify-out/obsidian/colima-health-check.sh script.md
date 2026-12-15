@@ -12,11 +12,16 @@ tags:
 # colima-health-check.sh script
 
 ## Connections
+- [[_bounded()]] - `calls` [EXTRACTED]
 - [[_colima_vm_flags()]] - `calls` [EXTRACTED]
 - [[_dead_dns_servers()]] - `calls` [EXTRACTED]
+- [[_lock_owner()]] - `calls` [EXTRACTED]
+- [[_timed_out()]] - `calls` [EXTRACTED]
 - [[_upgrade_in_progress()]] - `calls` [EXTRACTED]
 - [[_wait_healthy()]] - `calls` [EXTRACTED]
+- [[colima()]] - `calls` [EXTRACTED]
 - [[colima-health-check.sh]] - `contains` [EXTRACTED]
+- [[docker()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[notify()_3]] - `calls` [EXTRACTED]
 - [[read_state()]] - `calls` [EXTRACTED]

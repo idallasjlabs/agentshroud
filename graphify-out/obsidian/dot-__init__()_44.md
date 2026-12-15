@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "FakeCaller"
-location: "L44"
+community: "TestWebProxySecurityIntegration"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeCaller
+  - community/TestWebProxySecurityIntegration
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeCaller]] - `method` [EXTRACTED]
+- [[MockURLResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeCaller
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

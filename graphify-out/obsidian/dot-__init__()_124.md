@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "EdgeStore"
-location: "L128"
+community: "make_httpx_fetcher"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_123]] - `calls` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[TokenService]] - `method` [EXTRACTED]
+- [[_StreamResp]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

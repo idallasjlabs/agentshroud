@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/security/killswitch_monitor.py"
+source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L37"
+community: "test_cli_coverage.py"
+location: "L663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_cli_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-from_env()]] - `calls` [EXTRACTED]
-- [[Any_52]] - `references` [EXTRACTED]
-- [[KillSwitchConfig]] - `references` [EXTRACTED]
-- [[KillSwitchMonitor]] - `method` [EXTRACTED]
+- [[_FakeWS]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

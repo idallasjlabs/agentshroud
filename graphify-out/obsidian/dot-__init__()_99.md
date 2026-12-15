@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/output_schema.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "OutputSchemaEnforcer"
-location: "L67"
+community: "EdgeStore"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_register_default_schema()]] - `calls` [EXTRACTED]
-- [[OutputSchemaEnforcer]] - `method` [EXTRACTED]
+- [[dot-__init__()_100]] - `calls` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

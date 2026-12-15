@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "test_docker_overload_guards.py"
-location: "L65"
+community: "fixture"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/fixture
 ---
 
 # _start()
@@ -16,4 +16,4 @@ tags:
 - [[bindir()]] - `indirect_call` [INFERRED]
 - [[viewer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/fixture

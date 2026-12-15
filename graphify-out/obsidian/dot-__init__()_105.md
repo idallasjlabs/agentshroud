@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L81"
+community: "EdgeStore"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[PkeStatus]] - `method` [EXTRACTED]
-- [[datetime_3]] - `references` [EXTRACTED]
+- [[MemoryTokenStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

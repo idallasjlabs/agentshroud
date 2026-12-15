@@ -19,7 +19,7 @@ tags:
 - [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
 - [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
 - [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
-- [[dot-test_requires_auth()]] - `references` [EXTRACTED]
+- [[dot-test_requires_auth()_1]] - `references` [EXTRACTED]
 - [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

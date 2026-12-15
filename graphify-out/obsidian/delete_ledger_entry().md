@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AuthRequired]] - `references` [EXTRACTED]
-- [[Forget this' - permanently delete a ledger entry Implements right to erasure.…_1]] - `rationale_for` [EXTRACTED]
+- [[Forget this' - permanently delete a ledger entry Implements right to erasure.…]] - `rationale_for` [EXTRACTED]
 - [[delete]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 

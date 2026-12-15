@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/proxy/mcp_audit.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "MCPAuditTrail"
-location: "L62"
+community: "EdgeStore"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPAuditTrail
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[MCPAuditTrail]] - `method` [EXTRACTED]
+- [[dot-__init__()_94]] - `calls` [EXTRACTED]
+- [[EdgeCallPipeline]] - `method` [EXTRACTED]
+- [[EdgeDeps]] - `references` [EXTRACTED]
+- [[_Window]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

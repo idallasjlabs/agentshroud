@@ -12,7 +12,7 @@ tags:
 # ._init_presidio()
 
 ## Connections
-- [[dot-__init__()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()]] - `calls` [EXTRACTED]
 - [[Initialize Microsoft Presidio engines Falls back to regex if PresidiospaCy…]] - `rationale_for` [EXTRACTED]
 - [[PIISanitizer]] - `method` [EXTRACTED]
 

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/soc/contributors.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "ContributorManager"
-location: "L27"
+community: "MCPPolicyEngine"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/MCPPolicyEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[ContributorManager]] - `method` [EXTRACTED]
+- [[MCPPolicyConfig]] - `calls` [EXTRACTED]
+- [[MCPPolicyEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

@@ -1,25 +1,20 @@
 ---
-source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
+source_file: "gateway/tests/test_chat_completions_alias.py"
 type: "code"
-community: "lifespan.py"
-location: "L92"
+community: "test_chat_completions_alias.py"
+location: "L27"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/lifespanpy
+  - graphify/EXTRACTED
+  - community/test_chat_completions_aliaspy
 ---
 
 # client()
 
 ## Connections
-- [[ApprovalQueue]] - `uses` [INFERRED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[SSHProxy]] - `uses` [INFERRED]
-- [[Set up app state and provide TestClient._1]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_9]] - `references` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_30]] - `references` [EXTRACTED]
+- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_chat_completions_aliaspy

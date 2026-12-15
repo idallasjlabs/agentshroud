@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/dashboard/proxy_status.py"
 type: "code"
-community: "CanaryConfig"
-location: "L67"
+community: "ProxyDashboard"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/ProxyDashboard
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
-- [[OutputCanary]] - `method` [EXTRACTED]
+- [[ProxyDashboard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryConfig
+#graphify/code #graphify/EXTRACTED #community/ProxyDashboard

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[FalcoAlertWatcher]] - `method` [EXTRACTED]
-- [[Path_62]] - `references` [EXTRACTED]
+- [[Path_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

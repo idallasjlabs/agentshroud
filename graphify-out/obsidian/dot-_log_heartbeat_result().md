@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-heartbeat_check()]] - `calls` [EXTRACTED]
-- [[Any_52]] - `references` [EXTRACTED]
+- [[Any_57]] - `references` [EXTRACTED]
 - [[KillSwitchMonitor]] - `method` [EXTRACTED]
 - [[Log heartbeat result to file.]] - `rationale_for` [EXTRACTED]
 

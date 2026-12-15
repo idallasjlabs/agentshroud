@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "test_edge_service_routes.py"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[dot-__init__()_115]] - `calls` [EXTRACTED]
+- [[Any_70]] - `references` [EXTRACTED]
+- [[GatewayError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

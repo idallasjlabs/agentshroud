@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/tool_result_sanitizer.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
 community: "lifespan.py"
-location: "L58"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,10 @@ tags:
 # .__init__()
 
 ## Connections
-- [[ToolResultPIIConfig]] - `references` [EXTRACTED]
-- [[ToolResultSanitizer]] - `method` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `calls` [EXTRACTED]
+- [[Any]] - `references` [EXTRACTED]
+- [[InfoCategory]] - `calls` [EXTRACTED]
+- [[Initialize the outbound information filter. Args config Configuration…]] - `rationale_for` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

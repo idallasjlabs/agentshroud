@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L407"
+community: "EdgeStore"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_103]] - `calls` [EXTRACTED]
-- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[dot-__init__()_99]] - `calls` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[TokenService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

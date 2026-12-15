@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "ScanResult"
-location: "L314"
+community: "WebContentScanner"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/WebContentScanner
 ---
 
 # .__init__()
 
 ## Connections
-- [[SkillGuard]] - `method` [EXTRACTED]
-- [[_Rule]] - `references` [EXTRACTED]
+- [[WebContentScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

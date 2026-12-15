@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
 community: "DifferentialPIIDetector"
-location: "L210"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # .__init__()
 
 ## Connections
-- [[_FakeRecognizerResult_1]] - `method` [EXTRACTED]
+- [[dot-_init_presidio()_1]] - `calls` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `calls` [EXTRACTED]
+- [[DifferentialPIIDetector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

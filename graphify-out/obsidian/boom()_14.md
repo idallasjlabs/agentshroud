@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_discover_upstream_versions.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "discover_upstream_versions.py"
-location: "L221"
+community: "AsyncMock"
+location: "L655"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/discover_upstream_versionspy
+  - community/AsyncMock
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_propagates_fn_exception()]] - `indirect_call` [INFERRED]
+- [[dot-test_keepalive_breaks_on_construction_error()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy
+#graphify/code #graphify/INFERRED #community/AsyncMock

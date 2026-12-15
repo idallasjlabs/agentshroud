@@ -21,7 +21,7 @@ tags:
 - [[dot-test_put_and_delete_methods()]] - `calls` [EXTRACTED]
 - [[Exception_20]] - `references` [EXTRACTED]
 - [[Patch gateway.cli.client.urlopen; return list of captured Request objects.]] - `rationale_for` [EXTRACTED]
-- [[fake_urlopen()_77]] - `indirect_call` [INFERRED]
+- [[fake_urlopen()_78]] - `indirect_call` [INFERRED]
 - [[test_cli_coverage.py]] - `contains` [EXTRACTED]
 - [[test_convenience_methods_hit_expected_endpoints()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "TelegramAPIProxy"
-location: "L4219"
+location: "L4258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -21,6 +21,7 @@ tags:
 - [[dot-_enforce_group_workspace_access()]] - `calls` [EXTRACTED]
 - [[dot-_extract_first_egress_target()]] - `calls` [EXTRACTED]
 - [[dot-_extract_owner_target_resolved()]] - `calls` [EXTRACTED]
+- [[dot-_find_blocked_group_command()]] - `calls` [EXTRACTED]
 - [[dot-_get_user_projects()]] - `calls` [EXTRACTED]
 - [[dot-_handle_addtogroup_command()]] - `calls` [EXTRACTED]
 - [[dot-_handle_groupinfo_command()]] - `calls` [EXTRACTED]

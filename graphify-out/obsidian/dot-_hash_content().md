@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "lifespan.py"
+community: "load_config"
 location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # ._hash_content()
 
 ## Connections
-- [[dot-record()]] - `calls` [EXTRACTED]
+- [[dot-record()_2]] - `calls` [EXTRACTED]
 - [[DataLedger]] - `method` [EXTRACTED]
 - [[SHA-256 hash of content string Args content Text to hash Returns Hexadecimal…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/load_config

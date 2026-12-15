@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "ContextGuard"
+community: "test_context_integrity.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/test_context_integritypy
 ---
 
 # context_integrity.py
@@ -22,4 +22,4 @@ tags:
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_context_integrity.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/test_context_integritypy

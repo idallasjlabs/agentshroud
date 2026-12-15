@@ -1,17 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "test_hermes_forwarder_drops_non_http"
+community: "test_router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_forwarder_drops_non_http
+  - community/test_routerpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_hermes_forwarder_drops_non_http()]] - `references` [EXTRACTED]
-- [[test_telegram_executor.py]] - `imports` [EXTRACTED]
+- [[test_forward_to_agent_http_error()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_offline()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_timeout()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_unexpected_error()]] - `references` [EXTRACTED]
+- [[test_forward_uses_chat_path()]] - `references` [EXTRACTED]
+- [[test_health_check_healthy_agent()]] - `references` [EXTRACTED]
+- [[test_health_check_offline_agent()]] - `references` [EXTRACTED]
+- [[test_health_check_single_target()]] - `references` [EXTRACTED]
+- [[test_health_check_uses_health_path()]] - `references` [EXTRACTED]
+- [[test_hermes_and_openclaw_coexist()]] - `references` [EXTRACTED]
+- [[test_resolve_target_default()]] - `references` [EXTRACTED]
+- [[test_resolve_target_explicit()]] - `references` [EXTRACTED]
+- [[test_resolve_target_invalid_explicit()]] - `references` [EXTRACTED]
+- [[test_resolves_hermes_target()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http
+#graphify/code #graphify/EXTRACTED #community/test_routerpy

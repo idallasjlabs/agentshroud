@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "_build_image_targets"
+community: "daily_cve_report.py"
 location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_build_image_targets
+  - community/daily_cve_reportpy
 ---
 
 # _running_image()
@@ -16,4 +16,4 @@ tags:
 - [[_build_image_targets()]] - `calls` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_build_image_targets
+#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy

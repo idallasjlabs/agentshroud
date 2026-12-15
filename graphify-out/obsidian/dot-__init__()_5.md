@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
 community: "TrustManager"
-location: "L97"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[dot-_init_db()]] - `calls` [EXTRACTED]
-- [[ProgressiveTrustConfig]] - `references` [EXTRACTED]
-- [[TrustConfig]] - `calls` [EXTRACTED]
-- [[TrustLevel]] - `references` [EXTRACTED]
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
+- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustManager

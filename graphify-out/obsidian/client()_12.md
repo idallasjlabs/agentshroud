@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/tests/test_v1_models_synthetic.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "app"
-location: "L31"
+community: "test_intel_endpoint.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_intel_endpointpy
 ---
 
 # client()
 
 ## Connections
-- [[AsyncMock]] - `calls` [INFERRED]
-- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_54]] - `references` [EXTRACTED]
-- [[test_v1_models_synthetic.py]] - `contains` [EXTRACTED]
+- [[fixture_92]] - `references` [EXTRACTED]
+- [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

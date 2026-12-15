@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "discover_upstream_versions.py"
-location: "L210"
+community: "GatewayBackedProvider"
+location: "L2833"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/discover_upstream_versionspy
+  - graphify/EXTRACTED
+  - community/GatewayBackedProvider
 ---
 
 # _run()
 
 ## Connections
-- [[_call_with_deadline()]] - `indirect_call` [INFERRED]
-- [[fn()]] - `calls` [INFERRED]
+- [[dot-_token()]] - `indirect_call` [INFERRED]
+- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[trigger_cve_report()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

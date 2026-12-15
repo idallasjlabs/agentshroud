@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/session_security.py"
+source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "SessionManager"
-location: "L57"
+community: "CollaboratorActivityTracker"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/CollaboratorActivityTracker
 ---
 
 # .__init__()
 
 ## Connections
-- [[SessionManager]] - `method` [EXTRACTED]
+- [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
+- [[Path_44]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

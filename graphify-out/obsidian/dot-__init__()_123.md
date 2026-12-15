@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "EdgeStore"
-location: "L52"
+community: "make_httpx_fetcher"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_124]] - `calls` [EXTRACTED]
-- [[TokenRejected]] - `method` [EXTRACTED]
+- [[_FakeStreamResponse_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

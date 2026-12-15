@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - `rationale_for` [EXTRACTED]
 - [[GatewayConfig]] - `references` [EXTRACTED]
-- [[Path]] - `references` [EXTRACTED]
+- [[Path_74]] - `references` [EXTRACTED]
 - [[_drive()]] - `calls` [EXTRACTED]
 - [[_drive()_1]] - `calls` [EXTRACTED]
 - [[_drive()_2]] - `calls` [EXTRACTED]

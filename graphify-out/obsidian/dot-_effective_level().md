@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: ".escalate_to"
+community: "LockdownLevel"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/escalate_to
+  - community/LockdownLevel
 ---
 
 # ._effective_level()
@@ -20,4 +20,4 @@ tags:
 - [[_level_for_count()]] - `calls` [EXTRACTED]
 - [[_max_level()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/escalate_to
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

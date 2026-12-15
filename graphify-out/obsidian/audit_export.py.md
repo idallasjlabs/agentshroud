@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AuditEvent]] - `imports` [EXTRACTED]
-- [[AuditExportConfig_1]] - `contains` [EXTRACTED]
+- [[AuditExportConfig]] - `contains` [EXTRACTED]
 - [[AuditExporter]] - `contains` [EXTRACTED]
 - [[AuditStore]] - `imports` [EXTRACTED]
 - [[audit_store.py]] - `imports_from` [EXTRACTED]

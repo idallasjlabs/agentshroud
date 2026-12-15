@@ -12,8 +12,8 @@ tags:
 # _print_findings()
 
 ## Connections
-- [[ScanResult]] - `uses` [INFERRED]
-- [[main()_24]] - `calls` [EXTRACTED]
+- [[ScanResult_1]] - `uses` [INFERRED]
+- [[main()_30]] - `calls` [EXTRACTED]
 - [[scan.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/shared_memory.py"
+source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L57"
+community: "InjectionRule"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/InjectionRule
 ---
 
 # .__init__()
 
 ## Connections
-- [[SharedMemoryManager]] - `method` [EXTRACTED]
+- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - `rationale_for` [EXTRACTED]
+- [[InjectionRule]] - `references` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/InjectionRule

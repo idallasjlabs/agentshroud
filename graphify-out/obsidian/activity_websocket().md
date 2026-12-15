@@ -18,6 +18,6 @@ tags:
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[on_event()]] - `indirect_call` [INFERRED]
-- [[websocket_4]] - `references` [EXTRACTED]
+- [[websocket_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboardpy

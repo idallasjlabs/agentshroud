@@ -1,26 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "HTTPConnectProxy"
+community: "PassthroughPipeline"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/PassthroughPipeline
 ---
 
 # asyncio
 
 ## Connections
-- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
-- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
-- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
-- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
-- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
-- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
+- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

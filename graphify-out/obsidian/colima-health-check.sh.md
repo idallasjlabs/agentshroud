@@ -13,11 +13,16 @@ tags:
 
 ## Connections
 - [[PATH_2]] - `defines` [EXTRACTED]
+- [[_bounded()]] - `defines` [EXTRACTED]
 - [[_colima_vm_flags()]] - `defines` [EXTRACTED]
 - [[_dead_dns_servers()]] - `defines` [EXTRACTED]
+- [[_lock_owner()]] - `defines` [EXTRACTED]
+- [[_timed_out()]] - `defines` [EXTRACTED]
 - [[_upgrade_in_progress()]] - `defines` [EXTRACTED]
 - [[_wait_healthy()]] - `defines` [EXTRACTED]
+- [[colima()]] - `defines` [EXTRACTED]
 - [[colima-health-check.sh script]] - `contains` [EXTRACTED]
+- [[docker()]] - `defines` [EXTRACTED]
 - [[log()]] - `defines` [EXTRACTED]
 - [[notify()_3]] - `defines` [EXTRACTED]
 - [[read_state()]] - `defines` [EXTRACTED]

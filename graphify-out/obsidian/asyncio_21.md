@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestExecute"
+community: "ResourceGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestExecute
+  - community/ResourceGuard
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_execute_nonzero_exit()]] - `references` [EXTRACTED]
-- [[dot-test_execute_success()]] - `references` [EXTRACTED]
-- [[dot-test_execute_timeout()]] - `references` [EXTRACTED]
-- [[dot-test_execute_unknown_host()]] - `references` [EXTRACTED]
-- [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
+- [[TestResourceGuardLifecycle]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestExecute
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

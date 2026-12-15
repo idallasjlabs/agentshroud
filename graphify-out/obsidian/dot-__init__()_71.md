@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "_StubAuditStore"
-location: "L446"
+community: "_HeadFakeClient"
+location: "L818"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_StubAuditStore
+  - community/_HeadFakeClient
 ---
 
 # .__init__()
 
 ## Connections
-- [[_Event]] - `method` [EXTRACTED]
+- [[_HeadFakeClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_StubAuditStore
+#graphify/code #graphify/EXTRACTED #community/_HeadFakeClient

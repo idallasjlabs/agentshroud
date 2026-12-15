@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "make_event"
-location: "L42"
+community: "EdgeStore"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[EventBus]] - `method` [EXTRACTED]
+- [[Clock_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

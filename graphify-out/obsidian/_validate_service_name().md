@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "RuntimeConfig"
+community: "api.py"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/apipy
 ---
 
 # _validate_service_name()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Validate service name against allowlist to prevent injection.]] - `rationale_for` [EXTRACTED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[get_logs()]] - `calls` [EXTRACTED]
 - [[restart_service()]] - `calls` [EXTRACTED]
 - [[start_service()]] - `calls` [EXTRACTED]
 - [[stop_service()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/code #graphify/EXTRACTED #community/apipy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_is_private_ip()]] - `calls` [EXTRACTED]
-- [[dot-analyze()]] - `calls` [EXTRACTED]
+- [[dot-analyze()_1]] - `calls` [EXTRACTED]
 - [[Check if hostname is a privatereserved address (SSRF attempt).]] - `rationale_for` [EXTRACTED]
 - [[URLAnalyzer]] - `method` [EXTRACTED]
 

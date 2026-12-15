@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ssh_proxy/proxy.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "SSHProxy"
-location: "L138"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[SSHConfig]] - `references` [EXTRACTED]
-- [[SSHProxy]] - `method` [EXTRACTED]
+- [[dot-_load_config()]] - `calls` [EXTRACTED]
+- [[SecureBrowser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

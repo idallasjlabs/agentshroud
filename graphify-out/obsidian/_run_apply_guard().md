@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "test_docker_overload_guards.py"
-location: "L132"
+community: "Path"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/Path
 ---
 
 # _run_apply_guard()
 
 ## Connections
-- [[Path_34]] - `references` [EXTRACTED]
-- [[_bash()]] - `calls` [EXTRACTED]
+- [[Path_35]] - `references` [EXTRACTED]
+- [[_bash()_1]] - `calls` [EXTRACTED]
 - [[_block()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 - [[test_dry_run_sends_no_alert()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[test_owner_is_alerted_once_when_connections_stay_high()]] - `calls` [EXTRACTED]
 - [[test_unknown_connection_count_is_not_reported_as_fine()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/Path

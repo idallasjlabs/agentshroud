@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentRegistry]] - `contains` [EXTRACTED]
 - [[ContainerConfig]] - `contains` [EXTRACTED]
-- [[Enum_26]] - `imports_from` [EXTRACTED]
+- [[Enum_27]] - `imports_from` [EXTRACTED]
 - [[IsolationCheck]] - `contains` [EXTRACTED]
 - [[IsolationStatus]] - `contains` [EXTRACTED]
 - [[IsolationVerifier]] - `contains` [EXTRACTED]
