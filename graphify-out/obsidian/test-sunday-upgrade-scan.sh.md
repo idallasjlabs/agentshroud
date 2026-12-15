@@ -51,7 +51,7 @@ tags:
 - [[test-sunday-upgrade-scan.sh script]] - `contains` [EXTRACTED]
 - [[tg_flag()]] - `defines` [EXTRACTED]
 - [[w40()]] - `defines` [EXTRACTED]
-- [[waitf()]] - `defines` [EXTRACTED]
+- [[waitd()]] - `defines` [EXTRACTED]
 - [[write_dev_result()]] - `defines` [EXTRACTED]
 - [[write_fake()]] - `defines` [EXTRACTED]
 

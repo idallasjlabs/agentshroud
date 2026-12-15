@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # test_broadcast_does_not_hang_forever_on_dead_client()
@@ -17,8 +17,8 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
 - [[_HangingWebSocket]] - `calls` [EXTRACTED]
-- [[asyncio_37]] - `references` [EXTRACTED]
+- [[asyncio_40]] - `references` [EXTRACTED]
 - [[broadcast() itself must bound its wait per-client, not just rely on callers…]] - `rationale_for` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Configured Hosts]] - `contains` [EXTRACTED]
 - [[Key Class `SSHProxy`]] - `contains` [EXTRACTED]
-- [[Purpose_15]] - `contains` [EXTRACTED]
-- [[Related Notes_19]] - `contains` [EXTRACTED]
+- [[Purpose_16]] - `contains` [EXTRACTED]
+- [[Related Notes_20]] - `contains` [EXTRACTED]
 - [[Responsibilities_11]] - `contains` [EXTRACTED]
 - [[Security Notes]] - `contains` [EXTRACTED]
 - [[ssh_proxy.py]] - `contains` [EXTRACTED]

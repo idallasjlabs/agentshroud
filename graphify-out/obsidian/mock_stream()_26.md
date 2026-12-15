@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "_call_llm_stream"
-location: "L667"
+community: "AgentTarget"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_call_llm_stream
+  - community/AgentTarget
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_llm_stream_resp()]] - `calls` [EXTRACTED]
-- [[_openai_delta_lines()]] - `calls` [EXTRACTED]
-- [[test_call_llm_stream_sends_full_history()]] - `contains` [EXTRACTED]
+- [[_mock_stream_response()]] - `calls` [EXTRACTED]
+- [[test_stream_raises_forward_error_on_malformed_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_call_llm_stream
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

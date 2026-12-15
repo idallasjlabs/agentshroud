@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[EgressMonitor]] - `uses` [INFERRED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[fixture_75]] - `references` [EXTRACTED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/web_proxypy

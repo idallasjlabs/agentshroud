@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "test_e2e.py"
+community: "EdgeStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/EdgeStore
 ---
 
 # test_e2e.py
@@ -15,12 +15,12 @@ tags:
 - [[End-to-end integration tests for the full gateway stack. Tests the complete…]] - `rationale_for` [EXTRACTED]
 - [[EventBus]] - `imports` [EXTRACTED]
 - [[Role]] - `imports` [EXTRACTED]
-- [[TrustLevel]] - `imports` [EXTRACTED]
-- [[client()_7]] - `contains` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[client()_8]] - `contains` [EXTRACTED]
 - [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[test_dashboard_requires_auth()]] - `contains` [EXTRACTED]
+- [[test_dashboard_requires_auth()_1]] - `contains` [EXTRACTED]
 - [[test_dashboard_returns_html()]] - `contains` [EXTRACTED]
 - [[test_dashboard_stats_returns_json()]] - `contains` [EXTRACTED]
 - [[test_forward_pii_sanitized_and_ledger_entry()]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[test_ssh_submit_queues_approval()]] - `contains` [EXTRACTED]
 - [[test_status_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

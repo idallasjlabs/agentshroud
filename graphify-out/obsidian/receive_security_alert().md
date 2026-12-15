@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Request"
+community: "ingest_api/main.py"
 location: "L1706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Request
+  - community/ingest_api/mainpy
 ---
 
 # receive_security_alert()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-test_alerts_accepted_from_localhost()]] - `calls` [EXTRACTED]
 - [[Receive structured security alerts from gateway-internal scripts. Called by…]] - `rationale_for` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[post]] - `references` [EXTRACTED]
 - [[test_api_alerts_endpoint_emits_bus_event()]] - `calls` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Request
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

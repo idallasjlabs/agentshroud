@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # test_enhanced_approval.py
@@ -27,7 +27,7 @@ tags:
 - [[ToolRiskPolicy]] - `imports` [EXTRACTED]
 - [[_HangingWebSocket]] - `contains` [EXTRACTED]
 - [[approval_queuestore.py]] - `imports_from` [EXTRACTED]
-- [[asyncio_37]] - `imports` [EXTRACTED]
+- [[asyncio_40]] - `imports` [EXTRACTED]
 - [[enhanced_queue()]] - `contains` [EXTRACTED]
 - [[enhanced_queue.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[test_websocket_notifications()]] - `contains` [EXTRACTED]
 - [[tool_risk_config()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

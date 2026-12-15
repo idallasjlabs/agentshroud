@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "create_auth_dependency"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/create_auth_dependency
+  - community/managementpy
 ---
 
 # post
 
 ## Connections
-- [[decide_approval()]] - `references` [EXTRACTED]
-- [[submit_approval_request()]] - `references` [EXTRACTED]
+- [[rotate_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/create_auth_dependency
+#graphify/code #graphify/EXTRACTED #community/managementpy

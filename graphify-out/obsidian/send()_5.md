@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "browser-extension/popup.js"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L224"
+community: "background.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/backgroundjs
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
+- [[background.js]] - `references` [EXTRACTED]
+- [[popup.js]] - `contains` [EXTRACTED]
+- [[setStatus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/backgroundjs

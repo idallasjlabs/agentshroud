@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "code"
-community: "PIIConfig"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/lifespanpy
 ---
 
 # test_canary.py
@@ -25,7 +25,7 @@ tags:
 - [[forwarder.py_2]] - `imports_from` [EXTRACTED]
 - [[healthy_forwarder()]] - `contains` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[unhealthy_forwarder()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

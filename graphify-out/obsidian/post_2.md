@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "chat"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/chat
 ---
 
 # post
 
 ## Connections
-- [[rotate_credential()]] - `references` [EXTRACTED]
+- [[chat()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/chat

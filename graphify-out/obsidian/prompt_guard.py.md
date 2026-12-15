@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "PromptGuard"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # prompt_guard.py
 
 ## Connections
-- [[Enum_31]] - `imports_from` [EXTRACTED]
+- [[Enum_1]] - `imports_from` [EXTRACTED]
 - [[PatternRule]] - `contains` [EXTRACTED]
 - [[Prompt Injection Defense — detect and block prompt injection attempts. Scoring…]] - `rationale_for` [EXTRACTED]
 - [[PromptGuard]] - `contains` [EXTRACTED]
-- [[ScanResult_1]] - `contains` [EXTRACTED]
+- [[ScanResult]] - `contains` [EXTRACTED]
 - [[SystemPromptFingerprint]] - `contains` [EXTRACTED]
 - [[ThreatAction]] - `contains` [EXTRACTED]
 - [[context_integrity.py]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[test_security_integration.py]] - `imports_from` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

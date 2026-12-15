@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
 - [[Test that get_pending excludes decided requests]] - `rationale_for` [EXTRACTED]
-- [[asyncio_83]] - `references` [EXTRACTED]
+- [[asyncio_78]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

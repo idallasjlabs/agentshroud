@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
-location: "L380"
+community: "_guarded_fetch"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/_guarded_fetch
 ---
 
 # recorder()
 
 ## Connections
-- [[dot-test_retry_attempt_runs_with_ipv4_forced()]] - `contains` [EXTRACTED]
+- [[dot-test_first_attempt_keeps_default_resolver()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/_guarded_fetch

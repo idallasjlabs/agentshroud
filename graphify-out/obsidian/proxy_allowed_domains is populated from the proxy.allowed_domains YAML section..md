@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "rationale"
-community: "lifespan.py"
+community: "load_config"
 location: "L319"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_proxy_allowed_domains_parsed_from_yaml()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/load_config

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Same freeze, but on the HTTPError branch's e.read() — also moved off the event…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_86]] - `references` [EXTRACTED]
+- [[asyncio_85]] - `references` [EXTRACTED]
 - [[canary()]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_81]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_80]] - `indirect_call` [INFERRED]
+- [[fake_urlopen()_82]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_81]] - `indirect_call` [INFERRED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 

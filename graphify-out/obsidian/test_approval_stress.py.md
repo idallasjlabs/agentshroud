@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "ApprovalQueueConfig"
+community: "ApprovalRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalQueueConfig
+  - community/ApprovalRequest
 ---
 
 # test_approval_stress.py
@@ -23,11 +23,11 @@ tags:
 - [[TestAutoExpire]] - `contains` [EXTRACTED]
 - [[TestConcurrentApprovalRequests]] - `contains` [EXTRACTED]
 - [[approval_queuestore.py]] - `imports_from` [EXTRACTED]
-- [[asyncio_36]] - `imports` [EXTRACTED]
+- [[asyncio_80]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[queue()]] - `contains` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
-- [[store()_2]] - `contains` [EXTRACTED]
+- [[store()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

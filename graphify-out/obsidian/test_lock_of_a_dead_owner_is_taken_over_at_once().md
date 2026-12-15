@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "test_docker_overload_guards.py"
-location: "L271"
+community: "_run_lock"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/_run_lock
 ---
 
 # test_lock_of_a_dead_owner_is_taken_over_at_once()
@@ -15,4 +15,4 @@ tags:
 - [[_run_lock()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/_run_lock

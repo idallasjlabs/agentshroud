@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_router.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
 community: "AgentTarget"
-location: "L27"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # router()
 
 ## Connections
-- [[Create a router instance for testing]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[fixture_55]] - `references` [EXTRACTED]
-- [[test_router.py]] - `contains` [EXTRACTED]
+- [[RouterConfig]] - `uses` [INFERRED]
+- [[fixture_60]] - `references` [EXTRACTED]
+- [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

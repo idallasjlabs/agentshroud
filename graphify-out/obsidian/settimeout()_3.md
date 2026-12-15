@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "_patch_open"
-location: "L207"
+community: "test_dns_canvas_coverage.py"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/test_dns_canvas_coveragepy
 ---
 
 # settimeout()
 
 ## Connections
-- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
+- [[make_fake_socket_module()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

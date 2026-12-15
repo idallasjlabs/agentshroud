@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "DelegationPrivilege"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/lifespanpy
 ---
 
 # str
 
 ## Connections
-- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

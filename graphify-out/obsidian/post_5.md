@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "detect_runtime"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/detect_runtime
 ---
 
 # post
 
 ## Connections
-- [[chat()]] - `references` [EXTRACTED]
+- [[start_install()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

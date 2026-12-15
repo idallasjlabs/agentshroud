@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "mock_stream"
+community: "test_voice_latency_guard.py"
 location: "L1305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/test_voice_latency_guardpy
 ---
 
 # test_call_agent_stream_generic_http_error_falls_back()
@@ -15,8 +15,8 @@ tags:
 - [[A connection-level error (not a statustimeout) also falls back to the trouble-…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
 - [[asyncio_48]] - `references` [EXTRACTED]
-- [[mock_stream()_2]] - `contains` [EXTRACTED]
-- [[mock_stream()_9]] - `indirect_call` [INFERRED]
+- [[mock_stream()_17]] - `contains` [EXTRACTED]
+- [[mock_stream()_12]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "RBACConfig"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/RBACConfig
 ---
 
 # rbac()
 
 ## Connections
 - [[_make_rbac()]] - `calls` [EXTRACTED]
-- [[fixture_92]] - `references` [EXTRACTED]
+- [[fixture_104]] - `references` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

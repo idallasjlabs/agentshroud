@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "SecurityPipeline"
+community: "lifespan.py"
 location: "L82"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SecurityPipeline
+  - community/lifespanpy
 ---
 
 # replacer()
@@ -17,4 +17,4 @@ tags:
 - [[dot-decode_url()]] - `indirect_call` [INFERRED]
 - [[DecodedLayer]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SecurityPipeline
+#graphify/code #graphify/INFERRED #community/lifespanpy

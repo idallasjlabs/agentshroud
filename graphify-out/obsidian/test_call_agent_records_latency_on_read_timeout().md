@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[A read-timeout (worst-case latency) is still recorded, then falls back.]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
-- [[mock_stream()_15]] - `contains` [EXTRACTED]
-- [[mock_stream()_13]] - `indirect_call` [INFERRED]
+- [[asyncio_16]] - `references` [EXTRACTED]
+- [[mock_stream()_20]] - `contains` [EXTRACTED]
+- [[mock_stream()_18]] - `indirect_call` [INFERRED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

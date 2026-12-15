@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security.py"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/A2APolicyConfig
 ---
 
 # parametrize
 
 ## Connections
-- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_securitypy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

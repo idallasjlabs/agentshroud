@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "MCPToolCall"
+community: "MCPPolicyEngine"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/MCPPolicyEngine
 ---
 
 # test_mcp_proxy_allows_policy_permitted_call()
@@ -21,4 +21,4 @@ tags:
 - [[_ok()_1]] - `indirect_call` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

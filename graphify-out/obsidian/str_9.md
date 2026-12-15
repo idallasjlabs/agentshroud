@@ -11,6 +11,6 @@ tags:
 # str
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/web_proxypy

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/SubagentMonitor
 ---
 
 # str
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SubagentEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

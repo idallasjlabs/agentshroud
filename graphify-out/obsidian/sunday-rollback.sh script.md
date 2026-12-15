@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-rollback.sh"
 type: "code"
-community: "Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)"
+community: "check-vendor-compat.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sunday_Upgrade_2026-10-18_DEV_run_whoamiagentshroud-bot
+  - community/check-vendor-compatsh
 ---
 
 # sunday-rollback.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sunday-rollback.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sunday_Upgrade_2026-10-18_DEV_run_whoamiagentshroud-bot
+#graphify/code #graphify/EXTRACTED #community/check-vendor-compatsh

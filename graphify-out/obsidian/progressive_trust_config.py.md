@@ -12,12 +12,12 @@ tags:
 # progressive_trust_config.py
 
 ## Connections
-- [[Enum_30]] - `imports_from` [EXTRACTED]
+- [[Enum_29]] - `imports_from` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `contains` [EXTRACTED]
 - [[PromotionThreshold]] - `contains` [EXTRACTED]
-- [[TrustLevel_1]] - `contains` [EXTRACTED]
+- [[TrustLevel]] - `contains` [EXTRACTED]
 - [[ViolationType]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[resolve_enforcement_mode()]] - `contains` [EXTRACTED]
 - [[test_a2a_integration.py]] - `imports_from` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `imports_from` [EXTRACTED]

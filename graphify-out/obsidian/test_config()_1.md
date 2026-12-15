@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/tests/conftest.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "DataLedger"
-location: "L91"
+community: "load_config"
+location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DataLedger
+  - community/load_config
 ---
 
 # test_config()
 
 ## Connections
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[Create a test configuration Uses regex fallback for PII (no spaCy model…]] - `rationale_for` [EXTRACTED]
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_133]] - `references` [EXTRACTED]
+- [[fixture_134]] - `references` [EXTRACTED]
+- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/DataLedger
+#graphify/code #graphify/INFERRED #community/load_config
