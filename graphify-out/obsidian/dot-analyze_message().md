@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "ContextGuard"
+community: ".analyze_message"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/analyze_message
 ---
 
 # .analyze_message()
@@ -19,7 +19,7 @@ tags:
 - [[Analyze a message for context poisoning attempts. Args session_id Session…]] - `rationale_for` [EXTRACTED]
 - [[ContextAttack]] - `calls` [EXTRACTED]
 - [[ContextGuard]] - `method` [EXTRACTED]
-- [[SessionContext]] - `calls` [EXTRACTED]
+- [[SessionContext_1]] - `calls` [EXTRACTED]
 - [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/analyze_message

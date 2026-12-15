@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[_FakeUnixSocket]] - `method` [EXTRACTED]
-- [[request()]] - `calls` [EXTRACTED]
+- [[request()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

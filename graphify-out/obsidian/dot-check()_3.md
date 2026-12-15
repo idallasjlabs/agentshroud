@@ -1,22 +1,21 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/security/config_integrity.py"
 type: "code"
-community: "EgressFilter"
-location: "L149"
+community: "ConfigIntegrityMonitor"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/ConfigIntegrityMonitor
 ---
 
 # .check()
 
 ## Connections
-- [[dot-_check_impl()]] - `calls` [EXTRACTED]
-- [[dot-check_async()]] - `calls` [EXTRACTED]
-- [[EgressAttempt]] - `references` [EXTRACTED]
-- [[EgressFilter]] - `method` [EXTRACTED]
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…]] - `rationale_for` [EXTRACTED]
-- [[record_decision()]] - `calls` [EXTRACTED]
+- [[dot-_hash_file()]] - `calls` [EXTRACTED]
+- [[dot-_load_baseline()]] - `calls` [EXTRACTED]
+- [[dot-_save_baseline()]] - `calls` [EXTRACTED]
+- [[Compare current file hashes against baseline. Returns a list of change records…]] - `rationale_for` [EXTRACTED]
+- [[ConfigIntegrityMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

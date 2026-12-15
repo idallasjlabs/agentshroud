@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "ContextGuard"
+community: "test_context_integrity.py"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/test_context_integritypy
 ---
 
 # .score_context()
@@ -16,4 +16,4 @@ tags:
 - [[ContextIntegrityScorer]] - `method` [EXTRACTED]
 - [[IntegrityScore]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/test_context_integritypy

@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "EgressRule"
-location: "L89"
+community: "FileIntegrityRecord"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/FileIntegrityRecord
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[EgressScope]] - `method` [EXTRACTED]
-- [[override_egress_rule()]] - `calls` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[Any_8]] - `references` [EXTRACTED]
+- [[Create from dictionary for JSON deserialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
+- [[ModificationSource]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/FileIntegrityRecord

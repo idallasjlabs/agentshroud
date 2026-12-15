@@ -1,22 +1,21 @@
 ---
-source_file: "gateway/approval_queue/queue.py"
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: ".submit"
-location: "L133"
+community: "EdgeStore"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/submit
+  - community/EdgeStore
 ---
 
 # .decide()
 
 ## Connections
-- [[dot-_append_audit_event()]] - `calls` [EXTRACTED]
-- [[dot-_persist_pending_store()]] - `calls` [EXTRACTED]
 - [[dot-broadcast()]] - `calls` [EXTRACTED]
-- [[ApprovalQueue]] - `method` [EXTRACTED]
+- [[dot-get_item()_1]] - `calls` [EXTRACTED]
 - [[ApprovalQueueItem]] - `references` [EXTRACTED]
-- [[Process an approval decision Args request_id Request UUID approved Whether…]] - `rationale_for` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[Process an approval decision. IEC 62443 FR1 approving a high-risk action…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/submit
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

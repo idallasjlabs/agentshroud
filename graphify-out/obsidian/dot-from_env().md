@@ -12,7 +12,7 @@ tags:
 # .from_env()
 
 ## Connections
-- [[dot-__init__()_80]] - `calls` [EXTRACTED]
+- [[dot-__init__()_83]] - `calls` [EXTRACTED]
 - [[KillSwitchConfig]] - `method` [EXTRACTED]
 - [[Load configuration from environment variables.]] - `rationale_for` [EXTRACTED]
 

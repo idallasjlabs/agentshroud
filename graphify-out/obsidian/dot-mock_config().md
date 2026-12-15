@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "lifespan.py"
+community: "ApprovalRequest"
 location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalRequest
 ---
 
 # .mock_config()
@@ -15,6 +15,6 @@ tags:
 - [[Mock configuration for middleware tests]] - `rationale_for` [EXTRACTED]
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `method` [EXTRACTED]
-- [[fixture_10]] - `references` [EXTRACTED]
+- [[fixture_126]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

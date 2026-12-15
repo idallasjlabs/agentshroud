@@ -12,6 +12,6 @@ tags:
 # .extend()
 
 ## Connections
-- [[ScanResult]] - `method` [EXTRACTED]
+- [[ScanResult_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

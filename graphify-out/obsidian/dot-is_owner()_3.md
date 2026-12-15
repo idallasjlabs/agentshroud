@@ -12,6 +12,6 @@ tags:
 # .is_owner()
 
 ## Connections
-- [[FakeRBAC]] - `method` [EXTRACTED]
+- [[FakeRBAC_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

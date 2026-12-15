@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "lifespan.py"
+community: "load_config"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # .disabled_client()
@@ -23,7 +23,7 @@ tags:
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[SSHConfig]] - `calls` [EXTRACTED]
 - [[TestSSHDisabledEndpoint]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_7]] - `references` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_136]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/load_config

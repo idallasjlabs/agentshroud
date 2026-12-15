@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "set_mode"
+community: "ModeRequest"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/set_mode
+  - community/ModeRequest
 ---
 
 # .test_auto_revert_restores_enforce()
@@ -15,8 +15,8 @@ tags:
 - [[Auto-revert task sets mode back to enforce after delay.]] - `rationale_for` [EXTRACTED]
 - [[ModeRequest]] - `calls` [EXTRACTED]
 - [[TestAutoRevert]] - `method` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 - [[fast_sleep()]] - `indirect_call` [INFERRED]
 - [[set_mode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/set_mode
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

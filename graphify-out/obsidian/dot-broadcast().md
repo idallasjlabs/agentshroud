@@ -1,22 +1,22 @@
 ---
-source_file: "gateway/approval_queue/queue.py"
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: ".submit"
-location: "L369"
+community: "EdgeStore"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/submit
+  - community/EdgeStore
 ---
 
 # .broadcast()
 
 ## Connections
-- [[dot-_expire_stale()]] - `calls` [EXTRACTED]
+- [[dot-_timeout_request()]] - `calls` [EXTRACTED]
 - [[dot-decide()]] - `calls` [EXTRACTED]
 - [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Any_5]] - `references` [EXTRACTED]
-- [[ApprovalQueue]] - `method` [EXTRACTED]
-- [[Send a JSON message to all connected WebSocket clients Silently removes clients…]] - `rationale_for` [EXTRACTED]
+- [[Any_29]] - `references` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[Send a JSON message to all connected WebSocket clients. SCRUM-154 bounds each…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/submit
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

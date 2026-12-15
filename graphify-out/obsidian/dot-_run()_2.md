@@ -1,22 +1,28 @@
 ---
-source_file: "gateway/tests/test_edge_approvals.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "TestTelegramDispatch"
-location: "L306"
+community: "._run"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTelegramDispatch
+  - community/_run
 ---
 
 # ._run()
 
 ## Connections
-- [[dot-_proxy()]] - `calls` [EXTRACTED]
-- [[dot-_update()]] - `calls` [EXTRACTED]
-- [[dot-test_non_owner_tap_is_flagged_not_owner()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_tap_reaches_edge_and_is_not_forwarded()]] - `calls` [EXTRACTED]
-- [[AsyncMock]] - `calls` [INFERRED]
-- [[TestTelegramDispatch]] - `method` [EXTRACTED]
+- [[dot-conduit_head()]] - `calls` [EXTRACTED]
+- [[dot-conduit_plugin_yaml()]] - `calls` [EXTRACTED]
+- [[dot-debian_version()]] - `calls` [EXTRACTED]
+- [[dot-dependabot_prs()]] - `calls` [EXTRACTED]
+- [[dot-github_versions()]] - `calls` [EXTRACTED]
+- [[dot-hub_tags()]] - `calls` [EXTRACTED]
+- [[dot-url_ok()]] - `calls` [EXTRACTED]
+- [[LiveSources]] - `method` [EXTRACTED]
+- [[_call_with_deadline()]] - `indirect_call` [INFERRED]
+- [[_guarded_fetch()]] - `calls` [EXTRACTED]
+- [[_retry()]] - `calls` [EXTRACTED]
+- [[once()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTelegramDispatch
+#graphify/code #graphify/EXTRACTED #community/_run

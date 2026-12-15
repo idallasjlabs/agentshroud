@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L192"
+community: "ResourceGuard"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/ResourceGuard
 ---
 
 # .stop()
 
 ## Connections
-- [[HttpSseConnection]] - `method` [EXTRACTED]
+- [[ResourceGuard]] - `method` [EXTRACTED]
+- [[Stop background monitoring task cleanly.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

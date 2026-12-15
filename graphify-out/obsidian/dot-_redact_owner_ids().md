@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "._filter_outbound"
-location: "L3976"
+community: "TelegramAPIProxy"
+location: "L4015"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_filter_outbound
+  - community/TelegramAPIProxy
 ---
 
 # ._redact_owner_ids()
 
 ## Connections
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
-- [[Any_88]] - `references` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
 - [[Redact the owner's Telegram user ID from collaborator-bound text. Strips the ID…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_filter_outbound
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

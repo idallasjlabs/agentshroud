@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestToolRateLimiting]] - `method` [EXTRACTED]
 - [[ToolACLEnforcer]] - `calls` [EXTRACTED]
-- [[fixture_111]] - `references` [EXTRACTED]
+- [[fixture_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

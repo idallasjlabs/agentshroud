@@ -12,7 +12,7 @@ tags:
 # ._sustained_limit()
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
+- [[dot-check()_2]] - `calls` [EXTRACTED]
 - [[RateLimitGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

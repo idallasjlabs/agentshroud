@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "PipelineResult"
-location: "L1048"
+community: "test_forward_routing.py"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineResult
+  - community/test_forward_routingpy
 ---
 
 # .process_outbound()
 
 ## Connections
-- [[dot-_maybe_record_trust_violation()]] - `calls` [EXTRACTED]
-- [[dot-_process_outbound_core()]] - `calls` [EXTRACTED]
-- [[Any_66]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `references` [EXTRACTED]
-- [[Process an outbound response through the security pipeline. Thin wrapper around…]] - `rationale_for` [EXTRACTED]
-- [[SecurityPipeline]] - `method` [EXTRACTED]
+- [[_BlockedOutboundPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineResult
+#graphify/code #graphify/EXTRACTED #community/test_forward_routingpy

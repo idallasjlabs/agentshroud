@@ -21,7 +21,7 @@ tags:
 - [[dot-_is_owner()_1]] - `calls` [EXTRACTED]
 - [[dot-_is_path_allowed_for_user()]] - `calls` [EXTRACTED]
 - [[dot-_is_tool_call_request()]] - `calls` [EXTRACTED]
-- [[Any_78]] - `references` [EXTRACTED]
+- [[Any_77]] - `references` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[MiddlewareResult]] - `calls` [EXTRACTED]
 - [[Process request through all middleware modules.]] - `rationale_for` [EXTRACTED]

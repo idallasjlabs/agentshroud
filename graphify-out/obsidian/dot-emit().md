@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/web/dashboard_endpoints.py"
+source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
 community: "ingest_api/main.py"
-location: "L175"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # .emit()
 
 ## Connections
-- [[BufferHandler]] - `method` [EXTRACTED]
-- [[LogRecord]] - `references` [EXTRACTED]
+- [[Emit an event to all subscribers]] - `rationale_for` [EXTRACTED]
+- [[EventBus]] - `method` [EXTRACTED]
+- [[GatewayEvent]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

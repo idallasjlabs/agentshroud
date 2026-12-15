@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "app"
-location: "L667"
+community: "TestMemoryIntegrityMonitor"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TestMemoryIntegrityMonitor
 ---
 
 # .teardown_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[auth_dep()_3]] - `indirect_call` [INFERRED]
+- [[Clean up test environment.]] - `rationale_for` [EXTRACTED]
+- [[TestMemoryIntegrityMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor

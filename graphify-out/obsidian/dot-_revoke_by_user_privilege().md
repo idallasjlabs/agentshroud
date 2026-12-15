@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "DelegationManager"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/DelegationManager
 ---
 
 # ._revoke_by_user_privilege()
@@ -18,4 +18,4 @@ tags:
 - [[DelegationManager]] - `method` [EXTRACTED]
 - [[DelegationPrivilege]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-scan_file()]] - `calls` [EXTRACTED]
 - [[Scan every file in a skillMCPagent tree and aggregate findings. ``files``…]] - `rationale_for` [EXTRACTED]
-- [[ScanResult]] - `calls` [EXTRACTED]
+- [[ScanResult_1]] - `calls` [EXTRACTED]
 - [[SkillGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

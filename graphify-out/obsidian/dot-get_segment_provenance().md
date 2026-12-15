@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "ContextGuard"
+community: "ContextSegment"
 location: "L469"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/ContextSegment
 ---
 
 # .get_segment_provenance()
@@ -16,4 +16,4 @@ tags:
 - [[ContextSegment]] - `references` [EXTRACTED]
 - [[Return ordered list of provenance records for the session.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/ContextSegment

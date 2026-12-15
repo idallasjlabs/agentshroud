@@ -1,25 +1,18 @@
 ---
-source_file: "gateway/security/encoding_detector.py"
+source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "test_redteam_probes.py"
-location: "L145"
+community: "test_sanitizer.py"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/test_sanitizerpy
 ---
 
 # .analyze()
 
 ## Connections
-- [[dot-decode_base64_segments()]] - `calls` [EXTRACTED]
-- [[dot-decode_hex()]] - `calls` [EXTRACTED]
-- [[dot-decode_rot13()]] - `calls` [EXTRACTED]
-- [[dot-decode_url()]] - `calls` [EXTRACTED]
-- [[dot-replace_homoglyphs()]] - `calls` [EXTRACTED]
-- [[dot-strip_zero_width()]] - `calls` [EXTRACTED]
-- [[DecodedLayer]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `method` [EXTRACTED]
-- [[EncodingResult]] - `calls` [EXTRACTED]
+- [[_FakeAnalyzer]] - `method` [EXTRACTED]
+- [[_FakeRecognizerResult_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

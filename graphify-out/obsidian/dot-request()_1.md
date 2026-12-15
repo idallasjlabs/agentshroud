@@ -1,28 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L152"
+community: "test_dns_canvas_coverage.py"
+location: "L609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/test_dns_canvas_coveragepy
 ---
 
 # .request()
 
 ## Connections
-- [[dot-_idem_key()]] - `calls` [EXTRACTED]
-- [[dot-_status()]] - `calls` [EXTRACTED]
-- [[ApprovalContext]] - `references` [EXTRACTED]
-- [[ApprovalRequest]] - `calls` [EXTRACTED]
-- [[EdgeApprovals]] - `method` [EXTRACTED]
-- [[PendingApproval]] - `calls` [EXTRACTED]
-- [[Queue (or re-use) the approval for this exact call and issue a ticket.]] - `rationale_for` [EXTRACTED]
-- [[ToolRiskPolicy]] - `calls` [EXTRACTED]
-- [[_iso()]] - `calls` [EXTRACTED]
-- [[_request_token()]] - `indirect_call` [INFERRED]
-- [[args_sha256()]] - `calls` [EXTRACTED]
-- [[render_card()]] - `calls` [EXTRACTED]
+- [[_FakeAsyncClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

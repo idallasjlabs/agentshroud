@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L48"
+community: "EnvelopeSigner"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EnvelopeSigner
 ---
 
 # .run()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[dot-_age_hours()]] - `calls` [EXTRACTED]
+- [[dot-_parse()]] - `calls` [EXTRACTED]
+- [[Any_11]] - `references` [EXTRACTED]
+- [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
