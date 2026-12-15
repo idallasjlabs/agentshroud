@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[8D Root Cause Analysis]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Purpose_50]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Purpose_52]] - document - .agents/skills/eightd-root-cause-analysis/README.md
 - [[Related Skills_14]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Usage_22]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[Usage_20]] - document - .agents/skills/eightd-root-cause-analysis/README.md
 - [[eightd-root-cause-analysisREADME]] - document - .agents/skills/eightd-root-cause-analysis/README.md
 
 ## Live Query (requires Dataview plugin)

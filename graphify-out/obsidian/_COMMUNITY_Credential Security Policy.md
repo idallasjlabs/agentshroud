@@ -31,7 +31,7 @@ members: 26
 - [[Step 2 Add Command Restrictions]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Step 3 Update agentshroud.yaml]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Step 4 Test the Protection]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Summary_27]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Summary_19]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[✅ What SHOULD Happen]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[❌ What Should NOT Happen (Blocked)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 

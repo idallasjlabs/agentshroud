@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "rationale"
-community: "lifespan.py"
+community: "load_config"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # Tests for POST /mcp/result endpoint and mcp_proxy_data / proxy_allowed_domains…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_mcp_result_endpoint.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/load_config

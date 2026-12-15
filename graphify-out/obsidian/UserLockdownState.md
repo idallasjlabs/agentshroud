@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: ".escalate_to"
+community: "LockdownLevel"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/escalate_to
+  - community/LockdownLevel
 ---
 
 # UserLockdownState
@@ -18,4 +18,4 @@ tags:
 - [[dot-_refresh()]] - `references` [EXTRACTED]
 - [[progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/escalate_to
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

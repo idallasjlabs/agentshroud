@@ -1,17 +1,18 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
-community: "[0.9.0] — feat/v0.9.0-soc-team-collab — \"Sentinel\" (2026-03-18)"
-location: "L869"
+community: "Plan: AgentShroud Security Hardening — Real Agent Containment"
+location: "L191"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
+  - community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment
 ---
 
 # Tests
 
 ## Connections
-- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - `contains` [EXTRACTED]
+- [[P4 Wire MCP Proxy]] - `contains` [EXTRACTED]
+- [[P5 Wire SecurityPipeline to forward]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
+#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment

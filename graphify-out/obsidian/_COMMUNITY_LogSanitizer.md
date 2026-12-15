@@ -8,13 +8,13 @@ members: 52
 **Members:** 52 nodes
 
 ## Members
-- [[dot-__init__()_214]] - code - gateway/security/log_sanitizer.py
+- [[dot-__init__()_216]] - code - gateway/security/log_sanitizer.py
 - [[dot-_compile_patterns()_1]] - code - gateway/security/log_sanitizer.py
 - [[dot-_filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
 - [[dot-_sanitize_text()]] - code - gateway/security/log_sanitizer.py
 - [[dot-filter()_1]] - code - gateway/security/log_sanitizer.py
 - [[dot-get_log_sanitizer()]] - code - gateway/ingest_api/middleware.py
-- [[dot-setup_method()_34]] - code - gateway/tests/test_log_sanitizer.py
+- [[dot-setup_method()_33]] - code - gateway/tests/test_log_sanitizer.py
 - [[dot-test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
 - [[dot-test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
 - [[dot-test_credit_card_redacted()]] - code - gateway/tests/test_log_sanitizer.py
@@ -46,7 +46,7 @@ members: 52
 - [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - rationale - gateway/security/log_sanitizer.py
 - [[LogRecord_2]] - code
 - [[LogSanitizer]] - code - gateway/security/log_sanitizer.py
-- [[Pattern_2]] - code
+- [[Pattern_3]] - code
 - [[Sanitize sensitive data in text.]] - rationale - gateway/security/log_sanitizer.py
 - [[Stack traces containing secrets should be sanitized.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Test Log Sanitizer - verify PII and credential scrubbing from log output.]] - rationale - gateway/tests/test_log_sanitizer.py
@@ -69,18 +69,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_deep_security_test]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_EnvironmentGuard]]
 - 2 edges to [[_COMMUNITY_EncryptedStore]]
 - 2 edges to [[_COMMUNITY_GitGuard]]
 - 2 edges to [[_COMMUNITY_TokenValidator]]
 - 2 edges to [[_COMMUNITY_MetadataGuard]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_TestFileSandbox]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_test_security_audit.py]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
 
 ## Top bridge nodes
 - [[LogSanitizer]] - degree 24, connects to 8 communities

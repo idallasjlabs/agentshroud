@@ -35,7 +35,7 @@ members: 30
 - [[main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[mcp_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[openclawskillsi-savSKILL]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
-- [[pipeline.py]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[pipeline.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[router.py_1]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[savSKILL]] - document - .agents/skills/sav/SKILL.md
 
@@ -61,7 +61,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Error Index]]
 - 1 edge to [[_COMMUNITY_Restart Procedure]]
 - 1 edge to [[_COMMUNITY_Architecture Overview]]
-- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_api.py_1]]
 - 1 edge to [[_COMMUNITY_falco-rules.yaml]]
 - 1 edge to [[_COMMUNITY_Container Errors]]
 - 1 edge to [[_COMMUNITY_port_manager.py]]
@@ -94,7 +94,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ledger.py]]
 - 1 edge to [[_COMMUNITY_middleware.py_1]]
 - 1 edge to [[_COMMUNITY_sanitizer.py]]
-- 1 edge to [[_COMMUNITY_version_routes.py]]
+- 1 edge to [[_COMMUNITY_version_routes.py_1]]
 - 1 edge to [[_COMMUNITY_Gateway Python Dependencies (`gatewayrequirements.txt`)]]
 - 1 edge to [[_COMMUNITY_agentshroud-gateway_1]]
 - 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_7]]

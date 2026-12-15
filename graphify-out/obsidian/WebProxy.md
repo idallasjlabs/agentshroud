@@ -12,13 +12,13 @@ tags:
 # WebProxy
 
 ## Connections
-- [[dot-__init__()_226]] - `references` [EXTRACTED]
-- [[dot-__init__()_187]] - `method` [EXTRACTED]
+- [[dot-__init__()_230]] - `references` [EXTRACTED]
+- [[dot-__init__()_119]] - `method` [EXTRACTED]
 - [[dot-_audit()]] - `method` [EXTRACTED]
 - [[dot-allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[dot-check_request()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_1]] - `method` [EXTRACTED]
-- [[dot-scan_response()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_4]] - `method` [EXTRACTED]
+- [[dot-scan_response()_1]] - `method` [EXTRACTED]
 - [[dot-setUp()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_denylist()_1]] - `calls` [EXTRACTED]
 - [[dot-test_custom_domain_size_limit()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "rationale"
-community: "test_http_proxy_coverage.py"
+community: "HTTPConnectProxy"
 location: "L478"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/HTTPConnectProxy
 ---
 
 # Writer exposing a .transport whose socket records setsockopt calls.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_SocketTransportWriter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy

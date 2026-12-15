@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/aiosqlite.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "EdgeStore"
+community: "httpx"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/httpx
 ---
 
 # Where Used
 
 ## Connections
-- [[aiosqlite_1]] - `contains` [EXTRACTED]
+- [[httpx]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/EdgeStore
+#graphify/document #graphify/EXTRACTED #community/httpx

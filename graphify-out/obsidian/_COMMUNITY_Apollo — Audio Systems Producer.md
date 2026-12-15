@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Apollo — Audio Systems Producer]] - document - .agents/skills/apollo/README.md
-- [[Purpose_44]] - document - .agents/skills/apollo/README.md
+- [[Purpose_46]] - document - .agents/skills/apollo/README.md
 - [[Related Skills_8]] - document - .agents/skills/apollo/README.md
-- [[Usage_16]] - document - .agents/skills/apollo/README.md
+- [[Usage_14]] - document - .agents/skills/apollo/README.md
 - [[apolloREADME]] - document - .agents/skills/apollo/README.md
 
 ## Live Query (requires Dataview plugin)

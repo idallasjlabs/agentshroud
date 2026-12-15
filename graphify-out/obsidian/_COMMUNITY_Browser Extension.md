@@ -15,7 +15,7 @@ members: 16
 - [[5. Reading List Queue]] - document - browser-extension/README.md
 - [[Browser Extension_1]] - document - browser-extension/README.md
 - [[Browser Support]] - document - browser-extension/README.md
-- [[Features_4]] - document - browser-extension/README.md
+- [[Features_5]] - document - browser-extension/README.md
 - [[ForwardRequest handler (forward endpoint)]] - code - gateway/ingest_api/routes/forward.py
 - [[Gateway wiring]] - document - browser-extension/README.md
 - [[Privacy Features]] - document - browser-extension/README.md

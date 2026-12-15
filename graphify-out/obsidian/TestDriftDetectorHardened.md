@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "test_security_audit.py"
+community: "ContainerSnapshot"
 location: "L919"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/ContainerSnapshot
 ---
 
 # TestDriftDetectorHardened
@@ -18,4 +18,4 @@ tags:
 - [[Tests for drift detector hardening.]] - `rationale_for` [EXTRACTED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

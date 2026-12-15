@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "lifespan.py"
 location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/lifespanpy
 ---
 
 # _BrokenSanitizer
 
 ## Connections
-- [[dot-sanitize()_3]] - `method` [EXTRACTED]
+- [[dot-sanitize()]] - `method` [EXTRACTED]
 - [[Sanitizer that always crashes — simulates module failure.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `calls` [EXTRACTED]
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

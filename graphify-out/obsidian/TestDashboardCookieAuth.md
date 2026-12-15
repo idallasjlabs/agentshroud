@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "asyncio"
+community: "load_config"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/load_config
 ---
 
 # TestDashboardCookieAuth
@@ -20,4 +20,4 @@ tags:
 - [[Dashboard should set httpOnly cookie and redirect to clean URL]] - `rationale_for` [EXTRACTED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/load_config

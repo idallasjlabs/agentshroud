@@ -12,18 +12,18 @@ tags:
 # ToolResultSanitizerConfig
 
 ## Connections
-- [[dot-__init__()_229]] - `references` [EXTRACTED]
-- [[dot-setup_method()_17]] - `calls` [EXTRACTED]
+- [[dot-__init__()_232]] - `references` [EXTRACTED]
+- [[dot-setup_method()_21]] - `calls` [EXTRACTED]
 - [[dot-test_convenience_function()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_config()_3]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_8]] - `calls` [EXTRACTED]
+- [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
+- [[dot-test_default_config()_6]] - `calls` [EXTRACTED]
 - [[dot-test_performance_with_large_content()]] - `calls` [EXTRACTED]
 - [[dot-test_realistic_web_scraping_result()]] - `calls` [EXTRACTED]
 - [[dot-test_warn_mode()]] - `calls` [EXTRACTED]
 - [[Configuration for tool result markdown sanitization.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestIntegration_1]] - `uses` [INFERRED]
-- [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
+- [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `references` [EXTRACTED]

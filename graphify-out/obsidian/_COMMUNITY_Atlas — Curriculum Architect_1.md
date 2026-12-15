@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Atlas — Curriculum Architect_1]] - document - docker/config/hermes/skills/i-atlas/README.md
-- [[Purpose_71]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[Purpose_73]] - document - docker/config/hermes/skills/i-atlas/README.md
 - [[Related Skills_35]] - document - docker/config/hermes/skills/i-atlas/README.md
-- [[Usage_43]] - document - docker/config/hermes/skills/i-atlas/README.md
+- [[Usage_41]] - document - docker/config/hermes/skills/i-atlas/README.md
 - [[hermesskillsi-atlasREADME]] - document - docker/config/hermes/skills/i-atlas/README.md
 
 ## Live Query (requires Dataview plugin)

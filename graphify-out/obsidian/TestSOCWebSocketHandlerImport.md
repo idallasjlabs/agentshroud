@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "code"
-community: "SOCWebSocketHandler"
+community: "test_soc_realtime_coverage.py"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/test_soc_realtime_coveragepy
 ---
 
 # TestSOCWebSocketHandlerImport
@@ -17,4 +17,4 @@ tags:
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[test_soc_websocket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

@@ -15,8 +15,8 @@ members: 13
 - [[2b. Fixed a recurring CVE-triage report-writer bug (found, root-caused, fixed, tested)]] - document - reports/upgrade-2026-09-24.md
 - [[2c. Hermes re-checked discovery, found a real delta, root-caused a compat FAILURE — did not ship it]] - document - reports/upgrade-2026-09-24.md
 - [[3. Component table]] - document - reports/upgrade-2026-09-24.md
-- [[4. Security findings_1]] - document - reports/upgrade-2026-09-24.md
-- [[5. Verification evidence_1]] - document - reports/upgrade-2026-09-24.md
+- [[4. Security findings]] - document - reports/upgrade-2026-09-24.md
+- [[5. Verification evidence]] - document - reports/upgrade-2026-09-24.md
 - [[6. Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-24.md
 - [[7. Rollback instructions]] - document - reports/upgrade-2026-09-24.md
 - [[8. Time spent]] - document - reports/upgrade-2026-09-24.md

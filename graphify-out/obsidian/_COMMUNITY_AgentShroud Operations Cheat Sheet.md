@@ -24,7 +24,7 @@ members: 20
 - [[Secrets]] - document - CHEATSHEET.md
 - [[Security Scanners]] - document - CHEATSHEET.md
 - [[Telegram Bot Commands (Owner)]] - document - CHEATSHEET.md
-- [[Tests_5]] - document - CHEATSHEET.md
+- [[Tests_4]] - document - CHEATSHEET.md
 - [[Upgrades & Rollbacks]] - document - CHEATSHEET.md
 - [[Web Management UI]] - document - CHEATSHEET.md
 - [[asb Wrapper Script]] - concept - CHEATSHEET.md

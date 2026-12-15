@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "lifespan.py"
+community: "load_config"
 location: "L308"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # TestSSHDisabledEndpoint
@@ -27,4 +27,4 @@ tags:
 - [[Test that SSH disabled returns 503 (Finding 12)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/load_config

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docs/vault/05 - Dependencies/aiosqlite.md"
 type: "document"
-community: "test_edge_service_routes.py"
+community: "aiosqlite"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/aiosqlite
 ---
 
 # Where Used
 
 ## Connections
-- [[httpx_1]] - `contains` [EXTRACTED]
+- [[aiosqlite]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/document #graphify/EXTRACTED #community/aiosqlite

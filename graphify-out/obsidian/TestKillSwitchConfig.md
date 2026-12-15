@@ -12,7 +12,7 @@ tags:
 # TestKillSwitchConfig
 
 ## Connections
-- [[dot-test_default_config()_4]] - `method` [EXTRACTED]
+- [[dot-test_default_config()_3]] - `method` [EXTRACTED]
 - [[KillSwitchConfig]] - `uses` [INFERRED]
 - [[Test kill switch configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_killswitch_monitor.py]] - `contains` [EXTRACTED]

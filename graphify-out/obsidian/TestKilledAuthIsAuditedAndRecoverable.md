@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "EdgeStore"
+community: "_linked"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_linked
 ---
 
 # TestKilledAuthIsAuditedAndRecoverable
@@ -23,4 +23,4 @@ tags:
 - [[OAuthFailure]] - `uses` [INFERRED]
 - [[test_edge_oauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_linked

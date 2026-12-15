@@ -12,8 +12,8 @@ tags:
 # WebContentScanner
 
 ## Connections
-- [[dot-__init__()_187]] - `references` [EXTRACTED]
-- [[dot-__init__()_119]] - `method` [EXTRACTED]
+- [[dot-__init__()_119]] - `references` [EXTRACTED]
+- [[dot-__init__()_130]] - `method` [EXTRACTED]
 - [[dot-_scan_encoded_payloads()]] - `method` [EXTRACTED]
 - [[dot-_scan_hidden_content()]] - `method` [EXTRACTED]
 - [[dot-_scan_pii()]] - `method` [EXTRACTED]

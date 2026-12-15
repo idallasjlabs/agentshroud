@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestContainerRuntimeIsolation"
+community: "_w"
 location: "L911"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestContainerRuntimeIsolation
+  - community/_w
 ---
 
 # TestContainerRuntimeIsolation
@@ -20,4 +20,4 @@ tags:
 - [[dot-test_unreadable_status_zero()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestContainerRuntimeIsolation
+#graphify/code #graphify/EXTRACTED #community/_w

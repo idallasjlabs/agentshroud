@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Athena — Knowledge Distiller_9]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Purpose_70]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Purpose_72]] - document - docker/config/hermes/skills/i-athena/README.md
 - [[Related Skills_34]] - document - docker/config/hermes/skills/i-athena/README.md
-- [[Usage_42]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Usage_40]] - document - docker/config/hermes/skills/i-athena/README.md
 - [[hermesskillsi-athenaREADME]] - document - docker/config/hermes/skills/i-athena/README.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "ProgressiveTrustConfig"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/ProgressiveTrustConfig
 ---
 
 # ViolationType
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[dot-record_violation()]] - `references` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
-- [[Enum_31]] - `inherits` [EXTRACTED]
+- [[Enum_29]] - `inherits` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
 - [[TestTypedViolations]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
 - [[Types of security violations.]] - `rationale_for` [EXTRACTED]
 - [[a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[pipeline.py_1]] - `imports` [EXTRACTED]
+- [[pipeline.py]] - `imports` [EXTRACTED]
 - [[progressive_trust_config.py]] - `contains` [EXTRACTED]
 - [[test_a2a_ssrf_callback_is_a_severe_violation_by_default()]] - `uses` [INFERRED]
 - [[test_a2a_ssrf_callback_penalty_matches_malicious_intent_tier()]] - `uses` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

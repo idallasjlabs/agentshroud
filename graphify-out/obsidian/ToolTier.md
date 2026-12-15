@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[dot-_analyze_request_for_rbac()]] - `references` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `references` [EXTRACTED]
-- [[dot-check_tool_permission()]] - `references` [EXTRACTED]
-- [[Enum_29]] - `inherits` [EXTRACTED]
+- [[dot-check_tool_permission()_1]] - `references` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[RBACManager]] - `uses` [INFERRED]
 - [[Tool security tiers for RBAC permissions.]] - `rationale_for` [EXTRACTED]
 - [[rbac.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[str_16]] - `inherits` [EXTRACTED]
+- [[str_17]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

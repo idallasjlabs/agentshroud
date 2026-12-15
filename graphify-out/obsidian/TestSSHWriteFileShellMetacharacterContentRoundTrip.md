@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: ".test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint"
+community: "SSHProxy"
 location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint
+  - community/SSHProxy
 ---
 
 # TestSSHWriteFileShellMetacharacterContentRoundTrip
@@ -17,4 +17,4 @@ tags:
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

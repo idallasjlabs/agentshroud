@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "rationale"
-community: ".test_events_api_envelope_dispatches_handle_event"
+community: "compute_backoff"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/compute_backoff
 ---
 
 # Unit tests for the reconnect backoff calculation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestComputeBackoff]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/rationale #graphify/EXTRACTED #community/compute_backoff

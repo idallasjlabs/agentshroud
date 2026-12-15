@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "set_mode"
+community: "ModeRequest"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/set_mode
+  - community/ModeRequest
 ---
 
 # TestAutoRevert
@@ -18,4 +18,4 @@ tags:
 - [[ModeRequest]] - `uses` [INFERRED]
 - [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/set_mode
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

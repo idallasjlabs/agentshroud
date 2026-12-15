@@ -19,7 +19,7 @@ tags:
 - [[dot-test_success_increases_score()_1]] - `method` [EXTRACTED]
 - [[dot-test_violation_severe_penalty()]] - `method` [EXTRACTED]
 - [[Test earning and losing trust.]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
 - [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTrustProgression

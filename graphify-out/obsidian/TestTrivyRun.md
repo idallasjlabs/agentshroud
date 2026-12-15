@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "run_trivy_scan"
+community: "parse_trivy_output"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_trivy_scan
+  - community/parse_trivy_output
 ---
 
 # TestTrivyRun
@@ -22,4 +22,4 @@ tags:
 - [[dot-test_run_whitespace_only_stdout_is_error()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_trivy_scan
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
