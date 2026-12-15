@@ -34,7 +34,7 @@
 #     source (unreleased). The flaw is a DoS in the TSA *server* request parser
 #     (api.ParseJSONRequest / api.getContentType); slsa-verifier is a client.
 # Reproducible: pinned Go base digest + pinned module version + go.sum re-verified.
-FROM golang:1.26-trixie@sha256:6528405cc3bc8f204383389e66fe5f3c4e436d1a1a02f154a8ea2d133fe34163 AS slsa-builder
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS slsa-builder
 ARG SLSA_VERSION=2.7.1
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -79,7 +79,7 @@ RUN set -eux; \
 # — see slsa-builder above), so the base image is bumped instead of relaxing
 # that. Bumped this stage only: slsa/cosign/docker-cli builders above/below
 # still build clean on 1.26 with their own dep sets.
-FROM golang:1.27-trixie@sha256:ca6998586c00a2d9337f4ba25f3548ca39a5973b3f15e3d8353ed46fbb330fa2 AS falcoctl-builder
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS falcoctl-builder
 ARG FALCOCTL_VERSION=0.14.3
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -110,7 +110,7 @@ RUN set -eux; \
 # falcoctl-builder above: rebuild from the same source tag with the deps
 # forced current, then overlay the result onto the release-binary install
 # below instead of using the download as-is.
-FROM golang:1.27-trixie@sha256:ca6998586c00a2d9337f4ba25f3548ca39a5973b3f15e3d8353ed46fbb330fa2 AS cosign-builder
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS cosign-builder
 ARG COSIGN_VERSION=3.1.6
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -137,7 +137,7 @@ RUN set -eux; \
 # (vs. upstream's CGO_ENABLED=1 + external static link) trades PIE hardening
 # for build simplicity, consistent with every other builder stage in this
 # file — same static, self-contained binary either way.
-FROM golang:1.26-trixie@sha256:6528405cc3bc8f204383389e66fe5f3c4e436d1a1a02f154a8ea2d133fe34163 AS docker-cli-builder
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS docker-cli-builder
 ARG DOCKER_CLI_VERSION=29.10.2
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring, not the standard module layout every other
@@ -341,7 +341,7 @@ RUN chmod +x /usr/local/bin/docker
 # Fluent Bit log processor — pinned version, arch-aware (same pattern as Trivy/Syft)
 # SCRUM-101: 3.2.7 → 5.0.9 (latest maintenance; clears C/Go lib CVEs). Config is
 # plain-INI ([SERVICE]/[INPUT]/[FILTER]/[OUTPUT]) — stable across 3.x→5.x; sidecar intact.
-ARG FLUENT_BIT_VERSION=5.2.1
+ARG FLUENT_BIT_VERSION=5.2.2
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     ( curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors -o "/tmp/fluent-bit_${FLUENT_BIT_VERSION}_${DPKG_ARCH}.deb" \
         "https://packages.fluentbit.io/debian/bookworm/pool/main/f/fluent-bit/fluent-bit_${FLUENT_BIT_VERSION}_${DPKG_ARCH}.deb" && \

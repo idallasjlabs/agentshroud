@@ -6,7 +6,7 @@
 # M8: Base image pinned to SHA256 digest for supply chain integrity
 # Update with: docker pull node:22-bookworm-slim && docker inspect --format='{{index .RepoDigests 0}}' node:22-bookworm-slim
 # SCRUM-101: digest refreshed 2026-07-14 to latest patched node:22-bookworm-slim.
-FROM node:22-bookworm-slim@sha256:6c74791e557ce11fc957704f6d4fe134a7bc8d6f5ca4403205b2966bd488f6b3
+FROM node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
 
 # Install system dependencies
 # SCRUM-101: apt upgrade added to clear base OS-package CVEs.
@@ -29,7 +29,7 @@ RUN apt-get update && \
 
 # Trivy vulnerability scanner — pinned version with checksum verification (M7 fix)
 # SCRUM-101: 0.69.3 → 0.72.0 (latest; patched Go stdlib).
-ARG TRIVY_VERSION=0.76.2
+ARG TRIVY_VERSION=0.77.0
 # R2-M1: Download Trivy with checksum verification for supply chain integrity
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
