@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/TeamsConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[SSHConfig]] - `inherits` [EXTRACTED]
-- [[SSHHostConfig]] - `inherits` [EXTRACTED]
+- [[GroupConfig]] - `inherits` [EXTRACTED]
+- [[ProjectConfig]] - `inherits` [EXTRACTED]
+- [[TeamsConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

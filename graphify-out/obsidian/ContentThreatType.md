@@ -12,7 +12,7 @@ tags:
 # ContentThreatType
 
 ## Connections
-- [[Enum_15]] - `inherits` [EXTRACTED]
+- [[Enum_12]] - `inherits` [EXTRACTED]
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[Types of content threats detected in memory files.]] - `rationale_for` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]

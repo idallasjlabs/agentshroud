@@ -16,7 +16,7 @@ tags:
 - [[dot-_hash_file()]] - `method` [EXTRACTED]
 - [[dot-_load_baseline()]] - `method` [EXTRACTED]
 - [[dot-_save_baseline()]] - `method` [EXTRACTED]
-- [[dot-check()_2]] - `method` [EXTRACTED]
+- [[dot-check()_3]] - `method` [EXTRACTED]
 - [[dot-format_alert_text()]] - `method` [EXTRACTED]
 - [[dot-reset_baseline()]] - `method` [EXTRACTED]
 - [[Computes and verifies SHA256 hashes of monitored bot config files. At gateway…]] - `rationale_for` [EXTRACTED]

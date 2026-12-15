@@ -1,25 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_pipeline.py"
+community: "test_security_toolchain.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/test_security_toolchainpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_count_denial()]] - `references` [EXTRACTED]
-- [[dot-_p0()]] - `references` [EXTRACTED]
-- [[dot-_record()_1]] - `references` [EXTRACTED]
-- [[dot-_scrub()]] - `references` [EXTRACTED]
-- [[dot-call_tool()]] - `references` [EXTRACTED]
-- [[dot-list_tools()]] - `references` [EXTRACTED]
-- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
-- [[dot-run()_4]] - `references` [EXTRACTED]
-- [[_result()]] - `references` [EXTRACTED]
-- [[_string_leaves()]] - `references` [EXTRACTED]
+- [[calculate_overall_score()]] - `references` [EXTRACTED]
+- [[calculate_tool_score()]] - `references` [EXTRACTED]
+- [[format_report()]] - `references` [EXTRACTED]
+- [[generate_report()]] - `references` [EXTRACTED]
+- [[get_trend()]] - `references` [EXTRACTED]
+- [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

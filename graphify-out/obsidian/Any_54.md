@@ -1,21 +1,34 @@
 ---
 source_file: ""
 type: "code"
-community: "parse_clamscan_output"
+community: "discover_upstream_versions.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_clamscan_output
+  - community/discover_upstream_versionspy
 ---
 
 # Any
 
 ## Connections
-- [[generate_summary()_2]] - `references` [EXTRACTED]
-- [[parse_clamscan_output()]] - `references` [EXTRACTED]
-- [[run_clamscan()_1]] - `references` [EXTRACTED]
-- [[save_report()_1]] - `references` [EXTRACTED]
-- [[scan_bytes()]] - `references` [EXTRACTED]
-- [[update_virus_db()]] - `references` [EXTRACTED]
+- [[dot-dependabot_prs()]] - `references` [EXTRACTED]
+- [[dot-hub_tags()]] - `references` [EXTRACTED]
+- [[_agent_rows()]] - `references` [EXTRACTED]
+- [[_apply_row()]] - `references` [EXTRACTED]
+- [[_arg_rows()]] - `references` [EXTRACTED]
+- [[_conduit_row()]] - `references` [EXTRACTED]
+- [[_digest_for_tag()]] - `references` [EXTRACTED]
+- [[_image_rows()]] - `references` [EXTRACTED]
+- [[_report_rows()]] - `references` [EXTRACTED]
+- [[_retry()]] - `references` [EXTRACTED]
+- [[_row()]] - `references` [EXTRACTED]
+- [[_wazuh_row()]] - `references` [EXTRACTED]
+- [[apply_and_commit()]] - `references` [EXTRACTED]
+- [[apply_inventory()]] - `references` [EXTRACTED]
+- [[build_inventory()]] - `references` [EXTRACTED]
+- [[discover()]] - `references` [EXTRACTED]
+- [[fetch_dockerhub_tags()]] - `references` [EXTRACTED]
+- [[merge_green_dependabot()]] - `references` [EXTRACTED]
+- [[render_markdown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

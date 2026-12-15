@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "test_privilege_separation.py"
+community: "TestReadAccess"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestReadAccess
 ---
 
 # Agent can read its own workspace.
 
 ## Connections
-- [[dot-test_workspace_read_allowed()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_workspace_read_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestReadAccess

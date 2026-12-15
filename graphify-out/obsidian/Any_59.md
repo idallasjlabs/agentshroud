@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/A2APolicyConfig
 ---
 
 # Any
 
 ## Connections
-- [[dot-validate_event()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

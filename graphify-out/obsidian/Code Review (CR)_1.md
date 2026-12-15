@@ -12,9 +12,9 @@ tags:
 # Code Review (CR)
 
 ## Connections
-- [[Purpose_96]] - `contains` [EXTRACTED]
+- [[Purpose_97]] - `contains` [EXTRACTED]
 - [[Related Skills_59]] - `contains` [EXTRACTED]
-- [[Usage_66]] - `contains` [EXTRACTED]
+- [[Usage_65]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crREADME]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 

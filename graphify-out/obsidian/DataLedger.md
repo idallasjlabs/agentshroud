@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "DataLedger"
+community: "load_config"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/load_config
 ---
 
 # DataLedger
 
 ## Connections
-- [[dot-__init__()_215]] - `method` [EXTRACTED]
+- [[dot-__init__()_222]] - `method` [EXTRACTED]
 - [[dot-_hash_content()]] - `method` [EXTRACTED]
 - [[dot-close()_22]] - `method` [EXTRACTED]
 - [[dot-delete_entry()]] - `method` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-enforce_retention()]] - `method` [EXTRACTED]
 - [[dot-get_entry()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_17]] - `method` [EXTRACTED]
+- [[dot-get_stats()_19]] - `method` [EXTRACTED]
 - [[dot-initialize()_3]] - `method` [EXTRACTED]
 - [[dot-ledger()]] - `calls` [EXTRACTED]
 - [[dot-ledger()_1]] - `calls` [EXTRACTED]
@@ -35,8 +35,8 @@ tags:
 - [[TestFullPipelineLatency]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
-- [[client()_10]] - `uses` [INFERRED]
-- [[client()_12]] - `uses` [INFERRED]
+- [[client()_18]] - `uses` [INFERRED]
+- [[client()_19]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[ledger()_2]] - `uses` [INFERRED]
 - [[ledger()_1]] - `uses` [INFERRED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataLedger
+#graphify/code #graphify/EXTRACTED #community/load_config

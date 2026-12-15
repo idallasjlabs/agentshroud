@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestPrivilegeEscalation"
+community: "TrustManager"
 location: "L527"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPrivilegeEscalation
+  - community/TrustManager
 ---
 
 # A single violation should meaningfully impact trust.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_violation_drops_trust_significantly()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPrivilegeEscalation
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

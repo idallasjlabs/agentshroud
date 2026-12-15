@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "StatusResponse"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StatusResponse
+  - community/ApprovalRequest
 ---
 
 # AuthRequired
 
 ## Connections
-- [[health_check_detail()]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StatusResponse
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

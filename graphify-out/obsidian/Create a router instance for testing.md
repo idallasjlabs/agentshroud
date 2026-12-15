@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "AgentTarget"
+community: "test_router.py"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/test_routerpy
 ---
 
 # Create a router instance for testing
 
 ## Connections
-- [[router()_1]] - `rationale_for` [EXTRACTED]
+- [[router()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/test_routerpy

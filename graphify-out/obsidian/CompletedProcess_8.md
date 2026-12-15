@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_deployment_mode.py"
+community: "_bash"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_deployment_modepy
+  - community/_bash
 ---
 
 # CompletedProcess
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_bash()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_deployment_modepy
+#graphify/code #graphify/EXTRACTED #community/_bash

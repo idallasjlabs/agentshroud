@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "SecurityPipeline"
+community: "MiddlewareManager"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/MiddlewareManager
 ---
 
 # Add content to the protected registry. Args: name: Identifier for this content…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-add_protected_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

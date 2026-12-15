@@ -1,21 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/EdgeStore
 ---
 
 # BaseModel
 
 ## Connections
-- [[ConfigUpdate]] - `inherits` [EXTRACTED]
-- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
-- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
-- [[KillSwitchAction]] - `inherits` [EXTRACTED]
-- [[ModeRequest]] - `inherits` [EXTRACTED]
-- [[UpdateRequest]] - `inherits` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `inherits` [EXTRACTED]
+- [[AuditExportConfig_1]] - `inherits` [EXTRACTED]
+- [[ChannelsConfig]] - `inherits` [EXTRACTED]
+- [[GatewayConfig]] - `inherits` [EXTRACTED]
+- [[LedgerConfig]] - `inherits` [EXTRACTED]
+- [[PIIConfig]] - `inherits` [EXTRACTED]
+- [[RouterConfig]] - `inherits` [EXTRACTED]
+- [[SecurityConfig_4]] - `inherits` [EXTRACTED]
+- [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
+- [[ToolRiskConfig]] - `inherits` [EXTRACTED]
+- [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

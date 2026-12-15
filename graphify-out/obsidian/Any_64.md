@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SecurityPipeline"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/test_soc_realtime_coveragepy
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_177]] - `references` [EXTRACTED]
-- [[dot-get_protection_stats()]] - `references` [EXTRACTED]
+- [[dot-_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

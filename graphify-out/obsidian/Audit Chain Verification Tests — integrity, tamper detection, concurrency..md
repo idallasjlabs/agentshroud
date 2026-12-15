@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "rationale"
-community: "DataLedger"
+community: "load_config"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/load_config
 ---
 
 # Audit Chain Verification Tests — integrity, tamper detection, concurrency.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_audit_chain.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DataLedger
+#graphify/rationale #graphify/EXTRACTED #community/load_config

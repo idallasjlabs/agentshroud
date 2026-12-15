@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Contributing to AgentShroud™]] - `contains` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[SECURITY_1]] - `references` [EXTRACTED]
-- [[TRADEMARK_1]] - `references` [EXTRACTED]
+- [[SECURITY]] - `references` [EXTRACTED]
+- [[TRADEMARK]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/READMEmd

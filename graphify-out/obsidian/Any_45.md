@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeOAuthService"
+community: "test_voice_gateway.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/test_voice_gatewaypy
 ---
 
 # Any
 
 ## Connections
-- [[_methods()]] - `references` [EXTRACTED]
+- [[_get_pipeline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

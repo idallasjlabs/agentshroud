@@ -1,32 +1,32 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "ApprovalQueueConfig"
+community: "ApprovalRequest"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalQueueConfig
+  - community/ApprovalRequest
 ---
 
 # ApprovalQueue
 
 ## Connections
-- [[dot-__init__()_17]] - `method` [EXTRACTED]
+- [[dot-__init__()_195]] - `method` [EXTRACTED]
 - [[dot-_append_audit_event()]] - `method` [EXTRACTED]
 - [[dot-_expire_stale()]] - `method` [EXTRACTED]
 - [[dot-_load_pending_store()]] - `method` [EXTRACTED]
 - [[dot-_persist_pending_store()]] - `method` [EXTRACTED]
-- [[dot-broadcast()]] - `method` [EXTRACTED]
+- [[dot-broadcast()_1]] - `method` [EXTRACTED]
 - [[dot-cleanup_decided()]] - `method` [EXTRACTED]
-- [[dot-connect()]] - `method` [EXTRACTED]
-- [[dot-decide()]] - `method` [EXTRACTED]
+- [[dot-connect()_2]] - `method` [EXTRACTED]
+- [[dot-decide()_1]] - `method` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-disconnect()]] - `method` [EXTRACTED]
+- [[dot-disconnect()_1]] - `method` [EXTRACTED]
 - [[dot-get_item()_2]] - `method` [EXTRACTED]
-- [[dot-get_pending()]] - `method` [EXTRACTED]
+- [[dot-get_pending()_1]] - `method` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `method` [EXTRACTED]
+- [[dot-submit()_1]] - `method` [EXTRACTED]
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[ApprovalQueueItem]] - `uses` [INFERRED]
 - [[ApprovalRequest]] - `uses` [INFERRED]
@@ -38,8 +38,8 @@ tags:
 - [[_submit_high_risk()]] - `uses` [INFERRED]
 - [[approval_queue()_1]] - `uses` [INFERRED]
 - [[approval_queue()]] - `uses` [INFERRED]
-- [[client()_10]] - `uses` [INFERRED]
-- [[client()_12]] - `uses` [INFERRED]
+- [[client()_18]] - `uses` [INFERRED]
+- [[client()_19]] - `uses` [INFERRED]
 - [[queue()]] - `uses` [INFERRED]
 - [[queue.py]] - `contains` [EXTRACTED]
 - [[run()_5]] - `calls` [INFERRED]
@@ -54,4 +54,4 @@ tags:
 - [[test_store_persists_submit_and_decision()]] - `uses` [INFERRED]
 - [[test_store_restores_items_on_init()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

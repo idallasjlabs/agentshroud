@@ -12,8 +12,8 @@ tags:
 # AuditExportConfig
 
 ## Connections
-- [[dot-__init__()_45]] - `references` [EXTRACTED]
-- [[dot-__init__()_44]] - `method` [EXTRACTED]
+- [[dot-__init__()_47]] - `references` [EXTRACTED]
+- [[dot-__init__()_46]] - `method` [EXTRACTED]
 - [[dot-_default_jsonld_context()]] - `method` [EXTRACTED]
 - [[dot-export_config()]] - `calls` [EXTRACTED]
 - [[Configuration for audit export functionality.]] - `rationale_for` [EXTRACTED]

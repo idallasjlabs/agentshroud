@@ -12,9 +12,9 @@ tags:
 # Data Validation (DATA-VAL)
 
 ## Connections
-- [[Purpose_98]] - `contains` [EXTRACTED]
+- [[Purpose_99]] - `contains` [EXTRACTED]
 - [[Related Skills_61]] - `contains` [EXTRACTED]
-- [[Usage_68]] - `contains` [EXTRACTED]
+- [[Usage_67]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-dataREADME]] - `contains` [EXTRACTED]
 

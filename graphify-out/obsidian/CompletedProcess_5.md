@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_docker_overload_guards.py"
+community: "test_agent_cve_registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/test_agent_cve_registrypy
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_bash()]] - `references` [EXTRACTED]
+- [[_run_triage()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy

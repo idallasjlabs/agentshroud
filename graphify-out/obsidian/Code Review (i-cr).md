@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Project Management (SKILL)]] - `references` [EXTRACTED]
-- [[Purpose_130]] - `contains` [EXTRACTED]
+- [[Purpose_131]] - `contains` [EXTRACTED]
 - [[Related Skills_113]] - `contains` [EXTRACTED]
 - [[Usage_125]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]

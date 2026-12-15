@@ -1,24 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/ApprovalRequest
 ---
 
 # Any
 
 ## Connections
-- [[_Override]] - `references` [EXTRACTED]
-- [[_compose()]] - `references` [EXTRACTED]
-- [[_environment()]] - `references` [EXTRACTED]
-- [[_load()_1]] - `references` [EXTRACTED]
-- [[_merge()]] - `references` [EXTRACTED]
-- [[_networks()]] - `references` [EXTRACTED]
-- [[_published()]] - `references` [EXTRACTED]
-- [[_strip()]] - `references` [EXTRACTED]
-- [[_subnets()]] - `references` [EXTRACTED]
+- [[dot-_append_audit_event()]] - `references` [EXTRACTED]
+- [[dot-broadcast()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

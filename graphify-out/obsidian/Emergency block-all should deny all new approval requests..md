@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "TestEgressApprovalQueue"
+community: "asyncio"
 location: "L325"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEgressApprovalQueue
+  - community/asyncio
 ---
 
 # Emergency block-all should deny all new approval requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_emergency_block_all_denies_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

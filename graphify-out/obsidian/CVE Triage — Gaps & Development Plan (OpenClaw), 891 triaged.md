@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/cve-triage-gaps.md"
 type: "document"
-community: "upgrade-2026-09-21.md"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/triage-cve-mitigationspy
 ---
 
 # CVE Triage — Gaps & Development Plan (OpenClaw), 891 triaged
@@ -17,4 +17,4 @@ tags:
 - [[triage-cve-mitigations.py]] - `shares_data_with` [EXTRACTED]
 - [[upgrade-2026-09-22]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/document #graphify/EXTRACTED #community/triage-cve-mitigationspy

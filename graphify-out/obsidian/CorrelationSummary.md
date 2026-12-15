@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/soc_correlation.py"
 type: "code"
-community: "soc_correlation.py"
+community: "soc/router.py"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/soc/routerpy
 ---
 
 # CorrelationSummary
 
 ## Connections
-- [[dot-to_dict()_4]] - `method` [EXTRACTED]
+- [[dot-to_dict()_12]] - `method` [EXTRACTED]
 - [[build_correlation_summary()]] - `calls` [EXTRACTED]
 - [[soc_correlation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

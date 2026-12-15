@@ -12,8 +12,8 @@ tags:
 # ApprovalHardeningConfig
 
 ## Connections
-- [[dot-__init__()_206]] - `calls` [EXTRACTED]
-- [[dot-__init__()_5]] - `references` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_9]] - `references` [EXTRACTED]
 - [[dot-config()_1]] - `calls` [EXTRACTED]
 - [[dot-test_cooldown_disabled_when_feature_disabled()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()]] - `calls` [EXTRACTED]

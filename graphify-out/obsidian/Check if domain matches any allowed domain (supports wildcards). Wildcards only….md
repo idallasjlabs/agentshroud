@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "EgressFilterConfig"
+community: "EgressPolicy"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/EgressPolicy
 ---
 
 # Check if domain matches any allowed domain (supports wildcards). Wildcards only…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-matches_domain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/rationale #graphify/EXTRACTED #community/EgressPolicy

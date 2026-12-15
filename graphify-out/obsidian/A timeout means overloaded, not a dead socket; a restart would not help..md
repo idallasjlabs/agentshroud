@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "rationale"
 community: "test_docker_overload_guards.py"
-location: "L221"
+location: "L229"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

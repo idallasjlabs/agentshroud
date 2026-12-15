@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "run_canary"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_5]] - `references` [EXTRACTED]
+- [[dot-broadcast()]] - `references` [EXTRACTED]
+- [[dot-submit_tool_request()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_canary
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

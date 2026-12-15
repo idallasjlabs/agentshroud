@@ -1,21 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "Any"
+community: "ContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/ContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_52]] - `references` [EXTRACTED]
-- [[dot-analyze_tool_call()]] - `references` [EXTRACTED]
-- [[dot-get_global_stats()]] - `references` [EXTRACTED]
-- [[dot-get_session_stats()]] - `references` [EXTRACTED]
-- [[dot-sanitize_tool_params()]] - `references` [EXTRACTED]
-- [[dot-score_reversibility()]] - `references` [EXTRACTED]
+- [[dot-inspect()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/ContainerEngine

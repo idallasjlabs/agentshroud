@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # BotIncidentSeverity
@@ -25,8 +25,8 @@ tags:
 - [[TestIncidentAudit]] - `uses` [INFERRED]
 - [[TestIncidentPropagation]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports` [EXTRACTED]
+- [[pipeline.py]] - `imports` [EXTRACTED]
 - [[policy()]] - `uses` [INFERRED]
 - [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

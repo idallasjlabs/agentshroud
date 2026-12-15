@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "PermissionCheck"
+community: "MCPPermissionManager"
 location: "L568"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/MCPPermissionManager
 ---
 
 # Check and update rate limits for a tool call. Returns allowed=True and…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-check_rate_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PermissionCheck
+#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager
