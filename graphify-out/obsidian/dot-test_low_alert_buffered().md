@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "test_security_audit.py"
+community: "AlertDispatcher"
 location: "L894"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/AlertDispatcher
 ---
 
 # .test_low_alert_buffered()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_make_dispatcher()]] - `calls` [EXTRACTED]
 - [[TestAlertDispatcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

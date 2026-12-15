@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "MiddlewareManager"
+community: "ApprovalRequest"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/ApprovalRequest
 ---
 
 # .test_middleware_set_config_missing()
@@ -17,4 +17,4 @@ tags:
 - [[Test middleware configuration with missing tool_result_pii config]] - `rationale_for` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

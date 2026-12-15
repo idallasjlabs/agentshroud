@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_send()_6]] - `contains` [EXTRACTED]
 - [[fake_send()_14]] - `indirect_call` [INFERRED]
 

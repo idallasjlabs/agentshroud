@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "TestInboundPIIOwnerExemption"
+community: "lifespan.py"
 location: "L754"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInboundPIIOwnerExemption
+  - community/lifespanpy
 ---
 
 # .test_owner_inbound_query_not_pii_redacted()
@@ -17,4 +17,4 @@ tags:
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPIIOwnerExemption]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInboundPIIOwnerExemption
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

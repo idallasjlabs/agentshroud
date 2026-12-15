@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "AsyncMock"
+community: "_audit_entry"
 location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/_audit_entry
 ---
 
 # .test_none_store_returns_empty()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCollectRecentEvents]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/_audit_entry

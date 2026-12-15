@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Endpoint returns 401 without auth override._1]] - `rationale_for` [EXTRACTED]
 - [[TestOpProxyEndpoint]] - `method` [EXTRACTED]
-- [[auth_dep()_3]] - `indirect_call` [INFERRED]
+- [[auth_dep()_2]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

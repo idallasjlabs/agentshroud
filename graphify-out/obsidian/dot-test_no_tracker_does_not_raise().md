@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "_make_proxy"
+community: "AsyncMock"
 location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/AsyncMock
 ---
 
 # .test_no_tracker_does_not_raise()
 
 ## Connections
 - [[TestHandleEvent]] - `method` [EXTRACTED]
-- [[asyncio_56]] - `references` [EXTRACTED]
+- [[asyncio_57]] - `references` [EXTRACTED]
 - [[handle_event is a no-op and does not raise when tracker is None.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

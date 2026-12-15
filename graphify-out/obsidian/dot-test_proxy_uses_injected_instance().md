@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "PassthroughPipeline"
 location: "L590"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/PassthroughPipeline
 ---
 
 # .test_proxy_uses_injected_instance()
@@ -16,4 +16,4 @@ tags:
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[TestTelegramProxyInjection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline

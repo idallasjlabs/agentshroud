@@ -12,10 +12,10 @@ tags:
 # .test_proxy_request_tracks_getupdates_stats_for_dropped_message()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_forward()_1]] - `contains` [EXTRACTED]
 - [[fake_forward()_2]] - `indirect_call` [INFERRED]
 - [[proxy_request should track dropped updates (e.g. collaborator blocked command).]] - `rationale_for` [EXTRACTED]

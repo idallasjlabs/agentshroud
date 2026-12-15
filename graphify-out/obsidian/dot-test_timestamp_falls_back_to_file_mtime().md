@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestTrivySummary"
+community: "test_scanner_integration_coverage.py"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTrivySummary
+  - community/test_scanner_integration_coveragepy
 ---
 
 # .test_timestamp_falls_back_to_file_mtime()
@@ -15,4 +15,4 @@ tags:
 - [[TestTrivySummary]] - `method` [EXTRACTED]
 - [[_w()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTrivySummary
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

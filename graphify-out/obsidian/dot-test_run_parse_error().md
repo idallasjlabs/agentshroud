@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "run_trivy_scan"
+community: "parse_trivy_output"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_trivy_scan
+  - community/parse_trivy_output
 ---
 
 # .test_run_parse_error()
 
 ## Connections
 - [[TestTrivyRun]] - `method` [EXTRACTED]
-- [[patch_6]] - `references` [EXTRACTED]
+- [[patch_4]] - `references` [EXTRACTED]
 - [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_trivy_scan
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

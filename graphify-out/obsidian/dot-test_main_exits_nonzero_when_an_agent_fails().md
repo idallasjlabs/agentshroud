@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestFailsLoudly]] - `method` [EXTRACTED]
-- [[_boom()_3]] - `contains` [EXTRACTED]
-- [[_boom()_4]] - `indirect_call` [INFERRED]
+- [[_boom()_4]] - `contains` [EXTRACTED]
+- [[_boom()_5]] - `indirect_call` [INFERRED]
 - [[_sync()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestFailsLoudly

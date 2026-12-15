@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestRunUpstreamCveCheck]] - `method` [EXTRACTED]
-- [[_fake_send()_18]] - `contains` [EXTRACTED]
+- [[_fake_send()_16]] - `contains` [EXTRACTED]
 - [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[asyncio_62]] - `references` [EXTRACTED]
 

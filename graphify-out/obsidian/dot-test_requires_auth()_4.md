@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Endpoint returns 401 without auth override._2]] - `rationale_for` [EXTRACTED]
 - [[TestEmailSend]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestEmailSend

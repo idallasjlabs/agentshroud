@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "._run_proxy"
+community: ".test_short_text_passes_through_unchanged"
 location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_proxy
+  - community/test_short_text_passes_through_unchanged
 ---
 
 # .test_short_text_passes_through_unchanged()
@@ -20,4 +20,4 @@ tags:
 - [[asyncio_62]] - `references` [EXTRACTED]
 - [[read()_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_proxy
+#graphify/code #graphify/EXTRACTED #community/test_short_text_passes_through_unchanged

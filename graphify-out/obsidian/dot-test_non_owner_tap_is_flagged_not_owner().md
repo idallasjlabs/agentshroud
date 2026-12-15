@@ -12,7 +12,7 @@ tags:
 # .test_non_owner_tap_is_flagged_not_owner()
 
 ## Connections
-- [[dot-_run()_2]] - `calls` [EXTRACTED]
+- [[dot-_run()_3]] - `calls` [EXTRACTED]
 - [[TestTelegramDispatch]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTelegramDispatch
