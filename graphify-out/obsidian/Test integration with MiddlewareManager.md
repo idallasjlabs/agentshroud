@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "RedactionResult"
+community: "ApprovalRequest"
 location: "L265"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RedactionResult
+  - community/ApprovalRequest
 ---
 
 # Test integration with MiddlewareManager
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMiddlewareIntegration]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RedactionResult
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

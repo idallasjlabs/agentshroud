@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "rationale"
-community: ".verify_killswitch"
+community: "Any"
 location: "L374"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/verify_killswitch
+  - community/Any
 ---
 
 # Test if Docker is available.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_test_docker_available()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/verify_killswitch
+#graphify/rationale #graphify/EXTRACTED #community/Any

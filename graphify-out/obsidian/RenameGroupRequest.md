@@ -12,7 +12,7 @@ tags:
 # RenameGroupRequest
 
 ## Connections
-- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[rename_group()]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # Role
 
 ## Connections
-- [[dot-__init__()_179]] - `references` [EXTRACTED]
+- [[dot-__init__()_182]] - `references` [EXTRACTED]
 - [[dot-_build_permission_matrix()]] - `references` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `references` [EXTRACTED]
 - [[dot-audit_privilege_change()]] - `references` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-is_privilege_escalation()]] - `references` [EXTRACTED]
 - [[dot-set_user_role()]] - `references` [EXTRACTED]
 - [[dot-set_user_role()_1]] - `references` [EXTRACTED]
-- [[Enum_29]] - `inherits` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[FakeCaller]] - `uses` [INFERRED]
 - [[FakeCaller_1]] - `uses` [INFERRED]
 - [[RBACManager]] - `uses` [INFERRED]
@@ -55,7 +55,7 @@ tags:
 - [[set_user_role()_1]] - `uses` [INFERRED]
 - [[socauth.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_16]] - `inherits` [EXTRACTED]
+- [[str_17]] - `inherits` [EXTRACTED]
 - [[test_e2e.py]] - `imports` [EXTRACTED]
 - [[test_forward_pii_sanitized_and_ledger_entry()]] - `uses` [INFERRED]
 - [[test_privacy_policy.py]] - `imports` [EXTRACTED]

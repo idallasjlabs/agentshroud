@@ -12,7 +12,7 @@ tags:
 # SecureBrowser
 
 ## Connections
-- [[dot-__init__()_34]] - `method` [EXTRACTED]
+- [[dot-__init__()_40]] - `method` [EXTRACTED]
 - [[dot-_classify_risk()_3]] - `method` [EXTRACTED]
 - [[dot-_domain_matches()_3]] - `method` [EXTRACTED]
 - [[dot-_init_browser()_3]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-_take_screenshot()_3]] - `method` [EXTRACTED]
 - [[dot-_validate_url()_3]] - `method` [EXTRACTED]
 - [[dot-click()_3]] - `method` [EXTRACTED]
-- [[dot-close()_6]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `method` [EXTRACTED]
 - [[dot-extract()_3]] - `method` [EXTRACTED]
 - [[dot-fill_field()_3]] - `method` [EXTRACTED]
 - [[dot-get_audit_log()_3]] - `method` [EXTRACTED]

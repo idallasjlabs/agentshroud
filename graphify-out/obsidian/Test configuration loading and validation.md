@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "lifespan.py"
+community: "load_config"
 location: "L422"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # Test configuration loading and validation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConfigurationLoading]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/load_config

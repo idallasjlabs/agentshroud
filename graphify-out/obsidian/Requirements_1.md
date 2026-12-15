@@ -1,17 +1,17 @@
 ---
-source_file: "firmware/voice-terminal/components/lvgl_kawaii_face/README.md"
+source_file: ".llm_settings/git-hooks/README.md"
 type: "document"
-community: "LVGL KAWAII FACE"
-location: "L120"
+community: "Git Hooks for Secret Protection"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LVGL_KAWAII_FACE
+  - community/Git_Hooks_for_Secret_Protection
 ---
 
 # Requirements
 
 ## Connections
-- [[LVGL KAWAII FACE]] - `contains` [EXTRACTED]
+- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LVGL_KAWAII_FACE
+#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection

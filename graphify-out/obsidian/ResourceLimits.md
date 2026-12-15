@@ -12,8 +12,8 @@ tags:
 # ResourceLimits
 
 ## Connections
-- [[dot-__init__()_186]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
+- [[dot-__init__()_49]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_12]] - `calls` [EXTRACTED]
 - [[dot-test_cpu_limit_check()]] - `calls` [EXTRACTED]
 - [[dot-test_disk_write_limit()]] - `calls` [EXTRACTED]
 - [[dot-test_memory_limit_check()]] - `calls` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[TestResourceGuardWiring]] - `uses` [INFERRED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
 - [[deep_security_test()]] - `uses` [INFERRED]
-- [[guard()_4]] - `uses` [INFERRED]
+- [[guard()]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[resource_guard.py]] - `contains` [EXTRACTED]
 - [[setup_resource_guard()]] - `references` [EXTRACTED]

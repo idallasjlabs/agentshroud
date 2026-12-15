@@ -15,6 +15,6 @@ tags:
 - [[dot-agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
 - [[Purpose_189]] - `contains` [EXTRACTED]
 - [[Related Skills_128]] - `contains` [EXTRACTED]
-- [[Usage_142]] - `contains` [EXTRACTED]
+- [[Usage_141]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti

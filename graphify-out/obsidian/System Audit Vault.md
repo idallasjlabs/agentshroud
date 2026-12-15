@@ -12,9 +12,9 @@ tags:
 # System Audit Vault
 
 ## Connections
-- [[Purpose_64]] - `contains` [EXTRACTED]
+- [[Purpose_66]] - `contains` [EXTRACTED]
 - [[Related Skills_28]] - `contains` [EXTRACTED]
-- [[Usage_36]] - `contains` [EXTRACTED]
+- [[Usage_34]] - `contains` [EXTRACTED]
 - [[savREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/System_Audit_Vault

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "RuntimeConfig"
+community: "api.py"
 location: "L382"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/apipy
 ---
 
 # Stop a specific service container.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[stop_service()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/rationale #graphify/EXTRACTED #community/apipy

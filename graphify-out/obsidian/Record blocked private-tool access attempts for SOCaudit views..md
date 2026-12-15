@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "PermissionCheck"
+community: "MCPPermissionManager"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/MCPPermissionManager
 ---
 
 # Record blocked private-tool access attempts for SOC/audit views.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_record_private_access_attempt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PermissionCheck
+#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager

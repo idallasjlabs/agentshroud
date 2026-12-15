@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_README.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "3. AWS MCP Server (awslabs.aws-api-mcp-server)"
-location: "L258"
+community: "httpx"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3_AWS_MCP_Server_awslabsaws-api-mcp-server
+  - community/httpx
 ---
 
 # Security Note
 
 ## Connections
-- [[3. AWS MCP Server (awslabs.aws-api-mcp-server)]] - `contains` [EXTRACTED]
+- [[httpx]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3_AWS_MCP_Server_awslabsaws-api-mcp-server
+#graphify/document #graphify/EXTRACTED #community/httpx

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Purpose_166]] - `contains` [EXTRACTED]
 - [[Related Skills_125]] - `contains` [EXTRACTED]
-- [[Usage_138]] - `contains` [EXTRACTED]
+- [[Usage_137]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 - [[hermesskillsi-secREADME]] - `contains` [EXTRACTED]
 

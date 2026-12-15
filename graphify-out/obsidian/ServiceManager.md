@@ -12,7 +12,7 @@ tags:
 # ServiceManager
 
 ## Connections
-- [[dot-__init__()_45]] - `method` [EXTRACTED]
+- [[dot-__init__()_53]] - `method` [EXTRACTED]
 - [[dot-_describe_service()]] - `method` [EXTRACTED]
 - [[dot-_get_engine()]] - `method` [EXTRACTED]
 - [[dot-_logs_via_socket()]] - `method` [EXTRACTED]
@@ -78,7 +78,7 @@ tags:
 - [[stop_service()_2]] - `uses` [INFERRED]
 - [[test_soc_services.py]] - `imports` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
-- [[update_service()_1]] - `uses` [INFERRED]
+- [[update_service()]] - `uses` [INFERRED]
 - [[upgrade_hermes()]] - `uses` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

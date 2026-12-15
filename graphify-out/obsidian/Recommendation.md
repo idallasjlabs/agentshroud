@@ -17,7 +17,7 @@ tags:
 - [[TestAggregation]] - `uses` [INFERRED]
 - [[TestCleanSkill]] - `uses` [INFERRED]
 - [[What the caller should do with the scanned skill.]] - `rationale_for` [EXTRACTED]
-- [[main()_24]] - `uses` [INFERRED]
+- [[main()_30]] - `uses` [INFERRED]
 - [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]

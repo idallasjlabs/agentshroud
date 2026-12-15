@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-2026-02-24.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "1. Accomplishments This Phase"
-location: "L228"
+community: "Added"
+location: "L326"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_Accomplishments_This_Phase
+  - community/Added
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Phase Review — 2026-02-24]] - `contains` [EXTRACTED]
+- [[1.3.0 Reliability (2026-07-21)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase
+#graphify/document #graphify/EXTRACTED #community/Added

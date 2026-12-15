@@ -12,9 +12,9 @@ tags:
 # System Audit Documentation
 
 ## Connections
-- [[Purpose_85]] - `contains` [EXTRACTED]
+- [[Purpose_87]] - `contains` [EXTRACTED]
 - [[Related Skills_49]] - `contains` [EXTRACTED]
-- [[Usage_57]] - `contains` [EXTRACTED]
+- [[Usage_55]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 - [[hermesskillsi-sadREADME]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "rationale"
-community: "lifespan.py"
+community: "load_config"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # Test that load_config() populates bots — from YAML or backward-compat default.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_load_config_has_bots()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/load_config

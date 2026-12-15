@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # SQLite-backed persistence for approval queue items.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalStore]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/EdgeStore

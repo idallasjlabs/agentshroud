@@ -1,17 +1,19 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "[0.9.0] — feat/v0.9.0-soc-team-collab — \"Sentinel\" (2026-03-18)"
-location: "L775"
+community: "Telegram & Gmail Integration Guide"
+location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Summary
 
 ## Connections
-- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - `contains` [EXTRACTED]
+- [[Current Status_10]] - `contains` [EXTRACTED]
+- [[Quick Start Commands]] - `contains` [EXTRACTED]
+- [[Telegram & Gmail Integration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
+#graphify/document #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "rationale"
-community: "web_proxy.py"
+community: ".__init__"
 location: "L196"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/__init__
 ---
 
 # Return True if the IP address is in a private / loopback range.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_is_private_ip()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/web_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/__init__

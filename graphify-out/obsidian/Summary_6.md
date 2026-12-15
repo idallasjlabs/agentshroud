@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Changed"
-location: "L661"
+community: "Architecture Overview"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changed
+  - community/Architecture_Overview
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
+- [[Architecture Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changed
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overview

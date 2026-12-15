@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "SessionManager"
+community: "deep_security_test"
 location: "L378"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/deep_security_test
 ---
 
 # Test authentication and authorization enforcement.
 
 ## Connections
-- [[TestAuth]] - `rationale_for` [EXTRACTED]
+- [[TestAuth_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SessionManager
+#graphify/rationale #graphify/EXTRACTED #community/deep_security_test

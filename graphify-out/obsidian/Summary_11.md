@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "scripts/cve-registry-manual-review.md"
 type: "document"
-community: "[1.1.1] — fix/guard-wiring-and-ops-hardening (2026-06-10)"
-location: "L611"
+community: "CVE Registry — Manual Review List"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/111__fix/guard-wiring-and-ops-hardening_2026-06-10
+  - community/CVE_Registry__Manual_Review_List
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
+- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/111__fix/guard-wiring-and-ops-hardening_2026-06-10
+#graphify/document #graphify/EXTRACTED #community/CVE_Registry__Manual_Review_List

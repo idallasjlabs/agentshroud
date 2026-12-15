@@ -12,9 +12,9 @@ tags:
 # System Audit Documentation
 
 ## Connections
-- [[Purpose_63]] - `contains` [EXTRACTED]
+- [[Purpose_65]] - `contains` [EXTRACTED]
 - [[Related Skills_27]] - `contains` [EXTRACTED]
-- [[Usage_35]] - `contains` [EXTRACTED]
+- [[Usage_33]] - `contains` [EXTRACTED]
 - [[sadREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation

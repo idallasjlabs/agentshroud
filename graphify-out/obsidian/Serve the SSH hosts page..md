@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "get"
+community: "management.py"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get
+  - community/managementpy
 ---
 
 # Serve the SSH hosts page.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ssh()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

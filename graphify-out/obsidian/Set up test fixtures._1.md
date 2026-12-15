@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "CanaryConfig"
-location: "L21"
+community: "TestWebProxySecurityIntegration"
+location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_6]] - `rationale_for` [EXTRACTED]
+- [[dot-setUp()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

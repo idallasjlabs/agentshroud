@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "TestInboundPIIOwnerExemption"
+community: "lifespan.py"
 location: "L725"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestInboundPIIOwnerExemption
+  - community/lifespanpy
 ---
 
 # Step 2 PII sanitisation must be skipped for the authenticated owner. Non-owner…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestInboundPIIOwnerExemption]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestInboundPIIOwnerExemption
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

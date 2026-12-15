@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[dot-agentsskillsi-secREADME]] - `contains` [EXTRACTED]
-- [[Purpose_16]] - `contains` [EXTRACTED]
+- [[Purpose_15]] - `contains` [EXTRACTED]
 - [[Related Skills]] - `contains` [EXTRACTED]
 - [[Usage_2]] - `contains` [EXTRACTED]
 - [[hermesagentsi-security-reviewer]] - `contains` [EXTRACTED]

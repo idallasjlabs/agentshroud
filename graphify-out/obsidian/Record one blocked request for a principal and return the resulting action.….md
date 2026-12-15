@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: ".escalate_to"
+community: "LockdownLevel"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/escalate_to
+  - community/LockdownLevel
 ---
 
 # Record one blocked request for a principal and return the resulting action.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-record_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/escalate_to
+#graphify/rationale #graphify/EXTRACTED #community/LockdownLevel

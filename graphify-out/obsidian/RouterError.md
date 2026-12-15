@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-resolve_target()]] - `calls` [EXTRACTED]
-- [[Exception_10]] - `inherits` [EXTRACTED]
+- [[Exception_9]] - `inherits` [EXTRACTED]
 - [[Raised when no valid routing target found]] - `rationale_for` [EXTRACTED]
 - [[ingest_apirouter.py]] - `contains` [EXTRACTED]
 

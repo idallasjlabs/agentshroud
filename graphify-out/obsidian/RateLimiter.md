@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "test_dashboard.py"
+community: "RateLimiter"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/RateLimiter
 ---
 
 # RateLimiter
 
 ## Connections
-- [[dot-__init__()_176]] - `calls` [EXTRACTED]
-- [[dot-__init__()_59]] - `method` [EXTRACTED]
+- [[dot-__init__()_179]] - `calls` [EXTRACTED]
+- [[dot-__init__()_52]] - `method` [EXTRACTED]
 - [[dot-check()_1]] - `method` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `calls` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - `calls` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[test_security.py]] - `imports` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

@@ -12,7 +12,7 @@ tags:
 # SCLClient
 
 ## Connections
-- [[dot-__init__()_115]] - `method` [EXTRACTED]
+- [[dot-__init__()_126]] - `method` [EXTRACTED]
 - [[dot-_request()]] - `method` [EXTRACTED]
 - [[dot-add_collaborator()]] - `method` [EXTRACTED]
 - [[dot-add_group_member()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-edge_status()]] - `method` [EXTRACTED]
 - [[dot-edge_unkill()]] - `method` [EXTRACTED]
 - [[dot-freeze()]] - `method` [EXTRACTED]
-- [[dot-get()_1]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-get_correlation()]] - `method` [EXTRACTED]
 - [[dot-get_egress_pending()]] - `method` [EXTRACTED]
 - [[dot-get_events()_1]] - `method` [EXTRACTED]
@@ -76,7 +76,7 @@ tags:
 - [[get_services()]] - `uses` [INFERRED]
 - [[get_users()]] - `uses` [INFERRED]
 - [[restart_service()_1]] - `uses` [INFERRED]
-- [[scan()_3]] - `uses` [INFERRED]
+- [[scan()_4]] - `uses` [INFERRED]
 - [[set_mode()_1]] - `uses` [INFERRED]
 - [[stop_service()_1]] - `uses` [INFERRED]
 - [[tail()_1]] - `uses` [INFERRED]

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Architecture Overview"
-location: "L10"
+community: "MCP / OAuth Environment Configuration Guide"
+location: "L559"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overview
+  - community/MCP_/_OAuth_Environment_Configuration_Guide
 ---
 
 # Summary
 
 ## Connections
-- [[Architecture Overview]] - `contains` [EXTRACTED]
+- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overview
+#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

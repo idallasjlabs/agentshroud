@@ -18,8 +18,8 @@ tags:
 - [[Purpose_190]] - `contains` [EXTRACTED]
 - [[Related Skills_128]] - `contains` [EXTRACTED]
 - [[Related Skills_129]] - `contains` [EXTRACTED]
+- [[Usage_141]] - `contains` [EXTRACTED]
 - [[Usage_142]] - `contains` [EXTRACTED]
-- [[Usage_143]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti
