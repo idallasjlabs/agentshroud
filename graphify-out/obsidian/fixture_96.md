@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_resource_guard_limits.py"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_resource_guard_limitspy
+  - community/test_dashboard_endpointspy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_4]] - `references` [EXTRACTED]
+- [[auth_headers()]] - `references` [EXTRACTED]
+- [[client()_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

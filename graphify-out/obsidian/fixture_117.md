@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_build_image_targets"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_build_image_targets
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[dot-_no_docker()_1]] - `references` [EXTRACTED]
-- [[dot-_no_docker()]] - `references` [EXTRACTED]
-- [[_isolated_alert_state()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_build_image_targets
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

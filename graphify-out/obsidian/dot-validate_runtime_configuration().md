@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "NetworkValidator"
+community: "NetworkSecurityFinding"
 location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/NetworkSecurityFinding
 ---
 
 # .validate_runtime_configuration()
@@ -17,4 +17,4 @@ tags:
 - [[NetworkValidator]] - `method` [EXTRACTED]
 - [[Validate runtime network configuration using Docker API.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/NetworkSecurityFinding

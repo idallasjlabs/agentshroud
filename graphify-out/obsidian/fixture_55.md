@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestEgressTelegramNotify"
+community: "test_collaborator_tracker.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTelegramNotify
+  - community/test_collaborator_trackerpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-notifier()]] - `references` [EXTRACTED]
+- [[log_file()]] - `references` [EXTRACTED]
+- [[tracker()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy

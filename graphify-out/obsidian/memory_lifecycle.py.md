@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ContentThreat]] - `contains` [EXTRACTED]
 - [[ContentThreatType]] - `contains` [EXTRACTED]
-- [[Enum_15]] - `imports_from` [EXTRACTED]
+- [[Enum_12]] - `imports_from` [EXTRACTED]
 - [[MemoryLifecycleConfig]] - `imports` [EXTRACTED]
 - [[MemoryLifecycleManager]] - `contains` [EXTRACTED]
 - [[RetentionAction]] - `contains` [EXTRACTED]

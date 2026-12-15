@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_docs_accuracy.py"
+community: "test_file_sandbox_message_gate.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/test_file_sandbox_message_gatepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-contributing()]] - `references` [EXTRACTED]
-- [[dot-readme()]] - `references` [EXTRACTED]
-- [[dot-security_md()]] - `references` [EXTRACTED]
+- [[manager()_2]] - `references` [EXTRACTED]
+- [[session_manager()_3]] - `references` [EXTRACTED]
+- [[temp_workspace()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

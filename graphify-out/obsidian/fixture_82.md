@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "test_voice_gateway.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/test_voice_gatewaypy
 ---
 
 # fixture
 
 ## Connections
-- [[engine()]] - `references` [EXTRACTED]
+- [[_reset_reply_resume()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

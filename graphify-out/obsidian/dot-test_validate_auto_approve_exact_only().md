@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "TestInjectionNewline"
+community: "SSHProxy"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInjectionNewline
+  - community/SSHProxy
 ---
 
 # .test_validate_auto_approve_exact_only()
@@ -16,4 +16,4 @@ tags:
 - [[SSHProxy]] - `references` [EXTRACTED]
 - [[TestInjectionNewline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInjectionNewline
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

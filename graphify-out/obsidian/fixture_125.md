@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[app()_1]] - `references` [EXTRACTED]
-- [[client()_19]] - `references` [EXTRACTED]
+- [[mock_send_message()]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
+- [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

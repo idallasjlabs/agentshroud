@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "SharedMemoryManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/SharedMemoryManager
 ---
 
 # fixture
 
 ## Connections
-- [[engine()_1]] - `references` [EXTRACTED]
+- [[rbac()_2]] - `references` [EXTRACTED]
+- [[session_mgr()]] - `references` [EXTRACTED]
+- [[smm()_1]] - `references` [EXTRACTED]
+- [[tmp_workspace()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

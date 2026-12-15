@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_web_api_coverage.py"
+community: "GroupWorkspaceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_web_api_coveragepy
+  - community/GroupWorkspaceManager
 ---
 
 # fixture
 
 ## Connections
-- [[_module_state_guard()]] - `references` [EXTRACTED]
-- [[client()_18]] - `references` [EXTRACTED]
+- [[dot-proxy()]] - `references` [EXTRACTED]
+- [[manager()_4]] - `references` [EXTRACTED]
+- [[rbac()_5]] - `references` [EXTRACTED]
+- [[session_manager()_4]] - `references` [EXTRACTED]
+- [[shared_memory()_2]] - `references` [EXTRACTED]
+- [[teams()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

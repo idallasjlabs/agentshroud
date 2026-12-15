@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_is_op_reference_allowed
 ---
 
 # fixture
 
 ## Connections
-- [[dot-denials()]] - `references` [EXTRACTED]
-- [[svc()_1]] - `references` [EXTRACTED]
+- [[client()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

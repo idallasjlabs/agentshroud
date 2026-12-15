@@ -2,7 +2,7 @@
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
 community: "test_agent_cve_registry.py"
-location: "L19252"
+location: "L19323"
 tags:
   - graphify/code
   - graphify/EXTRACTED

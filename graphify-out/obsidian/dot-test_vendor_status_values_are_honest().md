@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
-- [[_rows()]] - `calls` [EXTRACTED]
+- [[_rows()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAgentsRegistry

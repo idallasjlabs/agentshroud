@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "test_middleware_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_middleware_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-enforcer()]] - `references` [EXTRACTED]
-- [[enforcer()_2]] - `references` [EXTRACTED]
-- [[rbac()_3]] - `references` [EXTRACTED]
+- [[mm()]] - `references` [EXTRACTED]
+- [[temp_workspace()_1]] - `references` [EXTRACTED]
+- [[usm()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy

@@ -1,20 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "SubagentMonitor"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_4]] - `references` [EXTRACTED]
-- [[monitor()_1]] - `references` [EXTRACTED]
-- [[monitor_config()_2]] - `references` [EXTRACTED]
-- [[strict_config()_3]] - `references` [EXTRACTED]
-- [[strict_monitor()]] - `references` [EXTRACTED]
+- [[_ensure_agentshroud_config_resolvable()]] - `references` [EXTRACTED]
+- [[auth_headers()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_5]] - `references` [EXTRACTED]
+- [[test_client()]] - `references` [EXTRACTED]
+- [[test_config()]] - `references` [EXTRACTED]
+- [[test_ledger()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/load_config

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - community/MCPPolicyEngine
 ---
 
 # fixture
 
 ## Connections
-- [[client()_14]] - `references` [EXTRACTED]
+- [[engine()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

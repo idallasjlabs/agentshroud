@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "FakeCaller"
+community: "test_soc_edge.py"
 location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeCaller
+  - community/test_soc_edgepy
 ---
 
 # .test_unkill_owner_only()
@@ -15,4 +15,4 @@ tags:
 - [[FakeCaller]] - `calls` [EXTRACTED]
 - [[TestEdgeKill]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeCaller
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

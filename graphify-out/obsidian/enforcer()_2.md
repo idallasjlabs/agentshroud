@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ToolACLConfig]] - `uses` [INFERRED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
-- [[fixture_111]] - `references` [EXTRACTED]
+- [[fixture_104]] - `references` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

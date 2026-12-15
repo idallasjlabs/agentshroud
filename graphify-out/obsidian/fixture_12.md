@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/middlewarepy
 ---
 
 # fixture
 
 ## Connections
-- [[hermes_tm()]] - `references` [EXTRACTED]
-- [[ledger()_2]] - `references` [EXTRACTED]
-- [[openclaw_tm()]] - `references` [EXTRACTED]
-- [[policy()]] - `references` [EXTRACTED]
+- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
+- [[trust_manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

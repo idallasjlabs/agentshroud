@@ -1,18 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "TestFileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/TestFileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[monitor()]] - `references` [EXTRACTED]
-- [[monitor_config()]] - `references` [EXTRACTED]
+- [[dot-guard()_4]] - `references` [EXTRACTED]
+- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
+- [[dot-sandbox()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
+- [[dot-store()_3]] - `references` [EXTRACTED]
+- [[dot-token_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

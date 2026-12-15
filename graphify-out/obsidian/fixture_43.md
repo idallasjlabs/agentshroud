@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_prompt_protection.py"
+community: "TestSourceTagging"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_prompt_protectionpy
+  - community/TestSourceTagging
 ---
 
 # fixture
 
 ## Connections
-- [[prompt_protection()]] - `references` [EXTRACTED]
-- [[sample_protected_content()]] - `references` [EXTRACTED]
+- [[dot-guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_prompt_protectionpy
+#graphify/code #graphify/EXTRACTED #community/TestSourceTagging

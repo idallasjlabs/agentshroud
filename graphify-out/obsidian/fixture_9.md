@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/TrustManager
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_3]] - `references` [EXTRACTED]
-- [[client()_2]] - `references` [EXTRACTED]
-- [[ssh_config()_2]] - `references` [EXTRACTED]
-- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
+- [[manager()]] - `references` [EXTRACTED]
+- [[strict_config()]] - `references` [EXTRACTED]
+- [[strict_manager()]] - `references` [EXTRACTED]
+- [[trust_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

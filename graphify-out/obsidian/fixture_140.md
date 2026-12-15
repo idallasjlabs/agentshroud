@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "test_soc_router_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/test_soc_router_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[clean_auth_env()]] - `references` [EXTRACTED]
+- [[client()_20]] - `references` [EXTRACTED]
+- [[holder()_1]] - `references` [EXTRACTED]
+- [[ks_engine()]] - `references` [EXTRACTED]
+- [[state()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

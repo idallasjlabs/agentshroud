@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "test_dns_canvas_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_dns_canvas_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[Clock_1]] - `references` [EXTRACTED]
-- [[store()_3]] - `references` [EXTRACTED]
-- [[svc()]] - `references` [EXTRACTED]
+- [[fake_httpx_client()]] - `references` [EXTRACTED]
+- [[gateway_password()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

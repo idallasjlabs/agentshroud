@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressFilterConfig"
+community: "EgressFilter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/EgressFilter
 ---
 
 # egress_filter.py
@@ -17,7 +17,7 @@ tags:
 - [[EgressFilter]] - `contains` [EXTRACTED]
 - [[EgressFilterConfig]] - `imports` [EXTRACTED]
 - [[EgressPolicy]] - `contains` [EXTRACTED]
-- [[Enum_12]] - `imports_from` [EXTRACTED]
+- [[Enum_14]] - `imports_from` [EXTRACTED]
 - [[domain_matches()]] - `imports` [EXTRACTED]
 - [[egress_config.py]] - `imports_from` [EXTRACTED]
 - [[get_egress_config()]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
 - [[test_security_integration.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

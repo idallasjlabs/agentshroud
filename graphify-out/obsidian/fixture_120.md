@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_middleware_coverage.py"
+community: "test_network_validator_gate.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/test_network_validator_gatepy
 ---
 
 # fixture
 
 ## Connections
-- [[mm()]] - `references` [EXTRACTED]
-- [[temp_workspace()_1]] - `references` [EXTRACTED]
-- [[usm()]] - `references` [EXTRACTED]
+- [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_network_validator_gatepy

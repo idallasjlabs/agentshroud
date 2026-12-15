@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "test_router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/test_routerpy
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[router()_2]] - `references` [EXTRACTED]
+- [[router_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/test_routerpy

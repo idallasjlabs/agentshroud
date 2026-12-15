@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_agentshroud_manager.py"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_agentshroud_managerpy
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_db()]] - `references` [EXTRACTED]
+- [[client()_17]] - `references` [EXTRACTED]
+- [[sync_client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy
+#graphify/code #graphify/EXTRACTED #community/load_config

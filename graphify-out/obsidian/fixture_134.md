@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[mock_send_message()]] - `references` [EXTRACTED]
-- [[router()_3]] - `references` [EXTRACTED]
-- [[router_with_sent()]] - `references` [EXTRACTED]
+- [[auth_headers()_2]] - `references` [EXTRACTED]
+- [[client()_16]] - `references` [EXTRACTED]
+- [[test_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/load_config

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
 community: "_make_update"
-location: "L4531"
+location: "L3143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_collaborator_healthcheck_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_command_blocking_question_gets_safe_info_not_denial()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_update

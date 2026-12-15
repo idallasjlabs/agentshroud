@@ -12,7 +12,7 @@ tags:
 # memory_integrity.py
 
 ## Connections
-- [[Enum_25]] - `imports_from` [EXTRACTED]
+- [[Enum_26]] - `imports_from` [EXTRACTED]
 - [[FileIntegrityRecord]] - `contains` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `imports` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `contains` [EXTRACTED]

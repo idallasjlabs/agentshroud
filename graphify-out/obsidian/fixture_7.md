@@ -1,21 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ingest_api/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-disabled_client()]] - `references` [EXTRACTED]
-- [[dot-no_approval_client()]] - `references` [EXTRACTED]
-- [[auth_headers()_2]] - `references` [EXTRACTED]
-- [[client()_1]] - `references` [EXTRACTED]
-- [[ssh_config()]] - `references` [EXTRACTED]
-- [[test_config_with_ssh()]] - `references` [EXTRACTED]
+- [[scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

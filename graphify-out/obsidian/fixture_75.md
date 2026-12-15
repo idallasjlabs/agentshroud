@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyVault"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/web_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_3]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[default_config()]] - `references` [EXTRACTED]
+- [[monitor()]] - `references` [EXTRACTED]
+- [[monitor_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

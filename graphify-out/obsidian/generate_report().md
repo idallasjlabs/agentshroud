@@ -12,11 +12,11 @@ tags:
 # generate_report()
 
 ## Connections
-- [[dot-test_generate_report()_1]] - `calls` [EXTRACTED]
+- [[dot-test_generate_report()]] - `calls` [EXTRACTED]
 - [[dot-test_history_persistence()]] - `calls` [EXTRACTED]
-- [[Any_21]] - `references` [EXTRACTED]
+- [[Any_23]] - `references` [EXTRACTED]
 - [[Generate a full health report. Args summaries Dict mapping tool name to…]] - `rationale_for` [EXTRACTED]
-- [[Path_30]] - `references` [EXTRACTED]
+- [[Path_27]] - `references` [EXTRACTED]
 - [[calculate_overall_score()]] - `calls` [EXTRACTED]
 - [[calculate_tool_score()]] - `calls` [EXTRACTED]
 - [[get_trend()]] - `calls` [EXTRACTED]

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MetadataGuard"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[store()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

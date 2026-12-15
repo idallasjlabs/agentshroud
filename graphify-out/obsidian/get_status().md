@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "RuntimeConfig"
+community: "api.py"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RuntimeConfig
+  - community/apipy
 ---
 
 # get_status()
@@ -16,11 +16,11 @@ tags:
 - [[Full system status including all services and runtime info.]] - `rationale_for` [EXTRACTED]
 - [[RuntimeConfig]] - `uses` [INFERRED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
 - [[get_5]] - `references` [EXTRACTED]
 - [[get_engine()]] - `calls` [EXTRACTED]
 - [[get_security_comparison()]] - `calls` [EXTRACTED]
 - [[warn_missing_features()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RuntimeConfig
+#graphify/code #graphify/EXTRACTED #community/apipy

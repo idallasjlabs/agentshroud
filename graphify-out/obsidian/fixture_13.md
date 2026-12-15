@@ -1,19 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/middlewarepy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()]] - `references` [EXTRACTED]
-- [[strict_config()]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[dot-middleware_manager()]] - `references` [EXTRACTED]
+- [[dot-mock_forwarder()]] - `references` [EXTRACTED]
+- [[dot-mock_pipeline()]] - `references` [EXTRACTED]
+- [[dot-session_manager()]] - `references` [EXTRACTED]
+- [[dot-session_manager()_1]] - `references` [EXTRACTED]
+- [[dot-temp_workspace()]] - `references` [EXTRACTED]
+- [[dot-temp_workspace()_1]] - `references` [EXTRACTED]
+- [[dot-temp_workspace()_2]] - `references` [EXTRACTED]
+- [[dot-temp_workspace()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

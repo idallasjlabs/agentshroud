@@ -12,7 +12,7 @@ tags:
 # filter_by_days()
 
 ## Connections
-- [[Any_75]] - `references` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
 - [[main()_32]] - `calls` [EXTRACTED]
 - [[model_usage.py]] - `contains` [EXTRACTED]
 - [[parse_date()]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "TestMultiBotContextvarRouting"
-location: "L265"
+community: "asyncio"
+location: "L3929"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotContextvarRouting
+  - community/asyncio
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_send_telegram_text_falls_back_to_default_token()]] - `contains` [EXTRACTED]
+- [[dot-test_send_telegram_text_honors_retry_after_on_http_429()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting
+#graphify/code #graphify/EXTRACTED #community/asyncio

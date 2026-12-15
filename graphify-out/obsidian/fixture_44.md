@@ -11,12 +11,8 @@ tags:
 # fixture
 
 ## Connections
-- [[egress_filter()]] - `references` [EXTRACTED]
-- [[forwarder()]] - `references` [EXTRACTED]
-- [[pii_config()]] - `references` [EXTRACTED]
-- [[pipeline()]] - `references` [EXTRACTED]
-- [[prompt_guard()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_4]] - `references` [EXTRACTED]
-- [[trust_manager()_1]] - `references` [EXTRACTED]
+- [[canary_pipeline()]] - `references` [EXTRACTED]
+- [[healthy_forwarder()]] - `references` [EXTRACTED]
+- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
