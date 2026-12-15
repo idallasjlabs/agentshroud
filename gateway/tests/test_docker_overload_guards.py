@@ -11,6 +11,7 @@ These tests run the real shell code against fake lsof/pgrep/docker commands.
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import subprocess
@@ -597,3 +598,205 @@ def test_new_helpers_use_the_portable_time_limit():
         body = text[text.index(f"{fn}() {{") :]
         body = body[: body.index("\n}\n")]
         assert "timeout " not in body.replace("sunday_timeout ", ""), fn
+
+
+# ── Post-build gate: block only CRITICALs this build introduces ──────────────
+# 2026-12-15: CVE-2026-145924 (linux-libc-dev, no fix in any Debian release)
+# appeared in the RUNNING Hermes image, so the build of 11 other fixes was
+# refused and rolled back — the old image kept the CVE and the fixes never
+# shipped. Owner decision 2026-12-15: block only CRITICALs that are new against
+# the image being replaced; report pre-existing ones and alert the owner.
+
+
+def _gate_fakes(bindir, crits):
+    """crits: {substring of image ref: [CVE ids]} for the fake trivy."""
+    _tool(
+        bindir,
+        "docker",
+        """case "$1" in
+  image) ref="${*: -1}"; printf "sha256:id-%s\\n" "$(printf %s "$ref" | tr -c "a-z0-9" "-")" ;;
+  *) exit 0 ;;
+esac
+""",
+    )
+    rules = "\n".join(
+        f'  *"{k}"*) v=\'{",".join(json.dumps({"VulnerabilityID": c, "Severity": "CRITICAL"}) for c in ids)}\' ;;'
+        for k, ids in crits.items()
+    )
+    _tool(
+        bindir,
+        "trivy",
+        f"""case "$1" in
+  --version) echo "Version: 0.0.0-fake" ;;
+  image)
+    t="${{*: -1}}"; v=""
+    case "$t" in
+{rules}
+    esac
+    printf '{{"ArtifactName": "%s", "Metadata": {{"ImageID": "%s"}}, "Results": [{{"Vulnerabilities": [%s]}}]}}\\n' "$t" "$t" "$v" ;;
+esac
+""",
+    )
+
+
+def _baseline(tmp_path, entries):
+    path = tmp_path / "scan-before.json"
+    path.write_text(
+        json.dumps(
+            {
+                "scanner": "trivy",
+                "images": {
+                    tag: {
+                        "critical": len(ids),
+                        "high": 0,
+                        "resolved_from": tag,
+                        "critical_ids": ids,
+                    }
+                    for tag, ids in entries.items()
+                },
+            }
+        )
+    )
+    return path
+
+
+def _built_gate(tmp_path, bindir, images, baseline=None):
+    env = {
+        "SUNDAY_SCAN_RETRY_SLEEP": "0",
+        "SUNDAY_TRIVY_CACHE": str(tmp_path / "cache"),
+        "SUNDAY_IGNORE_FILE": str(tmp_path / "none.yaml"),
+        "SUNDAY_SKIP_DB_REFRESH": "1",
+    }
+    if baseline is not None:
+        env["SUNDAY_SCAN_BASELINE"] = str(baseline)
+    out = tmp_path / "scan.json"
+    res = _bash(
+        f'. "{SCAN_LIB}"; sunday_run_built_image_gate "{out}" "" {" ".join(images)}', bindir, **env
+    )
+    return res, (json.loads(out.read_text()) if out.exists() else None)
+
+
+def test_critical_already_in_the_running_image_does_not_block(tmp_path, bindir):
+    _gate_fakes(bindir, {"hermes": ["CVE-2026-145924"]})
+    base = _baseline(tmp_path, {"agentshroud/hermes:1.7.0": ["CVE-2026-145924"]})
+    res, doc = _built_gate(tmp_path, bindir, ["agentshroud/hermes:1.7.0"], base)
+    assert res.returncode == 0, res.stdout + res.stderr
+    assert doc["images"]["agentshroud/hermes:1.7.0"]["preexisting_critical_ids"] == [
+        "CVE-2026-145924"
+    ]
+    assert doc["new_critical"] == 0
+    assert "CVE-2026-145924" in res.stdout + res.stderr
+
+
+def test_critical_new_in_the_build_blocks(tmp_path, bindir):
+    _gate_fakes(bindir, {"hermes": ["CVE-2026-145924", "CVE-2026-999999"]})
+    base = _baseline(tmp_path, {"agentshroud/hermes:1.7.0": ["CVE-2026-145924"]})
+    res, doc = _built_gate(tmp_path, bindir, ["agentshroud/hermes:1.7.0"], base)
+    assert res.returncode != 0
+    assert doc["images"]["agentshroud/hermes:1.7.0"]["new_critical_ids"] == ["CVE-2026-999999"]
+    assert "CVE-2026-999999" in res.stdout + res.stderr
+
+
+def test_without_a_baseline_every_critical_blocks(tmp_path, bindir):
+    _gate_fakes(bindir, {"hermes": ["CVE-2026-145924"]})
+    res, _ = _built_gate(tmp_path, bindir, ["agentshroud/hermes:1.7.0"], None)
+    assert res.returncode != 0
+
+
+def test_image_missing_from_the_baseline_is_judged_strictly(tmp_path, bindir):
+    _gate_fakes(bindir, {"voice": ["CVE-2026-145924"]})
+    base = _baseline(tmp_path, {"agentshroud/hermes:1.7.0": ["CVE-2026-145924"]})
+    res, _ = _built_gate(tmp_path, bindir, ["agentshroud-voice-gateway:1.7.0"], base)
+    assert res.returncode != 0
+
+
+def test_baseline_without_ids_is_judged_strictly(tmp_path, bindir):
+    """A scan-before.json from before this change has counts, not IDs."""
+    _gate_fakes(bindir, {"hermes": ["CVE-2026-145924"]})
+    base = tmp_path / "old.json"
+    base.write_text(
+        json.dumps({"images": {"agentshroud/hermes:1.7.0": {"critical": 1, "high": 0}}})
+    )
+    res, _ = _built_gate(tmp_path, bindir, ["agentshroud/hermes:1.7.0"], base)
+    assert res.returncode != 0
+
+
+def test_clean_build_still_passes(tmp_path, bindir):
+    _gate_fakes(bindir, {})
+    res, doc = _built_gate(tmp_path, bindir, ["agentshroud-gateway:1.7.0"], None)
+    assert res.returncode == 0 and doc["new_critical"] == 0
+
+
+def test_pre_build_scan_records_critical_ids(tmp_path, bindir):
+    _gate_fakes(bindir, {"hermes": ["CVE-2026-145924"]})
+    out = tmp_path / "before.json"
+    res = _bash(
+        f'. "{SCAN_LIB}"; log(){{ :; }}; warn(){{ :; }}; sunday_run_scan_gate "{out}" "" agentshroud/hermes:1.7.0',
+        bindir,
+        SUNDAY_SCAN_RETRY_SLEEP="0",
+        SUNDAY_TRIVY_CACHE=str(tmp_path / "cache"),
+        SUNDAY_IGNORE_FILE=str(tmp_path / "none.yaml"),
+        SUNDAY_SKIP_DB_REFRESH="1",
+    )
+    doc = json.loads(out.read_text())
+    assert doc["images"]["agentshroud/hermes:1.7.0"]["critical_ids"] == [
+        "CVE-2026-145924"
+    ], res.stderr
+
+
+def test_apply_gives_the_gate_its_baseline():
+    text = APPLY.read_text()
+    call = text.index('sunday_run_built_image_gate "$SCAN_JSON"')
+    assert 'SUNDAY_SCAN_BASELINE="$SCAN_BEFORE_JSON"' in text[call - 200 : call + 80]
+
+
+def test_open_criticals_line_names_preexisting_findings(tmp_path):
+    scan = tmp_path / "scan.json"
+    scan.write_text(
+        json.dumps(
+            {
+                "images": {
+                    "agentshroud/hermes:1.7.0": {"preexisting_critical_ids": ["CVE-2026-145924"]},
+                    "agentshroud-gateway:1.7.0": {"preexisting_critical_ids": []},
+                }
+            }
+        )
+    )
+    res = subprocess.run(
+        ["bash", "-c", f'. "{SCAN_LIB}"; sunday_open_criticals_line "{scan}"'],
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert "CVE-2026-145924" in res.stdout and "hermes" in res.stdout
+    empty = subprocess.run(
+        ["bash", "-c", f'. "{SCAN_LIB}"; sunday_open_criticals_line "{tmp_path}/none.json"'],
+        capture_output=True,
+        text=True,
+        timeout=20,
+    )
+    assert empty.stdout.strip() == ""
+
+
+def test_launcher_notice_carries_open_criticals():
+    text = WRAPPER.read_text()
+    body = text[text.index("_notify_on_exit() {") :]
+    body = body[: body.index("\n}\n")]
+    assert "sunday_open_criticals_line" in body
+
+
+# ── Same-day retry picks up main's fixes ─────────────────────────────────────
+
+
+def test_prepare_reuse_merges_main_into_the_branch(checkout, bindir):
+    body = 'out="${@: -1}"; mkdir -p "$(dirname "$out")"; echo "{}" > "$out"\n'
+    _prepare(checkout, bindir, body)
+    _g(checkout, "checkout", "-q", "main")
+    (checkout / "fix.txt").write_text("fixed on main\n")
+    _g(checkout, "add", "fix.txt")
+    _g(checkout, "commit", "-qm", "fix on main")
+    _g(checkout, "push", "-q", "origin", "main")
+    res = _prepare(checkout, bindir, "exit 9\n")
+    assert res.stdout.strip() == "reused"
+    assert (checkout / "fix.txt").exists()
+    assert _g(checkout, "rev-parse", "--abbrev-ref", "HEAD").strip() == "chore/upgrade-2026-12-20"

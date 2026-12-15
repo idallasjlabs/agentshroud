@@ -606,7 +606,7 @@ s15e="$(summary 8 STACK_OK 1 0 'ABORTED (fetch)')"
 check "T15: exit 8 (ABORTED finish) says it stays retryable" \
     "$(printf '%s' "$s15e" | grep -q 'exit 8' && printf '%s' "$s15e" | grep -q 'ABORTED (fetch)' && printf '%s' "$s15e" | grep -q 'retries' && echo true || echo false)" "got=$s15e"
 check "T15: wrapper passes the finish status to the notice" \
-    "$(grep -q '"${FINISH_STATUS:-}")")"' "$WRAP_SH" && echo true || echo false)"
+    "$(grep -qE 'msg="\$\(sunday_run_summary .*"\$\{FINISH_STATUS:-\}"\)"' "$WRAP_SH" && grep -q '"\$msg")" || true' "$WRAP_SH" && echo true || echo false)"
 
 check "T15: wrapper sends the notice from an EXIT trap (covers preflight exits too)" \
     "$(grep -qE '^trap _notify_on_exit EXIT' "$WRAP_SH" && echo true || echo false)"
