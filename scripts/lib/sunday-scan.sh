@@ -144,7 +144,7 @@ sunday_refresh_trivy_db() {
   mkdir -p "$cache" || return 1
   errf="$(mktemp)"
   for flag in --download-db-only --download-java-db-only; do
-    if ! timeout -k 30 600 docker run --rm -v "${cache}:/root/.cache/trivy" "$img" image --quiet "$flag" >/dev/null 2>"$errf"; then
+    if ! sunday_timeout -k 30 600 docker run --rm -v "${cache}:/root/.cache/trivy" "$img" image --quiet "$flag" >/dev/null 2>"$errf"; then
       sed -n '1,4p' "$errf" | sed 's/^/      /' >&2
       rm -f "$errf"
       return 1
@@ -298,7 +298,7 @@ sunday_run_scan_gate() {
     else
       body="${body},"$'\n'
     fi
-    body="${body}    \"${resolved}\": {\"critical\": ${crit}, \"high\": ${high}, \"resolved_from\": \"${img}\"}"
+    body="${body}    \"${resolved}\": {\"critical\": ${crit}, \"high\": ${high}, \"resolved_from\": \"${img}\", \"critical_ids\": $(_sunday_critical_ids "$out")}"
     log "scan: $resolved -> ${crit} CRITICAL / ${high} HIGH"
   done
   printf '{\n  "scanner": "trivy",\n  "scanned": %s,\n  "failed": %s,\n  "images": {\n%s\n  }\n}\n' \
@@ -344,6 +344,61 @@ _sunday_count_severity() {
   printf '%s' "$2" | { grep -o "\"Severity\": *\"$1\"" || true; } | wc -l | tr -d ' '
 }
 
+# _sunday_critical_ids <trivy-json> — the CRITICAL CVE IDs as a sorted JSON
+# array (["CVE-…", …]); [] when none or unparsable.
+_sunday_critical_ids() {
+  printf '%s' "$1" | python3 -I -c '
+import json, sys
+try:
+    doc = json.load(sys.stdin)
+except Exception:
+    print("[]"); sys.exit(0)
+ids = {v.get("VulnerabilityID") for r in doc.get("Results") or [] for v in r.get("Vulnerabilities") or []
+       if v.get("Severity") == "CRITICAL" and v.get("VulnerabilityID")}
+print(json.dumps(sorted(ids)))' 2>/dev/null || echo '[]'
+}
+
+# _sunday_split_criticals <baseline-json> <image-tag> <ids-json> — prints two
+# lines: the IDs NEW against the baseline entry for that tag, then the IDs it
+# already had. No baseline file, no entry for the tag, or an entry without
+# critical_ids (a pre-2026-12-15 scan) means every ID counts as new.
+_sunday_split_criticals() {
+  python3 -I -c '
+import json, sys
+path, tag, ids = sys.argv[1], sys.argv[2], json.loads(sys.argv[3])
+before = None
+try:
+    imgs = json.load(open(path)).get("images", {})
+    for key, rec in imgs.items():
+        if (key == tag or rec.get("resolved_from") == tag) and isinstance(rec.get("critical_ids"), list):
+            before = set(rec["critical_ids"])
+            break
+except Exception:
+    before = None
+if before is None:
+    print(json.dumps(ids)); print("[]")
+else:
+    print(json.dumps([i for i in ids if i not in before])); print(json.dumps([i for i in ids if i in before]))
+' "$1" "$2" "$3" 2>/dev/null || { printf '%s\n[]\n' "$3"; }
+}
+
+# sunday_open_criticals_line <scan-json> — one line naming the CRITICALs that
+# were shipped because the replaced image already had them, for the owner
+# notice; empty when there are none (or no file).
+sunday_open_criticals_line() {
+  [ -f "$1" ] || return 0
+  python3 -I -c '
+import json, sys
+try:
+    imgs = json.load(open(sys.argv[1])).get("images", {})
+except Exception:
+    sys.exit(0)
+parts = [k + ": " + ", ".join(v["preexisting_critical_ids"]) for k, v in imgs.items() if v.get("preexisting_critical_ids")]
+if parts:
+    print("Open CRITICAL (already in the running image, no fix shipped): " + "; ".join(parts))
+' "$1" 2>/dev/null || true
+}
+
 # _sunday_trivy_json <image-ref> — print trivy's JSON for one image, with
 #   retries. Returns non-zero (after printing trivy's stderr) when no usable
 #   report was produced. Uses TRIVY_CMD, TRIVY_DB_ARGS and _SUNDAY_IGNORE_ARGS.
@@ -378,7 +433,7 @@ _sunday_trivy_json() {
     trc=0
     # -k: a hung trivy ignores SIGTERM ("attempting graceful shutdown", prod
     # 2026-10-23) and only dies to SIGKILL; TERM alone held a scan forever.
-    out="$(timeout -k "${SUNDAY_TRIVY_KILL_AFTER:-30}" "${SUNDAY_TRIVY_TIMEOUT:-300}" "${TRIVY_CMD[@]}" image --quiet --scanners vuln --severity CRITICAL,HIGH \
+    out="$(sunday_timeout -k "${SUNDAY_TRIVY_KILL_AFTER:-30}" "${SUNDAY_TRIVY_TIMEOUT:-300}" "${TRIVY_CMD[@]}" image --quiet --scanners vuln --severity CRITICAL,HIGH \
             "${TRIVY_DB_ARGS[@]}" "${_SUNDAY_IGNORE_ARGS[@]}" --format json "$resolved" 2>"$errf")" || trc=$?
     if [ "$trc" -eq 0 ] && [ -n "$out" ]; then
       break
@@ -420,8 +475,9 @@ _sunday_trivy_json() {
 sunday_run_built_image_gate() {
   local scan_json="$1" max_critical="${2:-}"
   shift 2
-  local limit="${max_critical:-0}" img id out crit high reported
-  local scanned=0 failed=0 total_crit=0 first=1 body=""
+  local limit="${max_critical:-0}" img id out crit high reported ids split new_ids pre_ids n_new
+  local scanned=0 failed=0 total_crit=0 total_new=0 first=1 body=""
+  local baseline="${SUNDAY_SCAN_BASELINE:-}"
 
   _sunday_load_ignore_register
   if ! sunday_ensure_trivy; then
@@ -450,22 +506,36 @@ sunday_run_built_image_gate() {
     fi
     crit="$(_sunday_count_severity CRITICAL "$out")"
     high="$(_sunday_count_severity HIGH "$out")"
+    ids="$(_sunday_critical_ids "$out")"
+    # Owner decision 2026-12-15: only a CRITICAL the replaced image did not
+    # already have can stop the deploy. One that is already running (no fix
+    # anywhere yet) is not made worse by deploying — refusing would only hold
+    # back every other fix in the build. It is reported, and sent to the owner.
+    split="$(_sunday_split_criticals "${baseline:-/nonexistent}" "$img" "$ids")"
+    new_ids="$(printf '%s\n' "$split" | sed -n 1p)"
+    pre_ids="$(printf '%s\n' "$split" | sed -n 2p)"
+    n_new="$(printf '%s' "$new_ids" | { grep -o '"[^"]*"' || true; } | wc -l | tr -d ' ')"
+    # A count without IDs (unparsable report) stays strict.
+    if [ "$crit" -gt 0 ] && [ "$ids" = "[]" ]; then n_new="$crit"; fi
     total_crit=$((total_crit + crit))
+    total_new=$((total_new + n_new))
     scanned=$((scanned + 1))
     if [ "$first" -eq 1 ]; then first=0; else body="${body},"$'\n'; fi
-    body="${body}    \"${img}\": {\"image_id\": \"${id}\", \"critical\": ${crit}, \"high\": ${high}}"
-    log "post-build scan: $img ($id) -> ${crit} CRITICAL / ${high} HIGH"
+    body="${body}    \"${img}\": {\"image_id\": \"${id}\", \"critical\": ${crit}, \"high\": ${high}, \"new_critical_ids\": ${new_ids:-[]}, \"preexisting_critical_ids\": ${pre_ids:-[]}}"
+    log "post-build scan: $img ($id) -> ${crit} CRITICAL / ${high} HIGH (new vs running image: ${n_new})"
+    [ "${pre_ids:-[]}" = "[]" ] || warn "post-build scan: $img keeps CRITICAL ${pre_ids} — already in the running image, not introduced by this build; reported, not blocking"
+    [ "${new_ids:-[]}" = "[]" ] || [ "$n_new" -eq 0 ] || warn "post-build scan: $img adds CRITICAL ${new_ids}"
   done
-  printf '{\n  "phase": "post-build",\n  "scanner": "trivy",\n  "scanned": %s,\n  "failed": %s,\n  "max_critical": %s,\n  "images": {\n%s\n  }\n}\n' \
-    "$scanned" "$failed" "$limit" "$body" > "$scan_json"
-  log "post-build scan: wrote $scan_json (CRITICAL: ${total_crit}, scanned: ${scanned}, FAILED: ${failed})"
+  printf '{\n  "phase": "post-build",\n  "scanner": "trivy",\n  "scanned": %s,\n  "failed": %s,\n  "max_critical": %s,\n  "new_critical": %s,\n  "images": {\n%s\n  }\n}\n' \
+    "$scanned" "$failed" "$limit" "$total_new" "$body" > "$scan_json"
+  log "post-build scan: wrote $scan_json (CRITICAL: ${total_crit}, new vs running images: ${total_new}, scanned: ${scanned}, FAILED: ${failed})"
 
   if [ "$failed" -gt 0 ] || [ "$scanned" -eq 0 ]; then
     err "post-build scan: FAILED — ${failed} of $# built image(s) were not scanned; refusing to deploy them"
     return 1
   fi
-  if [ "$total_crit" -gt "$limit" ]; then
-    err "post-build scan: FAILED — ${total_crit} unaccepted CRITICAL finding(s) in the built images (allowed: ${limit}); refusing to deploy them"
+  if [ "$total_new" -gt "$limit" ]; then
+    err "post-build scan: FAILED — ${total_new} unaccepted CRITICAL finding(s) new in the built images (allowed: ${limit}); refusing to deploy them"
     return 1
   fi
   log "post-build scan: PASS (${scanned} built image(s) scanned by ID)"
@@ -583,7 +653,7 @@ sunday_build_space_needed_gb() {
 sunday_wait_docker() {
   local budget="${1:-${SUNDAY_ROLLBACK_DOCKER_WAIT:-300}}" delay="${SUNDAY_DOCKER_BACKOFF:-5}" waited=0
   while :; do
-    timeout 20 docker version >/dev/null 2>&1 && return 0
+    sunday_timeout 20 docker version >/dev/null 2>&1 && return 0
     [ "$waited" -ge "$budget" ] && return 1
     warn "restore: docker not answering — retrying in ${delay}s (${waited}s/${budget}s)"
     ${SUNDAY_SLEEP_CMD:-sleep} "$delay"
@@ -1287,7 +1357,7 @@ sunday_close_leaking_lazydocker() {
 #   cannot be counted.
 sunday_docker_conns() {
   command -v colima >/dev/null 2>&1 || return 0
-  timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
+  sunday_timeout 30 colima ssh -- sudo sh -c 'ss -x | grep -c docker.sock' 2>/dev/null | tail -1 | tr -dc '0-9' || true
 }
 
 # sunday_timeout <seconds> <cmd...> — `timeout` where coreutils has it, else
@@ -1299,6 +1369,8 @@ sunday_timeout() {
   elif command -v gtimeout >/dev/null 2>&1; then
     gtimeout "$@"
   else
+    # perl has no kill-after grace; SIGALRM already ends the process.
+    if [ "${1:-}" = "-k" ]; then shift 2; fi
     perl -e 'alarm shift @ARGV; exec @ARGV or exit 127' "$@"
   fi
 }
@@ -1322,7 +1394,14 @@ sunday_prepare_dev_branch() {
   local branch="chore/upgrade-${today}"
   local out="${repo}/reports/sunday/${today}/inventory.json"
   if git -C "$repo" rev-parse -q --verify "refs/heads/${branch}" >/dev/null 2>&1; then
-    if git -C "$repo" checkout -q "$branch" >/dev/null 2>&1; then echo reused; else echo failed; fi
+    if ! git -C "$repo" checkout -q "$branch" >/dev/null 2>&1; then echo failed; return 0; fi
+    # A retry must carry what was fixed on main since the first attempt
+    # (2026-12-15: the gate fix and an accepted-risk entry landed in between).
+    # A conflict leaves the branch as it was.
+    if ! git -C "$repo" merge -q --no-edit origin/main >/dev/null 2>&1; then
+      git -C "$repo" merge --abort >/dev/null 2>&1 || true
+    fi
+    echo reused
     return 0
   fi
   if ! git -C "$repo" checkout -q -b "$branch" origin/main >/dev/null 2>&1; then

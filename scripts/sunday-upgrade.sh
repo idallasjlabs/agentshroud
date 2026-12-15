@@ -249,13 +249,18 @@ HANDOFF_DIR="${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}"
 LAUNCHER_STAGE=start
 LAUNCHER_NOTE=""
 _notify_on_exit() {
-  local rc=$? note
+  local rc=$? note msg open
   sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}" 1
   [ "${NOTIFY_ON_EXIT:-0}" = 1 ] || return 0
+  msg="$(sunday_run_summary "$rc" "${STACK_STATE:-}" "${REPORT_STAGED:-0}" "${CUT_OFF:-0}" "${FINISH_STATUS:-}")"
+  # CRITICALs deployed only because the replaced image already had them (the
+  # post-build gate blocks just new ones, owner decision 2026-12-15).
+  open="$(sunday_open_criticals_line "$REPO/reports/sunday/${TODAY}/scan.json")"
+  [ -z "$open" ] || msg="${msg}"$'\n'"${open}"
   note="$(sunday_notify_direct \
     "${SUNDAY_NOTIFY_TOKEN_FILE:-$REPO/docker/secrets/telegram_bot_token_production.txt}" \
     "${SUNDAY_NOTIFY_CHAT_ID:-8096968754}" \
-    "$(sunday_run_summary "$rc" "${STACK_STATE:-}" "${REPORT_STAGED:-0}" "${CUT_OFF:-0}" "${FINISH_STATUS:-}")")" || true
+    "$msg")" || true
   echo "[sunday-upgrade] direct owner notice: ${note}"
 }
 trap _notify_on_exit EXIT

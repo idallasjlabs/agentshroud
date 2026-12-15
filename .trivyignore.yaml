@@ -76,6 +76,23 @@ vulnerabilities:
       6.12.121-1.
     expiredAt: 2027-01-07
 
+  - id: CVE-2026-145924
+    statement: >-
+      Linux kernel xen/pciback config-space access validation (XSA-545).
+      Reported against the linux-libc-dev package in agentshroud/hermes, which
+      ships userspace UAPI headers only (no kernel modules or kernel image;
+      containers run on the Colima VM kernel, which is not a Xen dom0).
+      Debian tracker 2026-12-15: vulnerable in bookworm and trixie incl.
+      security (6.12.121-1) and forky (7.3.8-1), fixed only in sid 7.3.9-1;
+      trivy 0.77.0 (DB 2026-12-15) finds it in agentshroud/hermes
+      linux-libc-dev 6.12.121-1 (no FixedVersion), present in the running
+      Hermes 1.0.3 image and in the 1.0.4 build alike.
+      arm 2: not applicable at the gateway - the flaw is in a Xen dom0 PCI
+      backend driver; no request a proxied agent makes through AgentShroud can
+      reach a hypervisor's PCI config space. No gateway control claimed.
+      Owner accepted 2026-12-15 until 2027-01-07 (same terms as the other
+      kernel-header entries); re-review against the tracker at expiry.
+    expiredAt: 2027-01-07
   - id: CVE-2026-115490
     statement: >-
       mbedtls TLS 1.3 client completes handshake without keying material
