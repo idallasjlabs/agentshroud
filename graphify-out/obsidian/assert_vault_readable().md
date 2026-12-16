@@ -15,7 +15,7 @@ tags:
 - [[dot-_get()]] - `calls` [EXTRACTED]
 - [[dot-_list()]] - `calls` [EXTRACTED]
 - [[dot-_search()]] - `calls` [EXTRACTED]
-- [[Any_90]] - `references` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
 - [[Readable = a clean path. Hidden folders (``.obsidian``, ``.trash``) never.]] - `rationale_for` [EXTRACTED]
 - [[_vault_norm()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]

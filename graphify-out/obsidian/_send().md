@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "ApprovalRequest"
+community: "GroupApprovalRouter"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ApprovalRequest
+  - community/GroupApprovalRouter
 ---
 
 # _send()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mock_send_message()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ApprovalRequest
+#graphify/code #graphify/INFERRED #community/GroupApprovalRouter

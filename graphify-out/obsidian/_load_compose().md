@@ -15,6 +15,7 @@ tags:
 - [[dot-compose()]] - `calls` [EXTRACTED]
 - [[dot-compose()_1]] - `calls` [EXTRACTED]
 - [[dot-compose()_2]] - `calls` [EXTRACTED]
+- [[dot-test_gateway_mounts_the_secret_and_has_no_key_env()]] - `calls` [EXTRACTED]
 - [[Load a docker-compose YAML file.]] - `rationale_for` [EXTRACTED]
 - [[test_docker_compose.py]] - `contains` [EXTRACTED]
 

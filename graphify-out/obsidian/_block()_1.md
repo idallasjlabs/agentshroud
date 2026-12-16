@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_never_restarts_anything()]] - `calls` [EXTRACTED]
 - [[dot-test_probe_matches_the_health_check()]] - `calls` [EXTRACTED]
-- [[Path_68]] - `references` [EXTRACTED]
+- [[Path_71]] - `references` [EXTRACTED]
 - [[_run_hc()]] - `calls` [EXTRACTED]
 - [[_run_pd()]] - `calls` [EXTRACTED]
 - [[test_container_dns_check.py]] - `contains` [EXTRACTED]

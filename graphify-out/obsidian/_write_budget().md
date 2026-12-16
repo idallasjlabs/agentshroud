@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "call_pipeline.py"
+community: "EdgeCallPipeline"
 location: "L571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EdgeCallPipeline
 ---
 
 # _write_budget()
@@ -17,4 +17,4 @@ tags:
 - [[_Denied]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

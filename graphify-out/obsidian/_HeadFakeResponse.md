@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-__aenter__()_5]] - `method` [EXTRACTED]
 - [[dot-__aexit__()_5]] - `method` [EXTRACTED]
-- [[dot-__init__()_129]] - `method` [EXTRACTED]
+- [[dot-__init__()_139]] - `method` [EXTRACTED]
 - [[dot-aiter_bytes()_1]] - `method` [EXTRACTED]
 - [[dot-aread()_1]] - `method` [EXTRACTED]
 - [[_run_stream()]] - `calls` [EXTRACTED]

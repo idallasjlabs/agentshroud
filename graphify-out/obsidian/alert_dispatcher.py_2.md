@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AlertDispatcher]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_alert_dispatcher_retry.py]] - `imports_from` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
 

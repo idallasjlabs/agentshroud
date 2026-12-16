@@ -1,8 +1,8 @@
 ---
-source_file: "scripts/export-telegram-history.py"
+source_file: "scripts/export-bot-conversations.py"
 type: "code"
 community: "export-bot-conversations.py"
-location: "L50"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…_2]] - `rationale_for` [EXTRACTED]
-- [[_parse_since()_1]] - `semantically_similar_to` [INFERRED]
 - [[_parse_since()]] - `semantically_similar_to` [INFERRED]
-- [[datetime_8]] - `references` [EXTRACTED]
-- [[export-telegram-history.py]] - `contains` [EXTRACTED]
-- [[main()_28]] - `calls` [EXTRACTED]
+- [[_parse_since()_1]] - `semantically_similar_to` [INFERRED]
+- [[datetime_7]] - `references` [EXTRACTED]
+- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
+- [[main()_29]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

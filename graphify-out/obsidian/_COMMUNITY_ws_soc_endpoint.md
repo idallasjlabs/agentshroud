@@ -8,7 +8,7 @@ members: 58
 **Members:** 58 nodes
 
 ## Members
-- [[dot-__init__()_227]] - code - gateway/soc/websocket.py
+- [[dot-__init__()_229]] - code - gateway/soc/websocket.py
 - [[dot-setup_method()_35]] - code - gateway/tests/test_soc_auth.py
 - [[dot-setup_method()_36]] - code - gateway/tests/test_soc_auth.py
 - [[dot-test_bearer_header_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py

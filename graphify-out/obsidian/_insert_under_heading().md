@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "_insert_under_heading"
+community: "facades.py"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_insert_under_heading
+  - community/facadespy
 ---
 
 # _insert_under_heading()
@@ -17,4 +17,4 @@ tags:
 - [[facades.py]] - `contains` [EXTRACTED]
 - [[test_insert_under_heading_variants()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_insert_under_heading
+#graphify/code #graphify/EXTRACTED #community/facadespy

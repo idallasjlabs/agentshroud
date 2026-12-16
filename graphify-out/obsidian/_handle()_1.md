@@ -16,6 +16,6 @@ tags:
 - [[StreamWriter_2]] - `references` [EXTRACTED]
 - [[_pump()]] - `calls` [EXTRACTED]
 - [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
-- [[main()_16]] - `indirect_call` [INFERRED]
+- [[main()_17]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

@@ -1,22 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "SSHProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/SSHProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_generic_target_returns_json_as_is()]] - `references` [EXTRACTED]
-- [[test_generic_target_sends_content_body()]] - `references` [EXTRACTED]
-- [[test_openai_empty_choices_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_malformed_response_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_payload_includes_model()]] - `references` [EXTRACTED]
-- [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
-- [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
+- [[dot-test_execute_nonzero_exit()]] - `references` [EXTRACTED]
+- [[dot-test_execute_success()]] - `references` [EXTRACTED]
+- [[dot-test_execute_timeout()]] - `references` [EXTRACTED]
+- [[dot-test_execute_unknown_host()]] - `references` [EXTRACTED]
+- [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

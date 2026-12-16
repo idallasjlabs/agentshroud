@@ -1,21 +1,23 @@
 ---
 type: community
-members: 33
+members: 35
 ---
 
 # test_soc_egress_endpoints.py
 
-**Members:** 33 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[Limit param caps the number of returned items.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
 - [[Returns empty result when scanner_result_history is empty.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
 - [[Returns scanner events from app_state.scanner_result_history.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
 - [[Status query param filters by summary.status.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
-- [[asyncio_42]] - code
+- [[asyncio_41]] - code
 - [[cleanup_expired()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[client()_11]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[fixture_72]] - code
 - [[get_pending_requests()_1]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[run_clamscan()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[run_clamscan()_1]] - code - gateway/tests/test_soc_egress_endpoints.py
 - [[run_trivy_scan()_1]] - code - gateway/tests/test_soc_egress_endpoints.py
 - [[test_manage_egress_add_remove_rule_and_risk()]] - code - gateway/tests/test_soc_egress_endpoints.py
 - [[test_manage_egress_emergency_toggle()]] - code - gateway/tests/test_soc_egress_endpoints.py
@@ -51,10 +53,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_app]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_soc_egress_endpoints.py]] - degree 28, connects to 3 communities
+- [[test_soc_egress_endpoints.py]] - degree 28, connects to 2 communities
+- [[client()_11]] - degree 4, connects to 2 communities
 - [[test_manage_soc_events_endpoint()]] - degree 3, connects to 1 community
 - [[test_manage_soc_report_endpoint()]] - degree 3, connects to 1 community

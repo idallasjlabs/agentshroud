@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "PipelineAction"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_clamav_clean_payload()]] - `references` [EXTRACTED]
-- [[test_pipeline_clamav_error_fail_open()]] - `references` [EXTRACTED]
-- [[test_pipeline_clamav_malware_blocked()]] - `references` [EXTRACTED]
-- [[test_pipeline_clamav_not_configured()]] - `references` [EXTRACTED]
-- [[test_pipeline_short_base64_not_scanned()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_binary_not_found()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_clean()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_empty_input()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_infected()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_timeout()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_clean_result_accepted()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()_1]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()_1]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()_1]] - `references` [EXTRACTED]
+- [[dot-test_result_missing_server_name_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_result_requires_auth()]] - `references` [EXTRACTED]
+- [[dot-test_result_returns_processing_time()]] - `references` [EXTRACTED]
+- [[dot-test_result_with_null_content()]] - `references` [EXTRACTED]
+- [[dot-test_result_with_pii_is_audited_not_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

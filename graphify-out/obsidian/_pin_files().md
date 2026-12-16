@@ -12,7 +12,7 @@ tags:
 # _pin_files()
 
 ## Connections
-- [[Path_39]] - `references` [EXTRACTED]
+- [[Path_47]] - `references` [EXTRACTED]
 - [[Tracked Dockerfiles and compose files — never doc copies of them.]] - `rationale_for` [EXTRACTED]
 - [[build_inventory()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]

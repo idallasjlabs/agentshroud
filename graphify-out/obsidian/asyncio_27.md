@@ -1,42 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_proxy.py"
+community: "test_collaborator_greeter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/test_collaborator_greeterpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_approval_queue_enforced()]] - `references` [EXTRACTED]
-- [[test_audit_chain_empty_valid()]] - `references` [EXTRACTED]
-- [[test_audit_chain_integrity()]] - `references` [EXTRACTED]
-- [[test_audit_chain_single_entry()]] - `references` [EXTRACTED]
-- [[test_clean_message_passes()]] - `references` [EXTRACTED]
-- [[test_direct_bypass_blocked()]] - `references` [EXTRACTED]
-- [[test_egress_allowed_domain()]] - `references` [EXTRACTED]
-- [[test_egress_blocked()]] - `references` [EXTRACTED]
-- [[test_forwarder_error_handling()]] - `references` [EXTRACTED]
-- [[test_forwarder_mock()]] - `references` [EXTRACTED]
-- [[test_inbound_outbound_both_audited()]] - `references` [EXTRACTED]
-- [[test_kill_switch_freezes()]] - `references` [EXTRACTED]
-- [[test_mixed_pii_and_injection()]] - `references` [EXTRACTED]
-- [[test_multiple_prompt_patterns()]] - `references` [EXTRACTED]
-- [[test_outbound_pii_stripped()]] - `references` [EXTRACTED]
-- [[test_pii_stripped_inbound()]] - `references` [EXTRACTED]
-- [[test_pipeline_processing_time()]] - `references` [EXTRACTED]
-- [[test_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_prompt_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_sidecar_scanner()]] - `references` [EXTRACTED]
-- [[test_tampered_audit_detected()]] - `references` [EXTRACTED]
-- [[test_trust_level_enforced()]] - `references` [EXTRACTED]
-- [[test_webhook_blocks_injection()]] - `references` [EXTRACTED]
-- [[test_webhook_outbound_block_withheld()]] - `references` [EXTRACTED]
-- [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `references` [EXTRACTED]
-- [[test_webhook_receiver_processes()]] - `references` [EXTRACTED]
-- [[test_webhook_strips_pii()]] - `references` [EXTRACTED]
+- [[test_bot_isolation()]] - `references` [EXTRACTED]
+- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
+- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
+- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
+- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
+- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
+- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
+- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
+- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
+- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
+- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

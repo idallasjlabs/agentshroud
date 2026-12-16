@@ -18,7 +18,7 @@ tags:
 - [[mock_stream()_1]] - `calls` [EXTRACTED]
 - [[mock_stream()_2]] - `calls` [EXTRACTED]
 - [[mock_stream()_3]] - `calls` [EXTRACTED]
-- [[mock_stream()_25]] - `calls` [EXTRACTED]
+- [[mock_stream()_18]] - `calls` [EXTRACTED]
 - [[mock_stream()_4]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 

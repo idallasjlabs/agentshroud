@@ -12,7 +12,7 @@ tags:
 # _get_pipeline()
 
 ## Connections
-- [[Any_10]] - `references` [EXTRACTED]
+- [[Any_12]] - `references` [EXTRACTED]
 - [[synthesize()]] - `calls` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 

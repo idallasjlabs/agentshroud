@@ -12,7 +12,7 @@ tags:
 # _State
 
 ## Connections
-- [[Enum_17]] - `inherits` [EXTRACTED]
+- [[Enum_16]] - `inherits` [EXTRACTED]
 - [[_send_state()]] - `references` [EXTRACTED]
 - [[server.py]] - `contains` [EXTRACTED]
 

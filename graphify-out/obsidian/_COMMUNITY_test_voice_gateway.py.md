@@ -62,7 +62,7 @@ members: 101
 - [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
 - [[_spy_get_pipeline()]] - code - gateway/tests/test_voice_gateway.py
 - [[fake_get_model()]] - code - gateway/tests/test_voice_gateway.py
-- [[fixture_77]] - code
+- [[fixture_78]] - code
 - [[synthesize() feeds the normalised (no-markdown, no-token) text to Kokoro.…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[synthesize() runs the Kokoro pipeline; when rates match no resampling occurs.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
@@ -118,7 +118,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_asyncio_8]]
+- 29 edges to [[_COMMUNITY_asyncio_9]]
 - 14 edges to [[_COMMUNITY_mock_stream]]
 - 10 edges to [[_COMMUNITY_app]]
 - 9 edges to [[_COMMUNITY__call_llm_stream]]

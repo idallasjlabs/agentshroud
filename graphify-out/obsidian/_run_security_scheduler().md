@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan"
+community: "lifespan.py"
 location: "L1706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/lifespanpy
 ---
 
 # _run_security_scheduler()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lifespan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

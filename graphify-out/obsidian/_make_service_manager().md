@@ -12,7 +12,7 @@ tags:
 # _make_service_manager()
 
 ## Connections
-- [[__init__()_24]] - `contains` [EXTRACTED]
+- [[__init__()_23]] - `contains` [EXTRACTED]
 - [[get_logs()_2]] - `contains` [EXTRACTED]
 - [[list_services()_3]] - `contains` [EXTRACTED]
 - [[restart_service()_3]] - `contains` [EXTRACTED]

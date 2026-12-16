@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "_patch_open"
-location: "L204"
+community: "test_upgrade_hermes_restarts_the_real_container_name"
+location: "L2311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/test_upgrade_hermes_restarts_the_real_container_name
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
+- [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/test_upgrade_hermes_restarts_the_real_container_name

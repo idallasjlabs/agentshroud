@@ -1,14 +1,14 @@
 ---
 type: community
-members: 76
+members: 78
 ---
 
 # test_soc_edge.py
 
-**Members:** 76 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[dot-__init__()_176]] - code - gateway/tests/test_soc_edge.py
+- [[dot-__init__()_184]] - code - gateway/tests/test_soc_edge.py
 - [[dot-is_owner()_4]] - code - gateway/tests/test_soc_edge.py
 - [[dot-require()]] - code - gateway/tests/test_soc_edge.py
 - [[dot-test_agent_ids_are_unique()]] - code - gateway/tests/test_soc_edge.py
@@ -57,6 +57,7 @@ members: 76
 - [[dot-test_vendor_status_values_are_honest()]] - code - gateway/tests/test_soc_edge.py
 - [[AGENTSHROUD_DEPLOYMENT (scriptslibdeployment-mode.sh) shown next to what runs.]] - rationale - gateway/tests/test_soc_edge.py
 - [[FakeCaller]] - code - gateway/tests/test_soc_edge.py
+- [[In-memory counters for the Command Center (reset on restart).]] - rationale - gateway/inbound_edge/call_pipeline.py
 - [[RBAC is recorded, not enforced; owner is switchable.]] - rationale - gateway/tests/test_soc_edge.py
 - [[TestAgentsRegistry]] - code - gateway/tests/test_soc_edge.py
 - [[TestDeploymentMode]] - code - gateway/tests/test_soc_edge.py
@@ -64,8 +65,9 @@ members: 76
 - [[TestEdgeKill]] - code - gateway/tests/test_soc_edge.py
 - [[TestEdgeStatus]] - code - gateway/tests/test_soc_edge.py
 - [[TestLocalAgentHealthHelper]] - code - gateway/tests/test_soc_edge.py
+- [[VendorStats]] - code - gateway/inbound_edge/call_pipeline.py
 - [[_bad()]] - code - gateway/tests/test_soc_edge.py
-- [[_bot()]] - code - gateway/tests/test_soc_edge.py
+- [[_bot()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_lost_write()]] - code - gateway/tests/test_soc_edge.py
 - [[_lost_write()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_no_rows()]] - code - gateway/tests/test_soc_edge.py
@@ -74,11 +76,11 @@ members: 76
 - [[_timeout()_1]] - code - gateway/tests/test_soc_edge.py
 - [[client()_15]] - code - gateway/tests/test_soc_edge.py
 - [[edge()]] - code - gateway/tests/test_soc_edge.py
-- [[fixture_105]] - code
+- [[fixture_109]] - code
 - [[holder()]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()_1]] - code - gateway/tests/test_soc_edge.py
-- [[parametrize_25]] - code
+- [[parametrize_26]] - code
 - [[state()]] - code - gateway/tests/test_soc_edge.py
 - [[test_command_center_has_agents_and_edge_tabs()]] - code - gateway/tests/test_soc_edge.py
 - [[test_command_center_shows_deployment_and_connection()]] - code - gateway/tests/test_soc_edge.py
@@ -94,19 +96,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_socrouter.py]]
+- 9 edges to [[_COMMUNITY_EdgeStore]]
 - 6 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 - 6 edges to [[_COMMUNITY_RBACConfig]]
-- 5 edges to [[_COMMUNITY_ProgressiveLockdown]]
 - 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 3 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 3 edges to [[_COMMUNITY_call_pipeline.py]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
+- 3 edges to [[_COMMUNITY_LockdownLevel]]
+- 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_soc_edge.py]] - degree 46, connects to 10 communities
+- [[test_soc_edge.py]] - degree 46, connects to 9 communities
 - [[TestAgentsRegistry]] - degree 22, connects to 2 communities
-- [[edge()]] - degree 5, connects to 2 communities
+- [[VendorStats]] - degree 6, connects to 2 communities
 - [[TestEdgeKill]] - degree 15, connects to 1 community
 - [[FakeCaller]] - degree 11, connects to 1 community

@@ -12,8 +12,8 @@ tags:
 # _FakeRBAC
 
 ## Connections
-- [[dot-__init__()_165]] - `method` [EXTRACTED]
-- [[dot-check_permission()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_173]] - `method` [EXTRACTED]
+- [[dot-check_permission()_2]] - `method` [EXTRACTED]
 - [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
 - [[dot-test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]
 - [[dot-test_is_group_admin_without_teams_config()]] - `calls` [EXTRACTED]

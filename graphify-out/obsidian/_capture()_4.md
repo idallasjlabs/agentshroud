@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "TestMCPProxyEndpoint"
+community: "ProxyResult"
 location: "L132"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestMCPProxyEndpoint
+  - community/ProxyResult
 ---
 
 # _capture()
@@ -16,4 +16,4 @@ tags:
 - [[dot-test_header_user_id_overrides_body_agent_id()]] - `indirect_call` [INFERRED]
 - [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestMCPProxyEndpoint
+#graphify/code #graphify/INFERRED #community/ProxyResult

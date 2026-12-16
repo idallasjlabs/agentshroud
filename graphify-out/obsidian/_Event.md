@@ -12,7 +12,7 @@ tags:
 # _Event
 
 ## Connections
-- [[dot-__init__()_142]] - `method` [EXTRACTED]
+- [[dot-__init__()_151]] - `method` [EXTRACTED]
 - [[dot-log_event()_1]] - `calls` [EXTRACTED]
 - [[_StubAuditStore]] - `contains` [EXTRACTED]
 

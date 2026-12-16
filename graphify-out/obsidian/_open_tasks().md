@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "_open_tasks"
+community: "facades.py"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_open_tasks
+  - community/facadespy
 ---
 
 # _open_tasks()
@@ -18,4 +18,4 @@ tags:
 - [[test_open_tasks_skips_comment_blocks()]] - `calls` [EXTRACTED]
 - [[test_project_add_task_line_and_provenance()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_open_tasks
+#graphify/code #graphify/EXTRACTED #community/facadespy

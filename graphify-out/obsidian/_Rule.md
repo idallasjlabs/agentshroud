@@ -12,7 +12,7 @@ tags:
 # _Rule
 
 ## Connections
-- [[dot-__init__()_169]] - `references` [EXTRACTED]
+- [[dot-__init__()_177]] - `references` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

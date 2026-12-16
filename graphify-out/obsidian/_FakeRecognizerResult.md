@@ -12,7 +12,7 @@ tags:
 # _FakeRecognizerResult
 
 ## Connections
-- [[dot-__init__()_23]] - `method` [EXTRACTED]
+- [[dot-__init__()_25]] - `method` [EXTRACTED]
 - [[dot-test_presidio_result_becomes_pii_hit()]] - `calls` [EXTRACTED]
 - [[TestPresidioPathContract]] - `contains` [EXTRACTED]
 

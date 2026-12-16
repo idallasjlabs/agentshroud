@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Any_52]] - `references` [EXTRACTED]
-- [[Path_39]] - `references` [EXTRACTED]
+- [[Path_47]] - `references` [EXTRACTED]
 - [[Write every BEHIND row's edits, without committing.]] - `rationale_for` [EXTRACTED]
 - [[_apply_row()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]

@@ -25,7 +25,7 @@ members: 25
 - [[D. Interactive Egress Firewall (Little Snitch for Agents)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[E. Observatory Mode (Global MonitorEnforce Switch)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[F. Prompt Injection Hardening]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Features_3]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Features_2]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[G. Encrypted Container-to-Container Communication]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[H. Pi-hole as Default Stack Component]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[I. Enhanced Audit & Compliance]] - document - docs/planning/MASTER-FEATURE-LIST.md
@@ -49,5 +49,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - degree 17, connects to 2 communities
-- [[Features_3]] - degree 8, connects to 1 community
+- [[Features_2]] - degree 8, connects to 1 community
 - [[6. Enhanced Audit & Compliance]] - degree 3, connects to 1 community

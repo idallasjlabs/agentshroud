@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "app"
+community: "test_forward_routing.py"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_forward_routingpy
 ---
 
 # _make_trust_app_state()
@@ -19,4 +19,4 @@ tags:
 - [[_TrustCaptor]] - `references` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_forward_routingpy
