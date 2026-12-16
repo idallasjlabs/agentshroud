@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/key_vault.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "KeyLeakDetector"
-location: "L160"
+community: "make_proxy"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyLeakDetector
+  - community/make_proxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[KeyLeakDetector]] - `method` [EXTRACTED]
-- [[KeyVault]] - `references` [EXTRACTED]
+- [[FakeApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyLeakDetector
+#graphify/code #graphify/EXTRACTED #community/make_proxy

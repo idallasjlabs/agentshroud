@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/approval_queue/group_router.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "GroupApprovalRouter"
-location: "L49"
+community: "_run_asgi"
+location: "L718"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/_run_asgi
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_49]] - `references` [EXTRACTED]
-- [[GroupApprovalRouter]] - `method` [EXTRACTED]
+- [[_FakeUpstreamWS]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/_run_asgi

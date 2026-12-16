@@ -12,7 +12,7 @@ tags:
 # dispatcher()
 
 ## Connections
-- [[fixture_90]] - `references` [EXTRACTED]
+- [[fixture_89]] - `references` [EXTRACTED]
 - [[test_killswitch_monitor_behavior.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

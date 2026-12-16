@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "test_security_integration.py"
 location: "L92"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ingest_api/mainpy
+  - community/test_security_integrationpy
 ---
 
 # client()
@@ -22,4 +22,4 @@ tags:
 - [[fixture_138]] - `references` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/mainpy
+#graphify/code #graphify/INFERRED #community/test_security_integrationpy

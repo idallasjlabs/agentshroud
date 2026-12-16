@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "export-telegram-history.py"
+community: "KeyRotationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-telegram-historypy
+  - community/KeyRotationManager
 ---
 
 # datetime
 
 ## Connections
-- [[_parse_since()_1]] - `references` [EXTRACTED]
-- [[export()]] - `references` [EXTRACTED]
-- [[export-telegram-history.py]] - `imports_from` [EXTRACTED]
+- [[dot-register_credential()]] - `references` [EXTRACTED]
+- [[key_rotation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-telegram-historypy
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

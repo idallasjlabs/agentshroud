@@ -12,7 +12,7 @@ tags:
 # deploy.sh
 
 ## Connections
-- [[PATH_32]] - `defines` [EXTRACTED]
+- [[PATH_31]] - `defines` [EXTRACTED]
 - [[deploy.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/deploysh

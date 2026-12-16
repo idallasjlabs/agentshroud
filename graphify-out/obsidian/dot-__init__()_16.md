@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/xml_leak_filter.py"
+source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "lifespan.py"
-location: "L50"
+community: "MemoryLifecycleManager"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/MemoryLifecycleManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize the filter with predefined patterns.]] - `rationale_for` [EXTRACTED]
-- [[XMLLeakFilter]] - `method` [EXTRACTED]
+- [[MemoryLifecycleConfig]] - `references` [EXTRACTED]
+- [[MemoryLifecycleManager]] - `method` [EXTRACTED]
+- [[Path_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager

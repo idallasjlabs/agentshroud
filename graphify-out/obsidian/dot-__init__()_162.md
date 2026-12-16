@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/consent_framework.py"
+source_file: "gateway/security/session_security.py"
 type: "code"
-community: "ServerConfig"
-location: "L71"
+community: "SessionManager"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/SessionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[ConsentFramework]] - `method` [EXTRACTED]
+- [[SessionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/SessionManager

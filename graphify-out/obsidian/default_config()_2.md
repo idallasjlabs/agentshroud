@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[DifferentialPIIConfig]] - `uses` [INFERRED]
-- [[fixture_105]] - `references` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

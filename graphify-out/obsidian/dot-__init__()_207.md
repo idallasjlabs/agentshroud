@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/mcp_inspector.py"
+source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "MCPInspector"
-location: "L133"
+community: "CanaryTripwire"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPInspector
+  - community/CanaryTripwire
 ---
 
 # .__init__()
 
 ## Connections
-- [[MCPInspector]] - `method` [EXTRACTED]
+- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[CanaryTripwire]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPInspector
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "test_runtime_engines.py"
+community: "detect_runtime"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_runtime_enginespy
+  - community/detect_runtime
 ---
 
 # check_prerequisites()
@@ -18,4 +18,4 @@ tags:
 - [[get_5]] - `references` [EXTRACTED]
 - [[installer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

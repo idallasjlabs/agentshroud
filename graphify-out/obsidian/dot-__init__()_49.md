@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "FakeKeychain"
-location: "L244"
+community: "FakeClock"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/FakeClock
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[FakeClock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/FakeClock

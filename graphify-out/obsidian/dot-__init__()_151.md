@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[A2APolicyEngine]] - `references` [EXTRACTED]
 - [[A2AProxy]] - `method` [EXTRACTED]
-- [[Any_55]] - `references` [EXTRACTED]
+- [[Any_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

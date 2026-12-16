@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/instruction_envelope.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L52"
+community: "KillSwitchError"
+location: "L964"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/KillSwitchError
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `method` [EXTRACTED]
+- [[dot-__init__()_35]] - `calls` [EXTRACTED]
+- [[dot-__init__()_36]] - `calls` [EXTRACTED]
+- [[SkillGuardBlocked]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/KillSwitchError

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_sanitizer.py"
+source_file: "gateway/tests/test_jira_dev_ticket.py"
 type: "code"
-community: "test_sanitizer.py"
-location: "L144"
+community: "test_jira_dev_ticket.py"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/test_jira_dev_ticketpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeRecognizerResult]] - `method` [EXTRACTED]
+- [[_MockTransport]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy

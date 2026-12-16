@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[ApprovalDecision]] - `uses` [INFERRED]
 - [[Approve or reject a pending action Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[AuthRequired_1]] - `references` [EXTRACTED]
-- [[Request]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[Request_2]] - `references` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[post_1]] - `references` [EXTRACTED]

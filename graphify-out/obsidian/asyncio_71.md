@@ -1,24 +1,30 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "test_mfa_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_mfa_guardpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_async_subscriber()]] - `references` [EXTRACTED]
-- [[test_auth_failure_escalation()]] - `references` [EXTRACTED]
-- [[test_emit_no_subscribers_no_error()]] - `references` [EXTRACTED]
-- [[test_emit_to_multiple_subscribers()]] - `references` [EXTRACTED]
-- [[test_event_has_required_fields()]] - `references` [EXTRACTED]
-- [[test_get_recent()]] - `references` [EXTRACTED]
-- [[test_get_stats()_1]] - `references` [EXTRACTED]
-- [[test_subscribe_receive_events()]] - `references` [EXTRACTED]
-- [[test_unsubscribe_stops_events()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_disabled_approves_without_code()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_invalid_code_denied()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_missing_code_denied()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_replayed_code_denied()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_valid_code_approves()]] - `references` [EXTRACTED]
+- [[test_decide_reject_never_requires_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_missing_code_denied()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_missing_item_fail_closed()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_reject_no_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_valid_code_approves()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_medium_not_gated()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

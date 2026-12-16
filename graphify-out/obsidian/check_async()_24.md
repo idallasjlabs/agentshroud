@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval"
-location: "L3530"
+community: ".test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries"
+location: "L2737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval
+  - community/test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries

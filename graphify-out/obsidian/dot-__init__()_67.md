@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "ReportStore"
-location: "L66"
+community: "_FakeStreamResponse"
+location: "L1422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/_FakeStreamResponse
 ---
 
 # .__init__()
 
 ## Connections
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[_FakeStreamResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportStore
+#graphify/code #graphify/EXTRACTED #community/_FakeStreamResponse

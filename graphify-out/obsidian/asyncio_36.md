@@ -1,25 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "hermes_dashboard_ws_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_both_owner_dm_and_group_notified()]] - `references` [EXTRACTED]
-- [[dot-test_default_send_stub_returns_ok()]] - `references` [EXTRACTED]
-- [[dot-test_dm_approval_no_group_side_effect()]] - `references` [EXTRACTED]
-- [[dot-test_dm_approval_routes_only_to_owner()]] - `references` [EXTRACTED]
-- [[dot-test_group_chat_receives_thread_reply()]] - `references` [EXTRACTED]
-- [[dot-test_owner_dm_contains_action_type()]] - `references` [EXTRACTED]
-- [[dot-test_owner_dm_references_group_chat_id()]] - `references` [EXTRACTED]
-- [[dot-test_owner_receives_dm_for_group_approval()]] - `references` [EXTRACTED]
-- [[dot-test_route_approval_auto_detects_group_context()]] - `references` [EXTRACTED]
-- [[dot-test_router_works_without_send_fn()]] - `references` [EXTRACTED]
+- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
+- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
+- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
+- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

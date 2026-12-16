@@ -12,7 +12,7 @@ tags:
 # colima-health-check.sh
 
 ## Connections
-- [[PATH_3]] - `defines` [EXTRACTED]
+- [[PATH_4]] - `defines` [EXTRACTED]
 - [[_bounded()]] - `defines` [EXTRACTED]
 - [[_colima_vm_flags()]] - `defines` [EXTRACTED]
 - [[_dead_dns_servers()]] - `defines` [EXTRACTED]

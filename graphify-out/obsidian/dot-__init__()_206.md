@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L45"
+community: "PrivacyPolicyEnforcer"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/PrivacyPolicyEnforcer
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[dot-default()]] - `calls` [EXTRACTED]
+- [[PrivacyPolicy]] - `references` [EXTRACTED]
+- [[PrivacyPolicyEnforcer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

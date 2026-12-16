@@ -1,37 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressPolicy"
+community: "HTTPConnectProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/HTTPConnectProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_admin_action_requires_approval()]] - `references` [EXTRACTED]
-- [[test_audit_chain_records_all_events()]] - `references` [EXTRACTED]
-- [[test_audit_chain_tamper_detection()]] - `references` [EXTRACTED]
-- [[test_combined_injection_techniques()]] - `references` [EXTRACTED]
-- [[test_context_poisoning_blocked()]] - `references` [EXTRACTED]
-- [[test_credit_card_redacted_inbound()]] - `references` [EXTRACTED]
-- [[test_egress_blocks_internal_ip()]] - `references` [EXTRACTED]
-- [[test_egress_blocks_ip_exfil()]] - `references` [EXTRACTED]
-- [[test_egress_blocks_unknown_domain()]] - `references` [EXTRACTED]
-- [[test_email_redacted_outbound()]] - `references` [EXTRACTED]
-- [[test_encoding_detector_base64_outbound()]] - `references` [EXTRACTED]
-- [[test_encoding_detector_catches_base64_inbound()]] - `references` [EXTRACTED]
-- [[test_exec_delete_file_requires_approval()]] - `references` [EXTRACTED]
-- [[test_exec_requires_approval()]] - `references` [EXTRACTED]
-- [[test_non_owner_blocked_by_prompt_guard()]] - `references` [EXTRACTED]
-- [[test_prompt_extraction_attempt()]] - `references` [EXTRACTED]
-- [[test_prompt_injection_ignore_instructions()]] - `references` [EXTRACTED]
-- [[test_prompt_injection_role_override()]] - `references` [EXTRACTED]
-- [[test_session_isolation()]] - `references` [EXTRACTED]
-- [[test_ssn_redacted_inbound()]] - `references` [EXTRACTED]
-- [[test_ssn_redacted_outbound()]] - `references` [EXTRACTED]
-- [[test_trust_escalation_blocked()]] - `references` [EXTRACTED]
+- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
+- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
+- [[test_http_proxy.py]] - `imports` [EXTRACTED]
+- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
+- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
+- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
+- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
+- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressPolicy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

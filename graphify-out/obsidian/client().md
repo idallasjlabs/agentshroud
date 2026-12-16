@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e.py"
+source_file: "gateway/tests/test_api_contract_fuzz.py"
 type: "code"
-community: "lifespan.py"
-location: "L24"
+community: "app"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/app
 ---
 
 # client()
 
 ## Connections
-- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_8]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_e2e.py]] - `contains` [EXTRACTED]
+- [[fixture_36]] - `references` [EXTRACTED]
+- [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/app

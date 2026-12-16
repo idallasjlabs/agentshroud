@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/security/oauth_security.py"
+source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "OAuthSecurityValidator"
-location: "L55"
+community: "UserSessionManager"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/UserSessionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[OAuthSecurityValidator]] - `method` [EXTRACTED]
+- [[dot-_can_create_directory()]] - `calls` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[UserSessionManager]] - `calls` [EXTRACTED]
+- [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

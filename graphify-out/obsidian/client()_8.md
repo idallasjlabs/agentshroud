@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_op_proxy.py"
+source_file: "gateway/tests/test_web_api_coverage.py"
 type: "code"
-community: "_is_op_reference_allowed"
-location: "L121"
+community: "test_web_api_coverage.py"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/test_web_api_coveragepy
 ---
 
 # client()
 
 ## Connections
-- [[auth_dep()_1]] - `indirect_call` [INFERRED]
-- [[fixture_78]] - `references` [EXTRACTED]
-- [[test_op_proxy.py]] - `contains` [EXTRACTED]
+- [[fixture_50]] - `references` [EXTRACTED]
+- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy

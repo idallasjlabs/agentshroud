@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
 community: "app"
-location: "L21"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_43]] - `references` [EXTRACTED]
+- [[fixture_41]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
-- [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

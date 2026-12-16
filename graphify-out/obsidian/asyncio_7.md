@@ -1,26 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_clamav_pipeline.py"
+community: "test_progressive_lockdown.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_clamav_pipelinepy
+  - community/test_progressive_lockdownpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_clamav_clean_payload()]] - `references` [EXTRACTED]
-- [[test_pipeline_clamav_error_fail_open()]] - `references` [EXTRACTED]
-- [[test_pipeline_clamav_malware_blocked()]] - `references` [EXTRACTED]
-- [[test_pipeline_clamav_not_configured()]] - `references` [EXTRACTED]
-- [[test_pipeline_short_base64_not_scanned()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_binary_not_found()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_clean()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_empty_input()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_infected()]] - `references` [EXTRACTED]
-- [[test_scan_bytes_timeout()]] - `references` [EXTRACTED]
+- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

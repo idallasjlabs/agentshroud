@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "KillSwitchError"
-location: "L964"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_42]] - `calls` [EXTRACTED]
-- [[dot-__init__()_43]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[dot-_load_config()_3]] - `calls` [EXTRACTED]
+- [[SecureBrowser_3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

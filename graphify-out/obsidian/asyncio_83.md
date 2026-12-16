@@ -1,31 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "test_e2e.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_e2epy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_api_source_not_blocked()]] - `references` [EXTRACTED]
-- [[test_blocked_message_contains_guidance()]] - `references` [EXTRACTED]
-- [[test_console_source_not_blocked()]] - `references` [EXTRACTED]
-- [[test_control_ui_source_not_blocked()]] - `references` [EXTRACTED]
-- [[test_external_api_blocks_credentials()]] - `references` [EXTRACTED]
-- [[test_localhost_source_not_blocked()]] - `references` [EXTRACTED]
-- [[test_normal_technical_content_not_blocked()]] - `references` [EXTRACTED]
-- [[test_normal_text_not_blocked()]] - `references` [EXTRACTED]
-- [[test_short_password_field_not_blocked()]] - `references` [EXTRACTED]
-- [[test_six_digit_number_not_blocked()]] - `references` [EXTRACTED]
-- [[test_telegram_blocks_aws_key()]] - `references` [EXTRACTED]
-- [[test_telegram_blocks_github_token()]] - `references` [EXTRACTED]
-- [[test_telegram_blocks_json_password()]] - `references` [EXTRACTED]
-- [[test_telegram_blocks_openai_api_key()]] - `references` [EXTRACTED]
-- [[test_telegram_blocks_password()]] - `references` [EXTRACTED]
-- [[test_telegram_blocks_ssh_private_key()]] - `references` [EXTRACTED]
+- [[test_dashboard_requires_auth()_1]] - `references` [EXTRACTED]
+- [[test_dashboard_returns_html()]] - `references` [EXTRACTED]
+- [[test_dashboard_stats_returns_json()]] - `references` [EXTRACTED]
+- [[test_forward_pii_sanitized_and_ledger_entry()]] - `references` [EXTRACTED]
+- [[test_forward_without_auth_rejected()]] - `references` [EXTRACTED]
+- [[test_ssh_submit_queues_approval()]] - `references` [EXTRACTED]
+- [[test_status_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

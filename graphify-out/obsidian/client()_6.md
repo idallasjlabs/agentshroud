@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_44]] - `references` [EXTRACTED]
+- [[fixture_42]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 

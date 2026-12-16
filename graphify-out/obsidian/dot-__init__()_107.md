@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_intel_endpoint.py"
+source_file: "gateway/security/citation_verifier.py"
 type: "code"
 community: "make_httpx_fetcher"
-location: "L191"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[_StreamResp]] - `method` [EXTRACTED]
+- [[CitationVerifier]] - `method` [EXTRACTED]
+- [[Fetcher]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

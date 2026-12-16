@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "make_proxy"
-location: "L125"
+community: "test_sanitizer.py"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/test_sanitizerpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Exception_3]] - `references` [EXTRACTED]
-- [[FakeConn]] - `method` [EXTRACTED]
+- [[_FakeAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

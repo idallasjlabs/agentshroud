@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L384"
+community: "KillSwitchError"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/KillSwitchError
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `references` [EXTRACTED]
-- [[ObsidianVault]] - `method` [EXTRACTED]
-- [[date]] - `references` [EXTRACTED]
+- [[dot-__init__()_36]] - `calls` [EXTRACTED]
+- [[KillSwitchError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/KillSwitchError

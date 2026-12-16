@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
 community: "EdgeStore"
-location: "L115"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
-- [[Path_40]] - `references` [EXTRACTED]
+- [[Facade]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

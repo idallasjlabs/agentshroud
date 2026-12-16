@@ -1,28 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/PromptGuard
 ---
 
 # asyncio
 
 ## Connections
-- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
-- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
-- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
-- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
-- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
+- [[dot-test_1000_entries_under_5s()]] - `references` [EXTRACTED]
+- [[dot-test_1000_messages_under_10s()]] - `references` [EXTRACTED]
+- [[dot-test_100_inbound_messages_under_5s()]] - `references` [EXTRACTED]
+- [[dot-test_100_outbound_messages_under_5s()]] - `references` [EXTRACTED]
+- [[dot-test_pii_detection_accuracy_at_scale()]] - `references` [EXTRACTED]
+- [[dot-test_pii_inbound_latency()]] - `references` [EXTRACTED]
+- [[dot-test_query_after_1000_entries()]] - `references` [EXTRACTED]
+- [[dot-test_single_inbound_under_200ms()]] - `references` [EXTRACTED]
+- [[dot-test_single_message_pipeline_under_100ms()]] - `references` [EXTRACTED]
+- [[dot-test_single_outbound_under_200ms()]] - `references` [EXTRACTED]
+- [[dot-test_write_baseline_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

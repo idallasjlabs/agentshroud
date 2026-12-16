@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_compile_detection_patterns()_1]] - `calls` [EXTRACTED]
 - [[dot-_load_protected_content()]] - `calls` [EXTRACTED]
-- [[Any_86]] - `references` [EXTRACTED]
+- [[Any_85]] - `references` [EXTRACTED]
 - [[Initialize prompt protection system. Args config Configuration dictionary…]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `method` [EXTRACTED]
 

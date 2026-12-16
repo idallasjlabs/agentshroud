@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "code"
-community: "lifespan.py"
+community: "make_event"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/make_event
 ---
 
 # bus()
 
 ## Connections
 - [[EventBus]] - `uses` [INFERRED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[fixture_62]] - `references` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/make_event

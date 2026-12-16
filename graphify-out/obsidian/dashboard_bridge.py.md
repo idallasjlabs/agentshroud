@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Relays 0.0.0.0HERMES_DASHBOARD_BRIDGE_PORT - 127.0.0.1HERMES_DASHBOARD_PORT.…]] - `rationale_for` [EXTRACTED]
-- [[_handle()_2]] - `contains` [EXTRACTED]
-- [[_pipe()_2]] - `contains` [EXTRACTED]
+- [[_handle()]] - `contains` [EXTRACTED]
+- [[_pipe()]] - `contains` [EXTRACTED]
 - [[_read_request_headers()]] - `contains` [EXTRACTED]
 - [[main()_4]] - `contains` [EXTRACTED]
 - [[rewrite_request_headers()]] - `contains` [EXTRACTED]

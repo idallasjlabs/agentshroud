@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "TestIsContainerRunning"
-location: "L145"
+community: "make_proxy"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestIsContainerRunning
+  - community/make_proxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeResp_1]] - `method` [EXTRACTED]
+- [[Exception_2]] - `references` [EXTRACTED]
+- [[FakeConn]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIsContainerRunning
+#graphify/code #graphify/EXTRACTED #community/make_proxy

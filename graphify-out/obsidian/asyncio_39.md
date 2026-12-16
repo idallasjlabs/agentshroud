@@ -1,24 +1,38 @@
 ---
 source_file: ""
 type: "code"
-community: "hermes_dashboard_ws_proxy"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/make_event
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
-- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
-- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
-- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
-- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
-- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
-- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
+- [[test_manage_egress_add_remove_rule_and_risk()]] - `references` [EXTRACTED]
+- [[test_manage_egress_emergency_toggle()]] - `references` [EXTRACTED]
+- [[test_manage_egress_log_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_egress_pending_endpoint_includes_summary()]] - `references` [EXTRACTED]
+- [[test_manage_egress_rules_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_privacy_policy_and_audit_endpoints()]] - `references` [EXTRACTED]
+- [[test_manage_scan_all_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_scanners_history_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_scanners_summary_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_correlation_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_events_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_export_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_export_invalid_format()]] - `references` [EXTRACTED]
+- [[test_manage_soc_report_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - `references` [EXTRACTED]
+- [[test_outbound_quarantine_endpoints()]] - `references` [EXTRACTED]
+- [[test_quarantine_list_endpoint()]] - `references` [EXTRACTED]
+- [[test_quarantine_release_and_discard_flow()]] - `references` [EXTRACTED]
+- [[test_quarantine_summary_endpoint()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_empty()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_limit()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_returns_history()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_status_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/make_event

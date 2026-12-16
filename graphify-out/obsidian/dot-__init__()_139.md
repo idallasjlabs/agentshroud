@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "LLMProxy"
-location: "L540"
+community: "test_llm_proxy.py"
+location: "L797"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/test_llm_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeToolACL]] - `method` [EXTRACTED]
+- [[_HeadFakeResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxy
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

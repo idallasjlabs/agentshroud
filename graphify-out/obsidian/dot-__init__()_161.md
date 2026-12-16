@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/collaborator_tracker.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "CollaboratorActivityTracker"
-location: "L54"
+community: "AlertTelegramRelay"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
-- [[Path_48]] - `references` [EXTRACTED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Compose the human-readable weekly summary posted as the comment. - commits…]] - `rationale_for` [EXTRACTED]
-- [[datetime_4]] - `references` [EXTRACTED]
+- [[datetime_3]] - `references` [EXTRACTED]
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
 - [[run()_3]] - `calls` [EXTRACTED]
 

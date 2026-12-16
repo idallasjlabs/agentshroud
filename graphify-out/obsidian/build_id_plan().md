@@ -12,10 +12,10 @@ tags:
 # build_id_plan()
 
 ## Connections
-- [[Any_44]] - `references` [EXTRACTED]
+- [[Any_41]] - `references` [EXTRACTED]
 - [[Compute the per-entry rewrite plan and manual-review buckets. Returns (plan,…]] - `rationale_for` [EXTRACTED]
 - [[_advisory_text_tokens()]] - `calls` [EXTRACTED]
-- [[main()_24]] - `calls` [EXTRACTED]
+- [[main()_23]] - `calls` [EXTRACTED]
 - [[match_entry()]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 

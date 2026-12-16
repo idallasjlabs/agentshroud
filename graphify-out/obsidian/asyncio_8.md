@@ -1,22 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_audit.py"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[test_full_pipeline_clean_message()]] - `references` [EXTRACTED]
-- [[test_full_pipeline_pii_message()]] - `references` [EXTRACTED]
-- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
-- [[test_pii_and_prompt_guard_both_trigger()]] - `references` [EXTRACTED]
-- [[test_pipeline_concurrent_messages()]] - `references` [EXTRACTED]
-- [[test_response_credential_blocking()]] - `references` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
+- [[dot-test_body_agent_id_used_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_clean_result_accepted()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_result_missing_server_name_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_result_requires_auth()]] - `references` [EXTRACTED]
+- [[dot-test_result_returns_processing_time()]] - `references` [EXTRACTED]
+- [[dot-test_result_with_null_content()]] - `references` [EXTRACTED]
+- [[dot-test_result_with_pii_is_audited_not_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_discover_upstream_versions.py"
+source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "FakeSources"
-location: "L464"
+community: "A2APeerTestDouble"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeSources
+  - community/A2APeerTestDouble
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeSources]] - `method` [EXTRACTED]
+- [[A2APeerTestDouble]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeSources
+#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble

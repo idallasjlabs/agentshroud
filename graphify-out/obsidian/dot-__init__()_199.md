@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
 community: "A2APolicyConfig"
-location: "L393"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `calls` [EXTRACTED]
-- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[HermesA2AForwarder]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

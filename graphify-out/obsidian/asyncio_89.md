@@ -1,22 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "_mock_response"
+community: ".test_write_file_non_numeric_stdout_falls_back_to_zero_bytes"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_mock_response
+  - community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes
 ---
 
 # asyncio
 
 ## Connections
-- [[test_generic_target_returns_json_as_is()]] - `references` [EXTRACTED]
-- [[test_generic_target_sends_content_body()]] - `references` [EXTRACTED]
-- [[test_openai_empty_choices_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_malformed_response_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_payload_includes_model()]] - `references` [EXTRACTED]
-- [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
-- [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
+- [[dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - `references` [EXTRACTED]
+- [[dot-test_write_file_oserror_from_subprocess()]] - `references` [EXTRACTED]
+- [[dot-test_write_file_remote_command_is_identical_across_calls()]] - `references` [EXTRACTED]
+- [[dot-test_write_file_sends_path_and_content_via_stdin()]] - `references` [EXTRACTED]
+- [[dot-test_write_file_timeout()]] - `references` [EXTRACTED]
+- [[dot-test_write_file_unknown_host_raises()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_mock_response
+#graphify/code #graphify/EXTRACTED #community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes

@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "AuditExportConfig"
-location: "L65"
+community: "EnvelopeSigner"
+location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditExportConfig
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[AuditExportConfig]] - `references` [EXTRACTED]
-- [[AuditExporter]] - `method` [EXTRACTED]
-- [[AuditStore]] - `references` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[ObsidianVault]] - `method` [EXTRACTED]
+- [[date]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditExportConfig
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FakeClock_1]] - `calls` [EXTRACTED]
-- [[fixture_34]] - `references` [EXTRACTED]
+- [[fixture_28]] - `references` [EXTRACTED]
 - [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

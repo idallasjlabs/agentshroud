@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/encoding_detector.py"
+source_file: "gateway/proxy/sidecar.py"
 type: "code"
 community: "test_e2e_proxy.py"
-location: "L69"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[EncodingConfig]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `method` [EXTRACTED]
+- [[SidecarScanner]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

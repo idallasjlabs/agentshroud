@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-_handle()_1]] - `calls` [EXTRACTED]
 - [[AlertTelegramRelay]] - `method` [EXTRACTED]
-- [[Any_60]] - `references` [EXTRACTED]
+- [[Any_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

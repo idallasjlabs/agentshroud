@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_wrap_response"
-location: "L5889"
+community: ".test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval"
+location: "L3007"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_non_owner_bare_domain_triggers_egress_preflight_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval
