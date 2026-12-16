@@ -12,13 +12,13 @@ tags:
 # .test_unknown_user_repeated_start_still_gets_pending_notice()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[Unknown users should still receive pending notice on repeated start during…]] - `rationale_for` [EXTRACTED]
-- [[_make_update()_1]] - `calls` [EXTRACTED]
+- [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 - [[fake_owner_notice()_21]] - `contains` [EXTRACTED]
 - [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
 - [[fake_pending_notice()_3]] - `contains` [EXTRACTED]

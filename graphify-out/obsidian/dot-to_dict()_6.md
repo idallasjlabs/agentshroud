@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
+source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "AgentRegistry"
-location: "L74"
+community: "KillSwitchConfig"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/KillSwitchConfig
 ---
 
 # .to_dict()
 
 ## Connections
-- [[AgentRegistry]] - `method` [EXTRACTED]
-- [[Serialize registry to dict.]] - `rationale_for` [EXTRACTED]
+- [[Any_31]] - `references` [EXTRACTED]
+- [[Convert configuration to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
+- [[KillSwitchConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

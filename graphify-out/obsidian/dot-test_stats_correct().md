@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Stats reflect actual data.]] - `rationale_for` [EXTRACTED]
 - [[TestChainExportAndVerification]] - `method` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

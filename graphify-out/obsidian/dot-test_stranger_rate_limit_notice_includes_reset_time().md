@@ -12,11 +12,11 @@ tags:
 # .test_stranger_rate_limit_notice_includes_reset_time()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestStrangerRateLimit]] - `method` [EXTRACTED]
 - [[_send_stranger_rate_limit_notice must include a reset time in HHMM UTC format.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 - [[fake_urlopen()_79]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_20]] - `indirect_call` [INFERRED]
 

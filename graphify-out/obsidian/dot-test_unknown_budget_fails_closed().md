@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_token"
 location: "L665"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_token
 ---
 
 # .test_unknown_budget_fails_closed()
@@ -17,4 +17,4 @@ tags:
 - [[_text()_1]] - `calls` [EXTRACTED]
 - [[_token()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_token

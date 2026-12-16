@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "SSHResult"
+community: "TestSSHExec"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHResult
+  - community/TestSSHExec
 ---
 
 # .test_ssh_exec_denied_command()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSSHExec]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHResult
+#graphify/code #graphify/EXTRACTED #community/TestSSHExec

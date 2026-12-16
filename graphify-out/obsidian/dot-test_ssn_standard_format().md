@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[SSN in standard XXX-XX-XXXX format.]] - `rationale_for` [EXTRACTED]
 - [[TestPIIDetection]] - `method` [EXTRACTED]
-- [[asyncio_28]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

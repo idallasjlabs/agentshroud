@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "tool_result_injection.py"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/tool_result_injectionpy
 ---
 
 # .test_xml_function_injection_detection()
@@ -15,4 +15,4 @@ tags:
 - [[Test detection of XML function call injection.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy

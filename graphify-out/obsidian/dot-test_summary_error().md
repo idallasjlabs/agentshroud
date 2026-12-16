@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "test_security_audit.py"
-location: "L525"
+community: "parse_trivy_output"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/parse_trivy_output
 ---
 
 # .test_summary_error()
 
 ## Connections
-- [[TestClamAVSummary]] - `method` [EXTRACTED]
+- [[TestTrivySummary_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

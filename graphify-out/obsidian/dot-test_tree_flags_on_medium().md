@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "TestAggregation"
+community: "SkillGuard"
 location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAggregation
+  - community/SkillGuard
 ---
 
 # .test_tree_flags_on_medium()
@@ -15,4 +15,4 @@ tags:
 - [[SkillGuard]] - `references` [EXTRACTED]
 - [[TestAggregation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAggregation
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

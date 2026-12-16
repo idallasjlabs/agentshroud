@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "TestKeyScoping"
+community: "test_key_vault.py"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyScoping
+  - community/test_key_vaultpy
 ---
 
 # .test_unscoped_agent_denied()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestKeyScoping]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyScoping
+#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy

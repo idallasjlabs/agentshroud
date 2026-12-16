@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "WebProxyResult"
-location: "L75"
+community: "AuditEvent"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/AuditEvent
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_79]] - `references` [EXTRACTED]
-- [[WebProxyResult]] - `method` [EXTRACTED]
+- [[AuditEvent]] - `method` [EXTRACTED]
+- [[Convert to dictionary representation.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/AuditEvent

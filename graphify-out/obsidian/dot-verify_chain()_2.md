@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "AuditChain"
-location: "L271"
+community: "IntelReportStore"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/IntelReportStore
 ---
 
 # .verify_chain()
 
 ## Connections
-- [[AuditChain]] - `method` [EXTRACTED]
-- [[Verify the integrity of the retained hash-chain window. When the bounded window…]] - `rationale_for` [EXTRACTED]
+- [[dot-load_all()_1]] - `calls` [EXTRACTED]
+- [[IntelReportStore]] - `method` [EXTRACTED]
+- [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

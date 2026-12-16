@@ -1,19 +1,25 @@
 ---
-source_file: "gateway/security/key_rotation.py"
+source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "KeyRotationManager"
-location: "L110"
+community: "_make_token"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/_make_token
 ---
 
 # .validate()
 
 ## Connections
-- [[Any_59]] - `references` [EXTRACTED]
-- [[CredentialValidator]] - `method` [EXTRACTED]
-- [[Validate a credential. Returns tuple (is_valid, message)]] - `rationale_for` [EXTRACTED]
+- [[dot-_decode_token()]] - `calls` [EXTRACTED]
+- [[dot-_log()]] - `calls` [EXTRACTED]
+- [[AudienceMismatch]] - `calls` [EXTRACTED]
+- [[IssuerMismatch]] - `calls` [EXTRACTED]
+- [[ScopeViolation]] - `calls` [EXTRACTED]
+- [[TokenError]] - `calls` [EXTRACTED]
+- [[TokenExpiredError]] - `calls` [EXTRACTED]
+- [[TokenValidationResult]] - `calls` [EXTRACTED]
+- [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/_make_token

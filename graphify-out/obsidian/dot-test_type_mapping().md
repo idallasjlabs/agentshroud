@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestCoerceToWSEventExtra]] - `method` [EXTRACTED]
 - [[_coerce_to_ws_event()]] - `calls` [EXTRACTED]
-- [[parametrize_22]] - `references` [EXTRACTED]
+- [[parametrize_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

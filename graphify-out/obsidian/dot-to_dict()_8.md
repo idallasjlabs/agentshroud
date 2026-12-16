@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "test_canary.py"
-location: "L50"
+community: "EgressApprovalQueue"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/EgressApprovalQueue
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_58]] - `references` [EXTRACTED]
-- [[CanaryResult_1]] - `method` [EXTRACTED]
+- [[EgressScope]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

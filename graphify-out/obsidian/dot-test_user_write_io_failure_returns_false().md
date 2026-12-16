@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestWriteFailurePath]] - `method` [EXTRACTED]
-- [[_boom()_13]] - `contains` [EXTRACTED]
-- [[_boom()_12]] - `indirect_call` [INFERRED]
+- [[_boom()_12]] - `contains` [EXTRACTED]
+- [[_boom()_11]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: "IntelReportStore"
-location: "L278"
+community: "MCPAuditTrail"
+location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/MCPAuditTrail
 ---
 
 # .verify_chain()
 
 ## Connections
-- [[dot-load_all()_1]] - `calls` [EXTRACTED]
-- [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - `rationale_for` [EXTRACTED]
+- [[dot-generate_report()]] - `calls` [EXTRACTED]
+- [[MCPAuditTrail]] - `method` [EXTRACTED]
+- [[Verify integrity of the retained MCP audit hash-chain window. Anchors at the…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

@@ -12,6 +12,6 @@ tags:
 # .test_update_config_rejects_unknown_keys()
 
 ## Connections
-- [[TestConfig]] - `method` [EXTRACTED]
+- [[TestConfig_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestConfig

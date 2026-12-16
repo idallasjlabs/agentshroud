@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestSuspendedDropNotice]] - `method` [EXTRACTED]
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap()]] - `calls` [EXTRACTED]
 - [[capture()_2]] - `contains` [EXTRACTED]
 - [[capture()]] - `indirect_call` [INFERRED]

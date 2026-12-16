@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[MultiTurnTracker]] - `calls` [EXTRACTED]
 - [[TestResponseConsistency]] - `method` [EXTRACTED]
-- [[fixture_31]] - `references` [EXTRACTED]
+- [[fixture_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestResponseConsistency
