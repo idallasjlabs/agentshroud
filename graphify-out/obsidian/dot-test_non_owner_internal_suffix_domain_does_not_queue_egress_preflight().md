@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Internalnon-routable pseudo-TLDs should not enter approval queue.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]

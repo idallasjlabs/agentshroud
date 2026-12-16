@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test that RBAC allows authorized access.]] - `rationale_for` [EXTRACTED]
 - [[TestRBACIntegration]] - `method` [EXTRACTED]
-- [[asyncio_61]] - `references` [EXTRACTED]
+- [[asyncio_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

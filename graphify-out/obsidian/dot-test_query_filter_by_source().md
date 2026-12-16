@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Filter entries by source.]] - `rationale_for` [EXTRACTED]
 - [[TestChainExportAndVerification]] - `method` [EXTRACTED]
-- [[asyncio_25]] - `references` [EXTRACTED]
+- [[asyncio_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

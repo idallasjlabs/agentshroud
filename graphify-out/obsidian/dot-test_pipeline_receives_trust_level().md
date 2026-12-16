@@ -15,7 +15,7 @@ tags:
 - [[Proxy should pass ownernon-owner trust level into outbound pipeline.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
-- [[process_outbound()_5]] - `contains` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
+- [[process_outbound()_7]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_pipeline_receives_trust_level

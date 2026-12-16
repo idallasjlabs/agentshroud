@@ -15,7 +15,7 @@ tags:
 - [[PunycodeIDN domains should be rejected from approval queue.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 - [[check_async()_58]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

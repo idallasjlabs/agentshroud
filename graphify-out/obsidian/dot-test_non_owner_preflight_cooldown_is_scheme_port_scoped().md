@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Inbound preflight dedupe should still queue when scheme changes.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
 community: "_linked"
-location: "L244"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED

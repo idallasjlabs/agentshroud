@@ -15,7 +15,7 @@ tags:
 - [[Non-http schemes should never queue web-fetch approvals.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
-- [[check_async()_21]] - `contains` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
+- [[check_async()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval

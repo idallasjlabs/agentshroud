@@ -15,6 +15,6 @@ tags:
 - [[Partial model sentence variants should still be rewritten deterministically.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_sanitizer

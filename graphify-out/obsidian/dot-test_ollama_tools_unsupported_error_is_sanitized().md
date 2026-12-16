@@ -15,6 +15,6 @@ tags:
 - [[Raw model capability errors should be rewritten to actionable guidance.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_ollama_tools_unsupported_error_is_sanitized
