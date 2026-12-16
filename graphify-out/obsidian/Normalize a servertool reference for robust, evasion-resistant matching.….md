@@ -12,6 +12,6 @@ tags:
 # Normalize a server/tool reference for robust, evasion-resistant matching.…
 
 ## Connections
-- [[_norm()_1]] - `rationale_for` [EXTRACTED]
+- [[_norm()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine

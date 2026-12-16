@@ -12,8 +12,8 @@ tags:
 # GitGuard
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_20]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_23]] - `method` [EXTRACTED]
 - [[dot-_analyze_file_content()]] - `method` [EXTRACTED]
 - [[dot-_analyze_script_content()]] - `method` [EXTRACTED]
 - [[dot-_analyze_script_file()]] - `method` [EXTRACTED]
@@ -50,7 +50,7 @@ tags:
 - [[git_guard.py]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[scan_repository()]] - `calls` [EXTRACTED]
 - [[t_git()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]

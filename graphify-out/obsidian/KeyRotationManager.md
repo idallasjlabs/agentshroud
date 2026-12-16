@@ -12,8 +12,8 @@ tags:
 # KeyRotationManager
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_160]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_99]] - `method` [EXTRACTED]
 - [[dot-_generate_new_credential()]] - `method` [EXTRACTED]
 - [[dot-_read_credential_from_1password()]] - `method` [EXTRACTED]
 - [[dot-_retire_old_credential_after_grace_period()]] - `method` [EXTRACTED]

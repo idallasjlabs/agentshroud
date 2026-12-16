@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "rationale"
-community: "RBACConfig"
+community: "_FakeRBAC"
 location: "L165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/_FakeRBAC
 ---
 
 # Minimal RBAC stand-in with controllable check_permission results.
 
 ## Connections
-- [[_FakeRBAC_1]] - `rationale_for` [EXTRACTED]
+- [[_FakeRBAC]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/_FakeRBAC

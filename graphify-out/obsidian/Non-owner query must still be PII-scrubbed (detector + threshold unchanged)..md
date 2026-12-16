@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "SecurityPipeline"
 location: "L770"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/SecurityPipeline
 ---
 
 # Non-owner query must still be PII-scrubbed (detector + threshold unchanged).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_non_owner_inbound_query_still_redacted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline

@@ -12,14 +12,14 @@ tags:
 # MultiTurnTracker
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_15]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_17]] - `method` [EXTRACTED]
 - [[dot-_add_disclosure_event()]] - `method` [EXTRACTED]
 - [[dot-_analyze_agent_response()]] - `method` [EXTRACTED]
 - [[dot-_analyze_user_message()]] - `method` [EXTRACTED]
 - [[dot-_check_thresholds()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()]] - `method` [EXTRACTED]
-- [[dot-_compile_detection_patterns()_1]] - `method` [EXTRACTED]
+- [[dot-_compile_detection_patterns()]] - `method` [EXTRACTED]
 - [[dot-_normalize_query()]] - `method` [EXTRACTED]
 - [[dot-_score_message_patterns()]] - `method` [EXTRACTED]
 - [[dot-_score_response_patterns()]] - `method` [EXTRACTED]

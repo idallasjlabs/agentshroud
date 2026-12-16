@@ -12,7 +12,7 @@ tags:
 # IntelReportStore
 
 ## Connections
-- [[dot-__init__()_24]] - `method` [EXTRACTED]
+- [[dot-__init__()_27]] - `method` [EXTRACTED]
 - [[dot-_load_latest_file()]] - `method` [EXTRACTED]
 - [[dot-load_all()_1]] - `method` [EXTRACTED]
 - [[dot-load_latest()]] - `method` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[dot-test_verify_chain_empty_store_is_valid()]] - `references` [EXTRACTED]
 - [[dot-test_verify_chain_fails_for_tampered_entry()]] - `references` [EXTRACTED]
 - [[dot-test_verify_chain_passes_for_intact_store()]] - `references` [EXTRACTED]
-- [[dot-verify_chain()_1]] - `method` [EXTRACTED]
+- [[dot-verify_chain()_2]] - `method` [EXTRACTED]
 - [[Persistent store for competitive intelligence reports. Each report is saved as…]] - `rationale_for` [EXTRACTED]
 - [[TestIntelReportStore]] - `uses` [INFERRED]
 - [[TestVerifyReport]] - `uses` [INFERRED]

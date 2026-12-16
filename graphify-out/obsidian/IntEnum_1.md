@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "scan.py"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanpy
+  - community/TrustManager
 ---
 
 # IntEnum
 
 ## Connections
-- [[Recommendation]] - `inherits` [EXTRACTED]
-- [[Severity]] - `inherits` [EXTRACTED]
+- [[TrustLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanpy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

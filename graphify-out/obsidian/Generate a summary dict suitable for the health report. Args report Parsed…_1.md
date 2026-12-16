@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/security/trivy_report.py"
+source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "parse_trivy_output"
-location: "L189"
+community: "lifespan.py"
+location: "L260"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/lifespanpy
 ---
 
 # Generate a summary dict suitable for the health report. Args: report: Parsed…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_summary()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

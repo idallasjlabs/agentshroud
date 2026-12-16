@@ -12,7 +12,7 @@ tags:
 # MCP Tools Usage (MCPM)
 
 ## Connections
-- [[Purpose_79]] - `contains` [EXTRACTED]
+- [[Purpose_78]] - `contains` [EXTRACTED]
 - [[Related Skills_43]] - `contains` [EXTRACTED]
 - [[Usage_49]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mcpmREADME]] - `contains` [EXTRACTED]

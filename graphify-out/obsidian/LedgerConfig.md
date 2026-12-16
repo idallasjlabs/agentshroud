@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "DataLedger"
+community: "ingest_api/main.py"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/ingest_api/mainpy
 ---
 
 # LedgerConfig
 
 ## Connections
-- [[dot-__init__()_123]] - `references` [EXTRACTED]
+- [[dot-__init__()_220]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-ledger()]] - `calls` [EXTRACTED]
 - [[dot-ledger()_1]] - `calls` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[ledger()_2]] - `uses` [INFERRED]
 - [[ledger()_1]] - `uses` [INFERRED]
-- [[ledger.py]] - `imports` [EXTRACTED]
+- [[ledger.py_2]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[test_audit_chain.py]] - `imports` [EXTRACTED]
 - [[test_config()]] - `uses` [INFERRED]
@@ -45,4 +45,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataLedger
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

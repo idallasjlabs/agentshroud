@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "telegram_proxy.py"
+community: "Pydantic"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Pydantic
 ---
 
 # Key Configuration Models
 
 ## Connections
-- [[Pydantic_1]] - `contains` [EXTRACTED]
+- [[Pydantic]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/document #graphify/EXTRACTED #community/Pydantic

@@ -12,7 +12,7 @@ tags:
 # GatewayEmailService
 
 ## Connections
-- [[dot-__init__()_83]] - `method` [EXTRACTED]
+- [[dot-__init__()_88]] - `method` [EXTRACTED]
 - [[dot-build_message()]] - `method` [EXTRACTED]
 - [[dot-send()_1]] - `method` [EXTRACTED]
 - [[dot-sender()]] - `method` [EXTRACTED]

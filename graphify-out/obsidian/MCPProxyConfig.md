@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "MCPProxy"
+community: "test_mcp_proxy.py"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/test_mcp_proxypy
 ---
 
 # MCPProxyConfig
 
 ## Connections
-- [[dot-__init__()_86]] - `references` [EXTRACTED]
-- [[dot-__init__()_89]] - `references` [EXTRACTED]
+- [[dot-__init__()_91]] - `references` [EXTRACTED]
+- [[dot-__init__()_94]] - `references` [EXTRACTED]
 - [[dot-from_dict()_4]] - `method` [EXTRACTED]
 - [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
 - [[MCPPermissionManager]] - `uses` [INFERRED]
@@ -21,8 +21,8 @@ tags:
 - [[TestAllowDenyList]] - `uses` [INFERRED]
 - [[TestConfigParsing]] - `uses` [INFERRED]
 - [[Top-level MCP proxy configuration.]] - `rationale_for` [EXTRACTED]
+- [[config()_1]] - `uses` [INFERRED]
 - [[config()_2]] - `uses` [INFERRED]
-- [[config()_3]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[make_config()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: ".verify_shared_nothing"
+community: "AgentRegistry"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/verify_shared_nothing
+  - community/AgentRegistry
 ---
 
 # IsolationCheck
@@ -17,4 +17,4 @@ tags:
 - [[dot-verify_volume_isolation()]] - `calls` [EXTRACTED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/verify_shared_nothing
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

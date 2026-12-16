@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "rationale"
-community: "middleware.py"
+community: "lifespan.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/lifespanpy
 ---
 
 # Middleware Manager - P1 Security Hardening Orchestrates security modules for…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[middleware.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

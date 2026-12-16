@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: ".test_ollama_auth_required_error_is_sanitized"
+community: "asyncio"
 location: "L1832"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ollama_auth_required_error_is_sanitized
+  - community/asyncio
 ---
 
 # Ollama auth errors should map to concise operator guidance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_ollama_auth_required_error_is_sanitized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ollama_auth_required_error_is_sanitized
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

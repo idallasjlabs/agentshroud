@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "code"
-community: "MetadataGuard"
+community: "test_all_modules_enforce.py"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/test_all_modules_enforcepy
 ---
 
 # MetadataGuard
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_197]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_189]] - `method` [EXTRACTED]
 - [[dot-check_for_exif()]] - `method` [EXTRACTED]
 - [[dot-check_oversized_headers()]] - `method` [EXTRACTED]
 - [[dot-get_document_tag()]] - `method` [EXTRACTED]
-- [[dot-guard()_5]] - `calls` [EXTRACTED]
+- [[dot-guard()_3]] - `calls` [EXTRACTED]
 - [[dot-sanitize_filename()]] - `method` [EXTRACTED]
 - [[dot-sanitize_headers()]] - `method` [EXTRACTED]
 - [[dot-sanitize_image_metadata()]] - `method` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[test_metadata_guard.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

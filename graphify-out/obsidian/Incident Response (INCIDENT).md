@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-productionREADME]] - `contains` [EXTRACTED]
-- [[Purpose_57]] - `contains` [EXTRACTED]
+- [[Purpose_56]] - `contains` [EXTRACTED]
 - [[Related Skills_21]] - `contains` [EXTRACTED]
 - [[Usage_27]] - `contains` [EXTRACTED]
 

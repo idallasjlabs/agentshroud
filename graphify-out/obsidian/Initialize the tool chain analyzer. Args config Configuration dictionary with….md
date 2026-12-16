@@ -12,6 +12,6 @@ tags:
 # Initialize the tool chain analyzer. Args: config: Configuration dictionary with…
 
 ## Connections
-- [[dot-__init__()_37]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_41]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Any

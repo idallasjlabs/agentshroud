@@ -12,7 +12,7 @@ tags:
 # MiddlewareManager
 
 ## Connections
-- [[dot-__init__()_132]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `method` [EXTRACTED]
 - [[dot-_analyze_request_for_rbac()]] - `method` [EXTRACTED]
 - [[dot-_check_cross_session_access()]] - `method` [EXTRACTED]
 - [[dot-_check_rbac_permissions()]] - `method` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[dot-process_tool_result()]] - `method` [EXTRACTED]
 - [[dot-scan_tool_result()]] - `method` [EXTRACTED]
 - [[dot-set_config()]] - `method` [EXTRACTED]
-- [[dot-setup_method()]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_4]] - `calls` [EXTRACTED]
 - [[dot-test_all_module_attrs_exist_after_init()]] - `calls` [EXTRACTED]
 - [[dot-test_context_guard_init_raise_recorded_and_logged()]] - `calls` [EXTRACTED]
 - [[dot-test_endpoint_reports_no_key_collisions_and_high_total()]] - `calls` [EXTRACTED]
@@ -119,7 +119,7 @@ tags:
 - [[middleware.py]] - `contains` [EXTRACTED]
 - [[middleware_manager()]] - `uses` [INFERRED]
 - [[mm()]] - `uses` [INFERRED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[test_docs_accuracy.py]] - `imports` [EXTRACTED]
 - [[test_file_sandbox_message_gate.py]] - `imports` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `imports` [EXTRACTED]

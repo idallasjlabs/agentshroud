@@ -12,7 +12,7 @@ tags:
 # MCPToolCall
 
 ## Connections
-- [[dot-__post_init__()_7]] - `method` [EXTRACTED]
+- [[dot-__post_init__()_8]] - `method` [EXTRACTED]
 - [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
 - [[dot-process_tool_call()]] - `references` [EXTRACTED]
 - [[dot-test_audit_entry_created()]] - `calls` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[dot-test_injection_blocked()]] - `calls` [EXTRACTED]
 - [[dot-test_low_risk_tool_allowed()]] - `calls` [EXTRACTED]
 - [[dot-test_mixed_allowed_blocked_chain()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_bypass()_1]] - `calls` [EXTRACTED]
+- [[dot-test_owner_bypass()]] - `calls` [EXTRACTED]
 - [[dot-test_passthrough_allows_everything()]] - `calls` [EXTRACTED]
 - [[dot-test_passthrough_still_audits()]] - `calls` [EXTRACTED]
 - [[dot-test_pii_redacted_in_params()]] - `calls` [EXTRACTED]
