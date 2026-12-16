@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/soc/auth.py"
 type: "code"
-community: "GatewayBackedProvider"
-location: "L423"
+community: "RBACConfig"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/RBACConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_175]] - `calls` [EXTRACTED]
-- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[RBACManager]] - `references` [EXTRACTED]
+- [[Role]] - `references` [EXTRACTED]
+- [[SCLCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

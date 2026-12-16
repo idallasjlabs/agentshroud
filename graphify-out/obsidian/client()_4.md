@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_dashboard.py"
+source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
 community: "app"
-location: "L32"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,7 @@ tags:
 
 ## Connections
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_38]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_dashboard.py]] - `contains` [EXTRACTED]
+- [[fixture_45]] - `references` [EXTRACTED]
+- [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

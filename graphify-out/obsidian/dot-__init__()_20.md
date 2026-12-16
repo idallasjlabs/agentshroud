@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "make_proxy"
-location: "L445"
+community: "GitGuard"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/GitGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeApprovalQueue]] - `method` [EXTRACTED]
+- [[Args mode 'monitor' (log findings) or 'enforce' (quarantine suspicious files)]] - `rationale_for` [EXTRACTED]
+- [[GitGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/GitGuard

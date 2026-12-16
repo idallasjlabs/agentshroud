@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/subagent_monitor.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "SubagentMonitor"
-location: "L67"
+community: "A2APolicyConfig"
+location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/A2APolicyConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[SubagentMonitor]] - `method` [EXTRACTED]
-- [[SubagentMonitorConfig]] - `references` [EXTRACTED]
+- [[A2APolicyConfig]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

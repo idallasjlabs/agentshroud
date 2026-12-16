@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "ObsidianVault"
-location: "L742"
+community: "CronStateMonitor"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ObsidianVault
+  - community/CronStateMonitor
 ---
 
 # .__init__()
 
 ## Connections
-- [[ObsidianVault]] - `references` [EXTRACTED]
-- [[VaultTool]] - `method` [EXTRACTED]
+- [[_DispatchSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ObsidianVault
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/context_integrity.py"
+source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "test_context_integrity.py"
-location: "L64"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_84]] - `references` [EXTRACTED]
-- [[ContextIntegrityScorer]] - `method` [EXTRACTED]
+- [[SlackSocketClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

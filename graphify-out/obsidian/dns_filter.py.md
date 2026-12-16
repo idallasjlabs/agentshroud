@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "web_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/web_proxypy
 ---
 
 # dns_filter.py
@@ -18,9 +18,9 @@ tags:
 - [[DNSVerdict]] - `contains` [EXTRACTED]
 - [[EntropyCalculator]] - `contains` [EXTRACTED]
 - [[TunnelingPattern]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_dns_filter.py]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

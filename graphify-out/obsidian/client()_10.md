@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_egress_endpoints.py"
+source_file: "gateway/tests/test_version_routes.py"
 type: "code"
-community: "lifespan"
-location: "L16"
+community: "fixture"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/fixture
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_57]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
+- [[fixture_65]] - `references` [EXTRACTED]
+- [[test_version_routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/fixture

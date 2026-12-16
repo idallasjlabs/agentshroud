@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
 community: "TestOutboundPipelineIntegration"
-location: "L2974"
+location: "L2737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

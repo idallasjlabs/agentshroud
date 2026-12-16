@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "GatewayBackedProvider"
-location: "L149"
+community: "RBACConfig"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/RBACConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeSettings]] - `references` [EXTRACTED]
-- [[GatewayBackedProvider]] - `method` [EXTRACTED]
-- [[GatewayClient]] - `references` [EXTRACTED]
+- [[PermissionResult]] - `calls` [EXTRACTED]
+- [[_FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

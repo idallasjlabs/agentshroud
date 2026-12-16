@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/drift_detector.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "DriftDetector"
-location: "L62"
+community: "AlertTelegramRelay"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DriftDetector
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_init_db()_2]] - `calls` [EXTRACTED]
-- [[DriftDetector]] - `method` [EXTRACTED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DriftDetector
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

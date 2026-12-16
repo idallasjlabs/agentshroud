@@ -2,7 +2,7 @@
 source_file: "docker/setup-secrets.sh"
 type: "code"
 community: "setup-secrets.sh"
-location: "L654"
+location: "L656"
 tags:
   - graphify/code
   - graphify/EXTRACTED

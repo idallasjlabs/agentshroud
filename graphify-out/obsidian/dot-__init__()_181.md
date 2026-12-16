@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_middleware_coverage.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "_FakeRBAC"
-location: "L144"
+community: "test_edge_service_routes.py"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeRBAC
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeRBAC_2]] - `method` [EXTRACTED]
+- [[AsyncBaseTransport]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeRBAC
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

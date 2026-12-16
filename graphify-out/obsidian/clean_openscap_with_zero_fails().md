@@ -12,7 +12,7 @@ tags:
 # clean_openscap_with_zero_fails()
 
 ## Connections
-- [[fixture_15]] - `references` [EXTRACTED]
+- [[fixture_17]] - `references` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scorecard_scoringpy

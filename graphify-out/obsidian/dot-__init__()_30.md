@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L384"
+community: "test_telegram_replay.py"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/test_telegram_replaypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `references` [EXTRACTED]
-- [[ObsidianVault]] - `method` [EXTRACTED]
-- [[date]] - `references` [EXTRACTED]
+- [[dot-_init_db()]] - `calls` [EXTRACTED]
+- [[UpdateReplayBuffer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

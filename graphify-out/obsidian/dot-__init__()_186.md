@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/mfa_guard.py"
+source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L116"
+community: "web_proxy.py"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/web_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_decode_secret()]] - `calls` [EXTRACTED]
-- [[MFAGuard]] - `method` [EXTRACTED]
+- [[DNSFilter]] - `method` [EXTRACTED]
+- [[DNSFilterConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

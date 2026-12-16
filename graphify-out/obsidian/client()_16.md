@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_make_app()]] - `calls` [EXTRACTED]
-- [[fixture_106]] - `references` [EXTRACTED]
+- [[fixture_110]] - `references` [EXTRACTED]
 - [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "call_pipeline.py"
-location: "L139"
+community: "test_soc_edge.py"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/test_soc_edgepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_Window]] - `method` [EXTRACTED]
+- [[FakeCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

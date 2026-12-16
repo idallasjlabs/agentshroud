@@ -12,7 +12,7 @@ tags:
 # bypass_auth()
 
 ## Connections
-- [[fixture_37]] - `references` [EXTRACTED]
+- [[fixture_45]] - `references` [EXTRACTED]
 - [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

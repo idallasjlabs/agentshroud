@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/differential_pii_detector.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "DifferentialPIIDetector"
-location: "L314"
+community: "test_edge_service_routes.py"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_init_presidio()_1]] - `calls` [EXTRACTED]
-- [[DifferentialPIIConfig]] - `calls` [EXTRACTED]
-- [[DifferentialPIIDetector]] - `method` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

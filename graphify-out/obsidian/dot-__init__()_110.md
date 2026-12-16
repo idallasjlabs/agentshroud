@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L52"
+community: "WebContentScanner"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/WebContentScanner
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_111]] - `calls` [EXTRACTED]
-- [[TokenRejected]] - `method` [EXTRACTED]
+- [[WebContentScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

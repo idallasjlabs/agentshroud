@@ -1,22 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "test_us_ssn_regex_tightened.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_us_ssn_regex_tightenedpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_dashboard_requires_auth()_1]] - `references` [EXTRACTED]
-- [[test_dashboard_returns_html()]] - `references` [EXTRACTED]
-- [[test_dashboard_stats_returns_json()]] - `references` [EXTRACTED]
-- [[test_forward_pii_sanitized_and_ledger_entry()]] - `references` [EXTRACTED]
-- [[test_forward_without_auth_rejected()]] - `references` [EXTRACTED]
-- [[test_ssh_submit_queues_approval()]] - `references` [EXTRACTED]
-- [[test_status_endpoint()]] - `references` [EXTRACTED]
+- [[test_cve_dense_report_body_preserved()]] - `references` [EXTRACTED]
+- [[test_cve_pattern_not_flagged_as_ssn()]] - `references` [EXTRACTED]
+- [[test_cve_with_five_digit_suffix_not_flagged()]] - `references` [EXTRACTED]
+- [[test_real_ssn_still_flagged()]] - `references` [EXTRACTED]
+- [[test_ssn_at_start_of_string_still_flagged()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy

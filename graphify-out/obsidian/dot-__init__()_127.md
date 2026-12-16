@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/encoding_detector.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "EncodingDetector"
-location: "L69"
+community: "test_http_proxy_coverage.py"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EncodingDetector
+  - community/test_http_proxy_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EncodingConfig]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `method` [EXTRACTED]
+- [[_HeaderTimeoutReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EncodingDetector
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

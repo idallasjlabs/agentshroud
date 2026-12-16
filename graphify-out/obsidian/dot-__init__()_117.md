@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/oauth_service.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "EdgeOAuthService"
-location: "L53"
+community: "EdgeStore"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_116]] - `calls` [EXTRACTED]
-- [[OAuthFailure]] - `method` [EXTRACTED]
+- [[Facade]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

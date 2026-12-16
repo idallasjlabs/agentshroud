@@ -12,7 +12,7 @@ tags:
 # client()
 
 ## Connections
-- [[fixture_90]] - `references` [EXTRACTED]
+- [[fixture_93]] - `references` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

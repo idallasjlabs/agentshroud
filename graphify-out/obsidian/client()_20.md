@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "lifespan.py"
+community: "ingest_api/config.py"
 location: "L92"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/ingest_api/configpy
 ---
 
 # client()
@@ -19,7 +19,7 @@ tags:
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[Set up app state and provide TestClient._1]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_139]] - `references` [EXTRACTED]
+- [[fixture_137]] - `references` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

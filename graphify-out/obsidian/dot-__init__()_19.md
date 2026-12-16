@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/git_guard.py"
+source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "GitGuard"
-location: "L52"
+community: "LogBuffer"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/LogBuffer
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args mode 'monitor' (log findings) or 'enforce' (quarantine suspicious files)]] - `rationale_for` [EXTRACTED]
-- [[GitGuard]] - `method` [EXTRACTED]
+- [[LogBuffer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/LogBuffer

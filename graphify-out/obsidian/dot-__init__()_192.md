@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "A2APolicyConfig"
-location: "L393"
+community: "EdgeCallPipeline"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/EdgeCallPipeline
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APolicyConfig]] - `calls` [EXTRACTED]
-- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[dot-__init__()_193]] - `calls` [EXTRACTED]
+- [[_Denied]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

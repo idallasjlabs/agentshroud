@@ -1,24 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_rotation.py"
+community: "is_quota_exhausted"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/is_quota_exhausted
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_rotation()]] - `references` [EXTRACTED]
-- [[dot-test_grace_period_cleanup()]] - `references` [EXTRACTED]
-- [[dot-test_rotation_with_validation_failure()]] - `references` [EXTRACTED]
-- [[dot-test_successful_rotation_workflow()]] - `references` [EXTRACTED]
-- [[test_credentials_health_endpoint()]] - `references` [EXTRACTED]
-- [[test_credentials_status_endpoint()]] - `references` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_rotate_credential_endpoint()]] - `references` [EXTRACTED]
+- [[test_proxy_failover_on_post_retry_429()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted

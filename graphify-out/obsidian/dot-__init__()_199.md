@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L45"
+community: "ToolResultInjectionScanner"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/ToolResultInjectionScanner
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - `rationale_for` [EXTRACTED]
+- [[InjectionRule]] - `references` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

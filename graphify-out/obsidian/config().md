@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[KeyVaultConfig]] - `uses` [INFERRED]
-- [[fixture_7]] - `references` [EXTRACTED]
+- [[fixture_13]] - `references` [EXTRACTED]
 - [[test_key_vault.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_key_vaultpy

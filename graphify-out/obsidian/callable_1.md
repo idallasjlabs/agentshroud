@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ToolChainAnalyzer
 ---
 
 # callable
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[dot-add_alert_callback()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

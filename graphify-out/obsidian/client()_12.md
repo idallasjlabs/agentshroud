@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[auth_dep()_3]] - `indirect_call` [INFERRED]
-- [[fixture_87]] - `references` [EXTRACTED]
+- [[fixture_90]] - `references` [EXTRACTED]
 - [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

@@ -1,20 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "TestExecute"
+community: "hermes_dashboard_ws_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestExecute
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_execute_nonzero_exit()]] - `references` [EXTRACTED]
-- [[dot-test_execute_success()]] - `references` [EXTRACTED]
-- [[dot-test_execute_timeout()]] - `references` [EXTRACTED]
-- [[dot-test_execute_unknown_host()]] - `references` [EXTRACTED]
-- [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
+- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
+- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
+- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
+- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestExecute
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Any_52]] - `references` [EXTRACTED]
 - [[One row per pinned component in ``root``. Never omits a pin.]] - `rationale_for` [EXTRACTED]
-- [[Path_39]] - `references` [EXTRACTED]
+- [[Path_47]] - `references` [EXTRACTED]
 - [[_agent_rows()]] - `calls` [EXTRACTED]
 - [[_arg_rows()]] - `calls` [EXTRACTED]
 - [[_conduit_row()]] - `calls` [EXTRACTED]

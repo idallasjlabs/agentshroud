@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "FakeKeychain"
-location: "L244"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[dot-_load_config()]] - `calls` [EXTRACTED]
+- [[SecureBrowser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

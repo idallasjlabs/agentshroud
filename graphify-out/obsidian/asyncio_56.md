@@ -1,40 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/A2AProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_concurrent_log_event_single_store_keeps_linear_chain()]] - `references` [EXTRACTED]
-- [[dot-test_concurrent_log_event_two_connections_keeps_linear_chain()]] - `references` [EXTRACTED]
-- [[dot-test_event_to_dict_includes_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_export_cef()]] - `references` [EXTRACTED]
-- [[dot-test_export_filtering()]] - `references` [EXTRACTED]
-- [[dot-test_export_json()]] - `references` [EXTRACTED]
-- [[dot-test_export_json_ld()]] - `references` [EXTRACTED]
-- [[dot-test_hash_chain_integrity()]] - `references` [EXTRACTED]
-- [[dot-test_log_event()]] - `references` [EXTRACTED]
-- [[dot-test_log_event_default_bot_id_is_openclaw()]] - `references` [EXTRACTED]
-- [[dot-test_log_event_stores_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_migration_adds_bot_id_column()]] - `references` [EXTRACTED]
-- [[dot-test_query_events()]] - `references` [EXTRACTED]
-- [[dot-test_query_events_bot_filter()]] - `references` [EXTRACTED]
-- [[dot-test_query_events_bot_filter_combined_with_severity()]] - `references` [EXTRACTED]
-- [[dot-test_stats()_2]] - `references` [EXTRACTED]
-- [[dot-test_tamper_detection()]] - `references` [EXTRACTED]
-- [[dot-test_verify_after_archival_uses_explicit_anchor()]] - `references` [EXTRACTED]
-- [[dot-test_verify_after_archival_without_anchor_fails_closed()]] - `references` [EXTRACTED]
-- [[dot-test_verify_export_integrity()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_first_row_keeps_genesis_semantics()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_mid_chain_detects_relinked_first_row()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_mid_chain_detects_tampered_row()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_mid_chain_start_id_succeeds()]] - `references` [EXTRACTED]
-- [[dot-test_verify_unknown_start_id_fails_closed()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_never_policy_gated()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_still_audited()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_malformed_body_is_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_unknown_token_is_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

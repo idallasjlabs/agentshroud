@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_channel_ownership.py"
+source_file: "gateway/tests/test_api_contract_fuzz.py"
 type: "code"
 community: "app"
-location: "L37"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_37]] - `references` [EXTRACTED]
-- [[test_channel_ownership.py]] - `contains` [EXTRACTED]
+- [[fixture_44]] - `references` [EXTRACTED]
+- [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

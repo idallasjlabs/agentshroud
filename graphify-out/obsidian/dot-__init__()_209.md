@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/cron_state_monitor.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L69"
+community: "HTTPConnectProxy"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/HTTPConnectProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CronStateMonitor]] - `method` [EXTRACTED]
+- [[_MockWriter_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
-location: "L655"
+community: "_guarded_fetch"
+location: "L221"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_realtime_coveragepy
+  - community/_guarded_fetch
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_keepalive_breaks_on_construction_error()]] - `indirect_call` [INFERRED]
+- [[dot-test_propagates_fn_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/INFERRED #community/_guarded_fetch

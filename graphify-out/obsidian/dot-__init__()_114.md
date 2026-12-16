@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_jwt.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L31"
+community: "EdgeStore"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[Clock]] - `method` [EXTRACTED]
+- [[dot-__init__()_115]] - `calls` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

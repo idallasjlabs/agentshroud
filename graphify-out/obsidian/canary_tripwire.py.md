@@ -12,8 +12,8 @@ tags:
 # canary_tripwire.py
 
 ## Connections
-- [[CanaryConfig]] - `contains` [EXTRACTED]
-- [[CanaryResult_1]] - `contains` [EXTRACTED]
+- [[CanaryConfig_1]] - `contains` [EXTRACTED]
+- [[CanaryResult_2]] - `contains` [EXTRACTED]
 - [[CanaryTripwire]] - `contains` [EXTRACTED]
 - [[TripwireResponse]] - `contains` [EXTRACTED]
 - [[test_canary_tripwire.py]] - `imports_from` [EXTRACTED]

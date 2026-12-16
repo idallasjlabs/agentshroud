@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[AlertDispatcher]] - `uses` [INFERRED]
-- [[Path_62]] - `references` [EXTRACTED]
-- [[fixture_120]] - `references` [EXTRACTED]
+- [[Path_65]] - `references` [EXTRACTED]
+- [[fixture_123]] - `references` [EXTRACTED]
 - [[test_alert_dispatcher_retry.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

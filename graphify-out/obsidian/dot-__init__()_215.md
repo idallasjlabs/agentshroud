@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/file_sandbox.py"
+source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "middleware.py"
-location: "L187"
+community: "LogSanitizer"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/LogSanitizer
 ---
 
 # .__init__()
 
 ## Connections
-- [[FileSandbox]] - `method` [EXTRACTED]
-- [[FileSandboxConfig]] - `references` [EXTRACTED]
-- [[PIIScanner]] - `calls` [EXTRACTED]
+- [[dot-__init__()_215]] - `calls` [EXTRACTED]
+- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
+- [[LogSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

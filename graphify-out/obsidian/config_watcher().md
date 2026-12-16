@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "lifespan.py"
+community: "test_config_hot_reload.py"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_config_hot_reloadpy
 ---
 
 # config_watcher()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - `rationale_for` [EXTRACTED]
 - [[GatewayConfig]] - `references` [EXTRACTED]
-- [[Path_73]] - `references` [EXTRACTED]
+- [[Path_74]] - `references` [EXTRACTED]
 - [[_drive()]] - `calls` [EXTRACTED]
 - [[_drive()_1]] - `calls` [EXTRACTED]
 - [[_drive()_2]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_watcher_reloads_on_mtime_change()]] - `calls` [EXTRACTED]
 - [[test_watcher_stops_on_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

@@ -22,6 +22,6 @@ tags:
 - [[notify()_2]] - `contains` [EXTRACTED]
 - [[popup.js]] - `references` [EXTRACTED]
 - [[reportResult()]] - `contains` [EXTRACTED]
-- [[send()]] - `references` [EXTRACTED]
+- [[send()_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/backgroundjs

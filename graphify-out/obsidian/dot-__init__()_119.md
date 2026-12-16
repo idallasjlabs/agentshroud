@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/group_workspace.py"
+source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "TeamsConfig"
-location: "L95"
+community: "EdgeStore"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[GroupWorkspaceManager]] - `method` [EXTRACTED]
+- [[Clock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

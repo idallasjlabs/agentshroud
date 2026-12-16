@@ -1,17 +1,22 @@
 ---
-source_file: "gateway/security/env_guard.py"
+source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "EnvironmentGuard"
-location: "L36"
+community: "test_mfa_guard.py"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/test_mfa_guardpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvironmentGuard]] - `method` [EXTRACTED]
+- [[dot-_load_pending_store()]] - `calls` [EXTRACTED]
+- [[dot-from_env()_3]] - `calls` [EXTRACTED]
+- [[ApprovalQueue]] - `method` [EXTRACTED]
+- [[ApprovalQueueConfig]] - `references` [EXTRACTED]
+- [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - `rationale_for` [EXTRACTED]
+- [[MFAGuard]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

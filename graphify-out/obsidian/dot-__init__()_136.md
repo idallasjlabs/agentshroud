@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/audit_store.py"
+source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "AuditStore"
-location: "L126"
+community: "test_ws_e_rt2_inbound_encoding.py"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[AuditStore]] - `method` [EXTRACTED]
-- [[Path_40]] - `references` [EXTRACTED]
+- [[EncodingConfig]] - `calls` [EXTRACTED]
+- [[EncodingDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

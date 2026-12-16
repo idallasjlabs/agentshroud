@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "MetadataGuard"
-location: "L39"
+community: "NetworkValidator"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/NetworkValidator
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[NetworkValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

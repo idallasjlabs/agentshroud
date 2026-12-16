@@ -12,7 +12,7 @@ tags:
 # client()
 
 ## Connections
-- [[fixture_116]] - `references` [EXTRACTED]
+- [[fixture_118]] - `references` [EXTRACTED]
 - [[test_main.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

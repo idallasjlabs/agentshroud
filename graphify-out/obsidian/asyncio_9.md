@@ -1,28 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSessionManager"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_complete_user_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_cross_session_blocking()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_file_path_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_normalizes_invisible_unicode()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_own_workspace_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_user_identification()]] - `references` [EXTRACTED]
-- [[dot-test_multi_turn_block_reason_hides_score()]] - `references` [EXTRACTED]
-- [[dot-test_owner_admin_access()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_conversation_logging()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_user_id_extraction()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
+- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_requires_auth()]] - `references` [EXTRACTED]
+- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/ProxyResult
