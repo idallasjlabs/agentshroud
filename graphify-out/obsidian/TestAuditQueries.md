@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "TestAuditTrail"
 location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/TestAuditTrail
 ---
 
 # TestAuditQueries
@@ -17,7 +17,7 @@ tags:
 - [[dot-test_filter_by_agent()]] - `method` [EXTRACTED]
 - [[dot-test_filter_by_server()]] - `method` [EXTRACTED]
 - [[dot-test_filter_by_tool()]] - `method` [EXTRACTED]
-- [[dot-test_generate_report()_1]] - `method` [EXTRACTED]
+- [[dot-test_generate_report()]] - `method` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/TestAuditTrail

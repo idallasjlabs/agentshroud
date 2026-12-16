@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "TestCVE2026_9367TerminalToolDenied"
+community: "RBACConfig"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCVE2026_9367TerminalToolDenied
+  - community/RBACConfig
 ---
 
 # TestCollaboratorAccess
@@ -20,4 +20,4 @@ tags:
 - [[dot-test_collaborator_denied_unknown_by_default()]] - `method` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCVE2026_9367TerminalToolDenied
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

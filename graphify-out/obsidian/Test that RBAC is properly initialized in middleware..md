@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "RBACConfig"
+community: "TestRBACIntegration"
 location: "L365"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/TestRBACIntegration
 ---
 
 # Test that RBAC is properly initialized in middleware.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_rbac_initialization_in_middleware()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestRBACIntegration

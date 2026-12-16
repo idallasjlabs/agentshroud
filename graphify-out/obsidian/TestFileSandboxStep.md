@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_req"
+community: "_tool_req"
 location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/_tool_req
 ---
 
 # TestFileSandboxStep
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_sandbox_exception_fails_closed()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/_tool_req

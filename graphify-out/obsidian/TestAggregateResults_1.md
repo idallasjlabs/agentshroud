@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Any"
+community: "aggregate_results"
 location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/aggregate_results
 ---
 
 # TestAggregateResults
@@ -22,4 +22,4 @@ tags:
 - [[dot-test_totals_sum_across_scanners()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/aggregate_results

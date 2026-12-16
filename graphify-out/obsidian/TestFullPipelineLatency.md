@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIISanitizer"
+community: "ingest_api/main.py"
 location: "L208"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PIISanitizer
+  - community/ingest_api/mainpy
 ---
 
 # TestFullPipelineLatency
@@ -23,4 +23,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PIISanitizer
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

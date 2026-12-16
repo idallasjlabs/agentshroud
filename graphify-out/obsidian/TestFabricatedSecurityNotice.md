@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "TestOutboundInfoFilter"
+community: "TestFabricatedSecurityNotice"
 location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/TestFabricatedSecurityNotice
 ---
 
 # TestFabricatedSecurityNotice
 
 ## Connections
 - [[dot-_has_fabricated_match()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_7]] - `method` [EXTRACTED]
+- [[dot-setup_method()_23]] - `method` [EXTRACTED]
 - [[dot-test_blocked_unauthorized_command()]] - `method` [EXTRACTED]
 - [[dot-test_blocking_suspicious_code_execution()]] - `method` [EXTRACTED]
 - [[dot-test_case_insensitive()]] - `method` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[Test cases for the widened fabricated_security_notice pattern.]] - `rationale_for` [EXTRACTED]
 - [[test_outbound_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/TestFabricatedSecurityNotice

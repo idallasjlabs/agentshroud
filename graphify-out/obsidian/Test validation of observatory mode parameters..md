@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "test_observatory_mode.py"
+community: "TestObservatoryMode"
 location: "L473"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/TestObservatoryMode
 ---
 
 # Test validation of observatory mode parameters.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_observatory_mode_validation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/rationale #graphify/EXTRACTED #community/TestObservatoryMode

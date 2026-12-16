@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "test_clamav_pipeline.py"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_clamav_pipelinepy
 ---
 
 # Test replacement for asyncio.wait_for — raises TimeoutError. Closes the un-…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_timeout_wait_for()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/test_clamav_pipelinepy

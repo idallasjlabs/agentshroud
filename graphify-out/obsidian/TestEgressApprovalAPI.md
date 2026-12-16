@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "TestEgressApprovalQueue"
 location: "L395"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/TestEgressApprovalQueue
 ---
 
 # TestEgressApprovalAPI
@@ -26,4 +26,4 @@ tags:
 - [[Test suite for egress approval API endpoints.]] - `rationale_for` [EXTRACTED]
 - [[test_egress_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_time_one_filter()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_8]] - `method` [EXTRACTED]
+- [[dot-setup_method()_24]] - `method` [EXTRACTED]
 - [[dot-test_admin_private_service_data_redacted()]] - `method` [EXTRACTED]
 - [[dot-test_agentshroud_name_not_redacted()]] - `method` [EXTRACTED]
 - [[dot-test_code_block_filtering()]] - `method` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[dot-test_private_ip_filtering()]] - `method` [EXTRACTED]
 - [[dot-test_risk_classification()]] - `method` [EXTRACTED]
 - [[dot-test_security_architecture_filtering()]] - `method` [EXTRACTED]
-- [[dot-test_stats()_1]] - `method` [EXTRACTED]
+- [[dot-test_stats()]] - `method` [EXTRACTED]
 - [[dot-test_tailnet_id_filtering()]] - `method` [EXTRACTED]
 - [[dot-test_tailscale_hostname_filtering()]] - `method` [EXTRACTED]
 - [[dot-test_telegram_user_id_filtering()]] - `method` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # TestCanaryTripwire
 
 ## Connections
-- [[dot-setup_method()_29]] - `method` [EXTRACTED]
+- [[dot-setup_method()_30]] - `method` [EXTRACTED]
 - [[dot-test_api_key_canary()]] - `method` [EXTRACTED]
 - [[dot-test_base64_canary()]] - `method` [EXTRACTED]
 - [[dot-test_case_insensitive()_2]] - `method` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[dot-test_spaced_canary()]] - `method` [EXTRACTED]
 - [[dot-test_url_encoded_canary()]] - `method` [EXTRACTED]
 - [[dot-test_zero_width_bypass()]] - `method` [EXTRACTED]
-- [[CanaryConfig_1]] - `uses` [INFERRED]
+- [[CanaryConfig]] - `uses` [INFERRED]
 - [[CanaryTripwire]] - `uses` [INFERRED]
 - [[TripwireResponse]] - `uses` [INFERRED]
 - [[test_canary_tripwire.py]] - `contains` [EXTRACTED]

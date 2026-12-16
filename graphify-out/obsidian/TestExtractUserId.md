@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_req"
+community: "TestExtractUserId"
 location: "L681"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/TestExtractUserId
 ---
 
 # TestExtractUserId
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_session_context_priority()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/TestExtractUserId

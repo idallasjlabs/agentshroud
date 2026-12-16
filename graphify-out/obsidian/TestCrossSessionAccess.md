@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_req"
+community: "TestCrossSessionAccess"
 location: "L652"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/TestCrossSessionAccess
 ---
 
 # TestCrossSessionAccess
@@ -19,4 +19,4 @@ tags:
 - [[dot-test_owner_allowed()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/TestCrossSessionAccess

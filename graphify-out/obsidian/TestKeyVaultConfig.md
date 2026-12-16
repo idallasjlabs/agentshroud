@@ -12,7 +12,7 @@ tags:
 # TestKeyVaultConfig
 
 ## Connections
-- [[dot-test_default_config()_1]] - `method` [EXTRACTED]
+- [[dot-test_default_config()_3]] - `method` [EXTRACTED]
 - [[test_key_vault.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_key_vaultpy

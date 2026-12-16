@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_encoding_detector.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "test_e2e_proxy.py"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/test_e2e_proxypy
 ---
 
 # TestEncodingDetector
 
 ## Connections
-- [[dot-setup_method()_20]] - `method` [EXTRACTED]
+- [[dot-setup_method()_12]] - `method` [EXTRACTED]
 - [[dot-test_base64_detected()]] - `method` [EXTRACTED]
 - [[dot-test_config_disable_base64()]] - `method` [EXTRACTED]
 - [[dot-test_empty_input()]] - `method` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[EncodingDetector]] - `uses` [INFERRED]
 - [[test_encoding_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

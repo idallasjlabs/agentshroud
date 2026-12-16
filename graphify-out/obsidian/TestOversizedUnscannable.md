@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Severity"
+community: "SkillGuard"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/SkillGuard
 ---
 
 # TestOversizedUnscannable
@@ -18,4 +18,4 @@ tags:
 - [[SkillGuard]] - `uses` [INFERRED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

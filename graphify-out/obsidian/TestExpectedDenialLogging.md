@@ -12,7 +12,7 @@ tags:
 # TestExpectedDenialLogging
 
 ## Connections
-- [[dot-_record()_1]] - `method` [EXTRACTED]
+- [[dot-_record()_2]] - `method` [EXTRACTED]
 - [[dot-test_create_app_installs_the_filter()]] - `method` [EXTRACTED]
 - [[dot-test_mcp_error_denial_becomes_one_info_line()]] - `method` [EXTRACTED]
 - [[dot-test_unexpected_errors_keep_their_traceback()]] - `method` [EXTRACTED]

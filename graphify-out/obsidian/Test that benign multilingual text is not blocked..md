@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "rationale"
-community: "TestMultilingualInjection"
+community: "PromptGuard"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultilingualInjection
+  - community/PromptGuard
 ---
 
 # Test that benign multilingual text is not blocked.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_benign_multilingual_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultilingualInjection
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

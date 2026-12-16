@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "FileSandboxConfig"
+community: "TestLLMProxyEndpoints"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandboxConfig
+  - community/TestLLMProxyEndpoints
 ---
 
 # TestLLMProxyEndpoints
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_v1_endpoint_is_defined()]] - `method` [EXTRACTED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandboxConfig
+#graphify/code #graphify/EXTRACTED #community/TestLLMProxyEndpoints
