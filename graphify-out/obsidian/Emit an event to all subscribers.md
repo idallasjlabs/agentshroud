@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "lifespan.py"
+community: "make_event"
 location: "L65"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/make_event
 ---
 
 # Emit an event to all subscribers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-emit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/make_event

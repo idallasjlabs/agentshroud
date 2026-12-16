@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "test_resource_guard_limits.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/test_resource_guard_limitspy
 ---
 
 # Exception
 
 ## Connections
-- [[dot-_record_guard_init_failure()]] - `references` [EXTRACTED]
+- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

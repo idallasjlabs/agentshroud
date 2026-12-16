@@ -12,6 +12,6 @@ tags:
 # Create a PromptGuard instance for testing
 
 ## Connections
-- [[prompt_guard()_2]] - `rationale_for` [EXTRACTED]
+- [[prompt_guard()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/PromptGuard

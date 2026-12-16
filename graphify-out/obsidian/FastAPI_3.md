@@ -1,21 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
-type: "document"
-community: "test_soc_realtime_coverage.py"
-location: "L9"
+source_file: ""
+type: "code"
+community: "server.py"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/serverpy
 ---
 
 # FastAPI
 
 ## Connections
-- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
-- [[Purpose_123]] - `contains` [EXTRACTED]
-- [[Related Notes_59]] - `contains` [EXTRACTED]
-- [[Where Used_5]] - `contains` [EXTRACTED]
-- [[fastapi_2]] - `contains` [EXTRACTED]
+- [[_lifespan()]] - `references` [EXTRACTED]
+- [[server.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/serverpy

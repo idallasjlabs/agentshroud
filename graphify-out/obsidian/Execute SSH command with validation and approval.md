@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "BaseModel"
 location: "L981"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/BaseModel
 ---
 
 # Execute SSH command with validation and approval
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ssh_exec()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/BaseModel

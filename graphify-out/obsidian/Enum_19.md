@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/A2APolicyEngine
 ---
 
 # Enum
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
-- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
+- [[A2AMethod]] - `inherits` [EXTRACTED]
+- [[A2APolicyAction]] - `inherits` [EXTRACTED]
+- [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

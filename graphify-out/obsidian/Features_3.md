@@ -1,22 +1,22 @@
 ---
-source_file: "gateway/README.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
-location: "L28"
+community: "dashboard/README.md"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/dashboard/READMEmd
 ---
 
 # Features
 
 ## Connections
-- [[Approval Queue]] - `contains` [EXTRACTED]
-- [[Authentication_2]] - `contains` [EXTRACTED]
-- [[Data Ledger]] - `contains` [EXTRACTED]
-- [[Gateway Layer]] - `contains` [EXTRACTED]
-- [[Ingest API]] - `contains` [EXTRACTED]
-- [[PII Sanitizer]] - `contains` [EXTRACTED]
+- [[Action Feed]] - `contains` [EXTRACTED]
+- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
+- [[Data Ledger Viewer]] - `contains` [EXTRACTED]
+- [[Kill Switch_1]] - `contains` [EXTRACTED]
+- [[Memory Browser]] - `contains` [EXTRACTED]
+- [[Network Inspector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

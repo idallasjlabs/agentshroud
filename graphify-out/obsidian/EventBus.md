@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "lifespan.py"
+community: "make_event"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/make_event
 ---
 
 # EventBus
 
 ## Connections
-- [[dot-__init__()_12]] - `method` [EXTRACTED]
+- [[dot-__init__()_105]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-get_recent()]] - `method` [EXTRACTED]
-- [[dot-get_stats()]] - `method` [EXTRACTED]
+- [[dot-get_stats()_8]] - `method` [EXTRACTED]
 - [[dot-subscribe()]] - `method` [EXTRACTED]
 - [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
 - [[dot-unsubscribe()]] - `method` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_subscribed_relay_receives_bus_emissions()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/make_event

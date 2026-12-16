@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "_patch_urlopen"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/_patch_urlopen
 ---
 
 # Exception
 
 ## Connections
-- [[ForwardError]] - `inherits` [EXTRACTED]
-- [[RouterError]] - `inherits` [EXTRACTED]
+- [[_patch_urlopen()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/_patch_urlopen

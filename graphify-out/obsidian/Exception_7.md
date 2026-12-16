@@ -11,6 +11,6 @@ tags:
 # Exception
 
 ## Connections
-- [[SecurityError_1]] - `inherits` [EXTRACTED]
+- [[SecurityError_2]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

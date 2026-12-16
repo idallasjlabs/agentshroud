@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L900"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # Forget this' - permanently delete a ledger entry Implements right to erasure.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[delete_ledger_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuthRequired
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

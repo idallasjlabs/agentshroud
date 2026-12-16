@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "multi_turn_tracker.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/multi_turn_trackerpy
 ---
 
 # Enum
 
 ## Connections
-- [[MockEgressChannel]] - `inherits` [EXTRACTED]
-- [[MockThreatLevel]] - `inherits` [EXTRACTED]
-- [[test_web_proxy_security.py]] - `imports_from` [EXTRACTED]
+- [[AlertLevel]] - `inherits` [EXTRACTED]
+- [[DisclosureCategory]] - `inherits` [EXTRACTED]
+- [[multi_turn_tracker.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRole"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRole
+  - community/URLAnalyzer
 ---
 
 # Enum
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
-- [[group_rbac.py]] - `imports_from` [EXTRACTED]
+- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRole
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/collaborator_greeter.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "AgentTarget"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/AgentTarget
 ---
 
 # Collaborator daily greeting — fires on the first inbound Telegram message from…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[collaborator_greeter.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

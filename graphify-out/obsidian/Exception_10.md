@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_token"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_token
+  - community/AgentTarget
 ---
 
 # Exception
 
 ## Connections
-- [[TokenError]] - `inherits` [EXTRACTED]
+- [[ForwardError]] - `inherits` [EXTRACTED]
+- [[RouterError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_token
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -12,7 +12,7 @@ tags:
 # FakeProcess
 
 ## Connections
-- [[dot-__init__()_96]] - `method` [EXTRACTED]
+- [[dot-__init__()_95]] - `method` [EXTRACTED]
 - [[dot-kill()]] - `method` [EXTRACTED]
 - [[dot-terminate()]] - `method` [EXTRACTED]
 - [[dot-test_start_send_and_stop()]] - `calls` [EXTRACTED]

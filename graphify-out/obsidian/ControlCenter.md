@@ -24,7 +24,7 @@ tags:
 - [[dot-get_key()_1]] - `method` [EXTRACTED]
 - [[dot-make_api_request()]] - `method` [EXTRACTED]
 - [[dot-run()_5]] - `method` [EXTRACTED]
-- [[main()_26]] - `calls` [EXTRACTED]
+- [[main()_25]] - `calls` [EXTRACTED]
 - [[text_control_center.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ControlCenter

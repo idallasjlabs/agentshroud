@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "lifespan.py"
+community: "UserSessionManager"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/UserSessionManager
 ---
 
 # Create a temporary workspace.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-temp_workspace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

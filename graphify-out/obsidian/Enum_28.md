@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/soc/modelspy
 ---
 
 # Enum
@@ -15,7 +15,7 @@ tags:
 - [[EgressStatus]] - `inherits` [EXTRACTED]
 - [[HealthStatus]] - `inherits` [EXTRACTED]
 - [[Platform]] - `inherits` [EXTRACTED]
-- [[RiskLevel_6]] - `inherits` [EXTRACTED]
+- [[RiskLevel_5]] - `inherits` [EXTRACTED]
 - [[SCLInterface]] - `inherits` [EXTRACTED]
 - [[ServiceStatus]] - `inherits` [EXTRACTED]
 - [[Severity_1]] - `inherits` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[WSEventType]] - `inherits` [EXTRACTED]
 - [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

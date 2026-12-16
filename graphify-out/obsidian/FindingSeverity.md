@@ -12,10 +12,10 @@ tags:
 # FindingSeverity
 
 ## Connections
-- [[Enum_21]] - `inherits` [EXTRACTED]
+- [[Enum_20]] - `inherits` [EXTRACTED]
 - [[TestDangerousXMLDetection]] - `uses` [INFERRED]
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `uses` [INFERRED]
-- [[str_11]] - `inherits` [EXTRACTED]
+- [[str_10]] - `inherits` [EXTRACTED]
 - [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
 - [[web_content_scanner.py]] - `contains` [EXTRACTED]
 

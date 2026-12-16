@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "outbound_filter.py"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/triage-cve-mitigationspy
 ---
 
 # Enum
 
 ## Connections
-- [[InfoCategory]] - `inherits` [EXTRACTED]
-- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
+- [[Coverage]] - `inherits` [EXTRACTED]
+- [[VulnClass]] - `inherits` [EXTRACTED]
+- [[triage-cve-mitigations.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

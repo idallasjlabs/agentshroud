@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "FakeRBAC"
 location: "L374"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/FakeRBAC
 ---
 
 # Collaborator /start should reset blocked multi-turn tracker session.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_start_resets_multi_turn_tracker_for_collaborator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/FakeRBAC

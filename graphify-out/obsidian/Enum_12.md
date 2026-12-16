@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MemoryLifecycleConfig"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryLifecycleConfig
+  - community/serverpy
 ---
 
 # Enum
 
 ## Connections
-- [[ContentThreatType]] - `inherits` [EXTRACTED]
-- [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
+- [[_State]] - `inherits` [EXTRACTED]
+- [[server.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleConfig
+#graphify/code #graphify/EXTRACTED #community/serverpy

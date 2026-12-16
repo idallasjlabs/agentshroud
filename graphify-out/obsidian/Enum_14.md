@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "server.py"
+community: "EgressFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/EgressFilter
 ---
 
 # Enum
 
 ## Connections
-- [[_State]] - `inherits` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

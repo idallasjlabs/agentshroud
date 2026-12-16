@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "test_security_integration.py"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_security_integrationpy
 ---
 
 # Config with all security modules enabled.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[full_pipeline_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy

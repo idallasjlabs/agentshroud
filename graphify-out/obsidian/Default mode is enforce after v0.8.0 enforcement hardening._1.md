@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_monitor.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "EgressEvent"
-location: "L37"
+community: "deep_security_test"
+location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/deep_security_test
 ---
 
 # Default mode is enforce after v0.8.0 enforcement hardening.
 
 ## Connections
-- [[dot-test_default_mode_is_enforce()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressEvent
+#graphify/rationale #graphify/EXTRACTED #community/deep_security_test

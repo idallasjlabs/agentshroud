@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "EgressFilter"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressAction
+  - community/EgressFilter
 ---
 
 # EgressAction
 
 ## Connections
 - [[dot-_record()]] - `references` [EXTRACTED]
-- [[Enum_33]] - `inherits` [EXTRACTED]
+- [[Enum_14]] - `inherits` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
 - [[TestEgressFilter]] - `uses` [INFERRED]
@@ -33,7 +33,7 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[http_proxy.py_2]] - `imports` [EXTRACTED]
 - [[run()_6]] - `uses` [INFERRED]
-- [[str_20]] - `inherits` [EXTRACTED]
+- [[str_6]] - `inherits` [EXTRACTED]
 - [[test_connect_denied_by_egress_filter_returns_403()]] - `uses` [INFERRED]
 - [[test_connect_system_bypass_domain_skips_policy_checks()]] - `uses` [INFERRED]
 - [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `uses` [INFERRED]
@@ -49,4 +49,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressAction
+#graphify/code #graphify/INFERRED #community/EgressFilter

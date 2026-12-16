@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "OAuthSecurityValidator"
+community: "make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/make_proxy
 ---
 
 # Exception
 
 ## Connections
-- [[OAuthError]] - `inherits` [EXTRACTED]
+- [[dot-__init__()_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/make_proxy

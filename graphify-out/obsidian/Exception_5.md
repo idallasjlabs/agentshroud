@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchError"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchError
+  - community/SecureBrowser
 ---
 
 # Exception
 
 ## Connections
-- [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
+- [[SecurityError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchError
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

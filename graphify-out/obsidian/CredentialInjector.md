@@ -12,7 +12,7 @@ tags:
 # CredentialInjector
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
 - [[dot-__init__()_236]] - `method` [EXTRACTED]
 - [[dot-_load_credentials()]] - `method` [EXTRACTED]
 - [[dot-_load_default_mappings()]] - `method` [EXTRACTED]

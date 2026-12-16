@@ -12,8 +12,8 @@ tags:
 # ConnectionPool
 
 ## Connections
-- [[dot-__init__()_94]] - `calls` [EXTRACTED]
-- [[dot-__init__()_92]] - `method` [EXTRACTED]
+- [[dot-__init__()_93]] - `calls` [EXTRACTED]
+- [[dot-__init__()_91]] - `method` [EXTRACTED]
 - [[dot-get_or_create()]] - `method` [EXTRACTED]
 - [[dot-remove()]] - `method` [EXTRACTED]
 - [[dot-stop_all()]] - `method` [EXTRACTED]

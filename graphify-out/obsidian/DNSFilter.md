@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "deep_security_test"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/deep_security_test
 ---
 
 # DNSFilter
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_187]] - `method` [EXTRACTED]
+- [[dot-__init__()_232]] - `calls` [EXTRACTED]
+- [[dot-__init__()_186]] - `method` [EXTRACTED]
 - [[dot-_cleanup_rate_window()]] - `method` [EXTRACTED]
 - [[dot-_detect_tunneling()]] - `method` [EXTRACTED]
 - [[dot-_domain_in_allowlist()]] - `method` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_dns_filter.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "Role"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # Enum
@@ -15,4 +15,4 @@ tags:
 - [[ToolTier]] - `inherits` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Role

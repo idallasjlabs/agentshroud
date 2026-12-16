@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "deep_security_test"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/deep_security_test
 ---
 
 # DNSFilterConfig
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_187]] - `references` [EXTRACTED]
+- [[dot-__init__()_232]] - `calls` [EXTRACTED]
+- [[dot-__init__()_186]] - `references` [EXTRACTED]
 - [[dot-dns_filter()]] - `calls` [EXTRACTED]
 - [[dot-test_dns_filter_config()]] - `calls` [EXTRACTED]
 - [[dot-test_dns_filter_default_enforce()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

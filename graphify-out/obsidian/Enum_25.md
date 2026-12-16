@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestEgressApprovalQueue"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressApprovalQueue
+  - community/GroupRoleResolver
 ---
 
 # Enum
 
 ## Connections
-- [[ApprovalMode]] - `inherits` [EXTRACTED]
-- [[ApprovalResult]] - `inherits` [EXTRACTED]
-- [[RiskLevel_5]] - `inherits` [EXTRACTED]
-- [[egress_approval.py]] - `imports_from` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[group_rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

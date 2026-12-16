@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-get_events()]] - `references` [EXTRACTED]
-- [[Enum_19]] - `inherits` [EXTRACTED]
+- [[Enum_18]] - `inherits` [EXTRACTED]
 - [[TestAlertGeneration]] - `uses` [INFERRED]
 - [[TestAnomalyDetection]] - `uses` [INFERRED]
 - [[TestDailySummary]] - `uses` [INFERRED]
@@ -22,7 +22,7 @@ tags:
 - [[TestSlowDripDetection]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
-- [[str_9]] - `inherits` [EXTRACTED]
+- [[str_8]] - `inherits` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 

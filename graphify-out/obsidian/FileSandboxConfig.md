@@ -12,15 +12,15 @@ tags:
 # FileSandboxConfig
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_193]] - `references` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_192]] - `references` [EXTRACTED]
 - [[dot-monitor_sandbox()]] - `calls` [EXTRACTED]
 - [[dot-sandbox()]] - `calls` [EXTRACTED]
-- [[dot-test_default_mode_is_enforce()_7]] - `calls` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_6]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_instantiates()]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_mcp_write()]] - `calls` [INFERRED]
 - [[dot-test_file_sandbox_staging_detection()]] - `calls` [INFERRED]
-- [[dot-test_monitor_mode_allows_everything()_1]] - `calls` [EXTRACTED]
+- [[dot-test_monitor_mode_allows_everything()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestExfiltrationDetection]] - `uses` [INFERRED]
 - [[TestFileSandbox]] - `uses` [INFERRED]

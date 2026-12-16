@@ -12,7 +12,7 @@ tags:
 # DockerEngine
 
 ## Connections
-- [[dot-__init__()_11]] - `method` [EXTRACTED]
+- [[dot-__init__()_9]] - `method` [EXTRACTED]
 - [[dot-_cmd()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-compose_down()]] - `method` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[dot-push()]] - `method` [EXTRACTED]
 - [[dot-rm()]] - `method` [EXTRACTED]
 - [[dot-run()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_5]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_4]] - `calls` [EXTRACTED]
 - [[dot-stop()]] - `method` [EXTRACTED]
 - [[dot-unpause()]] - `method` [EXTRACTED]
 - [[dot-volume_create()]] - `method` [EXTRACTED]

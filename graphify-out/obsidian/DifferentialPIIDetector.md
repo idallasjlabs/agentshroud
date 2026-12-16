@@ -12,13 +12,13 @@ tags:
 # DifferentialPIIDetector
 
 ## Connections
-- [[dot-__init__()_191]] - `method` [EXTRACTED]
+- [[dot-__init__()_190]] - `method` [EXTRACTED]
 - [[dot-_deduplicate()]] - `method` [EXTRACTED]
 - [[dot-_detect_pii()]] - `method` [EXTRACTED]
 - [[dot-_detect_presidio()]] - `method` [EXTRACTED]
 - [[dot-_detect_regex()]] - `method` [EXTRACTED]
 - [[dot-_detector_with_fake()]] - `references` [EXTRACTED]
-- [[dot-_init_presidio()]] - `method` [EXTRACTED]
+- [[dot-_init_presidio()_1]] - `method` [EXTRACTED]
 - [[dot-_redact()]] - `method` [EXTRACTED]
 - [[dot-_scan()]] - `method` [EXTRACTED]
 - [[dot-scan_prompt()]] - `method` [EXTRACTED]

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "EgressEvent"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/EgressEvent
 ---
 
 # EgressMonitor
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_188]] - `method` [EXTRACTED]
+- [[dot-__init__()_232]] - `calls` [EXTRACTED]
+- [[dot-__init__()_104]] - `method` [EXTRACTED]
 - [[dot-check_anomalies()]] - `method` [EXTRACTED]
 - [[dot-daily_summary()]] - `method` [EXTRACTED]
 - [[dot-get_events()]] - `method` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

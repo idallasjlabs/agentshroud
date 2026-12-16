@@ -12,7 +12,7 @@ tags:
 # ConfigValidationError
 
 ## Connections
-- [[Exception_16]] - `inherits` [EXTRACTED]
+- [[Exception_17]] - `inherits` [EXTRACTED]
 - [[ShellInjectionDetected]] - `inherits` [EXTRACTED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 

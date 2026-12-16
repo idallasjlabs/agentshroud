@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L1981"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # Deny an egress request (once/session/permanent).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[egress_deny()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuthRequired
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
