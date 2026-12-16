@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/pytest.ini.md"
+source_file: "docs/vault/03 - Configuration/wazuh-ossec.md"
 type: "document"
-community: "pytest.ini"
-location: "L58"
+community: "wazuh-ossec.conf"
+location: "L75"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pytestini
+  - community/wazuh-ossecconf
 ---
 
 # Related Notes
 
 ## Connections
-- [[pytest.ini_1]] - `contains` [EXTRACTED]
+- [[wazuh-ossec.conf]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pytestini
+#graphify/document #graphify/EXTRACTED #community/wazuh-ossecconf

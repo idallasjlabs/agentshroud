@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "discover_upstream_versions.py"
+community: "HeuristicClassifier"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/HeuristicClassifier
 ---
 
 # Pattern
 
 ## Connections
-- [[_tag_pattern()]] - `references` [EXTRACTED]
+- [[dot-_score_signal()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

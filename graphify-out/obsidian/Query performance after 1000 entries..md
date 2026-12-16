@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "DataLedger"
+community: "ingest_api/main.py"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/ingest_api/mainpy
 ---
 
 # Query performance after 1000 entries.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_query_after_1000_entries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DataLedger
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

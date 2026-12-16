@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "PathIsolationManager"
+community: "run"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/run
 ---
 
 # PathIsolationConfig
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_222]] - `references` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_218]] - `references` [EXTRACTED]
 - [[dot-config()_4]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_3]] - `calls` [EXTRACTED]
 - [[dot-test_default_config()_8]] - `calls` [EXTRACTED]
@@ -26,8 +26,8 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[path_isolation.py]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/run

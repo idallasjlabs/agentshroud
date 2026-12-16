@@ -12,6 +12,6 @@ tags:
 # Poll Falco alert files until stopped.
 
 ## Connections
-- [[dot-run()_10]] - `rationale_for` [EXTRACTED]
+- [[dot-run()_7]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/FalcoAlertWatcher

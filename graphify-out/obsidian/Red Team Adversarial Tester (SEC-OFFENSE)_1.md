@@ -12,7 +12,7 @@ tags:
 # Red Team Adversarial Tester (SEC-OFFENSE)
 
 ## Connections
-- [[Purpose_114]] - `contains` [EXTRACTED]
+- [[Purpose_113]] - `contains` [EXTRACTED]
 - [[Related Skills_78]] - `contains` [EXTRACTED]
 - [[Usage_84]] - `contains` [EXTRACTED]
 - [[openclawskillsi-sec-offenseREADME]] - `contains` [EXTRACTED]

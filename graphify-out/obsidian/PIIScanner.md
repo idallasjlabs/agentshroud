@@ -12,7 +12,7 @@ tags:
 # PIIScanner
 
 ## Connections
-- [[dot-__init__()_191]] - `calls` [EXTRACTED]
+- [[dot-__init__()_193]] - `calls` [EXTRACTED]
 - [[dot-scan()_2]] - `method` [EXTRACTED]
 - [[dot-test_api_key_pattern_detected()]] - `calls` [EXTRACTED]
 - [[dot-test_credit_card_detected()]] - `calls` [EXTRACTED]

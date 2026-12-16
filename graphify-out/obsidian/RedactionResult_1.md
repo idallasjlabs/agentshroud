@@ -12,7 +12,7 @@ tags:
 # RedactionResult
 
 ## Connections
-- [[dot-scan_response()]] - `calls` [EXTRACTED]
+- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
 - [[Result of scanning and redacting content.]] - `rationale_for` [EXTRACTED]
 - [[prompt_protection.py]] - `contains` [EXTRACTED]
 

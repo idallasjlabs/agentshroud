@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeOAuthService"
+community: "create_auth_dependency"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/create_auth_dependency
 ---
 
 # Request
 
 ## Connections
-- [[edge_rpc()]] - `references` [EXTRACTED]
+- [[auth_dep()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/create_auth_dependency

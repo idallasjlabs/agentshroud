@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/LOG_LEVEL.md"
+source_file: "docs/vault/05 - Dependencies/clamav.md"
 type: "document"
-community: "LOG_LEVEL"
-location: "L50"
+community: "ClamAV"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LOG_LEVEL
+  - community/ClamAV
 ---
 
 # Related Notes
 
 ## Connections
-- [[LOG_LEVEL_1]] - `contains` [EXTRACTED]
+- [[ClamAV_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LOG_LEVEL
+#graphify/document #graphify/EXTRACTED #community/ClamAV

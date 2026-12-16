@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "web_proxy.py"
+community: "test_all_modules_enforce.py"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/test_all_modules_enforcepy
 ---
 
 # Public IPs should not be flagged as private.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_public_ip_not_private()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/web_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/test_all_modules_enforcepy

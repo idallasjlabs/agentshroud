@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "rationale"
-community: "TrustLevel"
+community: "ProgressiveTrustConfig"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/ProgressiveTrustConfig
 ---
 
 # ProgressiveTrustConfig → TrustManager integration tests. The trust ladder…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_progressive_trust_integration.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustLevel
+#graphify/rationale #graphify/EXTRACTED #community/ProgressiveTrustConfig

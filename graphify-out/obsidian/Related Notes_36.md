@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/python-jose.md"
+source_file: "docs/vault/05 - Dependencies/spacy.md"
 type: "document"
-community: "python-jose"
-location: "L44"
+community: "spaCy"
+location: "L45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/python-jose
+  - community/spaCy
 ---
 
 # Related Notes
 
 ## Connections
-- [[python-jose_1]] - `contains` [EXTRACTED]
+- [[spaCy_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/python-jose
+#graphify/document #graphify/EXTRACTED #community/spaCy

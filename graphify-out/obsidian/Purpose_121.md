@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "httpx"
+community: "Pydantic"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/Pydantic
 ---
 
 # Purpose
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[Pydantic]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/Pydantic

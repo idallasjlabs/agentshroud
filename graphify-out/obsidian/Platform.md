@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[ContributorManager]] - `uses` [INFERRED]
-- [[Enum_31]] - `inherits` [EXTRACTED]
+- [[Enum_28]] - `inherits` [EXTRACTED]
 - [[TestContributorRecord]] - `uses` [INFERRED]
 - [[contributors.py]] - `imports` [EXTRACTED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_17]] - `inherits` [EXTRACTED]
+- [[str_15]] - `inherits` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

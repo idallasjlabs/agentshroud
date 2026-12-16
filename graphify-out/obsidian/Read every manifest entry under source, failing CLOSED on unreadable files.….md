@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "rationale"
-community: "scan.py"
+community: "SkillGuard"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanpy
+  - community/SkillGuard
 ---
 
 # Read every manifest entry under *source*, failing CLOSED on unreadable files.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_build_tree()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanpy
+#graphify/rationale #graphify/EXTRACTED #community/SkillGuard

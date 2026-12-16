@@ -11,7 +11,6 @@ tags:
 # Path
 
 ## Connections
-- [[_parse()]] - `references` [EXTRACTED]
-- [[load_profiles()]] - `references` [EXTRACTED]
+- [[dot-__init__()_119]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

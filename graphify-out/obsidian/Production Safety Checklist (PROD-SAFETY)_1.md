@@ -12,7 +12,7 @@ tags:
 # Production Safety Checklist (PROD-SAFETY)
 
 ## Connections
-- [[Purpose_109]] - `contains` [EXTRACTED]
+- [[Purpose_108]] - `contains` [EXTRACTED]
 - [[Related Skills_73]] - `contains` [EXTRACTED]
 - [[Usage_79]] - `contains` [EXTRACTED]
 - [[openclawskillsi-psREADME]] - `contains` [EXTRACTED]

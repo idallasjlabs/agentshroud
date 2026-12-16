@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Path"
+community: "test_skill_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/test_skill_guardpy
 ---
 
 # Path
@@ -31,4 +31,4 @@ tags:
 - [[_run_scan_cli()]] - `references` [EXTRACTED]
 - [[_write_tree()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

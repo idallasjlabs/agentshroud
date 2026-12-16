@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "decide_approval"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decide_approval
+  - community/serverpy
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_1]] - `references` [EXTRACTED]
-- [[decide_approval()]] - `references` [EXTRACTED]
-- [[list_pending_approvals()]] - `references` [EXTRACTED]
-- [[submit_approval_request()]] - `references` [EXTRACTED]
+- [[firmware_bin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decide_approval
+#graphify/code #graphify/EXTRACTED #community/serverpy

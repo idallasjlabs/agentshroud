@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeCallPipeline"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/EdgeStore
 ---
 
 # Protocol
 
 ## Connections
-- [[Facade_1]] - `inherits` [EXTRACTED]
+- [[Facade]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

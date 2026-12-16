@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "WebProxyConfig"
+community: "WebProxy"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyConfig
+  - community/WebProxy
 ---
 
 # RateLimiter
 
 ## Connections
 - [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_231]] - `method` [EXTRACTED]
+- [[dot-__init__()_232]] - `method` [EXTRACTED]
 - [[dot-check()_6]] - `method` [EXTRACTED]
 - [[dot-reset()_2]] - `method` [EXTRACTED]
 - [[dot-test_rate_limiter_reset()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyConfig
+#graphify/code #graphify/EXTRACTED #community/WebProxy

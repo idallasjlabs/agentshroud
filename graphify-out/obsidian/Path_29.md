@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_toolchain.py"
+community: "generate_report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/generate_report
 ---
 
 # Path
@@ -16,4 +16,4 @@ tags:
 - [[init_db()]] - `references` [EXTRACTED]
 - [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/generate_report

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "ResourceGuard"
+community: "ResourceLimits"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/ResourceLimits
 ---
 
 # ResourceLimits
 
 ## Connections
-- [[dot-__init__()_57]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_21]] - `calls` [EXTRACTED]
+- [[dot-__init__()_58]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_20]] - `calls` [EXTRACTED]
 - [[dot-test_cpu_limit_check()]] - `calls` [EXTRACTED]
 - [[dot-test_disk_write_limit()]] - `calls` [EXTRACTED]
 - [[dot-test_memory_limit_check()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[test_resource_guard_wiring.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/ResourceLimits

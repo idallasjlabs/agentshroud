@@ -1,34 +1,34 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PIISanitizer"
+community: "ingest_api/main.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/ingest_api/mainpy
 ---
 
 # PIISanitizer
 
 ## Connections
-- [[dot-__init__()_99]] - `method` [EXTRACTED]
+- [[dot-__init__()_222]] - `method` [EXTRACTED]
 - [[dot-_apply_enforcement()]] - `method` [EXTRACTED]
 - [[dot-_get_sanitizer_for_tool()]] - `references` [EXTRACTED]
-- [[dot-_init_presidio()]] - `method` [EXTRACTED]
+- [[dot-_init_presidio()_1]] - `method` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-_resolve_threshold()]] - `method` [EXTRACTED]
 - [[dot-_sanitize_presidio()]] - `method` [EXTRACTED]
 - [[dot-_sanitize_regex()]] - `method` [EXTRACTED]
-- [[dot-block_credentials()]] - `method` [EXTRACTED]
+- [[dot-block_credentials()_2]] - `method` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
-- [[dot-filter_xml_blocks()]] - `method` [EXTRACTED]
+- [[dot-filter_xml_blocks()_2]] - `method` [EXTRACTED]
 - [[dot-get_mode()]] - `method` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
 - [[dot-sanitize()]] - `method` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `calls` [EXTRACTED]
 - [[dot-sanitizer()_3]] - `calls` [EXTRACTED]
 - [[dot-test_many_pii_entities()]] - `calls` [INFERRED]
 - [[dot-test_pii_sanitizer_default_enforcement()]] - `calls` [EXTRACTED]
@@ -57,27 +57,27 @@ tags:
 - [[TestTimingAttacks]] - `uses` [INFERRED]
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[_make_pii_sanitizer()]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[_presidio_sanitizer()]] - `calls` [EXTRACTED]
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `uses` [INFERRED]
+- [[client()_18]] - `uses` [INFERRED]
 - [[client()_19]] - `uses` [INFERRED]
-- [[client()_20]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()_2]] - `uses` [INFERRED]
+- [[edge()]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[sanitizer()_3]] - `uses` [INFERRED]
-- [[sanitizer()_5]] - `uses` [INFERRED]
-- [[sanitizer()]] - `uses` [INFERRED]
 - [[sanitizer()_4]] - `uses` [INFERRED]
 - [[sanitizer()_1]] - `uses` [INFERRED]
 - [[sanitizer()_2]] - `uses` [INFERRED]
-- [[sanitizer.py]] - `contains` [EXTRACTED]
+- [[sanitizer()_5]] - `uses` [INFERRED]
+- [[sanitizer()]] - `uses` [INFERRED]
+- [[sanitizer.py_2]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
@@ -104,4 +104,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
