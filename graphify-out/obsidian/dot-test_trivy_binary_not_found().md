@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "NetworkValidator"
+community: "test_security_audit.py"
 location: "L925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/test_security_auditpy
 ---
 
 # .test_trivy_binary_not_found()
@@ -15,4 +15,4 @@ tags:
 - [[TestContainerSecurity]] - `method` [EXTRACTED]
 - [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

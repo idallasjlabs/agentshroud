@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_unknown_user_always_gets_pending_or_rate_limit_notice"
-location: "L7978"
+community: "asyncio"
+location: "L7645"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_unknown_user_always_gets_pending_or_rate_limit_notice
+  - community/asyncio
 ---
 
 # fake_send()
 
 ## Connections
-- [[dot-test_collaborator_blocked_command_always_gets_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_local_whoami_collaborator_uses_unavailable_fallback_on_send_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_unknown_user_always_gets_pending_or_rate_limit_notice
+#graphify/code #graphify/EXTRACTED #community/asyncio

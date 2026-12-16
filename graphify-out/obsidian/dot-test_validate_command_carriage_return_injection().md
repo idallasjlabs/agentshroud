@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "TestInjectionNewline"
+community: "SSHProxy"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInjectionNewline
+  - community/SSHProxy
 ---
 
 # .test_validate_command_carriage_return_injection()
@@ -15,4 +15,4 @@ tags:
 - [[SSHProxy]] - `references` [EXTRACTED]
 - [[TestInjectionNewline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInjectionNewline
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

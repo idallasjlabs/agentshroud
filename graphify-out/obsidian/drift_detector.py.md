@@ -16,7 +16,7 @@ tags:
 - [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - `rationale_for` [EXTRACTED]
 - [[DriftAlert]] - `contains` [EXTRACTED]
 - [[DriftDetector]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
 - [[test_security_integration.py]] - `imports_from` [EXTRACTED]
 

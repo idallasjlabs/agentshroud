@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "ApprovalRequest"
+community: "EnhancedApprovalQueue"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/EnhancedApprovalQueue
 ---
 
 # .test_store_update_status()
@@ -15,6 +15,6 @@ tags:
 - [[ApprovalQueueItem]] - `calls` [EXTRACTED]
 - [[Status updates persist.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

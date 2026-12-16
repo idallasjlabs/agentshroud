@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice"
+community: ".test_stranger_within_limit_triggers_approval_workflow"
 location: "L7759"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice
+  - community/test_stranger_within_limit_triggers_approval_workflow
 ---
 
 # .test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Once stranger exhausts rate limit, they get a rate-limit notice; owner is NOT…]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestStrangerRateLimit]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 - [[fake_owner_notice()_1]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
+- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
 - [[fake_rl_notice()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice
+#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow

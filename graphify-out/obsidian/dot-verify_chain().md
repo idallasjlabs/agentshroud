@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L271"
+community: "MCPAuditTrail"
+location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/MCPAuditTrail
 ---
 
 # .verify_chain()
 
 ## Connections
-- [[AuditChain]] - `method` [EXTRACTED]
-- [[Verify the integrity of the retained hash-chain window. When the bounded window…]] - `rationale_for` [EXTRACTED]
+- [[dot-generate_report()]] - `calls` [EXTRACTED]
+- [[MCPAuditTrail]] - `method` [EXTRACTED]
+- [[Verify integrity of the retained MCP audit hash-chain window. Anchors at the…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

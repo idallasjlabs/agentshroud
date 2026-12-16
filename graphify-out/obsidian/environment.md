@@ -12,7 +12,7 @@ tags:
 # environment
 
 ## Connections
-- [[PATH_17]] - `contains` [EXTRACTED]
+- [[PATH_19]] - `contains` [EXTRACTED]
 - [[safari]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

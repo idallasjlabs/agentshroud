@@ -12,7 +12,7 @@ tags:
 # .test_upgrades_to_the_pin_and_reports_from_to()
 
 ## Connections
-- [[TestUpgrade]] - `method` [EXTRACTED]
+- [[TestUpgrade_1]] - `method` [EXTRACTED]
 - [[_run()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run

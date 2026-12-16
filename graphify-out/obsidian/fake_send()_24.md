@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "RateLimiter"
-location: "L7925"
+community: "test_telegram_proxy_inbound.py"
+location: "L8000"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/test_telegram_proxy_inboundpy
 ---
 
 # fake_send()
 
 ## Connections
-- [[dot-test_owner_unaffected_by_collaborator_rate_limiter()]] - `contains` [EXTRACTED]
+- [[dot-test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy

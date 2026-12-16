@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._make_proxy"
+community: "asyncio"
 location: "L8402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/asyncio
 ---
 
 # .test_suspended_drop_notice_fires_again_after_cooldown()
@@ -16,10 +16,10 @@ tags:
 - [[A dropped message past the cooldown window must produce a new notice.]] - `rationale_for` [EXTRACTED]
 - [[AsyncMock]] - `calls` [EXTRACTED]
 - [[TestProgressiveLockdownUX]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_send()_21]] - `contains` [EXTRACTED]
-- [[fake_send()_14]] - `indirect_call` [INFERRED]
+- [[asyncio_14]] - `references` [EXTRACTED]
+- [[fake_send()_18]] - `contains` [EXTRACTED]
+- [[fake_send()_11]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/asyncio

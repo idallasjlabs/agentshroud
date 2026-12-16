@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_truncated_model_sentence_is_rewritten_to_active_model_hint"
+community: "TestOutboundPipelineIntegration"
 location: "L947"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_truncated_model_sentence_is_rewritten_to_active_model_hint
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_truncated_model_sentence_is_rewritten_to_active_model_hint()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_truncated_model_sentence_is_rewritten_to_active_model_hint
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

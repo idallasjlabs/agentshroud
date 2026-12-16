@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_e2e_proxy.py"
+source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L71"
+community: "EgressPolicy"
+location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_e2e_proxypy
+  - community/EgressPolicy
 ---
 
 # egress_filter()
@@ -15,7 +15,7 @@ tags:
 - [[EgressFilter]] - `uses` [INFERRED]
 - [[EgressFilterConfig]] - `uses` [INFERRED]
 - [[EgressPolicy]] - `uses` [INFERRED]
-- [[fixture_35]] - `references` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
+- [[fixture_75]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_e2e_proxypy
+#graphify/code #graphify/INFERRED #community/EgressPolicy

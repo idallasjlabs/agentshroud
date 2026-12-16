@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "test_file_sandbox.py"
+community: "FileSandboxConfig"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/FileSandboxConfig
 ---
 
 # .test_tmp_read_allowed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestNormalFileOperations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/code #graphify/EXTRACTED #community/FileSandboxConfig

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestMapSeverity]] - `method` [EXTRACTED]
-- [[parametrize_21]] - `references` [EXTRACTED]
+- [[parametrize_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

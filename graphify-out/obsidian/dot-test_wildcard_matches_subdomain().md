@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "WebProxyConfig"
 location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/WebProxyConfig
 ---
 
 # .test_wildcard_matches_subdomain()
@@ -15,4 +15,4 @@ tags:
 - [[TestIsDomainAllowed]] - `method` [EXTRACTED]
 - [[WebProxyConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

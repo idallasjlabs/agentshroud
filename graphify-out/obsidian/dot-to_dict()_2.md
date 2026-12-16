@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/session_manager.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "UserSessionManager"
-location: "L62"
+community: "DelegationPrivilege"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/DelegationPrivilege
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_7]] - `references` [EXTRACTED]
-- [[Convert session to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
-- [[UserSession]] - `method` [EXTRACTED]
+- [[Delegation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

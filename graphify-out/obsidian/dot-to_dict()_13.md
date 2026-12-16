@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "EgressScope"
-location: "L85"
+community: ".from_source"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/from_source
 ---
 
 # .to_dict()
 
 ## Connections
-- [[EgressScope]] - `method` [EXTRACTED]
+- [[ManifestEntry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressScope
+#graphify/code #graphify/EXTRACTED #community/from_source

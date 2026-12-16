@@ -12,7 +12,7 @@ tags:
 # .to_dict()
 
 ## Connections
-- [[Any_2]] - `references` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
 - [[CorrelationSummary]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

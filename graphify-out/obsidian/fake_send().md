@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_unknown_user_always_gets_pending_or_rate_limit_notice"
-location: "L7957"
+community: "asyncio"
+location: "L7541"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_unknown_user_always_gets_pending_or_rate_limit_notice
+  - community/asyncio
 ---
 
 # fake_send()
 
 ## Connections
-- [[dot-test_collaborator_always_gets_response_for_generic_message()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_unknown_user_always_gets_pending_or_rate_limit_notice
+#graphify/code #graphify/EXTRACTED #community/asyncio

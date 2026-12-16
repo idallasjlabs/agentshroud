@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestOwnerMirrorCoalescing"
+community: "test_telegram_proxy_outbound.py"
 location: "L4872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOwnerMirrorCoalescing
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # .test_two_messages_within_window_send_only_one_mirror()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOwnerMirrorCoalescing
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

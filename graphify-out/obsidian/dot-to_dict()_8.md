@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/killswitch_config.py"
+source_file: "gateway/security/canary.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L100"
+community: "test_canary.py"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_canarypy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
-- [[Convert configuration to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
-- [[KillSwitchConfig]] - `method` [EXTRACTED]
+- [[Any_58]] - `references` [EXTRACTED]
+- [[CanaryResult_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

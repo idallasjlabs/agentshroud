@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "SSHWriteResult"
+community: "SSHProxy"
 location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHWriteResult
+  - community/SSHProxy
 ---
 
 # .write_file()
@@ -16,4 +16,4 @@ tags:
 - [[SSHWriteResult]] - `calls` [EXTRACTED]
 - [[Write file content to a remote host via structured (non-shell-string)…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHWriteResult
+#graphify/code #graphify/EXTRACTED #community/SSHProxy
