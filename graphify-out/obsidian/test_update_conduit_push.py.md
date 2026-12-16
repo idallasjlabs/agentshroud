@@ -15,7 +15,7 @@ tags:
 - [[TestPinIsValidated]] - `contains` [EXTRACTED]
 - [[TestProvesTheOutcome]] - `contains` [EXTRACTED]
 - [[TestRepoPin]] - `contains` [EXTRACTED]
-- [[TestUpgrade]] - `contains` [EXTRACTED]
+- [[TestUpgrade_1]] - `contains` [EXTRACTED]
 - [[_run()_9]] - `contains` [EXTRACTED]
 - [[_versions_file()]] - `contains` [EXTRACTED]
 - [[scriptsupdate-conduit-push.sh — pinned installer for Hermes's conduit_push…]] - `rationale_for` [EXTRACTED]

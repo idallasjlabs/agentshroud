@@ -12,14 +12,14 @@ tags:
 # test_ssrf_callback_rejection_triggers_severe_demotion()
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
 - [[_StubForwarder_2]] - `calls` [EXTRACTED]
 - [[_jsonrpc()_2]] - `calls` [EXTRACTED]
-- [[asyncio_75]] - `references` [EXTRACTED]
+- [[asyncio_77]] - `references` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

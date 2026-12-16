@@ -12,7 +12,7 @@ tags:
 # write_gallery()
 
 ## Connections
-- [[Path_12]] - `references` [EXTRACTED]
+- [[Path_14]] - `references` [EXTRACTED]
 - [[gen.py]] - `contains` [EXTRACTED]
 - [[main()_8]] - `calls` [EXTRACTED]
 

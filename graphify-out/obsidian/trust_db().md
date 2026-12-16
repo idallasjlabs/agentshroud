@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Create a temporary trust database.]] - `rationale_for` [EXTRACTED]
-- [[fixture_66]] - `references` [EXTRACTED]
+- [[fixture_64]] - `references` [EXTRACTED]
 - [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustConfig

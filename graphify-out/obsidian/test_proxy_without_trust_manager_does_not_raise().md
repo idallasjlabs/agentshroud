@@ -12,7 +12,7 @@ tags:
 # test_proxy_without_trust_manager_does_not_raise()
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `calls` [EXTRACTED]

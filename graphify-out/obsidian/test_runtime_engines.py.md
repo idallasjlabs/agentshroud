@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "test_runtime_engines.py"
+community: "patch"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_runtime_enginespy
+  - community/patch
 ---
 
 # test_runtime_engines.py
@@ -24,7 +24,7 @@ tags:
 - [[TestContainerInfo]] - `contains` [EXTRACTED]
 - [[TestDetectRuntime]] - `contains` [EXTRACTED]
 - [[TestDockerEngine]] - `contains` [EXTRACTED]
-- [[TestGetEngine_1]] - `contains` [EXTRACTED]
+- [[TestGetEngine]] - `contains` [EXTRACTED]
 - [[TestInstallerAPI]] - `contains` [EXTRACTED]
 - [[TestManagementPage]] - `contains` [EXTRACTED]
 - [[TestPodmanEngine]] - `contains` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[require_auth()]] - `imports` [EXTRACTED]
 - [[warn_missing_features()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy
+#graphify/code #graphify/EXTRACTED #community/patch

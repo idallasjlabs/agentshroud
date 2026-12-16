@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[FakeClock]] - `contains` [EXTRACTED]
-- [[FakePipelineResult_1]] - `contains` [EXTRACTED]
-- [[FakeRBAC]] - `contains` [EXTRACTED]
+- [[FakePipelineResult]] - `contains` [EXTRACTED]
+- [[FakeRBAC_1]] - `contains` [EXTRACTED]
 - [[FalcoAlertWatcher]] - `imports` [EXTRACTED]
 - [[LockdownLevel]] - `imports` [EXTRACTED]
 - [[PassthroughPipeline]] - `contains` [EXTRACTED]
@@ -33,9 +33,9 @@ tags:
 - [[TestUnlockCommand]] - `contains` [EXTRACTED]
 - [[Tests for progressive lockdown UX fixes. Covers 1. ProgressiveLockdown unit…]] - `rationale_for` [EXTRACTED]
 - [[_make_proxy()_1]] - `contains` [EXTRACTED]
-- [[_make_update()_1]] - `contains` [EXTRACTED]
+- [[_make_update()]] - `contains` [EXTRACTED]
 - [[_wrap()]] - `contains` [EXTRACTED]
-- [[asyncio_17]] - `imports` [EXTRACTED]
+- [[asyncio_8]] - `imports` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports_from` [EXTRACTED]

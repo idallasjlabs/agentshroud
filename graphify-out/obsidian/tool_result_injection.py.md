@@ -12,7 +12,7 @@ tags:
 # tool_result_injection.py
 
 ## Connections
-- [[Enum_32]] - `imports_from` [EXTRACTED]
+- [[Enum_33]] - `imports_from` [EXTRACTED]
 - [[InjectionAction]] - `contains` [EXTRACTED]
 - [[InjectionResult]] - `contains` [EXTRACTED]
 - [[InjectionRule]] - `contains` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[Tool Result Injection Scanner — detect and neutralize prompt injection attempts…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultInjectionScanner]] - `contains` [EXTRACTED]
 - [[input_normalizer.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[normalize_input()]] - `imports` [EXTRACTED]
 - [[strip_markdown_exfil()]] - `imports` [EXTRACTED]
 - [[test_tool_injection_scan.py]] - `imports_from` [EXTRACTED]

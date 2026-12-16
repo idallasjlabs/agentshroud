@@ -22,6 +22,6 @@ tags:
 - [[Tests for ReportStore (SCRUM-79) — gateway-managed multi-bot report store.]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[report_store.py]] - `imports_from` [EXTRACTED]
-- [[store()]] - `contains` [EXTRACTED]
+- [[store()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_report_storepy

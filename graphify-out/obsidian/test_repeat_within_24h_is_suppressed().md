@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_make_greeter()]] - `calls` [EXTRACTED]
 - [[_ok_response()]] - `calls` [EXTRACTED]
-- [[asyncio_25]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 - [[test_collaborator_greeter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

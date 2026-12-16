@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EgressRequest_1]] - `imports` [EXTRACTED]
 - [[EgressStatus]] - `imports` [EXTRACTED]
-- [[RiskLevel_5]] - `imports` [EXTRACTED]
+- [[RiskLevel_6]] - `imports` [EXTRACTED]
 - [[SCLConfirmationRequired]] - `imports` [EXTRACTED]
 - [[SCLError]] - `imports` [EXTRACTED]
 - [[TestConfirmationModel]] - `contains` [EXTRACTED]

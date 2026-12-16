@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "test_security_toolchain.py"
+community: "parse_trivy_output"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/parse_trivy_output
 ---
 
 # trivy_report.py
@@ -17,9 +17,9 @@ tags:
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[parse_trivy_output()]] - `contains` [EXTRACTED]
 - [[run_trivy_scan()_2]] - `contains` [EXTRACTED]
-- [[save_report()]] - `contains` [EXTRACTED]
+- [[save_report()_1]] - `contains` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `imports_from` [EXTRACTED]
 - [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

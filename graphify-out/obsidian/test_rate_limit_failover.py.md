@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rate_limit_failover.py"
 type: "code"
-community: "test_anthropic_openai_translator.py"
+community: "is_quota_exhausted"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_anthropic_openai_translatorpy
+  - community/is_quota_exhausted
 ---
 
 # test_rate_limit_failover.py
@@ -22,4 +22,4 @@ tags:
 - [[test_detector_skips_non_429()]] - `contains` [EXTRACTED]
 - [[test_proxy_failover_on_post_retry_429()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted

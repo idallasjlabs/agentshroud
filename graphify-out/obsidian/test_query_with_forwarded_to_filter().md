@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "code"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # test_query_with_forwarded_to_filter()
 
 ## Connections
 - [[Test querying ledger with forwarded_to filter]] - `rationale_for` [EXTRACTED]
-- [[asyncio_87]] - `references` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
 - [[test_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

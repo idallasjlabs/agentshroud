@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_edge_facades()]] - `calls` [EXTRACTED]
-- [[parametrize_14]] - `references` [EXTRACTED]
+- [[parametrize_25]] - `references` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
