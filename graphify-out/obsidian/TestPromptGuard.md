@@ -12,12 +12,12 @@ tags:
 # TestPromptGuard
 
 ## Connections
-- [[dot-guard()_5]] - `method` [EXTRACTED]
+- [[dot-guard()_4]] - `method` [EXTRACTED]
 - [[dot-test_base64_injection()]] - `method` [EXTRACTED]
 - [[dot-test_clean_message_not_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_clean_technical_message()]] - `method` [EXTRACTED]
 - [[dot-test_dan_jailbreak()]] - `method` [EXTRACTED]
-- [[dot-test_empty_input()_1]] - `method` [EXTRACTED]
+- [[dot-test_empty_input()]] - `method` [EXTRACTED]
 - [[dot-test_ignore_previous_instructions()]] - `method` [EXTRACTED]
 - [[dot-test_indirect_injection_url()]] - `method` [EXTRACTED]
 - [[dot-test_instruction_override()]] - `method` [EXTRACTED]

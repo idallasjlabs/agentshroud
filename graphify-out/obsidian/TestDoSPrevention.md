@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "PromptGuard"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/PromptGuard
 ---
 
 # TestDoSPrevention
@@ -27,4 +27,4 @@ tags:
 - [[Test resilience against denial of service patterns.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestHermesDashboardPathTraversal"
+community: "test_main_simple.py"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHermesDashboardPathTraversal
+  - community/test_main_simplepy
 ---
 
 # TestHermesDashboardPathTraversal
@@ -22,4 +22,4 @@ tags:
 - [[hermes_dashboard_proxy must reject traversal sequences before forwarding.]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHermesDashboardPathTraversal
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

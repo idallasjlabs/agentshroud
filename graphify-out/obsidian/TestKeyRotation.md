@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "test_key_vault.py"
+community: "lifespan.py"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_vaultpy
+  - community/lifespanpy
 ---
 
 # TestKeyRotation
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_rotation_logged()]] - `method` [EXTRACTED]
 - [[test_key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

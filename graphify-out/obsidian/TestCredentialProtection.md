@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "TestSocialEngineeringDetection"
+community: "BrowserSecurityGuard"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSocialEngineeringDetection
+  - community/BrowserSecurityGuard
 ---
 
 # TestCredentialProtection
@@ -20,4 +20,4 @@ tags:
 - [[CredentialEntryBlocked]] - `uses` [INFERRED]
 - [[test_browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

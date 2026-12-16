@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestLoggingSecurity"
+community: "EnvironmentGuard"
 location: "L951"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLoggingSecurity
+  - community/EnvironmentGuard
 ---
 
 # TestLoggingSecurity
 
 ## Connections
 - [[dot-_make_record()]] - `method` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `method` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `method` [EXTRACTED]
 - [[dot-test_aws_key_redaction()]] - `method` [EXTRACTED]
 - [[dot-test_aws_key_redaction_via_pattern()]] - `method` [EXTRACTED]
 - [[dot-test_credit_card_in_logs()]] - `method` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[Test log sanitization and information leakage prevention.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLoggingSecurity
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

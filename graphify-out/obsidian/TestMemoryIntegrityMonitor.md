@@ -12,7 +12,7 @@ tags:
 # TestMemoryIntegrityMonitor
 
 ## Connections
-- [[dot-setup_method()_34]] - `method` [EXTRACTED]
+- [[dot-setup_method()_33]] - `method` [EXTRACTED]
 - [[dot-teardown_method()_7]] - `method` [EXTRACTED]
 - [[dot-test_expected_write_window()]] - `method` [EXTRACTED]
 - [[dot-test_file_monitoring_new_file()]] - `method` [EXTRACTED]

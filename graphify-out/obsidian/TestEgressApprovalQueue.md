@@ -36,8 +36,8 @@ tags:
 - [[ApprovalMode]] - `uses` [INFERRED]
 - [[ApprovalResult]] - `uses` [INFERRED]
 - [[EgressApprovalQueue]] - `uses` [INFERRED]
-- [[EgressRequest]] - `uses` [INFERRED]
-- [[RiskLevel_5]] - `uses` [INFERRED]
+- [[EgressRequest_1]] - `uses` [INFERRED]
+- [[RiskLevel_6]] - `uses` [INFERRED]
 - [[Test suite for EgressApprovalQueue functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_egress_approval.py]] - `contains` [EXTRACTED]
 

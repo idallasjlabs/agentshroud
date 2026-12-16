@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "lifespan.py"
+community: "UserSessionManager"
 location: "L415"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/UserSessionManager
 ---
 
 # Test that middleware blocks cross-session access attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_middleware_cross_session_blocking()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

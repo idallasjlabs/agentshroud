@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "EnvironmentGuard"
+community: "FileSandbox"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/FileSandbox
 ---
 
 # TestFileSandboxDefaultEnforce
 
 ## Connections
-- [[dot-test_default_mode_is_enforce()_7]] - `method` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_6]] - `method` [EXTRACTED]
 - [[FileSandboxConfig]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

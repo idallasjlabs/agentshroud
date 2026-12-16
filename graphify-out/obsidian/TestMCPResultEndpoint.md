@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-test_body_agent_id_used_without_header()]] - `method` [EXTRACTED]
 - [[dot-test_clean_result_accepted()]] - `method` [EXTRACTED]
-- [[dot-test_header_user_id_overrides_body_agent_id()_1]] - `method` [EXTRACTED]
-- [[dot-test_invalid_header_identity_rejected()_1]] - `method` [EXTRACTED]
-- [[dot-test_owner_body_identity_rejected_without_header()_1]] - `method` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()]] - `method` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()]] - `method` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()]] - `method` [EXTRACTED]
 - [[dot-test_result_missing_server_name_rejected()]] - `method` [EXTRACTED]
 - [[dot-test_result_requires_auth()]] - `method` [EXTRACTED]
 - [[dot-test_result_returns_processing_time()]] - `method` [EXTRACTED]

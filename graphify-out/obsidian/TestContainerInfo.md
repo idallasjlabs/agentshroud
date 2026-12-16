@@ -12,7 +12,7 @@ tags:
 # TestContainerInfo
 
 ## Connections
-- [[dot-test_defaults()_1]] - `method` [EXTRACTED]
+- [[dot-test_defaults()]] - `method` [EXTRACTED]
 - [[dot-test_with_data()]] - `method` [EXTRACTED]
 - [[ContainerInfo]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]

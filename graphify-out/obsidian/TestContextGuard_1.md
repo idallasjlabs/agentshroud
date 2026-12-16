@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "FileSandbox"
+community: "ContextGuard"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/ContextGuard
 ---
 
 # TestContextGuard
 
 ## Connections
-- [[dot-guard()_4]] - `method` [EXTRACTED]
+- [[dot-guard()_6]] - `method` [EXTRACTED]
 - [[dot-test_clean_conversation()]] - `method` [EXTRACTED]
 - [[dot-test_context_window_stuffing()]] - `method` [EXTRACTED]
 - [[dot-test_conversation_history_manipulation()]] - `method` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[Test context manipulation detection.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

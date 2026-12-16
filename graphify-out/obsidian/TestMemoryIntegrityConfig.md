@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_config_from_env()]] - `method` [EXTRACTED]
-- [[dot-test_default_config()_6]] - `method` [EXTRACTED]
+- [[dot-test_default_config()_5]] - `method` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 - [[MemorySecurityConfig]] - `uses` [INFERRED]
 - [[Test memory integrity configuration.]] - `rationale_for` [EXTRACTED]

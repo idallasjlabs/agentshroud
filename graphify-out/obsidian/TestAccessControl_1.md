@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestAccessControl"
+community: "test_session_manager.py"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAccessControl
+  - community/test_session_managerpy
 ---
 
 # TestAccessControl
@@ -20,4 +20,4 @@ tags:
 - [[dot-test_user_cannot_access_other_session()]] - `method` [EXTRACTED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAccessControl
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

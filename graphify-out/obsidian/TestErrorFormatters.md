@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "TeamsConfig"
+community: "test_collaborator_responses.py"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/test_collaborator_responsespy
 ---
 
 # TestErrorFormatters
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_unknown_group()]] - `method` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_responsespy

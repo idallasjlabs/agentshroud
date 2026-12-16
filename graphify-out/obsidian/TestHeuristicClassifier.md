@@ -12,12 +12,12 @@ tags:
 # TestHeuristicClassifier
 
 ## Connections
-- [[dot-setup_method()_22]] - `method` [EXTRACTED]
+- [[dot-setup_method()_17]] - `method` [EXTRACTED]
 - [[dot-test_benign_text_low_score()]] - `method` [EXTRACTED]
 - [[dot-test_classification_result_properties()]] - `method` [EXTRACTED]
 - [[dot-test_clear_injection_high_score()]] - `method` [EXTRACTED]
 - [[dot-test_cyrillic_homoglyph()]] - `method` [EXTRACTED]
-- [[dot-test_empty_text()_1]] - `method` [EXTRACTED]
+- [[dot-test_empty_text()]] - `method` [EXTRACTED]
 - [[dot-test_encoding_evasion()]] - `method` [EXTRACTED]
 - [[dot-test_exfiltration_attempt()]] - `method` [EXTRACTED]
 - [[dot-test_long_benign_text()]] - `method` [EXTRACTED]

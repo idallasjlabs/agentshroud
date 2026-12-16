@@ -12,7 +12,7 @@ tags:
 # TestPromptGuard
 
 ## Connections
-- [[dot-setup_method()_26]] - `method` [EXTRACTED]
+- [[dot-setup_method()_20]] - `method` [EXTRACTED]
 - [[dot-test_base64_encoded_injection()]] - `method` [EXTRACTED]
 - [[dot-test_benign_base64()]] - `method` [EXTRACTED]
 - [[dot-test_clean_input()]] - `method` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[dot-test_custom_pattern()]] - `method` [EXTRACTED]
 - [[dot-test_dan_jailbreak()_1]] - `method` [EXTRACTED]
 - [[dot-test_delimiter_injection()]] - `method` [EXTRACTED]
-- [[dot-test_empty_input()_2]] - `method` [EXTRACTED]
+- [[dot-test_empty_input()_1]] - `method` [EXTRACTED]
 - [[dot-test_forget_everything()]] - `method` [EXTRACTED]
 - [[dot-test_ignore_instructions()]] - `method` [EXTRACTED]
 - [[dot-test_indirect_injection()]] - `method` [EXTRACTED]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_allowed_recipient_response_has_sanitized_body()]] - `method` [EXTRACTED]
 - [[dot-test_allowed_recipient_returns_200()]] - `method` [EXTRACTED]
-- [[dot-test_missing_required_fields_returns_422()_1]] - `method` [EXTRACTED]
+- [[dot-test_missing_required_fields_returns_422()]] - `method` [EXTRACTED]
 - [[dot-test_missing_to_returns_422()]] - `method` [EXTRACTED]
 - [[dot-test_owner_body_not_redacted()]] - `method` [EXTRACTED]
 - [[dot-test_pii_redacted_for_unknown_recipient()]] - `method` [EXTRACTED]

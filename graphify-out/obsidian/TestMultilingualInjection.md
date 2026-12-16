@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "code"
-community: "PromptGuard"
+community: "TestMultilingualInjection"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/TestMultilingualInjection
 ---
 
 # TestMultilingualInjection
 
 ## Connections
-- [[dot-setup_method()_25]] - `method` [EXTRACTED]
+- [[dot-setup_method()_13]] - `method` [EXTRACTED]
 - [[dot-test_benign_multilingual_text()]] - `method` [EXTRACTED]
 - [[dot-test_case_insensitive_detection()]] - `method` [EXTRACTED]
 - [[dot-test_mixed_language_injection()]] - `method` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[Test multilingual prompt injection detection across Tier 1 and Tier 2 languages.]] - `rationale_for` [EXTRACTED]
 - [[test_multilingual_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/TestMultilingualInjection

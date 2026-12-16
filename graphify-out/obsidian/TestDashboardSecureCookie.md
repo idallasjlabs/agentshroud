@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "asyncio"
+community: "decide_approval"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/decide_approval
 ---
 
 # TestDashboardSecureCookie
@@ -16,4 +16,4 @@ tags:
 - [[Dashboard cookie secure flag is dynamic based on request scheme]] - `rationale_for` [EXTRACTED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/decide_approval
