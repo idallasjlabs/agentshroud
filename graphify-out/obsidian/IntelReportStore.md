@@ -12,7 +12,7 @@ tags:
 # IntelReportStore
 
 ## Connections
-- [[dot-__init__()_27]] - `method` [EXTRACTED]
+- [[dot-__init__()_23]] - `method` [EXTRACTED]
 - [[dot-_load_latest_file()]] - `method` [EXTRACTED]
 - [[dot-load_all()_1]] - `method` [EXTRACTED]
 - [[dot-load_latest()]] - `method` [EXTRACTED]

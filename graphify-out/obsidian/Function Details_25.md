@@ -17,6 +17,6 @@ tags:
 - [[block_credentials(content, source)]] - `contains` [EXTRACTED]
 - [[filter_xml_blocks(content)]] - `contains` [EXTRACTED]
 - [[sanitize(content)]] - `contains` [EXTRACTED]
-- [[sanitizer.py_1]] - `contains` [EXTRACTED]
+- [[sanitizer.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/sanitizerpy

@@ -12,8 +12,8 @@ tags:
 # MCPInspector
 
 ## Connections
-- [[dot-__init__()_94]] - `references` [EXTRACTED]
-- [[dot-__init__()_207]] - `method` [EXTRACTED]
+- [[dot-__init__()_93]] - `references` [EXTRACTED]
+- [[dot-__init__()_208]] - `method` [EXTRACTED]
 - [[dot-_redact_pii()]] - `method` [EXTRACTED]
 - [[dot-_scan_text()]] - `method` [EXTRACTED]
 - [[dot-_scan_value()]] - `method` [EXTRACTED]

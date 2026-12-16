@@ -12,9 +12,9 @@ tags:
 # MCPServerConfig
 
 ## Connections
-- [[dot-__init__()_93]] - `references` [EXTRACTED]
-- [[dot-__init__()_95]] - `references` [EXTRACTED]
-- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
+- [[dot-__init__()_92]] - `references` [EXTRACTED]
+- [[dot-__init__()_94]] - `references` [EXTRACTED]
+- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
 - [[dot-get_or_create()]] - `references` [EXTRACTED]
 - [[dot-infer_permission_level()]] - `references` [EXTRACTED]
 - [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
@@ -33,8 +33,8 @@ tags:
 - [[TestConnectionPool]] - `uses` [INFERRED]
 - [[TestHttpSseConnection]] - `uses` [INFERRED]
 - [[TestStdioConnection]] - `uses` [INFERRED]
+- [[config()_3]] - `uses` [INFERRED]
 - [[config()_1]] - `uses` [INFERRED]
-- [[config()_2]] - `uses` [INFERRED]
 - [[make_config()]] - `calls` [EXTRACTED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
 - [[mcp_permissions.py]] - `imports` [EXTRACTED]

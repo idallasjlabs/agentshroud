@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "rationale"
-community: "DNSForwarderProtocol"
+community: "parse_query"
 location: "L174"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DNSForwarderProtocol
+  - community/parse_query
 ---
 
 # Handle incoming DNS query.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-datagram_received()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DNSForwarderProtocol
+#graphify/rationale #graphify/EXTRACTED #community/parse_query

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/BrowserSecurityGuard
 ---
 
 # IntEnum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThreatLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

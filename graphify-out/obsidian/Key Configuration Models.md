@@ -12,6 +12,6 @@ tags:
 # Key Configuration Models
 
 ## Connections
-- [[Pydantic]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Pydantic

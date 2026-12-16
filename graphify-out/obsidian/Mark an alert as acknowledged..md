@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "ContainerSnapshot"
 location: "L301"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/ContainerSnapshot
 ---
 
 # Mark an alert as acknowledged.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-acknowledge_alert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot

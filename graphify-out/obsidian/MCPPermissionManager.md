@@ -12,8 +12,8 @@ tags:
 # MCPPermissionManager
 
 ## Connections
-- [[dot-__init__()_94]] - `references` [EXTRACTED]
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
+- [[dot-__init__()_93]] - `references` [EXTRACTED]
+- [[dot-__init__()_90]] - `method` [EXTRACTED]
 - [[dot-_load_privacy_policy()]] - `method` [EXTRACTED]
 - [[dot-_recompile_private_data_patterns()]] - `method` [EXTRACTED]
 - [[dot-_record_private_access_attempt()]] - `method` [EXTRACTED]

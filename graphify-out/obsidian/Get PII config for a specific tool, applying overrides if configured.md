@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "PIIConfig"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PIIConfig
 ---
 
 # Get PII config for a specific tool, applying overrides if configured
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_config_for_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

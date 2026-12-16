@@ -12,6 +12,6 @@ tags:
 # Initialize approval queue Args: config: Approval queue configuration mfa_guard:…
 
 ## Connections
-- [[dot-__init__()_194]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_193]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy

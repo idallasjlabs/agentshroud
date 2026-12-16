@@ -12,7 +12,7 @@ tags:
 # Gateway Layer
 
 ## Connections
-- [[Features_3]] - `contains` [EXTRACTED]
+- [[Features_4]] - `contains` [EXTRACTED]
 - [[Implementation Status_3]] - `contains` [EXTRACTED]
 - [[Setup_11]] - `contains` [EXTRACTED]
 - [[Structure]] - `contains` [EXTRACTED]

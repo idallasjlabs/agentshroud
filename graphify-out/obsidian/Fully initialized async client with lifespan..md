@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "rationale"
-community: "lifespan.py"
+community: "test_e2e.py"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_e2epy
 ---
 
 # Fully initialized async client with lifespan.
 
 ## Connections
-- [[client()]] - `rationale_for` [EXTRACTED]
+- [[client()_17]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/test_e2epy

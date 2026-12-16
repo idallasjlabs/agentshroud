@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "test_security_integration.py"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_security_integrationpy
 ---
 
 # MultiAgentRouter
@@ -17,7 +17,7 @@ tags:
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-forward_to_agent()]] - `method` [EXTRACTED]
 - [[dot-forward_to_agent_stream()]] - `method` [EXTRACTED]
-- [[dot-health_check()_2]] - `method` [EXTRACTED]
+- [[dot-health_check()_3]] - `method` [EXTRACTED]
 - [[dot-list_targets()]] - `method` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-register_bots()]] - `method` [EXTRACTED]
@@ -34,8 +34,8 @@ tags:
 - [[ingest_apirouter.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[router()_1]] - `uses` [INFERRED]
 - [[router()_2]] - `uses` [INFERRED]
+- [[router()_1]] - `uses` [INFERRED]
 - [[router()_3]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_hermes_and_openclaw_coexist()]] - `uses` [INFERRED]
@@ -46,4 +46,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

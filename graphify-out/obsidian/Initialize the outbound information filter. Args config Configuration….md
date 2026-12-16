@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: ".__init__"
+community: "OutboundInfoFilter"
 location: "L74"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/__init__
+  - community/OutboundInfoFilter
 ---
 
 # Initialize the outbound information filter. Args: config: Configuration…
 
 ## Connections
-- [[dot-__init__()_78]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_222]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/__init__
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

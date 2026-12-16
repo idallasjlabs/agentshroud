@@ -12,7 +12,7 @@ tags:
 # OutputSchemaEnforcer
 
 ## Connections
-- [[dot-__init__()_102]] - `method` [EXTRACTED]
+- [[dot-__init__()_101]] - `method` [EXTRACTED]
 - [[dot-_register_default_schema()]] - `method` [EXTRACTED]
 - [[dot-register_schema()]] - `method` [EXTRACTED]
 - [[dot-validate()_1]] - `method` [EXTRACTED]

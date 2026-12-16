@@ -1,8 +1,8 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: "scripts/export-telegram-history.py"
 type: "rationale"
 community: "export-bot-conversations.py"
-location: "L44"
+location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

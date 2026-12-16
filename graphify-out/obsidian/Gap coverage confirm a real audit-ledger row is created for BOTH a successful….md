@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "SSHWriteResult"
 location: "L682"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/SSHWriteResult
 ---
 
 # Gap coverage: confirm a real audit-ledger row is created for BOTH a successful…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSSHWriteFileLedgerAudit]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/SSHWriteResult

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "test_security_integration.py"
 location: "L348"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_security_integrationpy
 ---
 
 # Get aggregate statistics Returns: Dictionary with total entries, by source, etc.
 
 ## Connections
-- [[dot-get_stats()_19]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_18]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy

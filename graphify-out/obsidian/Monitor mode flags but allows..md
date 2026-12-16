@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "rationale"
-community: "TestConcurrentLimits"
+community: "SubagentMonitor"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestConcurrentLimits
+  - community/SubagentMonitor
 ---
 
 # Monitor mode flags but allows.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_monitor_mode_allows_over_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestConcurrentLimits
+#graphify/rationale #graphify/EXTRACTED #community/SubagentMonitor

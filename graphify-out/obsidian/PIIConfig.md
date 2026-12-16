@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "PIIConfig"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/PIIConfig
 ---
 
 # PIIConfig
 
 ## Connections
 - [[dot-__init__()]] - `references` [EXTRACTED]
-- [[dot-__init__()_222]] - `references` [EXTRACTED]
+- [[dot-__init__()_164]] - `references` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-default_config()]] - `calls` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `calls` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
 - [[dot-sanitizer()_3]] - `calls` [INFERRED]
 - [[dot-set_config()]] - `calls` [EXTRACTED]
 - [[dot-test_default_bot_and_sanitizer_configured()]] - `calls` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[dot-test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
 - [[dot-test_tool_specific_config()]] - `calls` [EXTRACTED]
 - [[dot-test_unicode_normalization_bypass()]] - `calls` [INFERRED]
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
+- [[BaseModel_1]] - `inherits` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[PII detection and redaction configuration]] - `rationale_for` [EXTRACTED]
 - [[PIISanitizer]] - `uses` [INFERRED]
@@ -63,7 +63,7 @@ tags:
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[_make_pii_sanitizer()]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[_presidio_sanitizer()]] - `calls` [EXTRACTED]
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
@@ -78,9 +78,9 @@ tags:
 - [[pii_config()_1]] - `uses` [INFERRED]
 - [[profiles.py]] - `imports` [EXTRACTED]
 - [[run()_6]] - `calls` [INFERRED]
-- [[sanitizer()_4]] - `uses` [INFERRED]
-- [[sanitizer()_5]] - `uses` [INFERRED]
-- [[sanitizer.py_2]] - `imports` [EXTRACTED]
+- [[sanitizer()]] - `uses` [INFERRED]
+- [[sanitizer()_2]] - `uses` [INFERRED]
+- [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_block_credentials.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
@@ -113,4 +113,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

@@ -12,9 +12,9 @@ tags:
 # OAuthSecurityValidator
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_10]] - `method` [EXTRACTED]
+- [[dot-__init__()_232]] - `calls` [EXTRACTED]
+- [[dot-__init__()_8]] - `method` [EXTRACTED]
 - [[dot-check_state_reuse()]] - `method` [EXTRACTED]
 - [[dot-create_consent_cookie()]] - `method` [EXTRACTED]
 - [[dot-record_state_used()]] - `method` [EXTRACTED]

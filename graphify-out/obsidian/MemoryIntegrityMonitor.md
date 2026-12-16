@@ -12,8 +12,8 @@ tags:
 # MemoryIntegrityMonitor
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_134]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_135]] - `method` [EXTRACTED]
 - [[dot-_compute_file_hash()]] - `method` [EXTRACTED]
 - [[dot-_detect_modification_source()]] - `method` [EXTRACTED]
 - [[dot-_is_in_write_window()]] - `method` [EXTRACTED]
@@ -26,8 +26,8 @@ tags:
 - [[dot-register_expected_write()]] - `method` [EXTRACTED]
 - [[dot-scan_all_monitored_files()]] - `method` [EXTRACTED]
 - [[dot-scan_file()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_34]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_18]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_33]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
 - [[dot-test_integrity_database_persistence()]] - `calls` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 - [[MemoryLifecycleManager]] - `shares_data_with` [EXTRACTED]

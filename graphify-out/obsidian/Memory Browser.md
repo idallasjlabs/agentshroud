@@ -1,17 +1,17 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
+community: "dashboard/README.md"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/dashboard/READMEmd
 ---
 
 # Memory Browser
 
 ## Connections
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

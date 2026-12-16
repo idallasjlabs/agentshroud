@@ -12,8 +12,8 @@ tags:
 # MemoryLifecycleManager
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_20]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_16]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_actions()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_threats()]] - `method` [EXTRACTED]
 - [[dot-archive_file()]] - `method` [EXTRACTED]
@@ -25,8 +25,8 @@ tags:
 - [[dot-run_lifecycle_maintenance()]] - `method` [EXTRACTED]
 - [[dot-sanitize_content()]] - `method` [EXTRACTED]
 - [[dot-scan_content_for_threats()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_10]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_18]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_29]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
 - [[dot-validate_memory_write()]] - `method` [EXTRACTED]
 - [[Manages memory file lifecycle and content security.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `shares_data_with` [EXTRACTED]

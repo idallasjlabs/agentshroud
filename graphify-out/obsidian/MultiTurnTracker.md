@@ -12,8 +12,8 @@ tags:
 # MultiTurnTracker
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_17]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_12]] - `method` [EXTRACTED]
 - [[dot-_add_disclosure_event()]] - `method` [EXTRACTED]
 - [[dot-_analyze_agent_response()]] - `method` [EXTRACTED]
 - [[dot-_analyze_user_message()]] - `method` [EXTRACTED]

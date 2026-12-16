@@ -12,6 +12,6 @@ tags:
 # Initialize enhanced approval queue. Args: config: Basic approval queue…
 
 ## Connections
-- [[dot-__init__()_38]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_33]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

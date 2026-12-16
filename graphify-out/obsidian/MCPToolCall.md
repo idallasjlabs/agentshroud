@@ -12,7 +12,7 @@ tags:
 # MCPToolCall
 
 ## Connections
-- [[dot-__post_init__()_8]] - `method` [EXTRACTED]
+- [[dot-__post_init__()_7]] - `method` [EXTRACTED]
 - [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
 - [[dot-process_tool_call()]] - `references` [EXTRACTED]
 - [[dot-test_audit_entry_created()]] - `calls` [EXTRACTED]

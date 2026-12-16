@@ -12,8 +12,8 @@ tags:
 # KeyRotationManager
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_99]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_98]] - `method` [EXTRACTED]
 - [[dot-_generate_new_credential()]] - `method` [EXTRACTED]
 - [[dot-_read_credential_from_1password()]] - `method` [EXTRACTED]
 - [[dot-_retire_old_credential_after_grace_period()]] - `method` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[credentials_status()]] - `uses` [INFERRED]
 - [[key_rotation.py]] - `contains` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
-- [[manager()_1]] - `uses` [INFERRED]
+- [[manager()]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[rotate_credential()]] - `uses` [INFERRED]
 - [[test_key_rotation.py]] - `imports` [EXTRACTED]

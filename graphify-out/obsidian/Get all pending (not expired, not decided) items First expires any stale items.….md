@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "test_mfa_guard.py"
 location: "L238"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_mfa_guardpy
 ---
 
 # Get all pending (not expired, not decided) items First expires any stale items.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_pending()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy

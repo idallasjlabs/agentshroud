@@ -12,7 +12,7 @@ tags:
 # KeyRotationConfig
 
 ## Connections
-- [[dot-__init__()_99]] - `references` [EXTRACTED]
+- [[dot-__init__()_98]] - `references` [EXTRACTED]
 - [[dot-add_custom_policy()]] - `method` [EXTRACTED]
 - [[dot-get_op_reference()]] - `method` [EXTRACTED]
 - [[dot-get_policy()_1]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[key_rotation.py]] - `imports` [EXTRACTED]
 - [[key_rotation_config.py]] - `contains` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
-- [[manager()_1]] - `uses` [INFERRED]
+- [[manager()]] - `uses` [INFERRED]
 - [[rotate_credential()]] - `uses` [INFERRED]
 - [[test_key_rotation.py]] - `imports` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]

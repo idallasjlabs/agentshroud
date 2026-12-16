@@ -12,7 +12,7 @@ tags:
 # OutputCanary
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
 - [[dot-__init__()_234]] - `method` [EXTRACTED]
 - [[dot-_create_detection_patterns()]] - `method` [EXTRACTED]
 - [[dot-_create_invisible_canary()]] - `method` [EXTRACTED]

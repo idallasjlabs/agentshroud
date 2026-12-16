@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L1866"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # List pending interactive egress approval requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[egress_pending()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuthRequired
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

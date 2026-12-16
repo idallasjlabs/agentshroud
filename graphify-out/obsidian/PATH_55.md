@@ -1,18 +1,18 @@
 ---
-source_file: ".omp/mcp.json"
+source_file: ".pi/mcp.json"
 type: "code"
-community: ".omp/mcp.json"
+community: ".pi/mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/omp/mcpjson
+  - community/pi/mcpjson
 ---
 
 # PATH
 
 ## Connections
-- [[safari_4]] - `requires_env` [EXTRACTED]
-- [[xmind_4]] - `requires_env` [EXTRACTED]
+- [[safari_5]] - `requires_env` [EXTRACTED]
+- [[xmind_5]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/omp/mcpjson
+#graphify/code #graphify/EXTRACTED #community/pi/mcpjson
