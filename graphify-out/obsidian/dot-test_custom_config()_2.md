@@ -12,7 +12,7 @@ tags:
 # .test_custom_config()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
 - [[CanaryTripwire]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `method` [EXTRACTED]
 

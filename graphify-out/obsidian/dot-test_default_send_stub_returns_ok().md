@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "ApprovalRequest"
+community: "GroupApprovalRouter"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/GroupApprovalRouter
 ---
 
 # .test_default_send_stub_returns_ok()
@@ -17,4 +17,4 @@ tags:
 - [[TestGroupApprovalRouterDefaultSend]] - `method` [EXTRACTED]
 - [[asyncio_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

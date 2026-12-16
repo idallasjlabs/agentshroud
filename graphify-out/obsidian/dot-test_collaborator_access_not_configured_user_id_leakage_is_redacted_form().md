@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: "_make_sanitizer"
 location: "L1305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/_make_sanitizer
 ---
 
 # .test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/_make_sanitizer

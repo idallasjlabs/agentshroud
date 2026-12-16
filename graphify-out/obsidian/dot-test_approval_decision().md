@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_main_endpoints.py"
+community: "TestApprovalEndpoints"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/TestApprovalEndpoints
 ---
 
 # .test_approval_decision()
@@ -17,4 +17,4 @@ tags:
 - [[TestApprovalEndpoints]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/code #graphify/EXTRACTED #community/TestApprovalEndpoints

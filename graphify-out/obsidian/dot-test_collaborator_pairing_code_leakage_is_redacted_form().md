@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestOutboundPipelineIntegration"
+community: ".test_collaborator_pairing_code_leakage_is_redacted_form"
 location: "L1271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/test_collaborator_pairing_code_leakage_is_redacted_form
 ---
 
 # .test_collaborator_pairing_code_leakage_is_redacted_form()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_pairing_code_leakage_is_redacted_form

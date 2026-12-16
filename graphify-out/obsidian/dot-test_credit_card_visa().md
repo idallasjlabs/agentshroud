@@ -12,8 +12,8 @@ tags:
 # .test_credit_card_visa()
 
 ## Connections
-- [[TestPIIDetection_1]] - `method` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
 - [[Visa card 4111-1111-1111-1111.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

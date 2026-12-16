@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_collaborator_not_authorized_command_text_is_normalized_form"
+community: "_make_sanitizer"
 location: "L573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_not_authorized_command_text_is_normalized_form
+  - community/_make_sanitizer
 ---
 
 # .test_collaborator_not_authorized_command_text_is_normalized_form()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_not_authorized_command_text_is_normalized_form
+#graphify/code #graphify/EXTRACTED #community/_make_sanitizer

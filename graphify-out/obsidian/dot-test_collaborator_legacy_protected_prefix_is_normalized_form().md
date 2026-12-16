@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_collaborator_legacy_protected_prefix_is_normalized_form"
+community: "TestOutboundPipelineIntegration"
 location: "L662"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_legacy_protected_prefix_is_normalized_form
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_collaborator_legacy_protected_prefix_is_normalized_form()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_legacy_protected_prefix_is_normalized_form
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

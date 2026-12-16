@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "test_middleware_coverage.py"
+community: "_req"
 location: "L904"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/_req
 ---
 
 # .test_default_bot_and_sanitizer_configured()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[TestSetConfig]] - `method` [EXTRACTED]
-- [[_bot()_1]] - `calls` [EXTRACTED]
+- [[_bot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/_req

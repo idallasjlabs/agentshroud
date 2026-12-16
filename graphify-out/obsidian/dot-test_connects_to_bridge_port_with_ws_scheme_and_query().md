@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_main_endpoints.py"
+community: "hermes_dashboard_ws_proxy"
 location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # .test_connects_to_bridge_port_with_ws_scheme_and_query()
@@ -17,7 +17,7 @@ tags:
 - [[TestHermesDashboardWsProxy]] - `method` [EXTRACTED]
 - [[Upstream URL must be ws (not http) at the bridge port, with the client's…]] - `rationale_for` [EXTRACTED]
 - [[_empty_aiter()]] - `indirect_call` [INFERRED]
-- [[asyncio_40]] - `references` [EXTRACTED]
+- [[asyncio_39]] - `references` [EXTRACTED]
 - [[hermes_dashboard_ws_proxy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

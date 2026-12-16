@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test cooldown period enforcement for denied requests.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalHardening]] - `method` [EXTRACTED]
-- [[patch_2]] - `references` [EXTRACTED]
+- [[patch_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

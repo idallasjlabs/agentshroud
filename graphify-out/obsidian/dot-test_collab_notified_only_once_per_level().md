@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "TestCollabLockdownNotifications"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/TestCollabLockdownNotifications
 ---
 
 # .test_collab_notified_only_once_per_level()
@@ -16,4 +16,4 @@ tags:
 - [[TestCollabLockdownNotifications]] - `method` [EXTRACTED]
 - [[The 4th block stays at ALERT but must NOT fire a second notification.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/TestCollabLockdownNotifications

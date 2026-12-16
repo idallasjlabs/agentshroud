@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "test_tool_chain_analyzer.py"
+community: "TestParamSanitization"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_chain_analyzerpy
+  - community/TestParamSanitization
 ---
 
 # .test_clean_params_pass()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestParamSanitization]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/TestParamSanitization

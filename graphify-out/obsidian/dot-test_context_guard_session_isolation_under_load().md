@@ -15,6 +15,6 @@ tags:
 - [[ContextGuard]] - `calls` [INFERRED]
 - [[Sessions shouldn't leak data under concurrent access.]] - `rationale_for` [EXTRACTED]
 - [[TestConcurrency_1]] - `method` [EXTRACTED]
-- [[analyze()_1]] - `indirect_call` [INFERRED]
+- [[analyze()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestConcurrency

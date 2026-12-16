@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Card without dashes 4111111111111111.]] - `rationale_for` [EXTRACTED]
-- [[TestPIIDetection_1]] - `method` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[asyncio_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

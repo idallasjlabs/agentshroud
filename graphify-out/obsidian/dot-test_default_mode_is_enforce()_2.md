@@ -12,7 +12,7 @@ tags:
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[Default mode is enforce after v0.8.0 enforcement hardening.]] - `rationale_for` [EXTRACTED]
+- [[Default mode is enforce after v0.8.0 enforcement hardening._1]] - `rationale_for` [EXTRACTED]
 - [[TestEgressMonitorConfig]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressEvent

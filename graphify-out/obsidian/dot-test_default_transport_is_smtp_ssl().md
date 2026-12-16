@@ -15,7 +15,7 @@ tags:
 - [[TestSend]] - `method` [EXTRACTED]
 - [[__enter__()_1]] - `contains` [EXTRACTED]
 - [[__exit__()_1]] - `contains` [EXTRACTED]
-- [[__init__()_4]] - `contains` [EXTRACTED]
+- [[__init__()_7]] - `contains` [EXTRACTED]
 - [[login()]] - `contains` [EXTRACTED]
 - [[sendmail()]] - `contains` [EXTRACTED]
 

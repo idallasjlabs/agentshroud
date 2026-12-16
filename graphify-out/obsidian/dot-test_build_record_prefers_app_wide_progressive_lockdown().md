@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "ContributorManager"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/ContributorManager
 ---
 
 # .test_build_record_prefers_app_wide_progressive_lockdown()
@@ -16,6 +16,6 @@ tags:
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[SCRUM-203 the app-wide instance on app_state.progressive_lockdown wins.]] - `rationale_for` [EXTRACTED]
 - [[TestLockdownLevelWiring]] - `method` [EXTRACTED]
-- [[_FakeRBAC]] - `calls` [EXTRACTED]
+- [[_FakeRBAC_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ContributorManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "TestInteractiveApproval"
+community: "asyncio"
 location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInteractiveApproval
+  - community/asyncio
 ---
 
 # .test_allow_is_not_persisted_to_audit_store()
@@ -15,6 +15,6 @@ tags:
 - [[EgressFilterConfig]] - `calls` [EXTRACTED]
 - [[FakeAuditStore]] - `calls` [EXTRACTED]
 - [[TestAuditStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_81]] - `references` [EXTRACTED]
+- [[asyncio_83]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInteractiveApproval
+#graphify/code #graphify/EXTRACTED #community/asyncio
