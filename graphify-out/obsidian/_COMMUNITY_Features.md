@@ -17,7 +17,7 @@ members: 23
 - [[Data Ledger]] - document - gateway/README.md
 - [[Dependency Graph_1]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
 - [[Dependency Graph]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Features_3]] - document - gateway/README.md
+- [[Features_4]] - document - gateway/README.md
 - [[Gateway Layer]] - document - gateway/README.md
 - [[Gateway Module Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
 - [[Gateway Startup Initialization Order]] - concept - docs/vault/09 - Diagrams/Dependency Graph.md

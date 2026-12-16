@@ -39,7 +39,7 @@ members: 32
 - [[Tag Audit Process_2]] - document - .cursor/agents/aws.md
 - [[Tagging Standard_2]] - document - .cursor/agents/aws.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_2]] - document - .cursor/agents/aws.md
-- [[Workflow_4]] - document - .cursor/agents/aws.md
+- [[Workflow_6]] - document - .cursor/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "rationale"
-community: "ProgressiveTrustConfig"
+community: "ToolACLEnforcer"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/ToolACLEnforcer
 ---
 
 # Trust levels from untrusted to verified.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TrustLevel_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

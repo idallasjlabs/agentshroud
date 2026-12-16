@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "test_filter_xml_blocks.py"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_filter_xml_blockspy
 ---
 
 # Unclosed <function_calls> block (truncated output) is removed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_filters_unclosed_function_calls()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/test_filter_xml_blockspy

@@ -30,7 +30,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_5. Zabbix MCP Server]]
 - 1 edge to [[_COMMUNITY_Security Best Practices]]
 - 1 edge to [[_COMMUNITY_Testing MCP Servers]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_4]]
+- 1 edge to [[_COMMUNITY_Troubleshooting_3]]
 - 1 edge to [[_COMMUNITY_0. AWS API MCP Server (Official)]]
 - 1 edge to [[_COMMUNITY_2. AWS RDS MCP Server]]
 - 1 edge to [[_COMMUNITY_3. AWS Glue MCP Server]]

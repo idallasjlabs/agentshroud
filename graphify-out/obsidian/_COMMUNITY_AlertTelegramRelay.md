@@ -10,8 +10,8 @@ members: 45
 ## Members
 - [[dot-__call__()_11]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[dot-__call__()_12]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[dot-__init__()_163]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-__init__()_164]] - code - gateway/tests/test_alert_telegram_relay.py
+- [[dot-__init__()_160]] - code - gateway/ingest_api/alert_telegram_relay.py
+- [[dot-__init__()_161]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[dot-_clean_tool()]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[dot-_coerce()]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[dot-_dedup_key()]] - code - gateway/ingest_api/alert_telegram_relay.py
@@ -22,19 +22,19 @@ members: 45
 - [[Accept GatewayEvent objects or plain dicts from legacy emitters.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[Alert → owner Telegram relay (SCRUM-61). Event-bus subscriber that forwards…]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[AlertTelegramRelay]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[Any_60]] - code
+- [[Any_56]] - code
 - [[Await in-flight sends (testshutdown helper).]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[Regression (SCRUM-61) apialerts used to call event_bus.publish(), a method…]] - rationale - gateway/tests/test_alert_telegram_relay.py
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[Tests for AlertTelegramRelay (SCRUM-61) — security_alert events → owner…]] - rationale - gateway/tests/test_alert_telegram_relay.py
 - [[_SendSpy]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[_alert_event()]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[_capture()_7]] - code - gateway/tests/test_alert_telegram_relay.py
+- [[_capture()_5]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[_do_send()]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[_san()_3]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[alert_telegram_relay.py]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[asyncio_59]] - code
-- [[json()_2]] - code - gateway/tests/test_alert_telegram_relay.py
+- [[asyncio_57]] - code
+- [[json()_1]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_alert_telegram_relay.py]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_api_alerts_endpoint_emits_bus_event()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_async_sanitizer_supported()]] - code - gateway/tests/test_alert_telegram_relay.py
@@ -62,16 +62,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_make_event]]
+- 7 edges to [[_COMMUNITY_make_event]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 1 edge to [[_COMMUNITY_AuthRequired]]
-- 1 edge to [[_COMMUNITY_SkillGuard]]
-- 1 edge to [[_COMMUNITY_Request]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_main_simple.py]]
+- 1 edge to [[_COMMUNITY_socmodels.py]]
 
 ## Top bridge nodes
-- [[test_alert_telegram_relay.py]] - degree 26, connects to 3 communities
+- [[test_alert_telegram_relay.py]] - degree 26, connects to 2 communities
 - [[test_api_alerts_endpoint_emits_bus_event()]] - degree 7, connects to 2 communities
 - [[dot-summary()]] - degree 3, connects to 2 communities
 - [[AlertTelegramRelay]] - degree 29, connects to 1 community

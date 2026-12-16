@@ -77,11 +77,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_FileSandbox]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
 
 ## Top bridge nodes
-- [[OutputCanary]] - degree 21, connects to 3 communities
+- [[OutputCanary]] - degree 21, connects to 5 communities
 - [[output_canary.py]] - degree 7, connects to 2 communities
 - [[dot-test_output_canary_instantiates()]] - degree 2, connects to 1 community

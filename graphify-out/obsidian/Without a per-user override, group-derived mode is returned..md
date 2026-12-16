@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "rationale"
-community: "TeamsConfig"
+community: "GroupConfig"
 location: "L270"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupConfig
 ---
 
 # Without a per-user override, group-derived mode is returned.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_get_user_collab_mode_falls_back_to_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig
+#graphify/rationale #graphify/EXTRACTED #community/GroupConfig

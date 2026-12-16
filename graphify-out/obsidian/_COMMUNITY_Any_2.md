@@ -1,57 +1,38 @@
 ---
 type: community
-members: 44
+members: 25
 ---
 
 # Any
 
-**Members:** 44 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-_check_request_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_system_resources()_1]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_token_usage()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_check_tool_call_rate()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_count_recent_events()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_get_system_stats()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_log_heartbeat_result()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_log_verification_result()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_anomaly_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_heartbeat_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_send_verification_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_docker_available()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_killswitch_mode()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_exists()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_permissions()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-_test_script_syntax()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-anomaly_detection()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-get_status()_1]] - code - gateway/security/killswitch_monitor.py
-- [[dot-heartbeat_check()]] - code - gateway/security/killswitch_monitor.py
-- [[dot-verify_killswitch()]] - code - gateway/security/killswitch_monitor.py
-- [[Any_54]] - code
-- [[Check if request rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if system resource usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if the agent is responding within expected parameters. Returns Dict…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if token usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Check if tool call rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Count events in the last N seconds.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Detect unusual patterns that might indicate rogue behavior. Args tool_calls…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Get current kill switch monitor status. Returns Dict containing current status…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Get current system statistics.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Log heartbeat result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Log verification result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for anomaly detection.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for heartbeat failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for verification failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test a specific kill switch mode. Args mode The kill switch mode to test…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if Docker is available.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script exists.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has correct permissions.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has valid syntax.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Verify that the kill switch mechanism works without actually killing. Args…]] - rationale - gateway/security/killswitch_monitor.py
-- [[deque]] - code
+- [[dot-_generate_new_credential()]] - code - gateway/security/key_rotation.py
+- [[dot-_retire_old_credential_after_grace_period()]] - code - gateway/security/key_rotation.py
+- [[dot-_store_credential_in_1password()]] - code - gateway/security/key_rotation.py
+- [[dot-_validate_credential()]] - code - gateway/security/key_rotation.py
+- [[dot-check_and_rotate_due_credentials()]] - code - gateway/security/key_rotation.py
+- [[dot-cleanup_retired_credentials()]] - code - gateway/security/key_rotation.py
+- [[dot-emergency_rotate_credential()]] - code - gateway/security/key_rotation.py
+- [[dot-get_all_credentials_status()]] - code - gateway/security/key_rotation.py
+- [[dot-get_credential_status()]] - code - gateway/security/key_rotation.py
+- [[dot-get_health_score()]] - code - gateway/security/key_rotation.py
+- [[dot-rotate_credential()]] - code - gateway/security/key_rotation.py
+- [[dot-validate()_3]] - code - gateway/security/key_rotation.py
+- [[Any_55]] - code
+- [[Calculate overall credential health score.]] - rationale - gateway/security/key_rotation.py
+- [[Check all credentials and rotate those that are due.]] - rationale - gateway/security/key_rotation.py
+- [[Clean up any credentials past their grace period.]] - rationale - gateway/security/key_rotation.py
+- [[Get detailed status for a credential.]] - rationale - gateway/security/key_rotation.py
+- [[Get status for all managed credentials.]] - rationale - gateway/security/key_rotation.py
+- [[Perform emergency rotation of a credential.]] - rationale - gateway/security/key_rotation.py
+- [[Retire old credential after grace period ends.]] - rationale - gateway/security/key_rotation.py
+- [[Rotate a single credential with zero downtime. Workflow generate new →…]] - rationale - gateway/security/key_rotation.py
+- [[Store a new credential in 1Password.]] - rationale - gateway/security/key_rotation.py
+- [[Validate a credential using registered validator.]] - rationale - gateway/security/key_rotation.py
+- [[Validate a credential. Returns tuple (is_valid, message)]] - rationale - gateway/security/key_rotation.py
+- [[EXPERIMENTAL Generate a new credential value. WARNING This method generates…]] - rationale - gateway/security/key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,12 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
+- 13 edges to [[_COMMUNITY_KeyRotationManager]]
 
 ## Top bridge nodes
-- [[Any_54]] - degree 20, connects to 1 community
-- [[dot-anomaly_detection()]] - degree 11, connects to 1 community
-- [[dot-verify_killswitch()]] - degree 10, connects to 1 community
-- [[dot-_count_recent_events()]] - degree 7, connects to 1 community
-- [[dot-_get_system_stats()]] - degree 7, connects to 1 community
+- [[Any_55]] - degree 11, connects to 1 community
+- [[dot-rotate_credential()]] - degree 9, connects to 1 community
+- [[dot-check_and_rotate_due_credentials()]] - degree 4, connects to 1 community
+- [[dot-emergency_rotate_credential()]] - degree 4, connects to 1 community
+- [[dot-_generate_new_credential()]] - degree 4, connects to 1 community

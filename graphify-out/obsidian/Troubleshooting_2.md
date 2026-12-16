@@ -1,20 +1,22 @@
 ---
-source_file: "docs/archive/CONNECTION-GUIDE.md"
+source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "AgentShroud Control UI Connection Guide"
-location: "L64"
+community: "AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist"
+location: "L1683"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Control_UI_Connection_Guide
+  - community/AgentShroud_Dev_Environment__Raspberry_Pi_4_8GB_Setup_Checklist
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Cannot connect to gateway]] - `contains` [EXTRACTED]
-- [[Connection timeout]] - `contains` [EXTRACTED]
-- [[Disconnected (1006) no reason]] - `contains` [EXTRACTED]
-- [[AgentShroud Control UI Connection Guide]] - `contains` [EXTRACTED]
+- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]] - `contains` [EXTRACTED]
+- [[Docker Permission Denied]] - `contains` [EXTRACTED]
+- [[High Temperature]] - `contains` [EXTRACTED]
+- [[Out of Memory]] - `contains` [EXTRACTED]
+- [[SSH Connection Refused]] - `contains` [EXTRACTED]
+- [[Slow Builds]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Dev_Environment__Raspberry_Pi_4_8GB_Setup_Checklist

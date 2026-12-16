@@ -26,7 +26,7 @@ members: 32
 - [[Option A Default AWS Profile_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
 - [[Option B Named Profile_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
 - [[Related Skills_98]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Role_121]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Role_123]] - document - .opencode/agents/i-mcpm-auth-reset.md
 - [[Security Best Practices_7]] - document - .opencode/agents/i-mcpm-auth-reset.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
 - [[Step 1 Generate New Personal Access Token_6]] - document - .opencode/agents/i-mcpm-auth-reset.md

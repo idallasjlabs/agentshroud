@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Hermes — Podcast Production Orchestrator_1]] - document - docker/config/openclaw/skills/i-hermes/README.md
-- [[Purpose_99]] - document - docker/config/openclaw/skills/i-hermes/README.md
+- [[Purpose_100]] - document - docker/config/openclaw/skills/i-hermes/README.md
 - [[Related Skills_64]] - document - docker/config/openclaw/skills/i-hermes/README.md
 - [[Usage_70]] - document - docker/config/openclaw/skills/i-hermes/README.md
 - [[openclawskillsi-hermesREADME]] - document - docker/config/openclaw/skills/i-hermes/README.md

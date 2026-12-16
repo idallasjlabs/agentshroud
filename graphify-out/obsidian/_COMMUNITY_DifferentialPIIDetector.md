@@ -1,21 +1,22 @@
 ---
 type: community
-members: 79
+members: 82
 ---
 
 # DifferentialPIIDetector
 
-**Members:** 79 nodes
+**Members:** 82 nodes
 
 ## Members
-- [[dot-__init__()_191]] - code - gateway/security/differential_pii_detector.py
-- [[dot-__init__()_192]] - code - gateway/tests/test_differential_pii_detector.py
+- [[dot-__init__()_190]] - code - gateway/security/differential_pii_detector.py
+- [[dot-__init__()_191]] - code - gateway/tests/test_differential_pii_detector.py
+- [[dot-__post_init__()_9]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_deduplicate()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_detect_pii()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_detect_presidio()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_detect_regex()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_detector_with_fake()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[dot-_init_presidio()]] - code - gateway/security/differential_pii_detector.py
+- [[dot-_init_presidio()_1]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_redact()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_scan()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-from_confidence()]] - code - gateway/security/differential_pii_detector.py
@@ -47,8 +48,10 @@ members: 79
 - [[A weak-confidence hit (0.75) must appear in tool results but not prompts.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Asymmetric PII detector lower floor for tool results, 0.9 for prompts. This…]] - rationale - gateway/security/differential_pii_detector.py
 - [[Attempt to initialise Presidio deterministically; else regex. SECURITY never…]] - rationale - gateway/security/differential_pii_detector.py
+- [[Configuration for DifferentialPIIDetector. Attributes…]] - rationale - gateway/security/differential_pii_detector.py
 - [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
 - [[Differential PII Detector for Tool Results — Module 28 (v1.2.0) IEC 62443 FR3…]] - rationale - gateway/security/differential_pii_detector.py
+- [[DifferentialPIIConfig]] - code - gateway/security/differential_pii_detector.py
 - [[DifferentialPIIDetector]] - code - gateway/security/differential_pii_detector.py
 - [[Email with Unicode dot separators.]] - rationale - gateway/tests/test_differential_pii_detector.py
 - [[Email with spaces added to defeat naive regex a l i c e @ e x a m p l e . c o m]] - rationale - gateway/tests/test_differential_pii_detector.py
@@ -85,7 +88,7 @@ members: 79
 - [[default_config()_2]] - code - gateway/tests/test_differential_pii_detector.py
 - [[detector()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[differential_pii_detector.py]] - code - gateway/security/differential_pii_detector.py
-- [[fixture_105]] - code
+- [[fixture_103]] - code
 - [[test_differential_pii_detector.py]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
@@ -96,13 +99,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_A2AProxy]]
+- 6 edges to [[_COMMUNITY_A2AProxy]]
+- 3 edges to [[_COMMUNITY_TestDeterministicPresidioInit]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_TestDeterministicPresidioInit]]
 
 ## Top bridge nodes
 - [[DifferentialPIIDetector]] - degree 48, connects to 3 communities
-- [[test_differential_pii_detector.py]] - degree 17, connects to 2 communities
-- [[differential_pii_detector.py]] - degree 8, connects to 1 community
-- [[TestRedaction]] - degree 6, connects to 1 community
-- [[TestPerToolConfiguration]] - degree 5, connects to 1 community
+- [[DifferentialPIIConfig]] - degree 13, connects to 2 communities
+- [[test_differential_pii_detector.py]] - degree 17, connects to 1 community

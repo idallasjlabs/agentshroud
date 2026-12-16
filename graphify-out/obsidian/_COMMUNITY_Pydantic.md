@@ -10,10 +10,10 @@ members: 7
 ## Members
 - [[Field Validators]] - document - docs/vault/05 - Dependencies/pydantic.md
 - [[Key Configuration Models]] - document - docs/vault/05 - Dependencies/pydantic.md
-- [[Purpose_121]] - document - docs/vault/05 - Dependencies/pydantic.md
-- [[Pydantic]] - document - docs/vault/05 - Dependencies/pydantic.md
-- [[Related Notes_56]] - document - docs/vault/05 - Dependencies/pydantic.md
-- [[Where Used_4]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Purpose_122]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Pydantic_1]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Related Notes_57]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Where Used_5]] - document - docs/vault/05 - Dependencies/pydantic.md
 - [[v2 vs v1]] - document - docs/vault/05 - Dependencies/pydantic.md
 
 ## Live Query (requires Dataview plugin)
@@ -27,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[Pydantic]] - degree 7, connects to 1 community
+- [[Pydantic_1]] - degree 7, connects to 1 community

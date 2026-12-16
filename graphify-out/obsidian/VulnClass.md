@@ -12,7 +12,7 @@ tags:
 # VulnClass
 
 ## Connections
-- [[Enum_41]] - `inherits` [EXTRACTED]
+- [[Enum_40]] - `inherits` [EXTRACTED]
 - [[Fixed taxonomy of advisory vulnerability classes.]] - `rationale_for` [EXTRACTED]
 - [[classify()_2]] - `references` [EXTRACTED]
 - [[str_24]] - `inherits` [EXTRACTED]

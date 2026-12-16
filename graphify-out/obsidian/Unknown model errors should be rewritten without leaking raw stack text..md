@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: ".test_unknown_model_error_is_sanitized"
+community: "asyncio"
 location: "L753"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_unknown_model_error_is_sanitized
+  - community/asyncio
 ---
 
 # Unknown model errors should be rewritten without leaking raw stack text.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_unknown_model_error_is_sanitized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_unknown_model_error_is_sanitized
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

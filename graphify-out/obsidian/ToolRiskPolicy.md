@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-_schedule_timeout()]] - `references` [EXTRACTED]
 - [[dot-get_policy_for_tier()]] - `references` [EXTRACTED]
-- [[dot-request()_1]] - `calls` [EXTRACTED]
+- [[dot-request()]] - `calls` [EXTRACTED]
 - [[dot-submit()]] - `references` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
+- [[BaseModel_1]] - `inherits` [EXTRACTED]
 - [[EdgeApprovals]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[Risk policy configuration for a tool tier]] - `rationale_for` [EXTRACTED]

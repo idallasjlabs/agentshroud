@@ -33,7 +33,7 @@ members: 36
 - [[Organization_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Quick Reference_10]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Related Skills_90]] - document - .omp/agents/i-mcpm-aws-profile.md
-- [[Role_113]] - document - .omp/agents/i-mcpm-aws-profile.md
+- [[Role_115]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Scenario Development → Production_6]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Security_11]] - document - .omp/agents/i-mcpm-aws-profile.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - document - .omp/agents/i-mcpm-aws-profile.md

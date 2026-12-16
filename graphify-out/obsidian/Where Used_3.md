@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "httpx"
-location: "L19"
+community: "FastAPI"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/FastAPI
 ---
 
 # Where Used
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[FastAPI_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/FastAPI

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "_open_tasks"
+community: "facades.py"
 location: "L342"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_open_tasks
+  - community/facadespy
 ---
 
 # Unchecked ``- [ ]`` lines that sit outside ``%% … %%`` comment blocks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_open_tasks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_open_tasks
+#graphify/rationale #graphify/EXTRACTED #community/facadespy

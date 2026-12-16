@@ -1,22 +1,21 @@
 ---
 type: community
-members: 164
+members: 158
 ---
 
 # EnhancedApprovalQueue
 
-**Members:** 164 nodes
+**Members:** 158 nodes
 
 ## Members
-- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
-- [[dot-__init__()_38]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-__init__()_39]] - code - gateway/approval_queue/store.py
+- [[dot-__init__()_33]] - code - gateway/approval_queue/enhanced_queue.py
+- [[dot-__init__()_34]] - code - gateway/approval_queue/store.py
 - [[dot-_notify_telegram()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-_schedule_timeout()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-_timeout_request()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-broadcast()]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-close()_4]] - code - gateway/approval_queue/enhanced_queue.py
-- [[dot-close()_5]] - code - gateway/approval_queue/store.py
+- [[dot-close()_3]] - code - gateway/approval_queue/enhanced_queue.py
+- [[dot-close()_4]] - code - gateway/approval_queue/store.py
 - [[dot-connect()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-decide()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-disconnect()]] - code - gateway/approval_queue/enhanced_queue.py
@@ -53,16 +52,17 @@ members: 164
 - [[A pending approval request in the queue]] - rationale - gateway/ingest_api/models.py
 - [[Accept a WebSocket connection and add to connected set.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Add an action to the approval queue with policy-based timeout.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Any_17]] - code
+- [[Any_10]] - code
 - [[Approval Queue Stress Tests — concurrent requests and timeouts.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Approval queue configuration]] - rationale - gateway/ingest_api/config.py
-- [[Approval system routes. Human approval system endpoints - approve - Submit…]] - rationale - gateway/ingest_api/routes/approval.py
-- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
 - [[ApprovalQueueConfig]] - code - gateway/ingest_api/config.py
 - [[ApprovalQueueItem]] - code - gateway/ingest_api/models.py
 - [[ApprovalStore]] - code - gateway/approval_queue/store.py
 - [[AuditStore same idempotency contract as ApprovalStore.]] - rationale - gateway/tests/test_approval_store.py
+- [[BaseModel_1]] - code
 - [[Build a REAL EnhancedApprovalQueue with a default ToolRiskConfig. The default…]] - rationale - gateway/tests/test_mcp_policy.py
+- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
+- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
 - [[Check if a tool requires approval based on risk tier and policy.]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Close the database connection.]] - rationale - gateway/approval_queue/store.py
 - [[Close the store and cancel timeout tasks.]] - rationale - gateway/approval_queue/enhanced_queue.py
@@ -86,10 +86,9 @@ members: 164
 - [[Items survive store closereopen cycle.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Load all items (for auditdebugging).]] - rationale - gateway/approval_queue/store.py
 - [[Load all pending (non-expired, non-decided) items. Items whose expires_at is in…]] - rationale - gateway/approval_queue/store.py
-- [[MFAGuard — second factor for high-risk owner operations. SCRUM-93 · IEC 62443…]] - rationale - gateway/security/mfa_guard.py
 - [[Open the database and create the schema. Idempotent a second call must not…]] - rationale - gateway/approval_queue/store.py
-- [[Path_12]] - code
 - [[Path_13]] - code
+- [[Path_14]] - code
 - [[Process an approval decision. IEC 62443 FR1 approving a high-risk action…]] - rationale - gateway/approval_queue/enhanced_queue.py
 - [[Queue persistence across restart.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…]] - rationale - gateway/tests/test_approval_store.py
@@ -128,32 +127,27 @@ members: 164
 - [[ToolRiskConfig]] - code - gateway/ingest_api/config.py
 - [[ToolRiskPolicy]] - code - gateway/ingest_api/config.py
 - [[Update the status of an existing item.]] - rationale - gateway/approval_queue/store.py
-- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
 - [[Wait for an approval decision. Returns True if approved, False if deniedtimed…]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[WebSocket]] - code
+- [[WebSocket_2]] - code
 - [[_HangingWebSocket]] - code - gateway/tests/test_enhanced_approval.py
 - [[_make_item()]] - code - gateway/tests/test_approval_store.py
 - [[_real_queue()]] - code - gateway/tests/test_mcp_policy.py
-- [[approval.py]] - code - gateway/ingest_api/routes/approval.py
 - [[approval_queuestore.py]] - code - gateway/approval_queue/store.py
 - [[approve_after_delay()]] - code - gateway/tests/test_enhanced_approval.py
+- [[asyncio_13]] - code
+- [[asyncio_14]] - code
 - [[asyncio_15]] - code
-- [[asyncio_16]] - code
-- [[asyncio_17]] - code
 - [[broadcast() itself must bound its wait per-client, not just rely on callers…]] - rationale - gateway/tests/test_enhanced_approval.py
 - [[enhanced_mfa_queue()]] - code - gateway/tests/test_mfa_guard.py
 - [[enhanced_queue()]] - code - gateway/tests/test_enhanced_approval.py
 - [[enhanced_queue.py]] - code - gateway/approval_queue/enhanced_queue.py
 - [[env()]] - code - gateway/tests/test_edge_approvals.py
-- [[fixture_19]] - code
-- [[fixture_20]] - code
-- [[fixture_21]] - code
-- [[fixture_22]] - code
-- [[ingest_apimodels.py]] - code - gateway/ingest_api/models.py
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
+- [[fixture_15]] - code
+- [[fixture_16]] - code
+- [[fixture_17]] - code
+- [[fixture_18]] - code
 - [[notifier()]] - code - gateway/tests/test_edge_approvals.py
 - [[queue()]] - code - gateway/tests/test_approval_stress.py
-- [[queue.py]] - code - gateway/approval_queue/queue.py
 - [[store()]] - code - gateway/tests/test_approval_store.py
 - [[store()_1]] - code - gateway/tests/test_approval_stress.py
 - [[temp_store()]] - code - gateway/tests/test_enhanced_approval.py
@@ -181,39 +175,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 42 edges to [[_COMMUNITY_EdgeStore]]
-- 31 edges to [[_COMMUNITY_ApprovalRequest]]
-- 26 edges to [[_COMMUNITY_test_mfa_guard.py]]
-- 9 edges to [[_COMMUNITY__ctx]]
-- 8 edges to [[_COMMUNITY_MiddlewareManager]]
+- 34 edges to [[_COMMUNITY_EdgeStore]]
+- 32 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 19 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 17 edges to [[_COMMUNITY_ApprovalRequest]]
+- 12 edges to [[_COMMUNITY__ctx]]
+- 11 edges to [[_COMMUNITY_test_security_integration.py]]
 - 7 edges to [[_COMMUNITY_MCPPolicyEngine]]
+- 7 edges to [[_COMMUNITY_AgentTarget]]
 - 6 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 6 edges to [[_COMMUNITY_lifespan.py]]
-- 5 edges to [[_COMMUNITY_decide_approval]]
+- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
 - 5 edges to [[_COMMUNITY_TestMCPProxyIntegration]]
-- 4 edges to [[_COMMUNITY_test_security_audit.py]]
-- 4 edges to [[_COMMUNITY_forward.py]]
-- 3 edges to [[_COMMUNITY_test_main_simple.py]]
-- 3 edges to [[_COMMUNITY_create_auth_dependency]]
-- 3 edges to [[_COMMUNITY_make_event]]
-- 3 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 - 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 2 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 2 edges to [[_COMMUNITY_AuditStore]]
-- 2 edges to [[_COMMUNITY_GroupApprovalRouter]]
+- 2 edges to [[_COMMUNITY_call_pipeline.py]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_BaseModel]]
 - 1 edge to [[_COMMUNITY_TestTelegramDispatch]]
 - 1 edge to [[_COMMUNITY_MCPToolCall]]
-- 1 edge to [[_COMMUNITY_StatusResponse]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_aiosqlite]]
-- 1 edge to [[_COMMUNITY_test_forward_routing.py]]
-- 1 edge to [[_COMMUNITY_test_forward_stream.py]]
-- 1 edge to [[_COMMUNITY_test_security.py]]
 
 ## Top bridge nodes
-- [[ingest_apimodels.py]] - degree 45, connects to 14 communities
+- [[enhanced_queue.py]] - degree 23, connects to 8 communities
 - [[EnhancedApprovalQueue]] - degree 59, connects to 7 communities
-- [[enhanced_queue.py]] - degree 23, connects to 7 communities
-- [[approval.py]] - degree 18, connects to 7 communities
+- [[test_edge_approvals.py]] - degree 30, connects to 7 communities
 - [[ApprovalQueueConfig]] - degree 50, connects to 6 communities
+- [[test_enhanced_approval.py]] - degree 26, connects to 6 communities

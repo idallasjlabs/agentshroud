@@ -12,8 +12,8 @@ tags:
 # WebProxyConfig
 
 ## Connections
-- [[dot-__init__()_231]] - `calls` [EXTRACTED]
-- [[dot-__init__()_185]] - `references` [EXTRACTED]
+- [[dot-__init__()_230]] - `calls` [EXTRACTED]
+- [[dot-__init__()_232]] - `references` [EXTRACTED]
 - [[dot-allowlist_config()]] - `calls` [EXTRACTED]
 - [[dot-get_domain_settings()]] - `method` [EXTRACTED]
 - [[dot-is_domain_allowed()]] - `method` [EXTRACTED]

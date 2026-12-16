@@ -21,7 +21,7 @@ members: 25
 - [[dot-is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
 - [[Analyze an approval request for potential deception or social engineering.…]] - rationale - gateway/security/approval_hardening.py
 - [[Anti-social-engineering hardening for approval queue.]] - rationale - gateway/security/approval_hardening.py
-- [[Any_39]] - code
+- [[Any_35]] - code
 - [[ApprovalHardening]] - code - gateway/security/approval_hardening.py
 - [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
 - [[Check for mismatch between description and actual parameters.]] - rationale - gateway/security/approval_hardening.py
@@ -46,14 +46,15 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_test_approval_hardening.py]]
 - 3 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
 - 2 edges to [[_COMMUNITY_run]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestApprovalHardening]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
 - 1 edge to [[_COMMUNITY_dot-config]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[ApprovalHardening]] - degree 26, connects to 7 communities
-- [[Any_39]] - degree 10, connects to 1 community
+- [[ApprovalHardening]] - degree 26, connects to 8 communities
+- [[Any_35]] - degree 10, connects to 1 community
 - [[dot-analyze_request()]] - degree 9, connects to 1 community
 - [[dot-_check_repeat_request_patterns()]] - degree 6, connects to 1 community
 - [[dot-_check_description_parameter_mismatch()]] - degree 5, connects to 1 community

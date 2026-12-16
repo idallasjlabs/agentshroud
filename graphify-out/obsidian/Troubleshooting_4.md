@@ -1,23 +1,17 @@
 ---
-source_file: "docs/setup/setup-guide.md"
+source_file: ".llm_settings/git-hooks/README.md"
 type: "document"
-community: "Troubleshooting"
-location: "L787"
+community: "Git Hooks for Secret Protection"
+location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Troubleshooting
+  - community/Git_Hooks_for_Secret_Protection
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[1Password Authentication Failed]] - `contains` [EXTRACTED]
-- [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
-- [[Container Unhealthy]] - `contains` [EXTRACTED]
-- [[Gmail Connection Issues]] - `contains` [EXTRACTED]
-- [[Performance Issues]] - `contains` [EXTRACTED]
-- [[Port Already in Use_2]] - `contains` [EXTRACTED]
-- [[Tests Failing]] - `contains` [EXTRACTED]
+- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Troubleshooting
+#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection

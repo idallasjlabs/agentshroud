@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[CICD Pipeline Advisor (CICD)_2]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Purpose_93]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Purpose_94]] - document - docker/config/openclaw/skills/i-cicd/README.md
 - [[Related Skills_58]] - document - docker/config/openclaw/skills/i-cicd/README.md
 - [[Usage_64]] - document - docker/config/openclaw/skills/i-cicd/README.md
 - [[openclawskillsi-cicdREADME]] - document - docker/config/openclaw/skills/i-cicd/README.md

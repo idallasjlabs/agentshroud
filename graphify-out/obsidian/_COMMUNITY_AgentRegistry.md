@@ -15,7 +15,7 @@ members: 86
 - [[dot-get()_2]] - code - gateway/security/agent_isolation.py
 - [[dot-list_agents()]] - code - gateway/security/agent_isolation.py
 - [[dot-register()]] - code - gateway/security/agent_isolation.py
-- [[dot-setup_method()_21]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_16]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
 - [[dot-test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
 - [[dot-test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
@@ -52,7 +52,7 @@ members: 86
 - [[dot-test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-to_dict()_9]] - code - gateway/security/agent_isolation.py
+- [[dot-to_dict()_11]] - code - gateway/security/agent_isolation.py
 - [[dot-unregister()]] - code - gateway/security/agent_isolation.py
 - [[dot-verify_network_isolation()]] - code - gateway/security/agent_isolation.py
 - [[dot-verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
@@ -92,7 +92,7 @@ members: 86
 - [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
 - [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
 - [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[str_13]] - code
+- [[str_12]] - code
 - [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
 
 ## Live Query (requires Dataview plugin)
@@ -103,15 +103,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_lifespan.py]]
-- 7 edges to [[_COMMUNITY_test_security_audit.py]]
+- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 6 edges to [[_COMMUNITY_ContainerSnapshot]]
 - 4 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_parse_clamscan_output]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
 
 ## Top bridge nodes
-- [[AgentRegistry]] - degree 50, connects to 4 communities
+- [[AgentRegistry]] - degree 50, connects to 6 communities
+- [[agent_isolation.py]] - degree 11, connects to 4 communities
 - [[ContainerConfig]] - degree 22, connects to 3 communities
-- [[agent_isolation.py]] - degree 11, connects to 3 communities
+- [[IsolationStatus]] - degree 11, connects to 3 communities
 - [[IsolationVerifier]] - degree 37, connects to 2 communities
-- [[IsolationStatus]] - degree 11, connects to 2 communities

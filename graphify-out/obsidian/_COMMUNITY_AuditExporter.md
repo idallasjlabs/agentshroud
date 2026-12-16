@@ -45,10 +45,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_AuditEvent]]
 - 6 edges to [[_COMMUNITY_asyncio_2]]
-- 4 edges to [[_COMMUNITY_AuditExportConfig]]
+- 3 edges to [[_COMMUNITY_AuditExportConfig]]
 - 3 edges to [[_COMMUNITY_AuditStore]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 2 edges to [[_COMMUNITY_dot-verify_export_integrity]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[AuditExporter]] - degree 21, connects to 5 communities

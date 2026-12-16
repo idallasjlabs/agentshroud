@@ -8,7 +8,7 @@ members: 61
 **Members:** 61 nodes
 
 ## Members
-- [[dot-__init__()_165]] - code - gateway/security/session_security.py
+- [[dot-__init__()_162]] - code - gateway/security/session_security.py
 - [[dot-_fingerprint()]] - code - gateway/security/session_security.py
 - [[dot-cleanup_expired()_2]] - code - gateway/security/session_security.py
 - [[dot-create_session()]] - code - gateway/security/session_security.py
@@ -44,10 +44,10 @@ members: 61
 - [[dot-validate_session()]] - code - gateway/security/session_security.py
 - [[A freshly generated nonce validates on first use.]] - rationale - gateway/tests/test_session_security.py
 - [[A nonce with a timestamp outside the 5-min window is rejected.]] - rationale - gateway/tests/test_session_security.py
-- [[Any_61]] - code
+- [[Any_57]] - code
 - [[Each call generates a distinct nonce.]] - rationale - gateway/tests/test_session_security.py
 - [[EventInjectionError]] - code - gateway/security/session_security.py
-- [[Exception_17]] - code
+- [[Exception_18]] - code
 - [[Generate a single-use, time-bound nonce for an instruction. Format…]] - rationale - gateway/security/session_security.py
 - [[RateLimitExceeded]] - code - gateway/security/session_security.py
 - [[Replaying the same nonce is rejected.]] - rationale - gateway/tests/test_session_security.py
@@ -59,13 +59,13 @@ members: 61
 - [[SessionManager]] - code - gateway/security/session_security.py
 - [[TestEventInjection]] - code - gateway/tests/test_session_security.py
 - [[TestInstructionNonce]] - code - gateway/tests/test_session_security.py
-- [[TestRateLimiting_1]] - code - gateway/tests/test_session_security.py
+- [[TestRateLimiting]] - code - gateway/tests/test_session_security.py
 - [[TestSessionCleanup]] - code - gateway/tests/test_session_security.py
 - [[TestSessionCreation]] - code - gateway/tests/test_session_security.py
 - [[TestSessionRotation]] - code - gateway/tests/test_session_security.py
 - [[TestSessionValidation]] - code - gateway/tests/test_session_security.py
 - [[Tests for session_security module. TDD Written before implementation.]] - rationale - gateway/tests/test_session_security.py
-- [[fixture_92]] - code
+- [[fixture_90]] - code
 - [[manager()_4]] - code - gateway/tests/test_session_security.py
 - [[session_security.py]] - code - gateway/security/session_security.py
 - [[test_session_security.py]] - code - gateway/tests/test_session_security.py
@@ -78,13 +78,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_deep_security_test]]
+- 3 edges to [[_COMMUNITY_TestAuth]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
+- [[SessionManager]] - degree 26, connects to 3 communities
 - [[session_security.py]] - degree 10, connects to 3 communities
-- [[SessionManager]] - degree 26, connects to 2 communities
 - [[dot-create_session()]] - degree 5, connects to 1 community
 - [[dot-rotate_session()]] - degree 3, connects to 1 community

@@ -1,43 +1,22 @@
 ---
 type: community
-members: 30
+members: 9
 ---
 
 # Any
 
-**Members:** 30 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_clean_when_installed_but_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_infected_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_not_run_when_no_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_not_run_when_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_prefix_filter()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_returns_most_recent_file()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_returns_none_for_empty_directory()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_returns_none_for_missing_directory()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_returns_none_on_invalid_json()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_returns_none_when_all_files_empty()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_skips_empty_files_returns_next_valid()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[Any_78]] - code
-- [[Load the most recent JSON report file from a directory. Args directory…]] - rationale - gateway/security/scanner_integration.py
-- [[Return Fluent Bit log collector status. Fluent Bit is a log shipper, not a…]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if clamd Unix socket tmpclamd.ctl is connectable.]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if fluent-bit pidfile tmpfluent-bit.pid exists with a live PID.]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest ClamAV scan summary from saved reports. When ClamAV is installed…]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
-- [[TestGetClamavSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestLoadLatestJson_1]] - code - gateway/tests/test_scanner_integration.py
-- [[_is_clamd_running()]] - code - gateway/security/scanner_integration.py
-- [[_is_fluent_bit_running()]] - code - gateway/security/scanner_integration.py
-- [[_load_latest_json()]] - code - gateway/security/scanner_integration.py
-- [[get_clamav_summary()]] - code - gateway/security/scanner_integration.py
-- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
-- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
+- [[dot-get_global_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[dot-get_session_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[dot-sanitize_tool_params()]] - code - gateway/security/tool_chain_analyzer.py
+- [[dot-score_reversibility()]] - code - gateway/security/tool_chain_analyzer.py
+- [[Any_11]] - code
+- [[Get global analyzer statistics.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Get statistics for a session._1]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Scan tool parameters for injection payloads and return sanitized copy.]] - rationale - gateway/security/tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,20 +26,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_test_scanner_integration.py]]
-- 8 edges to [[_COMMUNITY_scanner_integration.py]]
-- 5 edges to [[_COMMUNITY_aggregate_results]]
-- 3 edges to [[_COMMUNITY_get_trivy_summary]]
-- 3 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
-- 3 edges to [[_COMMUNITY_compute_scorecard]]
-- 2 edges to [[_COMMUNITY_generate_summary]]
-- 1 edge to [[_COMMUNITY_get_wazuh_summary]]
-- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
-- 1 edge to [[_COMMUNITY_get_trivy_image_summaries]]
+- 4 edges to [[_COMMUNITY_ToolChainAnalyzer]]
+- 2 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
+- 1 edge to [[_COMMUNITY_ChainPattern]]
+- 1 edge to [[_COMMUNITY_dot-analyze_tool_call]]
 
 ## Top bridge nodes
-- [[Any_78]] - degree 22, connects to 10 communities
-- [[get_clamav_summary()]] - degree 12, connects to 5 communities
-- [[_load_latest_json()]] - degree 15, connects to 4 communities
-- [[get_openscap_summary()]] - degree 11, connects to 4 communities
-- [[get_fluent_bit_summary()]] - degree 5, connects to 2 communities
+- [[Any_11]] - degree 6, connects to 2 communities
+- [[dot-sanitize_tool_params()]] - degree 4, connects to 2 communities
+- [[dot-score_reversibility()]] - degree 4, connects to 2 communities
+- [[dot-get_global_stats()_1]] - degree 3, connects to 1 community
+- [[dot-get_session_stats()_1]] - degree 3, connects to 1 community

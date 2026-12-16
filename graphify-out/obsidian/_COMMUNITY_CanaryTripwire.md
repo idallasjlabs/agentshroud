@@ -8,7 +8,7 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_206]] - code - gateway/security/canary_tripwire.py
+- [[dot-__init__()_207]] - code - gateway/security/canary_tripwire.py
 - [[dot-_check_encoded()]] - code - gateway/security/canary_tripwire.py
 - [[dot-_check_plain()]] - code - gateway/security/canary_tripwire.py
 - [[dot-_normalize()]] - code - gateway/security/canary_tripwire.py
@@ -17,7 +17,7 @@ members: 40
 - [[dot-register_canary()]] - code - gateway/security/canary_tripwire.py
 - [[dot-scan()_4]] - code - gateway/security/canary_tripwire.py
 - [[dot-scan_response()]] - code - gateway/security/canary_tripwire.py
-- [[dot-setup_method()_30]] - code - gateway/tests/test_canary_tripwire.py
+- [[dot-setup_method()_26]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_api_key_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_base64_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_case_insensitive()_2]] - code - gateway/tests/test_canary_tripwire.py
@@ -26,7 +26,7 @@ members: 40
 - [[dot-test_custom_config()_2]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_empty_input()_3]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_no_canaries()]] - code - gateway/tests/test_canary_tripwire.py
-- [[dot-test_normal_content_passes()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[dot-test_normal_content_passes()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_plain_canary_detected()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_reversed_canary()]] - code - gateway/tests/test_canary_tripwire.py
 - [[dot-test_rot13_canary()]] - code - gateway/tests/test_canary_tripwire.py

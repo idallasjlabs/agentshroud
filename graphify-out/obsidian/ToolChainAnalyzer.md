@@ -12,8 +12,8 @@ tags:
 # ToolChainAnalyzer
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_41]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_50]] - `method` [EXTRACTED]
 - [[dot-_calculate_risk_score()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_chain_patterns()]] - `method` [EXTRACTED]

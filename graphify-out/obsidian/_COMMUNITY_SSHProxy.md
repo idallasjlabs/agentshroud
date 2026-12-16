@@ -34,7 +34,7 @@ members: 38
 - [[dot-test_validate_empty_command()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-validate_command()]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
-- [[dot-write_file()]] - code - gateway/ssh_proxy/proxy.py
+- [[dot-validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
 - [[Check if a command is auto-approved (no human approval needed). Auto-approve…]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
@@ -45,7 +45,7 @@ members: 38
 - [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Validate a command against allowdeny lists and injection patterns. Returns…]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Validate a remote working-directory path. Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Write file content to a remote host via structured (non-shell-string)…]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Validate a structured sshwrite_file request (host, path, content). Returns…]] - rationale - gateway/ssh_proxy/proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,18 +55,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 20 edges to [[_COMMUNITY_test_security_integration.py]]
 - 14 edges to [[_COMMUNITY__b64]]
 - 7 edges to [[_COMMUNITY_TestInjectionNewline]]
 - 7 edges to [[_COMMUNITY_dot-test_write_file_non_numeric_stdout_falls_back_to_zero_bytes]]
+- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 5 edges to [[_COMMUNITY_TestExecute]]
 - 2 edges to [[_COMMUNITY_dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_dot-validate_write_file]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_SSHWriteResult]]
+- 1 edge to [[_COMMUNITY_BaseModel]]
 
 ## Top bridge nodes
-- [[SSHProxy]] - degree 90, connects to 9 communities
+- [[SSHProxy]] - degree 90, connects to 10 communities
 - [[TestValidateCommand]] - degree 14, connects to 1 community
 - [[TestSSHValidateCwd]] - degree 9, connects to 1 community
 - [[TestIsAutoApproved]] - degree 5, connects to 1 community

@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "lifespan.py"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # ToolResultInjectionScanner
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_196]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_197]] - `method` [EXTRACTED]
 - [[dot-_detect_encoded_injection()]] - `method` [EXTRACTED]
 - [[dot-_detect_unicode_obfuscation()]] - `method` [EXTRACTED]
 - [[dot-scan_tool_result()_3]] - `method` [EXTRACTED]
-- [[dot-setup_method()_29]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_25]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[Scanner for detecting prompt injection in tool results.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultInjectionScanner]] - `uses` [INFERRED]
-- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

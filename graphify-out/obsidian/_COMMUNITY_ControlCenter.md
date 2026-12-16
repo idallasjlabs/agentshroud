@@ -34,7 +34,7 @@ members: 28
 - [[Get gateway authentication]] - rationale - src/interfaces/text_control_center.py
 - [[Main control center loop]] - rationale - src/interfaces/text_control_center.py
 - [[Make authenticated API request to gateway]] - rationale - src/interfaces/text_control_center.py
-- [[main()_26]] - code - src/interfaces/text_control_center.py
+- [[main()_25]] - code - src/interfaces/text_control_center.py
 - [[text_control_center.py_1]] - code - src/interfaces/text_control_center.py
 
 ## Live Query (requires Dataview plugin)

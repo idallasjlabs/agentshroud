@@ -24,7 +24,7 @@ members: 30
 - [[Kill Switch Procedure_1]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 - [[Legend]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
 - [[Quick Reference_14]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Related Notes_58]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Related Notes_59]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
 - [[Restart Procedure_2]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Shutdown & Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Startup Flow Diagram (vault note)]] - document - docs/vault/09 - Diagrams/Startup Flow Diagram.md

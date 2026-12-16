@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-06-prod.md"
 type: "concept"
-community: "Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)"
+community: "check-vendor-compat.sh"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sunday_Upgrade_Report_2026-09-06_prod_disk-exhaustion_incident
+  - community/check-vendor-compatsh
 ---
 
 # Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution)
@@ -14,4 +14,4 @@ tags:
 - [[Sunday Upgrade Report 2026-08-30 (final)]] - `references` [EXTRACTED]
 - [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sunday_Upgrade_Report_2026-09-06_prod_disk-exhaustion_incident
+#graphify/concept #graphify/EXTRACTED #community/check-vendor-compatsh

@@ -20,7 +20,7 @@ members: 14
 - [[Step 2 Configure Gateway Connection]] - document - docs/archive/CONNECTION-GUIDE.md
 - [[Step 3 Test Connection]] - document - docs/archive/CONNECTION-GUIDE.md
 - [[Success Checklist]] - document - docs/archive/CONNECTION-GUIDE.md
-- [[Troubleshooting_2]] - document - docs/archive/CONNECTION-GUIDE.md
+- [[Troubleshooting_3]] - document - docs/archive/CONNECTION-GUIDE.md
 - [[Using CLI Instead of Web UI]] - document - docs/archive/CONNECTION-GUIDE.md
 
 ## Live Query (requires Dataview plugin)

@@ -33,7 +33,7 @@ members: 36
 - [[Organization_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Quick Reference_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Related Skills_87]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Role_110]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Role_112]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Scenario Development → Production_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Security_8]] - document - .cursor/agents/i-mcpm-aws-profile.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md

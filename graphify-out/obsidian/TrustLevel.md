@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustManager"
+community: "TrustLevel"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/TrustLevel
 ---
 
 # TrustLevel
 
 ## Connections
-- [[dot-__init__()_3]] - `references` [EXTRACTED]
+- [[dot-__init__()_102]] - `references` [EXTRACTED]
 - [[dot-_force_demotion()]] - `calls` [EXTRACTED]
 - [[dot-_promotion_allowed()]] - `references` [EXTRACTED]
 - [[dot-_score_to_level()]] - `calls` [EXTRACTED]
@@ -22,11 +22,11 @@ tags:
 - [[dot-record_success()]] - `references` [EXTRACTED]
 - [[dot-record_violation()]] - `references` [EXTRACTED]
 - [[dot-register_agent()]] - `references` [EXTRACTED]
-- [[IntEnum_1]] - `inherits` [EXTRACTED]
+- [[IntEnum_2]] - `inherits` [EXTRACTED]
 - [[TestActionGating]] - `uses` [INFERRED]
 - [[TestAgentRegistration]] - `uses` [INFERRED]
 - [[TestBackwardCompat]] - `uses` [INFERRED]
-- [[TestConfig]] - `uses` [INFERRED]
+- [[TestConfig_1]] - `uses` [INFERRED]
 - [[TestCrossBotTrustPivot]] - `uses` [INFERRED]
 - [[TestEnforcementMode]] - `uses` [INFERRED]
 - [[TestEnumMapping]] - `uses` [INFERRED]
@@ -54,4 +54,4 @@ tags:
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/TrustLevel

@@ -1,17 +1,20 @@
 ---
-source_file: ".llm_settings/git-hooks/README.md"
+source_file: "docs/archive/CONNECTION-GUIDE.md"
 type: "document"
-community: "Git Hooks for Secret Protection"
-location: "L59"
+community: "AgentShroud Control UI Connection Guide"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Git_Hooks_for_Secret_Protection
+  - community/AgentShroud_Control_UI_Connection_Guide
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
+- [[Cannot connect to gateway]] - `contains` [EXTRACTED]
+- [[Connection timeout]] - `contains` [EXTRACTED]
+- [[Disconnected (1006) no reason]] - `contains` [EXTRACTED]
+- [[AgentShroud Control UI Connection Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

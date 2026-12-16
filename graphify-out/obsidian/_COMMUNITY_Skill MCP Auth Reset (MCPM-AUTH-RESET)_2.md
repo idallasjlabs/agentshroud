@@ -25,7 +25,7 @@ members: 32
 - [[Option A Default AWS Profile_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
 - [[Option B Named Profile_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
 - [[Related Skills_94]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_117]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_119]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
 - [[Security Best Practices_3]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md
 - [[Step 1 Generate New Personal Access Token_2]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md

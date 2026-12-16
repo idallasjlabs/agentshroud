@@ -42,15 +42,16 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_TestCredentialInjector]]
 - 2 edges to [[_COMMUNITY_TestCredentialLeakDetection]]
 - 2 edges to [[_COMMUNITY_TestOAuthInjection]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_test_credential_injector.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestLeakDetection]]
 - 1 edge to [[_COMMUNITY_load_all_secret_file_values]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_test_credential_isolation.py]]
 
 ## Top bridge nodes
-- [[CredentialInjector]] - degree 28, connects to 10 communities
+- [[CredentialInjector]] - degree 28, connects to 11 communities
 - [[dot-injector()]] - degree 4, connects to 2 communities
 - [[dot-injector_with_secrets()]] - degree 4, connects to 2 communities
 - [[dot-injector()_1]] - degree 4, connects to 2 communities

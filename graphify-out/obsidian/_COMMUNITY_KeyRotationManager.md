@@ -1,15 +1,15 @@
 ---
 type: community
-members: 115
+members: 113
 ---
 
 # KeyRotationManager
 
-**Members:** 115 nodes
+**Members:** 113 nodes
 
 ## Members
-- [[dot-__init__()_99]] - code - gateway/security/key_rotation.py
-- [[dot-__init__()_100]] - code - gateway/tests/test_key_rotation.py
+- [[dot-__init__()_98]] - code - gateway/security/key_rotation.py
+- [[dot-__init__()_99]] - code - gateway/tests/test_key_rotation.py
 - [[dot-_read_credential_from_1password()]] - code - gateway/security/key_rotation.py
 - [[dot-add_custom_policy()]] - code - gateway/security/key_rotation_config.py
 - [[dot-age_days()]] - code - gateway/security/key_rotation.py
@@ -56,8 +56,7 @@ members: 115
 - [[CredentialInfo]] - code - gateway/security/key_rotation.py
 - [[CredentialRotationPolicy]] - code - gateway/security/key_rotation_config.py
 - [[CredentialValidator]] - code - gateway/security/key_rotation.py
-- [[Enum_18]] - code
-- [[Get overall credential health score and status summary.]] - rationale - gateway/web/management.py
+- [[Enum_17]] - code
 - [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
 - [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
 - [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
@@ -110,14 +109,13 @@ members: 115
 - [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
-- [[asyncio_37]] - code
-- [[credentials_health()]] - code - gateway/web/management.py
-- [[datetime_3]] - code
-- [[fixture_60]] - code
-- [[fixture_61]] - code
+- [[asyncio_35]] - code
+- [[datetime_2]] - code
+- [[fixture_57]] - code
+- [[fixture_58]] - code
 - [[key_rotation.py]] - code - gateway/security/key_rotation.py
 - [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
-- [[manager()_1]] - code - gateway/tests/test_key_rotation_internals.py
+- [[manager()]] - code - gateway/tests/test_key_rotation_internals.py
 - [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
 - [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
 - [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
@@ -133,15 +131,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_asyncio_1]]
-- 13 edges to [[_COMMUNITY_Any_3]]
+- 13 edges to [[_COMMUNITY_Any_2]]
 - 8 edges to [[_COMMUNITY_management.py]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
 - 1 edge to [[_COMMUNITY_run]]
 
 ## Top bridge nodes
-- [[KeyRotationManager]] - degree 33, connects to 4 communities
+- [[KeyRotationManager]] - degree 33, connects to 5 communities
 - [[key_rotation.py]] - degree 13, connects to 2 communities
 - [[CredentialValidator]] - degree 8, connects to 2 communities
 - [[KeyRotationConfig]] - degree 26, connects to 1 community

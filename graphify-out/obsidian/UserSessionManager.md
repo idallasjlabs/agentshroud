@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "lifespan.py"
+community: "UserSessionManager"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/UserSessionManager
 ---
 
 # UserSessionManager
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_14]] - `calls` [EXTRACTED]
-- [[dot-__init__()_15]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_10]] - `calls` [EXTRACTED]
+- [[dot-__init__()_11]] - `method` [EXTRACTED]
 - [[dot-_load_sessions()]] - `method` [EXTRACTED]
 - [[dot-_save_sessions()]] - `method` [EXTRACTED]
 - [[dot-_session_key()]] - `method` [EXTRACTED]
@@ -56,11 +56,11 @@ tags:
 - [[mgr()_1]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_6]] - `calls` [EXTRACTED]
+- [[session_manager()]] - `uses` [INFERRED]
 - [[session_manager()_1]] - `uses` [INFERRED]
 - [[session_manager()_4]] - `uses` [INFERRED]
-- [[session_manager()_3]] - `uses` [INFERRED]
-- [[session_manager()]] - `uses` [INFERRED]
 - [[session_manager()_2]] - `uses` [INFERRED]
+- [[session_manager()_3]] - `uses` [INFERRED]
 - [[session_manager.py]] - `contains` [EXTRACTED]
 - [[session_mgr()]] - `uses` [INFERRED]
 - [[shared_memory.py]] - `imports` [EXTRACTED]
@@ -77,4 +77,4 @@ tags:
 - [[usm()]] - `uses` [INFERRED]
 - [[webhook_receiver.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

@@ -1,32 +1,46 @@
 ---
 type: community
-members: 19
+members: 33
 ---
 
 # ScanResult
 
-**Members:** 19 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[dot-_scan_encoded_payloads()]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-_scan_hidden_content()]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-_scan_pii()]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-_scan_prompt_injection()]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-_scan_xml_dtd()]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-_scan_zero_width()]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-flagged()_1]] - code - gateway/proxy/web_content_scanner.py
-- [[dot-scan()_3]] - code - gateway/proxy/web_content_scanner.py
-- [[A single finding from content scanning.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[ContentFinding]] - code - gateway/proxy/web_content_scanner.py
-- [[Detect DTDentity constructs that drive XML parser memory-safety bugs. Flags…]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Detect zero-width character sequences (steganographic attacks).]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Result of scanning web content.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan HTML for hidden instructions in comments, invisible elements, meta tags.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan content for security issues. Args content The web content to scan.…]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan for base64-encoded or otherwise obfuscated payloads.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan for prompt injection patterns.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[Scan response content for PII.]] - rationale - gateway/proxy/web_content_scanner.py
-- [[ScanResult_2]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-__init__()_100]] - code - gateway/security/skill_guard.py
+- [[dot-_line_at()]] - code - gateway/security/skill_guard.py
+- [[dot-_scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
+- [[dot-extend()]] - code - gateway/security/skill_guard.py
+- [[dot-recommendation()]] - code - gateway/security/skill_guard.py
+- [[dot-scan_file()]] - code - gateway/security/skill_guard.py
+- [[dot-scan_skill_tree()]] - code - gateway/security/skill_guard.py
+- [[dot-test_line_at_out_of_range_returns_empty()]] - code - gateway/tests/test_skill_guard.py
+- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
+- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
+- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
+- [[Finding]] - code - gateway/security/skill_guard.py
+- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
+- [[IntEnum_1]] - code
+- [[Path_34]] - code
+- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
+- [[Read every manifest entry under source, failing CLOSED on unreadable files.…]] - rationale - gateway/skills/scan.py
+- [[Recommendation]] - code - gateway/security/skill_guard.py
+- [[Scan every file in a skillMCPagent tree and aggregate findings. ``files``…]] - rationale - gateway/security/skill_guard.py
+- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
+- [[ScanResult_1]] - code - gateway/security/skill_guard.py
+- [[SkillGuard preflight CLI — ``python -m gateway.skills.scan source``…]] - rationale - gateway/skills/scan.py
+- [[SkillGuard — skill supply-chain scanning (SCRUM-97). Agents in AgentShroud can…]] - rationale - gateway/security/skill_guard.py
+- [[SkillScanError]] - code - gateway/security/skill_guard.py
+- [[ValueError_1]] - code
+- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
+- [[_Rule]] - code - gateway/security/skill_guard.py
+- [[_build_tree()]] - code - gateway/skills/scan.py
+- [[_c()]] - code - gateway/security/skill_guard.py
+- [[_print_findings()]] - code - gateway/skills/scan.py
+- [[main()_21]] - code - gateway/skills/scan.py
+- [[scan.py]] - code - gateway/skills/scan.py
+- [[skill_guard.py]] - code - gateway/security/skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_WebContentScanner]]
+- 16 edges to [[_COMMUNITY_SkillGuard]]
+- 5 edges to [[_COMMUNITY_test_skill_guard.py]]
+- 3 edges to [[_COMMUNITY_dot-from_source]]
+- 2 edges to [[_COMMUNITY_socmodels.py]]
 
 ## Top bridge nodes
-- [[ScanResult_2]] - degree 10, connects to 1 community
-- [[dot-scan()_3]] - degree 9, connects to 1 community
-- [[ContentFinding]] - degree 8, connects to 1 community
-- [[dot-_scan_encoded_payloads()]] - degree 5, connects to 1 community
-- [[dot-_scan_hidden_content()]] - degree 5, connects to 1 community
+- [[ScanResult_1]] - degree 14, connects to 3 communities
+- [[scan.py]] - degree 10, connects to 3 communities
+- [[skill_guard.py]] - degree 11, connects to 2 communities
+- [[Recommendation]] - degree 9, connects to 2 communities
+- [[SkillScanError]] - degree 6, connects to 2 communities

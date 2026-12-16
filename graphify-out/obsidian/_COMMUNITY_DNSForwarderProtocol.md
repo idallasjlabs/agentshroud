@@ -1,18 +1,16 @@
 ---
 type: community
-members: 28
+members: 24
 ---
 
 # DNSForwarderProtocol
 
-**Members:** 28 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-__init__()_166]] - code - gateway/proxy/dns_forwarder.py
-- [[dot-_handle_query()]] - code - gateway/proxy/dns_forwarder.py
+- [[dot-__init__()_163]] - code - gateway/proxy/dns_forwarder.py
 - [[dot-_make_protocol()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-connection_made()]] - code - gateway/proxy/dns_forwarder.py
-- [[dot-datagram_received()]] - code - gateway/proxy/dns_forwarder.py
 - [[dot-error_received()]] - code - gateway/proxy/dns_forwarder.py
 - [[dot-is_blocked()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-is_blocked()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -29,8 +27,6 @@ members: 28
 - [[Blocklist stub that blocks nothing.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
 - [[Build a minimal DNS query packet in wire format.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
 - [[DNSForwarderProtocol]] - code - gateway/proxy/dns_forwarder.py
-- [[Handle incoming DNS query.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[Process a single DNS query log, forward, respond.]] - rationale - gateway/proxy/dns_forwarder.py
 - [[TestDNSForwarderProtocol]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[UDP protocol handler for DNS forwarding with optional blocklist.]] - rationale - gateway/proxy/dns_forwarder.py
 - [[_BlockAll]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -45,13 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 7 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
 - 4 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_parse_query]]
+- 4 edges to [[_COMMUNITY_parse_query]]
 
 ## Top bridge nodes
+- [[DNSForwarderProtocol]] - degree 12, connects to 2 communities
 - [[build_dns_query()]] - degree 11, connects to 2 communities
-- [[dot-_handle_query()]] - degree 5, connects to 2 communities
-- [[DNSForwarderProtocol]] - degree 12, connects to 1 community
 - [[TestDNSForwarderProtocol]] - degree 12, connects to 1 community
 - [[_BlockAll]] - degree 7, connects to 1 community
+- [[dot-test_forwarded_query_relays_upstream_response()]] - degree 5, connects to 1 community

@@ -38,7 +38,7 @@ members: 33
 - [[Tests for the citation verifier (SCRUM-75). The verifier ENFORCES that every…]] - rationale - gateway/tests/test_citation_verifier.py
 - [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
 - [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
-- [[parametrize_16]] - code
+- [[parametrize_15]] - code
 - [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
 

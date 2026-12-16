@@ -38,10 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 12 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 1 edge to [[_COMMUNITY_PermissionLevel]]
 
 ## Top bridge nodes
-- [[PermissionCheck]] - degree 9, connects to 1 community
+- [[PermissionCheck]] - degree 9, connects to 2 communities
 - [[dot-check_all()]] - degree 7, connects to 1 community
 - [[dot-check_tool_parameters()]] - degree 7, connects to 1 community
 - [[dot-check_tool_permission()_1]] - degree 7, connects to 1 community

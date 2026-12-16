@@ -1,23 +1,19 @@
 ---
 type: community
-members: 82
+members: 76
 ---
 
 # A2AProxy
 
-**Members:** 82 nodes
+**Members:** 76 nodes
 
 ## Members
 - [[dot-__init__()_151]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-__init__()_152]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_153]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_154]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__post_init__()_6]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_audit()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-_record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-forward()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-forward()_2]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_inbound_request()]] - code - gateway/proxy/a2a_proxy.py
@@ -29,13 +25,12 @@ members: 82
 - [[A2AProxy]] - code - gateway/proxy/a2a_proxy.py
 - [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
 - [[An unparseable request must be rejected through the same…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Any_55]] - code
-- [[Configuration for DifferentialPIIDetector. Attributes…]] - rationale - gateway/security/differential_pii_detector.py
-- [[DifferentialPIIConfig]] - code - gateway/security/differential_pii_detector.py
+- [[Any_53]] - code
 - [[Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[GET .well-knownagent-card.json must pass through with NO authpeer…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[GET .well-knownagent-card.json — never policy-gated (the A2A spec requires…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Parse a JSON-RPC 2.0 A2A request body into methodtask_id callback_url. Raises…]] - rationale - gateway/proxy/a2a_proxy.py
+- [[ParsedA2ARequest]] - code - gateway/proxy/a2a_proxy.py
 - [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts both for…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Record a typed violation against the peer's trust score for the two…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
@@ -45,14 +40,13 @@ members: 82
 - [[Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage proxy…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Tests for the A2A (Agent-to-Agent) inbound proxy interceptor (SCRUM-129).…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Token comparison must not leak timing information — same guarantee as Hermes's…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[_Event]] - code - gateway/tests/test_a2a_proxy.py
-- [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubForwarder_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_jsonrpc()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
-- [[asyncio_53]] - code
-- [[fixture_85]] - code
+- [[a2a_proxy.py]] - code - gateway/proxy/a2a_proxy.py
+- [[asyncio_51]] - code
+- [[fixture_86]] - code
 - [[forwarder()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[proxy()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
@@ -99,16 +93,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_A2APolicyConfig]]
-- 13 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 10 edges to [[_COMMUNITY_DifferentialPIIDetector]]
+- 21 edges to [[_COMMUNITY_A2APolicyConfig]]
+- 16 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 6 edges to [[_COMMUNITY_DifferentialPIIDetector]]
+- 3 edges to [[_COMMUNITY__StubAuditStore]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 2 edges to [[_COMMUNITY_test_module_stats.py]]
 - 2 edges to [[_COMMUNITY_a2a_policy.py]]
-- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 1 edge to [[_COMMUNITY_TestDeterministicPresidioInit]]
 
 ## Top bridge nodes
-- [[test_a2a_proxy.py]] - degree 51, connects to 4 communities
+- [[test_a2a_proxy.py]] - degree 51, connects to 5 communities
+- [[a2a_proxy.py]] - degree 13, connects to 5 communities
 - [[A2AProxy]] - degree 58, connects to 3 communities
-- [[dot-parse_jsonrpc_request()]] - degree 14, connects to 2 communities
-- [[DifferentialPIIConfig]] - degree 13, connects to 2 communities
 - [[_base_policy_engine()]] - degree 10, connects to 2 communities
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - degree 8, connects to 2 communities

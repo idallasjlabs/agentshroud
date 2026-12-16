@@ -11,6 +11,6 @@ tags:
 # TransportFactory
 
 ## Connections
-- [[dot-__init__()_88]] - `references` [EXTRACTED]
+- [[dot-__init__()_87]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GatewayEmailService

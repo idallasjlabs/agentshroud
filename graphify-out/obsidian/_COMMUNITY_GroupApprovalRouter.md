@@ -8,7 +8,7 @@ members: 46
 **Members:** 46 nodes
 
 ## Members
-- [[dot-__init__()_136]] - code - gateway/approval_queue/group_router.py
+- [[dot-__init__()_137]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_group_reply_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_owner_dm_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_default_send()]] - code - gateway/approval_queue/group_router.py
@@ -22,7 +22,7 @@ members: 46
 - [[dot-test_is_group_context_false_for_default()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_is_group_context_true_for_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_router_works_without_send_fn()]] - code - gateway/tests/test_group_approval_routing.py
-- [[Any_49]] - code
+- [[Any_47]] - code
 - [[Build the group thread reply notification text.]] - rationale - gateway/approval_queue/group_router.py
 - [[Build the owner DM notification text.]] - rationale - gateway/approval_queue/group_router.py
 - [[Cover the no-op _default_send stub used when no transport is injected.]] - rationale - gateway/tests/test_group_approval_routing.py
@@ -43,12 +43,12 @@ members: 46
 - [[TDD — Workstream A (v1.2.0) Group approval routing. Tests that - When an…]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalRouterContextDetection]] - code - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalRouterDefaultSend]] - code - gateway/tests/test_group_approval_routing.py
-- [[_send()]] - code - gateway/tests/test_group_approval_routing.py
+- [[_send()_1]] - code - gateway/tests/test_group_approval_routing.py
 - [[agent_id starting with 'collab-' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id starting with 'group-' is recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id='default' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[extract_group_chat_id returns None for non-group agent IDs.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[fixture_77]] - code
+- [[fixture_78]] - code
 - [[group_router.py]] - code - gateway/approval_queue/group_router.py
 - [[mock_send_message()]] - code - gateway/tests/test_group_approval_routing.py
 - [[router()]] - code - gateway/tests/test_group_approval_routing.py
@@ -64,7 +64,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_ApprovalRequest]]
-- 2 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 2 edges to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
 - [[test_group_approval_routing.py]] - degree 12, connects to 2 communities

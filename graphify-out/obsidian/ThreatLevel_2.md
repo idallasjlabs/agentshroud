@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-highest_threat()]] - `references` [EXTRACTED]
-- [[Enum_37]] - `inherits` [EXTRACTED]
+- [[Enum_36]] - `inherits` [EXTRACTED]
 - [[TestInjectionDetection]] - `uses` [INFERRED]
 - [[TestPIIDetection_2]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]

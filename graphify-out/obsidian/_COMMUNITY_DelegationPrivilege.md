@@ -8,7 +8,7 @@ members: 70
 **Members:** 70 nodes
 
 ## Members
-- [[dot-__init__()_8]] - code - gateway/security/delegation.py
+- [[dot-__init__()_6]] - code - gateway/security/delegation.py
 - [[dot-_cleanup_expired()]] - code - gateway/security/delegation.py
 - [[dot-_load()]] - code - gateway/security/delegation.py
 - [[dot-_require_owner()]] - code - gateway/security/delegation.py
@@ -74,7 +74,7 @@ members: 70
 - [[Tests for gatewaysecuritydelegation.py — V9-T1 Owner-away privilege…]] - rationale - gateway/tests/test_delegation.py
 - [[ValueError]] - code
 - [[delegation.py]] - code - gateway/security/delegation.py
-- [[fixture_5]] - code
+- [[fixture_4]] - code
 - [[mgr()]] - code - gateway/tests/test_delegation.py
 - [[str]] - code
 - [[test_delegation.py]] - code - gateway/tests/test_delegation.py
@@ -90,7 +90,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_Role]]
 
 ## Top bridge nodes
 - [[DelegationPrivilege]] - degree 22, connects to 3 communities

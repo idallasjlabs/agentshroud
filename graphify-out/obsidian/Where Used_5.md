@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "test_soc_realtime_coverage.py"
-location: "L24"
+community: "Pydantic"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Pydantic
 ---
 
 # Where Used
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/document #graphify/EXTRACTED #community/Pydantic

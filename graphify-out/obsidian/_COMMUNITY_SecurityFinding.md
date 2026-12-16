@@ -23,7 +23,7 @@ members: 23
 - [[Analyze file content for malicious patterns.]] - rationale - gateway/security/git_guard.py
 - [[Analyze script content string for malicious patterns.]] - rationale - gateway/security/git_guard.py
 - [[Move suspicious files to quarantine directory.]] - rationale - gateway/security/git_guard.py
-- [[Path_47]] - code
+- [[Path_46]] - code
 - [[Scan a git repository for malicious hooks and scripts. Args repo_path Path to…]] - rationale - gateway/security/git_guard.py
 - [[Scan arbitrary text content for malicious gitsupply-chain patterns. This is…]] - rationale - gateway/security/git_guard.py
 - [[Scan git hooks directory for malicious content.]] - rationale - gateway/security/git_guard.py
