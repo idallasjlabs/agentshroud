@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_memory_lifecycle.py"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/AgentRegistry
 ---
 
 # Enum
 
 ## Connections
-- [[ModificationSource]] - `inherits` [EXTRACTED]
-- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "WebContentScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/WebContentScanner
 ---
 
 # Enum
 
 ## Connections
-- [[A2AMethod]] - `inherits` [EXTRACTED]
-- [[A2APolicyAction]] - `inherits` [EXTRACTED]
-- [[a2a_policy.py]] - `imports_from` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
+- [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "ApprovalHardeningConfig"
+community: "TestApprovalHardening"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalHardeningConfig
+  - community/TestApprovalHardening
 ---
 
 # Configuration for approval queue hardening.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalHardeningConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardeningConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening

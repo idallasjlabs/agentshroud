@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: ".__init__"
+community: "DNSFilterConfig"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/__init__
+  - community/DNSFilterConfig
 ---
 
 # Default mode is enforce after v0.8.0 enforcement hardening.
 
 ## Connections
-- [[dot-test_default_mode_is_enforce()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/__init__
+#graphify/rationale #graphify/EXTRACTED #community/DNSFilterConfig

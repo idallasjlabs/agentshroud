@@ -1,17 +1,17 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
+community: "SECURITY_VALUE_PROPOSITION.md"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/SECURITY_VALUE_PROPOSITIONmd
 ---
 
 # Data Ledger Viewer
 
 ## Connections
-- [[Features]] - `contains` [EXTRACTED]
+- [[Features_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/SECURITY_VALUE_PROPOSITIONmd

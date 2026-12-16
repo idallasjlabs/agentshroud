@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/SessionManager
 ---
 
 # Exception
 
 ## Connections
-- [[CredentialEntryBlocked]] - `inherits` [EXTRACTED]
+- [[SessionError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/SessionManager

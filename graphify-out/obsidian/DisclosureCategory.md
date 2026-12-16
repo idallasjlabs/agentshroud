@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "multi_turn_tracker.py"
+community: "MultiTurnTracker"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_turn_trackerpy
+  - community/MultiTurnTracker
 ---
 
 # DisclosureCategory
@@ -17,7 +17,7 @@ tags:
 - [[Enum_13]] - `inherits` [EXTRACTED]
 - [[TestMultiTurnTracker]] - `uses` [INFERRED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
-- [[str_4]] - `inherits` [EXTRACTED]
+- [[str_5]] - `inherits` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

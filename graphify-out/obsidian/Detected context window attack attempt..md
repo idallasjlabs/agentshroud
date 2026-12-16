@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: ".analyze_message"
+community: "middleware.py"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/middlewarepy
 ---
 
 # Detected context window attack attempt.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ContextAttack]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/analyze_message
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

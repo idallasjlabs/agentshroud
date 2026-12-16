@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "test_memory_lifecycle.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/test_memory_lifecyclepy
 ---
 
 # Enum
 
 ## Connections
-- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
-- [[mcp_policy.py]] - `imports_from` [EXTRACTED]
+- [[ModificationSource]] - `inherits` [EXTRACTED]
+- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

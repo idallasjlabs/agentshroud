@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "load_config"
+community: "lifespan.py"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # DataLedger
 
 ## Connections
-- [[dot-__init__()_222]] - `method` [EXTRACTED]
+- [[dot-__init__()_219]] - `method` [EXTRACTED]
 - [[dot-_hash_content()]] - `method` [EXTRACTED]
-- [[dot-close()_22]] - `method` [EXTRACTED]
+- [[dot-close()_23]] - `method` [EXTRACTED]
 - [[dot-delete_entry()]] - `method` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-enforce_retention()]] - `method` [EXTRACTED]
@@ -35,8 +35,8 @@ tags:
 - [[TestFullPipelineLatency]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
-- [[client()_18]] - `uses` [INFERRED]
 - [[client()_19]] - `uses` [INFERRED]
+- [[client()_20]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[ledger()_2]] - `uses` [INFERRED]
 - [[ledger()_1]] - `uses` [INFERRED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

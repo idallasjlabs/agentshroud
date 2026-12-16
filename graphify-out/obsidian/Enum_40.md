@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRole"
+community: "multi_host_test.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRole
+  - community/multi_host_testpy
 ---
 
 # Enum
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
-- [[group_rbac.py]] - `imports_from` [EXTRACTED]
+- [[HostStatus]] - `inherits` [EXTRACTED]
+- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRole
+#graphify/code #graphify/EXTRACTED #community/multi_host_testpy

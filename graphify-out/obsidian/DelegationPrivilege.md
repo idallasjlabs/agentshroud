@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "soc/router.py"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/soc/routerpy
 ---
 
 # DelegationPrivilege
@@ -17,7 +17,7 @@ tags:
 - [[dot-delegate()]] - `references` [EXTRACTED]
 - [[dot-is_delegated()]] - `references` [EXTRACTED]
 - [[dot-revoke()]] - `references` [EXTRACTED]
-- [[Enum_9]] - `inherits` [EXTRACTED]
+- [[Enum_15]] - `inherits` [EXTRACTED]
 - [[Subset of privileges that can be delegated by the owner.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestAccessControl_1]] - `uses` [INFERRED]
@@ -31,8 +31,8 @@ tags:
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[revoke_delegation()]] - `uses` [INFERRED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_3]] - `inherits` [EXTRACTED]
+- [[str_21]] - `inherits` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

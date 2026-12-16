@@ -12,8 +12,8 @@ tags:
 # ConsentFramework
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_174]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_150]] - `method` [EXTRACTED]
 - [[dot-add_to_blacklist()]] - `method` [EXTRACTED]
 - [[dot-add_to_whitelist()]] - `method` [EXTRACTED]
 - [[dot-get_blacklist()]] - `method` [EXTRACTED]
@@ -25,6 +25,6 @@ tags:
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 - [[framework()]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServerConfig

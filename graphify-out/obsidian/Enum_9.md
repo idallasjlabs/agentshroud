@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DelegationPrivilege"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
-- [[delegation.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `inherits` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

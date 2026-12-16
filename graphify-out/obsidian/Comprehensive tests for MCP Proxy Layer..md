@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "rationale"
-community: "test_mcp_proxy.py"
+community: "MCPToolCall"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPToolCall
 ---
 
 # Comprehensive tests for MCP Proxy Layer.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_mcp_proxy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/MCPToolCall

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ReportIntegrityError"
+community: "make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/make_proxy
 ---
 
 # Exception
 
 ## Connections
-- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+- [[dot-__init__()_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/make_proxy

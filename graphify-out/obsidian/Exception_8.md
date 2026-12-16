@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ResourceGuard"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/SecureBrowser
 ---
 
 # Exception
 
 ## Connections
-- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
+- [[SecurityError_3]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_host_test.py"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/triage-cve-mitigationspy
 ---
 
 # Enum
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
-- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
+- [[Coverage]] - `inherits` [EXTRACTED]
+- [[VulnClass]] - `inherits` [EXTRACTED]
+- [[triage-cve-mitigations.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

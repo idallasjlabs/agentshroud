@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "rationale"
-community: "OutputCanary"
+community: "middleware.py"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/middlewarepy
 ---
 
 # Clean up old canaries to prevent memory leaks. Args: max_age_seconds: Maximum…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-cleanup_expired_canaries()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

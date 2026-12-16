@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "MCPInspector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPInspector
 ---
 
 # Enum
@@ -15,4 +15,4 @@ tags:
 - [[ThreatLevel_2]] - `inherits` [EXTRACTED]
 - [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

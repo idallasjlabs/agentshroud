@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PipelineAction
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

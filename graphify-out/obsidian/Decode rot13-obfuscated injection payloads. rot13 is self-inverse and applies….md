@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "rationale"
-community: "lifespan.py"
+community: "EncodingDetector"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/EncodingDetector
 ---
 
 # Decode rot13-obfuscated injection payloads. rot13 is self-inverse and applies…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-decode_rot13()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/EncodingDetector

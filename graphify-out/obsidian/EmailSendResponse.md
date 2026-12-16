@@ -12,7 +12,7 @@ tags:
 # EmailSendResponse
 
 ## Connections
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[Response from POST emailsend.]] - `rationale_for` [EXTRACTED]
 - [[email_send()]] - `uses` [INFERRED]
 - [[forward.py]] - `imports` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "ContributorManager"
+community: "test_soc_realtime_coverage.py"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/test_soc_realtime_coveragepy
 ---
 
 # ContributorManager
 
 ## Connections
-- [[dot-__init__()_50]] - `method` [EXTRACTED]
+- [[dot-__init__()_158]] - `method` [EXTRACTED]
 - [[dot-_build_record()]] - `method` [EXTRACTED]
 - [[dot-_ensure_rbac()]] - `method` [EXTRACTED]
 - [[dot-_ensure_teams()]] - `method` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_soc_contributors.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

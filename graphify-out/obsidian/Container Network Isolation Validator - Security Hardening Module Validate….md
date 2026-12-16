@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "NetworkSecurityFinding"
+community: "NetworkValidator"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/NetworkSecurityFinding
+  - community/NetworkValidator
 ---
 
 # Container Network Isolation Validator - Security Hardening Module Validate…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[network_validator.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/NetworkSecurityFinding
+#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator

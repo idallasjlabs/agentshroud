@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # EnhancedApprovalQueue
 
 ## Connections
 - [[dot-__init__()_87]] - `references` [EXTRACTED]
-- [[dot-__init__()_93]] - `references` [EXTRACTED]
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
+- [[dot-__init__()_44]] - `references` [EXTRACTED]
+- [[dot-__init__()_185]] - `method` [EXTRACTED]
 - [[dot-_notify_telegram()]] - `method` [EXTRACTED]
 - [[dot-_schedule_timeout()]] - `method` [EXTRACTED]
 - [[dot-_timeout_request()]] - `method` [EXTRACTED]
 - [[dot-broadcast()]] - `method` [EXTRACTED]
-- [[dot-close()_7]] - `method` [EXTRACTED]
-- [[dot-connect()_1]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-connect()]] - `method` [EXTRACTED]
 - [[dot-decide()]] - `method` [EXTRACTED]
 - [[dot-disconnect()]] - `method` [EXTRACTED]
 - [[dot-get_item()_1]] - `method` [EXTRACTED]
@@ -30,11 +30,11 @@ tags:
 - [[dot-initialize()]] - `method` [EXTRACTED]
 - [[dot-requires_approval()]] - `method` [EXTRACTED]
 - [[dot-submit()]] - `method` [EXTRACTED]
-- [[dot-submit_tool_request()_2]] - `method` [EXTRACTED]
+- [[dot-submit_tool_request()_1]] - `method` [EXTRACTED]
 - [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
 - [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
-- [[dot-wait_for_decision()_2]] - `method` [EXTRACTED]
+- [[dot-wait_for_decision()_1]] - `method` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[ApprovalQueueItem]] - `uses` [INFERRED]
@@ -44,7 +44,7 @@ tags:
 - [[Enhanced approval queue with enforce mode and tool risk tiers. Features -…]] - `rationale_for` [EXTRACTED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[MFAGuard]] - `uses` [INFERRED]
-- [[TestPersistence_2]] - `uses` [INFERRED]
+- [[TestPersistence_1]] - `uses` [INFERRED]
 - [[TestToolRiskClassification]] - `uses` [INFERRED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
@@ -52,7 +52,7 @@ tags:
 - [[_submit_enhanced_high_risk()]] - `uses` [INFERRED]
 - [[_submit_tool_call()]] - `uses` [INFERRED]
 - [[approvals.py]] - `imports` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_2]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `contains` [EXTRACTED]
@@ -72,4 +72,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

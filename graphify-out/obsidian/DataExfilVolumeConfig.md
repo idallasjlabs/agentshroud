@@ -12,7 +12,7 @@ tags:
 # DataExfilVolumeConfig
 
 ## Connections
-- [[dot-__init__()_73]] - `calls` [EXTRACTED]
+- [[dot-__init__()_70]] - `calls` [EXTRACTED]
 - [[Configuration for class`DataExfilVolumeGuard`.]] - `rationale_for` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]

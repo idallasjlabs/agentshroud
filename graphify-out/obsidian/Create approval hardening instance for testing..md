@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: ".config"
+community: "TestApprovalHardening"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/config
+  - community/TestApprovalHardening
 ---
 
 # Create approval hardening instance for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-hardening()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/config
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "ApprovalHardening"
+community: "TestApprovalHardening"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalHardening
+  - community/TestApprovalHardening
 ---
 
 # Create a fingerprint for request parameters.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_create_parameter_fingerprint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalHardening
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalHardening

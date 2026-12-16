@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: ".analyze_message"
+community: "middleware.py"
 location: "L347"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/middlewarepy
 ---
 
 # Detect rapid context window filling.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_detect_rapid_context_growth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/analyze_message
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

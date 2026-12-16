@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "EdgeOAuthService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EdgeOAuthService
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OAuthFailure]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
