@@ -554,7 +554,8 @@ class LLMProxy:
         Probed field-by-field against :8238 on 2026-10-16: the server answers
         400 {"code": "unsupported_value"} for `parallel_tool_calls` (true OR
         false), for a named `tool_choice` object and for `tool_choice:
-        "required"`; only the "auto" / "none" strings are accepted. Hermes
+        "required"`; only the "auto" / "none" strings are accepted. As of
+        2026-12-16 it also rejects `reasoning_effort` (any value). Hermes
         sends parallel_tool_calls with every tool-enabled request, so every
         dashboard turn on gemma-4-26b-a4b-it failed (9/9 observed). Stripping
         here protects any client on the Fieldflare route — same rationale as
@@ -563,9 +564,11 @@ class LLMProxy:
         Returns True if the request body was modified (caller must re-encode).
         """
         changed = False
-        if "parallel_tool_calls" in request_data:
-            del request_data["parallel_tool_calls"]
-            changed = True
+        # reasoning_effort: probed 2026-12-16, 400 {"param": "reasoning_effort"}.
+        for field in ("parallel_tool_calls", "reasoning_effort"):
+            if field in request_data:
+                del request_data[field]
+                changed = True
         tool_choice = request_data.get("tool_choice")
         if tool_choice is not None and tool_choice not in ("auto", "none"):
             # "required" / named-function forms are not expressible on this
