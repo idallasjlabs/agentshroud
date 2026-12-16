@@ -1,15 +1,16 @@
 ---
 type: community
-members: 99
+members: 103
 ---
 
 # WebProxy
 
-**Members:** 99 nodes
+**Members:** 103 nodes
 
 ## Members
 - [[NOTE api.telegram.org is intentionally NOT listed here. The bot is]] - rationale - gateway/proxy/http_proxy.py
-- [[dot-__init__()_231]] - code - gateway/proxy/http_proxy.py
+- [[dot-__init__()_230]] - code - gateway/proxy/http_proxy.py
+- [[dot-__init__()_231]] - code - gateway/proxy/web_proxy.py
 - [[dot-__init__()_232]] - code - gateway/proxy/web_proxy.py
 - [[dot-allowlist_config()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
@@ -19,9 +20,9 @@ members: 99
 - [[dot-is_domain_denied()]] - code - gateway/proxy/web_config.py
 - [[dot-reset()_2]] - code - gateway/proxy/web_proxy.py
 - [[dot-test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_case_insensitive()_3]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_custom_denylist()_1]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
@@ -41,7 +42,7 @@ members: 99
 - [[dot-test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_passthrough_adds_header()]] - code - gateway/tests/test_web_proxy.py
@@ -50,6 +51,8 @@ members: 99
 - [[dot-test_passthrough_skips_content_scan()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_rate_limiter_reset()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_response_audited()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
@@ -69,17 +72,18 @@ members: 99
 - [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
 - [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
 - [[DomainSettings]] - code - gateway/proxy/web_config.py
-- [[Enum_42]] - code
+- [[Enum_41]] - code
 - [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
 - [[HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…]] - rationale - gateway/proxy/http_proxy.py
 - [[HTTP web traffic proxy for OpenClaw. Intercepts all outbound web requests, runs…]] - rationale - gateway/proxy/web_proxy.py
 - [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
+- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
 - [[ProxyAction]] - code - gateway/proxy/web_proxy.py
 - [[RateLimiter_1]] - code - gateway/proxy/web_proxy.py
 - [[Simple in-memory per-domain rate limiter using sliding window.]] - rationale - gateway/proxy/web_proxy.py
 - [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
+- [[TestAuditChain_1]] - code - gateway/tests/test_web_proxy.py
 - [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
-- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
 - [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
 - [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
 - [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
@@ -117,33 +121,31 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 22 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 16 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 11 edges to [[_COMMUNITY_EgressEvent]]
+- 7 edges to [[_COMMUNITY_deep_security_test]]
 - 7 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
+- 7 edges to [[_COMMUNITY_lifespan.py]]
 - 5 edges to [[_COMMUNITY_TestWebProxySecurityIntegration]]
+- 5 edges to [[_COMMUNITY_EgressFilter]]
 - 5 edges to [[_COMMUNITY_WebProxyResult]]
-- 4 edges to [[_COMMUNITY_EgressEvent]]
-- 3 edges to [[_COMMUNITY_OAuthSecurityValidator]]
-- 3 edges to [[_COMMUNITY_TestAuditChain]]
-- 3 edges to [[_COMMUNITY_WebContentScanner]]
-- 3 edges to [[_COMMUNITY_NetworkValidator]]
-- 2 edges to [[_COMMUNITY_URLAnalyzer]]
-- 2 edges to [[_COMMUNITY_EgressFilter]]
+- 4 edges to [[_COMMUNITY_OAuthSecurityValidator]]
+- 4 edges to [[_COMMUNITY_URLAnalyzer]]
+- 4 edges to [[_COMMUNITY_WebContentScanner]]
+- 4 edges to [[_COMMUNITY_BrowserSecurityGuard]]
+- 4 edges to [[_COMMUNITY_NetworkValidator]]
 - 2 edges to [[_COMMUNITY_SecurityPipeline]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 1 edge to [[_COMMUNITY_TestSSRFBlocking]]
-- 1 edge to [[_COMMUNITY_TestPromptInjectionDetection]]
+- 2 edges to [[_COMMUNITY_TestSSRFBlocking]]
+- 1 edge to [[_COMMUNITY_TestDataExfiltration]]
 - 1 edge to [[_COMMUNITY_TestHiddenContent]]
 - 1 edge to [[_COMMUNITY_TestPIIDetection_1]]
 - 1 edge to [[_COMMUNITY_TestZeroWidthAttacks]]
-- 1 edge to [[_COMMUNITY_EgressAction]]
-- 1 edge to [[_COMMUNITY_url_analyzer.py]]
-- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
+- 1 edge to [[_COMMUNITY_parse_clamscan_output]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
 
 ## Top bridge nodes
 - [[WebProxy]] - degree 51, connects to 12 communities
 - [[web_proxy.py_2]] - degree 30, connects to 11 communities
-- [[test_web_proxy.py]] - degree 31, connects to 8 communities
-- [[http_proxy.py_2]] - degree 16, connects to 7 communities
-- [[WebProxyConfig]] - degree 49, connects to 4 communities
+- [[test_web_proxy.py]] - degree 31, connects to 7 communities
+- [[dot-__init__()_232]] - degree 12, connects to 7 communities
+- [[http_proxy.py_2]] - degree 16, connects to 6 communities

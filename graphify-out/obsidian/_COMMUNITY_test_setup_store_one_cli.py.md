@@ -9,7 +9,7 @@ members: 12
 
 ## Members
 - [[CompletedProcess_1]] - code
-- [[Path_7]] - code
+- [[Path_9]] - code
 - [[The CLI's flag parser rejects unknown arguments, so the name must be taken…]] - rationale - gateway/tests/test_setup_store_one_cli.py
 - [[_run()_1]] - code - gateway/tests/test_setup_store_one_cli.py
 - [[dockersetup-secrets.sh store-one store exactly one named secret. `store`…]] - rationale - gateway/tests/test_setup_store_one_cli.py

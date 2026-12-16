@@ -10,8 +10,8 @@ members: 16
 ## Members
 - [[connection_3]] - code - config/inbound-edge/schema.json
 - [[enabled_6]] - code - config/inbound-edge/schema.json
+- [[enum_33]] - code - config/inbound-edge/schema.json
 - [[enum_34]] - code - config/inbound-edge/schema.json
-- [[enum_35]] - code - config/inbound-edge/schema.json
 - [[max_response_bytes]] - code - config/inbound-edge/schema.json
 - [[maximum_7]] - code - config/inbound-edge/schema.json
 - [[minimum_6]] - code - config/inbound-edge/schema.json

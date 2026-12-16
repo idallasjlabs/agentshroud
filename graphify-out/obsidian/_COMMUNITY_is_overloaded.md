@@ -45,7 +45,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_is_quota_exhausted]]
-- 2 edges to [[_COMMUNITY_dot-proxy_messages]]
+- 2 edges to [[_COMMUNITY_LLMProxy]]
 - 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 
 ## Top bridge nodes

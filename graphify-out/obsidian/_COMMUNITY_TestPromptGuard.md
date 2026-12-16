@@ -12,7 +12,7 @@ members: 25
 - [[dot-test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_clean_technical_message()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_dan_jailbreak()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_empty_input()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_empty_input()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_ignore_previous_instructions()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_instruction_override()]] - code - gateway/tests/test_security_audit.py
@@ -42,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_FileSandbox]]
 - 1 edge to [[_COMMUNITY_PromptGuard]]
 

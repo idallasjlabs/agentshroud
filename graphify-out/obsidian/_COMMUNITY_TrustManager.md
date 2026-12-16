@@ -1,77 +1,37 @@
 ---
 type: community
-members: 217
+members: 92
 ---
 
 # TrustManager
 
-**Members:** 217 nodes
+**Members:** 92 nodes
 
 ## Members
 - [[dot-__init__()_2]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-__init__()_3]] - code - gateway/security/trust_manager.py
 - [[dot-__post_init__()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-__post_init__()_1]] - code - gateway/security/trust_manager.py
-- [[dot-_apply_decay()]] - code - gateway/security/trust_manager.py
-- [[dot-_force_demotion()]] - code - gateway/security/trust_manager.py
-- [[dot-_init_db()]] - code - gateway/security/trust_manager.py
 - [[dot-_missing_()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-_promotion_allowed()]] - code - gateway/security/trust_manager.py
 - [[dot-_propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-_score_to_level()]] - code - gateway/security/trust_manager.py
-- [[dot-_shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-_update_score()]] - code - gateway/security/trust_manager.py
-- [[dot-build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-close()_1]] - code - gateway/security/trust_manager.py
+- [[dot-close()]] - code - gateway/security/trust_manager.py
 - [[dot-get_history()]] - code - gateway/security/trust_manager.py
 - [[dot-get_incidents()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-get_trust()]] - code - gateway/security/trust_manager.py
 - [[dot-incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-is_action_allowed()]] - code - gateway/security/trust_manager.py
-- [[dot-is_tool_allowed()]] - code - gateway/security/trust_manager.py
 - [[dot-peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-record_failure()]] - code - gateway/security/trust_manager.py
 - [[dot-record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-record_success()]] - code - gateway/security/trust_manager.py
-- [[dot-record_violation()]] - code - gateway/security/trust_manager.py
-- [[dot-register_agent()]] - code - gateway/security/trust_manager.py
 - [[dot-register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[dot-register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[dot-setup_method()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-teardown_method()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
-- [[dot-test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_bot_without_registered_trust_manager_is_skipped()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_consent_required_for_sensitive_ops()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_critical_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_custom_points()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_default_config()_1]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_default_policy_is_sane()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_empty_ledger_has_no_incidents()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_fraction_above_one_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_from_string()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_get_incidents_by_source()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_get_incidents_with_limit()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_get_trust()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_high_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_history()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_incident_limit_retained()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_incident_record_fields()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_incidents_are_recorded()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_invalid_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
@@ -81,150 +41,65 @@ members: 217
 - [[dot-test_non_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_ordering()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_persistence_across_instances()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_propagated_to_is_empty_for_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_propagation_registers_unregistered_peer_agent()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_register_agent()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_register_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_register_peer_is_bidirectional_by_default()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_session_cannot_impersonate()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_subagent_monitor_tracks_events()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_trust_cannot_exceed_max()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_trust_update_performance()]] - code - gateway/tests/test_performance.py
-- [[dot-test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_unregistered_agent_blocked()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_unregistered_bot_has_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[dot-test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
-- [[dot-test_violation_drops_trust_significantly()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
 - [[dot-test_zero_decay_fraction_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-test_zero_max_depth_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-vouch_for_agent()]] - code - gateway/security/trust_manager.py
 - [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
 - [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
 - [[A single cross-bot incident recorded in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[A single violation should meaningfully impact trust.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
 - [[An incident on openclaw should not re-apply to openclaw via the ledger.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
 - [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[BotIncidentSeverity]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[Build a SecurityPipeline with all guards wired up.]] - rationale - gateway/tests/test_redteam_probes.py
-- [[Build a ledger where every bot in bot_ids is a mutual peer of every other…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
-- [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
-- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
 - [[Configuration for how incidents decay peer trust scores. Attributes…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Consent framework should be available for gating.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
-- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
 - [[Cross-Bot Trust Ledger — Module 27 (v1.2.0) IEC 62443 FR6 (Audit Log …]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[Default propagation policy.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Different sessions should have different identities.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
-- [[End-to-end a real incident on bot A decays trust on bots B and C in a 3-bot…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
 - [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
 - [[IncidentRecord]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[IntEnum]] - code
-- [[IntEnum_1]] - code
 - [[Log an incident and propagate trust decay to registered peers. Args…]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
 - [[Ordered severity levels for cross-bot incidents. Values map to IEC 62443 SLIR…]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
 - [[Peer agent not registered in TrustManager should be auto-registered.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Per-level tool gate from the progressive trust ladder. Tri-state TrueFalse…]] - rationale - gateway/security/trust_manager.py
 - [[Propagation to a peer with no registered TrustManager must not raise.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
 - [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Record a security violation, significantly decreasing trust. With a progressive…]] - rationale - gateway/security/trust_manager.py
-- [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
 - [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
 - [[Register bot_b as a peer of bot_a. Args bot_a Source bot name. bot_b Peer…]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Return incidents, optionally filtered by source bot. Args source_bot If…]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
 - [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
 - [[Shared trust decay channel for multi-bot deployments. Usage ledger =…]] - rationale - gateway/security/cross_bot_trust_ledger.py
-- [[Subagent events should be trackable.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust boundaries and privilege escalation prevention.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
 - [[Test trust survives restart.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
-- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
 - [[TestBotIncidentSeverity]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestConfig]] - code - gateway/tests/test_trust_manager.py
 - [[TestCrossBotTrustLedgerConstruction]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[TestGetIncidentsLimit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
 - [[TestIncidentAudit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[TestIncidentPropagation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[TestPersistence]] - code - gateway/tests/test_trust_manager.py
-- [[TestPrivilegeEscalation]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestTrustDecayPolicyValidation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[TestTrustLevels]] - code - gateway/tests/test_trust_manager.py
-- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
 - [[TestTrustManagerHardened]] - code - gateway/tests/test_security_hardening.py
 - [[TestTrustManagerPerformance]] - code - gateway/tests/test_performance.py
-- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
 - [[Tests for Module 27 — Cross-Bot Trust Ledger. IEC 62443 FR6 (Audit Log …]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[Tests for Progressive Trust System.]] - rationale - gateway/tests/test_trust_manager.py
 - [[Tests for trust manager hardening.]] - rationale - gateway/tests/test_security_hardening.py
-- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
 - [[Trust check 10000 lookups in  1s.]] - rationale - gateway/tests/test_performance.py
-- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Trust score should have an upper bound.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[TrustConfig]] - code - gateway/security/trust_manager.py
 - [[TrustDecayPolicy]] - code - gateway/security/cross_bot_trust_ledger.py
-- [[TrustLevel]] - code - gateway/security/trust_manager.py
 - [[TrustManager]] - code - gateway/security/trust_manager.py
 - [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Unregistered agents should not be trusted.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
-- [[_make_full_pipeline()]] - code - gateway/tests/test_redteam_probes.py
-- [[build_full_mesh N-agent-scalable topology construction. Adding a 3rd4thNth…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
 - [[cross_bot_trust_ledger.py]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[fixture_2]] - code
-- [[fixture_3]] - code
 - [[hermes_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[ledger()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[manager()]] - code - gateway/tests/test_trust_manager.py
 - [[openclaw_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[policy()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[strict_config()]] - code - gateway/tests/test_trust_manager.py
-- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
 - [[test_cross_bot_trust_ledger.py]] - code - gateway/tests/test_cross_bot_trust_ledger.py
-- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
-- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -234,30 +109,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 13 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 12 edges to [[_COMMUNITY_EgressPolicy]]
-- 12 edges to [[_COMMUNITY_test_security_audit.py]]
-- 11 edges to [[_COMMUNITY_SecurityPipeline]]
-- 9 edges to [[_COMMUNITY_lifespan.py]]
-- 8 edges to [[_COMMUNITY_deep_security_test]]
-- 7 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 5 edges to [[_COMMUNITY_test_security_regressions_v1_2.py]]
-- 5 edges to [[_COMMUNITY_A2APolicyConfig]]
-- 4 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 34 edges to [[_COMMUNITY_TrustLevel]]
+- 8 edges to [[_COMMUNITY_PromptGuard]]
+- 8 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 7 edges to [[_COMMUNITY_TestAuth]]
+- 7 edges to [[_COMMUNITY_A2APolicyConfig]]
+- 6 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 6 edges to [[_COMMUNITY_SecurityPipeline]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_TestTrustManager]]
+- 4 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_test_security_integration.py]]
 - 2 edges to [[_COMMUNITY_run]]
-- 2 edges to [[_COMMUNITY_test_canary.py]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_SubagentMonitor]]
-- 1 edge to [[_COMMUNITY_ServerConfig]]
-- 1 edge to [[_COMMUNITY_EgressFilter]]
-- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 2 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
 
 ## Top bridge nodes
-- [[TrustManager]] - degree 114, connects to 13 communities
-- [[_make_full_pipeline()]] - degree 20, connects to 8 communities
-- [[TrustLevel]] - degree 41, connects to 6 communities
-- [[TrustConfig]] - degree 38, connects to 6 communities
-- [[TestPrivilegeEscalation]] - degree 12, connects to 3 communities
+- [[TrustManager]] - degree 114, connects to 17 communities
+- [[CrossBotTrustLedger]] - degree 40, connects to 3 communities
+- [[BotIncidentSeverity]] - degree 16, connects to 3 communities
+- [[test_cross_bot_trust_ledger.py]] - degree 20, connects to 2 communities
+- [[cross_bot_trust_ledger.py]] - degree 9, connects to 2 communities

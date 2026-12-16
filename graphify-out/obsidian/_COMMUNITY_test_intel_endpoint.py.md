@@ -32,8 +32,8 @@ members: 27
 - [[_FakeFetcher_1]] - code - gateway/tests/test_intel_endpoint.py
 - [[_draft()]] - code - gateway/tests/test_intel_endpoint.py
 - [[_inject_fetcher()]] - code - gateway/tests/test_intel_endpoint.py
-- [[client()_9]] - code - gateway/tests/test_intel_endpoint.py
-- [[fixture_81]] - code
+- [[client()_10]] - code - gateway/tests/test_intel_endpoint.py
+- [[fixture_82]] - code
 - [[test_intel_endpoint.py]] - code - gateway/tests/test_intel_endpoint.py
 
 ## Live Query (requires Dataview plugin)
@@ -48,9 +48,9 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_make_httpx_fetcher]]
 - 2 edges to [[_COMMUNITY_CompetitiveIntelReport]]
 - 1 edge to [[_COMMUNITY_dot-verify_entry]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_api.py]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
 - [[test_intel_endpoint.py]] - degree 16, connects to 6 communities

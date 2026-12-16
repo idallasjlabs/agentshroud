@@ -44,7 +44,7 @@ members: 38
 - [[_startup_scanner()]] - code - gateway/ingest_api/lifespan.py
 - [[_store_result()]] - code - gateway/ingest_api/lifespan.py
 - [[_t()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[parametrize_13]] - code
+- [[parametrize_12]] - code
 - [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)

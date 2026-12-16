@@ -156,28 +156,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 74 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 10 edges to [[_COMMUNITY_dot-_filter_outbound]]
+- 76 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 11 edges to [[_COMMUNITY_dot-_filter_outbound]]
 - 8 edges to [[_COMMUNITY_HeuristicClassifier]]
 - 7 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
 - 6 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
 - 5 edges to [[_COMMUNITY_dot-_make_proxy]]
 - 4 edges to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
-- 3 edges to [[_COMMUNITY_PromptGuard]]
+- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
 - 2 edges to [[_COMMUNITY_RateLimiter]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_dot-_extract_owner_target_resolved]]
+- 2 edges to [[_COMMUNITY_call_pipeline.py]]
 - 2 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_tool_result_injection.py]]
-- 1 edge to [[_COMMUNITY__wrap_response]]
+- 2 edges to [[_COMMUNITY_PromptGuard]]
+- 1 edge to [[_COMMUNITY_FakeRBAC]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_dot-_normalize_command_token]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_Role]]
 
 ## Top bridge nodes
-- [[normalize_input()]] - degree 81, connects to 16 communities
+- [[normalize_input()]] - degree 81, connects to 14 communities
 - [[TestCollaboratorPromptClassifiers]] - degree 90, connects to 7 communities
 - [[dot-_looks_like_guardrail_modification_request()]] - degree 7, connects to 1 community
 - [[dot-_looks_like_internal_network_probe()]] - degree 7, connects to 1 community

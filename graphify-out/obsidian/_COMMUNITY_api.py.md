@@ -1,15 +1,15 @@
 ---
 type: community
-members: 108
+members: 105
 ---
 
 # api.py
 
-**Members:** 108 nodes
+**Members:** 105 nodes
 
 ## Members
 - [[dot-effective_rootless()]] - code - gateway/runtime/config.py
-- [[dot-from_dict()_5]] - code - gateway/runtime/config.py
+- [[dot-from_dict()_6]] - code - gateway/runtime/config.py
 - [[dot-from_env()_1]] - code - gateway/runtime/config.py
 - [[dot-test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
@@ -40,14 +40,12 @@ members: 108
 - [[Load configuration from environment variables._1]] - rationale - gateway/runtime/config.py
 - [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
 - [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
-- [[Path_33]] - code
 - [[Perform a kill switch action against the container engine. Shared by ``POST…]] - rationale - gateway/web/api.py
 - [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - rationale - gateway/web/api.py
 - [[Re-read ``~.llm_settings`` and sync skillsagentsMCP into both bot configs.…]] - rationale - gateway/web/api.py
 - [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
 - [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
 - [[Resolve the Dockerfile for the default bot from gateway config.]] - rationale - gateway/web/api.py
-- [[Resolve the source (``~.llm_settings``) and bot-config destinations.…]] - rationale - gateway/web/api.py
 - [[Restart a specific service container.]] - rationale - gateway/web/api.py
 - [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
 - [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
@@ -77,7 +75,6 @@ members: 108
 - [[_get_engine()]] - code - gateway/web/api.py
 - [[_intel_store()]] - code - gateway/web/api.py
 - [[_intel_verifier()]] - code - gateway/web/api.py
-- [[_skills_reload_paths()]] - code - gateway/web/api.py
 - [[_valid_services()]] - code - gateway/web/api.py
 - [[_validate_mgmt_ws_token()]] - code - gateway/web/api.py
 - [[_validate_service_name()]] - code - gateway/web/api.py
@@ -87,7 +84,7 @@ members: 108
 - [[check_openclaw_updates()]] - code - gateway/web/api.py
 - [[execute_killswitch()]] - code - gateway/web/api.py
 - [[export_config()]] - code - gateway/web/api.py
-- [[get_3]] - code
+- [[get_4]] - code
 - [[get_competitive_intel()]] - code - gateway/web/api.py
 - [[get_competitive_intel_history()]] - code - gateway/web/api.py
 - [[get_config()]] - code - gateway/web/api.py
@@ -96,7 +93,7 @@ members: 108
 - [[get_status()]] - code - gateway/web/api.py
 - [[import_config()]] - code - gateway/web/api.py
 - [[killswitch()_1]] - code - gateway/web/api.py
-- [[post_3]] - code
+- [[post_4]] - code
 - [[rebuild()]] - code - gateway/web/api.py
 - [[restart_service()]] - code - gateway/web/api.py
 - [[rollback_agentshroud()]] - code - gateway/web/api.py
@@ -113,7 +110,7 @@ members: 108
 - [[upgrade_agentshroud()]] - code - gateway/web/api.py
 - [[upgrade_bot()]] - code - gateway/web/api.py
 - [[upgrade_openclaw()]] - code - gateway/web/api.py
-- [[websocket_3]] - code
+- [[websocket_5]] - code
 - [[ws_logs()]] - code - gateway/web/api.py
 - [[ws_updates()]] - code - gateway/web/api.py
 
@@ -125,31 +122,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 10 edges to [[_COMMUNITY__engine]]
-- 9 edges to [[_COMMUNITY_test_runtime_engines.py]]
-- 6 edges to [[_COMMUNITY_dot-from_source]]
+- 10 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 7 edges to [[_COMMUNITY_test_web_api_coverage.py]]
 - 5 edges to [[_COMMUNITY_test_observatory_mode.py]]
-- 5 edges to [[_COMMUNITY_patch]]
+- 5 edges to [[_COMMUNITY_detect_runtime]]
+- 4 edges to [[_COMMUNITY__engine]]
 - 4 edges to [[_COMMUNITY_DraftEntry]]
+- 4 edges to [[_COMMUNITY_TestSecurityFeatures]]
+- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 3 edges to [[_COMMUNITY_KillSwitchError]]
+- 3 edges to [[_COMMUNITY_dot-from_source]]
+- 3 edges to [[_COMMUNITY_patch]]
+- 3 edges to [[_COMMUNITY__skills_reload_impl]]
+- 2 edges to [[_COMMUNITY_test_runtime_engines.py]]
 - 2 edges to [[_COMMUNITY_IntelReportStore]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_make_httpx_fetcher]]
-- 2 edges to [[_COMMUNITY_create_auth_dependency]]
 - 1 edge to [[_COMMUNITY_SkillGuard]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_ForwardRequest]]
 - 1 edge to [[_COMMUNITY_DockerEngine]]
 - 1 edge to [[_COMMUNITY_management.py]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
 - 1 edge to [[_COMMUNITY_test_intel_endpoint.py]]
 - 1 edge to [[_COMMUNITY_test_skill_guard.py]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 - 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
 
 ## Top bridge nodes
-- [[api.py_2]] - degree 82, connects to 20 communities
+- [[api.py_2]] - degree 82, connects to 21 communities
 - [[execute_killswitch()]] - degree 10, connects to 3 communities
-- [[get_status()]] - degree 10, connects to 2 communities
-- [[_intel_verifier()]] - degree 5, connects to 2 communities
-- [[RuntimeConfig]] - degree 20, connects to 1 community
+- [[get_status()]] - degree 10, connects to 3 communities
+- [[UpdateRequest]] - degree 8, connects to 2 communities
+- [[KillSwitchAction]] - degree 6, connects to 2 communities

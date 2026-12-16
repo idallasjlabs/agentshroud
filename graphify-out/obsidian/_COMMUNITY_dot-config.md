@@ -12,7 +12,7 @@ members: 5
 - [[dot-hardening()]] - code - gateway/tests/test_approval_hardening.py
 - [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
 - [[Create test configuration.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[fixture_59]] - code
+- [[fixture_55]] - code
 
 ## Live Query (requires Dataview plugin)
 

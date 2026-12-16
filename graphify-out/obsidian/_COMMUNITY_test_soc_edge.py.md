@@ -74,9 +74,9 @@ members: 78
 - [[_profile()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_rows()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_timeout()_1]] - code - gateway/tests/test_soc_edge.py
-- [[client()_11]] - code - gateway/tests/test_soc_edge.py
+- [[client()_12]] - code - gateway/tests/test_soc_edge.py
 - [[edge()_1]] - code - gateway/tests/test_soc_edge.py
-- [[fixture_99]] - code
+- [[fixture_97]] - code
 - [[holder()]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()_1]] - code - gateway/tests/test_soc_edge.py
@@ -96,18 +96,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_socrouter.py]]
-- 9 edges to [[_COMMUNITY_EdgeStore]]
-- 7 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 4 edges to [[_COMMUNITY_RBACConfig]]
+- 5 edges to [[_COMMUNITY_make_event]]
+- 5 edges to [[_COMMUNITY_EdgeStore]]
+- 4 edges to [[_COMMUNITY_Role]]
+- 4 edges to [[_COMMUNITY_call_pipeline.py]]
+- 3 edges to [[_COMMUNITY_socmodels.py]]
 - 3 edges to [[_COMMUNITY_LockdownLevel]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 2 edges to [[_COMMUNITY_socauth.py]]
-- 1 edge to [[_COMMUNITY_make_event]]
+- 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_SOCWebSocketHandler]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
-- [[test_soc_edge.py]] - degree 46, connects to 10 communities
+- [[test_soc_edge.py]] - degree 46, connects to 12 communities
 - [[TestAgentsRegistry]] - degree 22, connects to 2 communities
 - [[VendorStats]] - degree 6, connects to 2 communities
 - [[TestEdgeKill]] - degree 15, connects to 1 community

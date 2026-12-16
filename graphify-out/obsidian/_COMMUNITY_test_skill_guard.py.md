@@ -1,15 +1,15 @@
 ---
 type: community
-members: 33
+members: 35
 ---
 
 # test_skill_guard.py
 
-**Members:** 33 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[dot-_run_sync()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-client()_1]] - code - gateway/tests/test_skill_guard.py
+- [[dot-client()_2]] - code - gateway/tests/test_skill_guard.py
 - [[dot-test_cli_allows_clean_tree_zero()]] - code - gateway/tests/test_skill_guard.py
 - [[dot-test_cli_blocks_dangerous_tree_nonzero()]] - code - gateway/tests/test_skill_guard.py
 - [[dot-test_cli_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
@@ -28,8 +28,8 @@ members: 33
 - [[dot-test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
 - [[CompletedProcess_4]] - code
 - [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_34]] - code
-- [[TestClient]] - code
+- [[Path_32]] - code
+- [[TestClient_1]] - code
 - [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
 - [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
 - [[TestScanEntrypointInProcess]] - code - gateway/tests/test_skill_guard.py
@@ -40,6 +40,8 @@ members: 33
 - [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
 - [[boom()_4]] - code - gateway/tests/test_skill_guard.py
 - [[boom()_5]] - code - gateway/tests/test_skill_guard.py
+- [[fixture_56]] - code
+- [[guard()_2]] - code - gateway/tests/test_skill_guard.py
 - [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
 
 ## Live Query (requires Dataview plugin)
@@ -50,11 +52,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_SkillGuard]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 14 edges to [[_COMMUNITY_SkillGuard]]
+- 5 edges to [[_COMMUNITY_ScanResult]]
+- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_api.py]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
-- [[test_skill_guard.py]] - degree 29, connects to 4 communities
-- [[dot-client()_1]] - degree 3, connects to 1 community
+- [[test_skill_guard.py]] - degree 29, connects to 5 communities
+- [[guard()_2]] - degree 3, connects to 1 community

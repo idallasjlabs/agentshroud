@@ -26,7 +26,7 @@ members: 71
 - [[dot-test_rate_limit_enforced()_2]] - code - chatbot/test_main.py
 - [[dot-test_uses_async_openai_client()]] - code - chatbot/test_main.py
 - [[A successful OpenAI completion returns 200 with the parsed fields via the…]] - rationale - chatbot/test_main.py
-- [[BaseModel_10]] - code
+- [[BaseModel_11]] - code
 - [[ChatRequest]] - code - chatbot/main.py
 - [[ChatResponse]] - code - chatbot/main.py
 - [[Exceeding the rate limit returns 429.]] - rationale - chatbot/test_main.py
@@ -48,7 +48,7 @@ members: 71
 - [[Request_10]] - code
 - [[Require valid Bearer token for chat endpoints. When CHATBOT_AUTH_TOKEN is not…]] - rationale - chatbot/main.py
 - [[TestAsyncClient]] - code - chatbot/test_main.py
-- [[TestAuth]] - code - chatbot/test_main.py
+- [[TestAuth_1]] - code - chatbot/test_main.py
 - [[TestAuthTokenSource]] - code - chatbot/test_main.py
 - [[TestErrorSanitization]] - code - chatbot/test_main.py
 - [[TestHealthCheck]] - code - chatbot/test_main.py
@@ -66,12 +66,12 @@ members: 71
 - [[app()_1]] - code - chatbot/test_main.py
 - [[chat()]] - code - chatbot/main.py
 - [[chatbotmain.py]] - code - chatbot/main.py
-- [[client()_14]] - code - chatbot/test_main.py
+- [[client()_16]] - code - chatbot/test_main.py
 - [[fake_exists()]] - code - chatbot/test_main.py
 - [[fake_exists()_1]] - code - chatbot/test_main.py
 - [[fake_read_text()]] - code - chatbot/test_main.py
 - [[fake_read_text()_1]] - code - chatbot/test_main.py
-- [[fixture_112]] - code
+- [[fixture_116]] - code
 - [[get_8]] - code
 - [[health_check()_1]] - code - chatbot/main.py
 - [[lifespan()_1]] - code - chatbot/main.py

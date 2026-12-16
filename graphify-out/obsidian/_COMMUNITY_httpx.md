@@ -9,10 +9,10 @@ members: 6
 
 ## Members
 - [[Key Features Used]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Purpose_120]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Related Notes_55]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Purpose_121]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Related Notes_56]] - document - docs/vault/05 - Dependencies/httpx.md
 - [[Security Note_1]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Where Used_3]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Where Used_4]] - document - docs/vault/05 - Dependencies/httpx.md
 - [[httpx]] - document - docs/vault/05 - Dependencies/httpx.md
 
 ## Live Query (requires Dataview plugin)
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
 - [[httpx]] - degree 6, connects to 1 community

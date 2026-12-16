@@ -44,7 +44,7 @@ members: 100
 - [[_MockWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_SocketTransportWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_TimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[__init__()_9]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[__init__()_8]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_allowlist_proxy()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_always_fail()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_boom()_13]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -68,10 +68,10 @@ members: 100
 - [[get_extra_info raising must not break the established tunnel.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[log_external_decision raising must not break the CONNECT.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[log_external_decision()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_2]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[read()_3]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[read()_4]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[read()_5]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_6]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[readline() always raises TimeoutError — simulates a stalled client.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[start() binds a real loopback server; a client gets a parsed response; stop()…]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[target_writer.close() raising after relay completes must not propagate.]] - rationale - gateway/tests/test_http_proxy_coverage.py
@@ -117,13 +117,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 37 edges to [[_COMMUNITY_HTTPConnectProxy]]
 - 7 edges to [[_COMMUNITY_WebProxy]]
 - 5 edges to [[_COMMUNITY_dot-_relay]]
-- 4 edges to [[_COMMUNITY_test_clamav_scan_unavailable_degrades_silently]]
 
 ## Top bridge nodes
-- [[test_http_proxy_coverage.py]] - degree 55, connects to 4 communities
+- [[test_http_proxy_coverage.py]] - degree 55, connects to 3 communities
 - [[_allowlist_proxy()]] - degree 6, connects to 2 communities
 - [[test_relay_idle_timeout_closes_writer()]] - degree 5, connects to 2 communities
 - [[test_relay_swallows_read_errors()]] - degree 5, connects to 2 communities

@@ -51,7 +51,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_Role]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
 
 ## Top bridge nodes
-- [[TestCollaboratorPersistence]] - degree 24, connects to 1 community
+- [[TestCollaboratorPersistence]] - degree 24, connects to 2 communities

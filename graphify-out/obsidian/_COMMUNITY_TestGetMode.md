@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-test_default_mode_is_enforce()_2]] - code - gateway/tests/test_observatory_mode.py
+- [[dot-test_default_mode_is_enforce()_1]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_response_includes_timestamp()]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_returns_monitor_when_set()]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_returns_observatory_when_set()]] - code - gateway/tests/test_observatory_mode.py

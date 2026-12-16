@@ -1,14 +1,15 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # TestMemoryLifecycleManager
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[dot-teardown_method()_6]] - code - gateway/tests/test_memory_lifecycle.py
+- [[dot-setup_method()_29]] - code - gateway/tests/test_memory_lifecycle.py
+- [[dot-teardown_method()_5]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_content_sanitization()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_daily_notes_retention()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_lifecycle_maintenance()]] - code - gateway/tests/test_memory_lifecycle.py
@@ -16,9 +17,12 @@ members: 18
 - [[dot-test_memory_write_validation()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_pii_detection()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_prompt_injection_detection()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[dot-test_threat_cleanup()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Set up test environment._2]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test MEMORY.md size limit enforcement.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test PII detection in memory content.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test cleanup of old threat records.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test complete lifecycle maintenance run.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test content sanitization removes threats.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test memory lifecycle management.]] - rationale - gateway/tests/test_memory_lifecycle.py
@@ -35,10 +39,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_MemoryLifecycleConfig]]
-- 2 edges to [[_COMMUNITY_ContentThreat]]
-- 1 edge to [[_COMMUNITY_MemoryLifecycleManager]]
-- 1 edge to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 4 edges to [[_COMMUNITY_MemoryLifecycleManager]]
+- 4 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
 
 ## Top bridge nodes
-- [[TestMemoryLifecycleManager]] - degree 16, connects to 4 communities
+- [[TestMemoryLifecycleManager]] - degree 16, connects to 2 communities
+- [[dot-setup_method()_29]] - degree 4, connects to 2 communities
+- [[dot-test_threat_cleanup()]] - degree 3, connects to 1 community

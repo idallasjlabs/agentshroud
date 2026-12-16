@@ -26,7 +26,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_security_integration.py]]
 - 1 edge to [[_COMMUNITY_AuditEvent]]
 
 ## Top bridge nodes

@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_86]] - document - docker/config/hermes/skills/i-socrates/README.md
+- [[Purpose_87]] - document - docker/config/hermes/skills/i-socrates/README.md
 - [[Related Skills_51]] - document - docker/config/hermes/skills/i-socrates/README.md
 - [[Socrates — Dialogue Architect_1]] - document - docker/config/hermes/skills/i-socrates/README.md
 - [[Usage_57]] - document - docker/config/hermes/skills/i-socrates/README.md

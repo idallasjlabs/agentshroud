@@ -8,7 +8,7 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-__init__()_24]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-__init__()_20]] - code - gateway/tests/test_progressive_lockdown.py
 - [[dot-is_owner()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[dot-process_inbound()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[dot-test_attach_lockdown_replaces_instance()]] - code - gateway/tests/test_progressive_lockdown.py
@@ -23,7 +23,7 @@ members: 18
 - [[TestTelegramProxyInjection]] - code - gateway/tests/test_progressive_lockdown.py
 - [[Tests for progressive lockdown UX fixes. Covers 1. ProgressiveLockdown unit…]] - rationale - gateway/tests/test_progressive_lockdown.py
 - [[__init__()_1]] - code - gateway/tests/test_progressive_lockdown.py
-- [[asyncio_9]] - code
+- [[asyncio_7]] - code
 - [[run()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[test_progressive_lockdown.py]] - code - gateway/tests/test_progressive_lockdown.py
 
@@ -35,18 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 9 edges to [[_COMMUNITY_ProgressiveLockdown]]
 - 8 edges to [[_COMMUNITY__make_proxy]]
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 3 edges to [[_COMMUNITY_FalcoAlertWatcher]]
 - 2 edges to [[_COMMUNITY_FakeClock]]
 - 2 edges to [[_COMMUNITY_LockdownLevel]]
 - 1 edge to [[_COMMUNITY_TestCollabLockdownNotifications]]
-- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_TestConcurrency]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_Role]]
 
 ## Top bridge nodes
-- [[test_progressive_lockdown.py]] - degree 27, connects to 9 communities
+- [[test_progressive_lockdown.py]] - degree 27, connects to 10 communities
 - [[TestLifespanWiring]] - degree 6, connects to 3 communities
 - [[TestTelegramProxyInjection]] - degree 6, connects to 2 communities
 - [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - degree 5, connects to 2 communities

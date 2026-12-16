@@ -29,7 +29,7 @@ members: 43
 - [[Build n chained events, oldest first, spaced spacing_days apart ending at…]] - rationale - gateway/tests/test_audit_archive.py
 - [[Connection]] - code
 - [[Move audit_events older than cutoff_days into archive_path, then delete +…]] - rationale - gateway/security/audit_archive.py
-- [[Path_20]] - code
+- [[Path_21]] - code
 - [[TestArchiveOldEvents]] - code - gateway/tests/test_audit_archive.py
 - [[TestPurgeLowValueEvents]] - code - gateway/tests/test_audit_archive.py
 - [[The remaining live rows' own internal chain (row N's prev_hash == row N-1's…]] - rationale - gateway/tests/test_audit_archive.py
@@ -44,7 +44,7 @@ members: 43
 - [[events list of (event_id, timestamp, prev_hash, entry_hash).]] - rationale - gateway/tests/test_audit_archive.py
 - [[execute()]] - code - gateway/tests/test_audit_archive.py
 - [[failing_vacuum_connect()]] - code - gateway/tests/test_audit_archive.py
-- [[fixture_31]] - code
+- [[fixture_25]] - code
 - [[hold_write_lock()]] - code - gateway/tests/test_audit_archive.py
 - [[n_noisy events of (egress_filter, INFO); n_denies of (egress_filter, HIGH);…]] - rationale - gateway/tests/test_audit_archive.py
 - [[now()]] - code - gateway/tests/test_audit_archive.py

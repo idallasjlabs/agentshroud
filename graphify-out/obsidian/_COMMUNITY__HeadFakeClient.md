@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_LLMProxy]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy.py]]
 
 ## Top bridge nodes
 - [[_HeadFakeClient]] - degree 5, connects to 1 community

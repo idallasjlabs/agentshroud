@@ -20,7 +20,7 @@ members: 62
 - [[_call_proxy()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[_no_sleep()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[_slow_read()]] - code - gateway/tests/test_llm_proxy_failover.py
-- [[asyncio_81]] - code
+- [[asyncio_84]] - code
 - [[canary()]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[canary()_1]] - code - gateway/tests/test_llm_proxy_failover.py
 - [[close()_5]] - code - gateway/tests/test_llm_proxy_failover.py

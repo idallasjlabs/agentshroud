@@ -18,7 +18,7 @@ members: 33
 - [[_is_anthropic_quota()]] - code - gateway/proxy/llm_quota_detector.py
 - [[_is_google_quota()]] - code - gateway/proxy/llm_quota_detector.py
 - [[_is_openai_quota()]] - code - gateway/proxy/llm_quota_detector.py
-- [[asyncio_68]] - code
+- [[asyncio_69]] - code
 - [[is_quota_exhausted()]] - code - gateway/proxy/llm_quota_detector.py
 - [[is_rate_limited_post_retry()]] - code - gateway/proxy/llm_quota_detector.py
 - [[llm_quota_detector.py]] - code - gateway/proxy/llm_quota_detector.py
@@ -50,10 +50,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_LLMProxy]]
 - 4 edges to [[_COMMUNITY_is_overloaded]]
 - 4 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
-- 3 edges to [[_COMMUNITY_dot-proxy_messages]]
-- 2 edges to [[_COMMUNITY_LLMProxy]]
 
 ## Top bridge nodes
 - [[is_quota_exhausted()]] - degree 21, connects to 2 communities

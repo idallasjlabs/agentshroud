@@ -36,7 +36,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_TestToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_dot-setup_method]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 
 ## Top bridge nodes
 - [[ToolResultSanitizer_1]] - degree 22, connects to 6 communities

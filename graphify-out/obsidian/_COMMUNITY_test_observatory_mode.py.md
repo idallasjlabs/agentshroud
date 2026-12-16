@@ -45,10 +45,10 @@ members: 45
 - [[_auto_revert()]] - code - gateway/web/api.py
 - [[_make_app()]] - code - gateway/tests/test_observatory_mode.py
 - [[asyncio_66]] - code
-- [[client()_12]] - code - gateway/tests/test_observatory_mode.py
+- [[client()_13]] - code - gateway/tests/test_observatory_mode.py
 - [[fake_sleep()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[fast_sleep()]] - code - gateway/tests/test_observatory_mode.py
-- [[fixture_100]] - code
+- [[fixture_98]] - code
 - [[put_2]] - code
 - [[reset_env_and_task()]] - code - gateway/tests/test_observatory_mode.py
 - [[set_mode()]] - code - gateway/web/api.py
@@ -64,20 +64,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_api.py]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
+- 3 edges to [[_COMMUNITY_test_web_api_coverage.py]]
 - 3 edges to [[_COMMUNITY_TestObservatoryMode]]
-- 2 edges to [[_COMMUNITY__engine]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_TestKillSwitchVerification]]
 - 1 edge to [[_COMMUNITY_TestSetMode]]
 - 1 edge to [[_COMMUNITY_SecurityPipeline]]
 - 1 edge to [[_COMMUNITY_KillSwitchConfig]]
 - 1 edge to [[_COMMUNITY_TestGetMode]]
 - 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_observatory_mode.py]] - degree 24, connects to 11 communities
+- [[test_observatory_mode.py]] - degree 24, connects to 12 communities
 - [[ModeRequest]] - degree 18, connects to 2 communities
 - [[TestMode]] - degree 9, connects to 1 community
 - [[set_mode()]] - degree 9, connects to 1 community

@@ -32,7 +32,7 @@ members: 31
 - [[Nielsen's 10 Heuristics — GSDE&G Application_2]] - document - .cursor/agents/i-ux.md
 - [[Progressive Disclosure_2]] - document - .cursor/agents/i-ux.md
 - [[Progressive Form Pattern (for multi-step workflows)_2]] - document - .cursor/agents/i-ux.md
-- [[Role_125]] - document - .cursor/agents/i-ux.md
+- [[Role_127]] - document - .cursor/agents/i-ux.md
 - [[Rules_10]] - document - .cursor/agents/i-ux.md
 - [[Site Alarm Acknowledgment Flow_2]] - document - .cursor/agents/i-ux.md
 - [[Skill UX Expert (UX)_2]] - document - .cursor/agents/i-ux.md

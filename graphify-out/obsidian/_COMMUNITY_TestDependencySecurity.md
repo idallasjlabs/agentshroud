@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PromptGuard]]
 
 ## Top bridge nodes
 - [[TestDependencySecurity]] - degree 6, connects to 1 community

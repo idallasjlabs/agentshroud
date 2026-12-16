@@ -8,9 +8,9 @@ members: 39
 **Members:** 39 nodes
 
 ## Members
-- [[dot-__init__()_54]] - code - gateway/tests/test_web_proxy_security.py
-- [[dot-__init__()_55]] - code - gateway/tests/test_web_proxy_security.py
-- [[dot-__init__()_56]] - code - gateway/tests/test_web_proxy_security.py
+- [[dot-__init__()_46]] - code - gateway/tests/test_web_proxy_security.py
+- [[dot-__init__()_47]] - code - gateway/tests/test_web_proxy_security.py
+- [[dot-__init__()_48]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-setUp()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_browser_security_blocks_high_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_browser_security_flags_medium_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
@@ -24,7 +24,7 @@ members: 39
 - [[dot-test_multiple_security_modules_integration()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_oauth_security_error_handling()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_oauth_security_flags_auth_headers()]] - code - gateway/tests/test_web_proxy_security.py
-- [[Enum_10]] - code
+- [[Enum_9]] - code
 - [[Integration tests for web proxy security modules. Tests that DNS filter,…]] - rationale - gateway/tests/test_web_proxy_security.py
 - [[MockDNSVerdict]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockEgressChannel]] - code - gateway/tests/test_web_proxy_security.py

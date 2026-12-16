@@ -48,7 +48,7 @@ members: 41
 - [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
 - [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
 - [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
-- [[asyncio_27]] - code
+- [[asyncio_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,8 +58,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
+- 1 edge to [[_COMMUNITY_PromptGuard]]
 
 ## Top bridge nodes
-- [[TestPIIDetection]] - degree 23, connects to 2 communities
+- [[TestPIIDetection]] - degree 23, connects to 3 communities

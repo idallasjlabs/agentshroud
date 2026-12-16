@@ -14,7 +14,7 @@ members: 7
 - [[Performance Issues]] - document - docs/setup/setup-guide.md
 - [[Port Already in Use_2]] - document - docs/setup/setup-guide.md
 - [[Tests Failing]] - document - docs/setup/setup-guide.md
-- [[Troubleshooting_4]] - document - docs/setup/setup-guide.md
+- [[Troubleshooting_5]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_AgentShroud Setup Guide]]
 
 ## Top bridge nodes
-- [[Troubleshooting_4]] - degree 7, connects to 1 community
+- [[Troubleshooting_5]] - degree 7, connects to 1 community

@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_test_tool_acl.py]]
 
 ## Top bridge nodes
 - [[TestOriginAwareAuthorization]] - degree 9, connects to 1 community

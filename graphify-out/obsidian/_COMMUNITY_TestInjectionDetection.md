@@ -41,7 +41,7 @@ members: 47
 - [[dot-test_ssn_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_tool_result_none_content()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_tool_result_string_content()]] - code - gateway/tests/test_mcp_proxy.py
-- [[Enum_37]] - code
+- [[Enum_36]] - code
 - [[FindingType]] - code - gateway/proxy/mcp_inspector.py
 - [[In strict mode, sensitive ops with injection ARE blocked.]] - rationale - gateway/tests/test_mcp_proxy.py
 - [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py

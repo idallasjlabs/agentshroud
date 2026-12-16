@@ -9,7 +9,7 @@ members: 26
 
 ## Members
 - [[A correctly signed manifest in a temp dir, wired in place of the committed one.]] - rationale - gateway/tests/test_edge_service_routes.py
-- [[Any_53]] - code
+- [[Any_51]] - code
 - [[Canonical JSON sorted keys, no insignificant whitespace, UTF-8.]] - rationale - gateway/inbound_edge/descriptors.py
 - [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
 - [[Ed25519PublicKey]] - code
@@ -27,8 +27,8 @@ members: 26
 - [[canonical_bytes()]] - code - gateway/inbound_edge/descriptors.py
 - [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
 - [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
-- [[fixture_83]] - code
-- [[main()_29]] - code - gateway/inbound_edge/descriptors.py
+- [[fixture_84]] - code
+- [[main()_27]] - code - gateway/inbound_edge/descriptors.py
 - [[secrets_dir()_1]] - code - gateway/tests/test_edge_service_routes.py
 - [[signed_descriptors()]] - code - gateway/tests/test_edge_service_routes.py
 - [[test_cli_verify_ok_and_bad_stdin()]] - code - gateway/tests/test_edge_service_routes.py
@@ -44,16 +44,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 9 edges to [[_COMMUNITY_EdgeStore]]
+- 5 edges to [[_COMMUNITY_call_pipeline.py]]
+- 4 edges to [[_COMMUNITY_EdgeStore]]
 - 2 edges to [[_COMMUNITY_FakeKeychain]]
 - 1 edge to [[_COMMUNITY__ctx]]
-- 1 edge to [[_COMMUNITY_ObsidianVault]]
+- 1 edge to [[_COMMUNITY_facades.py]]
 - 1 edge to [[_COMMUNITY_test_edge_fuzz.py]]
 - 1 edge to [[_COMMUNITY_test_edge_obsidian_vault.py]]
 
 ## Top bridge nodes
-- [[descriptors.py]] - degree 24, connects to 6 communities
-- [[canonical_bytes()]] - degree 12, connects to 3 communities
+- [[descriptors.py]] - degree 24, connects to 7 communities
+- [[canonical_bytes()]] - degree 12, connects to 4 communities
 - [[secrets_dir()_1]] - degree 3, connects to 2 communities
 - [[verify_descriptors()]] - degree 10, connects to 1 community
 - [[DescriptorIntegrityError]] - degree 6, connects to 1 community

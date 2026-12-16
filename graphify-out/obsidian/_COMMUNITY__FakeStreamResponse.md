@@ -10,7 +10,7 @@ members: 6
 ## Members
 - [[dot-__aenter__()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[dot-__aexit__()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[dot-__init__()_70]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[dot-__init__()_67]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[dot-aiter_bytes()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[dot-aread()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_FakeStreamResponse]] - code - gateway/tests/test_llm_proxy_local_parity.py
@@ -23,7 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_llm_proxy_local_parity.py]]
+- 1 edge to [[_COMMUNITY__make_proxy_2]]
+- 1 edge to [[_COMMUNITY_LLMProxy]]
 
 ## Top bridge nodes
-- [[_FakeStreamResponse]] - degree 7, connects to 1 community
+- [[_FakeStreamResponse]] - degree 7, connects to 2 communities

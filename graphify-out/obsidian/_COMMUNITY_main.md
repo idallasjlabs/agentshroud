@@ -25,7 +25,7 @@ members: 19
 - [[_progress()]] - code - gateway/tools/multi_host_test.py
 - [[_runner()]] - code - gateway/tests/test_multi_host_test.py
 - [[fake_run()_7]] - code - gateway/tests/test_multi_host_test.py
-- [[main()_36]] - code - gateway/tools/multi_host_test.py
+- [[main()_35]] - code - gateway/tools/multi_host_test.py
 - [[ssh_runner()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_parse_hosts]]
 
 ## Top bridge nodes
-- [[main()_36]] - degree 17, connects to 4 communities
+- [[main()_35]] - degree 17, connects to 4 communities
 - [[ssh_runner()]] - degree 8, connects to 2 communities
 - [[TestMain_1]] - degree 7, connects to 1 community
 - [[TestSshRunner]] - degree 3, connects to 1 community

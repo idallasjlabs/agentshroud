@@ -27,9 +27,9 @@ members: 33
 - [[TestCheckClamd]] - code - gateway/tests/test_soc_services_coverage.py
 - [[TestCheckFluentBit]] - code - gateway/tests/test_soc_services_coverage.py
 - [[TestCheckWazuhAgent]] - code - gateway/tests/test_soc_services_coverage.py
-- [[__init__()_13]] - code - gateway/tests/test_soc_services_coverage.py
 - [[__init__()_14]] - code - gateway/tests/test_soc_services_coverage.py
 - [[__init__()_15]] - code - gateway/tests/test_soc_services_coverage.py
+- [[__init__()_16]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_kill()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_kill()_1]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_open()]] - code - gateway/tests/test_soc_services_coverage.py
@@ -50,12 +50,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 3 edges to [[_COMMUNITY_ServiceManager]]
+- 7 edges to [[_COMMUNITY_ServiceManager]]
 
 ## Top bridge nodes
-- [[TestCheckFluentBit]] - degree 5, connects to 2 communities
 - [[_patch_open()]] - degree 12, connects to 1 community
 - [[TestCheckWazuhAgent]] - degree 7, connects to 1 community
 - [[TestCheckClamd]] - degree 5, connects to 1 community
+- [[TestCheckFluentBit]] - degree 5, connects to 1 community
 - [[dot-test_not_installed()_3]] - degree 2, connects to 1 community

@@ -8,8 +8,8 @@ members: 54
 **Members:** 54 nodes
 
 ## Members
-- [[dot-__init__()_159]] - code - gateway/web/dashboard_endpoints.py
-- [[dot-__init__()_160]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-__init__()_156]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-__init__()_157]] - code - gateway/web/dashboard_endpoints.py
 - [[dot-append()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[dot-emit()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[dot-push()_3]] - code - gateway/web/dashboard_endpoints.py
@@ -18,7 +18,7 @@ members: 54
 - [[Alert]] - code - gateway/web/dashboard_endpoints.py
 - [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
-- [[Any_58]] - code
+- [[Any_54]] - code
 - [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
 - [[Dashboard API endpoints for proxy status, alerts, SSH hosts, and logs. These…]] - rationale - gateway/web/dashboard_endpoints.py
 - [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
@@ -35,12 +35,12 @@ members: 54
 - [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
 - [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
 - [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
-- [[asyncio_58]] - code
+- [[asyncio_56]] - code
 - [[auth_headers()]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[client()_10]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[client()_11]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
 - [[fixture_87]] - code
-- [[get_4]] - code
+- [[get_6]] - code
 - [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
 - [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
@@ -75,13 +75,13 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_api.py]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
-- [[dashboard_endpoints.py]] - degree 18, connects to 5 communities
-- [[client()_10]] - degree 4, connects to 2 communities
-- [[test_dashboard_endpoints.py]] - degree 24, connects to 1 community
+- [[dashboard_endpoints.py]] - degree 18, connects to 4 communities
+- [[test_dashboard_endpoints.py]] - degree 24, connects to 2 communities
+- [[client()_11]] - degree 4, connects to 2 communities
 - [[AlertStore]] - degree 8, connects to 1 community
 - [[BufferHandler]] - degree 4, connects to 1 community

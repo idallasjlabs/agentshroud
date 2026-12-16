@@ -1,244 +1,101 @@
 ---
 type: community
-members: 272
+members: 105
 ---
 
 # lifespan.py
 
-**Members:** 272 nodes
+**Members:** 105 nodes
 
 ## Members
 - [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
-- [[dot-__init__()_12]] - code - gateway/ingest_api/event_bus.py
-- [[dot-__init__()_13]] - code - gateway/ingest_api/middleware.py
-- [[dot-__init__()_14]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-__init__()_15]] - code - gateway/security/session_manager.py
-- [[dot-__init__()_16]] - code - gateway/security/xml_leak_filter.py
-- [[dot-_can_create_directory()]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-_extract_message()]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-_extract_user_id()_1]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-_extract_username()]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-_load_sessions()]] - code - gateway/security/session_manager.py
-- [[dot-_prepare_session_payload()]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-_replace_message()]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-_save_sessions()]] - code - gateway/security/session_manager.py
-- [[dot-_session_key()]] - code - gateway/security/session_manager.py
-- [[dot-_validate_bot_id()]] - code - gateway/security/session_manager.py
-- [[dot-_validate_user_id()]] - code - gateway/security/session_manager.py
-- [[dot-add_conversation_message()]] - code - gateway/security/session_manager.py
-- [[dot-can_user_access_session()]] - code - gateway/security/session_manager.py
-- [[dot-emit()]] - code - gateway/ingest_api/event_bus.py
-- [[dot-filter()]] - code - gateway/ingest_api/lifespan.py
-- [[dot-filter_function_calls_only()]] - code - gateway/security/xml_leak_filter.py
-- [[dot-filter_response()]] - code - gateway/security/xml_leak_filter.py
-- [[dot-get_or_create_group_session()]] - code - gateway/security/session_manager.py
-- [[dot-get_or_create_session()]] - code - gateway/security/session_manager.py
-- [[dot-get_recent()]] - code - gateway/ingest_api/event_bus.py
-- [[dot-get_session_context()]] - code - gateway/security/session_manager.py
-- [[dot-get_session_prompt_addition()]] - code - gateway/security/session_manager.py
-- [[dot-get_stats()]] - code - gateway/ingest_api/event_bus.py
-- [[dot-get_stats()_1]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-get_user_workspace_path()]] - code - gateway/security/session_manager.py
-- [[dot-list_sessions_for_user()]] - code - gateway/security/session_manager.py
-- [[dot-middleware_manager()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-mock_forwarder()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-mock_pipeline()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-process_webhook()]] - code - gateway/proxy/webhook_receiver.py
-- [[dot-scan_command_injection()]] - code - gateway/security/xml_leak_filter.py
-- [[dot-session_manager()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-session_manager()_1]] - code - gateway/tests/test_session_isolation.py
-- [[dot-setup_method()_6]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-subscribe()]] - code - gateway/ingest_api/event_bus.py
-- [[dot-temp_workspace()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
-- [[dot-temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
-- [[dot-temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_clamav_binary_not_found()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_clean_response_passes_through()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_clean_text_passes()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_complete_user_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_empty_text_returns_clean()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_extract_user_id_slack()]] - code - gateway/tests/test_slack_proxy.py
-- [[dot-test_extract_user_id_slack_missing_event()]] - code - gateway/tests/test_slack_proxy.py
-- [[dot-test_extract_user_id_telegram_unchanged()]] - code - gateway/tests/test_slack_proxy.py
-- [[dot-test_extract_username_slack()]] - code - gateway/tests/test_slack_proxy.py
-- [[dot-test_extract_username_slack_fallback_to_user_id()]] - code - gateway/tests/test_slack_proxy.py
-- [[dot-test_file_path_removal()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_function_calls_xml_removal()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_cross_session_blocking()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_file_path_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_normalizes_invisible_unicode()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_own_workspace_allowed()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_owner_bypass()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_middleware_user_identification()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_multi_turn_block_reason_hides_score()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_owner_admin_access()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_python_eval_detected()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_quick_function_calls_filter()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_session_creation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_session_listing_authorization()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_session_persistence()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_session_prompt_isolation()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_shell_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_sql_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[dot-test_trust_level_per_user()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_webhook_conversation_logging()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_webhook_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-test_webhook_user_id_extraction()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-to_dict()_1]] - code - gateway/ingest_api/event_bus.py
-- [[dot-unsubscribe()]] - code - gateway/ingest_api/event_bus.py
-- [[dot-update_user_trust_level()]] - code - gateway/security/session_manager.py
-- [[dot-xml_filter()]] - code - gateway/tests/test_xml_leak_filter.py
-- [[A single gateway event]] - rationale - gateway/ingest_api/event_bus.py
-- [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
-- [[Add a message to the user's conversation history for a specific bot.]] - rationale - gateway/security/session_manager.py
-- [[Any_6]] - code
-- [[Any_7]] - code
-- [[Any_8]] - code
+- [[dot-__init__()_70]] - code - gateway/security/key_vault.py
+- [[dot-__init__()_71]] - code - gateway/security/key_vault.py
+- [[dot-__init__()_72]] - code - gateway/security/key_vault.py
+- [[dot-_agent_in_scope()]] - code - gateway/security/key_vault.py
+- [[dot-_log_audit()]] - code - gateway/security/key_vault.py
+- [[dot-check_value_match()]] - code - gateway/security/key_vault.py
+- [[dot-delete_key()]] - code - gateway/security/key_vault.py
+- [[dot-get_audit_log()_4]] - code - gateway/security/key_vault.py
+- [[dot-get_key()]] - code - gateway/security/key_vault.py
+- [[dot-inject_for_request()]] - code - gateway/security/key_vault.py
+- [[dot-list_keys()]] - code - gateway/security/key_vault.py
+- [[dot-redact()]] - code - gateway/security/key_vault.py
+- [[dot-rotate_key()]] - code - gateway/security/key_vault.py
+- [[dot-scan_outbound()]] - code - gateway/security/key_vault.py
+- [[dot-store_key()]] - code - gateway/security/key_vault.py
+- [[dot-test_ciphertext_not_plaintext()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_default_config()_2]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_delete_key()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_detect_api_key_patterns()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_detect_key_in_outbound()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_different_plaintexts_different_ciphertexts()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_encrypt_decrypt_roundtrip()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_encrypt_json()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_key_not_found()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_key_rotation()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_key_vault_init()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_leak_detection_logged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_no_leak_clean_message()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_rotate_key()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_tampered_ciphertext_fails()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
+- [[dot-test_wrong_key_fails()_1]] - code - gateway/tests/test_security_audit.py
 - [[Application lifespan management for the AgentShroud Gateway]] - rationale - gateway/ingest_api/lifespan.py
-- [[Atomically persist current sessions to the metadata file. Writes are serialized…]] - rationale - gateway/security/session_manager.py
 - [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[Blocked multi-turn sessions should not disclose scoring details.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
-- [[Check if we can create the given directory path.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[ConversationMessage]] - code - gateway/security/session_manager.py
-- [[Create a mock forwarder.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a mock security pipeline.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a session manager with temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a session manager.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a temporary workspace for testing._1]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Emit an event to all subscribers]] - rationale - gateway/ingest_api/event_bus.py
-- [[End-to-end integration tests for session isolation.]] - rationale - gateway/tests/test_session_isolation.py
-- [[End-to-end integration tests for the full gateway stack. Tests the complete…]] - rationale - gateway/tests/test_e2e.py
-- [[EventBus]] - code - gateway/ingest_api/event_bus.py
-- [[Extract display name from webhook payload.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Extract message text from webhook payload (Telegram format).]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Extract user ID from webhook payload based on source platform.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[FastAPI]] - code
+- [[Check if any stored key values appear in text. Returns matching key names.]] - rationale - gateway/security/key_vault.py
+- [[FastAPI_2]] - code
 - [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
-- [[Filter outbound response content to remove sensitive information. Args…]] - rationale - gateway/security/xml_leak_filter.py
-- [[Filter to remove sensitive XML and path information from outbound responses.]] - rationale - gateway/security/xml_leak_filter.py
-- [[FilterResult]] - code - gateway/security/xml_leak_filter.py
-- [[Forward content → PII sanitized → ledger entry created → event bus fired.]] - rationale - gateway/tests/test_e2e.py
-- [[Forward without auth returns 401403.]] - rationale - gateway/tests/test_e2e.py
-- [[Fully initialized async client with lifespan.]] - rationale - gateway/tests/test_e2e.py
-- [[GET dashboard with valid cookie auth returns HTML.]] - rationale - gateway/tests/test_e2e.py
-- [[GET dashboard without auth returns 403.]] - rationale - gateway/tests/test_e2e.py
-- [[GET dashboardstats returns JSON stats.]] - rationale - gateway/tests/test_e2e.py
-- [[GET status returns service info.]] - rationale - gateway/tests/test_e2e.py
-- [[GatewayEvent]] - code - gateway/ingest_api/event_bus.py
-- [[Generate a summary dict suitable for the health report. Args report Parsed…_1]] - rationale - gateway/security/clamav_scanner.py
-- [[Get existing session or create a new one for the (user_id, bot_id) pair. Each…]] - rationale - gateway/security/session_manager.py
-- [[Get or create a shared workspace + MEMORY.md for a group.]] - rationale - gateway/security/session_manager.py
-- [[Get session context for injection into agent request.]] - rationale - gateway/security/session_manager.py
-- [[Get session-specific prompt addition for the agent.]] - rationale - gateway/security/session_manager.py
-- [[Get the workspace path for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
-- [[GroupSession]] - code - gateway/security/session_manager.py
-- [[Initialize all security modules.]] - rationale - gateway/ingest_api/middleware.py
-- [[Initialize session manager. Args base_workspace Base directory for user…]] - rationale - gateway/security/session_manager.py
-- [[Initialize the filter with predefined patterns.]] - rationale - gateway/security/xml_leak_filter.py
-- [[Input normalization should strip zero-width obfuscation before guards run.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
-- [[List session keys that the requesting user is allowed to see. Returns the full…]] - rationale - gateway/security/session_manager.py
-- [[Load existing sessions from metadata file. Handles both the new…]] - rationale - gateway/security/session_manager.py
-- [[LogRecord]] - code
-- [[Manages per-user, per-bot session isolation. Sessions are keyed by (user_id,…]] - rationale - gateway/security/session_manager.py
-- [[Middleware Manager - P1 Security Hardening Orchestrates security modules for…]] - rationale - gateway/ingest_api/middleware.py
-- [[Path]] - code
-- [[Path_1]] - code
-- [[Path_2]] - code
-- [[Prepare payload with session context injection.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Process an incoming webhook through the security pipeline.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Quick filter that only removes function call XML (for performance). Args…]] - rationale - gateway/security/xml_leak_filter.py
-- [[Receives webhooks and routes them through the security pipeline. In production,…]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Replace message text in payload with sanitized version.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Represents a shared workspace + memory for a group.]] - rationale - gateway/security/session_manager.py
+- [[Key rotation should re-encrypt all blobs.]] - rationale - gateway/tests/test_security_audit.py
+- [[KeyAuditEvent]] - code - gateway/security/key_vault.py
+- [[KeyEntry]] - code - gateway/security/key_vault.py
+- [[KeyInjector]] - code - gateway/security/key_vault.py
+- [[KeyLeakDetector]] - code - gateway/security/key_vault.py
+- [[KeyVault]] - code - gateway/security/key_vault.py
+- [[KeyVaultConfig]] - code - gateway/security/key_vault.py
+- [[LeakScanResult]] - code - gateway/security/key_vault.py
 - [[Resolve each configured bot's OWN Telegram token, distinct from the default.…]] - rationale - gateway/ingest_api/lifespan.py
-- [[Result from XML leak filtering.]] - rationale - gateway/security/xml_leak_filter.py
-- [[Return the cache key string for a (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
-- [[Run ClamAV scan and return parsed results. Args target Directory or file to…]] - rationale - gateway/security/clamav_scanner.py
-- [[Save a ClamAV report to the log directory.]] - rationale - gateway/security/clamav_scanner.py
-- [[Scan outbound text for command  code injection patterns. Does NOT modify the…]] - rationale - gateway/security/xml_leak_filter.py
-- [[Scanner for detecting prompt injection in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Session Manager - Per-User Session Isolation Implements per-user session…]] - rationale - gateway/security/session_manager.py
-- [[Set up test fixtures.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[Simple in-process event bus with async support]] - rationale - gateway/ingest_api/event_bus.py
-- [[Submit SSH command → approval queued.]] - rationale - gateway/tests/test_e2e.py
-- [[Subscribe to all events]] - rationale - gateway/ingest_api/event_bus.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Test Session Isolation - Comprehensive tests for per-user session isolation.…]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test WebhookReceiver integration with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test cases for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[Test complete isolation between two users.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test middleware enforcement of session boundaries.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test removal of file paths from responses.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[Test removal of function call XML blocks.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[Test that clean responses pass through unchanged.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[Test that conversation histories are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that conversations are logged per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that each user gets isolated directories.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that memory files are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware blocks access to sensitive system files.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware blocks cross-session access attempts.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware injects session context.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that middleware requires user identification.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that owner can access all sessions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that owner can perform cross-session actions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that owneradmin can access all user sessions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session context is injected into forwarded requests.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session context is properly generated.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session listing respects authorization.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that session prompts include isolation instructions.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that sessions persist across manager restarts.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that trust levels are tracked per user.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that user IDs are properly extracted from webhook payloads.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test that users can access their own workspace.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Test the performance-optimized function calls only filter.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[TestCommandInjectionScan]] - code - gateway/tests/test_xml_leak_filter.py
-- [[TestMiddlewareSessionEnforcement]] - code - gateway/tests/test_session_isolation.py
-- [[TestSessionIsolationEndToEnd]] - code - gateway/tests/test_session_isolation.py
-- [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
-- [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
-- [[TestWebhookReceiverSlackExtraction]] - code - gateway/tests/test_slack_proxy.py
-- [[TestXMLLeakFilter]] - code - gateway/tests/test_xml_leak_filter.py
-- [[Tests for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
-- [[ToolResultInjectionScanner]] - code - gateway/security/tool_result_injection.py
-- [[Unsubscribe from events]] - rationale - gateway/ingest_api/event_bus.py
-- [[Update ClamAV virus database using freshclam. Args freshclam_bin Path to…]] - rationale - gateway/security/clamav_scanner.py
-- [[Update the trust level for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
-- [[UserSessionManager]] - code - gateway/security/session_manager.py
-- [[Validate and sanitize bot_id to prevent path traversal. Allows alphanumeric…]] - rationale - gateway/security/session_manager.py
-- [[Validate and sanitize user_id to prevent path traversal. Only allows…]] - rationale - gateway/security/session_manager.py
-- [[WebhookReceiver]] - code - gateway/proxy/webhook_receiver.py
-- [[XML Leak Filter — prevent sensitive XML and path information from leaking in…]] - rationale - gateway/security/xml_leak_filter.py
-- [[XMLLeakFilter]] - code - gateway/security/xml_leak_filter.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
+- [[Same plaintext encrypted twice should produce different ciphertext (random IV).]] - rationale - gateway/tests/test_security_audit.py
+- [[Test encryption, key management, and secret handling.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestCryptography]] - code - gateway/tests/test_security_audit.py
+- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyLeakDetection_1]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
+- [[Tests for API key isolation and vault.]] - rationale - gateway/tests/test_key_vault.py
 - [[_alert_sanitize()]] - code - gateway/ingest_api/lifespan.py
 - [[_audit_chain_heartbeat()]] - code - gateway/ingest_api/lifespan.py
 - [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
 - [[_check_trivy_report()]] - code - gateway/ingest_api/lifespan.py
-- [[_handle()]] - code - gateway/ingest_api/lifespan.py
-- [[_handle()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_handle()_2]] - code - gateway/ingest_api/lifespan.py
+- [[_handle()_3]] - code - gateway/ingest_api/lifespan.py
 - [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
 - [[_on_config_reload()]] - code - gateway/ingest_api/lifespan.py
 - [[_op_authenticate()]] - code - gateway/ingest_api/lifespan.py
-- [[_pipe()]] - code - gateway/ingest_api/lifespan.py
 - [[_pipe()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_pipe()_2]] - code - gateway/ingest_api/lifespan.py
 - [[_prewarm_op()]] - code - gateway/ingest_api/lifespan.py
 - [[_report_sanitize()]] - code - gateway/ingest_api/lifespan.py
-- [[_resource_alert_bridge()]] - code - gateway/ingest_api/lifespan.py
+- [[_resource_alert_bridge()_1]] - code - gateway/ingest_api/lifespan.py
 - [[_run_canvas_proxy()]] - code - gateway/ingest_api/lifespan.py
 - [[_run_hermes_api_forwarder()]] - code - gateway/ingest_api/lifespan.py
 - [[_run_hermes_dashboard_forwarder()]] - code - gateway/ingest_api/lifespan.py
@@ -246,40 +103,16 @@ members: 272
 - [[_run_security_scheduler()]] - code - gateway/ingest_api/lifespan.py
 - [[_verify_bot_image()]] - code - gateway/ingest_api/lifespan.py
 - [[_wazuh_periodic()]] - code - gateway/ingest_api/lifespan.py
-- [[asyncio_5]] - code
-- [[asyncio_6]] - code
-- [[bus()]] - code - gateway/tests/test_event_bus.py
-- [[clamav_scanner.py]] - code - gateway/security/clamav_scanner.py
-- [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - rationale - gateway/security/clamav_scanner.py
-- [[client()]] - code - gateway/tests/test_e2e.py
-- [[event_bus.py]] - code - gateway/ingest_api/event_bus.py
-- [[fixture_8]] - code
-- [[fixture_9]] - code
-- [[fixture_10]] - code
-- [[fixture_11]] - code
-- [[generate_summary()_1]] - code - gateway/security/clamav_scanner.py
+- [[config()]] - code - gateway/tests/test_key_vault.py
+- [[fixture_31]] - code
 - [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[key_vault.py]] - code - gateway/security/key_vault.py
 - [[lifespan()]] - code - gateway/ingest_api/lifespan.py
 - [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
-- [[middleware.py]] - code - gateway/ingest_api/middleware.py
-- [[preferred_scan_binary()]] - code - gateway/security/clamav_scanner.py
-- [[run_clamscan()]] - code - gateway/security/clamav_scanner.py
-- [[save_report()]] - code - gateway/security/clamav_scanner.py
-- [[session_manager.py]] - code - gateway/security/session_manager.py
-- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_e2e.py
-- [[test_dashboard_returns_html()]] - code - gateway/tests/test_e2e.py
-- [[test_dashboard_stats_returns_json()]] - code - gateway/tests/test_e2e.py
-- [[test_e2e.py]] - code - gateway/tests/test_e2e.py
-- [[test_event_bus.py]] - code - gateway/tests/test_event_bus.py
-- [[test_forward_pii_sanitized_and_ledger_entry()]] - code - gateway/tests/test_e2e.py
-- [[test_forward_without_auth_rejected()]] - code - gateway/tests/test_e2e.py
-- [[test_session_isolation.py]] - code - gateway/tests/test_session_isolation.py
-- [[test_ssh_submit_queues_approval()]] - code - gateway/tests/test_e2e.py
-- [[test_status_endpoint()]] - code - gateway/tests/test_e2e.py
-- [[test_xml_leak_filter.py]] - code - gateway/tests/test_xml_leak_filter.py
-- [[update_virus_db()]] - code - gateway/security/clamav_scanner.py
-- [[webhook_receiver.py]] - code - gateway/proxy/webhook_receiver.py
-- [[xml_leak_filter.py]] - code - gateway/security/xml_leak_filter.py
+- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
+- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
+- [[trivy_report.py]] - code - gateway/security/trivy_report.py
+- [[vault()]] - code - gateway/tests/test_key_vault.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -289,141 +122,111 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 19 edges to [[_COMMUNITY_RBACConfig]]
-- 16 edges to [[_COMMUNITY_MiddlewareManager]]
-- 16 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 15 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 13 edges to [[_COMMUNITY_run]]
-- 13 edges to [[_COMMUNITY_test_security_audit.py]]
-- 10 edges to [[_COMMUNITY_tool_result_injection.py]]
-- 10 edges to [[_COMMUNITY_AgentRegistry]]
-- 9 edges to [[_COMMUNITY_TrustManager]]
-- 9 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
-- 9 edges to [[_COMMUNITY_asyncio_9]]
-- 8 edges to [[_COMMUNITY_WebProxy]]
-- 7 edges to [[_COMMUNITY_make_event]]
-- 7 edges to [[_COMMUNITY_UserSession]]
+- 11 edges to [[_COMMUNITY_SecurityPipeline]]
+- 8 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 8 edges to [[_COMMUNITY_AgentRegistry]]
+- 8 edges to [[_COMMUNITY_ingest_apiconfig.py]]
 - 7 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 6 edges to [[_COMMUNITY_AlertTelegramRelay]]
-- 6 edges to [[_COMMUNITY_SharedMemoryManager]]
-- 6 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 6 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
-- 6 edges to [[_COMMUNITY_FileSandbox]]
-- 6 edges to [[_COMMUNITY_test_security_toolchain.py]]
-- 5 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 7 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 7 edges to [[_COMMUNITY_PromptGuard]]
+- 7 edges to [[_COMMUNITY_WebProxy]]
+- 6 edges to [[_COMMUNITY_test_security_integration.py]]
+- 5 edges to [[_COMMUNITY_TrustManager]]
+- 5 edges to [[_COMMUNITY_EncryptedStore]]
+- 5 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
 - 5 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 5 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 5 edges to [[_COMMUNITY_NetworkValidator]]
+- 5 edges to [[_COMMUNITY_FalcoAlertWatcher]]
+- 5 edges to [[_COMMUNITY_deep_security_test]]
 - 5 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 5 edges to [[_COMMUNITY_SubagentMonitor]]
-- 5 edges to [[_COMMUNITY_ContextGuard]]
-- 4 edges to [[_COMMUNITY_forward.py]]
-- 4 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
-- 4 edges to [[_COMMUNITY_test_middleware_coverage.py]]
-- 4 edges to [[_COMMUNITY_MemoryLifecycleManager]]
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
 - 4 edges to [[_COMMUNITY_RateLimitGuard]]
+- 4 edges to [[_COMMUNITY_FileSandbox]]
 - 4 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
-- 4 edges to [[_COMMUNITY_parse_clamscan_output]]
-- 4 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 4 edges to [[_COMMUNITY_EgressFilter]]
+- 4 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
 - 4 edges to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 4 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 4 edges to [[_COMMUNITY_PromptGuard]]
-- 4 edges to [[_COMMUNITY_EgressPolicy]]
-- 4 edges to [[_COMMUNITY_deep_security_test]]
-- 4 edges to [[_COMMUNITY_socrouter.py]]
+- 4 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 4 edges to [[_COMMUNITY_ContextGuard]]
 - 4 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 4 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
+- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 4 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 4 edges to [[_COMMUNITY_app]]
+- 4 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 4 edges to [[_COMMUNITY_daily_cve_report.py]]
 - 3 edges to [[_COMMUNITY_OAuthSecurityValidator]]
-- 3 edges to [[_COMMUNITY_TestAtomicRegistryWrites]]
-- 3 edges to [[_COMMUNITY_TestMultiBotIsolation]]
-- 3 edges to [[_COMMUNITY_GroupWorkspaceManager]]
-- 3 edges to [[_COMMUNITY_test_security_regressions_v1_2.py]]
-- 3 edges to [[_COMMUNITY_test_session_manager.py]]
-- 3 edges to [[_COMMUNITY_GitGuard]]
-- 3 edges to [[_COMMUNITY_MemoryLifecycleConfig]]
-- 3 edges to [[_COMMUNITY_KeyRotationManager]]
-- 3 edges to [[_COMMUNITY_ServerConfig]]
-- 3 edges to [[_COMMUNITY_SessionManager]]
-- 3 edges to [[_COMMUNITY_OutputCanary]]
-- 3 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 3 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_EncryptedStore]]
+- 3 edges to [[_COMMUNITY_UserSessionManager]]
+- 3 edges to [[_COMMUNITY_EgressPolicy]]
+- 3 edges to [[_COMMUNITY_TrustLevel]]
+- 3 edges to [[_COMMUNITY_make_event]]
+- 3 edges to [[_COMMUNITY_parse_clamscan_output]]
+- 3 edges to [[_COMMUNITY_ResourceGuard]]
+- 3 edges to [[_COMMUNITY_NetworkValidator]]
+- 3 edges to [[_COMMUNITY_run]]
+- 3 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_app]]
+- 3 edges to [[_COMMUNITY_parse_trivy_output]]
+- 3 edges to [[_COMMUNITY_get_wazuh_summary]]
+- 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
 - 2 edges to [[_COMMUNITY_DelegationPrivilege]]
-- 2 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
-- 2 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 2 edges to [[_COMMUNITY__make_proxy_1]]
-- 2 edges to [[_COMMUNITY_MultiTurnTracker]]
-- 2 edges to [[_COMMUNITY_KeyLeakDetector]]
+- 2 edges to [[_COMMUNITY_MemoryLifecycleManager]]
 - 2 edges to [[_COMMUNITY_EnvelopeSigner]]
 - 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 2 edges to [[_COMMUNITY_EgressFilter]]
-- 2 edges to [[_COMMUNITY_ResourceGuard]]
 - 2 edges to [[_COMMUNITY_ReportStore]]
 - 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 2 edges to [[_COMMUNITY_KeyVault]]
+- 2 edges to [[_COMMUNITY_LLMProxy]]
+- 2 edges to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
+- 2 edges to [[_COMMUNITY_TestAuth]]
 - 2 edges to [[_COMMUNITY_OutputSchemaEnforcer]]
 - 2 edges to [[_COMMUNITY_GroupRegistry]]
-- 2 edges to [[_COMMUNITY_AsyncMock]]
-- 2 edges to [[_COMMUNITY_ApprovalHardening]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_SSHProxy]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
 - 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
-- 2 edges to [[_COMMUNITY_LLMProxy]]
 - 2 edges to [[_COMMUNITY_AuditStore]]
 - 2 edges to [[_COMMUNITY_HeuristicClassifier]]
-- 2 edges to [[_COMMUNITY_OutboundInfoFilter]]
 - 2 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 2 edges to [[_COMMUNITY_FalcoAlertWatcher]]
+- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 2 edges to [[_COMMUNITY_AlertTelegramRelay]]
 - 2 edges to [[_COMMUNITY_EgressTelegramNotifier]]
 - 2 edges to [[_COMMUNITY_DifferentialPIIDetector]]
-- 2 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
+- 2 edges to [[_COMMUNITY_XMLLeakFilter]]
 - 2 edges to [[_COMMUNITY_EnvironmentGuard]]
 - 2 edges to [[_COMMUNITY_HTTPConnectProxy]]
 - 2 edges to [[_COMMUNITY_CanaryTripwire]]
 - 2 edges to [[_COMMUNITY_DNSBlocklist]]
+- 2 edges to [[_COMMUNITY_SubagentMonitor]]
 - 2 edges to [[_COMMUNITY_CronStateMonitor]]
-- 2 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 2 edges to [[_COMMUNITY_CredentialInjector]]
+- 2 edges to [[_COMMUNITY_setup_resource_guard]]
 - 2 edges to [[_COMMUNITY_read_secret]]
-- 2 edges to [[_COMMUNITY_ResourceLimits]]
-- 2 edges to [[_COMMUNITY_test_config_hot_reload.py]]
-- 2 edges to [[_COMMUNITY_test_canary.py]]
 - 2 edges to [[_COMMUNITY_run_trivy_scan]]
-- 2 edges to [[_COMMUNITY_KillSwitchConfig]]
-- 1 edge to [[_COMMUNITY_dot-test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise]]
-- 1 edge to [[_COMMUNITY_test_collaborator_tracker.py]]
-- 1 edge to [[_COMMUNITY_test_webhook_receiver_passes_agent_id_as_bot_id]]
-- 1 edge to [[_COMMUNITY_AuthRequired]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY__t]]
-- 1 edge to [[_COMMUNITY_test_main_simple.py]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_dot-_relay]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_GitGuard]]
+- 1 edge to [[_COMMUNITY_TestSupplyChain]]
+- 1 edge to [[_COMMUNITY_TestPIIDetection]]
+- 1 edge to [[_COMMUNITY_EgressEvent]]
+- 1 edge to [[_COMMUNITY_BrowserSecurityGuard]]
+- 1 edge to [[_COMMUNITY_ServerConfig]]
+- 1 edge to [[_COMMUNITY_TestPromptGuard]]
+- 1 edge to [[_COMMUNITY_LogSanitizer]]
 - 1 edge to [[_COMMUNITY_get_trivy_summary]]
-- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 1 edge to [[_COMMUNITY_get_wazuh_summary]]
+- 1 edge to [[_COMMUNITY__t]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY_test_main_simple.py]]
 - 1 edge to [[_COMMUNITY_canvas_proxy.py]]
 - 1 edge to [[_COMMUNITY_test_image_verifier.py]]
 - 1 edge to [[_COMMUNITY_test_lifespan_prune.py]]
-- 1 edge to [[_COMMUNITY_test_resource_guard_limits.py]]
-- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
-- 1 edge to [[_COMMUNITY_outbound_filter.py]]
-- 1 edge to [[_COMMUNITY_generate_report]]
-- 1 edge to [[_COMMUNITY_generate_summary]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
+- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_test_hermes_forwarder_drops_non_http]]
-- 1 edge to [[_COMMUNITY_test_approval_hardening.py]]
-- 1 edge to [[_COMMUNITY_CredentialInjectorConfig]]
-- 1 edge to [[_COMMUNITY_check_command]]
-- 1 edge to [[_COMMUNITY_multi_turn_tracker.py]]
-- 1 edge to [[_COMMUNITY__make_token]]
-- 1 edge to [[_COMMUNITY_tool_chain_analyzer.py]]
+- 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
 
 ## Top bridge nodes
-- [[lifespan.py]] - degree 137, connects to 75 communities
-- [[lifespan()]] - degree 119, connects to 64 communities
-- [[middleware.py]] - degree 98, connects to 47 communities
-- [[dot-__init__()_13]] - degree 42, connects to 28 communities
-- [[UserSessionManager]] - degree 64, connects to 13 communities
+- [[lifespan.py]] - degree 137, connects to 77 communities
+- [[lifespan()]] - degree 119, connects to 66 communities
+- [[test_security_audit.py]] - degree 54, connects to 30 communities
+- [[trivy_report.py]] - degree 9, connects to 5 communities
+- [[TestCryptography]] - degree 14, connects to 2 communities

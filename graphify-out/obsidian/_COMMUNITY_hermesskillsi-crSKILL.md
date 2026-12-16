@@ -75,7 +75,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Hermes — Reference Verifier_3]]
 - 1 edge to [[_COMMUNITY_iCloud Services_3]]
 - 1 edge to [[_COMMUNITY_Mac App Discovery Skill]]
-- 1 edge to [[_COMMUNITY_10. Troubleshooting]]
+- 1 edge to [[_COMMUNITY_Skill MCP Tools Usage (MCP-TOOLS)_2]]
 - 1 edge to [[_COMMUNITY_Skill Mindmap Architect (MM)_3]]
 - 1 edge to [[_COMMUNITY_Skill Project Management (PM)_3]]
 - 1 edge to [[_COMMUNITY_Pre-Deployment Checklist_3]]

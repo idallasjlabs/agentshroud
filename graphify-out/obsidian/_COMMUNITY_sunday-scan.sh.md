@@ -1,11 +1,11 @@
 ---
 type: community
-members: 69
+members: 71
 ---
 
 # sunday-scan.sh
 
-**Members:** 69 nodes
+**Members:** 71 nodes
 
 ## Members
 - [[_sunday_commit()]] - code - scripts/lib/sunday-scan.sh
@@ -28,6 +28,7 @@ members: 69
 - [[sunday_anchor_action()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_apply_past_deploy()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_apply_phase_mark()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_archive_session()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_blocking_dialog()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_build_revision()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_build_space_needed_gb()]] - code - scripts/lib/sunday-scan.sh
@@ -50,6 +51,7 @@ members: 69
 - [[sunday_live_revs()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_mark_promoted()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_move_aside_untracked_collisions()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_new_session_id()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_notify_direct()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_open_criticals_line()]] - code - scripts/lib/sunday-scan.sh
 - [[sunday_prepare_dev_branch()]] - code - scripts/lib/sunday-scan.sh
@@ -89,7 +91,7 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_sunday-upgrade-apply.sh]]
 
 ## Top bridge nodes
-- [[sunday-scan.sh]] - degree 69, connects to 1 community
+- [[sunday-scan.sh]] - degree 71, connects to 1 community
 - [[sunday_run_built_image_gate()]] - degree 12, connects to 1 community
 - [[sunday_run_scan_gate()]] - degree 12, connects to 1 community
 - [[sunday_dev_handoff_gate()]] - degree 5, connects to 1 community

@@ -1,99 +1,155 @@
 ---
 type: community
-members: 107
+members: 163
 ---
 
 # deep_security_test
 
-**Members:** 107 nodes
+**Members:** 163 nodes
 
 ## Members
-- [[dot-__init__()_211]] - code - gateway/security/log_sanitizer.py
-- [[dot-__init__()_212]] - code - gateway/security/token_validation.py
-- [[dot-_compile_patterns()_1]] - code - gateway/security/log_sanitizer.py
-- [[dot-_filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-_sanitize_text()]] - code - gateway/security/log_sanitizer.py
-- [[dot-close()_22]] - code - gateway/security/token_validation.py
-- [[dot-filter()_2]] - code - gateway/security/log_sanitizer.py
-- [[dot-get_audit_log()_8]] - code - gateway/security/token_validation.py
-- [[dot-get_log_sanitizer()]] - code - gateway/ingest_api/middleware.py
-- [[dot-setup_method()_32]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_agent_registry_module()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_consent_framework_loads()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_credit_card_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_filter_always_returns_true()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_hmac_comparison_for_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_install_log_sanitizer_no_error()]] - code - gateway/tests/test_log_sanitizer.py
+- [[dot-__init__()_185]] - code - gateway/ingest_api/middleware.py
+- [[dot-__init__()_186]] - code - gateway/security/dns_filter.py
+- [[dot-__init__()_187]] - code - gateway/security/metadata_guard.py
+- [[dot-__init__()_188]] - code - gateway/security/token_validation.py
+- [[dot-_cleanup_rate_window()]] - code - gateway/security/dns_filter.py
+- [[dot-_detect_tunneling()]] - code - gateway/security/dns_filter.py
+- [[dot-_domain_in_allowlist()]] - code - gateway/security/dns_filter.py
+- [[dot-_is_private_ip()_2]] - code - gateway/security/dns_filter.py
+- [[dot-check()_4]] - code - gateway/security/dns_filter.py
+- [[dot-check_for_exif()]] - code - gateway/security/metadata_guard.py
+- [[dot-check_oversized_headers()]] - code - gateway/security/metadata_guard.py
+- [[dot-close()_19]] - code - gateway/security/token_validation.py
+- [[dot-dns_filter()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-get_audit_log()_5]] - code - gateway/security/dns_filter.py
+- [[dot-get_audit_log()_6]] - code - gateway/security/token_validation.py
+- [[dot-get_document_tag()]] - code - gateway/security/metadata_guard.py
+- [[dot-get_flagged_queries()]] - code - gateway/security/dns_filter.py
+- [[dot-guard()_3]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-resolve_and_cache()]] - code - gateway/security/dns_filter.py
+- [[dot-sanitize_filename()]] - code - gateway/security/metadata_guard.py
+- [[dot-sanitize_headers()]] - code - gateway/security/metadata_guard.py
+- [[dot-sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
+- [[dot-shannon_entropy()]] - code - gateway/security/dns_filter.py
+- [[dot-tag_document()]] - code - gateway/security/metadata_guard.py
+- [[dot-test_allowlist_blocks_unlisted_in_enforce()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_allowlist_permits_listed_domain()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_allowlist_permits_subdomain()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_base64_in_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_browser_security_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_burst_queries_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_common_services_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_default_allows_all_domains()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_default_mode_is_enforce()_4]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_dns_entropy_calculator()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_dns_filter_config()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_dns_low_entropy_legit()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_document_tag_creation()]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_empty_string()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_enforce_mode_blocks_tunneling()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_flagged_queries_in_log()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_generous_defaults()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
+- [[dot-test_hex_encoded_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_high_entropy_string()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_high_entropy_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_log_contains_timestamp()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_log_contains_verdict()]] - code - gateway/tests/test_dns_filter.py
 - [[dot-test_log_sanitizer_covers_stack_traces()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_long_but_legitimate_domain()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_low_entropy_string()]] - code - gateway/tests/test_dns_filter.py
 - [[dot-test_metadata_guard_strips_internal_headers()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_oauth_confused_deputy()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_oauth_pkce_violation()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_openai_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_password_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_prompt_guard_no_early_exit_leak()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_reject_empty_token()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_reject_garbage_token()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_reject_malformed_jwt()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_reject_none_algorithm()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_secret_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_session_binding()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_session_different_fingerprints()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_ssn_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_telegram_bot_token_in_url_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_telegram_bot_token_shorter_id_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_token_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[dot-test_metadata_oversized_headers()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_metadata_path_traversal_stripped()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_metadata_sanitize_filename()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_monitor_mode_never_blocks()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_multiple_long_labels_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_network_validator_importable()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_no_allowlist_allows_all()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_normal_domain_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_normal_rate_not_flagged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_oauth_redirect_mismatch()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_private_ip_detection()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_public_ip_not_private()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_queries_logged()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_resolve_and_cache_empty_domain_graceful()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_stable_resolution_passes()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_strict_has_allowlist()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_subdomain_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[dot-test_tag_document_different_content_different_hash()]] - code - gateway/tests/test_metadata_guard.py
 - [[dot-test_token_error_no_secret_leak()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_token_validation_rejects_fast()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_user_path_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[dot-test_very_long_subdomain_flagged()]] - code - gateway/tests/test_dns_filter.py
 - [[dot-token_validator()]] - code - gateway/tests/test_security_audit.py
-- [[Agent registry should be importable.]] - rationale - gateway/tests/test_security_audit.py
+- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
+- [[Check if headers exceed size limits.]] - rationale - gateway/security/metadata_guard.py
 - [[Close the audit-log database connection.]] - rationale - gateway/security/token_validation.py
-- [[Compile regex patterns for sensitive data detection.]] - rationale - gateway/security/log_sanitizer.py
 - [[Comprehensive security integration test — tests every module with real payloads.]] - rationale - gateway/ingest_api/main.py
-- [[Custom logging filter that sanitizes sensitive data from log records.]] - rationale - gateway/security/log_sanitizer.py
-- [[Different fingerprints should create different sessions.]] - rationale - gateway/tests/test_security_audit.py
-- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Filter log record, sanitizing sensitive content.]] - rationale - gateway/security/log_sanitizer.py
-- [[Get the log sanitizer for integration with logging system.]] - rationale - gateway/ingest_api/middleware.py
-- [[Install the log sanitizer on all existing loggers.]] - rationale - gateway/security/log_sanitizer.py
+- [[Create and store a provenance tag for a document.]] - rationale - gateway/security/metadata_guard.py
+- [[DNSFilter]] - code - gateway/security/dns_filter.py
+- [[DNSFilterConfig]] - code - gateway/security/dns_filter.py
+- [[DNSQuery]] - code - gateway/security/dns_filter.py
+- [[DNSVerdict]] - code - gateway/security/dns_filter.py
+- [[Default mode is enforce after v0.8.0 enforcement hardening._1]] - rationale - gateway/tests/test_dns_filter.py
+- [[DocumentTag]] - code - gateway/security/metadata_guard.py
+- [[EntropyCalculator]] - code - gateway/security/dns_filter.py
+- [[Even suspicious queries pass in monitor mode.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Guards against metadata channel attacks and information disclosure.]] - rationale - gateway/security/metadata_guard.py
+- [[High-entropy domains (potential tunneling).]] - rationale - gateway/tests/test_security_audit.py
+- [[Initialize all security modules.]] - rationale - gateway/ingest_api/middleware.py
 - [[Internal infrastructure headers should be stripped.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Invalid tokens should be rejected quickly (no expensive operations).]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - rationale - gateway/security/log_sanitizer.py
-- [[LogRecord_3]] - code
-- [[LogSanitizer]] - code - gateway/security/log_sanitizer.py
-- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
-- [[Pattern_2]] - code
-- [[Prompt guard should scan full input, not short-circuit on first match.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Reject JWTs with alg=none (classic attack).]] - rationale - gateway/tests/test_security_audit.py
-- [[Sanitize sensitive data in text.]] - rationale - gateway/security/log_sanitizer.py
-- [[Session]] - code - gateway/security/session_security.py
-- [[Session must bind to user identity.]] - rationale - gateway/tests/test_security_audit.py
+- [[Known private ranges should be detected.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Legit domains have lower entropy.]] - rationale - gateway/tests/test_security_audit.py
+- [[Look up a document tag by its SHA-256 content hash.]] - rationale - gateway/security/metadata_guard.py
+- [[Metadata Channel Guard - Security Hardening Module Sanitize HTTP headers, image…]] - rationale - gateway/security/metadata_guard.py
+- [[MetadataGuard]] - code - gateway/security/metadata_guard.py
+- [[Provenance record for a document ingested into the agent context.]] - rationale - gateway/security/metadata_guard.py
+- [[Public IPs should not be flagged as private.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
+- [[Resolve domain to an IP and cache it for 5 minutes.]] - rationale - gateway/security/dns_filter.py
+- [[Resolving a domain that fails should return empty string gracefully.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Return True if the IP address is in a private  loopback range.]] - rationale - gateway/security/dns_filter.py
+- [[Sanitize HTTP headers by removing sensitive information.]] - rationale - gateway/security/metadata_guard.py
+- [[Sanitize filename by removing unicode control characters and normalizing.]] - rationale - gateway/security/metadata_guard.py
+- [[Seeding the same IP twice should not flag rebinding.]] - rationale - gateway/tests/test_dns_filter.py
 - [[Stack traces containing secrets should be sanitized.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test Log Sanitizer - verify PII and credential scrubbing from log output.]] - rationale - gateway/tests/test_log_sanitizer.py
-- [[Test Log Sanitizer PII Scrubbing]] - code - gateway/tests/test_log_sanitizer.py
-- [[Test authentication and authorization enforcement.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test for timing side-channels in security-critical comparisons.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test DNS filtering, SSRF prevention, and egress control.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test that errors don't leak sensitive information.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[TestAuth_1]] - code - gateway/tests/test_security_audit.py
+- [[TestAuditLogging_1]] - code - gateway/tests/test_dns_filter.py
+- [[TestDNSAllowlist]] - code - gateway/tests/test_dns_filter.py
+- [[TestDNSFilterConfig]] - code - gateway/tests/test_dns_filter.py
+- [[TestDNSRebinding]] - code - gateway/tests/test_dns_filter.py
+- [[TestDNSTunnelingDetection]] - code - gateway/tests/test_dns_filter.py
+- [[TestDocumentTagging]] - code - gateway/tests/test_metadata_guard.py
+- [[TestEntropyCalculator]] - code - gateway/tests/test_dns_filter.py
 - [[TestInfoLeakage]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestLogSanitizer]] - code - gateway/tests/test_log_sanitizer.py
-- [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
+- [[TestNormalDNSResolution]] - code - gateway/tests/test_dns_filter.py
+- [[TestRateLimiting_2]] - code - gateway/tests/test_dns_filter.py
+- [[Tests for DNS exfiltration prevention.]] - rationale - gateway/tests/test_dns_filter.py
+- [[Tests for Metadata Channel Guard]] - rationale - gateway/tests/test_metadata_guard.py
 - [[Token validation errors shouldn't expose signing keys.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[TokenValidator]] - code - gateway/security/token_validation.py
-- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
-- [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[TunnelingPattern]] - code - gateway/security/dns_filter.py
 - [[_check_mod()]] - code - gateway/ingest_api/main.py
 - [[_pii()]] - code - gateway/ingest_api/main.py
 - [[atest()]] - code - gateway/ingest_api/main.py
 - [[deep_security_test()]] - code - gateway/ingest_api/main.py
-- [[install_log_sanitizer()]] - code - gateway/security/log_sanitizer.py
-- [[log_sanitizer.py]] - code - gateway/security/log_sanitizer.py
-- [[sanitized_getLogger()]] - code - gateway/security/log_sanitizer.py
+- [[default_config()_1]] - code - gateway/tests/test_dns_filter.py
+- [[dns_filter()]] - code - gateway/tests/test_dns_filter.py
+- [[dns_filter.py]] - code - gateway/security/dns_filter.py
+- [[fixture_99]] - code
+- [[fixture_100]] - code
+- [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
+- [[monitor_config()_1]] - code - gateway/tests/test_dns_filter.py
+- [[monitor_filter()]] - code - gateway/tests/test_dns_filter.py
+- [[strict_config()_1]] - code - gateway/tests/test_dns_filter.py
+- [[strict_filter()]] - code - gateway/tests/test_dns_filter.py
 - [[t_alert()]] - code - gateway/ingest_api/main.py
 - [[t_audit()]] - code - gateway/ingest_api/main.py
 - [[t_auth()]] - code - gateway/ingest_api/main.py
@@ -101,20 +157,20 @@ members: 107
 - [[t_clamav()]] - code - gateway/ingest_api/main.py
 - [[t_dns()]] - code - gateway/ingest_api/main.py
 - [[t_drift()]] - code - gateway/ingest_api/main.py
+- [[t_egress()]] - code - gateway/ingest_api/main.py
 - [[t_encrypt()]] - code - gateway/ingest_api/main.py
 - [[t_git()]] - code - gateway/ingest_api/main.py
 - [[t_hardening()]] - code - gateway/ingest_api/main.py
 - [[t_keyvault()]] - code - gateway/ingest_api/main.py
-- [[t_log()]] - code - gateway/ingest_api/main.py
+- [[t_metadata()]] - code - gateway/ingest_api/main.py
 - [[t_op()]] - code - gateway/ingest_api/main.py
 - [[t_prompt()]] - code - gateway/ingest_api/main.py
-- [[t_session()]] - code - gateway/ingest_api/main.py
 - [[t_token()]] - code - gateway/ingest_api/main.py
 - [[t_trivy()]] - code - gateway/ingest_api/main.py
 - [[t_trust()]] - code - gateway/ingest_api/main.py
 - [[test()]] - code - gateway/ingest_api/main.py
-- [[test_log_sanitizer.py]] - code - gateway/tests/test_log_sanitizer.py
-- [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
+- [[test_dns_filter.py]] - code - gateway/tests/test_dns_filter.py
+- [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -124,34 +180,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 8 edges to [[_COMMUNITY_TrustManager]]
-- 8 edges to [[_COMMUNITY_test_security_audit.py]]
-- 6 edges to [[_COMMUNITY_PromptGuard]]
-- 6 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 6 edges to [[_COMMUNITY_FileSandbox]]
+- 8 edges to [[_COMMUNITY_FileSandbox]]
+- 7 edges to [[_COMMUNITY_WebProxy]]
+- 6 edges to [[_COMMUNITY_MiddlewareManager]]
+- 6 edges to [[_COMMUNITY_PIIConfig]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 5 edges to [[_COMMUNITY_GitGuard]]
+- 5 edges to [[_COMMUNITY_PromptGuard]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
 - 5 edges to [[_COMMUNITY__make_token]]
-- 4 edges to [[_COMMUNITY_EncryptedStore]]
-- 4 edges to [[_COMMUNITY_GitGuard]]
-- 4 edges to [[_COMMUNITY_ResourceLimits]]
-- 4 edges to [[_COMMUNITY_EnvironmentGuard]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_EgressPolicy]]
-- 3 edges to [[_COMMUNITY_SessionManager]]
+- 5 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 4 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 4 edges to [[_COMMUNITY_EgressPolicy]]
+- 4 edges to [[_COMMUNITY_TestAuth]]
+- 4 edges to [[_COMMUNITY_ResourceGuard]]
+- 4 edges to [[_COMMUNITY_SubagentMonitor]]
+- 4 edges to [[_COMMUNITY_LogSanitizer]]
+- 3 edges to [[_COMMUNITY_EgressEvent]]
+- 3 edges to [[_COMMUNITY_TestMetadataGuard_1]]
 - 3 edges to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_EncryptedStore]]
 - 2 edges to [[_COMMUNITY_OAuthSecurityValidator]]
-- 2 edges to [[_COMMUNITY_AuthRequired]]
-- 1 edge to [[_COMMUNITY_TestLoggingSecurity]]
-- 1 edge to [[_COMMUNITY_TestWebSecurity]]
-- 1 edge to [[_COMMUNITY_TestDependencySecurity]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 2 edges to [[_COMMUNITY_BrowserSecurityGuard]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 2 edges to [[_COMMUNITY_NetworkValidator]]
+- 2 edges to [[_COMMUNITY_run]]
+- 1 edge to [[_COMMUNITY_ApprovalHardeningConfig]]
+- 1 edge to [[_COMMUNITY_UserSessionManager]]
+- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
+- 1 edge to [[_COMMUNITY_MemoryLifecycleManager]]
+- 1 edge to [[_COMMUNITY_KeyRotationManager]]
+- 1 edge to [[_COMMUNITY_ApprovalHardening]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_AgentRegistry]]
 - 1 edge to [[_COMMUNITY_ServerConfig]]
-- 1 edge to [[_COMMUNITY_SubagentMonitor]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_SessionManager]]
+- 1 edge to [[_COMMUNITY_XMLLeakFilter]]
+- 1 edge to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 1 edge to [[_COMMUNITY_ToolChainAnalyzer]]
+- 1 edge to [[_COMMUNITY_OutputCanary]]
+- 1 edge to [[_COMMUNITY_CredentialInjector]]
+- 1 edge to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 1 edge to [[_COMMUNITY_test_security_integration.py]]
 
 ## Top bridge nodes
-- [[deep_security_test()]] - degree 48, connects to 13 communities
-- [[test_security_audit_advanced.py]] - degree 10, connects to 8 communities
-- [[LogSanitizer]] - degree 24, connects to 6 communities
-- [[TestAuth_1]] - degree 22, connects to 5 communities
-- [[TokenValidator]] - degree 21, connects to 5 communities
+- [[dot-__init__()_185]] - degree 42, connects to 31 communities
+- [[deep_security_test()]] - degree 48, connects to 12 communities
+- [[DNSFilterConfig]] - degree 23, connects to 7 communities
+- [[TokenValidator]] - degree 21, connects to 7 communities
+- [[TestNetworkSecurity]] - degree 21, connects to 6 communities

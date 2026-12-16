@@ -27,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY__wrap_response]]
-- 3 edges to [[_COMMUNITY__make_update]]
+- 12 edges to [[_COMMUNITY_FakeRBAC]]
+- 3 edges to [[_COMMUNITY__wrap_response]]
 - 3 edges to [[_COMMUNITY_asyncio_4]]
 
 ## Top bridge nodes

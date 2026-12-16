@@ -33,7 +33,7 @@ members: 46
 - [[_record_turn_latency()]] - code - voice_gateway/server.py
 - [[_sse_body()]] - code - gateway/tests/test_voice_latency_guard.py
 - [[_voice_forward_metadata()]] - code - voice_gateway/server.py
-- [[asyncio_18]] - code
+- [[asyncio_16]] - code
 - [[mock_stream()]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_1]] - code - gateway/tests/test_voice_latency_guard.py
 - [[mock_stream()_2]] - code - gateway/tests/test_voice_latency_guard.py
@@ -66,7 +66,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_mock_stream]]
 - 5 edges to [[_COMMUNITY_server.py]]
 - 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_asyncio_6]]
+- 1 edge to [[_COMMUNITY_asyncio_8]]
 
 ## Top bridge nodes
 - [[_call_agent_stream()]] - degree 18, connects to 3 communities

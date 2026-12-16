@@ -45,8 +45,8 @@ members: 40
 - [[_no_enable_env()]] - code - gateway/tests/test_edge_profiles.py
 - [[_variant()]] - code - gateway/tests/test_edge_profiles.py
 - [[_write()]] - code - gateway/tests/test_edge_profiles.py
-- [[fixture_49]] - code
-- [[parametrize_14]] - code
+- [[fixture_46]] - code
+- [[parametrize_13]] - code
 - [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
 
 ## Live Query (requires Dataview plugin)
@@ -57,8 +57,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 3 edges to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
 
 ## Top bridge nodes
 - [[test_edge_profiles.py]] - degree 11, connects to 2 communities

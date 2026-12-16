@@ -1,11 +1,11 @@
 ---
 type: community
-members: 204
+members: 199
 ---
 
 # soc/router.py
 
-**Members:** 204 nodes
+**Members:** 199 nodes
 
 ## Members
 - [[dot-_analyze_request_for_rbac()]] - code - gateway/ingest_api/middleware.py
@@ -17,14 +17,13 @@ members: 204
 - [[AddCollaboratorRequest]] - code - gateway/soc/router.py
 - [[AddGroupMemberRequest]] - code - gateway/soc/router.py
 - [[Analyze request to determine RBAC action, resource, and tool tier.]] - rationale - gateway/ingest_api/middleware.py
-- [[Any_82]] - code
+- [[Any_80]] - code
 - [[ApprovalDecisionRequest]] - code - gateway/soc/router.py
 - [[AuditResult]] - code - gateway/soc/models.py
-- [[BaseModel_12]] - code
+- [[BaseModel_13]] - code
 - [[Change the root log level at runtime without restart (CC-44).]] - rationale - gateway/soc/router.py
 - [[Clear shared memory for a group workspace (owner only).]] - rationale - gateway/soc/router.py
 - [[Container Security Scorecard — 12-domain maturity assessment. Standards basis…]] - rationale - gateway/soc/router.py
-- [[Container name → health, or its status when not running. Empty when the…]] - rationale - gateway/soc/router.py
 - [[Create a new group at runtime (owner only).]] - rationale - gateway/soc/router.py
 - [[Create a time-bounded privilege delegation (owner only).]] - rationale - gateway/soc/router.py
 - [[CreateDelegationRequest]] - code - gateway/soc/router.py
@@ -39,7 +38,7 @@ members: 204
 - [[EgressRuleOverrideRequest]] - code - gateway/soc/router.py
 - [[EgressScopeRequest]] - code - gateway/soc/router.py
 - [[EmergencyBlockRequest]] - code - gateway/soc/router.py
-- [[Enum_36]] - code
+- [[Enum_35]] - code
 - [[Exchange gateway token for a session cookie.]] - rationale - gateway/soc/router.py
 - [[Execute a kill switch mode via the shared engine-backed implementation.…]] - rationale - gateway/soc/router.py
 - [[Get tool allowdeny lists for a user or group entity.]] - rationale - gateway/soc/router.py
@@ -85,7 +84,6 @@ members: 204
 - [[Revoke an active rule from a past approval decision (CC-40).]] - rationale - gateway/soc/router.py
 - [[Route a SOC approvedeny to EnhancedApprovalQueue.decide() (SCRUM-200). oktrue…]] - rationale - gateway/soc/router.py
 - [[Run a Trivy CVE scan immediately and send the report via Telegram. Requires…]] - rationale - gateway/soc/router.py
-- [[Run a shell command on the Docker Compose host via SSH. Requires…]] - rationale - gateway/soc/router.py
 - [[SCLCaller]] - code - gateway/soc/auth.py
 - [[SOC Shared Command Layer — socv1 REST router. Implements all SCL verb-noun…]] - rationale - gateway/soc/router.py
 - [[ScanRequest_1]] - code - gateway/soc/router.py
@@ -110,7 +108,6 @@ members: 204
 - [[_hosted_edge_rows()]] - code - gateway/soc/router.py
 - [[_hosted_status()]] - code - gateway/soc/router.py
 - [[_kill_present()]] - code - gateway/soc/router.py
-- [[_local_agent_health()]] - code - gateway/soc/router.py
 - [[_log_audit()]] - code - gateway/soc/router.py
 - [[_module_stats_snapshot()]] - code - gateway/soc/router.py
 - [[_not_found()]] - code - gateway/soc/router.py
@@ -119,7 +116,6 @@ members: 204
 - [[_require_edge_owner()]] - code - gateway/soc/router.py
 - [[_risk_level_label()]] - code - gateway/soc/router.py
 - [[_run_killswitch()]] - code - gateway/soc/router.py
-- [[_ssh_compose()]] - code - gateway/soc/router.py
 - [[_unhooked_hosted_rows()]] - code - gateway/soc/router.py
 - [[_worst_lockdown()]] - code - gateway/soc/router.py
 - [[acknowledge_config_integrity()]] - code - gateway/soc/router.py
@@ -163,7 +159,6 @@ members: 204
 - [[get_scanner_recent_events()]] - code - gateway/soc/router.py
 - [[get_scanner_results()]] - code - gateway/soc/router.py
 - [[get_security_alerts()]] - code - gateway/soc/router.py
-- [[get_security_events()]] - code - gateway/soc/router.py
 - [[get_security_scorecard()]] - code - gateway/soc/router.py
 - [[get_service_logs()]] - code - gateway/soc/router.py
 - [[get_soc_correlation()]] - code - gateway/soc/router.py
@@ -207,7 +202,7 @@ members: 204
 - [[trigger_cve_report()]] - code - gateway/soc/router.py
 - [[unpause_collaborator_endpoint()]] - code - gateway/soc/router.py
 - [[update_display_name()]] - code - gateway/soc/router.py
-- [[update_service()_1]] - code - gateway/soc/router.py
+- [[update_service()]] - code - gateway/soc/router.py
 - [[upgrade_bot()_1]] - code - gateway/soc/router.py
 - [[upgrade_gateway()]] - code - gateway/soc/router.py
 - [[upgrade_hermes()]] - code - gateway/soc/router.py
@@ -221,49 +216,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 34 edges to [[_COMMUNITY_RBACConfig]]
-- 15 edges to [[_COMMUNITY_socauth.py]]
-- 14 edges to [[_COMMUNITY_TeamsConfig]]
-- 14 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 14 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 48 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 42 edges to [[_COMMUNITY_Role]]
+- 18 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 16 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 15 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 14 edges to [[_COMMUNITY_socmodels.py]]
+- 11 edges to [[_COMMUNITY_ServiceManager]]
 - 11 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 10 edges to [[_COMMUNITY_ServiceManager]]
 - 9 edges to [[_COMMUNITY__FakeRBAC]]
-- 8 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 8 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 6 edges to [[_COMMUNITY_RBACConfig]]
 - 5 edges to [[_COMMUNITY_MiddlewareManager]]
-- 5 edges to [[_COMMUNITY_SecurityEvent]]
-- 4 edges to [[_COMMUNITY_EgressApprovalQueue]]
 - 4 edges to [[_COMMUNITY_run]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_AuthRequired]]
-- 4 edges to [[_COMMUNITY_make_event]]
+- 4 edges to [[_COMMUNITY_ingest_apiconfig.py]]
 - 3 edges to [[_COMMUNITY_DelegationPrivilege]]
-- 3 edges to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 3 edges to [[_COMMUNITY_EgressScope]]
 - 3 edges to [[_COMMUNITY_ContributorManager]]
+- 3 edges to [[_COMMUNITY_ApprovalMode]]
 - 3 edges to [[_COMMUNITY_get_trivy_summary]]
 - 3 edges to [[_COMMUNITY_soc_dashboard]]
-- 3 edges to [[_COMMUNITY_AsyncMock]]
 - 3 edges to [[_COMMUNITY_dot-_filter_outbound]]
 - 2 edges to [[_COMMUNITY_KillSwitchError]]
+- 2 edges to [[_COMMUNITY_GroupConfig]]
 - 2 edges to [[_COMMUNITY_soc_correlation.py]]
-- 2 edges to [[_COMMUNITY_SharedMemoryManager]]
-- 2 edges to [[_COMMUNITY_BotConfig]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
 - 2 edges to [[_COMMUNITY_test_module_stats.py]]
 - 2 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_aggregate_results]]
-- 2 edges to [[_COMMUNITY_compute_scorecard]]
+- 2 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 2 edges to [[_COMMUNITY_call_pipeline.py]]
+- 2 edges to [[_COMMUNITY_scanner_integration.py]]
 - 1 edge to [[_COMMUNITY_dot-_teams_config]]
+- 1 edge to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 1 edge to [[_COMMUNITY_asyncio_5]]
 - 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
 - 1 edge to [[_COMMUNITY_read_secret]]
+- 1 edge to [[_COMMUNITY_dot-process_webhook]]
+- 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
 - [[socrouter.py]] - degree 194, connects to 26 communities
-- [[Action]] - degree 102, connects to 11 communities
-- [[Resource]] - degree 102, connects to 11 communities
-- [[SCLCaller]] - degree 114, connects to 6 communities
+- [[Action]] - degree 102, connects to 9 communities
+- [[Resource]] - degree 102, connects to 9 communities
+- [[SCLCaller]] - degree 114, connects to 5 communities
 - [[_app_state()_1]] - degree 69, connects to 5 communities

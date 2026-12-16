@@ -73,7 +73,7 @@ members: 81
 - [[apps.connections.open pipeline is NOT invoked (not a message method).]] - rationale - gateway/tests/test_slack_proxy.py
 - [[apps.connections.open real WSS URL is stored and relay URL returned.]] - rationale - gateway/tests/test_slack_proxy.py
 - [[apps.connections.open response without url field returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
-- [[asyncio_57]] - code
+- [[asyncio_54]] - code
 - [[blocksattachments and upload text must be scanned, not just `text`. Regression…]] - rationale - gateway/tests/test_slack_proxy.py
 - [[chat.postEphemeral text goes through the pipeline like postMessage.]] - rationale - gateway/tests/test_slack_proxy.py
 - [[consume_relay_token returns None for unknown tokens.]] - rationale - gateway/tests/test_slack_proxy.py
@@ -100,11 +100,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 26 edges to [[_COMMUNITY_AsyncMock]]
 - 3 edges to [[_COMMUNITY_SlackAPIProxy]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_UserSessionManager]]
+- 1 edge to [[_COMMUNITY_dot-process_webhook]]
 - 1 edge to [[_COMMUNITY_dot-test_events_api_envelope_dispatches_handle_event]]
 
 ## Top bridge nodes
-- [[test_slack_proxy.py]] - degree 12, connects to 3 communities
+- [[test_slack_proxy.py]] - degree 12, connects to 4 communities
 - [[_make_proxy()_3]] - degree 35, connects to 1 community
 - [[TestHandleEvent]] - degree 9, connects to 1 community
 - [[dot-test_attachments_scanned()]] - degree 7, connects to 1 community

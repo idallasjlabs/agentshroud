@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 52
 ---
 
 # TestOutboundClassifierHelpers
 
-**Members:** 50 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[dot-_apply_outbound_status_notices()]] - code - gateway/proxy/telegram_proxy.py
@@ -29,6 +29,8 @@ members: 50
 - [[dot-test_contains_internal_approval_banner_ignores_unrelated_deny_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_contains_legacy_block_notice_detects_legacy_bracket_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_contains_legacy_block_notice_detects_legacy_protected_phrase()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[dot-test_extract_first_egress_target_skips_identity_md()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[dot-test_extract_first_egress_target_still_catches_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_false_on_empty_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_false_on_non_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_is_no_reply_token_accepts_fenced_and_punctuated_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
@@ -71,7 +73,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 6 edges to [[_COMMUNITY_dot-_filter_outbound]]
 - 3 edges to [[_COMMUNITY_dot-_extract_first_egress_target]]
-- 3 edges to [[_COMMUNITY_asyncio_4]]
+- 3 edges to [[_COMMUNITY_MiddlewareResult]]
 - 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 
 ## Top bridge nodes

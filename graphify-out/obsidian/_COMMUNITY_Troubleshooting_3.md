@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Troubleshooting
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Problem 1Password link shows only page shell]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Browser binaries not found]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Permission denied executing browser]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Problem Skill not auto-discovered by bot]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Troubleshooting_10]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Connection Issues]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[MCP Server Not Found]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Permission Errors]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[Troubleshooting_19]] - document - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Browser-Fetch Skill for 1Password Share Links]]
+- 1 edge to [[_COMMUNITY_MCP Server Configuration for Additional Services]]
 
 ## Top bridge nodes
-- [[Troubleshooting_10]] - degree 5, connects to 1 community
+- [[Troubleshooting_19]] - degree 4, connects to 1 community

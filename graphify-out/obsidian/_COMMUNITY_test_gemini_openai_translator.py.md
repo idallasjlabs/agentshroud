@@ -63,7 +63,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_dot-proxy_messages]]
+- 6 edges to [[_COMMUNITY_LLMProxy]]
 - 6 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 
 ## Top bridge nodes

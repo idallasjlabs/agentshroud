@@ -47,7 +47,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 4 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 1 edge to [[_COMMUNITY_asyncio_4]]
+- 1 edge to [[_COMMUNITY_MiddlewareResult]]
 
 ## Top bridge nodes
 - [[dot-_looks_like_safe_collaborator_info_query()]] - degree 26, connects to 3 communities

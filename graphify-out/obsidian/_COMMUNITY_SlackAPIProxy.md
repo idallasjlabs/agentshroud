@@ -8,13 +8,13 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[dot-__init__()_155]] - code - gateway/proxy/slack_proxy.py
-- [[dot-__init__()_156]] - code - gateway/tests/test_slack_proxy_coverage.py
+- [[dot-__init__()_153]] - code - gateway/proxy/slack_proxy.py
+- [[dot-__init__()_154]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[dot-_call_slack_api()]] - code - gateway/proxy/slack_proxy.py
 - [[dot-_intercept_connections_open()]] - code - gateway/proxy/slack_proxy.py
 - [[dot-_is_owner_channel()]] - code - gateway/proxy/slack_proxy.py
 - [[dot-consume_relay_token()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-get_stats()_13]] - code - gateway/proxy/slack_proxy.py
+- [[dot-get_stats()_12]] - code - gateway/proxy/slack_proxy.py
 - [[dot-handle_event()]] - code - gateway/proxy/slack_proxy.py
 - [[dot-info_filter_redaction_count()]] - code - gateway/tests/test_slack_proxy_coverage.py
 - [[dot-invite_channel_member()]] - code - gateway/proxy/slack_proxy.py

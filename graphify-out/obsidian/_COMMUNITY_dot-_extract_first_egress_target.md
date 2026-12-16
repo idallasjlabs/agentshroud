@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # ._extract_first_egress_target
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[dot-_extract_first_egress_target()]] - code - gateway/proxy/telegram_proxy.py
@@ -21,10 +21,8 @@ members: 27
 - [[dot-test_extract_first_egress_target_rejects_ip_literal_bare_target()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_returns_none_when_no_url_or_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_skips_email_then_finds_http_url()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_extract_first_egress_target_skips_identity_md()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_skips_md_filenames()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_skips_protocol_relative_host_without_tld()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[dot-test_extract_first_egress_target_still_catches_real_domains()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_strips_markdown_wrapper_punctuation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_strips_trailing_punctuation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[dot-test_extract_first_egress_target_supports_parenthesized_bare_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
@@ -49,8 +47,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 
 ## Top bridge nodes
+- [[dot-_extract_first_egress_target()]] - degree 25, connects to 2 communities
 - [[TestEgressTargetExtraction]] - degree 22, connects to 2 communities
-- [[dot-_extract_first_egress_target()]] - degree 25, connects to 1 community
 - [[dot-test_extract_first_egress_target_skips_md_filenames()]] - degree 3, connects to 1 community
-- [[dot-test_extract_first_egress_target_skips_identity_md()]] - degree 2, connects to 1 community
-- [[dot-test_extract_first_egress_target_still_catches_real_domains()]] - degree 2, connects to 1 community

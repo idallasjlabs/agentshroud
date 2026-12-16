@@ -29,7 +29,7 @@ members: 28
 - [[TestUnlockCommand]] - code - gateway/tests/test_progressive_lockdown.py
 - [[Verify suspended users get a drop notice (rate-limited to avoid spam).]] - rationale - gateway/tests/test_progressive_lockdown.py
 - [[_make_proxy()_1]] - code - gateway/tests/test_progressive_lockdown.py
-- [[_make_update()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_make_update()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[_wrap()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[capture()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[capture()_1]] - code - gateway/tests/test_progressive_lockdown.py
@@ -54,4 +54,4 @@ SORT file.name ASC
 - [[TestLockedCommand]] - degree 7, connects to 2 communities
 - [[TestUnlockCommand]] - degree 7, connects to 2 communities
 - [[dot-_run_owner_cmd()_1]] - degree 14, connects to 1 community
-- [[_make_update()_1]] - degree 6, connects to 1 community
+- [[_make_update()]] - degree 6, connects to 1 community

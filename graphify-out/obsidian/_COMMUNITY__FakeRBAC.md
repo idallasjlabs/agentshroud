@@ -1,13 +1,14 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # _FakeRBAC
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
+- [[dot-__init__()_42]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-check_permission()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_get_rbac_manager_builds_real_manager()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_is_group_admin_with_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -29,13 +30,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_socrouter.py]]
-- 4 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 1 edge to [[_COMMUNITY_socauth.py]]
+- 4 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 3 edges to [[_COMMUNITY_Role]]
 
 ## Top bridge nodes
-- [[_FakeRBAC]] - degree 12, connects to 3 communities
 - [[TestSCLCaller]] - degree 12, connects to 3 communities
+- [[_FakeRBAC]] - degree 12, connects to 2 communities
 - [[dot-test_is_group_admin_with_teams_config()]] - degree 3, connects to 1 community
 - [[dot-test_is_group_admin_without_teams_config()]] - degree 3, connects to 1 community
 - [[dot-test_is_owner_delegates_to_config()]] - degree 3, connects to 1 community

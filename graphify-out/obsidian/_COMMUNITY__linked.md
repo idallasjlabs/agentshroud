@@ -42,7 +42,7 @@ members: 36
 - [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
 - [[_profile()]] - code - gateway/tests/test_edge_oauth.py
 - [[boom()_3]] - code - gateway/tests/test_edge_oauth.py
-- [[fixture_41]] - code
+- [[fixture_35]] - code
 - [[hook()]] - code - gateway/tests/test_edge_oauth.py
 
 ## Live Query (requires Dataview plugin)
@@ -53,12 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EdgeStore]]
+- 10 edges to [[_COMMUNITY_EdgeStore]]
 - 4 edges to [[_COMMUNITY_EdgeOAuthService]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
 
 ## Top bridge nodes
 - [[TestKilledAuthIsAuditedAndRecoverable]] - degree 10, connects to 2 communities
 - [[TestAuthorizeAndConsent]] - degree 9, connects to 2 communities
 - [[TestRegistration]] - degree 8, connects to 2 communities
 - [[TestRefreshAndRevoke]] - degree 6, connects to 2 communities
-- [[_linked()]] - degree 16, connects to 1 community
+- [[_profile()]] - degree 5, connects to 2 communities

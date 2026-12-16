@@ -37,11 +37,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_scrub_output]]
-- 3 edges to [[_COMMUNITY_EnvironmentGuard]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 1 edge to [[_COMMUNITY_dot-_record_leakage]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_test_env_guard_class.py]]
 
 ## Top bridge nodes
-- [[env_guard.py]] - degree 9, connects to 4 communities
+- [[env_guard.py]] - degree 9, connects to 5 communities
 - [[test_env_guard.py]] - degree 6, connects to 1 community
 - [[get_env_guard()]] - degree 4, connects to 1 community

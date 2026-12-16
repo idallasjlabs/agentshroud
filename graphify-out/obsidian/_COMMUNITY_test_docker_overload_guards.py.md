@@ -49,7 +49,7 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY__run_lock]]
 - 7 edges to [[_COMMUNITY__prepare]]
 - 6 edges to [[_COMMUNITY__colima]]
-- 4 edges to [[_COMMUNITY_fixture]]
+- 4 edges to [[_COMMUNITY_fixture_1]]
 
 ## Top bridge nodes
 - [[test_docker_overload_guards.py]] - degree 76, connects to 7 communities

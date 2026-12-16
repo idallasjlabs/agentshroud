@@ -22,8 +22,8 @@ members: 16
 - [[block_credentials(content, source)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[filter_xml_blocks(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[sanitize(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[sanitizer.py_2]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 - [[sanitizer.py_1]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitizer.py]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[sanitizer.py]] - degree 2, connects to 1 community
+- [[sanitizer.py_1]] - degree 2, connects to 1 community

@@ -38,7 +38,7 @@ members: 35
 - [[TestSocketAndPidProbes]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestTrivySummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[fake_path()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fixture_58]] - code
+- [[fixture_54]] - code
 - [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[test_scanner_integration_coverage.py]] - code - gateway/tests/test_scanner_integration_coverage.py
@@ -71,7 +71,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestClamavSummary]]
 - 1 edge to [[_COMMUNITY_TestIsFresh_1]]
 - 1 edge to [[_COMMUNITY_TestTextReaders]]
-- 1 edge to [[_COMMUNITY_TestAccessControl_1]]
+- 1 edge to [[_COMMUNITY_TestAccessControl]]
 - 1 edge to [[_COMMUNITY_TestLoggingMonitoring]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 

@@ -8,10 +8,10 @@ members: 67
 **Members:** 67 nodes
 
 ## Members
-- [[dot-__init__()_203]] - code - gateway/proxy/slack_socket_client.py
+- [[dot-__init__()_204]] - code - gateway/proxy/slack_socket_client.py
 - [[dot-_connect_and_handle()]] - code - gateway/proxy/slack_socket_client.py
 - [[dot-_get_wss_url()]] - code - gateway/proxy/slack_socket_client.py
-- [[dot-run()_12]] - code - gateway/proxy/slack_socket_client.py
+- [[dot-run()_13]] - code - gateway/proxy/slack_socket_client.py
 - [[dot-stop()_9]] - code - gateway/proxy/slack_socket_client.py
 - [[dot-test_capped_at_cap_for_large_attempts()]] - code - gateway/tests/test_slack_socket_client.py
 - [[dot-test_events_api_envelope_dispatches_handle_event()]] - code - gateway/tests/test_slack_socket_client.py
@@ -46,20 +46,20 @@ members: 67
 - [[__aenter__()_4]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aenter__()_5]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aenter__()_6]] - code - gateway/tests/test_slack_socket_client.py
-- [[__aexit__()_3]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aexit__()_4]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aexit__()_5]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aexit__()_6]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aexit__()_7]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aiter__()]] - code - gateway/tests/test_slack_socket_client.py
 - [[__aiter__()_1]] - code - gateway/tests/test_slack_socket_client.py
 - [[__anext__()]] - code - gateway/tests/test_slack_socket_client.py
 - [[__anext__()_1]] - code - gateway/tests/test_slack_socket_client.py
-- [[__init__()_17]] - code - gateway/tests/test_slack_socket_client.py
 - [[__init__()_18]] - code - gateway/tests/test_slack_socket_client.py
+- [[__init__()_19]] - code - gateway/tests/test_slack_socket_client.py
 - [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - rationale - gateway/tests/test_slack_socket_client.py
 - [[_get_wss_url returns the WSS URL from apps.connections.open.]] - rationale - gateway/tests/test_slack_socket_client.py
 - [[_make_client()]] - code - gateway/tests/test_slack_socket_client.py
-- [[asyncio_75]] - code
+- [[asyncio_77]] - code
 - [[compute_backoff()]] - code - gateway/proxy/slack_socket_client.py
 - [[events_api envelopes call proxy.handle_event with the payload.]] - rationale - gateway/tests/test_slack_socket_client.py
 - [[fake_backoff()]] - code - gateway/tests/test_slack_socket_client.py
@@ -88,9 +88,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_SlackAPIProxy]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_read_secret]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
 - 1 edge to [[_COMMUNITY__make_proxy_1]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[slack_proxy.py]] - degree 9, connects to 7 communities

@@ -31,7 +31,7 @@ members: 31
 - [[Nielsen's 10 Heuristics — GSDE&G Application_3]] - document - docker/config/hermes/skills/i-ux/SKILL.md
 - [[Progressive Disclosure_3]] - document - docker/config/hermes/skills/i-ux/SKILL.md
 - [[Progressive Form Pattern (for multi-step workflows)_3]] - document - docker/config/hermes/skills/i-ux/SKILL.md
-- [[Role_126]] - document - docker/config/hermes/skills/i-ux/SKILL.md
+- [[Role_128]] - document - docker/config/hermes/skills/i-ux/SKILL.md
 - [[Rules_11]] - document - docker/config/hermes/skills/i-ux/SKILL.md
 - [[Site Alarm Acknowledgment Flow_3]] - document - docker/config/hermes/skills/i-ux/SKILL.md
 - [[Skill UX Expert (UX)_3]] - document - docker/config/hermes/skills/i-ux/SKILL.md

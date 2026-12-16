@@ -8,7 +8,7 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-setup_method()_34]] - code - gateway/tests/test_memory_lifecycle.py
+- [[dot-setup_method()_33]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-teardown_method()_7]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_expected_write_window()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_file_monitoring_new_file()]] - code - gateway/tests/test_memory_lifecycle.py
@@ -38,5 +38,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[TestMemoryIntegrityMonitor]] - degree 12, connects to 2 communities
-- [[dot-setup_method()_34]] - degree 4, connects to 2 communities
+- [[dot-setup_method()_33]] - degree 4, connects to 2 communities
 - [[dot-test_integrity_database_persistence()]] - degree 3, connects to 1 community

@@ -46,8 +46,8 @@ members: 42
 - [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
 - [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
-- [[asyncio_25]] - code
-- [[read()_1]] - code - gateway/tests/test_audit_chain.py
+- [[asyncio_22]] - code
+- [[read()_2]] - code - gateway/tests/test_audit_chain.py
 - [[write()]] - code - gateway/tests/test_audit_chain.py
 - [[write_entry()]] - code - gateway/tests/test_audit_chain.py
 
@@ -59,10 +59,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 6 edges to [[_COMMUNITY_test_security_integration.py]]
 
 ## Top bridge nodes
-- [[asyncio_25]] - degree 15, connects to 1 community
+- [[asyncio_22]] - degree 15, connects to 1 community
 - [[TestAuditChainIntegrity]] - degree 6, connects to 1 community
 - [[TestTamperDetection]] - degree 6, connects to 1 community
 - [[TestChainExportAndVerification]] - degree 5, connects to 1 community
