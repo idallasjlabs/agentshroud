@@ -15,6 +15,6 @@ tags:
 - [[Create a session manager.]] - `rationale_for` [EXTRACTED]
 - [[TestWebhookReceiverIntegration]] - `method` [EXTRACTED]
 - [[UserSessionManager]] - `calls` [EXTRACTED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[fixture_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/UserSessionManager

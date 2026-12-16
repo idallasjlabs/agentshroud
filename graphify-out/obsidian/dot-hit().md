@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "call_pipeline.py"
+community: "EdgeCallPipeline"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EdgeCallPipeline
 ---
 
 # .hit()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_Window]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

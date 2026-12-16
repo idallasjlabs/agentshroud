@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/subagent_monitor.py"
+source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "SubagentMonitor"
-location: "L159"
+community: "web_proxy.py"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/web_proxypy
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[SubagentEvent]] - `references` [EXTRACTED]
-- [[SubagentMonitor]] - `method` [EXTRACTED]
+- [[dot-get_flagged_queries()]] - `calls` [EXTRACTED]
+- [[DNSFilter]] - `method` [EXTRACTED]
+- [[DNSQuery]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

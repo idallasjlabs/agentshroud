@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressRule"
+community: "EgressApprovalQueue"
 location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/EgressApprovalQueue
 ---
 
 # .preload_permanent_rules()
@@ -17,4 +17,4 @@ tags:
 - [[EgressRule]] - `calls` [EXTRACTED]
 - [[Pre-approve known service domains at startup without interactive prompts.…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

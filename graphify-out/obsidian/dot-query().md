@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # .query()
@@ -16,4 +16,4 @@ tags:
 - [[LedgerQueryResponse]] - `references` [EXTRACTED]
 - [[Query ledger entries with pagination and filters Args page Page number…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

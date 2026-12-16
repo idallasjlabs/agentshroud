@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L101"
+community: "DriftDetector"
+location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/DriftDetector
 ---
 
 # .close()
 
 ## Connections
-- [[_MockWriter_1]] - `method` [EXTRACTED]
+- [[DriftDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/DriftDetector

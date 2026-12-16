@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "AgentRegistry"
-location: "L79"
+community: "middleware.py"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/middlewarepy
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_serialization()]] - `calls` [EXTRACTED]
-- [[dot-test_serialization_roundtrip()]] - `calls` [EXTRACTED]
-- [[AgentRegistry]] - `method` [EXTRACTED]
-- [[ContainerConfig]] - `calls` [EXTRACTED]
-- [[Deserialize registry from dict.]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
+- [[Create from dictionary for JSON deserialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
+- [[ModificationSource]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

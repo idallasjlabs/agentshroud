@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # .ledger()
@@ -15,6 +15,6 @@ tags:
 - [[DataLedger]] - `calls` [EXTRACTED]
 - [[LedgerConfig]] - `calls` [EXTRACTED]
 - [[TestAuditChainPerformance]] - `method` [EXTRACTED]
-- [[fixture_2]] - `references` [EXTRACTED]
+- [[fixture_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

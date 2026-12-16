@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: "TeamsConfig"
+community: "GroupWorkspaceManager"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupWorkspaceManager
 ---
 
 # .resolve_workspace()
@@ -22,4 +22,4 @@ tags:
 - [[Resolve the workspacecontext for an inbound message, fail-closed. Returns…]] - `rationale_for` [EXTRACTED]
 - [[WorkspaceContext]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

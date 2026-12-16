@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L165"
+community: "AuditChain"
+location: "L1689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/AuditChain
 ---
 
 # .get_stats()
 
 ## Connections
-- [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[Return proxy traffic statistics.]] - `rationale_for` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/AuditChain

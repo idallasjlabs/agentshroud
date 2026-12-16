@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_guard.py"
 type: "code"
-community: "test_context_integrity.py"
+community: "ContextGuard"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/ContextGuard
 ---
 
 # .guard()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ContextGuard]] - `calls` [EXTRACTED]
 - [[TestSourceTagging]] - `method` [EXTRACTED]
-- [[fixture_128]] - `references` [EXTRACTED]
+- [[fixture_130]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

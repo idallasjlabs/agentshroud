@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # .record()
@@ -17,4 +17,4 @@ tags:
 - [[DataLedger]] - `method` [EXTRACTED]
 - [[LedgerEntry]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

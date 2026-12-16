@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIIConfig"
+community: "PIISanitizer"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PIISanitizer
 ---
 
 # .pipeline()
@@ -18,6 +18,6 @@ tags:
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[TestSecurityPipelineChainLatency]] - `method` [EXTRACTED]
 - [[TrustManager]] - `calls` [EXTRACTED]
-- [[fixture_2]] - `references` [EXTRACTED]
+- [[fixture_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/PIISanitizer

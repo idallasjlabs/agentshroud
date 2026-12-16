@@ -12,7 +12,7 @@ tags:
 # .get_usage_stats()
 
 ## Connections
-- [[Any_72]] - `references` [EXTRACTED]
+- [[Any_75]] - `references` [EXTRACTED]
 - [[Get current usage statistics.]] - `rationale_for` [EXTRACTED]
 - [[ResourceGuard]] - `method` [EXTRACTED]
 - [[ResourceUsage_1]] - `calls` [EXTRACTED]

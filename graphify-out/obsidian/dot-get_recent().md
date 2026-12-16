@@ -12,7 +12,7 @@ tags:
 # .get_recent()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
 - [[EventBus]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

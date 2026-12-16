@@ -15,6 +15,6 @@ tags:
 - [[Create test configuration._1]] - `rationale_for` [EXTRACTED]
 - [[PathIsolationConfig]] - `calls` [EXTRACTED]
 - [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[fixture_100]] - `references` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

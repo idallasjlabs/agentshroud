@@ -15,6 +15,6 @@ tags:
 - [[Create a session manager with temporary workspace.]] - `rationale_for` [EXTRACTED]
 - [[TestUserSessionManager]] - `method` [EXTRACTED]
 - [[UserSessionManager]] - `calls` [EXTRACTED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[fixture_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/UserSessionManager

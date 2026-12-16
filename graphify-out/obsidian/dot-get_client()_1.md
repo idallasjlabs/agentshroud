@@ -12,7 +12,7 @@ tags:
 # .get_client()
 
 ## Connections
-- [[Any_46]] - `references` [EXTRACTED]
+- [[Any_43]] - `references` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

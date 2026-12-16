@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestAuditChainIntegrity]] - `method` [EXTRACTED]
 - [[Write 1000 entries and verify they're all there.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_24]] - `references` [EXTRACTED]
+- [[asyncio_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

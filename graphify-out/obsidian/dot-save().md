@@ -15,7 +15,7 @@ tags:
 - [[dot-_load_latest_file()]] - `calls` [EXTRACTED]
 - [[CompetitiveIntelReport]] - `references` [EXTRACTED]
 - [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Path_8]] - `references` [EXTRACTED]
+- [[Path_9]] - `references` [EXTRACTED]
 - [[Persist report to the store, linking it to the previous report. Sets…]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ReportIntegrityError

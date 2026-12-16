@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "TeamsConfig"
+community: "TestInboundChokepointWiring"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/TestInboundChokepointWiring
 ---
 
 # .proxy()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TelegramAPIProxy]] - `calls` [EXTRACTED]
 - [[TestInboundChokepointWiring]] - `method` [EXTRACTED]
-- [[fixture_81]] - `references` [EXTRACTED]
+- [[fixture_96]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/TestInboundChokepointWiring

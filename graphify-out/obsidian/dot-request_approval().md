@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ApprovalMode"
+community: "EgressApprovalQueue"
 location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/EgressApprovalQueue
 ---
 
 # .request_approval()
@@ -20,4 +20,4 @@ tags:
 - [[Request approval for egress to a domainport. Args domain Target domain port…]] - `rationale_for` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

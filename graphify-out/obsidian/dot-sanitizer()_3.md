@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
 community: "TestPromptGuard"
-location: "L955"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # .sanitizer()
 
 ## Connections
-- [[LogSanitizer]] - `calls` [EXTRACTED]
-- [[TestLoggingSecurity]] - `method` [EXTRACTED]
-- [[fixture_97]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `calls` [INFERRED]
+- [[PIISanitizer]] - `calls` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[fixture_101]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

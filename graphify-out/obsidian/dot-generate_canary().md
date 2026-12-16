@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "middleware.py"
+community: "OutputCanary"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/OutputCanary
 ---
 
 # .generate_canary()
@@ -17,4 +17,4 @@ tags:
 - [[Generate and store a canary for this session. Args session_id Unique session…]] - `rationale_for` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/OutputCanary

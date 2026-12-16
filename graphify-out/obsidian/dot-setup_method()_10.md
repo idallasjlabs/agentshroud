@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_benchmark_regression.py"
 type: "code"
-community: "app"
-location: "L663"
+community: "test_benchmark_regression.py"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_benchmark_regressionpy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[TestBenchmarkRegression]] - `method` [EXTRACTED]
+- [[load_baseline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "test_forward_stream.py"
+community: "forward.py"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/forwardpy
 ---
 
 # .content_not_empty()
 
 ## Connections
 - [[ForwardRequest]] - `method` [EXTRACTED]
-- [[field_validator_4]] - `references` [EXTRACTED]
+- [[field_validator_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/forwardpy

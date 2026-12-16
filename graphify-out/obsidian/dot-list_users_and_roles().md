@@ -12,7 +12,7 @@ tags:
 # .list_users_and_roles()
 
 ## Connections
-- [[dot-check_permission()]] - `calls` [EXTRACTED]
+- [[dot-check_permission()_1]] - `calls` [EXTRACTED]
 - [[List all users and their roles (admin+ only)._1]] - `rationale_for` [EXTRACTED]
 - [[PermissionResult]] - `calls` [EXTRACTED]
 - [[RBACManager]] - `method` [EXTRACTED]

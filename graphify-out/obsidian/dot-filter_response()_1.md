@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/security/privacy_policy.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "PrivacyPolicyEnforcer"
-location: "L261"
+community: "TestOutboundInfoFilter"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/TestOutboundInfoFilter
 ---
 
 # .filter_response()
 
 ## Connections
-- [[dot-_get_role_value()]] - `calls` [EXTRACTED]
-- [[PrivacyPolicyEnforcer]] - `method` [EXTRACTED]
-- [[Strip admin-private content from a response before delivering to user. Args…]] - `rationale_for` [EXTRACTED]
+- [[dot-_classify_response_risk()]] - `calls` [EXTRACTED]
+- [[dot-_is_allowed_for_trust()]] - `calls` [EXTRACTED]
+- [[Filter agent response for sensitive information disclosure. Args…]] - `rationale_for` [EXTRACTED]
+- [[FilterMatch]] - `calls` [EXTRACTED]
+- [[FilterResult_1]] - `calls` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

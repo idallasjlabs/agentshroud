@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_security_audit.py"
+source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIIConfig"
-location: "L43"
+community: "PIISanitizer"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PIISanitizer
 ---
 
 # .sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `calls` [INFERRED]
+- [[PIIConfig]] - `calls` [EXTRACTED]
 - [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[TestPIIDetection_1]] - `method` [EXTRACTED]
-- [[fixture_97]] - `references` [EXTRACTED]
+- [[TestPIISanitizerPerformance]] - `method` [EXTRACTED]
+- [[fixture_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/PIISanitizer

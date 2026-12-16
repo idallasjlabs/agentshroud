@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "TestInteractiveApproval"
+community: "asyncio"
 location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInteractiveApproval
+  - community/asyncio
 ---
 
 # .log_event()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeAuditStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInteractiveApproval
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -25,7 +25,7 @@ tags:
 - [[dot-restart_service()_1]] - `calls` [EXTRACTED]
 - [[dot-run_scan()]] - `calls` [EXTRACTED]
 - [[dot-stop_service()_1]] - `calls` [EXTRACTED]
-- [[Any_38]] - `references` [EXTRACTED]
+- [[Any_34]] - `references` [EXTRACTED]
 - [[SCLClient]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SCLClient

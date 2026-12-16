@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestDockerComposeMain]] - `method` [EXTRACTED]
 - [[_load_compose()]] - `calls` [EXTRACTED]
-- [[fixture_50]] - `references` [EXTRACTED]
+- [[fixture_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestProductionCompose

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "TestPromptProtection"
+community: "run"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptProtection
+  - community/run
 ---
 
 # .scan_response()
@@ -18,4 +18,4 @@ tags:
 - [[RedactionResult_1]] - `calls` [EXTRACTED]
 - [[Scan text for protected content and return redacted version. Args text The…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptProtection
+#graphify/code #graphify/EXTRACTED #community/run

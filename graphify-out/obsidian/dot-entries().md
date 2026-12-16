@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: "SecurityPipeline"
-location: "L302"
+community: "MCPAuditTrail"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/MCPAuditTrail
 ---
 
 # .entries()
 
 ## Connections
-- [[AuditChain]] - `method` [EXTRACTED]
-- [[AuditChainEntry]] - `references` [EXTRACTED]
+- [[MCPAuditEntry]] - `references` [EXTRACTED]
+- [[MCPAuditTrail]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

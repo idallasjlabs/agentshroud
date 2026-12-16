@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "SSHProxy"
+community: "SSHResult"
 location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/SSHResult
 ---
 
 # .execute()
@@ -16,4 +16,4 @@ tags:
 - [[SSHProxy]] - `method` [EXTRACTED]
 - [[SSHResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/SSHResult

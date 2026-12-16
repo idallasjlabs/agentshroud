@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "code"
-community: "TestXMLLeakFilter"
+community: "run"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/run
 ---
 
 # .setup_method()
@@ -16,4 +16,4 @@ tags:
 - [[TestXMLLeakFilter]] - `method` [EXTRACTED]
 - [[XMLLeakFilter]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/code #graphify/EXTRACTED #community/run

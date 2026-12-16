@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "app"
-location: "L310"
+community: "test_forward_routing.py"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_forward_routingpy
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[_BlockedOutboundPipeline]] - `method` [EXTRACTED]
+- [[_PipelineCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_forward_routingpy
