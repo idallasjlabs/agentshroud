@@ -21,7 +21,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_6]]
+- 1 edge to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
 - [[dot-test_ollama_tools_unsupported_error_is_sanitized()]] - degree 4, connects to 3 communities

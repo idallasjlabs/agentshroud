@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-__aiter__()_1]] - `method` [EXTRACTED]
 - [[dot-__anext__()_1]] - `method` [EXTRACTED]
-- [[dot-__init__()_146]] - `method` [EXTRACTED]
-- [[dot-close()_16]] - `method` [EXTRACTED]
+- [[dot-__init__()_126]] - `method` [EXTRACTED]
+- [[dot-close()_15]] - `method` [EXTRACTED]
 - [[dot-send()_2]] - `method` [EXTRACTED]
 - [[dot-test_relay_with_trusted_origin()]] - `calls` [EXTRACTED]
 - [[dot-test_sec_websocket_protocol_token_authenticates()]] - `calls` [EXTRACTED]

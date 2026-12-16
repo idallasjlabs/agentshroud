@@ -10,8 +10,8 @@ members: 9
 ## Members
 - [[Alias for hermes v0.16.0's OpenAI client. POST chatcompletions (no v1…]] - rationale - gateway/tests/test_chat_completions_alias.py
 - [[Regression don't break the existing v1messages path.]] - rationale - gateway/tests/test_chat_completions_alias.py
-- [[client()_2]] - code - gateway/tests/test_chat_completions_alias.py
-- [[fixture_30]] - code
+- [[client()_1]] - code - gateway/tests/test_chat_completions_alias.py
+- [[fixture_24]] - code
 - [[test_chat_completions_alias.py]] - code - gateway/tests/test_chat_completions_alias.py
 - [[test_chat_completions_alias_passes_correct_path_to_proxy()]] - code - gateway/tests/test_chat_completions_alias.py
 - [[test_chat_completions_alias_routes_to_v1_path()]] - code - gateway/tests/test_chat_completions_alias.py
@@ -31,5 +31,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[client()_2]] - degree 4, connects to 2 communities
+- [[client()_1]] - degree 4, connects to 2 communities
 - [[test_chat_completions_alias.py]] - degree 7, connects to 1 community

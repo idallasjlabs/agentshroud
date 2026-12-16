@@ -157,7 +157,7 @@ members: 158
 - [[fake_send()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_send()_22]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_send()_23]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fixture_23]] - code
+- [[fixture_16]] - code
 - [[hello!' and 'hello' should both match.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello' (bare) in a group triggers '✅ @agentshroud_bot online' from openclaw.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello' in a group triggers '✅ @agentshroud_hermes_bot online' when processed as…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
@@ -175,10 +175,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_asyncio_3]]
+- 55 edges to [[_COMMUNITY_asyncio_5]]
 - 47 edges to [[_COMMUNITY__wrap_response]]
 - 22 edges to [[_COMMUNITY__make_update]]
-- 14 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 9 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 5 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 4 edges to [[_COMMUNITY_dot-test_unknown_user_always_gets_pending_or_rate_limit_notice]]
 - 4 edges to [[_COMMUNITY_AsyncMock]]
 - 3 edges to [[_COMMUNITY_RateLimiter]]
@@ -188,11 +189,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-_is_group_message]]
 - 1 edge to [[_COMMUNITY_dot-test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice]]
 - 1 edge to [[_COMMUNITY_dot-_normalize_command_token]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_TeamsConfig]]
 
 ## Top bridge nodes
-- [[test_telegram_proxy_inbound.py]] - degree 33, connects to 15 communities
+- [[test_telegram_proxy_inbound.py]] - degree 33, connects to 16 communities
 - [[dot-test_suspended_drop_notice_fires_again_after_cooldown()]] - degree 9, connects to 4 communities
 - [[dot-test_suspended_drop_notice_respects_cooldown()]] - degree 9, connects to 4 communities
 - [[dot-test_suspended_user_receives_drop_notice()]] - degree 9, connects to 4 communities

@@ -1,24 +1,25 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # test_delegation.py
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-test_cleanup_expired_removes_and_returns_count()]] - code - gateway/tests/test_delegation.py
-- [[dot-test_get_active_delegations_excludes_expired()]] - code - gateway/tests/test_delegation.py
-- [[dot-test_get_delegations_for_user()]] - code - gateway/tests/test_delegation.py
-- [[dot-test_no_active_delegations_initially()]] - code - gateway/tests/test_delegation.py
+- [[dot-test_is_delegated_returns_false_after_expiry()]] - code - gateway/tests/test_delegation.py
+- [[dot-test_is_delegated_returns_false_for_other_privilege()]] - code - gateway/tests/test_delegation.py
+- [[dot-test_is_delegated_returns_false_for_other_user()]] - code - gateway/tests/test_delegation.py
+- [[dot-test_is_delegated_returns_true_for_active()]] - code - gateway/tests/test_delegation.py
 - [[dot-test_redelegate_replaces_existing()]] - code - gateway/tests/test_delegation.py
-- [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
-- [[TestListAndCleanup]] - code - gateway/tests/test_delegation.py
+- [[dot-test_revoke_all_for_user()]] - code - gateway/tests/test_delegation.py
+- [[dot-test_revoke_removes_delegation()]] - code - gateway/tests/test_delegation.py
+- [[dot-test_revoke_returns_false_when_nothing_to_revoke()]] - code - gateway/tests/test_delegation.py
+- [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
 - [[TestRedelegation]] - code - gateway/tests/test_delegation.py
+- [[TestRevoke]] - code - gateway/tests/test_delegation.py
 - [[Tests for gatewaysecuritydelegation.py — V9-T1 Owner-away privilege…]] - rationale - gateway/tests/test_delegation.py
-- [[fixture_18]] - code
-- [[mgr()_1]] - code - gateway/tests/test_delegation.py
 - [[test_delegation.py]] - code - gateway/tests/test_delegation.py
 
 ## Live Query (requires Dataview plugin)
@@ -29,15 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_DelegationPrivilege]]
-- 2 edges to [[_COMMUNITY_DelegationManager]]
+- 4 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_Delegation]]
-- 2 edges to [[_COMMUNITY_TestAccessControl]]
+- 2 edges to [[_COMMUNITY_delegation.py]]
+- 1 edge to [[_COMMUNITY_DelegationManager]]
+- 1 edge to [[_COMMUNITY_TestAccessControl]]
 - 1 edge to [[_COMMUNITY_TestDelegateBasic]]
-- 1 edge to [[_COMMUNITY_TestRevoke]]
+- 1 edge to [[_COMMUNITY_TestListAndCleanup]]
+- 1 edge to [[_COMMUNITY_mgr]]
 
 ## Top bridge nodes
-- [[test_delegation.py]] - degree 14, connects to 6 communities
-- [[TestListAndCleanup]] - degree 6, connects to 1 community
-- [[mgr()_1]] - degree 4, connects to 1 community
+- [[test_delegation.py]] - degree 14, connects to 8 communities
+- [[TestIsDelegated]] - degree 6, connects to 1 community
+- [[TestRevoke]] - degree 5, connects to 1 community
 - [[TestRedelegation]] - degree 3, connects to 1 community

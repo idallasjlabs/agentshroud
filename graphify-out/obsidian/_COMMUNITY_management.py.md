@@ -9,7 +9,7 @@ members: 39
 
 ## Members
 - [[AgentShroud Management Dashboard routes. All manage routes require…]] - rationale - gateway/web/management.py
-- [[BaseModel_3]] - code
+- [[BaseModel_2]] - code
 - [[EgressAllowlistResponse]] - code - gateway/web/management.py
 - [[EgressAllowlistUpdate]] - code - gateway/web/management.py
 - [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
@@ -59,10 +59,10 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_EgressFilter]]
 - 4 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 4 edges to [[_COMMUNITY_KeyRotationManager]]
-- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY__engine]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_BotConfig]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes

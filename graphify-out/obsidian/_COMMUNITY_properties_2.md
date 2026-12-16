@@ -17,11 +17,11 @@ members: 14
 - [[redirect_uris]] - code - config/inbound-edge/schema.json
 - [[required_5]] - code - config/inbound-edge/schema.json
 - [[static_bearer]] - code - config/inbound-edge/schema.json
-- [[type_28]] - code - config/inbound-edge/schema.json
 - [[type_29]] - code - config/inbound-edge/schema.json
 - [[type_30]] - code - config/inbound-edge/schema.json
 - [[type_31]] - code - config/inbound-edge/schema.json
 - [[type_32]] - code - config/inbound-edge/schema.json
+- [[type_33]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

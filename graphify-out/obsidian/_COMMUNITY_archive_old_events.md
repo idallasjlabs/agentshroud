@@ -40,11 +40,11 @@ members: 43
 - [[archive_old_events()]] - code - gateway/security/audit_archive.py
 - [[audit.db uses SQLite's default DELETE journal mode, which requires an exclusive…]] - rationale - gateway/tests/test_audit_archive.py
 - [[audit_archive.py]] - code - gateway/security/audit_archive.py
-- [[datetime_2]] - code
+- [[datetime_1]] - code
 - [[events list of (event_id, timestamp, prev_hash, entry_hash).]] - rationale - gateway/tests/test_audit_archive.py
 - [[execute()]] - code - gateway/tests/test_audit_archive.py
 - [[failing_vacuum_connect()]] - code - gateway/tests/test_audit_archive.py
-- [[fixture_35]] - code
+- [[fixture_29]] - code
 - [[hold_write_lock()]] - code - gateway/tests/test_audit_archive.py
 - [[n_noisy events of (egress_filter, INFO); n_denies of (egress_filter, HIGH);…]] - rationale - gateway/tests/test_audit_archive.py
 - [[now()]] - code - gateway/tests/test_audit_archive.py

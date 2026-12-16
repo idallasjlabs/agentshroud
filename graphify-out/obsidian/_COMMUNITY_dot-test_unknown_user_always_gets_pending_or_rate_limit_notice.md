@@ -32,7 +32,7 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY__wrap_response]]
 - 4 edges to [[_COMMUNITY_dot-_make_proxy]]
 - 3 edges to [[_COMMUNITY__make_update]]
-- 3 edges to [[_COMMUNITY_asyncio_3]]
+- 3 edges to [[_COMMUNITY_asyncio_5]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_fake_owner_notice]]
 

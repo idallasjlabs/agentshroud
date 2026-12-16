@@ -12,8 +12,8 @@ members: 11
 - [[Schema-driven contract fuzzing for the ingestdata-plane API (SCRUM-76).…]] - rationale - gateway/tests/test_api_contract_fuzz.py
 - [[_deep_nest()]] - code - gateway/tests/test_api_contract_fuzz.py
 - [[_fuzzable_endpoints()]] - code - gateway/tests/test_api_contract_fuzz.py
-- [[client()_1]] - code - gateway/tests/test_api_contract_fuzz.py
-- [[fixture_20]] - code
+- [[client()]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[fixture_14]] - code
 - [[parametrize_3]] - code
 - [[test_api_contract_fuzz.py]] - code - gateway/tests/test_api_contract_fuzz.py
 - [[test_destructive_routes_are_excluded()]] - code - gateway/tests/test_api_contract_fuzz.py
@@ -31,4 +31,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
-- [[client()_1]] - degree 3, connects to 1 community
+- [[client()]] - degree 3, connects to 1 community

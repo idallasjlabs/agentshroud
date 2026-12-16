@@ -46,10 +46,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY__make_sanitizer]]
-- 9 edges to [[_COMMUNITY_asyncio_6]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 9 edges to [[_COMMUNITY_asyncio_7]]
+- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_BlockingPipeline]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_TestOutboundScanUnification]]
 
 ## Top bridge nodes

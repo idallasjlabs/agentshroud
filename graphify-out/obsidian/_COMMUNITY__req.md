@@ -52,7 +52,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY__FakeRBAC]]
 - 7 edges to [[_COMMUNITY_test_middleware_coverage.py]]
-- 3 edges to [[_COMMUNITY_TestMultiTurnTracker_1]]
+- 3 edges to [[_COMMUNITY_TestMultiTurnTracker]]
 - 2 edges to [[_COMMUNITY_TestCrossSessionAccess]]
 - 2 edges to [[_COMMUNITY_TestMetadataGuard]]
 - 1 edge to [[_COMMUNITY__tool_req]]

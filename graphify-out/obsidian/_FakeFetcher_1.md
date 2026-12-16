@@ -12,8 +12,8 @@ tags:
 # _FakeFetcher
 
 ## Connections
-- [[dot-__call__()_11]] - `method` [EXTRACTED]
-- [[dot-__init__()_157]] - `method` [EXTRACTED]
+- [[dot-__call__()_10]] - `method` [EXTRACTED]
+- [[dot-__init__()_137]] - `method` [EXTRACTED]
 - [[FetchOutcome]] - `uses` [INFERRED]
 - [[_inject_fetcher()]] - `calls` [EXTRACTED]
 - [[test_intel_endpoint.py]] - `contains` [EXTRACTED]

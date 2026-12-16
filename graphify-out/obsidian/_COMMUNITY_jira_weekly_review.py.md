@@ -38,7 +38,7 @@ members: 31
 - [[jira_weekly_review.py]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 - [[post_comment()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 - [[resolve_cloud_id()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[run()_2]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[run()_3]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 
 ## Live Query (requires Dataview plugin)
 

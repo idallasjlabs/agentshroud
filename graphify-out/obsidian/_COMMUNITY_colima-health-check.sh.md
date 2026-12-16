@@ -8,7 +8,7 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[PATH_2]] - code - docker/scripts/colima-health-check.sh
+- [[PATH_3]] - code - docker/scripts/colima-health-check.sh
 - [[_bounded()]] - code - docker/scripts/colima-health-check.sh
 - [[_colima_vm_flags()]] - code - docker/scripts/colima-health-check.sh
 - [[_dead_dns_servers()]] - code - docker/scripts/colima-health-check.sh

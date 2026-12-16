@@ -12,8 +12,8 @@ tags:
 # _StubAuditStore
 
 ## Connections
-- [[dot-__init__()_163]] - `method` [EXTRACTED]
-- [[dot-log_event()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_143]] - `method` [EXTRACTED]
+- [[dot-log_event()_1]] - `method` [EXTRACTED]
 - [[_Event]] - `contains` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 - [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - `calls` [EXTRACTED]

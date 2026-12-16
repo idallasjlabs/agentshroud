@@ -1,21 +1,20 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # _run_asgi
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[dot-__aiter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-__anext__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-__init__()_146]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-close()_16]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[dot-__init__()_126]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[dot-close()_15]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-send()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_authorized_request_proxied_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_generic_exception_and_failing_close_swallowed()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_lifespan_startup_shutdown()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_relay_with_trusted_origin()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_sec_websocket_protocol_token_authenticates()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[dot-test_skip_basic_auth_bypasses_gate()]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -27,7 +26,6 @@ members: 31
 - [[Drive the canvas ASGI app with scripted receive events; collect sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
 - [[Fake upstream WebSocket yields scripted messages, records sends.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
 - [[TestCanvasHTTP]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasLifespan]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[TestCanvasWebSocket]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[_FakeUpstreamWS]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[_http_scope()]] - code - gateway/tests/test_dns_canvas_coverage.py
@@ -37,8 +35,8 @@ members: 31
 - [[failing_connect()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[receive()]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[receive()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[send()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
 - [[send()_3]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[send()_4]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 

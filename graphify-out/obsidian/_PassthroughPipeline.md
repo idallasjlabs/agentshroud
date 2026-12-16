@@ -12,7 +12,7 @@ tags:
 # _PassthroughPipeline
 
 ## Connections
-- [[dot-__init__()_229]] - `method` [EXTRACTED]
+- [[dot-__init__()_228]] - `method` [EXTRACTED]
 - [[dot-process_inbound()_9]] - `method` [EXTRACTED]
 - [[dot-process_outbound()_6]] - `method` [EXTRACTED]
 - [[Mock pipeline whose process_outbound returns the window text unchanged —…]] - `rationale_for` [EXTRACTED]

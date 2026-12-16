@@ -1,26 +1,20 @@
 ---
 type: community
-members: 21
+members: 15
 ---
 
 # browser-extension/manifest.json
 
-**Members:** 21 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[128]] - code - browser-extension/manifest.json
 - [[48]] - code - browser-extension/manifest.json
-- [[action_1]] - code - browser-extension/manifest.json
 - [[background]] - code - browser-extension/manifest.json
 - [[browser-extensionmanifest.json]] - code - browser-extension/manifest.json
-- [[browser_specific_settings]] - code - browser-extension/manifest.json
-- [[default_popup]] - code - browser-extension/manifest.json
-- [[default_title]] - code - browser-extension/manifest.json
 - [[description_10]] - code - browser-extension/manifest.json
-- [[gecko]] - code - browser-extension/manifest.json
 - [[host_permissions]] - code - browser-extension/manifest.json
 - [[icons]] - code - browser-extension/manifest.json
-- [[id]] - code - browser-extension/manifest.json
 - [[manifest_version]] - code - browser-extension/manifest.json
 - [[name_4]] - code - browser-extension/manifest.json
 - [[open_in_tab]] - code - browser-extension/manifest.json
@@ -38,7 +32,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_action]]
+- 1 edge to [[_COMMUNITY_browser_specific_settings]]
 - 1 edge to [[_COMMUNITY_background.js]]
 
 ## Top bridge nodes
-- [[browser-extensionmanifest.json]] - degree 12, connects to 1 community
+- [[browser-extensionmanifest.json]] - degree 12, connects to 3 communities

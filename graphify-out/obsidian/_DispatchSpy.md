@@ -12,8 +12,8 @@ tags:
 # _DispatchSpy
 
 ## Connections
-- [[dot-__call__()_15]] - `method` [EXTRACTED]
-- [[dot-__init__()_221]] - `method` [EXTRACTED]
+- [[dot-__call__()_14]] - `method` [EXTRACTED]
+- [[dot-__init__()_211]] - `method` [EXTRACTED]
 - [[dot-test_alert_ids_stable_per_job_episode()]] - `calls` [EXTRACTED]
 - [[dot-test_first_sight_failing_alerts_once()]] - `calls` [EXTRACTED]
 - [[dot-test_flood_capped_with_aggregate_alert()]] - `calls` [EXTRACTED]

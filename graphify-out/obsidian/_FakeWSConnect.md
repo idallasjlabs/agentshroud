@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-__aenter__()_6]] - `method` [EXTRACTED]
 - [[dot-__aexit__()_6]] - `method` [EXTRACTED]
-- [[dot-__init__()_202]] - `method` [EXTRACTED]
+- [[dot-__init__()_231]] - `method` [EXTRACTED]
 - [[dot-test_sec_websocket_protocol_token_authenticates()]] - `calls` [EXTRACTED]
 - [[dot-test_token_query_param_authenticates_ws()]] - `calls` [EXTRACTED]
 - [[Async context manager mimicking websockets.connect().]] - `rationale_for` [EXTRACTED]

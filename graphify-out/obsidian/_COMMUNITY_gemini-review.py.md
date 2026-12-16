@@ -13,7 +13,7 @@ members: 8
 - [[PATH_18]] - code - scripts/peer-review.sh
 - [[call_gemini()]] - code - scripts/gemini-review.py
 - [[gemini-review.py]] - code - scripts/gemini-review.py
-- [[main()_14]] - code - scripts/gemini-review.py
+- [[main()_15]] - code - scripts/gemini-review.py
 - [[peer-review.sh]] - code - scripts/peer-review.sh
 - [[peer-review.sh script]] - code - scripts/peer-review.sh
 

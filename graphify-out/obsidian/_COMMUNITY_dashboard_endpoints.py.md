@@ -8,7 +8,7 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[dot-__init__()_171]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-__init__()_166]] - code - gateway/web/dashboard_endpoints.py
 - [[dot-push()_3]] - code - gateway/web/dashboard_endpoints.py
 - [[Alert]] - code - gateway/web/dashboard_endpoints.py
 - [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
@@ -23,7 +23,7 @@ members: 20
 - [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
 - [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
 - [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
-- [[get_7]] - code
+- [[get_6]] - code
 - [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
 - [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
@@ -42,11 +42,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_BufferHandler]]
 - 1 edge to [[_COMMUNITY_dot-_handle]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY__engine]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
 - 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
 - [[dashboard_endpoints.py]] - degree 18, connects to 9 communities

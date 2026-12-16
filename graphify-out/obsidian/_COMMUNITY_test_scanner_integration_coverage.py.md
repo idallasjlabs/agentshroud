@@ -38,7 +38,7 @@ members: 35
 - [[TestSocketAndPidProbes]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestTrivySummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[fake_path()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fixture_69]] - code
+- [[fixture_65]] - code
 - [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[test_scanner_integration_coverage.py]] - code - gateway/tests/test_scanner_integration_coverage.py

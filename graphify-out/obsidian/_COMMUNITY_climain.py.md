@@ -11,7 +11,7 @@ members: 64
 - [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
 - [[Add a user to a group.]] - rationale - gateway/cli/main.py
 - [[Aggregate health report.]] - rationale - gateway/cli/main.py
-- [[Any_79]] - code
+- [[Any_78]] - code
 - [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
 - [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
 - [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
@@ -45,7 +45,7 @@ members: 64
 - [[climain.py]] - code - gateway/cli/main.py
 - [[command_6]] - code
 - [[deny()_3]] - code - gateway/cli/main.py
-- [[edge()_2]] - code - gateway/cli/main.py
+- [[edge()_1]] - code - gateway/cli/main.py
 - [[edge_enroll()]] - code - gateway/cli/main.py
 - [[edge_kill()]] - code - gateway/cli/main.py
 - [[edge_status()]] - code - gateway/cli/main.py

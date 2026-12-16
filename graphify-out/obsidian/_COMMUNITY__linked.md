@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # _linked
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[dot-denials()]] - code - gateway/tests/test_edge_oauth.py
@@ -15,6 +15,7 @@ members: 34
 - [[dot-test_consent_view_shows_vendor_not_client_supplied_text()]] - code - gateway/tests/test_edge_oauth.py
 - [[dot-test_dcr_off_in_profile()]] - code - gateway/tests/test_edge_oauth.py
 - [[dot-test_disabled_vendor_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[dot-test_expires_in_is_the_issued_lifetime_even_when_the_clock_ticks()]] - code - gateway/tests/test_edge_oauth.py
 - [[dot-test_failing_hook_never_breaks_the_refusal()]] - code - gateway/tests/test_edge_oauth.py
 - [[dot-test_foreign_resource_rejected()]] - code - gateway/tests/test_edge_oauth.py
 - [[dot-test_full_flow_issues_working_tokens()]] - code - gateway/tests/test_edge_oauth.py
@@ -39,8 +40,9 @@ members: 34
 - [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
 - [[_linked()]] - code - gateway/tests/test_edge_oauth.py
 - [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
-- [[boom()_13]] - code - gateway/tests/test_edge_oauth.py
-- [[fixture_83]] - code
+- [[_profile()]] - code - gateway/tests/test_edge_oauth.py
+- [[boom()_3]] - code - gateway/tests/test_edge_oauth.py
+- [[fixture_36]] - code
 - [[hook()]] - code - gateway/tests/test_edge_oauth.py
 
 ## Live Query (requires Dataview plugin)
@@ -51,11 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_EdgeStore]]
+- 10 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 4 edges to [[_COMMUNITY_EdgeOAuthService]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
 
 ## Top bridge nodes
-- [[_linked()]] - degree 15, connects to 1 community
-- [[_client_info()]] - degree 11, connects to 1 community
-- [[TestKilledAuthIsAuditedAndRecoverable]] - degree 10, connects to 1 community
-- [[TestAuthorizeAndConsent]] - degree 8, connects to 1 community
-- [[TestRegistration]] - degree 8, connects to 1 community
+- [[TestKilledAuthIsAuditedAndRecoverable]] - degree 10, connects to 2 communities
+- [[TestAuthorizeAndConsent]] - degree 9, connects to 2 communities
+- [[TestRegistration]] - degree 8, connects to 2 communities
+- [[TestRefreshAndRevoke]] - degree 6, connects to 2 communities
+- [[_profile()]] - degree 5, connects to 2 communities

@@ -8,8 +8,8 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[dot-__call__()_11]] - code - gateway/tests/test_intel_endpoint.py
-- [[dot-__init__()_157]] - code - gateway/tests/test_intel_endpoint.py
+- [[dot-__call__()_10]] - code - gateway/tests/test_intel_endpoint.py
+- [[dot-__init__()_137]] - code - gateway/tests/test_intel_endpoint.py
 - [[dot-ok()]] - code - gateway/security/citation_verifier.py
 - [[dot-test_all_unverified_yields_empty_report()]] - code - gateway/tests/test_intel_endpoint.py
 - [[dot-test_keeps_verified_drops_unverified()]] - code - gateway/tests/test_intel_endpoint.py
@@ -32,8 +32,8 @@ members: 27
 - [[_FakeFetcher_1]] - code - gateway/tests/test_intel_endpoint.py
 - [[_draft()]] - code - gateway/tests/test_intel_endpoint.py
 - [[_inject_fetcher()]] - code - gateway/tests/test_intel_endpoint.py
-- [[client()_12]] - code - gateway/tests/test_intel_endpoint.py
-- [[fixture_92]] - code
+- [[client()_13]] - code - gateway/tests/test_intel_endpoint.py
+- [[fixture_90]] - code
 - [[test_intel_endpoint.py]] - code - gateway/tests/test_intel_endpoint.py
 
 ## Live Query (requires Dataview plugin)
@@ -48,8 +48,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_make_httpx_fetcher]]
 - 2 edges to [[_COMMUNITY_CompetitiveIntelReport]]
 - 1 edge to [[_COMMUNITY_dot-verify_entry]]
-- 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
 - 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes

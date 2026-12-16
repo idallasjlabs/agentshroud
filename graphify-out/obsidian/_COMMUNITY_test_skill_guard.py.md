@@ -28,7 +28,7 @@ members: 35
 - [[dot-test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
 - [[CompletedProcess_4]] - code
 - [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_34]] - code
+- [[Path_30]] - code
 - [[TestClient_1]] - code
 - [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
 - [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
@@ -38,9 +38,9 @@ members: 35
 - [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
 - [[_run_scan_cli()]] - code - gateway/tests/test_skill_guard.py
 - [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[boom()_3]] - code - gateway/tests/test_skill_guard.py
 - [[boom()_4]] - code - gateway/tests/test_skill_guard.py
-- [[fixture_70]] - code
+- [[boom()_5]] - code - gateway/tests/test_skill_guard.py
+- [[fixture_67]] - code
 - [[guard()_2]] - code - gateway/tests/test_skill_guard.py
 - [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
 
@@ -52,10 +52,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_SkillGuard]]
-- 6 edges to [[_COMMUNITY_ScanResult]]
-- 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 14 edges to [[_COMMUNITY_SkillGuard]]
+- 5 edges to [[_COMMUNITY_ScanResult]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
 - 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes

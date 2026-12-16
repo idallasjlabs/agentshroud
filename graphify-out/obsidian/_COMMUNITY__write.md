@@ -1,17 +1,19 @@
 ---
 type: community
-members: 38
+members: 40
 ---
 
 # _write
 
-**Members:** 38 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[dot-test_claude_duet_allows_both_claude_callbacks()]] - code - gateway/tests/test_edge_profiles.py
+- [[dot-test_claude_duet_lists_the_vault_tools_and_stays_disabled()]] - code - gateway/tests/test_edge_profiles.py
 - [[dot-test_claude_profile_covers_every_claude_surface()]] - code - gateway/tests/test_edge_profiles.py
 - [[dot-test_connection_support_and_docs_are_exposed()]] - code - gateway/tests/test_edge_profiles.py
 - [[dot-test_connection_types_of_shipped_vendors()]] - code - gateway/tests/test_edge_profiles.py
+- [[dot-test_daily_vault_writes_defaults_to_zero()]] - code - gateway/tests/test_edge_profiles.py
 - [[dot-test_delegate_is_write_everywhere()]] - code - gateway/tests/test_edge_profiles.py
 - [[dot-test_duplicate_vendor_refuses()]] - code - gateway/tests/test_edge_profiles.py
 - [[dot-test_env_cannot_enable_an_unimplemented_chat_bridge()]] - code - gateway/tests/test_edge_profiles.py
@@ -43,8 +45,8 @@ members: 38
 - [[_no_enable_env()]] - code - gateway/tests/test_edge_profiles.py
 - [[_variant()]] - code - gateway/tests/test_edge_profiles.py
 - [[_write()]] - code - gateway/tests/test_edge_profiles.py
-- [[fixture_53]] - code
-- [[parametrize_15]] - code
+- [[fixture_46]] - code
+- [[parametrize_12]] - code
 - [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
 
 ## Live Query (requires Dataview plugin)
@@ -55,8 +57,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 3 edges to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
 
 ## Top bridge nodes
 - [[test_edge_profiles.py]] - degree 11, connects to 2 communities

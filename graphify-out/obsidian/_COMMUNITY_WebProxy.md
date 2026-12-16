@@ -1,15 +1,16 @@
 ---
 type: community
-members: 105
+members: 99
 ---
 
 # WebProxy
 
-**Members:** 105 nodes
+**Members:** 99 nodes
 
 ## Members
-- [[dot-__init__()_230]] - code - gateway/proxy/http_proxy.py
-- [[dot-__init__()_231]] - code - gateway/proxy/web_proxy.py
+- [[NOTE api.telegram.org is intentionally NOT listed here. The bot is]] - rationale - gateway/proxy/http_proxy.py
+- [[dot-__init__()_229]] - code - gateway/proxy/http_proxy.py
+- [[dot-__init__()_230]] - code - gateway/proxy/web_proxy.py
 - [[dot-allowlist_config()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-check()_6]] - code - gateway/proxy/web_proxy.py
@@ -18,13 +19,10 @@ members: 105
 - [[dot-is_domain_denied()]] - code - gateway/proxy/web_config.py
 - [[dot-reset()_2]] - code - gateway/proxy/web_proxy.py
 - [[dot-test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_case_insensitive()_3]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_clean_comment_not_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_custom_denylist()_1]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
@@ -40,23 +38,18 @@ members: 105
 - [[dot-test_get_domain_settings_custom()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_get_domain_settings_default()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_github_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_injection_in_hidden_div()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_injection_in_html_comment()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_injection_in_invisible_text()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_injection_in_meta_tag()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_passthrough_adds_header()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_passthrough_allows_everything()_1]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_passthrough_mode_default_off()]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_passthrough_skips_content_scan()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_rate_limiter_reset()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_response_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_single_zwc_not_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
@@ -68,7 +61,6 @@ members: 105
 - [[dot-test_wildcard_matches_root_domain()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_wildcard_matches_subdomain()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_zero_width_chars_detected()]] - code - gateway/tests/test_web_proxy.py
 - [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse…]] - rationale - gateway/tests/test_http_proxy.py
 - [[Check if a domain is on the allowlist (used when mode == 'allowlist'). Supports…]] - rationale - gateway/proxy/web_config.py
 - [[Check if a domain is on the denylist.]] - rationale - gateway/proxy/web_config.py
@@ -77,26 +69,25 @@ members: 105
 - [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
 - [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
 - [[DomainSettings]] - code - gateway/proxy/web_config.py
+- [[Enum_42]] - code
 - [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
+- [[HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…]] - rationale - gateway/proxy/http_proxy.py
 - [[HTTP web traffic proxy for OpenClaw. Intercepts all outbound web requests, runs…]] - rationale - gateway/proxy/web_proxy.py
 - [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
-- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
+- [[ProxyAction]] - code - gateway/proxy/web_proxy.py
 - [[RateLimiter_1]] - code - gateway/proxy/web_proxy.py
 - [[Simple in-memory per-domain rate limiter using sliding window.]] - rationale - gateway/proxy/web_proxy.py
-- [[Single zero-width chars are normal (e.g., word joiners).]] - rationale - gateway/tests/test_web_proxy.py
 - [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
-- [[TestAuditChain_1]] - code - gateway/tests/test_web_proxy.py
 - [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
 - [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
 - [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
 - [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
-- [[TestHiddenContent]] - code - gateway/tests/test_web_proxy.py
 - [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
+- [[TestPassthroughMode_1]] - code - gateway/tests/test_web_proxy.py
 - [[TestRateLimiting_3]] - code - gateway/tests/test_web_proxy.py
 - [[TestResponseSizeLimits]] - code - gateway/tests/test_web_proxy.py
 - [[TestStats_1]] - code - gateway/tests/test_web_proxy.py
 - [[TestWebProxyConfig]] - code - gateway/tests/test_web_proxy.py
-- [[TestZeroWidthAttacks]] - code - gateway/tests/test_web_proxy.py
 - [[Tests for Web Proxy — comprehensive security tests. Covers URL…]] - rationale - gateway/tests/test_web_proxy.py
 - [[Unit tests for WebProxyConfig.is_domain_allowed().]] - rationale - gateway/tests/test_web_proxy.py
 - [[Verify hc-ping.com (Healthchecks.io) is on the egress allowlist. Without this…]] - rationale - gateway/tests/test_heartbeat_egress.py
@@ -105,14 +96,17 @@ members: 105
 - [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
 - [[config()_4]] - code - gateway/tests/test_web_proxy.py
 - [[fixture_142]] - code
+- [[http_proxy.py_2]] - code - gateway/proxy/http_proxy.py
 - [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
 - [[proxy()_3]] - code - gateway/tests/test_web_proxy.py
+- [[str_25]] - code
 - [[test_hc_ping_allowed()]] - code - gateway/tests/test_heartbeat_egress.py
 - [[test_hc_ping_subdomain_not_blocked()]] - code - gateway/tests/test_heartbeat_egress.py
 - [[test_heartbeat_egress.py]] - code - gateway/tests/test_heartbeat_egress.py
 - [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
 - [[web_config.py_2]] - code - gateway/proxy/web_config.py
+- [[web_proxy.py_2]] - code - gateway/proxy/web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -122,25 +116,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_test_http_proxy.py]]
-- 15 edges to [[_COMMUNITY_web_proxy.py]]
-- 8 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 7 edges to [[_COMMUNITY_TestWebProxySecurityIntegration]]
-- 4 edges to [[_COMMUNITY_EgressFilter]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_TestSSRFBlocking]]
-- 2 edges to [[_COMMUNITY_AuditChain]]
-- 2 edges to [[_COMMUNITY_dot-__init__]]
+- 22 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 9 edges to [[_COMMUNITY_EgressEvent]]
+- 8 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 7 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
+- 6 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_TestWebProxySecurityIntegration]]
+- 5 edges to [[_COMMUNITY_EgressFilter]]
+- 5 edges to [[_COMMUNITY_WebProxyResult]]
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
+- 3 edges to [[_COMMUNITY_URLAnalyzer]]
+- 3 edges to [[_COMMUNITY_TestAuditChain]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
+- 3 edges to [[_COMMUNITY_WebContentScanner]]
+- 3 edges to [[_COMMUNITY_NetworkValidator]]
+- 3 edges to [[_COMMUNITY_middleware.py]]
 - 2 edges to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
-- 1 edge to [[_COMMUNITY_URLAnalyzer]]
-- 1 edge to [[_COMMUNITY_WebContentScanner]]
-- 1 edge to [[_COMMUNITY_BrowserSecurityGuard]]
-- 1 edge to [[_COMMUNITY_NetworkValidator]]
+- 1 edge to [[_COMMUNITY_TestPromptInjectionDetection]]
+- 1 edge to [[_COMMUNITY_TestPIIDetection]]
+- 1 edge to [[_COMMUNITY_TestSSRFBlocking]]
+- 1 edge to [[_COMMUNITY_TestHiddenContent]]
+- 1 edge to [[_COMMUNITY_TestZeroWidthAttacks]]
+- 1 edge to [[_COMMUNITY_parse_clamscan_output]]
 
 ## Top bridge nodes
-- [[WebProxy]] - degree 51, connects to 13 communities
-- [[WebProxyConfig]] - degree 49, connects to 6 communities
-- [[web_config.py_2]] - degree 9, connects to 5 communities
-- [[test_web_proxy.py]] - degree 31, connects to 4 communities
-- [[dot-__init__()_230]] - degree 4, connects to 2 communities
+- [[WebProxy]] - degree 51, connects to 14 communities
+- [[web_proxy.py_2]] - degree 30, connects to 11 communities
+- [[test_web_proxy.py]] - degree 31, connects to 7 communities
+- [[WebProxyConfig]] - degree 49, connects to 5 communities
+- [[http_proxy.py_2]] - degree 16, connects to 5 communities

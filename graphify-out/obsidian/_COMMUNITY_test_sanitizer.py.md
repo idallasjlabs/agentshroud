@@ -8,9 +8,9 @@ members: 47
 **Members:** 47 nodes
 
 ## Members
-- [[dot-__init__()_23]] - code - gateway/tests/test_sanitizer.py
-- [[dot-__init__()_24]] - code - gateway/tests/test_sanitizer.py
-- [[dot-analyze()_2]] - code - gateway/tests/test_sanitizer.py
+- [[dot-__init__()_26]] - code - gateway/tests/test_sanitizer.py
+- [[dot-__init__()_27]] - code - gateway/tests/test_sanitizer.py
+- [[dot-analyze()_1]] - code - gateway/tests/test_sanitizer.py
 - [[dot-anonymize()]] - code - gateway/tests/test_sanitizer.py
 - [[Bare 10-digit Telegram UID must pass through unchanged — no PHONE_NUMBER.]] - rationale - gateway/tests/test_sanitizer.py
 - [[Phone number with separator must still be redacted.]] - rationale - gateway/tests/test_sanitizer.py
@@ -29,8 +29,8 @@ members: 47
 - [[_FakeRecognizerResult_1]] - code - gateway/tests/test_sanitizer.py
 - [[_presidio_sanitizer()]] - code - gateway/tests/test_sanitizer.py
 - [[_regex_sanitizer()]] - code - gateway/tests/test_sanitizer.py
-- [[asyncio_15]] - code
-- [[parametrize_5]] - code
+- [[asyncio_14]] - code
+- [[parametrize_4]] - code
 - [[test_block_action_blocks_and_withholds_pii()]] - code - gateway/tests/test_sanitizer.py
 - [[test_block_action_clean_content_passes_unchanged()]] - code - gateway/tests/test_sanitizer.py
 - [[test_credit_card_detection()]] - code - gateway/tests/test_sanitizer.py
@@ -64,7 +64,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 8 edges to [[_COMMUNITY_PIIConfig]]
 
 ## Top bridge nodes
 - [[test_sanitizer.py]] - degree 31, connects to 1 community

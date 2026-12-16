@@ -22,7 +22,7 @@ members: 15
 - [[TestSerialization_2]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_exec_registry()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 - [[_sync()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[parametrize_34]] - code
+- [[parametrize_35]] - code
 
 ## Live Query (requires Dataview plugin)
 

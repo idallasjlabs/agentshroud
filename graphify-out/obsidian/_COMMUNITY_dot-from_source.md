@@ -1,11 +1,11 @@
 ---
 type: community
-members: 56
+members: 58
 ---
 
 # .from_source
 
-**Members:** 56 nodes
+**Members:** 58 nodes
 
 ## Members
 - [[dot-from_source()]] - code - gateway/skills/manifest.py
@@ -34,6 +34,7 @@ members: 56
 - [[dot-test_plan_maps_canonical_to_each_bot_destination()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_planned_action_is_immutable()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_real_deploy_returns_actions_too()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[dot-test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_returns_all_drifted_items()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_serialise_contains_version_and_timestamp()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-to_dict()_14]] - code - gateway/skills/manifest.py
@@ -45,6 +46,7 @@ members: 56
 - [[In-memory representation of the skillsagentsMCP manifest.]] - rationale - gateway/skills/manifest.py
 - [[One unit of work in a deploy plan (canonical entry - per-bot path). ``action``…]] - rationale - gateway/skills/manifest.py
 - [[Path_78]] - code
+- [[Path_79]] - code
 - [[PlannedAction]] - code - gateway/skills/manifest.py
 - [[Return names of entries that are missing or hash-mismatched in dest. Returns…]] - rationale - gateway/skills/manifest.py
 - [[Skills manifest — build, deploy, and validate the canonical skillsagentsMCP…]] - rationale - gateway/skills/manifest.py
@@ -73,17 +75,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_ManifestEntry]]
-- 7 edges to [[_COMMUNITY_TestSkillsReloadEndpoint]]
+- 11 edges to [[_COMMUNITY_ManifestEntry]]
+- 5 edges to [[_COMMUNITY_TestSkillsReloadEndpoint]]
 - 3 edges to [[_COMMUNITY_ScanResult]]
 - 3 edges to [[_COMMUNITY_api.py]]
 - 3 edges to [[_COMMUNITY__skills_reload_impl]]
-- 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
 
 ## Top bridge nodes
 - [[SkillsManifest]] - degree 20, connects to 5 communities
 - [[test_skills_manifest_sync.py]] - degree 20, connects to 5 communities
-- [[dot-from_source()]] - degree 33, connects to 4 communities
-- [[deploy_manifest()]] - degree 24, connects to 4 communities
-- [[Path_78]] - degree 33, connects to 2 communities
+- [[dot-from_source()]] - degree 33, connects to 3 communities
+- [[Path_79]] - degree 33, connects to 2 communities
+- [[deploy_manifest()]] - degree 24, connects to 2 communities

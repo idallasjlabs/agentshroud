@@ -29,7 +29,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY__wrap_response]]
 - 6 edges to [[_COMMUNITY__make_update]]
-- 3 edges to [[_COMMUNITY_asyncio_3]]
+- 3 edges to [[_COMMUNITY_asyncio_5]]
 
 ## Top bridge nodes
 - [[dot-test_proxy_request_returns_ack_only_updates_when_all_dropped()]] - degree 8, connects to 3 communities

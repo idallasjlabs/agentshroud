@@ -19,7 +19,7 @@ members: 13
 - [[Verify each module listed in README has actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[Verify test count claims in READMEdocs are reasonable.]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[We should have at least 350 tests (README says 351+).]] - rationale - gateway/tests/test_docs_accuracy.py
-- [[parametrize_37]] - code
+- [[parametrize_34]] - code
 - [[test_docs_accuracy.py]] - code - gateway/tests/test_docs_accuracy.py
 
 ## Live Query (requires Dataview plugin)
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_TestContributingMdAccuracy]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_SecurityPipeline]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 

@@ -8,7 +8,7 @@ members: 185
 **Members:** 185 nodes
 
 ## Members
-- [[dot-__init__()_159]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-__init__()_139]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-is_owner()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_blocked_command_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_blocked_command_uppercase_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -136,7 +136,7 @@ members: 185
 - [[Overly long URLs should be rejected from preflight approval path.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Owner URL messages should queue interactive preflight approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Pairingaccess bootstrap probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[PassthroughPipeline]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[PassthroughPipeline_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[Pipeline that allows everything.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Plugintool auto-discovery inventory prompts should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Pronoun-style internal file content requests should still be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
@@ -203,7 +203,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 332 edges to [[_COMMUNITY__make_update]]
-- 115 edges to [[_COMMUNITY_asyncio_3]]
+- 115 edges to [[_COMMUNITY_asyncio_5]]
 - 60 edges to [[_COMMUNITY_fake_owner_notice]]
 - 47 edges to [[_COMMUNITY_dot-_make_proxy]]
 - 30 edges to [[_COMMUNITY_dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval]]
@@ -215,13 +215,13 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_dot-test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice]]
 - 3 edges to [[_COMMUNITY_dot-test_non_owner_activity_is_tracked_for_unknown_user]]
 - 3 edges to [[_COMMUNITY_dot-test_owner_activity_is_tracked_with_flag]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 1 edge to [[_COMMUNITY_dot-test_egress_callback_applies_queue_decision]]
 - 1 edge to [[_COMMUNITY_dot-test_egress_callback_non_dict_result_is_handled]]
 
 ## Top bridge nodes
 - [[FakeRBAC_1]] - degree 220, connects to 15 communities
 - [[_wrap_response()]] - degree 237, connects to 13 communities
-- [[PassthroughPipeline]] - degree 207, connects to 12 communities
+- [[PassthroughPipeline_1]] - degree 207, connects to 12 communities
 - [[dot-test_egress_callback_from_collaborator_is_rejected()]] - degree 8, connects to 2 communities
 - [[dot-test_non_owner_bare_domain_triggers_egress_preflight_approval()]] - degree 8, connects to 2 communities

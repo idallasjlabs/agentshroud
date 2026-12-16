@@ -19,7 +19,7 @@ members: 21
 - [[dot-test_returns_none_when_all_files_empty()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_skips_empty_files_returns_next_valid()]] - code - gateway/tests/test_scanner_integration.py
 - [[Load the most recent JSON report file from a directory. Args directory…]] - rationale - gateway/security/scanner_integration.py
-- [[Path_66]] - code
+- [[Path_64]] - code
 - [[Return True if the most recent report file was written within max_age_hours.]] - rationale - gateway/security/scanner_integration.py
 - [[Return latest Trivy scan summary from saved reports. When Trivy is installed…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 29 AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP…]] - rationale - gateway/security/scanner_integration.py
@@ -38,9 +38,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 6 edges to [[_COMMUNITY_Any]]
 - 6 edges to [[_COMMUNITY_scanner_integration.py]]
-- 5 edges to [[_COMMUNITY_Any]]
+- 5 edges to [[_COMMUNITY_test_scanner_integration.py]]
 - 2 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
 - 1 edge to [[_COMMUNITY_get_sbom]]
@@ -49,7 +49,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[get_trivy_summary()]] - degree 16, connects to 7 communities
+- [[_is_fresh()]] - degree 8, connects to 4 communities
 - [[_load_latest_json()]] - degree 15, connects to 3 communities
-- [[_is_fresh()]] - degree 8, connects to 3 communities
 - [[TestLoadLatestJson_1]] - degree 8, connects to 1 community
 - [[_score_ai_model_supply_chain()]] - degree 5, connects to 1 community

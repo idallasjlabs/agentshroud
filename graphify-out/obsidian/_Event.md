@@ -12,8 +12,8 @@ tags:
 # _Event
 
 ## Connections
-- [[dot-__init__()_162]] - `method` [EXTRACTED]
-- [[dot-log_event()_2]] - `calls` [EXTRACTED]
+- [[dot-__init__()_142]] - `method` [EXTRACTED]
+- [[dot-log_event()_1]] - `calls` [EXTRACTED]
 - [[_StubAuditStore]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

@@ -26,7 +26,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_DelegationManager]]
 - 2 edges to [[_COMMUNITY_Delegation]]
-- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
 - [[dot-get_active_delegations()]] - degree 4, connects to 2 communities

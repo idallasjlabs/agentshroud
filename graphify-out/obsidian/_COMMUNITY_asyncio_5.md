@@ -1,59 +1,77 @@
 ---
 type: community
-members: 46
+members: 64
 ---
 
 # asyncio
 
-**Members:** 46 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[dot-test_agents_process_independently()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_audit_chain_hash_chained()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_base64_content_decoded()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_benign_message_passes()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_blocked_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_canary_token_triggers_block()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_classic_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_clean_response_not_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_clean_response_passes_unchanged()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_credit_card_stripped_from_response()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_cross_context_injection_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_email_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_encoding_detector_is_wired()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_forwarded_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_jailbreak_blocked()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_low_trust_cannot_delete_file()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_phone_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_pii_from_agent_a_not_in_agent_b_audit()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_ssn_redacted()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[dot-test_trusted_agent_can_send_message()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[Audit chain is a hash chain each entry references the previous hash.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Blocking agent A does not affect agent B's processing.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-01 PromptGuard blocks high-confidence injection payloads.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-02 Social security numbers and email are redacted before forwarding.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-03 PII in agent responses is stripped before delivery.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-04 ContextGuard detects session-level injection in multi-turn context.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-05 Canary tokens in responses trigger full block.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-06 Base64 and Unicode encoding bypasses are decoded and processed.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-07 Low-trust agent cannot perform high-risk actions.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-08 Every pipeline event — block or forward — produces an audit entry.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[E2E-09 Two agents process independently with no cross-contamination.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Encoding detector is active in the pipeline.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[If an agent response contains a registered canary value, block it.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Injecting a system-level override via a follow-up message is blocked.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[PII redacted for agent A does not leak into agent B's audit trail.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[Response containing base64-encoded payload is decoded by the pipeline.]] - rationale - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E01PromptGuardBlocking]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E02InboundPIIRedaction]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E03OutboundPIIRedaction]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E04ContextGuardBlocking]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E05CanaryTripwire]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E06EncodingBypassDetection]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E07TrustEnforcement]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E08AuditChainIntegrity]] - code - gateway/tests/test_e2e_watchtower.py
-- [[TestE2E09SessionIsolation]] - code - gateway/tests/test_e2e_watchtower.py
-- [[asyncio_64]] - code
+- [[dot-_make_proxy()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-_send()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_blocked_command_with_mention_and_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_blocked_command_with_zero_width_char_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_approval_action_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_aws_credentials_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_path_traversal_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_revoke_command_is_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_tool_trace_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_collaborator_unsafe_scheme_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_command_for_the_other_bot_is_dropped_without_a_strike()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_command_is_dropped_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_forward_file_download_aborts_at_size_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_forward_file_download_returns_raw_body_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_group_notice_only_when_the_bot_is_addressed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_non_owner_ip_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_non_owner_localhost_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_non_owner_percent_encoded_control_url_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_ordinary_message_is_still_forwarded()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_owner_command_is_still_forwarded()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_proxy_request_api_path_still_json_parsed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_proxy_request_file_download_error_returns_502()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_proxy_request_file_prefix_returns_binary_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_rate_limit_notice_mentions_configured_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_same_message_polled_by_both_bots_counts_once()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_send_telegram_text_honors_retry_after_on_http_429()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_unapproved_collaborator_slash_command_with_mention_and_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_within_limit_document_update_passes()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[AWS credentials path probes should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator revoke command must be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator attempts to approvedeny requests should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator commands are blocked in groups, not only in DMs. Groups forward…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Inbound update with document.file_size within limit must pass (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Literal IP URL targets should not enter domain approval preflight.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Mention + punctuation variants should still be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Non-domain hosts should not queue preflight approvals for collaborator messages.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Path traversal prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Percent-encoded control bytes in URL should block preflight queueing.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limit notice must reflect configured collaborator limit.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Raw tool tracearguments requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFileDownload]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestGroupCollaboratorCommandBlock]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Tests for _forward_file_download() and proxy_request() binary path. Regression…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[The addressed bot's own poll records it; counting twice would speed up lockdown.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unicode zero-width obfuscation should not bypass blocked command enforcement.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown collaborator slash commands should stay blocked with…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unsafe URL scheme fetch requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download must raise when streamed bytes exceed limit…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download returns dict with _raw_body, _content_type, _status_code.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_send_telegram_text should honor Telegram retry_after when rate limited.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[asyncio_59]] - code
+- [[check_async()_53]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[check_async()_54]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[check_async()_55]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notify()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notify()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_sleep()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_74]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_75]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[parametrize_19]] - code
+- [[proxy_request returns 502 sentinel when file download raises.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request with path_prefix='file' returns _raw_body sentinel (no JSON…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request without file prefix still JSON-parses the response.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[read()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,13 +81,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 2 edges to [[_COMMUNITY_AuditChain]]
+- 115 edges to [[_COMMUNITY__wrap_response]]
+- 93 edges to [[_COMMUNITY__make_update]]
+- 55 edges to [[_COMMUNITY_dot-_make_proxy]]
+- 20 edges to [[_COMMUNITY_fake_owner_notice]]
+- 10 edges to [[_COMMUNITY_dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval]]
+- 8 edges to [[_COMMUNITY_MiddlewareResult]]
+- 7 edges to [[_COMMUNITY_RateLimiter]]
+- 6 edges to [[_COMMUNITY_BlockingPipeline]]
+- 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 3 edges to [[_COMMUNITY_dot-test_unknown_user_always_gets_pending_or_rate_limit_notice]]
+- 3 edges to [[_COMMUNITY_dot-test_proxy_request_returns_ack_only_updates_when_all_dropped]]
+- 3 edges to [[_COMMUNITY_dot-test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_dot-test_egress_callback_applies_queue_decision]]
+- 1 edge to [[_COMMUNITY_dot-test_egress_callback_non_dict_result_is_handled]]
+- 1 edge to [[_COMMUNITY_dot-test_non_owner_activity_is_tracked_for_unknown_user]]
+- 1 edge to [[_COMMUNITY_dot-test_owner_activity_is_tracked_with_flag]]
 
 ## Top bridge nodes
-- [[TestE2E01PromptGuardBlocking]] - degree 6, connects to 2 communities
-- [[TestE2E08AuditChainIntegrity]] - degree 6, connects to 2 communities
-- [[TestE2E05CanaryTripwire]] - degree 5, connects to 2 communities
-- [[TestE2E09SessionIsolation]] - degree 5, connects to 2 communities
-- [[asyncio_64]] - degree 22, connects to 1 community
+- [[asyncio_59]] - degree 273, connects to 15 communities
+- [[TestFileDownload]] - degree 10, connects to 3 communities
+- [[TestGroupCollaboratorCommandBlock]] - degree 11, connects to 2 communities
+- [[dot-_send()]] - degree 9, connects to 2 communities
+- [[dot-test_collaborator_revoke_command_is_blocked()]] - degree 8, connects to 2 communities

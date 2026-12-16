@@ -1,15 +1,16 @@
 ---
 type: community
-members: 95
+members: 96
 ---
 
 # scanner_integration.py
 
-**Members:** 95 nodes
+**Members:** 96 nodes
 
 ## Members
 - [[dot-_all_not_run_patches()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_all_domains_have_required_fields()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_compliance_new_keys_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_compute_weighted_subscore_full_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_compute_weighted_subscore_zero_for_empty_map()]] - code - gateway/tests/test_scanner_integration.py
@@ -113,24 +114,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 29 edges to [[_COMMUNITY_test_scanner_integration.py]]
-- 11 edges to [[_COMMUNITY_Any]]
+- 15 edges to [[_COMMUNITY_Any]]
 - 8 edges to [[_COMMUNITY_get_wazuh_summary]]
+- 6 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
 - 6 edges to [[_COMMUNITY_get_trivy_summary]]
-- 5 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
 - 3 edges to [[_COMMUNITY_get_sbom]]
-- 2 edges to [[_COMMUNITY__score_secure_development]]
+- 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
 - 2 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 2 edges to [[_COMMUNITY_FalcoAlertWatcher]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_test_clamav_pipeline.py]]
-- 1 edge to [[_COMMUNITY_parse_trivy_output]]
-- 1 edge to [[_COMMUNITY_get_trivy_image_summaries]]
+- 1 edge to [[_COMMUNITY_parse_clamscan_output]]
 - 1 edge to [[_COMMUNITY_test_scorecard_scoring.py]]
 - 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 71, connects to 14 communities
-- [[compute_scorecard()]] - degree 61, connects to 8 communities
+- [[scanner_integration.py]] - degree 71, connects to 11 communities
+- [[compute_scorecard()]] - degree 61, connects to 7 communities
+- [[dot-test_clean_tools_improve_score()]] - degree 8, connects to 3 communities
+- [[dot-_all_not_run_patches()]] - degree 18, connects to 2 communities
 - [[_app_state_has()]] - degree 23, connects to 1 community
-- [[TestComputeScorecard_1]] - degree 21, connects to 1 community
-- [[dot-_all_not_run_patches()]] - degree 18, connects to 1 community
