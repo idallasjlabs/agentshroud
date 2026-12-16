@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "test_skill_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_skill_guardpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
-- [[enhanced_queue()]] - `references` [EXTRACTED]
-- [[temp_store()]] - `references` [EXTRACTED]
-- [[tool_risk_config()]] - `references` [EXTRACTED]
+- [[dot-client()_2]] - `references` [EXTRACTED]
+- [[guard()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

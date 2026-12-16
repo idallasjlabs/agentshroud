@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_env_guard_class.py"
+community: "KillSwitchConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_env_guard_classpy
+  - community/KillSwitchConfig
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_1]] - `references` [EXTRACTED]
+- [[config()_1]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

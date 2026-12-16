@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[dot-xml_filter()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_prompt_protection.py"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_prompt_protectionpy
+  - community/AgentTarget
 ---
 
 # fixture
 
 ## Connections
-- [[prompt_protection()]] - `references` [EXTRACTED]
-- [[sample_protected_content()]] - `references` [EXTRACTED]
+- [[router()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_prompt_protectionpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

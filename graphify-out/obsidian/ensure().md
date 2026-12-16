@@ -22,6 +22,6 @@ tags:
 - [[generate_social()]] - `calls` [EXTRACTED]
 - [[generate_svg_logos()]] - `calls` [EXTRACTED]
 - [[generate_variants()]] - `calls` [EXTRACTED]
-- [[save()]] - `calls` [EXTRACTED]
+- [[save()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

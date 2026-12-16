@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ingest_api/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_1]] - `references` [EXTRACTED]
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-pg()]] - `references` [EXTRACTED]
-- [[dot-pg()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

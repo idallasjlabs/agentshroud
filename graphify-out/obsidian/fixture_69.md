@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "OutputSchemaEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/OutputSchemaEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[flags()]] - `references` [EXTRACTED]
-- [[fs()]] - `references` [EXTRACTED]
-- [[tools()]] - `references` [EXTRACTED]
+- [[enforcer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

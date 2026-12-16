@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_context_integrity.py"
+community: "TestOpenAPIContract"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/TestOpenAPIContract
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_4]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[dot-client()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPermissionManager"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[config()]] - `references` [EXTRACTED]
-- [[mgr()_2]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

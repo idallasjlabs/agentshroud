@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "test_differential_pii_detector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/test_differential_pii_detectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_20]] - `references` [EXTRACTED]
-- [[holder()_1]] - `references` [EXTRACTED]
-- [[ks_engine()]] - `references` [EXTRACTED]
-- [[state()_1]] - `references` [EXTRACTED]
+- [[default_config()_4]] - `references` [EXTRACTED]
+- [[detector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy

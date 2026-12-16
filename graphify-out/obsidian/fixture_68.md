@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "fixture"
+community: "KeyRotationConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/KeyRotationConfig
 ---
 
 # fixture
 
 ## Connections
-- [[bindir()]] - `references` [EXTRACTED]
-- [[checkout()]] - `references` [EXTRACTED]
-- [[handoff()]] - `references` [EXTRACTED]
-- [[lock()]] - `references` [EXTRACTED]
-- [[viewer()]] - `references` [EXTRACTED]
+- [[manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

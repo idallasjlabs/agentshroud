@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "CompetitiveIntelReport"
+community: "TestConfigValidation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/TestConfigValidation
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-report_id_not_empty()]] - `references` [EXTRACTED]
-- [[dot-source_not_empty()]] - `references` [EXTRACTED]
+- [[dot-validate_default_url()]] - `references` [EXTRACTED]
+- [[dot-validate_targets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

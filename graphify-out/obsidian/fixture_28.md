@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "TestNvdAppend"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/TestNvdAppend
 ---
 
 # fixture
 
 ## Connections
-- [[project()]] - `references` [EXTRACTED]
-- [[teams()_1]] - `references` [EXTRACTED]
+- [[dot-registry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/TestNvdAppend

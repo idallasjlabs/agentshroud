@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationConfig"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/EgressEvent
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_1]] - `references` [EXTRACTED]
+- [[default_config()]] - `references` [EXTRACTED]
+- [[monitor()]] - `references` [EXTRACTED]
+- [[monitor_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

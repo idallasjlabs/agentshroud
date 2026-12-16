@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "SessionContext"
+community: "MultiTurnTracker"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionContext
+  - community/MultiTurnTracker
 ---
 
 # .track_message()
@@ -20,4 +20,4 @@ tags:
 - [[SessionContext]] - `calls` [EXTRACTED]
 - [[Track a message and response pair for disclosure analysis. Args session_id…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionContext
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

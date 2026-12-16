@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResponseConsistency"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResponseConsistency
+  - community/ServiceManager
 ---
 
 # fixture
 
 ## Connections
-- [[dot-tracker()]] - `references` [EXTRACTED]
-- [[mock_alert_callback()]] - `references` [EXTRACTED]
-- [[multi_turn_tracker()]] - `references` [EXTRACTED]
+- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

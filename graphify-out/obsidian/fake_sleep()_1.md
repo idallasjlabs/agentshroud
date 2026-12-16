@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_web_api_coverage.py"
 type: "code"
-community: ".test_run_resets_backoff_after_successful_connect"
-location: "L76"
+community: "test_observatory_mode.py"
+location: "L184"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_run_resets_backoff_after_successful_connect
+  - community/test_observatory_modepy
 ---
 
 # fake_sleep()
 
 ## Connections
-- [[dot-test_run_resets_backoff_after_successful_connect()]] - `indirect_call` [INFERRED]
+- [[dot-test_set_mode_cancels_previous_revert_task()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_run_resets_backoff_after_successful_connect
+#graphify/code #graphify/INFERRED #community/test_observatory_modepy

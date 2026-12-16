@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "TestPromptProtection"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TestPromptProtection
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()]] - `references` [EXTRACTED]
-- [[client()_5]] - `references` [EXTRACTED]
+- [[prompt_protection()]] - `references` [EXTRACTED]
+- [[sample_protected_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

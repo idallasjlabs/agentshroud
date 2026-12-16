@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolChainAnalyzer"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolChainAnalyzer
+  - community/test_soc_realtime_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-analyzer()]] - `references` [EXTRACTED]
-- [[dot-analyzer()_1]] - `references` [EXTRACTED]
-- [[dot-analyzer()_2]] - `references` [EXTRACTED]
-- [[mock_alert_callback()_1]] - `references` [EXTRACTED]
-- [[tool_chain_analyzer()]] - `references` [EXTRACTED]
+- [[clean_auth_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_api_contract_fuzz.py"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_api_contract_fuzzpy
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[client()_1]] - `references` [EXTRACTED]
+- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
+- [[enhanced_queue()]] - `references` [EXTRACTED]
+- [[temp_store()]] - `references` [EXTRACTED]
+- [[tool_risk_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

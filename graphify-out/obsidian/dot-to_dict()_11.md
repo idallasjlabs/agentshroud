@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "soc/router.py"
-location: "L85"
+community: "WebProxyResult"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/WebProxyResult
 ---
 
 # .to_dict()
 
 ## Connections
-- [[EgressScope]] - `method` [EXTRACTED]
+- [[Any_77]] - `references` [EXTRACTED]
+- [[WebProxyResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/WebProxyResult

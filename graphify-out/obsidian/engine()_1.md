@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MCPPolicyEngine]] - `uses` [INFERRED]
 - [[_base_config()_1]] - `calls` [EXTRACTED]
-- [[fixture_81]] - `references` [EXTRACTED]
+- [[fixture_76]] - `references` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/archive_old_events
 ---
 
 # fixture
 
 ## Connections
-- [[teams()_2]] - `references` [EXTRACTED]
+- [[now()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/session_manager.py"
+source_file: "gateway/security/soc_correlation.py"
 type: "code"
-community: "middleware.py"
-location: "L62"
+community: "ingest_api/main.py"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ingest_api/mainpy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_5]] - `references` [EXTRACTED]
-- [[Convert session to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
-- [[UserSession]] - `method` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
+- [[CorrelationSummary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

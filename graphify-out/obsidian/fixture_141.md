@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "test_soc_router_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/test_soc_router_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[client()_21]] - `references` [EXTRACTED]
+- [[holder()_1]] - `references` [EXTRACTED]
+- [[ks_engine()]] - `references` [EXTRACTED]
+- [[state()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

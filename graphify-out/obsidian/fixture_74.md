@@ -1,17 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "test_security_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/test_security_integrationpy
 ---
 
 # fixture
 
 ## Connections
-- [[secrets_dir()_1]] - `references` [EXTRACTED]
-- [[signed_descriptors()]] - `references` [EXTRACTED]
+- [[approval_queue()_1]] - `references` [EXTRACTED]
+- [[egress_filter()]] - `references` [EXTRACTED]
+- [[encrypted_store()]] - `references` [EXTRACTED]
+- [[full_pipeline_config()]] - `references` [EXTRACTED]
+- [[ledger()_1]] - `references` [EXTRACTED]
+- [[prompt_guard()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_3]] - `references` [EXTRACTED]
+- [[trust_manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

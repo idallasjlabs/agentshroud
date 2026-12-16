@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "SSHProxy"
-location: "L642"
+community: ".test_write_file_non_numeric_stdout_falls_back_to_zero_bytes"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes
 ---
 
 # fake_create_subprocess_exec()
 
 ## Connections
-- [[dot-test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - `contains` [EXTRACTED]
+- [[dot-test_write_file_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes

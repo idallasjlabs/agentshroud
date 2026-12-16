@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/A2APolicyConfig
 ---
 
 # fixture
 
 ## Connections
-- [[default_policy()]] - `references` [EXTRACTED]
-- [[enforcer()_3]] - `references` [EXTRACTED]
-- [[rbac()_6]] - `references` [EXTRACTED]
+- [[test_double_peer()]] - `references` [EXTRACTED]
+- [[trust_manager()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

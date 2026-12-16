@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "EdgeStore"
-location: "L102"
+community: "MCPToolCall"
+location: "L920"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EdgeStore
+  - graphify/EXTRACTED
+  - community/MCPToolCall
 ---
 
 # emit()
 
 ## Connections
-- [[edge()]] - `indirect_call` [INFERRED]
+- [[dot-test_gateway_data_parameter_violation_blocks_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

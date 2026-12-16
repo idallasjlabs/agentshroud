@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "PipelineAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PipelineAction
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()]] - `references` [EXTRACTED]
-- [[session_manager()]] - `references` [EXTRACTED]
-- [[shared_memory()]] - `references` [EXTRACTED]
-- [[teams()]] - `references` [EXTRACTED]
-- [[tmp_workspace()]] - `references` [EXTRACTED]
+- [[clamd_sock_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/PipelineAction

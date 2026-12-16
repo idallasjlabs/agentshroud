@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestParanoidConfig"
+community: "TestProductionCompose"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/TestProductionCompose
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_2]] - `references` [EXTRACTED]
-- [[dot-config()_3]] - `references` [EXTRACTED]
-- [[dot-config()_4]] - `references` [EXTRACTED]
+- [[dot-compose()]] - `references` [EXTRACTED]
+- [[dot-compose()_1]] - `references` [EXTRACTED]
+- [[dot-compose()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

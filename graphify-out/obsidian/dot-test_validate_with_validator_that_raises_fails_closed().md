@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestGenerateAndValidate]] - `method` [EXTRACTED]
-- [[asyncio_42]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 - [[validate()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

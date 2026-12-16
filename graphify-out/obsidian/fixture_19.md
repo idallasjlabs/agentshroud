@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[client()]] - `references` [EXTRACTED]
+- [[env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

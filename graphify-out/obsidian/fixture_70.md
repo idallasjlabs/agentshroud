@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_skill_guard.py"
+community: "TestApprovalHardening"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_skill_guardpy
+  - community/TestApprovalHardening
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_2]] - `references` [EXTRACTED]
-- [[guard()_2]] - `references` [EXTRACTED]
+- [[dot-config()_3]] - `references` [EXTRACTED]
+- [[dot-hardening()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

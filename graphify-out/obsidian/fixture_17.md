@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "CredentialInfo"
+community: "test_telegram_replay.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInfo
+  - community/test_telegram_replaypy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()]] - `references` [EXTRACTED]
-- [[dot-sample_credential()]] - `references` [EXTRACTED]
-- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
+- [[buf()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInfo
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

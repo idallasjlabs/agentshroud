@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestEgressTelegramNotify"
+community: "test_env_guard_class.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTelegramNotify
+  - community/test_env_guard_classpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-notifier()]] - `references` [EXTRACTED]
+- [[guard()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

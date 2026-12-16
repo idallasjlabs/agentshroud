@@ -12,7 +12,7 @@ tags:
 # fetch_ghsa_advisories()
 
 ## Connections
-- [[Any_74]] - `references` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
 - [[Fetch every published GitHub Security Advisory for repo (cursor-paginated).…_1]] - `rationale_for` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 - [[sync_agent_ghsa()]] - `calls` [EXTRACTED]

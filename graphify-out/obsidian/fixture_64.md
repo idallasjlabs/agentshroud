@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[env()]] - `references` [EXTRACTED]
+- [[bindir()]] - `references` [EXTRACTED]
+- [[checkout()]] - `references` [EXTRACTED]
+- [[handoff()]] - `references` [EXTRACTED]
+- [[lock()]] - `references` [EXTRACTED]
+- [[viewer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/fixture

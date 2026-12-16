@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/soc_correlation.py"
+source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "soc/router.py"
-location: "L44"
+community: "plan_remediation"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/plan_remediation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_86]] - `references` [EXTRACTED]
-- [[CorrelationSummary]] - `method` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
+- [[RemediationPlan]] - `method` [EXTRACTED]
+- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

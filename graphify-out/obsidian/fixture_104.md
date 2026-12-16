@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "TestKillSwitchScript"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/TestKillSwitchScript
 ---
 
 # fixture
 
 ## Connections
-- [[dot-enforcer()]] - `references` [EXTRACTED]
-- [[enforcer()_2]] - `references` [EXTRACTED]
-- [[rbac()_4]] - `references` [EXTRACTED]
+- [[dot-script_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "test_clamav_pipeline.py"
+community: "run_trivy_scan"
 location: "L538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_clamav_pipelinepy
+  - community/run_trivy_scan
 ---
 
 # .test_update_db_not_found()
 
 ## Connections
 - [[TestClamAVRun]] - `method` [EXTRACTED]
-- [[patch_4]] - `references` [EXTRACTED]
+- [[patch_5]] - `references` [EXTRACTED]
 - [[update_virus_db()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/run_trivy_scan

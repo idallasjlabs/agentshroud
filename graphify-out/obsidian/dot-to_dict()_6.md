@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "lifespan"
-location: "L50"
+community: "SecurityPipeline"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/SecurityPipeline
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
-- [[CanaryResult_1]] - `method` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
+- [[PipelineResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

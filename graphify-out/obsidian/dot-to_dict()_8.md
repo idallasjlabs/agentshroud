@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "AuditChain"
-location: "L88"
+community: "KillSwitchConfig"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/KillSwitchConfig
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_42]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `method` [EXTRACTED]
+- [[Any_30]] - `references` [EXTRACTED]
+- [[Convert configuration to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
+- [[KillSwitchConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

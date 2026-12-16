@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_collaborator_tracker.py"
+community: "lifespan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_trackerpy
+  - community/lifespan
 ---
 
 # fixture
 
 ## Connections
-- [[log_file()]] - `references` [EXTRACTED]
-- [[tracker()]] - `references` [EXTRACTED]
+- [[client()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy
+#graphify/code #graphify/EXTRACTED #community/lifespan

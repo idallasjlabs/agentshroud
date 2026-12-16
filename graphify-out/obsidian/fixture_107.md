@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "MCPToolCall"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/MCPToolCall
 ---
 
 # fixture
 
 ## Connections
-- [[client()_15]] - `references` [EXTRACTED]
-- [[reset_env_and_task()]] - `references` [EXTRACTED]
+- [[audit()_1]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[inspector()]] - `references` [EXTRACTED]
+- [[passthrough_proxy()]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
+- [[strict_inspector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

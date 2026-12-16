@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyVault"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/A2APolicyEngine
 ---
 
 # fixture
 
 ## Connections
-- [[config()_2]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

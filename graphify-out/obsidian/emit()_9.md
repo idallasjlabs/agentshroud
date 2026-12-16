@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "MCPToolCall"
-location: "L792"
+community: "test_edge_pipeline.py"
+location: "L102"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/MCPToolCall
+  - graphify/INFERRED
+  - community/test_edge_pipelinepy
 ---
 
 # emit()
 
 ## Connections
-- [[dot-test_private_redaction_emits_privacy_event()]] - `contains` [EXTRACTED]
+- [[edge()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/INFERRED #community/test_edge_pipelinepy

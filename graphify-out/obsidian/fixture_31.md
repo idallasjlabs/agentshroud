@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "fixture"
+community: "test_credential_injector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/test_credential_injectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-approval_queue()]] - `references` [EXTRACTED]
-- [[dot-mock_app_state()]] - `references` [EXTRACTED]
-- [[dot-mock_auth()]] - `references` [EXTRACTED]
-- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
+- [[injector()]] - `references` [EXTRACTED]
+- [[secrets_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy
