@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Network Topology.md"
+source_file: "docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md"
 type: "document"
-community: "Network Topology"
-location: "L106"
+community: "GATEWAY_OP_PROXY_URL"
+location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Network_Topology
+  - community/GATEWAY_OP_PROXY_URL
 ---
 
 # Related Notes
 
 ## Connections
-- [[Network Topology_2]] - `contains` [EXTRACTED]
+- [[GATEWAY_OP_PROXY_URL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Network_Topology
+#graphify/document #graphify/EXTRACTED #community/GATEWAY_OP_PROXY_URL

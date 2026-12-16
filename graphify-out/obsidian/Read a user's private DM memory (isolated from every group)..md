@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "rationale"
-community: "GroupWorkspaceManager"
+community: "TeamsConfig"
 location: "L248"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/TeamsConfig
 ---
 
 # Read a user's private DM memory (isolated from every group).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-read_dm_memory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

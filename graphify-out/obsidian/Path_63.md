@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_network_validator_gate.py"
+community: "DNSBlocklist"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_network_validator_gatepy
+  - community/DNSBlocklist
 ---
 
 # Path
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-__init__()_201]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_network_validator_gatepy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

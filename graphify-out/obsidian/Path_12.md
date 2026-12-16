@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_skills_reload_impl"
+community: "gen.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_skills_reload_impl
+  - community/genpy
 ---
 
 # Path
 
 ## Connections
-- [[_skills_reload_paths()]] - `references` [EXTRACTED]
+- [[default_out_dir()]] - `references` [EXTRACTED]
+- [[write_gallery()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl
+#graphify/code #graphify/EXTRACTED #community/genpy

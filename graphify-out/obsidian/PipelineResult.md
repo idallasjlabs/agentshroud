@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "AuditChain"
+community: "SecurityPipeline"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/SecurityPipeline
 ---
 
 # PipelineResult
@@ -15,12 +15,12 @@ tags:
 - [[dot-_maybe_record_trust_violation()]] - `references` [EXTRACTED]
 - [[dot-_process_inbound_core()]] - `calls` [EXTRACTED]
 - [[dot-_process_outbound_core()]] - `calls` [EXTRACTED]
-- [[dot-process_inbound()_2]] - `references` [EXTRACTED]
-- [[dot-process_outbound()_2]] - `references` [EXTRACTED]
-- [[dot-to_dict()_8]] - `method` [EXTRACTED]
+- [[dot-process_inbound()]] - `references` [EXTRACTED]
+- [[dot-process_outbound()]] - `references` [EXTRACTED]
+- [[dot-to_dict()_6]] - `method` [EXTRACTED]
 - [[Result of running a message through the security pipeline.]] - `rationale_for` [EXTRACTED]
 - [[_make_pipeline_result()]] - `calls` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
 - [[test_telegram_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

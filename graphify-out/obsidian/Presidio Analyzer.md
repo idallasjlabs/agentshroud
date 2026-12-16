@@ -16,9 +16,9 @@ tags:
 - [[Confidence Threshold]] - `contains` [EXTRACTED]
 - [[Configured Entities]] - `contains` [EXTRACTED]
 - [[NLP Backend]] - `contains` [EXTRACTED]
-- [[Purpose_22]] - `contains` [EXTRACTED]
-- [[Related Notes_27]] - `contains` [EXTRACTED]
-- [[Where Used_2]] - `contains` [EXTRACTED]
+- [[Purpose_20]] - `contains` [EXTRACTED]
+- [[Related Notes_25]] - `contains` [EXTRACTED]
+- [[Where Used]] - `contains` [EXTRACTED]
 - [[presidio-analyzer]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Presidio_Analyzer

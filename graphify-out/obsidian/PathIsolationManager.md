@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "PathIsolationManager"
+community: "middleware.py"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/middlewarepy
 ---
 
 # PathIsolationManager
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_145]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_217]] - `method` [EXTRACTED]
 - [[dot-_apply_path_rewriting()]] - `method` [EXTRACTED]
 - [[dot-_check_cross_user_access()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_user_directory()]] - `method` [EXTRACTED]
@@ -25,9 +25,9 @@ tags:
 - [[dot-cleanup_abandoned_directories()]] - `method` [EXTRACTED]
 - [[dot-end_user_session()]] - `method` [EXTRACTED]
 - [[dot-get_active_users()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_15]] - `method` [EXTRACTED]
+- [[dot-get_stats()_18]] - `method` [EXTRACTED]
 - [[dot-get_user_temp_path()]] - `method` [EXTRACTED]
-- [[dot-manager()_1]] - `calls` [EXTRACTED]
+- [[dot-manager()_2]] - `calls` [EXTRACTED]
 - [[dot-register_user_session()]] - `method` [EXTRACTED]
 - [[dot-rewrite_path()]] - `method` [EXTRACTED]
 - [[dot-test_path_isolation_instantiates()]] - `calls` [EXTRACTED]
@@ -36,10 +36,10 @@ tags:
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[TestPathIsolationManager]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[path_isolation.py]] - `contains` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

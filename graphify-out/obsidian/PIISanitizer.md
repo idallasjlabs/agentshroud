@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # PIISanitizer
@@ -27,7 +27,7 @@ tags:
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-sanitize()_3]] - `method` [EXTRACTED]
+- [[dot-sanitize()]] - `method` [EXTRACTED]
 - [[dot-sanitizer()]] - `calls` [EXTRACTED]
 - [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
 - [[dot-test_many_pii_entities()]] - `calls` [INFERRED]
@@ -42,7 +42,7 @@ tags:
 - [[PII detection and redaction engine Attempts to use Microsoft Presidio with…]] - `rationale_for` [EXTRACTED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RedactionDetail]] - `uses` [INFERRED]
-- [[RedactionResult_1]] - `uses` [INFERRED]
+- [[RedactionResult]] - `uses` [INFERRED]
 - [[TestBenchmarkBaseline]] - `uses` [INFERRED]
 - [[TestDoSPrevention]] - `uses` [INFERRED]
 - [[TestFullPipelineLatency]] - `uses` [INFERRED]
@@ -63,19 +63,19 @@ tags:
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `uses` [INFERRED]
-- [[client()_18]] - `uses` [INFERRED]
 - [[client()_19]] - `uses` [INFERRED]
+- [[client()_20]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_2]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[sanitizer()_5]] - `uses` [INFERRED]
 - [[sanitizer()]] - `uses` [INFERRED]
+- [[sanitizer()_2]] - `uses` [INFERRED]
 - [[sanitizer()_4]] - `uses` [INFERRED]
 - [[sanitizer()_1]] - `uses` [INFERRED]
-- [[sanitizer()_2]] - `uses` [INFERRED]
 - [[sanitizer()_3]] - `uses` [INFERRED]
 - [[sanitizer.py]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
@@ -104,4 +104,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

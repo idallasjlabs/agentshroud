@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[dot-agentsskillsi-prREADME]] - `contains` [EXTRACTED]
-- [[Purpose_58]] - `contains` [EXTRACTED]
+- [[Purpose_55]] - `contains` [EXTRACTED]
 - [[Related Skills_20]] - `contains` [EXTRACTED]
 - [[Usage_26]] - `contains` [EXTRACTED]
 

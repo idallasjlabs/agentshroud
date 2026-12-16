@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "tests/startup_smoke/test_apply_patches.js"
 type: "code"
-community: "gen.py"
+community: "test_apply_patches.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/test_apply_patchesjs
 ---
 
-# Path
+# path
 
 ## Connections
-- [[default_out_dir()]] - `references` [EXTRACTED]
-- [[write_gallery()]] - `references` [EXTRACTED]
+- [[test_apply_patches.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/test_apply_patchesjs

@@ -11,6 +11,6 @@ tags:
 # Path
 
 ## Connections
-- [[read_alerts()]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

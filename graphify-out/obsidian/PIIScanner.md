@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "test_file_sandbox.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/test_file_sandboxpy
 ---
 
 # PIIScanner
 
 ## Connections
-- [[dot-__init__()_135]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_215]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `method` [EXTRACTED]
 - [[dot-test_api_key_pattern_detected()]] - `calls` [EXTRACTED]
 - [[dot-test_credit_card_detected()]] - `calls` [EXTRACTED]
 - [[dot-test_email_detected()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 - [[test_file_sandbox.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy

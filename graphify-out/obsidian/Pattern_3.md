@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "LogSanitizer"
+community: "properties"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/properties
 ---
 
-# Pattern
+# pattern
 
 ## Connections
-- [[dot-_compile_patterns()_1]] - `references` [EXTRACTED]
+- [[vendor]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/properties

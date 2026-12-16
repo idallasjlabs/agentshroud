@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "call_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/call_pipelinepy
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_199]] - `references` [EXTRACTED]
-- [[read_alerts()_1]] - `references` [EXTRACTED]
+- [[_parse()]] - `references` [EXTRACTED]
+- [[load_profiles()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

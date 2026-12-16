@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # PIIConfig
 
 ## Connections
-- [[dot-__init__()_214]] - `references` [EXTRACTED]
+- [[dot-__init__()_1]] - `references` [EXTRACTED]
 - [[dot-__init__()]] - `references` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-default_config()]] - `calls` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[dot-test_single_message_pipeline_under_100ms()]] - `calls` [EXTRACTED]
 - [[dot-test_tool_specific_config()]] - `calls` [EXTRACTED]
 - [[dot-test_unicode_normalization_bypass()]] - `calls` [INFERRED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[PII detection and redaction configuration]] - `rationale_for` [EXTRACTED]
 - [[PIISanitizer]] - `uses` [INFERRED]
@@ -59,7 +59,7 @@ tags:
 - [[TestSecurityPipelineChainLatency]] - `uses` [INFERRED]
 - [[TestSetConfig]] - `uses` [INFERRED]
 - [[TestToolResultPIIConfig]] - `uses` [INFERRED]
-- [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
+- [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[_make_pii_sanitizer()]] - `calls` [EXTRACTED]
@@ -69,17 +69,17 @@ tags:
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_2]] - `uses` [INFERRED]
 - [[full_pipeline_config()]] - `uses` [INFERRED]
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[pii_config()_1]] - `uses` [INFERRED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[pii_config()]] - `uses` [INFERRED]
+- [[pii_config()_1]] - `uses` [INFERRED]
 - [[profiles.py]] - `imports` [EXTRACTED]
-- [[run()_5]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
 - [[sanitizer()]] - `uses` [INFERRED]
-- [[sanitizer()_2]] - `uses` [INFERRED]
+- [[sanitizer()_1]] - `uses` [INFERRED]
 - [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_block_credentials.py]] - `imports` [EXTRACTED]
@@ -113,4 +113,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

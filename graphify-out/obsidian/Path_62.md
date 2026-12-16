@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "get_trivy_image_summaries"
+community: "test_alert_dispatcher_retry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_trivy_image_summaries
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # Path
 
 ## Connections
-- [[_write_image_report()]] - `references` [EXTRACTED]
+- [[dispatcher()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_trivy_image_summaries
+#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_config_hot_reload.py"
+community: "test_multi_host_test.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_hot_reloadpy
+  - community/test_multi_host_testpy
 ---
 
 # Path
 
 ## Connections
-- [[_load()_1]] - `references` [EXTRACTED]
-- [[_write()_3]] - `references` [EXTRACTED]
+- [[_run_wrapper()]] - `references` [EXTRACTED]
+- [[_write_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy
+#graphify/code #graphify/EXTRACTED #community/test_multi_host_testpy

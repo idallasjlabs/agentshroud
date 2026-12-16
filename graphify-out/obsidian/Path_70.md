@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_container_dns_check.py"
+community: "ApprovalStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_container_dns_checkpy
+  - community/ApprovalStore
 ---
 
 # Path
 
 ## Connections
-- [[_block()_1]] - `references` [EXTRACTED]
-- [[_run()_10]] - `references` [EXTRACTED]
+- [[dot-__init__()_208]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalStore
