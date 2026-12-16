@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-githubmcp.json]] - `contains` [EXTRACTED]
 - [[opthomebrewbinnpx_1]] - `references` [EXTRACTED]
-- [[PATH_53]] - `requires_env` [EXTRACTED]
+- [[PATH_52]] - `requires_env` [EXTRACTED]
 - [[autoOpenFile_2]] - `requires_env` [EXTRACTED]
 - [[outputPath_2]] - `requires_env` [EXTRACTED]
 - [[xmind-generator-mcp_1]] - `references` [EXTRACTED]

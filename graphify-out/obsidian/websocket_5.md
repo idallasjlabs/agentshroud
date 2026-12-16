@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "api.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/apipy
 ---
 
 # websocket
 
 ## Connections
-- [[activity_websocket()]] - `references` [EXTRACTED]
-- [[egress_websocket()]] - `references` [EXTRACTED]
+- [[ws_logs()]] - `references` [EXTRACTED]
+- [[ws_updates()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/apipy

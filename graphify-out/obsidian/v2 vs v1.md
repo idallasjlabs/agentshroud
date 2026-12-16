@@ -12,6 +12,6 @@ tags:
 # v2 vs v1
 
 ## Connections
-- [[Pydantic]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Pydantic

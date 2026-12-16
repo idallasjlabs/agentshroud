@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
+community: "ObsidianVault"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/ObsidianVault
 ---
 
 # test_valid_titles_accepted()
@@ -15,4 +15,4 @@ tags:
 - [[_vault_title()]] - `calls` [EXTRACTED]
 - [[test_edge_obsidian_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

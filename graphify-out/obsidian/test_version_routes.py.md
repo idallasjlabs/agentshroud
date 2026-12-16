@@ -16,7 +16,7 @@ tags:
 - [[Tests for Version Manager API Routes.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `contains` [EXTRACTED]
 - [[client()_21]] - `contains` [EXTRACTED]
-- [[fastapi_2]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[tmp_version_db()]] - `contains` [EXTRACTED]
 - [[version_routes.py]] - `imports_from` [EXTRACTED]
 

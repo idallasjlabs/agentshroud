@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Low-trust agent requests elevated action — verify denied.]] - `rationale_for` [EXTRACTED]
 - [[PipelineAction]] - `uses` [INFERRED]
-- [[asyncio_28]] - `references` [EXTRACTED]
+- [[asyncio_26]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_api_coverage.py"
 type: "code"
-community: "_engine"
+community: "test_web_api_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_engine
+  - community/test_web_api_coveragepy
 ---
 
 # test_web_api_coverage.py
@@ -17,7 +17,7 @@ tags:
 - [[ModeRequest]] - `imports` [EXTRACTED]
 - [[TestAgentshroudUpdates]] - `contains` [EXTRACTED]
 - [[TestBotUpdates]] - `contains` [EXTRACTED]
-- [[TestConfig_1]] - `contains` [EXTRACTED]
+- [[TestConfig]] - `contains` [EXTRACTED]
 - [[TestDefaultBotDockerfile]] - `contains` [EXTRACTED]
 - [[TestGetEngineHelper]] - `contains` [EXTRACTED]
 - [[TestKillSwitch]] - `contains` [EXTRACTED]
@@ -41,8 +41,8 @@ tags:
 - [[_module_state_guard()]] - `contains` [EXTRACTED]
 - [[_resolve_bot_container()]] - `imports` [EXTRACTED]
 - [[api.py_2]] - `imports_from` [EXTRACTED]
-- [[client()_7]] - `contains` [EXTRACTED]
-- [[fastapi_2]] - `imports_from` [EXTRACTED]
+- [[client()_8]] - `contains` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_engine
+#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy

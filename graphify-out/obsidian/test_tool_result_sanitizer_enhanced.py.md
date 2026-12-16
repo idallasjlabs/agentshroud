@@ -12,7 +12,7 @@ tags:
 # test_tool_result_sanitizer_enhanced.py
 
 ## Connections
-- [[TestIntegration_1]] - `contains` [EXTRACTED]
+- [[TestIntegration]] - `contains` [EXTRACTED]
 - [[TestToolResultSanitizer_1]] - `contains` [EXTRACTED]
 - [[TestToolResultSanitizerConfig]] - `contains` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `imports` [EXTRACTED]

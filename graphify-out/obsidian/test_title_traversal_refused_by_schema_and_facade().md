@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
+community: "ObsidianVault"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/ObsidianVault
 ---
 
 # test_title_traversal_refused_by_schema_and_facade()
@@ -16,4 +16,4 @@ tags:
 - [[parametrize_39]] - `references` [EXTRACTED]
 - [[test_edge_obsidian_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

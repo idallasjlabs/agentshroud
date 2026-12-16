@@ -23,7 +23,7 @@ tags:
 - [[TestToolChainAnalyzer_1]] - `contains` [EXTRACTED]
 - [[Tests for Tool Chain Analyzer module.]] - `rationale_for` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `imports` [EXTRACTED]
-- [[mock_alert_callback()_1]] - `contains` [EXTRACTED]
+- [[mock_alert_callback()]] - `contains` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `contains` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
 
