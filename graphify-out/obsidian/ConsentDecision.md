@@ -17,9 +17,9 @@ tags:
 - [[dot-test_decision_has_timestamp()]] - `calls` [INFERRED]
 - [[dot-validate_config()]] - `calls` [EXTRACTED]
 - [[dot-validate_configs()]] - `references` [EXTRACTED]
-- [[TestAuth]] - `uses` [INFERRED]
+- [[TestAuth_1]] - `uses` [INFERRED]
 - [[TestConsentDecision]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
+- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 

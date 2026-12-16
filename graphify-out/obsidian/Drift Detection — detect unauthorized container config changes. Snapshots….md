@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "drift_detector.py"
+community: "test_security_audit.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/test_security_auditpy
 ---
 
 # Drift Detection — detect unauthorized container config changes. Snapshots…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[drift_detector.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

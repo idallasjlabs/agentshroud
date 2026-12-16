@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "TestCVE2026_9367TerminalToolDenied"
+community: "ToolACLEnforcer"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestCVE2026_9367TerminalToolDenied
+  - community/ToolACLEnforcer
 ---
 
 # Exceeding per-minute limit should return False.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_per_minute_limit_exceeded_blocks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestCVE2026_9367TerminalToolDenied
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

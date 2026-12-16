@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressFilterConfig"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/test_mcp_proxypy
 ---
 
 # Enum
 
 ## Connections
-- [[EgressAction]] - `inherits` [EXTRACTED]
-- [[egress_filter.py]] - `imports_from` [EXTRACTED]
+- [[MCPTransport]] - `inherits` [EXTRACTED]
+- [[PermissionLevel]] - `inherits` [EXTRACTED]
+- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

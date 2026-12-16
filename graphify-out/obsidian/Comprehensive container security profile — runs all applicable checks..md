@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "AuthRequired"
 location: "L2762"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/AuthRequired
 ---
 
 # Comprehensive container security profile — runs all applicable checks.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[container_security_profile()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/AuthRequired

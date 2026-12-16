@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "server.py"
+community: "test_module_stats.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/test_module_statspy
 ---
 
 # Enum
 
 ## Connections
-- [[_State]] - `inherits` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
+- [[Decision]] - `inherits` [EXTRACTED]
+- [[module_stats.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

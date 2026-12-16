@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "ContainerSnapshot"
+community: "test_security_audit.py"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/test_security_auditpy
 ---
 
 # ContainerSnapshot
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-check_drift()]] - `references` [EXTRACTED]
 - [[dot-config_hash()]] - `method` [EXTRACTED]
-- [[dot-from_dict()_2]] - `method` [EXTRACTED]
+- [[dot-from_dict()_1]] - `method` [EXTRACTED]
 - [[dot-get_baseline()]] - `references` [EXTRACTED]
 - [[dot-set_baseline()]] - `references` [EXTRACTED]
-- [[dot-setup_method()_38]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
 - [[dot-test_acknowledge_alert()]] - `calls` [EXTRACTED]
 - [[dot-test_alerts_persisted()]] - `calls` [EXTRACTED]
 - [[dot-test_config_hash_changes()]] - `calls` [EXTRACTED]
@@ -36,9 +36,9 @@ tags:
 - [[dot-test_removed_capability()]] - `calls` [EXTRACTED]
 - [[dot-test_seccomp_drift()]] - `calls` [EXTRACTED]
 - [[dot-test_simultaneous_baseline_and_config_change()]] - `calls` [EXTRACTED]
-- [[dot-to_dict()_15]] - `method` [EXTRACTED]
+- [[dot-to_dict()_2]] - `method` [EXTRACTED]
 - [[TestAuditTrail]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
+- [[TestConcurrency]] - `uses` [INFERRED]
 - [[TestDriftDetector]] - `uses` [INFERRED]
 - [[TestDriftDetectorHardened]] - `uses` [INFERRED]
 - [[deep_security_test()]] - `uses` [INFERRED]
@@ -50,4 +50,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "fixture"
+community: "TestEgressApprovalQueue"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fixture
+  - community/TestEgressApprovalQueue
 ---
 
 # Create temporary rules file for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-temp_rules_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fixture
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressApprovalQueue

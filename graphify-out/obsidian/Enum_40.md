@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "LockdownLevel"
+community: "outbound_filter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/outbound_filterpy
 ---
 
 # Enum
 
 ## Connections
-- [[LockdownLevel]] - `inherits` [EXTRACTED]
-- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
+- [[InfoCategory]] - `inherits` [EXTRACTED]
+- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/outbound_filterpy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "OAuthSecurityValidator"
+community: "test_resource_guard_limits.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/test_resource_guard_limitspy
 ---
 
 # Exception
 
 ## Connections
-- [[OAuthError]] - `inherits` [EXTRACTED]
+- [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

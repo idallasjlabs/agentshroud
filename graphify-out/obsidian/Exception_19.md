@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeCallPipeline"
+community: "test_all_modules_enforce.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/test_all_modules_enforcepy
 ---
 
 # Exception
 
 ## Connections
-- [[_Denied]] - `inherits` [EXTRACTED]
+- [[CredentialEntryBlocked]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

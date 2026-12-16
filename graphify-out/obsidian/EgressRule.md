@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressRule"
+community: "EgressApprovalQueue"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/EgressApprovalQueue
 ---
 
 # EgressRule
@@ -21,4 +21,4 @@ tags:
 - [[Represents an egress allowdeny rule.]] - `rationale_for` [EXTRACTED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "lifespan.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/lifespanpy
 ---
 
 # EventBus
 
 ## Connections
-- [[dot-__init__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_12]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-get_recent()]] - `method` [EXTRACTED]
 - [[dot-get_stats()]] - `method` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_subscribed_relay_receives_bus_emissions()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

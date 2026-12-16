@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "TestEgressApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TestEgressApprovalQueue
 ---
 
 # Enum
 
 ## Connections
-- [[ModificationSource]] - `inherits` [EXTRACTED]
-- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
+- [[ApprovalMode]] - `inherits` [EXTRACTED]
+- [[ApprovalResult]] - `inherits` [EXTRACTED]
+- [[RiskLevel_5]] - `inherits` [EXTRACTED]
+- [[egress_approval.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

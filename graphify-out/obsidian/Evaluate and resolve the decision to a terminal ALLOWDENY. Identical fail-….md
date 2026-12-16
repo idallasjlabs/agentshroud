@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "A2APolicyEngine"
+community: "a2a_policy.py"
 location: "L567"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/a2a_policypy
 ---
 
 # Evaluate and resolve the decision to a terminal ALLOW/DENY. Identical fail-…
 
 ## Connections
-- [[dot-enforce()]] - `rationale_for` [EXTRACTED]
+- [[dot-enforce()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/a2a_policypy

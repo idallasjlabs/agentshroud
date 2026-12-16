@@ -11,6 +11,7 @@ tags:
 # Exception
 
 ## Connections
-- [[TokenRejected]] - `inherits` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

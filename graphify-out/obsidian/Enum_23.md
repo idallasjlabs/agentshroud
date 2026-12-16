@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "WebContentScanner"
+community: "test_memory_lifecycle.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/test_memory_lifecyclepy
 ---
 
 # Enum
 
 ## Connections
-- [[FindingSeverity]] - `inherits` [EXTRACTED]
-- [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
+- [[ModificationSource]] - `inherits` [EXTRACTED]
+- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

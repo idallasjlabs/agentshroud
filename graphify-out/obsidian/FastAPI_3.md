@@ -1,17 +1,21 @@
 ---
-source_file: ""
-type: "code"
-community: "lifespan.py"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "test_soc_realtime_coverage.py"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # FastAPI
 
 ## Connections
-- [[lifespan()]] - `references` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose_123]] - `contains` [EXTRACTED]
+- [[Related Notes_59]] - `contains` [EXTRACTED]
+- [[Where Used_5]] - `contains` [EXTRACTED]
+- [[fastapi_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/SubagentMonitor
 ---
 
 # Enum
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[SubagentEventType]] - `inherits` [EXTRACTED]
+- [[subagent_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

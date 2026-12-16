@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPProxy"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/EgressEvent
 ---
 
 # Enum
 
 ## Connections
-- [[MCPTransport]] - `inherits` [EXTRACTED]
-- [[PermissionLevel]] - `inherits` [EXTRACTED]
-- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
+- [[EgressChannel]] - `inherits` [EXTRACTED]
+- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

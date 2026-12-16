@@ -12,8 +12,8 @@ tags:
 # EnvironmentGuard
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_206]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_202]] - `method` [EXTRACTED]
 - [[dot-_contains_env_access_patterns()]] - `method` [EXTRACTED]
 - [[dot-_looks_like_credential()]] - `method` [EXTRACTED]
 - [[dot-_record_leakage()]] - `method` [EXTRACTED]

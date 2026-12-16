@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/LockdownLevel
 ---
 
 # Enum
 
 ## Connections
-- [[Action]] - `inherits` [EXTRACTED]
-- [[Resource]] - `inherits` [EXTRACTED]
-- [[rbac.py]] - `imports_from` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "FileSandboxConfig"
+community: "FileSandbox"
 location: "L598"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandboxConfig
+  - community/FileSandbox
 ---
 
 # Egress monitoring should be available.
 
 ## Connections
-- [[dot-test_egress_monitor_loaded()]] - `rationale_for` [EXTRACTED]
+- [[dot-test_egress_monitor_loaded()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandboxConfig
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

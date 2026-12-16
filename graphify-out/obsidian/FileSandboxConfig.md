@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandboxConfig"
+community: "FileSandbox"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandboxConfig
+  - community/FileSandbox
 ---
 
 # FileSandboxConfig
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_191]] - `references` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_193]] - `references` [EXTRACTED]
 - [[dot-monitor_sandbox()]] - `calls` [EXTRACTED]
 - [[dot-sandbox()]] - `calls` [EXTRACTED]
-- [[dot-test_default_mode_is_enforce()_3]] - `calls` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_7]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_instantiates()]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_mcp_write()]] - `calls` [INFERRED]
 - [[dot-test_file_sandbox_staging_detection()]] - `calls` [INFERRED]
@@ -35,8 +35,8 @@ tags:
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[strict_config()_3]] - `uses` [INFERRED]
+- [[run()_6]] - `calls` [EXTRACTED]
+- [[strict_config()_2]] - `uses` [INFERRED]
 - [[t_sandbox()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_file_sandbox.py]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandboxConfig
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

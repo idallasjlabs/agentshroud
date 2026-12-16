@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[RiskLevel_4]] - `inherits` [EXTRACTED]
-- [[openclawskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

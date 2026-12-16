@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "multi_host_test.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/multi_host_testpy
 ---
 
 # Enum
 
 ## Connections
-- [[FindingType]] - `inherits` [EXTRACTED]
-- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
-- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
+- [[HostStatus]] - `inherits` [EXTRACTED]
+- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/multi_host_testpy

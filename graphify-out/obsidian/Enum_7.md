@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[RiskLevel_2]] - `inherits` [EXTRACTED]
-- [[browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[hermesskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

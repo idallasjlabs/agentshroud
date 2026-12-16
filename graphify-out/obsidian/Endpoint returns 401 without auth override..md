@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_channel_ownership.py"
+source_file: "gateway/tests/test_op_proxy.py"
 type: "rationale"
-community: "app"
-location: "L80"
+community: "_is_op_reference_allowed"
+location: "L185"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/app
+  - community/_is_op_reference_allowed
 ---
 
 # Endpoint returns 401 without auth override.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_requires_auth()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/app
+#graphify/rationale #graphify/EXTRACTED #community/_is_op_reference_allowed

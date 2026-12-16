@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "run"
+community: "lifespan.py"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/lifespanpy
 ---
 
 # Filter outbound response content to remove sensitive information. Args:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-filter_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

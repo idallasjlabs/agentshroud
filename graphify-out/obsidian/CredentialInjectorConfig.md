@@ -12,7 +12,7 @@ tags:
 # CredentialInjectorConfig
 
 ## Connections
-- [[dot-__init__()_234]] - `calls` [EXTRACTED]
+- [[dot-__init__()_236]] - `calls` [EXTRACTED]
 - [[dot-_make_anthropic_injector()]] - `calls` [EXTRACTED]
 - [[dot-injector()]] - `calls` [EXTRACTED]
 - [[dot-injector()_1]] - `calls` [EXTRACTED]

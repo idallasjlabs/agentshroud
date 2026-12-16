@@ -12,14 +12,14 @@ tags:
 # EnhancedApprovalQueue
 
 ## Connections
-- [[dot-__init__()_89]] - `references` [EXTRACTED]
+- [[dot-__init__()_94]] - `references` [EXTRACTED]
 - [[dot-__init__()_113]] - `references` [EXTRACTED]
-- [[dot-__init__()_35]] - `method` [EXTRACTED]
+- [[dot-__init__()_38]] - `method` [EXTRACTED]
 - [[dot-_notify_telegram()]] - `method` [EXTRACTED]
 - [[dot-_schedule_timeout()]] - `method` [EXTRACTED]
 - [[dot-_timeout_request()]] - `method` [EXTRACTED]
 - [[dot-broadcast()]] - `method` [EXTRACTED]
-- [[dot-close()_3]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `method` [EXTRACTED]
 - [[dot-connect()]] - `method` [EXTRACTED]
 - [[dot-decide()]] - `method` [EXTRACTED]
 - [[dot-disconnect()]] - `method` [EXTRACTED]
@@ -52,7 +52,7 @@ tags:
 - [[_submit_enhanced_high_risk()]] - `uses` [INFERRED]
 - [[_submit_tool_call()]] - `uses` [INFERRED]
 - [[approvals.py]] - `imports` [EXTRACTED]
-- [[edge()_2]] - `uses` [INFERRED]
+- [[edge()]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `contains` [EXTRACTED]

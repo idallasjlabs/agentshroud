@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "DataLedger"
+community: "ingest_api/main.py"
 location: "L290"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/ingest_api/mainpy
 ---
 
 # Fetch a single ledger entry by ID Args: entry_id: Entry UUID Returns:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DataLedger
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

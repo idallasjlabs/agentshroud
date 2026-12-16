@@ -12,6 +12,6 @@ tags:
 # Evaluate a single MCP tool call. Pure — no I/O, no side effects beyond best-…
 
 ## Connections
-- [[dot-evaluate()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-evaluate()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "archive_old_events"
+community: "generate_report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/generate_report
 ---
 
 # Connection
 
 ## Connections
-- [[dot-db()]] - `references` [EXTRACTED]
+- [[init_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/generate_report

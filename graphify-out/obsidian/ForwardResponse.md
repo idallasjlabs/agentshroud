@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "forward.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/forwardpy
 ---
 
 # ForwardResponse
 
 ## Connections
-- [[BaseModel_2]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[Response after content is ingested, sanitized, and logged]] - `rationale_for` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/forwardpy

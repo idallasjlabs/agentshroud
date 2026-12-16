@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-record()]] - `calls` [EXTRACTED]
-- [[Enum_18]] - `inherits` [EXTRACTED]
+- [[Enum_16]] - `inherits` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
-- [[str_8]] - `inherits` [EXTRACTED]
+- [[str_7]] - `inherits` [EXTRACTED]
 - [[test_block_rate_computed()]] - `uses` [INFERRED]
 - [[test_empty_module_zero_rate_not_division_error()]] - `uses` [INFERRED]
 - [[test_module_stats.py]] - `imports` [EXTRACTED]
