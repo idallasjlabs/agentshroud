@@ -1042,6 +1042,15 @@ def test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone(accepted):
     assert req["tool_choice"] == accepted
 
 
+def test_fieldflare_shim_drops_reasoning_effort():
+    # Probed 2026-12-16: 400 {"param": "reasoning_effort", "code": "unsupported_value"};
+    # the same request without it returns 200.
+    for value in ("low", "medium", "high"):
+        req = {"model": "gemma-4-26b-a4b-it", "reasoning_effort": value}
+        assert LLMProxy._strip_fieldflare_unsupported_fields(req) is True
+        assert "reasoning_effort" not in req
+
+
 def test_fieldflare_shim_is_noop_without_the_fields():
     req = {"model": "gemma-4-26b-a4b-it", "messages": [{"role": "user", "content": "hi"}]}
     before = dict(req)

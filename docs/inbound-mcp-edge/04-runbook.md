@@ -128,9 +128,9 @@ Forged/replayed tokens, unlisted tools and schema abuse (H1–H3) cannot be driv
 **Only works while marvin is awake with Obsidian open** on the vault: the Local REST API plugin runs inside the Obsidian app, so a sleeping Mac or a closed Obsidian means every `vault_*` call fails (the edge fails closed and audits `internal error`).
 
 1. In Obsidian → Settings → Local REST API (plugin 5.5.2): enable the **HTTP** server (port 27123). Do not use HTTPS 27124 (its self-signed certificate is rejected). Copy the API key. Leave the binding host at `127.0.0.1` until the network decision in the PR is made.
-2. Store the key where the gateway reads it, never in the repo:
-   - preferred: a Docker secret file `obsidian_api_key` mounted into the gateway (`/run/secrets/obsidian_api_key`), which wins when present; or
-   - `AGENTSHROUD_EDGE_OBSIDIAN_KEY=<key>` in `docker/.env` (gitignored). An environment value is visible to `docker inspect`; prefer the secret.
+2. Store the key as the `obsidian_api_key` Docker secret, the only place the gateway reads it (an environment value would be visible to `docker inspect`; `AGENTSHROUD_EDGE_OBSIDIAN_KEY` is ignored). Either:
+   - `docker/setup-secrets.sh store-one obsidian_api_key` (masked prompt; stored in the credential backend, which `asb` extracts on every start); or
+   - write it to `docker/secrets/obsidian_api_key.txt` (gitignored, mode 600). `asb` seeds from this file, so a backend without the item does not blank it.
 3. Set `AGENTSHROUD_EDGE_OBSIDIAN_URL=http://host.docker.internal:27123` in `docker/.env`. The gateway accepts only `http://` on host.docker.internal, localhost, a single-label container name or a private/loopback IP, with a port and no path; anything else hides the tools and logs `Obsidian vault tools NOT offered`.
 4. `asb up`, then confirm the gateway log lists the `vault_*` tools in `Inbound MCP Edge ready: … tools=[…]`.
 5. Reachability check from inside the gateway (no key needed; the plugin's `/` answers without auth): `docker exec agentshroud-gateway python -c "import httpx;print(httpx.get('http://host.docker.internal:27123/', trust_env=False).status_code)"` → `200`.

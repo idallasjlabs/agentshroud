@@ -108,6 +108,8 @@ services:
       # never mounted into the edge — and the edge→gateway service token.
       - edge_signing_key
       - edge_gateway_token
+      # Obsidian Local REST API key for the vault_* tools (#608). Empty = tools off.
+      - obsidian_api_key
     environment:
       - PYTHONUNBUFFERED=1
       - LOG_LEVEL=INFO
@@ -229,10 +231,10 @@ services:
       - AGENTSHROUD_EDGE_PKE_FEEDS=${AGENTSHROUD_EDGE_PKE_FEEDS:-}
       # Obsidian vault "Tasks and Projects" (vault_* tools) via the Local REST API
       # plugin on the host, e.g. http://host.docker.internal:27123 (local hosts only;
-      # see docs/inbound-mcp-edge/04-runbook.md). Both empty (the default) means the
-      # tools are not offered. Set per host in docker/.env, never here.
+      # see docs/inbound-mcp-edge/04-runbook.md). The API key is the obsidian_api_key
+      # secret, never an env var (env shows in `docker inspect`). URL or key empty
+      # (the default) means the tools are not offered. URL per host in docker/.env.
       - AGENTSHROUD_EDGE_OBSIDIAN_URL=${AGENTSHROUD_EDGE_OBSIDIAN_URL:-}
-      - AGENTSHROUD_EDGE_OBSIDIAN_KEY=${AGENTSHROUD_EDGE_OBSIDIAN_KEY:-}
     group_add:
       - "991"   # docker socket GID — read-only service introspection for SOC
     security_opt:
@@ -1210,6 +1212,9 @@ secrets:
   # Tailscale auth key (tagged, for the edge's dedicated Funnel node only).
   edge_funnel_authkey:
     file: ./secrets/edge_funnel_authkey.txt
+  # Obsidian Local REST API key (vault_* tools). Store: setup-secrets.sh store-one obsidian_api_key
+  obsidian_api_key:
+    file: ./secrets/obsidian_api_key.txt
 
 # ── Networks (SCRUM-93 · IEC 62443 FR5 — Restricted Data Flow / network DMZ) ─────
 # THREE-TIER SEGMENTATION:

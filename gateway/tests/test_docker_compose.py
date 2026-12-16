@@ -156,3 +156,26 @@ class TestAllComposeFilesValid:
         with open(path) as f:
             data = yaml.safe_load(f)
         assert "services" in data, f"{compose_file} must have 'services' key"
+
+
+class TestObsidianKeySecret:
+    """#608 follow-up: the vault key reaches the gateway only as a Docker secret."""
+
+    def test_gateway_mounts_the_secret_and_has_no_key_env(self):
+        compose = _load_compose("docker/docker-compose.yml")
+        gateway = compose["services"]["gateway"]
+        mounted = [s if isinstance(s, str) else s.get("source") for s in gateway["secrets"]]
+        assert "obsidian_api_key" in mounted
+        assert compose["secrets"]["obsidian_api_key"]["file"] == "./secrets/obsidian_api_key.txt"
+        assert not any("OBSIDIAN_KEY" in e for e in gateway.get("environment") or [])
+
+    def test_asb_seeds_and_overrides_the_secret(self):
+        asb = (REPO_ROOT / "scripts/asb").read_text()
+        # Both override heredocs (before and after extract) point compose at the tmpdir.
+        assert asb.count("  obsidian_api_key:\n    file: ${tmpdir}/obsidian_api_key.txt") == 2
+        placeholders = asb.split("for name in gateway_password", 1)[1].split("; do", 1)[0]
+        assert "obsidian_api_key" in placeholders
+
+    def test_setup_secrets_defines_the_secret(self):
+        defs = (REPO_ROOT / "docker/setup-secrets.sh").read_text()
+        assert '"obsidian_api_key|' in defs

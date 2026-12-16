@@ -396,6 +396,8 @@ declare -a SECRET_DEFS=(
     # Tagged Tailscale auth key for the Inbound MCP Edge's dedicated Funnel node
     # (docker-compose.yml agentshroud-edge-funnel). Used once, at first login.
     "edge_funnel_authkey|Tailscale auth key for the edge Funnel node (tskey-auth-..., tagged)|yes|yes|all"
+    # Obsidian Local REST API key for the edge's vault_* tools (gateway only).
+    "obsidian_api_key|Obsidian Local REST API key (vault_* edge tools)|yes|yes|all"
 )
 
 # ── Inbound MCP Edge secrets (SCRUM-215) ───────────────────────────────────────
