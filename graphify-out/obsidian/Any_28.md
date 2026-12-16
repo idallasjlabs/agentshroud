@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPermissionManager"
+community: "LLMProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/LLMProxy
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_4]] - `references` [EXTRACTED]
+- [[dot-_filter_streaming_event()]] - `references` [EXTRACTED]
+- [[dot-proxy_messages_streaming()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

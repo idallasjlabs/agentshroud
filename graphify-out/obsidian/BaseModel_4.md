@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "chat"
+community: "api.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chat
+  - community/apipy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ChatRequest]] - `inherits` [EXTRACTED]
-- [[ChatResponse]] - `inherits` [EXTRACTED]
+- [[ConfigUpdate]] - `inherits` [EXTRACTED]
+- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
+- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
+- [[KillSwitchAction]] - `inherits` [EXTRACTED]
+- [[ModeRequest]] - `inherits` [EXTRACTED]
+- [[UpdateRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chat
+#graphify/code #graphify/EXTRACTED #community/apipy

@@ -1,18 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "._validate_network_definitions"
+community: "EdgeOAuthService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_validate_network_definitions
+  - community/EdgeOAuthService
 ---
 
 # Any
 
 ## Connections
-- [[dot-_parse_service_network_config()]] - `references` [EXTRACTED]
-- [[dot-_validate_network_definitions()]] - `references` [EXTRACTED]
-- [[dot-get_security_report()]] - `references` [EXTRACTED]
+- [[dot-__init__()_116]] - `references` [EXTRACTED]
+- [[dot-_issue()]] - `references` [EXTRACTED]
+- [[dot-authorize()]] - `references` [EXTRACTED]
+- [[dot-consent_view()]] - `references` [EXTRACTED]
+- [[dot-exchange_authorization_code()]] - `references` [EXTRACTED]
+- [[dot-exchange_refresh_token()]] - `references` [EXTRACTED]
+- [[dot-get_client()_1]] - `references` [EXTRACTED]
+- [[dot-load_access_token()]] - `references` [EXTRACTED]
+- [[dot-load_authorization_code()]] - `references` [EXTRACTED]
+- [[dot-load_refresh_token()]] - `references` [EXTRACTED]
+- [[dot-register_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_validate_network_definitions
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

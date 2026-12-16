@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResourceGuardAlertBridge"
+community: "LogBuffer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuardAlertBridge
+  - community/LogBuffer
 ---
 
 # Any
 
 ## Connections
-- [[dot-_build_bridge()]] - `references` [EXTRACTED]
+- [[dot-recent()]] - `references` [EXTRACTED]
+- [[dot-tail()]] - `references` [EXTRACTED]
+- [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuardAlertBridge
+#graphify/code #graphify/EXTRACTED #community/LogBuffer

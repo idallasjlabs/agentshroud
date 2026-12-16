@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "lifespan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/lifespan
 ---
 
 # Any
 
 ## Connections
-- [[dot-broadcast()]] - `references` [EXTRACTED]
-- [[dot-submit_tool_request()_2]] - `references` [EXTRACTED]
+- [[dot-to_dict()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/lifespan

@@ -1,26 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/ApprovalRequest
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_101]] - `references` [EXTRACTED]
-- [[dot-_issue()]] - `references` [EXTRACTED]
-- [[dot-authorize()]] - `references` [EXTRACTED]
-- [[dot-consent_view()]] - `references` [EXTRACTED]
-- [[dot-exchange_authorization_code()]] - `references` [EXTRACTED]
-- [[dot-exchange_refresh_token()]] - `references` [EXTRACTED]
-- [[dot-get_client()]] - `references` [EXTRACTED]
-- [[dot-load_access_token()]] - `references` [EXTRACTED]
-- [[dot-load_authorization_code()]] - `references` [EXTRACTED]
-- [[dot-load_refresh_token()]] - `references` [EXTRACTED]
-- [[dot-register_client()]] - `references` [EXTRACTED]
+- [[dot-_append_audit_event()]] - `references` [EXTRACTED]
+- [[dot-broadcast()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

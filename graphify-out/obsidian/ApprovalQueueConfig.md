@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "EdgeStore"
+community: "ApprovalRequest"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/ApprovalRequest
 ---
 
 # ApprovalQueueConfig
 
 ## Connections
+- [[dot-__init__()_185]] - `references` [EXTRACTED]
 - [[dot-__init__()_91]] - `references` [EXTRACTED]
-- [[dot-__init__()_195]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
@@ -21,17 +21,17 @@ tags:
 - [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
 - [[Approval queue configuration]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[TestPersistence_2]] - `uses` [INFERRED]
+- [[TestPersistence_1]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
 - [[TestToolRiskClassification]] - `uses` [INFERRED]
 - [[_queue()]] - `calls` [EXTRACTED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
-- [[approval_queue()]] - `uses` [INFERRED]
+- [[approval_queue()_1]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_2]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

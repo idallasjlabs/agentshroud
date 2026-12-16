@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[dot-get_recent()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_1]] - `references` [EXTRACTED]
+- [[dot-get_stats()]] - `references` [EXTRACTED]
 - [[dot-to_dict()]] - `references` [EXTRACTED]
 - [[make_event()]] - `references` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "rationale"
-community: "GroupWorkspaceManager"
+community: "TeamsConfig"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/TeamsConfig
 ---
 
 # Canonical workspace id for a direct-message context: ``dm-{user_id}``.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-dm_workspace_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

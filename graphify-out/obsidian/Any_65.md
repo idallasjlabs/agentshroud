@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "canvas_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/canvas_proxypy
 ---
 
 # Any
 
 ## Connections
-- [[dot-check_permission()]] - `references` [EXTRACTED]
-- [[dot-get_user_permissions_summary()]] - `references` [EXTRACTED]
+- [[_handle_http()]] - `references` [EXTRACTED]
+- [[_handle_websocket()]] - `references` [EXTRACTED]
+- [[canvas_proxy_app()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/canvas_proxypy

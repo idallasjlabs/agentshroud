@@ -12,7 +12,7 @@ tags:
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[Purpose_50]] - `contains` [EXTRACTED]
+- [[Purpose_47]] - `contains` [EXTRACTED]
 - [[Related Skills_12]] - `contains` [EXTRACTED]
 - [[Usage_18]] - `contains` [EXTRACTED]
 - [[browserREADME]] - `contains` [EXTRACTED]

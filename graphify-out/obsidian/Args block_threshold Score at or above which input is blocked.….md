@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "rationale"
-community: "TestPromptGuard"
+community: "PromptGuard"
 location: "L590"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/PromptGuard
 ---
 
 # Args: block_threshold: Score at or above which input is blocked.…
 
 ## Connections
-- [[dot-__init__()_194]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_155]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

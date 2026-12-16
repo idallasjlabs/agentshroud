@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/EnhancedApprovalQueue
 ---
 
 # Any
 
 ## Connections
-- [[dot-_audit()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_4]] - `references` [EXTRACTED]
-- [[dot-to_dict()_4]] - `references` [EXTRACTED]
+- [[dot-broadcast()]] - `references` [EXTRACTED]
+- [[dot-submit_tool_request()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

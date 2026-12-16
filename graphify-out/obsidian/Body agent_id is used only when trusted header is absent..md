@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "TestMCPProxyEndpoint"
 location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/TestMCPProxyEndpoint
 ---
 
 # Body agent_id is used only when trusted header is absent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_body_agent_id_used_when_header_missing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/TestMCPProxyEndpoint

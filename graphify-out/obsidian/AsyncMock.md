@@ -12,10 +12,10 @@ tags:
 # AsyncMock
 
 ## Connections
-- [[dot-__call__()_12]] - `method` [EXTRACTED]
-- [[dot-__init__()_172]] - `method` [EXTRACTED]
+- [[dot-__call__()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_105]] - `method` [EXTRACTED]
 - [[dot-__init__()_89]] - `calls` [INFERRED]
-- [[dot-__init__()_225]] - `calls` [INFERRED]
+- [[dot-__init__()_224]] - `calls` [INFERRED]
 - [[dot-_handler()]] - `calls` [INFERRED]
 - [[dot-_mock_request()]] - `calls` [INFERRED]
 - [[dot-_mock_websocket()]] - `calls` [INFERRED]
@@ -192,10 +192,10 @@ tags:
 - [[_make_ws()]] - `calls` [INFERRED]
 - [[_mock_ws()]] - `calls` [INFERRED]
 - [[_run_disconnect_test()]] - `calls` [INFERRED]
+- [[client()_1]] - `calls` [INFERRED]
 - [[client()_2]] - `calls` [INFERRED]
-- [[client()_3]] - `calls` [INFERRED]
 - [[mock_create_subprocess()]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
 - [[test_audit_export_cef()]] - `calls` [INFERRED]
 - [[test_audit_export_exporter_raises()]] - `calls` [INFERRED]
 - [[test_audit_export_json_dict_payload()]] - `calls` [INFERRED]

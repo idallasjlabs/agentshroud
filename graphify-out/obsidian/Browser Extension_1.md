@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Browser Support]] - `contains` [EXTRACTED]
-- [[Features_5]] - `contains` [EXTRACTED]
-- [[Implementation Status_2]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
+- [[Implementation Status_1]] - `contains` [EXTRACTED]
 - [[Privacy Features]] - `contains` [EXTRACTED]
 - [[Structure_2]] - `contains` [EXTRACTED]
 - [[browser-extensionREADME]] - `contains` [EXTRACTED]

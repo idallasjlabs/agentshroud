@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "EdgeStore"
+community: "lifespan.py"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/lifespanpy
 ---
 
 # Channel ownership configuration (P3: Telegram + email oversight, P5: iMessage)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ChannelsConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EdgeStore
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

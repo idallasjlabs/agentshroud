@@ -12,7 +12,7 @@ tags:
 # Agent Routing (P0)
 
 ## Connections
-- [[Fixed_6]] - `contains` [EXTRACTED]
-- [[Fixed_9]] - `contains` [EXTRACTED]
+- [[Fixed_5]] - `contains` [EXTRACTED]
+- [[Fixed_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

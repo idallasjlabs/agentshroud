@@ -12,7 +12,7 @@ tags:
 # AppleContainerEngine
 
 ## Connections
-- [[dot-__init__()_184]] - `method` [EXTRACTED]
+- [[dot-__init__()_168]] - `method` [EXTRACTED]
 - [[dot-_cmd()_2]] - `method` [EXTRACTED]
 - [[dot-build()_3]] - `method` [EXTRACTED]
 - [[dot-compose_down()_3]] - `method` [EXTRACTED]
@@ -28,9 +28,9 @@ tags:
 - [[dot-pull()_3]] - `method` [EXTRACTED]
 - [[dot-push()_4]] - `method` [EXTRACTED]
 - [[dot-rm()_3]] - `method` [EXTRACTED]
-- [[dot-run()_11]] - `method` [EXTRACTED]
-- [[dot-setup_method()_4]] - `calls` [EXTRACTED]
-- [[dot-stop()_9]] - `method` [EXTRACTED]
+- [[dot-run()_8]] - `method` [EXTRACTED]
+- [[dot-setup_method()_2]] - `calls` [EXTRACTED]
+- [[dot-stop()_7]] - `method` [EXTRACTED]
 - [[dot-unpause()_3]] - `method` [EXTRACTED]
 - [[dot-volume_create()_3]] - `method` [EXTRACTED]
 - [[dot-volume_rm()_3]] - `method` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[ContainerEngine]] - `inherits` [EXTRACTED]
 - [[ContainerInfo]] - `uses` [INFERRED]
 - [[TestAppleContainerEngine]] - `uses` [INFERRED]
-- [[TestGetEngine]] - `uses` [INFERRED]
+- [[TestGetEngine_1]] - `uses` [INFERRED]
 - [[apple_engine.py]] - `contains` [EXTRACTED]
 - [[get_engine()]] - `uses` [INFERRED]
 - [[runtime__init__.py]] - `imports` [EXTRACTED]

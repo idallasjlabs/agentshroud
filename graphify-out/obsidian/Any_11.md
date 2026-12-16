@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "EnvelopeSigner"
+community: "FileIntegrityRecord"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/FileIntegrityRecord
 ---
 
 # Any
 
 ## Connections
-- [[dot-_parse()]] - `references` [EXTRACTED]
-- [[dot-run()]] - `references` [EXTRACTED]
-- [[dot-run()_1]] - `references` [EXTRACTED]
-- [[dot-run()_2]] - `references` [EXTRACTED]
+- [[dot-from_dict()_1]] - `references` [EXTRACTED]
+- [[dot-get_integrity_status()]] - `references` [EXTRACTED]
+- [[dot-get_recent_alerts()]] - `references` [EXTRACTED]
+- [[dot-to_dict()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/FileIntegrityRecord

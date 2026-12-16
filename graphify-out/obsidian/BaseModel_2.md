@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/managementpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[GroupConfig]] - `inherits` [EXTRACTED]
-- [[ProjectConfig]] - `inherits` [EXTRACTED]
-- [[TeamsConfig]] - `inherits` [EXTRACTED]
+- [[EgressAllowlistResponse]] - `inherits` [EXTRACTED]
+- [[EgressAllowlistUpdate]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/managementpy

@@ -23,10 +23,10 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[start_service()_1]] - `uses` [INFERRED]
 - [[stop_service()_2]] - `uses` [INFERRED]
-- [[str_16]] - `inherits` [EXTRACTED]
+- [[str_15]] - `inherits` [EXTRACTED]
 - [[test_approvals_mfa_required_is_403()]] - `uses` [INFERRED]
 - [[test_killswitch_failure_is_audited_as_failed()]] - `uses` [INFERRED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
-- [[update_service()]] - `uses` [INFERRED]
+- [[update_service()_1]] - `uses` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/soc/routerpy

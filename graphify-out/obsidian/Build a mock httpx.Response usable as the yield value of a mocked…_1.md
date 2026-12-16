@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
 community: "mock_stream"
-location: "L558"
+location: "L1119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Build a mock httpx.Response usable as the yield value of a mocked…
 
 ## Connections
-- [[_mock_llm_stream_resp()]] - `rationale_for` [EXTRACTED]
+- [[_mock_stream_resp()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/mock_stream

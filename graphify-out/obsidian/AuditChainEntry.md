@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "AuditChain"
+community: "SecurityPipeline"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/SecurityPipeline
 ---
 
 # AuditChainEntry
@@ -15,8 +15,8 @@ tags:
 - [[dot-append()_1]] - `calls` [EXTRACTED]
 - [[dot-append_block()]] - `references` [EXTRACTED]
 - [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-entries()_1]] - `references` [EXTRACTED]
+- [[dot-entries()]] - `references` [EXTRACTED]
 - [[An entry in the SHA-256 hash chain audit ledger.]] - `rationale_for` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

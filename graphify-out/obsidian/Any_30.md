@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "KillSwitchConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/KillSwitchConfig
 ---
 
 # Any
 
 ## Connections
-- [[args_sha256()]] - `references` [EXTRACTED]
-- [[render_card()]] - `references` [EXTRACTED]
+- [[dot-to_dict()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

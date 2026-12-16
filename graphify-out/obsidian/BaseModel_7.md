@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "CompetitiveIntelReport"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/TeamsConfig
 ---
 
 # BaseModel
 
 ## Connections
-- [[Citation]] - `inherits` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
-- [[CompetitorEntry]] - `inherits` [EXTRACTED]
+- [[GroupConfig]] - `inherits` [EXTRACTED]
+- [[ProjectConfig]] - `inherits` [EXTRACTED]
+- [[TeamsConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

@@ -12,7 +12,7 @@ tags:
 # AlertStore
 
 ## Connections
-- [[dot-__init__()_171]] - `method` [EXTRACTED]
+- [[dot-__init__()_166]] - `method` [EXTRACTED]
 - [[dot-push()_3]] - `method` [EXTRACTED]
 - [[dot-recent()]] - `method` [EXTRACTED]
 - [[dot-summary()]] - `method` [EXTRACTED]

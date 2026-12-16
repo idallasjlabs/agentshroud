@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "rationale"
-community: "EdgeStore"
+community: "MCPPolicyEngine"
 location: "L433"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/MCPPolicyEngine
 ---
 
 # Build a REAL EnhancedApprovalQueue with a default ToolRiskConfig. The default…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_real_queue()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EdgeStore
+#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine

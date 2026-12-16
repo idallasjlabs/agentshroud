@@ -12,7 +12,7 @@ tags:
 # A2AProxyResult
 
 ## Connections
-- [[dot-_audit()_1]] - `references` [EXTRACTED]
+- [[dot-_audit()]] - `references` [EXTRACTED]
 - [[dot-process_agent_card_request()]] - `calls` [EXTRACTED]
 - [[dot-process_inbound_request()]] - `calls` [EXTRACTED]
 - [[Result of proxying a single inbound A2A request.]] - `rationale_for` [EXTRACTED]

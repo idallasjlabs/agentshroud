@@ -12,7 +12,7 @@ tags:
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Purpose_90]] - `contains` [EXTRACTED]
+- [[Purpose_87]] - `contains` [EXTRACTED]
 - [[Related Skills_52]] - `contains` [EXTRACTED]
 - [[Usage_58]] - `contains` [EXTRACTED]
 - [[openclawskillsi-apolloREADME]] - `contains` [EXTRACTED]

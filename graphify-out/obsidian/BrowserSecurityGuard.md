@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "BrowserSecurityGuard"
+community: "middleware.py"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/middlewarepy
 ---
 
 # BrowserSecurityGuard
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_119]] - `calls` [EXTRACTED]
-- [[dot-__init__()_142]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_177]] - `calls` [EXTRACTED]
+- [[dot-__init__()_213]] - `method` [EXTRACTED]
 - [[dot-analyze_content()]] - `method` [EXTRACTED]
 - [[dot-analyze_screenshot()]] - `method` [EXTRACTED]
 - [[dot-can_enter_credentials()]] - `method` [EXTRACTED]
@@ -26,8 +26,8 @@ tags:
 - [[WebProxy]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 - [[guard()_3]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

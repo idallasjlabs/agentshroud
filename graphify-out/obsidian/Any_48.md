@@ -1,21 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "._extract_egress_targets"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/MiddlewareManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
-- [[dot-_extract_egress_targets()]] - `references` [EXTRACTED]
-- [[dot-_sanitize_admin_private_data()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_13]] - `references` [EXTRACTED]
-- [[dot-send_request()_1]] - `references` [EXTRACTED]
-- [[dot-send_request()_2]] - `references` [EXTRACTED]
+- [[dot-_analyze_request_for_rbac()]] - `references` [EXTRACTED]
+- [[dot-_check_cross_session_access()]] - `references` [EXTRACTED]
+- [[dot-_check_rbac_permissions()]] - `references` [EXTRACTED]
+- [[dot-_enforce_session_isolation()]] - `references` [EXTRACTED]
+- [[dot-_extract_user_id()_1]] - `references` [EXTRACTED]
+- [[dot-_is_tool_call_request()]] - `references` [EXTRACTED]
+- [[dot-process_request()]] - `references` [EXTRACTED]
+- [[dot-process_tool_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

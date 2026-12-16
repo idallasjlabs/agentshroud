@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "EdgeStore"
+community: "ApprovalStore"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/ApprovalStore
 ---
 
 # ApprovalStore
 
 ## Connections
-- [[dot-__init__()_91]] - `references` [EXTRACTED]
-- [[dot-__init__()_92]] - `method` [EXTRACTED]
-- [[dot-close()_8]] - `method` [EXTRACTED]
-- [[dot-initialize()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `references` [EXTRACTED]
+- [[dot-__init__()_208]] - `method` [EXTRACTED]
+- [[dot-close()_22]] - `method` [EXTRACTED]
+- [[dot-initialize()_2]] - `method` [EXTRACTED]
 - [[dot-load_all()_1]] - `method` [EXTRACTED]
 - [[dot-load_pending()]] - `method` [EXTRACTED]
 - [[dot-save()_2]] - `method` [EXTRACTED]
@@ -27,18 +27,18 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[SQLite-backed persistence for approval queue items.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `uses` [INFERRED]
-- [[TestPersistence_2]] - `uses` [INFERRED]
+- [[TestPersistence_1]] - `uses` [INFERRED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[approval_queuestore.py]] - `contains` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_2]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `imports` [EXTRACTED]
 - [[env()]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
-- [[store()_2]] - `uses` [INFERRED]
 - [[store()_3]] - `uses` [INFERRED]
+- [[store()_1]] - `uses` [INFERRED]
 - [[temp_store()]] - `uses` [INFERRED]
 - [[test_approval_store.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/ApprovalStore

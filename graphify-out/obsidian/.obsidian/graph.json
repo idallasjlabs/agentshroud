@@ -1,7 +1,7 @@
 {
   "colorGroups": [
     {
-      "query": "tag:#community/lifespanpy",
+      "query": "tag:#community/PIIConfig",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -22,7 +22,7 @@
       }
     },
     {
-      "query": "tag:#community/_linked",
+      "query": "tag:#community/EdgeOAuthService",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -43,14 +43,14 @@
       }
     },
     {
-      "query": "tag:#community/TestPromptGuard",
+      "query": "tag:#community/call_pipelinepy",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/test_routerpy",
+      "query": "tag:#community/TelegramAPIProxy",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -92,7 +92,7 @@
       }
     },
     {
-      "query": "tag:#community/TeamsConfig",
+      "query": "tag:#community/telegram_proxypy",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -113,7 +113,7 @@
       }
     },
     {
-      "query": "tag:#community/TelegramAPIProxy",
+      "query": "tag:#community/TestCollaboratorPromptClassifiers",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -176,7 +176,7 @@
       }
     },
     {
-      "query": "tag:#community/web_proxypy",
+      "query": "tag:#community/EgressEvent",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -190,7 +190,7 @@
       }
     },
     {
-      "query": "tag:#community/_make_proxy",
+      "query": "tag:#community/AsyncMock",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -211,21 +211,21 @@
       }
     },
     {
-      "query": "tag:#community/FileSandbox",
+      "query": "tag:#community/MiddlewareManager",
       "color": {
         "a": 1,
         "rgb": 5142951
       }
     },
     {
-      "query": "tag:#community/SharedMemoryManager",
+      "query": "tag:#community/TeamsConfig",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/HTTPConnectProxy",
+      "query": "tag:#community/test_http_proxy_coveragepy",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -239,7 +239,7 @@
       }
     },
     {
-      "query": "tag:#community/PathIsolationManager",
+      "query": "tag:#community/test_tool_aclpy",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -288,7 +288,7 @@
       }
     },
     {
-      "query": "tag:#community/test_privilege_separationpy",
+      "query": "tag:#community/TestPatternMatching",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -309,7 +309,7 @@
       }
     },
     {
-      "query": "tag:#community/AsyncMock",
+      "query": "tag:#community/_make_proxy",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -393,21 +393,21 @@
       }
     },
     {
-      "query": "tag:#community/__init__",
+      "query": "tag:#community/DNSFilterConfig",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/TestNetworkValidator",
+      "query": "tag:#community/NetworkValidator",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/TrustLevel",
+      "query": "tag:#community/ToolACLEnforcer",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -435,7 +435,7 @@
       }
     },
     {
-      "query": "tag:#community/tool_result_injectionpy",
+      "query": "tag:#community/ToolResultInjectionScanner",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -456,7 +456,7 @@
       }
     },
     {
-      "query": "tag:#community/GroupWorkspaceManager",
+      "query": "tag:#community/A2APolicyConfig",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -477,14 +477,14 @@
       }
     },
     {
-      "query": "tag:#community/compute_backoff",
+      "query": "tag:#community/test_events_api_envelope_dispatches_handle_event",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/test_http_proxypy",
+      "query": "tag:#community/HTTPConnectProxy",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -498,7 +498,7 @@
       }
     },
     {
-      "query": "tag:#community/MiddlewareManager",
+      "query": "tag:#community/CanaryTripwire",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -526,7 +526,7 @@
       }
     },
     {
-      "query": "tag:#community/ApprovalRequest",
+      "query": "tag:#community/test_redteam_probespy",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -547,7 +547,7 @@
       }
     },
     {
-      "query": "tag:#community/LogSanitizer",
+      "query": "tag:#community/deep_security_test",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -561,14 +561,14 @@
       }
     },
     {
-      "query": "tag:#community/test_mcp_proxypy",
+      "query": "tag:#community/MCPInspector",
       "color": {
         "a": 1,
         "rgb": 5142951
       }
     },
     {
-      "query": "tag:#community/test_adversarial_injectionpy",
+      "query": "tag:#community/_filter_outbound",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -596,7 +596,7 @@
       }
     },
     {
-      "query": "tag:#community/TestOutputCanary",
+      "query": "tag:#community/middlewarepy",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -617,14 +617,14 @@
       }
     },
     {
-      "query": "tag:#community/test_config_hot_reloadpy",
+      "query": "tag:#community/ObsidianVault",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/TestRejected",
+      "query": "tag:#community/mock_stream",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -673,14 +673,14 @@
       }
     },
     {
-      "query": "tag:#community/_token",
+      "query": "tag:#community/test_edge_pipelinepy",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/forwardpy",
+      "query": "tag:#community/test_edge_obsidian_vaultpy",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -694,7 +694,7 @@
       }
     },
     {
-      "query": "tag:#community/_extract_first_egress_target",
+      "query": "tag:#community/TestOutboundClassifierHelpers",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -708,7 +708,7 @@
       }
     },
     {
-      "query": "tag:#community/_audit_entry",
+      "query": "tag:#community/SecurityEvent",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -750,7 +750,7 @@
       }
     },
     {
-      "query": "tag:#community/middlewarepy",
+      "query": "tag:#community/UserSessionManager",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -764,7 +764,7 @@
       }
     },
     {
-      "query": "tag:#community/test_clamav_pipelinepy",
+      "query": "tag:#community/PipelineAction",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -806,7 +806,7 @@
       }
     },
     {
-      "query": "tag:#community/ProxyResult",
+      "query": "tag:#community/TestMCPProxyEndpoint",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -869,7 +869,7 @@
       }
     },
     {
-      "query": "tag:#community/mock_stream",
+      "query": "tag:#community/_call_llm_stream",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -918,7 +918,7 @@
       }
     },
     {
-      "query": "tag:#community/fastapimd",
+      "query": "tag:#community/test_securitypy",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -946,7 +946,7 @@
       }
     },
     {
-      "query": "tag:#community/ContainerConfig",
+      "query": "tag:#community/EdgeStore",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -981,7 +981,7 @@
       }
     },
     {
-      "query": "tag:#community/TestMultiTurnTracker",
+      "query": "tag:#community/MultiTurnTracker",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -1037,14 +1037,14 @@
       }
     },
     {
-      "query": "tag:#community/ContributorManager",
+      "query": "tag:#community/_ctx",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/asyncio",
+      "query": "tag:#community/SecurityPipeline",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -1156,7 +1156,7 @@
       }
     },
     {
-      "query": "tag:#community/EgressAction",
+      "query": "tag:#community/_make_filter",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -1219,14 +1219,14 @@
       }
     },
     {
-      "query": "tag:#community/test_dashboardpy",
+      "query": "tag:#community/TestManagementWSTokenScoping",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/CanaryTripwire",
+      "query": "tag:#community/_linked",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -1240,21 +1240,21 @@
       }
     },
     {
-      "query": "tag:#community/context_guardpy",
+      "query": "tag:#community/SSHProxy",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/test_security_toolchainpy",
+      "query": "tag:#community/generate_report",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/_PipelineCaptor",
+      "query": "tag:#community/_patch_open",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -1422,7 +1422,7 @@
       }
     },
     {
-      "query": "tag:#community/test_all_modules_enforcepy",
+      "query": "tag:#community/SecurityConfig",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -1478,7 +1478,7 @@
       }
     },
     {
-      "query": "tag:#community/SSHProxy",
+      "query": "tag:#community/_b64",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -1527,7 +1527,7 @@
       }
     },
     {
-      "query": "tag:#community/EdgeStore",
+      "query": "tag:#community/ApprovalRequest",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -1709,7 +1709,7 @@
       }
     },
     {
-      "query": "tag:#community/hermes_dashboard_ws_proxy",
+      "query": "tag:#community/test_main_endpointspy",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -1905,7 +1905,7 @@
       }
     },
     {
-      "query": "tag:#community/AuditChain",
+      "query": "tag:#community/test_security_integrationpy",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -1926,7 +1926,7 @@
       }
     },
     {
-      "query": "tag:#community/generate_compose",
+      "query": "tag:#community/test_runtime_enginespy",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -1940,7 +1940,7 @@
       }
     },
     {
-      "query": "tag:#community/parse_trivy_output",
+      "query": "tag:#community/test_security_toolchainpy",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -2248,7 +2248,7 @@
       }
     },
     {
-      "query": "tag:#community/BrowserSecurityGuard",
+      "query": "tag:#community/TestSocialEngineeringDetection",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -2353,7 +2353,7 @@
       }
     },
     {
-      "query": "tag:#community/test_dns_canvas_coveragepy",
+      "query": "tag:#community/make_fake_socket_module",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -2430,14 +2430,14 @@
       }
     },
     {
-      "query": "tag:#community/TestSessionPathSeparation",
+      "query": "tag:#community/EncodingDetector",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/OutputCanary",
+      "query": "tag:#community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -2493,7 +2493,7 @@
       }
     },
     {
-      "query": "tag:#community/Inbound_MCP_Edge__Agent_Coverage_and_Vendor_Onboarding",
+      "query": "tag:#community/Inbound_MCP_Edge__Runbook",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -2535,7 +2535,7 @@
       }
     },
     {
-      "query": "tag:#community/is_quota_exhausted",
+      "query": "tag:#community/TestResourceGuard",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -2787,7 +2787,7 @@
       }
     },
     {
-      "query": "tag:#community/SessionContext",
+      "query": "tag:#community/descriptorspy",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -2808,7 +2808,7 @@
       }
     },
     {
-      "query": "tag:#community/MultiTurnTracker",
+      "query": "tag:#community/AuditEvent",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -2822,7 +2822,7 @@
       }
     },
     {
-      "query": "tag:#community/TestAgentsRegistry",
+      "query": "tag:#community/test_daily_cve_reportpy",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -3011,7 +3011,7 @@
       }
     },
     {
-      "query": "tag:#community/A2APolicyConfig",
+      "query": "tag:#community/_extract_first_egress_target",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -3025,21 +3025,21 @@
       }
     },
     {
-      "query": "tag:#community/NetworkValidator",
+      "query": "tag:#community/asyncio",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/AuditExporter",
+      "query": "tag:#community/asyncio",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/HeuristicClassifier",
+      "query": "tag:#community/normalize_input",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -3060,7 +3060,7 @@
       }
     },
     {
-      "query": "tag:#community/dashboard_endpointspy",
+      "query": "tag:#community/HTTPForwarder",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -3130,7 +3130,7 @@
       }
     },
     {
-      "query": "tag:#community/test_dashboard_endpointspy",
+      "query": "tag:#community/Session",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -3165,14 +3165,14 @@
       }
     },
     {
-      "query": "tag:#community/TestKeyLeakDetection",
+      "query": "tag:#community/test_dashboard_endpointspy",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/ApprovalHardening",
+      "query": "tag:#community/TestMCPResultEndpoint",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -3214,7 +3214,7 @@
       }
     },
     {
-      "query": "tag:#community/LockdownLevel",
+      "query": "tag:#community/AuditExporter",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -3417,21 +3417,21 @@
       }
     },
     {
-      "query": "tag:#community/deep_security_test",
+      "query": "tag:#community/PromptGuard",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/InstructionEnvelope",
+      "query": "tag:#community/test_edge_facadespy",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/ToolChainAnalyzer",
+      "query": "tag:#community/DriftDetector",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -3585,7 +3585,7 @@
       }
     },
     {
-      "query": "tag:#community/TestObservatoryMode",
+      "query": "tag:#community/dashboard_endpointspy",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -3634,7 +3634,7 @@
       }
     },
     {
-      "query": "tag:#community/asyncio",
+      "query": "tag:#community/test_e2e_watchtowerpy",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -3788,7 +3788,7 @@
       }
     },
     {
-      "query": "tag:#community/AuditEvent",
+      "query": "tag:#community/FalcoAlertWatcher",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -4033,7 +4033,7 @@
       }
     },
     {
-      "query": "tag:#community/test_daily_cve_reportpy",
+      "query": "tag:#community/_build_image_targets",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -4068,7 +4068,7 @@
       }
     },
     {
-      "query": "tag:#community/asyncio",
+      "query": "tag:#community/_fake_ws",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -4341,7 +4341,7 @@
       }
     },
     {
-      "query": "tag:#community/FalcoAlertWatcher",
+      "query": "tag:#community/_get_disk_io_stats",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -4362,14 +4362,14 @@
       }
     },
     {
-      "query": "tag:#community/test_forward_routingpy",
+      "query": "tag:#community/StatusResponse",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/_FakeWSConnect",
+      "query": "tag:#community/verify_killswitch",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -4964,7 +4964,7 @@
       }
     },
     {
-      "query": "tag:#community/test_context_integritypy",
+      "query": "tag:#community/test_alert_dispatcher_retrypy",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -4978,42 +4978,42 @@
       }
     },
     {
-      "query": "tag:#community/generate-cve-pagepy",
+      "query": "tag:#community/list_cve_agents",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/tool_chain_analyzerpy",
+      "query": "tag:#community/parse_query",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/analyze_tool_call",
+      "query": "tag:#community/test_tool_chain_analyzerpy",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/get_trivy_image_summaries",
+      "query": "tag:#community/WebProxyResult",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/PassthroughPipeline",
+      "query": "tag:#community/SSHWriteResult",
       "color": {
         "a": 1,
         "rgb": 15583560
       }
     },
     {
-      "query": "tag:#community/test_network_validator_gatepy",
+      "query": "tag:#community/run_trivy_scan",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -5265,7 +5265,7 @@
       }
     },
     {
-      "query": "tag:#community/TestEnvelopeSigner",
+      "query": "tag:#community/TestEgressFilterConfig",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -5279,7 +5279,7 @@
       }
     },
     {
-      "query": "tag:#community/TestKeyRotation",
+      "query": "tag:#community/TestInteractiveApproval",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -5314,7 +5314,7 @@
       }
     },
     {
-      "query": "tag:#community/analyze_message",
+      "query": "tag:#community/test_file_sandboxpy",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -5510,7 +5510,7 @@
       }
     },
     {
-      "query": "tag:#community/WS-E_Security_Audit__AgentShroud_v12_Gateway__OpenClaw__Hermes",
+      "query": "tag:#community/Part_2__Red-Team_Attack_Run_SCRUM-73",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -5615,7 +5615,7 @@
       }
     },
     {
-      "query": "tag:#community/TestContextIntegrityScorer",
+      "query": "tag:#community/test_context_integritypy",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -5643,21 +5643,21 @@
       }
     },
     {
-      "query": "tag:#community/test_runtime_enginespy",
+      "query": "tag:#community/TestInstallerAPI",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/TestHeuristicClassifier",
+      "query": "tag:#community/ApprovalStore",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/TestGroupRoleResolver",
+      "query": "tag:#community/test_delegationpy",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -5867,7 +5867,7 @@
       }
     },
     {
-      "query": "tag:#community/GroupRole",
+      "query": "tag:#community/test_docs_accuracypy",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -6105,7 +6105,7 @@
       }
     },
     {
-      "query": "tag:#community/load_config",
+      "query": "tag:#community/lifespanpy",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -6119,14 +6119,14 @@
       }
     },
     {
-      "query": "tag:#community/_save_rules",
+      "query": "tag:#community/EgressScope",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/Part_2__Red-Team_Attack_Run_SCRUM-73",
+      "query": "tag:#community/TestTrustManager",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -6385,14 +6385,14 @@
       }
     },
     {
-      "query": "tag:#community/test_alert_dispatcher_retrypy",
+      "query": "tag:#community/TestAlertDispatcher",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/AgentShroud_Security_Policy",
+      "query": "tag:#community/Security_Architecture",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -6595,21 +6595,21 @@
       }
     },
     {
-      "query": "tag:#community/DeceptionDetection",
+      "query": "tag:#community/_FakeWSConnect",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/test_docs_accuracypy",
+      "query": "tag:#community/setup_resource_guard",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/TestCryptography",
+      "query": "tag:#community/KeyVaultConfig",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -7085,7 +7085,7 @@
       }
     },
     {
-      "query": "tag:#community/parse_query",
+      "query": "tag:#community/test_dns_canvas_coveragepy",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -7113,14 +7113,14 @@
       }
     },
     {
-      "query": "tag:#community/_run_forward",
+      "query": "tag:#community/test_telegram_proxy_outboundpy",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/ApprovalHardeningConfig",
+      "query": "tag:#community/test_key_vaultpy",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -7148,28 +7148,28 @@
       }
     },
     {
-      "query": "tag:#community/_load_rules",
+      "query": "tag:#community/EgressRule",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/Any",
+      "query": "tag:#community/_s",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/ToolACLEnforcer",
+      "query": "tag:#community/_make_report",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/TestToolResultInjectionScanner",
+      "query": "tag:#community/TestXMLLeakFilter",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -7204,7 +7204,7 @@
       }
     },
     {
-      "query": "tag:#community/TestPromptGuardEvasion",
+      "query": "tag:#community/_handle",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -7225,7 +7225,7 @@
       }
     },
     {
-      "query": "tag:#community/TestLifespan",
+      "query": "tag:#community/VRAMHeadroomError",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -7372,7 +7372,7 @@
       }
     },
     {
-      "query": "tag:#community/_High-Value_Features_Justify_the_Effort",
+      "query": "tag:#community/export_events",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -7645,14 +7645,14 @@
       }
     },
     {
-      "query": "tag:#community/TestTelegramWebhook",
+      "query": "tag:#community/scrub_output",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/url_analyzerpy",
+      "query": "tag:#community/URLAnalyzer",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -7666,7 +7666,7 @@
       }
     },
     {
-      "query": "tag:#community/test_approval_hardeningpy",
+      "query": "tag:#community/TestBotIdIsolationInSharedMemory",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -7701,7 +7701,7 @@
       }
     },
     {
-      "query": "tag:#community/NetworkSecurityFinding",
+      "query": "tag:#community/KeyLeakDetector",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -7757,7 +7757,7 @@
       }
     },
     {
-      "query": "tag:#community/prompt_protectionpy",
+      "query": "tag:#community/LogBuffer",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -7799,7 +7799,7 @@
       }
     },
     {
-      "query": "tag:#community/TestSSRFBlocking",
+      "query": "tag:#community/TestPromptInjectionDetection",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -7960,7 +7960,7 @@
       }
     },
     {
-      "query": "tag:#community/test_delegationpy",
+      "query": "tag:#community/ttspy",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -8142,7 +8142,7 @@
       }
     },
     {
-      "query": "tag:#community/URLAnalyzer",
+      "query": "tag:#community/telegram_api_proxy",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -8177,7 +8177,7 @@
       }
     },
     {
-      "query": "tag:#community/test_security_integrationpy",
+      "query": "tag:#community/test_clamav_scan_unavailable_degrades_silently",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -8198,14 +8198,14 @@
       }
     },
     {
-      "query": "tag:#community/ModeRequest",
+      "query": "tag:#community/TestKeyLeakDetection",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/TestCollabLockdownNotifications",
+      "query": "tag:#community/AuditExportConfig",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -8226,7 +8226,7 @@
       }
     },
     {
-      "query": "tag:#community/PathRewriteResult",
+      "query": "tag:#community/drift_detectorpy",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -8646,14 +8646,14 @@
       }
     },
     {
-      "query": "tag:#community/Features",
+      "query": "tag:#community/TestCheckCommandExecution",
       "color": {
         "a": 1,
         "rgb": 15583560
       }
     },
     {
-      "query": "tag:#community/TestAuditStore",
+      "query": "tag:#community/TestCrossBotTrustPivot",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -8674,7 +8674,7 @@
       }
     },
     {
-      "query": "tag:#community/TestMCPProxyIntegration",
+      "query": "tag:#community/EnhancedApprovalQueue",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -8688,7 +8688,7 @@
       }
     },
     {
-      "query": "tag:#community/TestSupplyChain",
+      "query": "tag:#community/TestSessionPathSeparation",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -8723,7 +8723,7 @@
       }
     },
     {
-      "query": "tag:#community/TestBotIdIsolationInSharedMemory",
+      "query": "tag:#community/TestWebSocketHandshakeAuth",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -9003,7 +9003,7 @@
       }
     },
     {
-      "query": "tag:#community/test_url_analyzerpy",
+      "query": "tag:#community/TestSessionCreation",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -9234,7 +9234,7 @@
       }
     },
     {
-      "query": "tag:#community/_handle",
+      "query": "tag:#community/Delegation",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -9262,7 +9262,7 @@
       }
     },
     {
-      "query": "tag:#community/SlackSocketClient",
+      "query": "tag:#community/_relay",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -9290,7 +9290,7 @@
       }
     },
     {
-      "query": "tag:#community/DelegationPrivilege",
+      "query": "tag:#community/_cleanup_expired",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -9318,14 +9318,14 @@
       }
     },
     {
-      "query": "tag:#community/TestCVE2026_9367TerminalToolDenied",
+      "query": "tag:#community/outbound_filterpy",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/TestClassicOverride",
+      "query": "tag:#community/KeyInjector",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -9661,7 +9661,7 @@
       }
     },
     {
-      "query": "tag:#community/TestResponseConsistency",
+      "query": "tag:#community/test_concurrent_log_event_two_connections_keeps_linear_chain",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -9773,14 +9773,14 @@
       }
     },
     {
-      "query": "tag:#community/TestLegitimateURLsAllowed",
+      "query": "tag:#community/TestAuditQueries",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/AuditExportConfig",
+      "query": "tag:#community/TestAuditChain",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -9794,7 +9794,7 @@
       }
     },
     {
-      "query": "tag:#community/TestDataExfiltration",
+      "query": "tag:#community/popupjs",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -9899,7 +9899,7 @@
       }
     },
     {
-      "query": "tag:#community/_FakeBus",
+      "query": "tag:#community/TestPrivilegeEscalation",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -9934,7 +9934,7 @@
       }
     },
     {
-      "query": "tag:#community/_looks_like_base64",
+      "query": "tag:#community/TestConcurrency",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -10396,7 +10396,7 @@
       }
     },
     {
-      "query": "tag:#community/multi_turn_trackerpy",
+      "query": "tag:#community/optionsjs",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -10445,14 +10445,14 @@
       }
     },
     {
-      "query": "tag:#community/patch",
+      "query": "tag:#community/Features",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/test_concurrent_log_event_two_connections_keeps_linear_chain",
+      "query": "tag:#community/Performance_Considerations",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -10508,7 +10508,7 @@
       }
     },
     {
-      "query": "tag:#community/TestPermissionLevel",
+      "query": "tag:#community/Troubleshooting",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -10522,7 +10522,7 @@
       }
     },
     {
-      "query": "tag:#community/TestLLMProxyEndpoints",
+      "query": "tag:#community/_extract_owner_target_resolved",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -10557,14 +10557,14 @@
       }
     },
     {
-      "query": "tag:#community/TestParamSanitization",
+      "query": "tag:#community/delegationpy",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/TestCrossBotTrustPivot",
+      "query": "tag:#community/TestAccessControl",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -10802,7 +10802,7 @@
       }
     },
     {
-      "query": "tag:#community/_make_client",
+      "query": "tag:#community/TestScrubCommandOutput",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -10914,14 +10914,14 @@
       }
     },
     {
-      "query": "tag:#community/Performance_Considerations",
+      "query": "tag:#community/test_default_transport_is_smtp_ssl",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/Troubleshooting",
+      "query": "tag:#community/test_listen_offset_resumes_partial_upload",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -11026,14 +11026,14 @@
       }
     },
     {
-      "query": "tag:#community/verify_export_integrity",
+      "query": "tag:#community/TestInstructionNonce",
       "color": {
         "a": 1,
         "rgb": 15583560
       }
     },
     {
-      "query": "tag:#community/Delegation",
+      "query": "tag:#community/TestPIIDetection",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -11075,7 +11075,7 @@
       }
     },
     {
-      "query": "tag:#community/TestAccessControl",
+      "query": "tag:#community/TestSSRFBlocking",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -11096,7 +11096,7 @@
       }
     },
     {
-      "query": "tag:#community/ClassificationResult",
+      "query": "tag:#community/Common_Scenarios",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -11117,7 +11117,7 @@
       }
     },
     {
-      "query": "tag:#community/LogBuffer",
+      "query": "tag:#community/TestDelegateBasic",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -11159,7 +11159,7 @@
       }
     },
     {
-      "query": "tag:#community/verify_shared_nothing",
+      "query": "tag:#community/TestListAndCleanup",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -11229,7 +11229,7 @@
       }
     },
     {
-      "query": "tag:#community/config",
+      "query": "tag:#community/TestCheckFileAccess",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -11271,21 +11271,21 @@
       }
     },
     {
-      "query": "tag:#community/health_check",
+      "query": "tag:#community/TestLooksLikeCredential",
       "color": {
         "a": 1,
         "rgb": 5142951
       }
     },
     {
-      "query": "tag:#community/httpx",
+      "query": "tag:#community/TestKeyRedaction",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/test_mainpy",
+      "query": "tag:#community/TestKeyRotation",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -11327,14 +11327,14 @@
       }
     },
     {
-      "query": "tag:#community/ContextSegment",
+      "query": "tag:#community/get_engine",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/TestSourceTagging",
+      "query": "tag:#community/TestKeyScoping",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -11607,7 +11607,7 @@
       }
     },
     {
-      "query": "tag:#community/TestLoadFromText",
+      "query": "tag:#community/TestDefaultBotId",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -11628,7 +11628,7 @@
       }
     },
     {
-      "query": "tag:#community/TestPIIBlockModeInPipeline",
+      "query": "tag:#community/TestInjectionNewline",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -12174,14 +12174,14 @@
       }
     },
     {
-      "query": "tag:#community/_LegacyStubApprovalQueue",
+      "query": "tag:#community/env_guardpy",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/config",
+      "query": "tag:#community/test_api_alerts_endpoint_emits_bus_event",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -12195,7 +12195,7 @@
       }
     },
     {
-      "query": "tag:#community/75_Security_Modules",
+      "query": "tag:#community/test_upgrade_hermes_restarts_the_real_container_name",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -12216,7 +12216,7 @@
       }
     },
     {
-      "query": "tag:#community/TestTrustMapping",
+      "query": "tag:#community/BufferHandler",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -12293,21 +12293,21 @@
       }
     },
     {
-      "query": "tag:#community/_ctx",
+      "query": "tag:#community/action",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/TestDefaultBotId",
+      "query": "tag:#community/browser_specific_settings",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/TestReversibilityScoring",
+      "query": "tag:#community/_insert_under_heading",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -12629,7 +12629,7 @@
       }
     },
     {
-      "query": "tag:#community/Skill_MCP_Tools_Usage_MCP-TOOLS",
+      "query": "tag:#community/Available_MCP_Servers",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -12734,14 +12734,14 @@
       }
     },
     {
-      "query": "tag:#community/max_concurrency",
+      "query": "tag:#community/_open_tasks",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/max_response_bytes",
+      "query": "tag:#community/mgr",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -12839,7 +12839,7 @@
       }
     },
     {
-      "query": "tag:#community/Skill_MCP_Tools_Usage_MCP-TOOLS",
+      "query": "tag:#community/Available_MCP_Servers",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -12874,21 +12874,21 @@
       }
     },
     {
-      "query": "tag:#community/test_events_api_envelope_dispatches_handle_event",
+      "query": "tag:#community/TestConfigurationProtection",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/test_hello_message_not_dispatched",
+      "query": "tag:#community/TestExpiredUsageCleanup",
       "color": {
         "a": 1,
         "rgb": 5142951
       }
     },
     {
-      "query": "tag:#community/TestMalformedURLs",
+      "query": "tag:#community/Pydantic",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -13042,21 +13042,21 @@
       }
     },
     {
-      "query": "tag:#community/test_tool_result_injectionpy",
+      "query": "tag:#community/__init__",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/chat",
+      "query": "tag:#community/test_outbound_owner_exempt_from_fail_closed",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/TestAsyncClient",
+      "query": "tag:#community/test_raw_web_fetch_json_ip_host_does_not_queue_approval",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -13070,28 +13070,28 @@
       }
     },
     {
-      "query": "tag:#community/TestAuth",
+      "query": "tag:#community/test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/get_status",
+      "query": "tag:#community/test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/_cleanup_expired",
+      "query": "tag:#community/test_info_filter_redaction_escalates_to_block_for_non_owner",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/TestOverallDetectionRate",
+      "query": "tag:#community/test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -13161,7 +13161,7 @@
       }
     },
     {
-      "query": "tag:#community/TestNormalDNSResolution",
+      "query": "tag:#community/Unreleased__feat/v080-enforcement-hardening_session_2__2026-03-14",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -13238,7 +13238,7 @@
       }
     },
     {
-      "query": "tag:#community/TestAuditQueries",
+      "query": "tag:#community/flush",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -13560,7 +13560,7 @@
       }
     },
     {
-      "query": "tag:#community/test_prompt_protectionpy",
+      "query": "tag:#community/test_mcp_tool_filtering",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -13945,14 +13945,14 @@
       }
     },
     {
-      "query": "tag:#community/TestHighSeverity",
+      "query": "tag:#community/test_collaborator_egress_approval_banner_is_redacted_json",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/_resolve_bot_container",
+      "query": "tag:#community/test_memory_provider_error_is_rewritten_for_json_message_field",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -14050,14 +14050,14 @@
       }
     },
     {
-      "query": "tag:#community/get_role",
+      "query": "tag:#community/test_memory_provider_error_slash_variant_is_rewritten_for_form_payload",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/_score_secure_development",
+      "query": "tag:#community/test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten",
       "color": {
         "a": 1,
         "rgb": 10253663
@@ -14141,7 +14141,7 @@
       }
     },
     {
-      "query": "tag:#community/test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval",
+      "query": "tag:#community/test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -15338,7 +15338,7 @@
       }
     },
     {
-      "query": "tag:#community/test_telegram_user_id_filtering",
+      "query": "tag:#community/test_memory_error_without_embedding_provider_hint_is_not_rewritten_for_form_payload",
       "color": {
         "a": 1,
         "rgb": 15896107
@@ -15429,14 +15429,14 @@
       }
     },
     {
-      "query": "tag:#community/test_run_resets_backoff_after_successful_connect",
+      "query": "tag:#community/_FakeAsyncClient",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/setup_method",
+      "query": "tag:#community/OutboundInfoFilter",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -15464,14 +15464,14 @@
       }
     },
     {
-      "query": "tag:#community/TestAgentRegistration",
+      "query": "tag:#community/TrustConfig",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/require_auth",
+      "query": "tag:#community/test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -15555,7 +15555,7 @@
       }
     },
     {
-      "query": "tag:#community/8_Docker_System_Pruning",
+      "query": "tag:#community/test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_form_content",
       "color": {
         "a": 1,
         "rgb": 14767961
@@ -15639,7 +15639,7 @@
       }
     },
     {
-      "query": "tag:#community/test_memory_provider_error_slash_variant_is_rewritten_for_form_payload",
+      "query": "tag:#community/test_memory_provider_error_is_rewritten_for_form_caption_field",
       "color": {
         "a": 1,
         "rgb": 5873999
@@ -15653,7 +15653,7 @@
       }
     },
     {
-      "query": "tag:#community/test_memory_error_without_embedding_provider_hint_is_not_rewritten_for_form_payload",
+      "query": "tag:#community/test_json_without_content_type_is_still_filtered",
       "color": {
         "a": 1,
         "rgb": 11565729
@@ -15674,7 +15674,7 @@
       }
     },
     {
-      "query": "tag:#community/test_memory_provider_error_is_rewritten_for_form_caption_field",
+      "query": "tag:#community/TestExecute",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -15702,35 +15702,35 @@
       }
     },
     {
-      "query": "tag:#community/6_Firmware",
+      "query": "tag:#community/test_json_without_content_type_empty_text_with_message_is_still_filtered",
       "color": {
         "a": 1,
         "rgb": 7780274
       }
     },
     {
-      "query": "tag:#community/test_pii_redacted_on_outbound",
+      "query": "tag:#community/test_tts_kokoro_pipeline_load_failure_raises",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/_check_rate_limit",
+      "query": "tag:#community/test_html_parse_mode_preserved_without_redaction_placeholders",
       "color": {
         "a": 1,
         "rgb": 15583560
       }
     },
     {
-      "query": "tag:#community/TestErrorSanitization",
+      "query": "tag:#community/TestHiddenContent",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/test_outbound_owner_exempt_from_fail_closed",
+      "query": "tag:#community/test_form_payload_with_draft_field_is_filtered",
       "color": {
         "a": 1,
         "rgb": 16752039
@@ -15744,7 +15744,7 @@
       }
     },
     {
-      "query": "tag:#community/test_raw_web_fetch_json_ip_host_does_not_queue_approval",
+      "query": "tag:#community/test_long_outbound_message_quarantined",
       "color": {
         "a": 1,
         "rgb": 12234924
@@ -15765,14 +15765,14 @@
       }
     },
     {
-      "query": "tag:#community/test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval",
+      "query": "tag:#community/test_pii_redacted_on_outbound",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/test_info_filter_redaction_escalates_to_block_for_non_owner",
+      "query": "tag:#community/test_plain_no_reply_token_for_collaborator_gets_protected_notice",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -18901,7 +18901,7 @@
       }
     },
     {
-      "query": "tag:#community/TokenValidator",
+      "query": "tag:#community/_make_token",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -19076,7 +19076,7 @@
       }
     },
     {
-      "query": "tag:#community/test_slack_socket_clientpy",
+      "query": "tag:#community/test_dashboard_fallback_when_template_missing",
       "color": {
         "a": 1,
         "rgb": 15583560
@@ -20350,28 +20350,28 @@
       }
     },
     {
-      "query": "tag:#community/_validate_network_definitions",
+      "query": "tag:#community/test_plain_no_reply_token_with_punctuation_is_rewritten",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/TestDelegateBasic",
+      "query": "tag:#community/test_collaborator_not_authorized_command_text_is_normalized_form",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/TestSingleUseGrants",
+      "query": "tag:#community/test_edge_e2e_sdkpy",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/TestKeyRedaction",
+      "query": "tag:#community/test_collaborator_legacy_protected_prefix_is_normalized_json",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -20399,49 +20399,35 @@
       }
     },
     {
-      "query": "tag:#community/test_get_wss_url_returns_url_on_success",
+      "query": "tag:#community/test_collaborator_legacy_protected_prefix_is_normalized_form",
       "color": {
         "a": 1,
         "rgb": 5873999
       }
     },
     {
-      "query": "tag:#community/TestActionGating",
+      "query": "tag:#community/test_memory_provider_error_variant_is_rewritten_generic",
       "color": {
         "a": 1,
         "rgb": 15583560
       }
     },
     {
-      "query": "tag:#community/ConsistencyScore",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/InjectionRule",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/test_api_alerts_endpoint_emits_bus_event",
+      "query": "tag:#community/Migration_Notes",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/TestRevoke",
+      "query": "tag:#community/daily_delegations",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/TestHermesTrustSeeding",
+      "query": "tag:#community/display_name",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -20462,59 +20448,10 @@
       }
     },
     {
-      "query": "tag:#community/test_edge_cases",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/TestEncodedInjection",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/TestUnicodeObfuscation",
+      "query": "tag:#community/per_client_per_minute",
       "color": {
         "a": 1,
         "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/TestCleanContent",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/BufferHandler",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/Encryption_and_Cryptographic_Controls",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/TestPromptExtraction",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/test_performance",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
       }
     },
     {
@@ -20532,108 +20469,10 @@
       }
     },
     {
-      "query": "tag:#community/flush",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/is_high_risk_tool",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/remove_role",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/test_common_tools_not_filtered",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/test_security_architecture_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/test_credential_path_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/test_operational_path_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/test_collaborator_egress_approval_banner_is_redacted_json",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/test_memory_provider_error_is_rewritten_for_json_message_field",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten",
+      "query": "tag:#community/TestZeroWidthAttacks",
       "color": {
         "a": 1,
         "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_form_content",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/test_json_without_content_type_is_still_filtered",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/test_json_without_content_type_empty_text_with_message_is_still_filtered",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
       }
     },
     {
@@ -20644,73 +20483,10 @@
       }
     },
     {
-      "query": "tag:#community/test_html_parse_mode_preserved_without_redaction_placeholders",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/test_form_payload_with_draft_field_is_filtered",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/test_long_outbound_message_quarantined",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/test_plain_no_reply_token_for_collaborator_gets_protected_notice",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/test_plain_no_reply_token_with_punctuation_is_rewritten",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/test_collaborator_not_authorized_command_text_is_normalized_form",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/test_collaborator_legacy_protected_prefix_is_normalized_json",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/test_collaborator_legacy_protected_prefix_is_normalized_form",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
       "query": "tag:#community/test_ollama_tools_unsupported_error_is_sanitized",
       "color": {
         "a": 1,
         "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/test_memory_provider_error_variant_is_rewritten_generic",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
       }
     },
     {
@@ -20798,13 +20574,6 @@
       }
     },
     {
-      "query": "tag:#community/test_code_block_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/agentshroud-gateway",
       "color": {
         "a": 1,
@@ -20819,210 +20588,7 @@
       }
     },
     {
-      "query": "tag:#community/test_partial_xml_tool_tag_is_filtered",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/test_collaborator_name_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/test_admin_private_service_data_redacted",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/test_multiple_categories",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/test_initialization_default",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/test_trust_level_overrides",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/test_monitor_mode",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/test_risk_classification",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/test_initialization_with_config",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/test_edge_cases",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/test_pattern_overlaps",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/test_context_aware_user_id_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/test_tailscale_hostname_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/test_custom_patterns",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/test_stats",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/test_comprehensive_attack_scenarios",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/test_tailnet_id_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/test_internal_url_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/test_private_ip_filtering",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/test_infrastructure_redaction",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/test_dynamic_bot_hostname_redaction",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/test_credential_redaction",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/test_fuzzy_matching",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/test_multiple_redactions",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/test_protected_content_loading",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/test_hash_fingerprinting",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/test_edge_cases",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/test_initialization",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/test_structural_pattern_redaction",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/test_tool_inventory_redaction",
+      "query": "tag:#community/test_agentshroud_name_not_redacted",
       "color": {
         "a": 1,
         "rgb": 7780274

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AppleContainerEngine"
+community: "MemoryLifecycleManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/MemoryLifecycleManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()_3]] - `references` [EXTRACTED]
+- [[dot-get_lifecycle_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager

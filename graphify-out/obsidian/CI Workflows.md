@@ -15,8 +15,8 @@ tags:
 - [[Coverage Threshold]] - `contains` [EXTRACTED]
 - [[Expected Pipeline (Inferred)]] - `contains` [EXTRACTED]
 - [[Key Test Command]] - `contains` [EXTRACTED]
-- [[Purpose_30]] - `contains` [EXTRACTED]
-- [[Related Notes_44]] - `contains` [EXTRACTED]
+- [[Purpose_28]] - `contains` [EXTRACTED]
+- [[Related Notes_42]] - `contains` [EXTRACTED]
 - [[ci-workflows]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/CI_Workflows

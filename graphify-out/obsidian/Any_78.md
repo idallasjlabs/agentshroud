@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "cli/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/cli/mainpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_209]] - `references` [EXTRACTED]
-- [[dot-get_protection_stats()]] - `references` [EXTRACTED]
+- [[_edge_result()]] - `references` [EXTRACTED]
+- [[_output()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy
