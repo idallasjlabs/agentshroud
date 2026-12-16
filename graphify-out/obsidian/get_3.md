@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "health_check"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/health_check
+  - community/ApprovalRequest
 ---
 
 # get
 
 ## Connections
-- [[health_check()_1]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/health_check
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

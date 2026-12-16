@@ -1,19 +1,21 @@
 ---
-source_file: "scripts/export-telegram-history.py"
+source_file: "gateway/skills/scan.py"
 type: "code"
-community: "export-bot-conversations.py"
-location: "L148"
+community: "ScanResult"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/ScanResult
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()_2]] - `calls` [EXTRACTED]
-- [[export()]] - `calls` [EXTRACTED]
-- [[export-telegram-history.py]] - `contains` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[SkillGuard]] - `calls` [EXTRACTED]
+- [[_build_tree()]] - `calls` [EXTRACTED]
+- [[_print_findings()]] - `calls` [EXTRACTED]
+- [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/ScanResult

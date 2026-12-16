@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Catch-all error handler Never leaks stack traces or internal details to client.…]] - `rationale_for` [EXTRACTED]
-- [[Exception_21]] - `references` [EXTRACTED]
+- [[Exception_10]] - `references` [EXTRACTED]
 - [[Request]] - `references` [EXTRACTED]
 - [[exception_handler]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]

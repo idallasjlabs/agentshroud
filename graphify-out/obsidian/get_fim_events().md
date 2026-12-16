@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-test_get_fim_events()]] - `calls` [EXTRACTED]
-- [[Any_71]] - `references` [EXTRACTED]
+- [[Any_69]] - `references` [EXTRACTED]
 - [[Filter alerts to file integrity monitoring events only. Args alerts List of…]] - `rationale_for` [EXTRACTED]
-- [[generate_summary()_2]] - `calls` [EXTRACTED]
+- [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[wazuh_alerts()]] - `calls` [EXTRACTED]
 - [[wazuh_client.py]] - `contains` [EXTRACTED]

@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e_proxy.py"
+source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L82"
+community: "test_redteam_probes.py"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/test_redteam_probespy
 ---
 
 # pipeline()
 
 ## Connections
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[fixture_45]] - `references` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
+- [[_make_full_pipeline()]] - `calls` [EXTRACTED]
+- [[fixture_123]] - `references` [EXTRACTED]
+- [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

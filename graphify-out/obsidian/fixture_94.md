@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "A2AProxy"
+community: "HTTPForwarder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/HTTPForwarder
 ---
 
 # fixture
 
 ## Connections
-- [[forwarder()_1]] - `references` [EXTRACTED]
-- [[proxy()]] - `references` [EXTRACTED]
+- [[canary_pipeline()]] - `references` [EXTRACTED]
+- [[healthy_forwarder()]] - `references` [EXTRACTED]
+- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/HTTPForwarder

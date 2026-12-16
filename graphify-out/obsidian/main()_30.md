@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/skills/scan.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "ScanResult"
-location: "L68"
+community: "GatewayBackedProvider"
+location: "L532"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/GatewayBackedProvider
 ---
 
 # main()
 
 ## Connections
-- [[Recommendation]] - `uses` [INFERRED]
-- [[SkillGuard]] - `calls` [EXTRACTED]
-- [[_build_tree()]] - `calls` [EXTRACTED]
-- [[_print_findings()]] - `calls` [EXTRACTED]
-- [[scan.py]] - `contains` [EXTRACTED]
+- [[create_app()]] - `calls` [EXTRACTED]
+- [[edge_app.py]] - `contains` [EXTRACTED]
+- [[settings_from_env()]] - `calls` [EXTRACTED]
+- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

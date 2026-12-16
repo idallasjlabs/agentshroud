@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "IntelReportStore"
+community: "test_intel_endpoint.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/test_intel_endpointpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-store()]] - `references` [EXTRACTED]
-- [[dot-store_dir()]] - `references` [EXTRACTED]
+- [[client()_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

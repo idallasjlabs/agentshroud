@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
 community: "_linked"
-location: "L287"
+location: "L296"
 tags:
   - graphify/code
   - graphify/INFERRED

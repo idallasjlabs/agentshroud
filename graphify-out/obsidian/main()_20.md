@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "EdgeStore"
-location: "L513"
+community: "test_cli_coverage.py"
+location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_cli_coveragepy
 ---
 
 # main()
 
 ## Connections
-- [[create_app()]] - `calls` [EXTRACTED]
-- [[edge_app.py]] - `contains` [EXTRACTED]
-- [[settings_from_env()]] - `calls` [EXTRACTED]
-- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
+- [[cli()]] - `calls` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[test_main_entrypoint_runs_cli_group()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

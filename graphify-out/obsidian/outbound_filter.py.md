@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "lifespan.py"
+community: "outbound_filter.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/outbound_filterpy
 ---
 
 # outbound_filter.py
 
 ## Connections
-- [[Enum]] - `imports_from` [EXTRACTED]
+- [[Enum_10]] - `imports_from` [EXTRACTED]
 - [[FilterMatch]] - `contains` [EXTRACTED]
 - [[FilterResult]] - `contains` [EXTRACTED]
 - [[InfoCategory]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[test_outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/outbound_filterpy

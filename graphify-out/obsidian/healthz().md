@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "EdgeStore"
-location: "L337"
+community: "GatewayBackedProvider"
+location: "L353"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EdgeStore
+  - community/GatewayBackedProvider
 ---
 
 # healthz()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_consent_routes()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/EdgeStore
+#graphify/code #graphify/INFERRED #community/GatewayBackedProvider

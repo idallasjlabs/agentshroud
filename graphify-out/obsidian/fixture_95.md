@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/test_dashboard_endpointspy
 ---
 
 # fixture
 
 ## Connections
-- [[test_double_peer()]] - `references` [EXTRACTED]
-- [[trust_manager()_4]] - `references` [EXTRACTED]
+- [[auth_headers()]] - `references` [EXTRACTED]
+- [[client()_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

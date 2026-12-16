@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "SecurityEvent"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/SecurityEvent
 ---
 
 # from_dict()
 
 ## Connections
-- [[Any_63]] - `references` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
 - [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
 - [[_map_severity()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[get_security_alerts()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/SecurityEvent

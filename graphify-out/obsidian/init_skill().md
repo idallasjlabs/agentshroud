@@ -15,7 +15,7 @@ tags:
 - [[Initialize a new skill directory with template SKILL.md. Args skill_name Name…]] - `rationale_for` [EXTRACTED]
 - [[create_resource_dirs()]] - `calls` [EXTRACTED]
 - [[init_skill.py]] - `contains` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()_2]] - `calls` [EXTRACTED]
 - [[title_case_skill_name()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/init_skillpy

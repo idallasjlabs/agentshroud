@@ -17,7 +17,7 @@ tags:
 - [[MemorySecurityConfig]] - `contains` [EXTRACTED]
 - [[memory_integrity.py]] - `imports_from` [EXTRACTED]
 - [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py_2]] - `imports_from` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

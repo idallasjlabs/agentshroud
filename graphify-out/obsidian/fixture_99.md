@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[dot-manager()_1]] - `references` [EXTRACTED]
+- [[manager()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/SessionManager

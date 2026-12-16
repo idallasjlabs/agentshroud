@@ -12,7 +12,7 @@ tags:
 # get_version_history()
 
 ## Connections
-- [[Any_83]] - `references` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
 - [[Get version change history.]] - `rationale_for` [EXTRACTED]
 - [[get_9]] - `references` [EXTRACTED]
 - [[list_versions()]] - `calls` [EXTRACTED]

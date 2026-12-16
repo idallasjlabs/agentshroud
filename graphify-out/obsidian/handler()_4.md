@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "EdgeStore"
-location: "L406"
+community: "test_edge_facades.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_edge_facadespy
 ---
 
 # handler()
 
 ## Connections
-- [[test_consent_route_error_paths()]] - `contains` [EXTRACTED]
+- [[test_pke_status_summary_and_per_feed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

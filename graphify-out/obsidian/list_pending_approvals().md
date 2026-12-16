@@ -12,10 +12,10 @@ tags:
 # list_pending_approvals()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
 - [[List all pending approval requests Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[Request_8]] - `references` [EXTRACTED]
+- [[Request_4]] - `references` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
-- [[get_8]] - `references` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

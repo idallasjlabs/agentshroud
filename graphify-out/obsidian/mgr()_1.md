@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "test_delegation.py"
+community: "mgr"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_delegationpy
+  - community/mgr
 ---
 
 # mgr()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DelegationManager]] - `uses` [INFERRED]
 - [[In-memory delegation manager (no disk IO).]] - `rationale_for` [EXTRACTED]
-- [[fixture_18]] - `references` [EXTRACTED]
+- [[fixture_44]] - `references` [EXTRACTED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_delegationpy
+#graphify/code #graphify/EXTRACTED #community/mgr

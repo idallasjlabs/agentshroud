@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_level_to_severity()]] - `calls` [EXTRACTED]
 - [[Map Wazuh alert level to severity string. Args level Wazuh alert level…]] - `rationale_for` [EXTRACTED]
-- [[parse_alert()]] - `calls` [EXTRACTED]
+- [[parse_alert()_1]] - `calls` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[wazuh_client.py]] - `contains` [EXTRACTED]
 

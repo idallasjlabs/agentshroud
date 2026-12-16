@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_privilege_separation.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/A2AProxy
 ---
 
 # fixture
 
 ## Connections
-- [[enforce_config()]] - `references` [EXTRACTED]
-- [[middleware_manager()]] - `references` [EXTRACTED]
-- [[strict_sandbox()_1]] - `references` [EXTRACTED]
+- [[forwarder()_1]] - `references` [EXTRACTED]
+- [[proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

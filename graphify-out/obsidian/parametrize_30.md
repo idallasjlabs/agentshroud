@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_run"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/A2APolicyConfig
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
-- [[dot-test_pulse_off_passes()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

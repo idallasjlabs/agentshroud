@@ -1,8 +1,8 @@
 ---
-source_file: "scripts/list_registry_ghsa_ids.py"
+source_file: "scripts/sync-cve-registry.py"
 type: "code"
 community: "sync-cve-registry.py"
-location: "L32"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # main()
 
 ## Connections
-- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
+- [[_run_nvd_sync()]] - `calls` [EXTRACTED]
+- [[run_ghsa_sync()]] - `calls` [EXTRACTED]
+- [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

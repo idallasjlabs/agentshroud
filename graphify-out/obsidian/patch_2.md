@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "patch"
+community: "TestApprovalHardening"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/TestApprovalHardening
 ---
 
 # patch
@@ -15,4 +15,4 @@ tags:
 - [[dot-test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
 - [[dot-test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

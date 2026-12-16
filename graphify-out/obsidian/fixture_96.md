@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "ServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/ServerConfig
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()]] - `references` [EXTRACTED]
-- [[client()_13]] - `references` [EXTRACTED]
+- [[framework()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

@@ -12,9 +12,9 @@ tags:
 # merge_green_dependabot()
 
 ## Connections
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
 - [[Merge each Dependabot PR whose CI is green into the run's branch, so its bump…]] - `rationale_for` [EXTRACTED]
-- [[Path_42]] - `references` [EXTRACTED]
+- [[Path_39]] - `references` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]
 

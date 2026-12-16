@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "_linked"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_linked
+  - community/TeamsConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-denials()]] - `references` [EXTRACTED]
-- [[svc()_1]] - `references` [EXTRACTED]
+- [[rbac()_2]] - `references` [EXTRACTED]
+- [[session_mgr()]] - `references` [EXTRACTED]
+- [[smm()_1]] - `references` [EXTRACTED]
+- [[tmp_workspace()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_linked
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

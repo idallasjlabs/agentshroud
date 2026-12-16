@@ -12,13 +12,13 @@ tags:
 # memory_integrity.py
 
 ## Connections
-- [[Enum_26]] - `imports_from` [EXTRACTED]
+- [[Enum_25]] - `imports_from` [EXTRACTED]
 - [[FileIntegrityRecord]] - `contains` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `imports` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `contains` [EXTRACTED]
 - [[ModificationSource]] - `contains` [EXTRACTED]
 - [[memory_config.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py_2]] - `imports_from` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "_sync"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/_sync
 ---
 
 # parametrize
 
 ## Connections
-- [[test_approvals_missing_queue_is_503()]] - `references` [EXTRACTED]
-- [[test_approvals_unknown_id_is_404()]] - `references` [EXTRACTED]
+- [[dot-test_insert_adds_exactly_n_entries_and_still_parses()]] - `references` [EXTRACTED]
+- [[dot-test_string_literals_match_black_quote_preference()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/_sync

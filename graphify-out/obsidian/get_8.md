@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/chatbot/mainpy
 ---
 
 # get
 
 ## Connections
-- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[health_check()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

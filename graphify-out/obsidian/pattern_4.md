@@ -1,17 +1,16 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: ""
 type: "code"
-community: "properties"
-location: "L9"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/properties
+  - community/middlewarepy
 ---
 
-# pattern
+# Pattern
 
 ## Connections
-- [[vendor]] - `contains` [EXTRACTED]
+- [[dot-_create_detection_patterns()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/properties
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

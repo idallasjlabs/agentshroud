@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "rationale"
-community: "test_network_validator_gate.py"
+community: "NetworkValidator"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_network_validator_gatepy
+  - community/NetworkValidator
 ---
 
 # post-deploy-check.sh fails ONLY on critical. These tests pin that contract.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestGateScope]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_network_validator_gatepy
+#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator

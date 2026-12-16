@@ -16,7 +16,7 @@ tags:
 - [[Skill Initializer - Creates a new skill from template Usage init_skill.py…]] - `rationale_for` [EXTRACTED]
 - [[create_resource_dirs()]] - `contains` [EXTRACTED]
 - [[init_skill()]] - `contains` [EXTRACTED]
-- [[main()_1]] - `contains` [EXTRACTED]
+- [[main()_2]] - `contains` [EXTRACTED]
 - [[normalize_skill_name()]] - `contains` [EXTRACTED]
 - [[parse_resources()]] - `contains` [EXTRACTED]
 - [[title_case_skill_name()]] - `contains` [EXTRACTED]

@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "test_tool_acl.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/test_tool_aclpy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_2]] - `references` [EXTRACTED]
-- [[session_mgr()]] - `references` [EXTRACTED]
-- [[smm()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()_2]] - `references` [EXTRACTED]
+- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy

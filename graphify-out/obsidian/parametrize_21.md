@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_soc_realtime_coveragepy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_command_is_dropped_and_quarantined()]] - `references` [EXTRACTED]
-- [[dot-test_ordinary_message_is_still_forwarded()]] - `references` [EXTRACTED]
+- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

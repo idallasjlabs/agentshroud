@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "code"
-community: "patch"
+community: "get_engine"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/get_engine
 ---
 
 # get_engine()
@@ -32,4 +32,4 @@ tags:
 - [[runtime__init__.py]] - `contains` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/get_engine

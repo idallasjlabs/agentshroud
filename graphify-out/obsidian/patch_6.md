@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TestOutputCanary"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutputCanary
+  - community/middlewarepy
 ---
 
 # patch
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[dot-test_incident_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutputCanary
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

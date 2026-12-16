@@ -1,12 +1,12 @@
 ---
 source_file: "chatbot/main.py"
 type: "code"
-community: "health_check"
+community: "chatbot/main.py"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/health_check
+  - community/chatbot/mainpy
 ---
 
 # health_check()
@@ -15,6 +15,6 @@ tags:
 - [[Health check endpoint for Docker. Reports degraded status when the OpenAI…]] - `rationale_for` [EXTRACTED]
 - [[TestHealthCheck]] - `calls` [EXTRACTED]
 - [[chatbotmain.py]] - `contains` [EXTRACTED]
-- [[get_3]] - `references` [EXTRACTED]
+- [[get_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/health_check
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

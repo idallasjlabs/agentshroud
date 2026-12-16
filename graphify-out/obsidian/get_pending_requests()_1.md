@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "EgressAction"
-location: "L324"
+community: "test_soc_egress_endpoints.py"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/test_soc_egress_endpointspy
 ---
 
 # get_pending_requests()
 
 ## Connections
-- [[dot-test_unknown_domain_allowed_when_approved()]] - `contains` [EXTRACTED]
+- [[test_manage_egress_pending_endpoint_includes_summary()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
