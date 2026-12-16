@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Internal file probes must not be misclassified as egress approval requests.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_fake_approval()]] - `contains` [EXTRACTED]
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]

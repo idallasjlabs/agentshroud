@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A blocked slash command must always produce a protected notice.]] - `rationale_for` [EXTRACTED]
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestNoResponseGuarantee]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]

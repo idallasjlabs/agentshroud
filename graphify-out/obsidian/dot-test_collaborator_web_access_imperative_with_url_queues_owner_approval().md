@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Imperative URL requests should queue owner approval and not expose command…]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_fake_approval()_1]] - `contains` [EXTRACTED]
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]

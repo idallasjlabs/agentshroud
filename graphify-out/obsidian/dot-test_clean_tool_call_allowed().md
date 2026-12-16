@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "ProxyResult"
+community: "TestMCPProxyEndpoint"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/TestMCPProxyEndpoint
 ---
 
 # .test_clean_tool_call_allowed()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[A clean tool call with no threats should be allowed (200).]] - `rationale_for` [EXTRACTED]
 - [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
-- [[asyncio_9]] - `references` [EXTRACTED]
+- [[asyncio_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/TestMCPProxyEndpoint

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Conceptual policy questions that mention a URL should not be treated as fetch…]] - `rationale_for` [EXTRACTED]
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_fake_approval()_4]] - `contains` [EXTRACTED]
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]

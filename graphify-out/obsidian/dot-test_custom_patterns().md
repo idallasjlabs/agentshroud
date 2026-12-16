@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_outbound_filter.py"
+source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: ".test_custom_patterns"
-location: "L440"
+community: "TestToolChainAnalyzer"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_custom_patterns
+  - community/TestToolChainAnalyzer
 ---
 
 # .test_custom_patterns()
 
 ## Connections
-- [[OutboundInfoFilter]] - `calls` [EXTRACTED]
-- [[Test adding custom filter patterns.]] - `rationale_for` [EXTRACTED]
-- [[TestOutboundInfoFilter]] - `method` [EXTRACTED]
+- [[Test loading custom patterns from configuration.]] - `rationale_for` [EXTRACTED]
+- [[TestToolChainAnalyzer]] - `method` [EXTRACTED]
+- [[ToolChainAnalyzer]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_custom_patterns
+#graphify/code #graphify/EXTRACTED #community/TestToolChainAnalyzer

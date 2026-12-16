@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: "MiddlewareManager"
+community: "middleware.py"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/middlewarepy
 ---
 
 # .test_custom_config()
@@ -16,4 +16,4 @@ tags:
 - [[Test custom configuration values._1]] - `rationale_for` [EXTRACTED]
 - [[TestPathIsolationConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

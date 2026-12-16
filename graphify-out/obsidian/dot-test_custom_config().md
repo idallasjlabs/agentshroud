@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "ApprovalHardeningConfig"
+community: "TestApprovalHardening"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalHardeningConfig
+  - community/TestApprovalHardening
 ---
 
 # .test_custom_config()
@@ -16,4 +16,4 @@ tags:
 - [[Test custom configuration values.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalHardeningConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

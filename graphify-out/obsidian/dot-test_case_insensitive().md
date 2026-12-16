@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_canary_tripwire.py"
+source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L30"
+community: "WebContentScanner"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/WebContentScanner
 ---
 
 # .test_case_insensitive()
 
 ## Connections
-- [[TestCanaryTripwire]] - `method` [EXTRACTED]
+- [[TestDangerousXMLDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

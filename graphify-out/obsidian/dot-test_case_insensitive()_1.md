@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_xml_dtd_control.py"
+source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "WebContentScanner"
-location: "L90"
+community: "TestFabricatedSecurityNotice"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/TestFabricatedSecurityNotice
 ---
 
 # .test_case_insensitive()
 
 ## Connections
-- [[TestDangerousXMLDetection]] - `method` [EXTRACTED]
+- [[dot-_has_fabricated_match()]] - `calls` [EXTRACTED]
+- [[Pattern is case-insensitive.]] - `rationale_for` [EXTRACTED]
+- [[TestFabricatedSecurityNotice]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/TestFabricatedSecurityNotice

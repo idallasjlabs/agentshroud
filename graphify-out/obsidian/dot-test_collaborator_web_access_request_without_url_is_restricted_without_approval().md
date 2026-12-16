@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[Web access intent without explicit URL should remain restricted and not queue…]] - `rationale_for` [EXTRACTED]
 - [[_fake_approval()_9]] - `contains` [EXTRACTED]

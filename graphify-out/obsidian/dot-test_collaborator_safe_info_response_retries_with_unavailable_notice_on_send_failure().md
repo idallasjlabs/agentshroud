@@ -12,7 +12,7 @@ tags:
 # .test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()
 
 ## Connections
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
 - [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_send()_3]] - `contains` [EXTRACTED]

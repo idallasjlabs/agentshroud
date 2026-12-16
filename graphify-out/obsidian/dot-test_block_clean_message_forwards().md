@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "TestPIIBlockModeInPipeline"
+community: "SecurityPipeline"
 location: "L995"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPIIBlockModeInPipeline
+  - community/SecurityPipeline
 ---
 
 # .test_block_clean_message_forwards()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[TestPIIBlockModeInPipeline]] - `method` [EXTRACTED]
-- [[asyncio_22]] - `references` [EXTRACTED]
+- [[asyncio_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIBlockModeInPipeline
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
