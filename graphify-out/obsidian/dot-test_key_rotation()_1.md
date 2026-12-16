@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestCryptography"
+community: "KeyVaultConfig"
 location: "L746"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCryptography
+  - community/KeyVaultConfig
 ---
 
 # .test_key_rotation()
@@ -15,4 +15,4 @@ tags:
 - [[Key rotation should re-encrypt all blobs.]] - `rationale_for` [EXTRACTED]
 - [[TestCryptography]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCryptography
+#graphify/code #graphify/EXTRACTED #community/KeyVaultConfig

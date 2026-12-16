@@ -15,7 +15,7 @@ tags:
 - [[TestMultipartOutboundPipeline]] - `method` [EXTRACTED]
 - [[_make_multipart_body()]] - `calls` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 - [[process_outbound must run on multipart caption text.]] - `rationale_for` [EXTRACTED]
 - [[process_outbound()_11]] - `contains` [EXTRACTED]
 

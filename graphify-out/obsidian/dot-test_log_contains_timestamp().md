@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: ".__init__"
+community: "DNSFilterConfig"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/DNSFilterConfig
 ---
 
 # .test_log_contains_timestamp()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditLogging_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

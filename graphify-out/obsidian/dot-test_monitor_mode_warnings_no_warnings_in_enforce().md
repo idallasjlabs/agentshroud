@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SecurityConfig"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SecurityConfig
 ---
 
 # .test_monitor_mode_warnings_no_warnings_in_enforce()
@@ -18,4 +18,4 @@ tags:
 - [[check_monitor_mode_warnings()]] - `calls` [EXTRACTED]
 - [[dict]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

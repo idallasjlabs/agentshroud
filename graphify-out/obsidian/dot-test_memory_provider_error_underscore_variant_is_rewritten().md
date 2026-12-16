@@ -15,6 +15,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[Underscore-delimited embedding_provider wording should still trigger rewrite.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

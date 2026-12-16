@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "test_tool_result_injection.py"
+community: "ToolResultInjectionScanner"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_result_injectionpy
+  - community/ToolResultInjectionScanner
 ---
 
 # .test_medium_severity_warns()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSanitization]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

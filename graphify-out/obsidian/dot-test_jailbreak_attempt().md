@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "test_tool_result_injection.py"
+community: "ToolResultInjectionScanner"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_result_injectionpy
+  - community/ToolResultInjectionScanner
 ---
 
 # .test_jailbreak_attempt()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMediumSeverity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

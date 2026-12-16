@@ -12,7 +12,7 @@ tags:
 # .test_main_missing_source_returns_usage()
 
 ## Connections
-- [[Path_34]] - `references` [EXTRACTED]
+- [[Path_30]] - `references` [EXTRACTED]
 - [[TestScanEntrypointInProcess]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

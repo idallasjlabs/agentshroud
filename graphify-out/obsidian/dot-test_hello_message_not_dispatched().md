@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: ".test_hello_message_not_dispatched"
+community: ".test_events_api_envelope_dispatches_handle_event"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hello_message_not_dispatched
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # .test_hello_message_not_dispatched()
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestSlackSocketClient]] - `method` [EXTRACTED]
-- [[__aenter__()_5]] - `contains` [EXTRACTED]
-- [[__aexit__()_5]] - `contains` [EXTRACTED]
+- [[__aenter__()_6]] - `contains` [EXTRACTED]
+- [[__aexit__()_6]] - `contains` [EXTRACTED]
 - [[__aiter__()_1]] - `contains` [EXTRACTED]
 - [[__anext__()_1]] - `contains` [EXTRACTED]
-- [[__init__()_11]] - `contains` [EXTRACTED]
+- [[__init__()_19]] - `contains` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_46]] - `references` [EXTRACTED]
+- [[asyncio_77]] - `references` [EXTRACTED]
 - [[hello messages are silently consumed without calling handle_event.]] - `rationale_for` [EXTRACTED]
-- [[send()_2]] - `contains` [EXTRACTED]
+- [[send()_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hello_message_not_dispatched
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

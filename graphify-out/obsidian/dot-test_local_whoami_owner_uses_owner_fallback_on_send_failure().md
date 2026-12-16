@@ -12,7 +12,7 @@ tags:
 # .test_local_whoami_owner_uses_owner_fallback_on_send_failure()
 
 ## Connections
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
 - [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_send()_5]] - `contains` [EXTRACTED]

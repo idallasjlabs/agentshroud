@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "TestOutputCanary"
+community: "middleware.py"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutputCanary
+  - community/middlewarepy
 ---
 
 # .test_incident_logging()
@@ -18,4 +18,4 @@ tags:
 - [[TestOutputCanary]] - `method` [EXTRACTED]
 - [[patch_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutputCanary
+#graphify/code #graphify/EXTRACTED #community/middlewarepy
