@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "AlertDispatcher"
+community: "MultiTurnTracker"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/MultiTurnTracker
 ---
 
 # Any
 
 ## Connections
-- [[dot-_format_alert_message()]] - `references` [EXTRACTED]
-- [[dot-_log_alert()]] - `references` [EXTRACTED]
-- [[dot-_send_notification()]] - `references` [EXTRACTED]
-- [[dot-dispatch()]] - `references` [EXTRACTED]
-- [[dot-get_digest()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_2]] - `references` [EXTRACTED]
+- [[dot-__init__()_15]] - `references` [EXTRACTED]
+- [[dot-get_global_stats()]] - `references` [EXTRACTED]
+- [[dot-get_session_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

@@ -12,8 +12,8 @@ tags:
 # A2APolicyEngine
 
 ## Connections
-- [[dot-__init__()_141]] - `references` [EXTRACTED]
-- [[dot-__init__()_192]] - `method` [EXTRACTED]
+- [[dot-__init__()_150]] - `references` [EXTRACTED]
+- [[dot-__init__()_202]] - `method` [EXTRACTED]
 - [[dot-_decide()]] - `method` [EXTRACTED]
 - [[dot-_tier_for()]] - `method` [EXTRACTED]
 - [[dot-enforce()]] - `method` [EXTRACTED]

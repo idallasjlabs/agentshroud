@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResourceGuardAlertBridge"
+community: "tts.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuardAlertBridge
+  - community/ttspy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_build_bridge()]] - `references` [EXTRACTED]
+- [[_get_pipeline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuardAlertBridge
+#graphify/code #graphify/EXTRACTED #community/ttspy

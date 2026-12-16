@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/__init__.py"
 type: "rationale"
-community: "MCPPermissionManager"
+community: "MCPProxy"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/MCPProxy
 ---
 
 # AgentShroud Proxy — security pipeline for all OpenClaw traffic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[proxy__init__.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/rationale #graphify/EXTRACTED #community/MCPProxy

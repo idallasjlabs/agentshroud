@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_forward_stream.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/ingest_api/configpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[OwnerEmailRequest]] - `inherits` [EXTRACTED]
+- [[SSHConfig]] - `inherits` [EXTRACTED]
+- [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

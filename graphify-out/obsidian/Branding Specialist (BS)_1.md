@@ -12,7 +12,7 @@ tags:
 # Branding Specialist (BS)
 
 ## Connections
-- [[Purpose_92]] - `contains` [EXTRACTED]
+- [[Purpose_93]] - `contains` [EXTRACTED]
 - [[Related Skills_57]] - `contains` [EXTRACTED]
 - [[Usage_63]] - `contains` [EXTRACTED]
 - [[openclawskillsi-bsREADME]] - `contains` [EXTRACTED]

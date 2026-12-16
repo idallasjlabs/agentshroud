@@ -12,15 +12,15 @@ tags:
 # AuditStore
 
 ## Connections
-- [[dot-__init__()_25]] - `references` [EXTRACTED]
-- [[dot-__init__()_136]] - `method` [EXTRACTED]
+- [[dot-__init__()_27]] - `references` [EXTRACTED]
+- [[dot-__init__()_145]] - `method` [EXTRACTED]
 - [[dot-_get_latest_hash()]] - `method` [EXTRACTED]
 - [[dot-audit_store()]] - `calls` [EXTRACTED]
 - [[dot-audit_store()_1]] - `calls` [EXTRACTED]
-- [[dot-close()_16]] - `method` [EXTRACTED]
+- [[dot-close()_19]] - `method` [EXTRACTED]
 - [[dot-get_recent_entries()]] - `method` [EXTRACTED]
 - [[dot-get_stats()_12]] - `method` [EXTRACTED]
-- [[dot-initialize()_1]] - `method` [EXTRACTED]
+- [[dot-initialize()_3]] - `method` [EXTRACTED]
 - [[dot-log_event()]] - `method` [EXTRACTED]
 - [[dot-query_events()]] - `method` [EXTRACTED]
 - [[dot-store()_1]] - `calls` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_approval_store.py]] - `imports` [EXTRACTED]
 - [[test_audit_export.py]] - `imports` [EXTRACTED]

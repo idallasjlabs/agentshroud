@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "cli/main.py"
+community: "EnvironmentGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/EnvironmentGuard
 ---
 
 # Any
 
 ## Connections
-- [[_edge_result()]] - `references` [EXTRACTED]
-- [[_output()]] - `references` [EXTRACTED]
+- [[dot-get_leakage_summary()]] - `references` [EXTRACTED]
+- [[dot-monitor_environment_access()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

@@ -12,14 +12,14 @@ tags:
 # CanaryTripwire
 
 ## Connections
-- [[dot-__init__()_199]] - `method` [EXTRACTED]
+- [[dot-__init__()_211]] - `method` [EXTRACTED]
 - [[dot-_check_encoded()]] - `method` [EXTRACTED]
 - [[dot-_check_plain()]] - `method` [EXTRACTED]
 - [[dot-_normalize()]] - `method` [EXTRACTED]
 - [[dot-_record()_3]] - `method` [EXTRACTED]
 - [[dot-detection_count()]] - `method` [EXTRACTED]
 - [[dot-register_canary()]] - `method` [EXTRACTED]
-- [[dot-scan()_3]] - `method` [EXTRACTED]
+- [[dot-scan()_4]] - `method` [EXTRACTED]
 - [[dot-scan_response()_1]] - `method` [EXTRACTED]
 - [[dot-setup_method()_29]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `uses` [INFERRED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_canary_tripwire.py]] - `imports` [EXTRACTED]

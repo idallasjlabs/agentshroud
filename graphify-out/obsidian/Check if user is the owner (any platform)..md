@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "TeamsConfig"
+community: "SharedMemoryManager"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/SharedMemoryManager
 ---
 
 # Check if user is the owner (any platform).
 
 ## Connections
-- [[dot-is_owner()]] - `rationale_for` [EXTRACTED]
+- [[dot-is_owner()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig
+#graphify/rationale #graphify/EXTRACTED #community/SharedMemoryManager

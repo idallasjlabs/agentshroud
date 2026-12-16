@@ -1,19 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "._get_disk_io_stats"
+community: "get_wazuh_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/get_wazuh_summary
 ---
 
 # Any
 
 ## Connections
-- [[dot-_alert_high_usage()]] - `references` [EXTRACTED]
-- [[dot-_get_disk_io_stats()]] - `references` [EXTRACTED]
-- [[dot-add_alert_callback()_1]] - `references` [EXTRACTED]
-- [[dot-get_usage_stats()]] - `references` [EXTRACTED]
+- [[generate_summary()_3]] - `references` [EXTRACTED]
+- [[get_fim_events()]] - `references` [EXTRACTED]
+- [[get_rootkit_events()]] - `references` [EXTRACTED]
+- [[parse_alert()_1]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

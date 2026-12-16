@@ -1,23 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "sync-cve-registry.py"
+community: "EdgeCallPipeline"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/EdgeCallPipeline
 ---
 
 # Any
 
 ## Connections
-- [[_ghsa_cvss_score()]] - `references` [EXTRACTED]
-- [[_ghsa_entry_to_py()]] - `references` [EXTRACTED]
-- [[_ghsa_patched_version()]] - `references` [EXTRACTED]
-- [[_next_ash_number()]] - `references` [EXTRACTED]
-- [[_py_str()]] - `references` [EXTRACTED]
-- [[append_ghsa_entries()]] - `references` [EXTRACTED]
-- [[fetch_ghsa_advisories()]] - `references` [EXTRACTED]
-- [[process_ghsa_advisories()]] - `references` [EXTRACTED]
+- [[dot-_count_denial()]] - `references` [EXTRACTED]
+- [[dot-_p0()]] - `references` [EXTRACTED]
+- [[dot-_record()_2]] - `references` [EXTRACTED]
+- [[dot-_scrub()]] - `references` [EXTRACTED]
+- [[dot-call_tool()]] - `references` [EXTRACTED]
+- [[dot-list_tools()]] - `references` [EXTRACTED]
+- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
+- [[dot-run()_11]] - `references` [EXTRACTED]
+- [[_result()]] - `references` [EXTRACTED]
+- [[_string_leaves()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

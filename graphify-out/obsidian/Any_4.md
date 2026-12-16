@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "._handle"
+community: "run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/run
 ---
 
 # Any
 
 ## Connections
-- [[dot-__call__()]] - `references` [EXTRACTED]
-- [[dot-__init__()_10]] - `references` [EXTRACTED]
-- [[dot-_clean_tool()]] - `references` [EXTRACTED]
-- [[dot-_coerce()]] - `references` [EXTRACTED]
-- [[dot-_handle()]] - `references` [EXTRACTED]
+- [[dot-__init__()_9]] - `references` [EXTRACTED]
+- [[dot-get_protection_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/run

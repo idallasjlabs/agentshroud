@@ -12,8 +12,8 @@ tags:
 # AlertDispatcher
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_15]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_16]] - `method` [EXTRACTED]
 - [[dot-_format_alert_message()]] - `method` [EXTRACTED]
 - [[dot-_is_duplicate()]] - `method` [EXTRACTED]
 - [[dot-_is_rate_limited()]] - `method` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[dispatcher()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_alert_dispatcher_retry.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]

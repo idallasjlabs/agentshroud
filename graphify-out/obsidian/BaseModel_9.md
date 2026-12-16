@@ -1,17 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ChatRequest]] - `inherits` [EXTRACTED]
-- [[ChatResponse]] - `inherits` [EXTRACTED]
+- [[AuditLogEntry]] - `inherits` [EXTRACTED]
+- [[ContributorRecord]] - `inherits` [EXTRACTED]
+- [[EgressRequest_1]] - `inherits` [EXTRACTED]
+- [[ResourceUsage]] - `inherits` [EXTRACTED]
+- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
+- [[SCLError]] - `inherits` [EXTRACTED]
+- [[SecurityEvent]] - `inherits` [EXTRACTED]
+- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
+- [[WSEvent]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

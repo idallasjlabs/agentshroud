@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "middleware.py"
+community: "PathIsolationManager"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PathIsolationManager
 ---
 
 # Check if path is trying to access the base AgentShroud directory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_is_base_directory_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager

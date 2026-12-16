@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "installer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/installerpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[GroupConfig]] - `inherits` [EXTRACTED]
-- [[ProjectConfig]] - `inherits` [EXTRACTED]
-- [[TeamsConfig]] - `inherits` [EXTRACTED]
+- [[InstallConfig]] - `inherits` [EXTRACTED]
+- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/installerpy

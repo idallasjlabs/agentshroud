@@ -12,7 +12,7 @@ tags:
 # ApprovalQueue
 
 ## Connections
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
+- [[dot-__init__()_195]] - `method` [EXTRACTED]
 - [[dot-_append_audit_event()]] - `method` [EXTRACTED]
 - [[dot-_expire_stale()]] - `method` [EXTRACTED]
 - [[dot-_load_pending_store()]] - `method` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[client()_20]] - `uses` [INFERRED]
 - [[queue()]] - `uses` [INFERRED]
 - [[queue.py]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
 - [[test_approval_queue.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_cleanup_decided_persists_removal_to_disk()]] - `uses` [INFERRED]

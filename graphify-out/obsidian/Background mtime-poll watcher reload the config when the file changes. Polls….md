@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "lifespan.py"
+community: "test_config_hot_reload.py"
 location: "L792"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_config_hot_reloadpy
 ---
 
 # Background mtime-poll watcher: reload the config when the file changes. Polls…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[config_watcher()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/test_config_hot_reloadpy

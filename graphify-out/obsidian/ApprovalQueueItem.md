@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ApprovalRequest"
+community: "EnhancedApprovalQueue"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/EnhancedApprovalQueue
 ---
 
 # ApprovalQueueItem
@@ -19,9 +19,9 @@ tags:
 - [[dot-get_item()_2]] - `references` [EXTRACTED]
 - [[dot-get_pending()]] - `references` [EXTRACTED]
 - [[dot-get_pending()_1]] - `references` [EXTRACTED]
-- [[dot-load_all()_1]] - `references` [EXTRACTED]
+- [[dot-load_all()]] - `references` [EXTRACTED]
 - [[dot-load_pending()]] - `references` [EXTRACTED]
-- [[dot-save()_2]] - `references` [EXTRACTED]
+- [[dot-save()_1]] - `references` [EXTRACTED]
 - [[dot-submit()]] - `references` [EXTRACTED]
 - [[dot-submit()_1]] - `references` [EXTRACTED]
 - [[dot-test_store_expires_old_items()]] - `calls` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[A pending approval request in the queue]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[BaseModel_2]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestApprovalStorePersistence]] - `uses` [INFERRED]
 - [[_make_item()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "rationale"
-community: "PipelineAction"
+community: "test_security_audit.py"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/test_security_auditpy
 ---
 
 # Build a minimal SecurityPipeline with passthrough PII + optional clamav.
 
 ## Connections
-- [[_make_pipeline()_1]] - `rationale_for` [EXTRACTED]
+- [[_make_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PipelineAction
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

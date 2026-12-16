@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "version_routes.py"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/chatbot/mainpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[RollbackRequest]] - `inherits` [EXTRACTED]
-- [[VersionRequest]] - `inherits` [EXTRACTED]
+- [[ChatRequest]] - `inherits` [EXTRACTED]
+- [[ChatResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

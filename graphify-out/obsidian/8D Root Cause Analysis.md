@@ -12,7 +12,7 @@ tags:
 # 8D Root Cause Analysis
 
 ## Connections
-- [[Purpose_49]] - `contains` [EXTRACTED]
+- [[Purpose_50]] - `contains` [EXTRACTED]
 - [[Related Skills_14]] - `contains` [EXTRACTED]
 - [[Usage_20]] - `contains` [EXTRACTED]
 - [[eightd-root-cause-analysisREADME]] - `contains` [EXTRACTED]

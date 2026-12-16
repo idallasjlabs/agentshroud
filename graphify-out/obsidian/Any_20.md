@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_ctx"
+community: "TestOutboundInfoFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_ctx
+  - community/TestOutboundInfoFilter
 ---
 
 # Any
 
 ## Connections
-- [[args_sha256()]] - `references` [EXTRACTED]
-- [[render_card()]] - `references` [EXTRACTED]
+- [[dot-__init__()_56]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_ctx
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

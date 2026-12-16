@@ -1,25 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "call_pipeline.py"
+community: "NetworkValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/NetworkValidator
 ---
 
 # Any
 
 ## Connections
-- [[dot-_count_denial()]] - `references` [EXTRACTED]
-- [[dot-_p0()]] - `references` [EXTRACTED]
-- [[dot-_record()_2]] - `references` [EXTRACTED]
-- [[dot-_scrub()]] - `references` [EXTRACTED]
-- [[dot-call_tool()]] - `references` [EXTRACTED]
-- [[dot-list_tools()]] - `references` [EXTRACTED]
-- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
-- [[dot-run()_10]] - `references` [EXTRACTED]
-- [[_result()]] - `references` [EXTRACTED]
-- [[_string_leaves()]] - `references` [EXTRACTED]
+- [[dot-_parse_service_network_config()]] - `references` [EXTRACTED]
+- [[dot-_validate_network_definitions()]] - `references` [EXTRACTED]
+- [[dot-get_security_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

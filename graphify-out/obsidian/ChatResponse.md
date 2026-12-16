@@ -12,7 +12,7 @@ tags:
 # ChatResponse
 
 ## Connections
-- [[BaseModel_9]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[chat()]] - `calls` [EXTRACTED]
 - [[chatbotmain.py]] - `contains` [EXTRACTED]
 

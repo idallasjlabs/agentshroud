@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "WebProxyResult"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/A2APolicyConfig
 ---
 
 # Any
 
 ## Connections
-- [[dot-_audit()_1]] - `references` [EXTRACTED]
-- [[dot-get_stats()_17]] - `references` [EXTRACTED]
-- [[dot-to_dict()_11]] - `references` [EXTRACTED]
+- [[dot-from_dict()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

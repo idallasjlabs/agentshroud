@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "EgressRule"
+community: "EgressApprovalQueue"
 location: "L338"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/EgressApprovalQueue
 ---
 
 # Check if domain matches an existing rule.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_check_existing_rule()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressRule
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

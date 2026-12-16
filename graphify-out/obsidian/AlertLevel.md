@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "MultiTurnTracker"
+community: "multi_turn_tracker.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/multi_turn_trackerpy
 ---
 
 # AlertLevel
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-_trigger_alert()]] - `references` [EXTRACTED]
 - [[Alert severity levels.]] - `rationale_for` [EXTRACTED]
-- [[Enum_13]] - `inherits` [EXTRACTED]
+- [[Enum_14]] - `inherits` [EXTRACTED]
 - [[TestMultiTurnTracker]] - `uses` [INFERRED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
-- [[str_5]] - `inherits` [EXTRACTED]
+- [[str_6]] - `inherits` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/multi_turn_trackerpy
